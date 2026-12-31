@@ -12,6 +12,7 @@ import fs from "node:fs";
 import { p, readJson, writeJson, loadCountryConfig } from "./lib/paths.js";
 import { SOURCES } from "./sources/index.js";
 import { applyEstimate } from "./lib/estimates.js";
+import { gearNeeded } from "./lib/gear.js";
 
 const PROTECTED = ["id", "name", "heightM", "heightFt", "prominenceM", "lat", "lon", "region"];
 const CONTENT_FIELDS = ["difficulty", "difficultyReason", "summary", "normalRoute", "gear", "bestMonths", "seasonNotes", "hazards", "nearestTown", "contentSource", "lastUpdated"];
@@ -84,7 +85,7 @@ async function main() {
     return true;
   });
   console.log(`  ${kept.length} pass the rule (height >= ${minM ?? "-"} m${cfg.minProminenceM != null ? `, prominence >= ${cfg.minProminenceM} m` : ""})`);
-  if (cfg.source === "overpass" && kept.length > 2000) {
+  if (cfg.source === "overpass" && kept.length > 4000) {
     console.warn(`  ! ${kept.length} peaks: add or raise minProminenceM in data/countries.json for ${iso}.`);
   }
 
@@ -151,7 +152,9 @@ async function main() {
       contentSource: merged.contentSource,
       lastUpdated: merged.lastUpdated,
     };
-    return applyEstimate(mountain, routes[id], presets);
+    applyEstimate(mountain, routes[id], presets);
+    mountain.gearNeeded = gearNeeded(mountain);
+    return mountain;
   });
 
   out.sort((a, b) => b.heightM - a.heightM || a.name.localeCompare(b.name));

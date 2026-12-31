@@ -1,7 +1,11 @@
 {
-  "_meta": { "contentSource": "ai-drafted", "lastUpdated": "2026-12-31", "sections": "02A-02B: Glen Lyon, Bridge of Orchy, Schiehallion, Ben Lawers, Glen Lochay" },
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2026-12-31",
+    "sections": "02A-02B: Glen Lyon, Bridge of Orchy, Schiehallion, Ben Lawers, Glen Lochay"
+  },
   "GB-103": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "A rebuilt path most of the way, then a long, rough boulder field along the summit ridge.",
     "summary": "Schiehallion is a beautifully symmetrical hill east of Loch Rannoch, famous for the 1774 experiment to weigh the Earth. The John Muir Trust's rebuilt path from Braes of Foss makes it one of the most accessible Munros.",
     "normalRoute": {
@@ -13,13 +17,24 @@
       "description": "Follow the rebuilt path up the long east ridge. Above the end of the path, pick a way over a long stretch of quartzite boulders to the rocky summit. Return the same way."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct"],
+    "bestMonths": [
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
     "seasonNotes": "The boulder field is slow and ankle-twisting, and treacherous when snow covers the gaps.",
-    "hazards": ["Boulder field on the upper ridge, slippery when wet", "Steep drops on the south side near the summit"],
+    "hazards": [
+      "Boulder field on the upper ridge, slippery when wet",
+      "Steep drops on the south side near the summit"
+    ],
     "nearestTown": "Aberfeldy"
   },
   "GB-104": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "Grassy ridges with paths; some steep ground but no scrambling.",
     "summary": "Beinn a' Chreachain is the highest and most remote of the Bridge of Orchy hills, overlooking Loch Lyon and Rannoch Moor. It is usually traversed together with Beinn Achaladair from Achallader.",
     "normalRoute": {
@@ -31,13 +46,22 @@
       "description": "Climb to the bealach between Beinn Achaladair and Beinn an Dothaidh, then traverse north-east over Beinn Achaladair and Meall Buidhe to Beinn a' Chreachain. Descend north-west into Coire an Lochain and return across rough ground to Achallader."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Steep slopes above Coire an Lochain in winter", "Rough, boggy return to Achallader"],
+    "hazards": [
+      "Steep slopes above Coire an Lochain in winter",
+      "Rough, boggy return to Achallader"
+    ],
     "nearestTown": "Tyndrum"
   },
   "GB-108": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "A steep grassy ascent and a broad ridge; no scrambling.",
     "summary": "Beinn Achaladair presents a steep, craggy wall to the A82 at the north end of the Bridge of Orchy group. It is usually linked with Beinn a' Chreachain or Beinn an Dothaidh.",
     "normalRoute": {
@@ -49,13 +73,21 @@
       "description": "Climb south-east up the Allt Coire Achaladair to the bealach with Beinn an Dothaidh, then follow the broad ridge north over the south top to the summit."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Steep crags on the west face below the summit ridge"],
+    "hazards": [
+      "Steep crags on the west face below the summit ridge"
+    ],
     "nearestTown": "Tyndrum"
   },
   "GB-105": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "A clear path to the bealach and up the north ridge; a few rocky sections.",
     "summary": "Beinn Dorain is the great cone that towers above Bridge of Orchy and the West Highland Line, celebrated in Gaelic poetry. It is usually climbed with Beinn an Dothaidh from Bridge of Orchy station.",
     "normalRoute": {
@@ -67,13 +99,22 @@
       "description": "Go under the railway and climb the eroded path up Coire an Dothaidh to the bealach. Turn south and follow the path up the ridge, past a false summit cairn, to the true summit. Return to the bealach and add Beinn an Dothaidh."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["A false summit cairn before the true top", "Steep slopes on the west face"],
+    "hazards": [
+      "A false summit cairn before the true top",
+      "Steep slopes on the west face"
+    ],
     "nearestTown": "Tyndrum"
   },
   "GB-112": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "Short, clear climb from the bealach shared with Beinn Dorain.",
     "summary": "Beinn an Dothaidh sits between Beinn Dorain and Beinn Achaladair, with a fine north-east corrie popular with winter climbers. It is almost always climbed together with Beinn Dorain.",
     "normalRoute": {
@@ -85,13 +126,21 @@
       "description": "From the bealach at the head of Coire an Dothaidh, climb north up grassy slopes to the summit ridge and follow it to the highest point. Return to the bealach and descend the corrie path."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "Cornices form above the north-east corrie in winter.",
-    "hazards": ["Cornices above the north-east corrie in winter"],
+    "hazards": [
+      "Cornices above the north-east corrie in winter"
+    ],
     "nearestTown": "Tyndrum"
   },
   "GB-107": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "Grassy and bouldery ridges with paths; long but not technical.",
     "summary": "Carn Mairg is the highest of four Munros forming a horseshoe above Glen Lyon, the 'Carn Mairg group'. Its summit is a rough jumble of boulders.",
     "normalRoute": {
@@ -103,13 +152,22 @@
       "description": "Climb through woodland beside the Invervar Burn and onto Carn Gorm, then follow the ridge over Meall Garbh to Carn Mairg. Continue to Meall na Aighean and descend back to Invervar."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Bouldery summit area", "Broad ridges where navigation is tricky in mist"],
+    "hazards": [
+      "Bouldery summit area",
+      "Broad ridges where navigation is tricky in mist"
+    ],
     "nearestTown": "Aberfeldy"
   },
   "GB-109": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "A steep grassy climb on a path to a stony summit.",
     "summary": "Carn Gorm is the westernmost of the Carn Mairg group, a shapely cone above Invervar in Glen Lyon. It is usually the first summit of the horseshoe.",
     "normalRoute": {
@@ -121,13 +179,21 @@
       "description": "Follow the path up the Invervar Burn and climb steeply west up grassy slopes to the summit. Continue east along the ridge to the rest of the group."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Steep grass slippery when wet"],
+    "hazards": [
+      "Steep grass slippery when wet"
+    ],
     "nearestTown": "Aberfeldy"
   },
   "GB-118": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "Broad grassy ridge with old fence posts as a guide.",
     "summary": "Meall Garbh (Glen Lyon) is a twin-topped summit in the middle of the Carn Mairg group. It is climbed as part of the horseshoe from Invervar.",
     "normalRoute": {
@@ -139,13 +205,21 @@
       "description": "From Carn Gorm, follow the broad ridge north-east along a line of fence posts to the summit of Meall Garbh, then continue east to Carn Mairg."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Broad ridge where navigation is tricky in mist"],
+    "hazards": [
+      "Broad ridge where navigation is tricky in mist"
+    ],
     "nearestTown": "Aberfeldy"
   },
   "GB-115": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "Easy grassy slopes; often the final summit of the horseshoe.",
     "summary": "Meall na Aighean is the eastern end of the Carn Mairg group, with a rocky twin-topped summit. It gives a straightforward descent back to Invervar.",
     "normalRoute": {
@@ -157,13 +231,21 @@
       "description": "From Carn Mairg, follow the ridge south-east over rough ground to Meall na Aighean, then descend its grassy south-west ridge to the Invervar Burn."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Featureless ground in mist"],
+    "hazards": [
+      "Featureless ground in mist"
+    ],
     "nearestTown": "Aberfeldy"
   },
   "GB-120": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "A steep grassy start then a pleasant ridge with a path.",
     "summary": "Stuc an Lochain rises above Loch an Daimh at the head of Glen Lyon, with a dramatic crag dropping to Lochan nan Cat. It is a short day from the Loch an Daimh dam.",
     "normalRoute": {
@@ -175,13 +257,21 @@
       "description": "Climb steeply south from the dam onto Creag an Fheadain, then follow the ridge west over Sron Chona Choirein to the summit above Lochan nan Cat. Return the same way."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Cliffs above Lochan nan Cat beside the summit"],
+    "hazards": [
+      "Cliffs above Lochan nan Cat beside the summit"
+    ],
     "nearestTown": "Aberfeldy"
   },
   "GB-123": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "A boggy path then broad grassy slopes; short day.",
     "summary": "Meall Buidhe (Glen Lyon) is a broad, grassy hill north of Loch an Daimh, one of the easiest Munros to climb. It faces Stuc an Lochain across the loch.",
     "normalRoute": {
@@ -193,13 +283,22 @@
       "description": "Follow the track and boggy path north from the dam, then climb the broad slopes to the south top and on to the summit. Return the same way."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Boggy lower slopes", "Featureless summit plateau in mist"],
+    "hazards": [
+      "Boggy lower slopes",
+      "Featureless summit plateau in mist"
+    ],
     "nearestTown": "Aberfeldy"
   },
   "GB-122": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "Long walk-in on tracks with river crossings, then grassy slopes; no rock.",
     "summary": "Beinn Mhanach is a remote, grassy hill hidden behind Beinn Dorain at the head of Loch Lyon. It is usually approached from Auch on the A82 up Auch Gleann.",
     "normalRoute": {
@@ -211,13 +310,22 @@
       "description": "Walk the track up Auch Gleann under the railway viaduct, fording the Allt Kinglass several times. From the old shieling at the head of the glen climb the grassy slopes to the summit. Return the same way."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "The fords on the Allt Kinglass can be impassable after heavy rain.",
-    "hazards": ["River fords in spate", "Remote: few people about"],
+    "hazards": [
+      "River fords in spate",
+      "Remote: few people about"
+    ],
     "nearestTown": "Tyndrum"
   },
   "GB-141": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "A good path all the way from the high car park.",
     "summary": "Ben Lawers is the highest mountain in the southern Highlands and the tenth highest in Britain, rising above Loch Tay. Its lime-rich rocks support rare arctic-alpine plants protected by the National Trust for Scotland.",
     "normalRoute": {
@@ -229,13 +337,22 @@
       "description": "Follow the nature trail and path up Beinn Ghlas, then continue along the ridge to Ben Lawers. Return the same way, or descend by the path under Beinn Ghlas's north side."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "The narrow road to the car park can be icy in winter.",
-    "hazards": ["Steep north-east slopes in winter", "Exposed to strong winds"],
+    "hazards": [
+      "Steep north-east slopes in winter",
+      "Exposed to strong winds"
+    ],
     "nearestTown": "Killin"
   },
   "GB-144": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "A well-made path from the high car park.",
     "summary": "Beinn Ghlas is the shapely hill on the way to Ben Lawers from the high car park, often climbed with it. Its upper slopes are steep but well pathed.",
     "normalRoute": {
@@ -247,13 +364,21 @@
       "description": "Follow the path up through the nature reserve and climb the steep south-west ridge to the summit. Continue to Ben Lawers along the ridge."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Icy north side in winter"],
+    "hazards": [
+      "Icy north side in winter"
+    ],
     "nearestTown": "Killin"
   },
   "GB-142": {
-    "difficulty": "yellow",
+    "difficulty": "challenging",
     "difficultyReason": "Steep, loose and rocky slope between Ben Lawers and An Stuc where hands are needed.",
     "summary": "An Stuc is a steep rocky peak on the Lawers ridge between Ben Lawers and Meall Garbh. The descent of its north side or the climb from Ben Lawers is the trickiest section of the ridge.",
     "normalRoute": {
@@ -265,13 +390,22 @@
       "description": "Climb to Meall Greigh and Meall Garbh from Lawers, then continue to An Stuc. The section between An Stuc and the bealach towards Ben Lawers is steep and rocky with an eroded path needing care and some use of hands."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "Serious in winter: the steep slopes are icy and avalanche-prone.",
-    "hazards": ["Steep, loose rocky slope", "Icy and avalanche-prone in winter"],
+    "hazards": [
+      "Steep, loose rocky slope",
+      "Icy and avalanche-prone in winter"
+    ],
     "nearestTown": "Killin"
   },
   "GB-143": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "Broad grassy slopes; the rocky ground lies only towards An Stuc.",
     "summary": "Meall Garbh (Lawers) is the second highest summit of the Lawers range, a grassy hill east of An Stuc. It is usually climbed from Lawers village with Meall Greigh.",
     "normalRoute": {
@@ -283,13 +417,21 @@
       "description": "Follow the path up the Lawers Burn, climb to Meall Greigh, then walk west along the broad ridge to Meall Garbh. Return by the bealach and the Lawers Burn."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Broad ridge in mist"],
+    "hazards": [
+      "Broad ridge in mist"
+    ],
     "nearestTown": "Killin"
   },
   "GB-154": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "Grassy slopes and a path from Lawers.",
     "summary": "Meall Greigh is the easternmost Munro of the Lawers range, a rounded grassy hill above Loch Tay. It is usually paired with Meall Garbh.",
     "normalRoute": {
@@ -301,13 +443,21 @@
       "description": "Climb the path beside the Lawers Burn, then turn east up the grassy slopes to the summit. Continue west to Meall Garbh or return the same way."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Featureless slopes in mist"],
+    "hazards": [
+      "Featureless slopes in mist"
+    ],
     "nearestTown": "Killin"
   },
   "GB-146": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "Grassy slopes from the high road; short and straightforward.",
     "summary": "Meall Corranaich is a grassy hill west of Ben Lawers, rising above the Lochan na Lairige road. With Meall a' Choire Leith it makes an easy outing from the high car park.",
     "normalRoute": {
@@ -319,13 +469,21 @@
       "description": "Climb north-east from the road up the grassy south-west ridge to the summit. Continue north along the ridge to Meall a' Choire Leith and return down the Allt Gleann Da-Eig valley."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Steep east slopes in winter"],
+    "hazards": [
+      "Steep east slopes in winter"
+    ],
     "nearestTown": "Killin"
   },
   "GB-163": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "Easy grassy ridge from Meall Corranaich.",
     "summary": "Meall a' Choire Leith is a modest grassy hill on the north side of the Lawers range above Glen Lyon. It is usually climbed with Meall Corranaich.",
     "normalRoute": {
@@ -337,13 +495,21 @@
       "description": "From Meall Corranaich follow the broad ridge north to the summit, then descend west to the Allt Gleann Da-Eig and back to the road."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Boggy descent"],
+    "hazards": [
+      "Boggy descent"
+    ],
     "nearestTown": "Killin"
   },
   "GB-149": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "A short path from the high road to the summit.",
     "summary": "Meall nan Tarmachan is the highest point of the knobbly Tarmachan ridge west of Ben Lawers. Starting from the high road makes it one of the shortest Munro ascents.",
     "normalRoute": {
@@ -355,13 +521,23 @@
       "description": "Follow the track and then the path west onto the south-east ridge and up to the summit. Return the same way, or continue along the scrambly Tarmachan ridge for a longer day."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct"],
+    "bestMonths": [
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
     "seasonNotes": "",
-    "hazards": ["Rocky steps on the continuation along the Tarmachan ridge"],
+    "hazards": [
+      "Rocky steps on the continuation along the Tarmachan ridge"
+    ],
     "nearestTown": "Killin"
   },
   "GB-145": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "Long and boggy, but on grassy slopes with no scrambling.",
     "summary": "Beinn Heasgarnich is a big, sprawling hill between Glen Lochay and Glen Lyon. It is often combined with Creag Mhor from the head of Glen Lochay.",
     "normalRoute": {
@@ -373,13 +549,22 @@
       "description": "Follow the track up Glen Lochay, then climb Creag Mhor by its south-east ridge. Descend to the Bealach na Baintighearna and climb north-east up Beinn Heasgarnich, then descend back to the glen."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Featureless ground in mist", "Very boggy ground"],
+    "hazards": [
+      "Featureless ground in mist",
+      "Very boggy ground"
+    ],
     "nearestTown": "Killin"
   },
   "GB-148": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "Grassy ridges and paths, long but not technical.",
     "summary": "Creag Mhor is a shapely, rocky-topped hill at the head of Glen Lochay. It pairs naturally with Beinn Heasgarnich.",
     "normalRoute": {
@@ -391,13 +576,21 @@
       "description": "Walk up the Glen Lochay track to Batavaime, then climb the south-east ridge of Creag Mhor to the summit. Continue to Beinn Heasgarnich or return the same way."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["River crossings after rain"],
+    "hazards": [
+      "River crossings after rain"
+    ],
     "nearestTown": "Killin"
   },
   "GB-150": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "A steep but simple grassy climb from Glen Lochay.",
     "summary": "Meall Ghaordaidh is a big, grassy hill on the north side of Glen Lochay. It is a straightforward ascent with good views of the Lawers range.",
     "normalRoute": {
@@ -409,13 +602,21 @@
       "description": "Follow the track up beside the Allt Dhuin Croisg, then climb the long south-east ridge to the summit trig point and shelter. Return the same way."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Steep grass when wet"],
+    "hazards": [
+      "Steep grass when wet"
+    ],
     "nearestTown": "Killin"
   },
   "GB-152": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "A track and path onto grassy slopes from Strath Fillan.",
     "summary": "Ben Challum is a large hill east of Tyndrum above Strath Fillan. Its south top is passed before the true summit.",
     "normalRoute": {
@@ -427,13 +628,21 @@
       "description": "Follow the West Highland Way to Kirkton Farm, then a track and path up the grassy south-west slopes to the south top. Continue north along the ridge to the summit."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Boggy lower slopes"],
+    "hazards": [
+      "Boggy lower slopes"
+    ],
     "nearestTown": "Tyndrum"
   },
   "GB-158": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "Boggy approach and grassy slopes; no scrambling.",
     "summary": "Meall Glas is a broad, grassy hill north of Glen Dochart. It is usually climbed together with Sgiath Chuil from Auchessan.",
     "normalRoute": {
@@ -445,13 +654,21 @@
       "description": "Follow the farm track north into Coire Cheathaich, then climb Meall Glas by its grassy east ridge. Cross to Sgiath Chuil and descend its south ridge back towards Glen Dochart."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Very boggy corrie floor"],
+    "hazards": [
+      "Very boggy corrie floor"
+    ],
     "nearestTown": "Killin"
   },
   "GB-165": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "Grassy slopes with some steep sections.",
     "summary": "Sgiath Chuil is a small Munro on the north side of Glen Dochart, partner to Meall Glas. Its summit is a rocky knob at the end of a grassy ridge.",
     "normalRoute": {
@@ -463,9 +680,17 @@
       "description": "From Meall Glas descend east to the bealach and climb to Sgiath Chuil's summit, then descend the south ridge to Glen Dochart."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Steep slopes on the descent"],
+    "hazards": [
+      "Steep slopes on the descent"
+    ],
     "nearestTown": "Killin"
   }
 }

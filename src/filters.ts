@@ -1,0 +1,201 @@
+// Filter panel: difficulty, height band (250 m steps), gear carried and route information.
+// Difficulty, gear and route choices are remembered between visits; the height band is per country.
+import { DIFFICULTIES, GEAR_KEYS, type Difficulty, type GearKey, type Mountain } from "./types";
+import { DIFFICULTY_LABEL, DIFFICULTY_NAME, GEAR_NAME } from "./icons";
+
+export const HEIGHT_STEP = 250;
+type DiffKey = Difficulty | "none";
+const DIFF_KEYS: DiffKey[] = [...DIFFICULTIES, "none"];
+
+interface State {
+  diff: Record<DiffKey, boolean>;
+  gear: Record<GearKey, boolean>;
+  written: boolean;
+  estimated: boolean;
+  minM: number; // 0 = no lower limit
+  maxM: number; // 0 = no upper limit
+}
+
+const STORE_KEY = "mountain-map-filters-v1";
+
+function defaults(): State {
+  return {
+    diff: Object.fromEntries(DIFF_KEYS.map((k) => [k, true])) as Record<DiffKey, boolean>,
+    gear: Object.fromEntries(GEAR_KEYS.map((k) => [k, true])) as Record<GearKey, boolean>,
+    written: true,
+    estimated: true,
+    minM: 0,
+    maxM: 0,
+  };
+}
+
+function load(): State {
+  const s = defaults();
+  try {
+    const saved = JSON.parse(localStorage.getItem(STORE_KEY) ?? "{}");
+    for (const k of DIFF_KEYS) if (typeof saved.diff?.[k] === "boolean") s.diff[k] = saved.diff[k];
+    for (const k of GEAR_KEYS) if (typeof saved.gear?.[k] === "boolean") s.gear[k] = saved.gear[k];
+    if (typeof saved.written === "boolean") s.written = saved.written;
+    if (typeof saved.estimated === "boolean") s.estimated = saved.estimated;
+  } catch {
+    /* ignore a corrupt or blocked store */
+  }
+  return s;
+}
+
+const state = load();
+const save = () => {
+  try {
+    const { diff, gear, written, estimated } = state;
+    localStorage.setItem(STORE_KEY, JSON.stringify({ diff, gear, written, estimated }));
+  } catch {
+    /* private mode */
+  }
+};
+
+export function passes(m: Mountain): boolean {
+  if (!state.diff[m.difficulty ?? "none"]) return false;
+  if (state.minM && m.heightM < state.minM) return false;
+  if (state.maxM && m.heightM >= state.maxM) return false;
+  for (const g of m.gearNeeded ?? []) if (!state.gear[g]) return false;
+  const estimated = m.contentSource === "generated" || m.contentSource === "none";
+  if (estimated ? !state.estimated : !state.written) return false;
+  return true;
+}
+
+/** Number of filters that differ from the defaults (shown on the button). */
+function activeCount(): number {
+  return (
+    DIFF_KEYS.filter((k) => !state.diff[k]).length +
+    GEAR_KEYS.filter((k) => !state.gear[k]).length +
+    (state.written ? 0 : 1) +
+    (state.estimated ? 0 : 1) +
+    (state.minM ? 1 : 0) +
+    (state.maxM ? 1 : 0)
+  );
+}
+
+const btn = document.getElementById("filters-btn") as HTMLButtonElement;
+const form = document.getElementById("filters") as HTMLFormElement;
+const countBadge = document.getElementById("filters-count") as HTMLElement;
+const summary = document.getElementById("filters-summary") as HTMLElement;
+const diffBox = document.getElementById("f-difficulty") as HTMLElement;
+const gearBox = document.getElementById("f-gear") as HTMLElement;
+const minSel = document.getElementById("f-min") as HTMLSelectElement;
+const maxSel = document.getElementById("f-max") as HTMLSelectElement;
+const writtenCb = document.getElementById("f-written") as HTMLInputElement;
+const estimatedCb = document.getElementById("f-estimated") as HTMLInputElement;
+
+let list: Mountain[] = [];
+let onChange: () => void = () => undefined;
+
+const fmt = (n: number) => n.toLocaleString("en-GB");
+const ft = (m: number) => fmt(Math.round(m / 0.3048 / 10) * 10);
+
+function buildStatic() {
+  diffBox.innerHTML = DIFF_KEYS.map(
+    (k) =>
+      `<label title="${k === "none" ? "No difficulty worked out yet" : DIFFICULTY_LABEL[k]}"><input type="checkbox" data-diff="${k}" ${state.diff[k] ? "checked" : ""}/>` +
+      `<span class="swatch ${k}"></span>${k === "none" ? "Not rated yet" : DIFFICULTY_NAME[k]}<span class="n" data-n-diff="${k}"></span></label>`,
+  ).join("");
+  gearBox.innerHTML = GEAR_KEYS.map(
+    (k) =>
+      `<label><input type="checkbox" data-gear="${k}" ${state.gear[k] ? "checked" : ""}/>${GEAR_NAME[k]}<span class="n" data-n-gear="${k}"></span></label>`,
+  ).join("");
+  writtenCb.checked = state.written;
+  estimatedCb.checked = state.estimated;
+}
+
+/** Rebuild the height options for the current country: 250 m steps covering its range. */
+function buildHeights() {
+  const heights = list.map((m) => m.heightM);
+  const lo = Math.floor(Math.min(...heights) / HEIGHT_STEP) * HEIGHT_STEP;
+  const hi = Math.ceil(Math.max(...heights) / HEIGHT_STEP) * HEIGHT_STEP;
+  const steps: number[] = [];
+  for (let h = lo + HEIGHT_STEP; h < hi; h += HEIGHT_STEP) steps.push(h);
+  const opt = (v: number, label: string, sel: boolean) => `<option value="${v}"${sel ? " selected" : ""}>${label}</option>`;
+  minSel.innerHTML = opt(0, "lowest", !state.minM) + steps.map((h) => opt(h, `${fmt(h)} m (${ft(h)} ft)`, state.minM === h)).join("");
+  maxSel.innerHTML = opt(0, "highest", !state.maxM) + steps.map((h) => opt(h, `${fmt(h)} m (${ft(h)} ft)`, state.maxM === h)).join("");
+}
+
+function refresh() {
+  const shown = list.filter(passes).length;
+  summary.textContent = `Showing ${fmt(shown)} of ${fmt(list.length)}`;
+  const n = activeCount();
+  countBadge.hidden = n === 0;
+  countBadge.textContent = String(n);
+  // Counts next to each option, out of the whole country.
+  for (const k of DIFF_KEYS) {
+    const el = diffBox.querySelector<HTMLElement>(`[data-n-diff="${k}"]`);
+    const c = list.filter((m) => (m.difficulty ?? "none") === k).length;
+    if (el) el.textContent = fmt(c);
+    el?.parentElement?.toggleAttribute("hidden", k === "none" && c === 0);
+  }
+  for (const k of GEAR_KEYS) {
+    const el = gearBox.querySelector<HTMLElement>(`[data-n-gear="${k}"]`);
+    if (el) el.textContent = `${fmt(list.filter((m) => m.gearNeeded?.includes(k)).length)} need it`;
+  }
+}
+
+function changed() {
+  save();
+  refresh();
+  onChange();
+}
+
+export function initFilters(cb: () => void) {
+  onChange = cb;
+  buildStatic();
+  btn.addEventListener("click", () => {
+    const open = form.hidden;
+    form.hidden = !open;
+    btn.setAttribute("aria-expanded", String(open));
+  });
+  document.addEventListener("click", (e) => {
+    if (!form.hidden && !form.contains(e.target as Node) && !btn.contains(e.target as Node)) {
+      form.hidden = true;
+      btn.setAttribute("aria-expanded", "false");
+    }
+  });
+  form.addEventListener("change", (e) => {
+    const t = e.target as HTMLInputElement | HTMLSelectElement;
+    if (t instanceof HTMLInputElement && t.dataset.diff) state.diff[t.dataset.diff as DiffKey] = t.checked;
+    else if (t instanceof HTMLInputElement && t.dataset.gear) state.gear[t.dataset.gear as GearKey] = t.checked;
+    else if (t === writtenCb) state.written = writtenCb.checked;
+    else if (t === estimatedCb) state.estimated = estimatedCb.checked;
+    else if (t === minSel || t === maxSel) {
+      state.minM = Number(minSel.value);
+      state.maxM = Number(maxSel.value);
+      // Keep the band the right way round.
+      if (state.minM && state.maxM && state.maxM <= state.minM) {
+        if (t === minSel) state.maxM = 0;
+        else state.minM = 0;
+        buildHeights();
+      }
+    }
+    changed();
+  });
+  form.addEventListener("submit", (e) => e.preventDefault());
+  document.getElementById("filters-reset")!.addEventListener("click", () => resetFilters());
+}
+
+/** Called when a country opens: new height range, height band cleared. */
+export function setCountry(mountains: Mountain[]) {
+  list = mountains;
+  state.minM = 0;
+  state.maxM = 0;
+  buildHeights();
+  refresh();
+}
+
+export function resetFilters() {
+  Object.assign(state, defaults());
+  buildStatic();
+  buildHeights();
+  changed();
+}
+
+export function closeFilters() {
+  form.hidden = true;
+  btn.setAttribute("aria-expanded", "false");
+}

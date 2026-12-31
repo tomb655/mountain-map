@@ -1,17 +1,37 @@
 import L from "leaflet";
-import type { Difficulty } from "./types";
+import type { Difficulty, GearKey } from "./types";
 
+// Colours follow the ski-piste convention, easiest to hardest: green, blue, amber, red, black.
 export const DIFFICULTY_COLOUR: Record<Difficulty | "none", string> = {
-  green: "#16a34a",
-  yellow: "#eab308",
-  red: "#dc2626",
-  none: "#6b7280",
+  easy: "#16a34a",
+  moderate: "#2563eb",
+  challenging: "#f59e0b",
+  serious: "#dc2626",
+  technical: "#111827",
+  none: "#9ca3af",
+};
+
+export const DIFFICULTY_NAME: Record<Difficulty, string> = {
+  easy: "Easy",
+  moderate: "Moderate",
+  challenging: "Challenging",
+  serious: "Serious",
+  technical: "Technical",
 };
 
 export const DIFFICULTY_LABEL: Record<Difficulty, string> = {
-  green: "Straightforward hillwalk on a path",
-  yellow: "Rough, steep, pathless or long and remote; easy hands-on scrambling at most",
-  red: "Serious scrambling, exposure or technical sections",
+  easy: "Good path all the way, no steep or exposed ground",
+  moderate: "Steep or rough mountain paths; sure footing needed",
+  challenging: "Rough, pathless or remote ground, exposed in places; occasional use of hands",
+  serious: "Scrambling, exposure, fixed cables or via ferrata; a slip could be serious",
+  technical: "Glacier travel or roped climbing: mountaineering skills, rope and specialist gear",
+};
+
+export const GEAR_NAME: Record<GearKey, string> = {
+  helmet: "Helmet",
+  viaFerrata: "Via ferrata set",
+  crampons: "Crampons and ice axe",
+  rope: "Rope and harness",
 };
 
 const cache = new Map<string, L.DivIcon>();

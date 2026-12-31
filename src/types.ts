@@ -1,4 +1,10 @@
-export type Difficulty = "green" | "yellow" | "red";
+/** Five-level summer difficulty, easiest first. */
+export type Difficulty = "easy" | "moderate" | "challenging" | "serious" | "technical";
+export const DIFFICULTIES: Difficulty[] = ["easy", "moderate", "challenging", "serious", "technical"];
+
+/** Specialist gear a route needs, beyond normal hillwalking kit. */
+export type GearKey = "helmet" | "viaFerrata" | "crampons" | "rope";
+export const GEAR_KEYS: GearKey[] = ["helmet", "viaFerrata", "crampons", "rope"];
 
 export interface NormalRoute {
   start: string;
@@ -38,6 +44,8 @@ export interface Mountain {
   estimated?: ("distanceKm" | "ascentM" | "typicalHours")[];
   /** What the estimate is, e.g. "Shortest mapped route from Lisleibane, out and back". */
   estimateBasis?: string;
+  /** Specialist gear needed in summer (empty: walking gear only). */
+  gearNeeded: GearKey[];
   lastUpdated: string;
 }
 

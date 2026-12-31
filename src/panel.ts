@@ -1,5 +1,5 @@
 import type { Mountain } from "./types";
-import { DIFFICULTY_LABEL } from "./icons";
+import { DIFFICULTY_LABEL, DIFFICULTY_NAME, GEAR_NAME } from "./icons";
 
 const panel = document.getElementById("panel") as HTMLElement;
 const body = document.getElementById("panel-body") as HTMLElement;
@@ -29,7 +29,7 @@ export function openPanel(m: Mountain, attribution = "") {
   const r = m.normalRoute ?? ({} as Mountain["normalRoute"]);
   const diff = m.difficulty;
   const diffBadge = diff
-    ? `<span class="badge ${diff}" title="${esc(DIFFICULTY_LABEL[diff])}">${diff}</span>`
+    ? `<span class="badge ${diff}" title="${esc(DIFFICULTY_LABEL[diff])}">${DIFFICULTY_NAME[diff]}</span>`
     : `<span class="badge none">not rated</span>`;
   const source =
     m.contentSource === "verified"
@@ -90,6 +90,13 @@ export function openPanel(m: Mountain, attribution = "") {
 
     <section>
       <h3>Gear</h3>
+      ${
+        m.contentSource === "none"
+          ? ""
+          : m.gearNeeded?.length
+            ? `<p class="gear-label">Specialist gear needed in summer:</p><ul class="gear-needed">${m.gearNeeded.map((g) => `<li>${esc(GEAR_NAME[g])}</li>`).join("")}</ul>`
+            : `<p class="gear-label">No specialist gear needed in summer: walking gear only.</p>`
+      }
       <div class="gear">
         <div><h4>Summer</h4>${list(m.gear?.summer)}</div>
         <div><h4>Winter</h4>${list(m.gear?.winter)}</div>

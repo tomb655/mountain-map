@@ -32,20 +32,27 @@ function parkingText(est) {
   return s.parking ? s.parking : "No named car park is mapped at the start: check local signs";
 }
 
+// Five levels from the SAC grades on the route: T1 easy, T2 moderate, T3 challenging, T4-T5 or a
+// via ferrata serious, T6 technical. Long pathless sections count as challenging, or technical above
+// 3,000 m (likely glacier or rock climbing). Ungraded paths above 2,000 m count as challenging.
 function difficultyFor(m, est) {
   const off = est.offPathM, sac = est.maxSac, high = m.heightM >= 3000;
-  if (est.viaFerrata) return ["red", "The shortest mapped route includes a via ferrata (fixed cables and ladders)."];
-  if (sac >= 4) return ["red", `The hardest path on the shortest mapped route is graded ${SAC_LABEL[sac]} on the SAC scale: exposed, with hands needed.`];
-  if (off > 300 && high) return ["red", `No mapped path reaches the summit: the last ${fmtNum(round(off, 50))} m cross pathless high-alpine ground, which may mean glacier or rock climbing.`];
-  if (sac === 3) return ["yellow", `The hardest path on the shortest mapped route is graded ${SAC_LABEL[3]} on the SAC scale: steep and exposed in places.`];
-  if (off > 300) return ["yellow", `No mapped path reaches the summit: the last ${fmtNum(round(off, 50))} m are pathless, rough ground.`];
-  if (sac === 0 && m.heightM >= 2000) return ["yellow", "The paths on this route have no SAC grade in OpenStreetMap, so the difficulty is uncertain: treat it as demanding."];
-  return ["green", `Mapped paths graded ${sac ? SAC_LABEL[sac] : "as ordinary footpaths"} lead to the summit.`];
+  const offText = fmtNum(round(off, 50));
+  if (sac >= 6) return ["technical", `The hardest path on the shortest mapped route is graded ${SAC_LABEL[6]} on the SAC scale: climbing and glacier skills needed.`];
+  if (off > 300 && high) return ["technical", `No mapped path reaches the summit: the last ${offText} m cross pathless high-alpine ground, which may mean glacier or rock climbing.`];
+  if (est.viaFerrata) return ["serious", "The shortest mapped route includes a via ferrata (fixed cables and ladders)."];
+  if (sac >= 4) return ["serious", `The hardest path on the shortest mapped route is graded ${SAC_LABEL[sac]} on the SAC scale: exposed, with hands needed.`];
+  if (sac === 3) return ["challenging", `The hardest path on the shortest mapped route is graded ${SAC_LABEL[3]} on the SAC scale: steep and exposed in places.`];
+  if (off > 300) return ["challenging", `No mapped path reaches the summit: the last ${offText} m are pathless, rough ground.`];
+  if (sac === 0 && m.heightM >= 2000) return ["challenging", "The paths on this route have no SAC grade in OpenStreetMap, so the difficulty is uncertain: treat it as demanding."];
+  if (sac === 2) return ["moderate", `Mapped paths graded ${SAC_LABEL[2]} lead to the summit.`];
+  if (sac === 1) return ["easy", `Mapped paths graded ${SAC_LABEL[1]} lead to the summit.`];
+  return ["moderate", "Mapped footpaths without an SAC grade lead to the summit."];
 }
 
 function gearPreset(presets, diff, m) {
   if (presets[`generated-${diff}`]) return presets[`generated-${diff}`];
-  if (diff === "red" && m.heightM >= 3000 && presets.highalpine) return presets.highalpine;
+  if (diff === "technical" && presets.highalpine) return presets.highalpine;
   return presets.alpinehike ?? presets.alps ?? Object.values(presets).find((v) => v && v.summer) ?? { summer: [], winter: [] };
 }
 
@@ -78,10 +85,11 @@ export function applyEstimate(m, est, presets) {
       `. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go.`;
     const preset = gearPreset(presets, difficulty, m);
     m.gear = { summer: [...preset.summer], winter: [...preset.winter] };
+    if (est.viaFerrata) m.gear.summer.unshift("Via ferrata set (harness, lanyard with energy absorbers) and helmet");
     m.bestMonths = m.heightM >= 3000 ? ["Jul", "Aug", "Sep"] : m.heightM >= 2500 ? ["Jul", "Aug", "Sep"] : ["Jun", "Jul", "Aug", "Sep"];
     m.seasonNotes = "Snow can lie on high paths into July and return from October; check current conditions locally.";
     m.hazards = ["Afternoon thunderstorms in summer: start early", "Steep ground, and old snow patches into early summer"];
-    if (m.heightM >= 3000 || (est.offPathM > 300 && difficulty === "red")) m.hazards.push("Glaciers and crevasses on some approaches above about 3,000 m");
+    if (m.heightM >= 3000 || difficulty === "technical") m.hazards.push("Glaciers and crevasses on some approaches above about 3,000 m");
     if (est.maxSac >= 4) m.hazards.push("Exposed sections where a slip could be serious");
     if (est.viaFerrata) m.hazards.push("Via ferrata: needs a via ferrata set and helmet");
     m.nearestTown = place ?? "";

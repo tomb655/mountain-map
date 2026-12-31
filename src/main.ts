@@ -4,8 +4,9 @@ import { MarkerClusterGroup } from "leaflet.markercluster";
 import "leaflet.markercluster/dist/MarkerCluster.Default.css";
 import "./style.css";
 import countryConfigs from "../data/countries.json";
-import type { CountryConfig, Difficulty, Mountain } from "./types";
-import { peakIcon, DIFFICULTY_LABEL } from "./icons";
+import { DIFFICULTIES, type CountryConfig, type Mountain } from "./types";
+import { peakIcon, DIFFICULTY_LABEL, DIFFICULTY_NAME } from "./icons";
+import { initFilters, passes, setCountry, resetFilters, closeFilters } from "./filters";
 import { openPanel, closePanel } from "./panel";
 
 const configs = countryConfigs as CountryConfig[];
@@ -42,7 +43,6 @@ L.tileLayer("https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png", {
 let currentIso: string | null = null;
 const mountainsByIso = new Map<string, Mountain[]>();
 const markerById = new Map<string, L.Marker>();
-const enabled: Record<Difficulty, boolean> = { green: true, yellow: true, red: true };
 
 const cluster = new MarkerClusterGroup({
   showCoverageOnHover: false,
@@ -139,6 +139,7 @@ async function enterCountry(iso: string, bounds?: L.LatLngBounds | null, opts: {
   countriesLayer?.setStyle(baseStyle);
   const b = bounds ?? boundsFor(iso);
   if (opts.fit !== false && b) map.fitBounds(b, { padding: [20, 20] });
+  setCountry(list);
   renderMarkers(list);
   if (!map.hasLayer(clusterLayer)) map.addLayer(clusterLayer);
   document.body.classList.add("in-country");
@@ -149,6 +150,7 @@ async function enterCountry(iso: string, bounds?: L.LatLngBounds | null, opts: {
 
 function backToWorld() {
   closePanel();
+  closeFilters();
   currentIso = null;
   map.removeLayer(clusterLayer);
   countriesLayer?.setStyle(baseStyle);
@@ -162,8 +164,8 @@ function renderMarkers(list: Mountain[]) {
   markerById.clear();
   const markers: L.Marker[] = [];
   for (const m of list) {
+    if (!passes(m)) continue;
     const diff = m.difficulty;
-    if (diff && !enabled[diff]) continue;
     const est = m.contentSource === "generated";
     const marker = L.marker([m.lat, m.lon], { icon: peakIcon(diff, est), title: m.name, riseOnHover: true });
     marker.bindTooltip(`${m.name} · ${m.heightM} m${est ? " · estimated" : ""}`, { direction: "top", offset: [0, -14] });
@@ -178,11 +180,8 @@ function renderMarkers(list: Mountain[]) {
 const backBtn = document.getElementById("back") as HTMLButtonElement;
 backBtn.addEventListener("click", backToWorld);
 
-document.querySelectorAll<HTMLInputElement>("input[data-difficulty]").forEach((cb) => {
-  cb.addEventListener("change", () => {
-    enabled[cb.dataset.difficulty as Difficulty] = cb.checked;
-    if (currentIso) renderMarkers(mountainsByIso.get(currentIso) ?? []);
-  });
+initFilters(() => {
+  if (currentIso) renderMarkers(mountainsByIso.get(currentIso) ?? []);
 });
 
 // Search: searches every country that has data (loaded on first focus).
@@ -243,12 +242,10 @@ async function selectMountain(m: Mountain, iso: string) {
   searchInput.value = m.name;
   searchInput.blur();
   if (currentIso !== iso) await enterCountry(iso, null, { fit: false });
-  // If the filter hides this difficulty, switch it back on so the marker exists.
-  if (m.difficulty && !enabled[m.difficulty]) {
-    enabled[m.difficulty] = true;
-    const cb = document.querySelector<HTMLInputElement>(`input[data-difficulty="${m.difficulty}"]`);
-    if (cb) cb.checked = true;
-    renderMarkers(mountainsByIso.get(iso) ?? []);
+  // If the filters hide this mountain, clear them so its marker exists.
+  if (!passes(m)) {
+    resetFilters();
+    setStatus(`Filters cleared to show ${m.name}.`);
   }
   map.flyTo([m.lat, m.lon], 13, { duration: 1 });
   const marker = markerById.get(m.id);
@@ -286,9 +283,9 @@ function setStatus(text: string) {
   statusEl.textContent = text;
 }
 
-document.querySelectorAll<HTMLElement>("[data-legend]").forEach((el) => {
-  el.title = DIFFICULTY_LABEL[el.dataset.legend as Difficulty];
-});
+document.getElementById("legend")!.innerHTML =
+  DIFFICULTIES.map((d) => `<span class="item" title="${DIFFICULTY_LABEL[d]}"><span class="swatch ${d}"></span>${DIFFICULTY_NAME[d]}</span>`).join("") +
+  `<span class="item est-item" title="Pale, dashed peaks have no written route: difficulty and route are estimated from map data"><span class="swatch est"></span>Estimated</span>`;
 
 function escapeHtml(s: string) {
   return s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);

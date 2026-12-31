@@ -8,7 +8,7 @@
     "lat": 51.999471,
     "lon": -9.742687,
     "region": "Macgillycuddy's Reeks",
-    "difficulty": "yellow",
+    "difficulty": "challenging",
     "difficultyReason": "The usual Devil's Ladder route climbs a steep, eroded gully of loose rock and wet scree that needs hands in places and is hazardous in the wet.",
     "summary": "Carrauntoohil is the highest mountain in Ireland, the hub of Macgillycuddy's Reeks with a large steel cross on its summit. It is a serious mountain despite its modest height: Atlantic weather, cliffs on several sides and featureless summit ground make it a frequent call-out for Kerry Mountain Rescue.",
     "normalRoute": {
@@ -63,7 +63,8 @@
       }
     ],
     "contentSource": "ai-drafted",
-    "lastUpdated": "2026-12-31"
+    "lastUpdated": "2026-12-31",
+    "gearNeeded": []
   },
   {
     "id": "IE-20002",
@@ -74,7 +75,7 @@
     "lat": 52.006806,
     "lon": -9.746248,
     "region": "Macgillycuddy's Reeks",
-    "difficulty": "yellow",
+    "difficulty": "challenging",
     "difficultyReason": "Long rough ridge walk from Lough Acoose with rocky ground near the top; the direct link from Carrauntoohil (the Beenkeragh Ridge) is an exposed scramble.",
     "summary": "Beenkeragh is the second-highest summit in Ireland, a sharp rocky top just northwest of Carrauntoohil in Macgillycuddy's Reeks. It is joined to Carrauntoohil by the narrow, rocky Beenkeragh Ridge.",
     "normalRoute": {
@@ -135,7 +136,8 @@
       "distanceKm",
       "ascentM"
     ],
-    "estimateBasis": "Shortest mapped route from the road end near Glencar, out and back"
+    "estimateBasis": "Shortest mapped route from the road end near Glencar, out and back",
+    "gearNeeded": []
   },
   {
     "id": "IE-20003",
@@ -146,7 +148,7 @@
     "lat": 51.994453,
     "lon": -9.758551,
     "region": "Macgillycuddy's Reeks",
-    "difficulty": "yellow",
+    "difficulty": "challenging",
     "difficultyReason": "Rocky ridge walking with steep drops on the north side; no scrambling on the normal route.",
     "summary": "Caher is the third-highest summit in Ireland, on the main ridge of Macgillycuddy's Reeks just west of Carrauntoohil. Its narrow summit ridge has big drops into Coimín na Péiste on the north.",
     "normalRoute": {
@@ -206,7 +208,8 @@
       "distanceKm",
       "ascentM"
     ],
-    "estimateBasis": "Shortest mapped route from the road end near Glencar, out and back"
+    "estimateBasis": "Shortest mapped route from the road end near Glencar, out and back",
+    "gearNeeded": []
   },
   {
     "id": "IE-20004",
@@ -217,7 +220,7 @@
     "lat": 51.997929,
     "lon": -9.695609,
     "region": "Macgillycuddy's Reeks",
-    "difficulty": "yellow",
+    "difficulty": "challenging",
     "difficultyReason": "Steep, rough climbing to reach the Reeks ridge, then rocky ridge walking; the ridge further east towards the Big Gun is an exposed scramble.",
     "summary": "Cnoc na Péiste is the highest point of the eastern Reeks and the second-highest separate mountain in Ireland. It sits on the narrow main ridge of Macgillycuddy's Reeks above the corrie lake of Lough Cummeenapeasta.",
     "normalRoute": {
@@ -277,7 +280,8 @@
       "distanceKm",
       "ascentM"
     ],
-    "estimateBasis": "Shortest mapped route from the road end near Beaufort, out and back"
+    "estimateBasis": "Shortest mapped route from the road end near Beaufort, out and back",
+    "gearNeeded": []
   },
   {
     "id": "IE-20005",
@@ -288,7 +292,7 @@
     "lat": 51.995419,
     "lon": -9.76252,
     "region": "Macgillycuddy's Reeks",
-    "difficulty": "yellow",
+    "difficulty": "challenging",
     "difficultyReason": "Steep, rough climb onto a rocky ridge; no scrambling on the normal route.",
     "summary": "Caher West Top is the western top of Caher in Macgillycuddy's Reeks. It is passed on the usual western approach to Caher and Carrauntoohil.",
     "normalRoute": {
@@ -348,7 +352,8 @@
       "distanceKm",
       "ascentM"
     ],
-    "estimateBasis": "Shortest mapped route from the road end near Glencar, out and back"
+    "estimateBasis": "Shortest mapped route from the road end near Glencar, out and back",
+    "gearNeeded": []
   },
   {
     "id": "IE-20006",
@@ -359,7 +364,7 @@
     "lat": 51.994607,
     "lon": -9.701002,
     "region": "Macgillycuddy's Reeks",
-    "difficulty": "yellow",
+    "difficulty": "challenging",
     "difficultyReason": "Steep climb to the main Reeks ridge, then rocky ridge walking with drops on both sides.",
     "summary": "Maolán Buí is a summit on the main ridge of Macgillycuddy's Reeks, between Cnoc an Chuillinn and Cnoc na Péiste. It is crossed on most traverses of the eastern Reeks.",
     "normalRoute": {
@@ -419,7 +424,8 @@
       "distanceKm",
       "ascentM"
     ],
-    "estimateBasis": "Shortest mapped route from Lisleibane, near Beaufort, out and back"
+    "estimateBasis": "Shortest mapped route from Lisleibane, near Beaufort, out and back",
+    "gearNeeded": []
   },
   {
     "id": "IE-20007",
@@ -430,7 +436,7 @@
     "lat": 52.001734,
     "lon": -9.747041,
     "region": "Macgillycuddy's Reeks",
-    "difficulty": "red",
+    "difficulty": "serious",
     "difficultyReason": "The Bones sits on the Beenkeragh Ridge, a narrow, exposed rocky crest that needs scrambling.",
     "summary": "Na Cnámha (The Bones) is a rocky top on the Beenkeragh Ridge, between Carrauntoohil and Beenkeragh. It is crossed on the classic Coomloughra Horseshoe.",
     "normalRoute": {
@@ -491,7 +497,10 @@
       "distanceKm",
       "ascentM"
     ],
-    "estimateBasis": "Shortest mapped route from Lisleibane, near Beaufort, out and back"
+    "estimateBasis": "Shortest mapped route from Lisleibane, near Beaufort, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
   },
   {
     "id": "IE-20008",
@@ -502,7 +511,7 @@
     "lat": 51.990138,
     "lon": -9.713484,
     "region": "Macgillycuddy's Reeks",
-    "difficulty": "yellow",
+    "difficulty": "challenging",
     "difficultyReason": "Steep climb to the main Reeks ridge, then rocky ridge walking with drops on both sides.",
     "summary": "Cnoc an Chuillinn is a summit on the main ridge of Macgillycuddy's Reeks, east of Cnoc na Toinne. It is one of the more easily reached 3,000 ft tops from the Hag's Glen.",
     "normalRoute": {
@@ -562,7 +571,8 @@
       "distanceKm",
       "ascentM"
     ],
-    "estimateBasis": "Shortest mapped route from Lisleibane, near Beaufort, out and back"
+    "estimateBasis": "Shortest mapped route from Lisleibane, near Beaufort, out and back",
+    "gearNeeded": []
   },
   {
     "id": "IE-20009",
@@ -573,7 +583,7 @@
     "lat": 52.23513,
     "lon": -10.254318,
     "region": "Dingle Peninsula - West of Dingle",
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "The Saints' Road pilgrim path from the west is marked by posts all the way to the summit; long and steady but not technical.",
     "summary": "Brandon Mountain is the second-highest separate mountain in Ireland, rising straight out of the Atlantic at the end of the Dingle Peninsula. It is a place of pilgrimage linked to St Brendan, with an oratory ruin and cross on the summit.",
     "normalRoute": {
@@ -633,7 +643,8 @@
       "distanceKm",
       "ascentM"
     ],
-    "estimateBasis": "Shortest mapped route from the road end near Bóthar Buí, out and back"
+    "estimateBasis": "Shortest mapped route from the road end near Bóthar Buí, out and back",
+    "gearNeeded": []
   },
   {
     "id": "IE-20010",
@@ -644,7 +655,7 @@
     "lat": 52.000939,
     "lon": -9.688806,
     "region": "Macgillycuddy's Reeks",
-    "difficulty": "red",
+    "difficulty": "serious",
     "difficultyReason": "The Big Gun is a narrow rocky arête; reaching its summit needs exposed scrambling.",
     "summary": "The Big Gun (An Gunna Mór) is a sharp rocky top on the eastern Reeks between Cruach Mhór and Cnoc na Péiste. The ridge across it is the most exposed section of the eastern Reeks.",
     "normalRoute": {
@@ -705,7 +716,10 @@
       "distanceKm",
       "ascentM"
     ],
-    "estimateBasis": "Shortest mapped route from the road end near Beaufort, out and back"
+    "estimateBasis": "Shortest mapped route from the road end near Beaufort, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
   },
   {
     "id": "IE-20011",
@@ -716,7 +730,7 @@
     "lat": 52.003833,
     "lon": -9.688784,
     "region": "Macgillycuddy's Reeks",
-    "difficulty": "yellow",
+    "difficulty": "challenging",
     "difficultyReason": "A steep, rough climb on a path to the summit; no scrambling unless you continue along the ridge towards the Big Gun.",
     "summary": "Cruach Mhór is the easternmost 3,000 ft summit of Macgillycuddy's Reeks, with a small stone grotto on its top. It is the usual first summit on a traverse of the eastern Reeks.",
     "normalRoute": {
@@ -776,7 +790,8 @@
       "distanceKm",
       "ascentM"
     ],
-    "estimateBasis": "Shortest mapped route from the road end near Beaufort, out and back"
+    "estimateBasis": "Shortest mapped route from the road end near Beaufort, out and back",
+    "gearNeeded": []
   },
   {
     "id": "IE-20012",
@@ -787,7 +802,7 @@
     "lat": 52.967153,
     "lon": -6.464603,
     "region": "Wicklow Hills S",
-    "difficulty": "yellow",
+    "difficulty": "challenging",
     "difficultyReason": "Steep climb out of Glenmalure, then broad, featureless slopes above the cliffs of the North and South Prison; navigation is the main challenge.",
     "summary": "Lugnaquillia is the highest mountain in Leinster and the highest in Ireland outside Kerry. Its broad, flat summit is ringed by corrie cliffs known as the North and South Prisons.",
     "normalRoute": {
@@ -847,7 +862,8 @@
       "distanceKm",
       "ascentM"
     ],
-    "estimateBasis": "Shortest mapped route from the road end near Rathdangan, out and back"
+    "estimateBasis": "Shortest mapped route from the road end near Rathdangan, out and back",
+    "gearNeeded": []
   },
   {
     "id": "IE-20013",
@@ -858,7 +874,7 @@
     "lat": 52.365988,
     "lon": -8.179132,
     "region": "Galty Mountains",
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "From the south the Black Road track and then a clear path lead to the summit; steep near the top but not technical.",
     "summary": "Galtymore is the highest point of the Galty Mountains and of inland Ireland, on the border of Tipperary and Limerick. Its north face drops in steep cliffs to corrie lakes above the Glen of Aherlow.",
     "normalRoute": {
@@ -917,6 +933,7 @@
       "distanceKm",
       "ascentM"
     ],
-    "estimateBasis": "Shortest mapped route from the road end near Kilbehenny, out and back"
+    "estimateBasis": "Shortest mapped route from the road end near Kilbehenny, out and back",
+    "gearNeeded": []
   }
 ]

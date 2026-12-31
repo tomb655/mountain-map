@@ -1,7 +1,11 @@
 {
-  "_meta": { "contentSource": "ai-drafted", "lastUpdated": "2026-12-31", "sections": "03A-03C: Glen Coe, Glen Etive, Appin, Cruachan, Black Mount" },
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2026-12-31",
+    "sections": "03A-03C: Glen Coe, Glen Etive, Appin, Cruachan, Black Mount"
+  },
   "GB-179": {
-    "difficulty": "red",
+    "difficulty": "serious",
     "difficultyReason": "Part of the Aonach Eagach, an exposed Grade 2 scramble over pinnacles with no safe escape once committed.",
     "summary": "Meall Dearg is the eastern Munro of the Aonach Eagach ridge above Glen Coe. It is reached on the classic east-to-west traverse, shortly before the notorious Crazy Pinnacles.",
     "normalRoute": {
@@ -14,16 +18,31 @@
     },
     "gearPreset": "scotland",
     "gearExtra": {
-      "summer": ["Climbing helmet", "A short rope can help less confident members of a party"],
-      "winter": ["A winter mountaineering route (about Grade II): rope, helmet and climbing experience needed"]
+      "summer": [
+        "Climbing helmet",
+        "A short rope can help less confident members of a party"
+      ],
+      "winter": [
+        "A winter mountaineering route (about Grade II): rope, helmet and climbing experience needed"
+      ]
     },
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "Choose a dry, calm day; arrange transport between the two ends of the ridge.",
-    "hazards": ["Sustained exposure on the pinnacles", "No safe escape routes from the crest", "Polished, slippery rock in the wet"],
+    "hazards": [
+      "Sustained exposure on the pinnacles",
+      "No safe escape routes from the crest",
+      "Polished, slippery rock in the wet"
+    ],
     "nearestTown": "Glencoe village"
   },
   "GB-191": {
-    "difficulty": "yellow",
+    "difficulty": "challenging",
     "difficultyReason": "Steep, rough corrie paths and a narrow rocky summit ridge with occasional easy hands-on moves.",
     "summary": "Bidean nam Bian is the highest mountain in Argyll, a complex massif whose spurs form the Three Sisters of Glen Coe. Its corries, including the 'Lost Valley' of Coire Gabhail, give spectacular routes to the summit.",
     "normalRoute": {
@@ -35,13 +54,23 @@
       "description": "Cross the River Coe and climb the path into Coire nan Lochan, then ascend to the ridge of Stob Coire nan Lochan. Follow the narrow, rocky ridge to Bidean's summit. Descend via the Bealach Dearg into Coire Gabhail (the Lost Valley), or return the same way."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "A major winter climbing area; covered by the SAIS Glencoe forecast.",
-    "hazards": ["Complex terrain where navigation is hard in mist", "Steep, loose ground at the head of the corries", "Cornices and avalanche-prone slopes in winter"],
+    "hazards": [
+      "Complex terrain where navigation is hard in mist",
+      "Steep, loose ground at the head of the corries",
+      "Cornices and avalanche-prone slopes in winter"
+    ],
     "nearestTown": "Glencoe village"
   },
   "GB-194": {
-    "difficulty": "yellow",
+    "difficulty": "challenging",
     "difficultyReason": "Reached by the steep, loose headwall of the Lost Valley or along Bidean's rocky ridge; some easy scrambling.",
     "summary": "Stob Coire Sgreamhach is the southern outlier of Bidean nam Bian, rising above the head of the Lost Valley. It is usually combined with Bidean in a round from Glen Coe.",
     "normalRoute": {
@@ -53,13 +82,22 @@
       "description": "Follow the Lost Valley path into Coire Gabhail, cross the flat valley floor and climb the steep, loose headwall to the bealach between Bidean and Stob Coire Sgreamhach. Turn south-east to the summit, then return to the bealach for Bidean."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Loose scree and rock on the Lost Valley headwall", "River crossing at the entrance to the Lost Valley in spate"],
+    "hazards": [
+      "Loose scree and rock on the Lost Valley headwall",
+      "River crossing at the entrance to the Lost Valley in spate"
+    ],
     "nearestTown": "Glencoe village"
   },
   "GB-195": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "Forest paths and well-trodden ridges; no scrambling on the usual route.",
     "summary": "Sgorr Dhearg is the higher of the two Munros of Beinn a' Bheithir, the horseshoe of peaks above Ballachulish Bridge. Its pale quartzite-capped summit gives fine views down Loch Linnhe.",
     "normalRoute": {
@@ -71,13 +109,22 @@
       "description": "Follow the forest roads up into Gleann a' Chaolais and climb out of the forest to the bealach between the two Munros. Climb east to Sgorr Dhearg, then return west to Sgorr Dhonuill and descend back into the forest."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Steep slopes above the corries", "Confusing forest tracks on the descent"],
+    "hazards": [
+      "Steep slopes above the corries",
+      "Confusing forest tracks on the descent"
+    ],
     "nearestTown": "Ballachulish"
   },
   "GB-198": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "Steep but straightforward grassy and stony slopes from the bealach.",
     "summary": "Sgorr Dhonuill is the western Munro of Beinn a' Bheithir, overlooking the Corran narrows of Loch Linnhe. It is normally climbed together with Sgorr Dhearg.",
     "normalRoute": {
@@ -89,13 +136,21 @@
       "description": "From the bealach above Gleann a' Chaolais, climb west up the steep stony ridge to the summit. Return to the bealach and descend into the forest."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Steep slopes above the corries"],
+    "hazards": [
+      "Steep slopes above the corries"
+    ],
     "nearestTown": "Ballachulish"
   },
   "GB-196": {
-    "difficulty": "yellow",
+    "difficulty": "challenging",
     "difficultyReason": "The usual route up Coire na Tulaich is steep with loose scree and rock near the top.",
     "summary": "Stob Dearg is the summit of Buachaille Etive Mor, the iconic rock pyramid guarding the entrance to Glen Coe and Glen Etive. Walkers reach it by the steep Coire na Tulaich, while climbers use its famous rock routes such as Curved Ridge.",
     "normalRoute": {
@@ -107,13 +162,23 @@
       "description": "Cross the River Coupall by the footbridge and follow the path up Coire na Tulaich. The final headwall is steep and loose scree. From the ridge, turn east and climb to Stob Dearg's summit. Most continue south-west along the ridge to Stob na Broige and descend via Coire Altruim."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "Coire na Tulaich is avalanche-prone in winter and has been the scene of fatal accidents; check the SAIS Glencoe forecast.",
-    "hazards": ["Loose scree and stonefall in the upper corrie", "Avalanche-prone corrie in winter", "Cliffs on all sides of the summit in mist"],
+    "hazards": [
+      "Loose scree and stonefall in the upper corrie",
+      "Avalanche-prone corrie in winter",
+      "Cliffs on all sides of the summit in mist"
+    ],
     "nearestTown": "Glencoe village"
   },
   "GB-203": {
-    "difficulty": "yellow",
+    "difficulty": "challenging",
     "difficultyReason": "Part of the Buachaille Etive Mor ridge, with a steep rocky descent into Coire Altruim.",
     "summary": "Stob na Broige is the south-western Munro of Buachaille Etive Mor, at the end of its high ridge. It looks down Glen Etive and is usually climbed together with Stob Dearg.",
     "normalRoute": {
@@ -125,13 +190,22 @@
       "description": "Climb Coire na Tulaich to the ridge, visit Stob Dearg, then follow the ridge south-west over Stob na Doire to Stob na Broige. Return to the bealach above Coire Altruim and descend its steep rocky path to the Lairig Gartain."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Steep, rocky descent into Coire Altruim", "Navigation on the ridge in mist"],
+    "hazards": [
+      "Steep, rocky descent into Coire Altruim",
+      "Navigation on the ridge in mist"
+    ],
     "nearestTown": "Glencoe village"
   },
   "GB-202": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "A good path to the bealach and a straightforward ridge.",
     "summary": "Stob Dubh is the higher summit of Buachaille Etive Beag, the 'little herdsman' beside the big Buachaille. Its pointed top looks down Glen Etive.",
     "normalRoute": {
@@ -143,13 +217,21 @@
       "description": "Climb the path to the bealach between the two summits. Turn south-west and follow the ridge over a minor top to Stob Dubh, then return to the bealach to add Stob Coire Raineach."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Steep slopes falling into the Lairig Gartain"],
+    "hazards": [
+      "Steep slopes falling into the Lairig Gartain"
+    ],
     "nearestTown": "Glencoe village"
   },
   "GB-209": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "A short climb on a path from the bealach.",
     "summary": "Stob Coire Raineach is the north-eastern summit of Buachaille Etive Beag. It is a quick ascent from the A82 with fine views of the Aonach Eagach and Buachaille Etive Mor.",
     "normalRoute": {
@@ -161,13 +243,21 @@
       "description": "From the bealach, climb the path north-east to the summit. Return to the bealach and descend the same way."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Steep ground on the north side in winter"],
+    "hazards": [
+      "Steep ground on the north side in winter"
+    ],
     "nearestTown": "Glencoe village"
   },
   "GB-199": {
-    "difficulty": "yellow",
+    "difficulty": "challenging",
     "difficultyReason": "Rough, largely pathless ground with crags close to the route.",
     "summary": "Sgurr na h-Ulaidh is a hidden, craggy peak south-west of Glen Coe, rarely seen from the main road. It is a quieter alternative to its famous neighbours.",
     "normalRoute": {
@@ -179,13 +269,22 @@
       "description": "Follow the track up the glen, then climb onto the ridge of Meall a' Bhuiridh and along it to the steep final slopes of the summit. Return the same way."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Crags on the north face beside the route", "Navigation in mist on pathless ground"],
+    "hazards": [
+      "Crags on the north face beside the route",
+      "Navigation in mist on pathless ground"
+    ],
     "nearestTown": "Glencoe village"
   },
   "GB-201": {
-    "difficulty": "yellow",
+    "difficulty": "challenging",
     "difficultyReason": "Steep, mostly pathless slopes and a long approach.",
     "summary": "Beinn Fhionnlaidh (Appin) is a long ridge rising between Glen Creran and Glen Etive. It is a quiet hill, usually climbed from Glen Creran.",
     "normalRoute": {
@@ -197,13 +296,22 @@
       "description": "Follow the forest track towards Glenure, then climb the long west ridge over rough ground to the summit. Return the same way."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Steep, pathless ground", "Navigation in mist"],
+    "hazards": [
+      "Steep, pathless ground",
+      "Navigation in mist"
+    ],
     "nearestTown": "Ballachulish"
   },
   "GB-207": {
-    "difficulty": "yellow",
+    "difficulty": "challenging",
     "difficultyReason": "A rough, knolly ridge with only intermittent paths.",
     "summary": "Beinn Sgulaird is a craggy hill above the head of Loch Creran in Appin. Its rocky summit ridge gives views out to Mull and the islands.",
     "normalRoute": {
@@ -215,13 +323,22 @@
       "description": "Climb the steep west ridge from Druimavuic onto Meall Garbh, then follow the undulating, knolly ridge east and north to the summit. Return the same way."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Knolly ridge confusing in mist", "Steep rocky ground near the summit"],
+    "hazards": [
+      "Knolly ridge confusing in mist",
+      "Steep rocky ground near the summit"
+    ],
     "nearestTown": "Oban"
   },
   "GB-232": {
-    "difficulty": "yellow",
+    "difficulty": "challenging",
     "difficultyReason": "Steep, bouldery final slopes and a rocky summit ridge that need occasional hands.",
     "summary": "Ben Cruachan is the highest mountain in Argyll, a magnificent ridge above Loch Awe with a hydro-electric power station hidden inside it. The full Cruachan horseshoe from the reservoir is one of the classic ridge walks of the southern Highlands.",
     "normalRoute": {
@@ -233,13 +350,22 @@
       "description": "Climb the steep path through woodland beside the Allt Cruachan to the reservoir dam. Follow the reservoir's west side, then climb onto Meall Cuanail and up the bouldery slopes to the summit. Return the same way, or continue east along the rocky ridge to Stob Daimh."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "The ridge east of the summit is a serious winter route.",
-    "hazards": ["Boulders and rocky steps near the summit", "Steep slopes on both sides of the ridge"],
+    "hazards": [
+      "Boulders and rocky steps near the summit",
+      "Steep slopes on both sides of the ridge"
+    ],
     "nearestTown": "Dalmally"
   },
   "GB-244": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "Grassy and stony ridges via Stob Garbh; the rocky section lies on the ridge towards Ben Cruachan.",
     "summary": "Stob Daimh is the eastern Munro of the Cruachan horseshoe, above the Cruachan reservoir. It is usually climbed as part of the horseshoe with Ben Cruachan.",
     "normalRoute": {
@@ -251,13 +377,21 @@
       "description": "From the reservoir dam, climb north-east onto Stob Garbh and follow the ridge to Stob Daimh. Continue west along the narrow, rocky ridge to Ben Cruachan to complete the horseshoe."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Steep slopes on the ridge"],
+    "hazards": [
+      "Steep slopes on the ridge"
+    ],
     "nearestTown": "Dalmally"
   },
   "GB-233": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "A short climb on paths and ski runs from the Glencoe Mountain Resort.",
     "summary": "Meall a' Bhuiridh is the ski mountain of Glencoe Mountain Resort (White Corries), overlooking Rannoch Moor. It is often climbed with Creise along the ridge to the north.",
     "normalRoute": {
@@ -269,13 +403,22 @@
       "description": "Walk up beside the ski tows (or take the chairlift when running) and climb the upper slopes to the summit. Return the same way, or continue to Creise."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "In winter the resort is in operation: keep off pistes and away from machinery.",
-    "hazards": ["Ski machinery and pistes in winter", "Steep north-west face"],
+    "hazards": [
+      "Ski machinery and pistes in winter",
+      "Steep north-west face"
+    ],
     "nearestTown": "Glencoe village"
   },
   "GB-235": {
-    "difficulty": "yellow",
+    "difficulty": "challenging",
     "difficultyReason": "The link from Meall a' Bhuiridh crosses a steep, rocky bealach that needs some hands.",
     "summary": "Creise is the high point of the long ridge west of Meall a' Bhuiridh, facing Buachaille Etive Mor across Glen Etive. It is usually climbed with Meall a' Bhuiridh from the ski centre.",
     "normalRoute": {
@@ -287,13 +430,22 @@
       "description": "Climb Meall a' Bhuiridh, then descend its rocky west ridge to the bealach and climb to Clach Leathad. Follow the ridge north to Creise. Return the same way."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Steep, rocky bealach", "Navigation along the ridge in mist"],
+    "hazards": [
+      "Steep, rocky bealach",
+      "Navigation along the ridge in mist"
+    ],
     "nearestTown": "Glencoe village"
   },
   "GB-237": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "Paths and grassy ridges; the narrow Aonach Eagach of Stob Ghabhar is an easy walk.",
     "summary": "Stob Ghabhar is the highest peak of the Black Mount, with a fine corrie and a small upper corrie lochan. Its narrow eastern ridge is known as the Aonach Eagach (not to be confused with the Glen Coe ridge).",
     "normalRoute": {
@@ -305,13 +457,21 @@
       "description": "Follow the track west along the Abhainn Shira, then climb the path past the old schoolhouse up the Allt Toaig and onto the south-east ridge to the summit. Return the same way, or continue along the ridge."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Corrie rim and cornices in winter"],
+    "hazards": [
+      "Corrie rim and cornices in winter"
+    ],
     "nearestTown": "Tyndrum"
   },
   "GB-255": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "Paths and broad grassy slopes.",
     "summary": "Stob a' Choire Odhair is the smaller neighbour of Stob Ghabhar on the edge of the Black Mount. It is often climbed alone or as part of a round with Stob Ghabhar.",
     "normalRoute": {
@@ -323,13 +483,21 @@
       "description": "Walk west along the Abhainn Shira and climb the path up the Allt Toaig, then ascend the broad south-west slopes to the summit. Return the same way."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["River crossing on the Allt Toaig after rain"],
+    "hazards": [
+      "River crossing on the Allt Toaig after rain"
+    ],
     "nearestTown": "Tyndrum"
   },
   "GB-238": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "A long, steep path up the north ridge, with a short narrow section on the summit ridge.",
     "summary": "Ben Starav is a massive mountain rising directly from the head of Loch Etive. Its long north ridge climbs from almost sea level, making it a big ascent.",
     "normalRoute": {
@@ -341,13 +509,22 @@
       "description": "Follow the track to Coileitir and cross the River Etive by the bridge, then climb the very long north ridge to the summit. Return the same way, or continue to Beinn nan Aighenan or Glas Bheinn Mhor."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Boggy crossing of the Allt nam Meirleach", "Steep slopes on the summit ridge"],
+    "hazards": [
+      "Boggy crossing of the Allt nam Meirleach",
+      "Steep slopes on the summit ridge"
+    ],
     "nearestTown": "Glencoe village"
   },
   "GB-254": {
-    "difficulty": "yellow",
+    "difficulty": "challenging",
     "difficultyReason": "Remote and largely pathless, reached over rough ground from Ben Starav.",
     "summary": "Beinn nan Aighenan is a remote, rocky hill south of Ben Starav, hidden from the roads. It is usually climbed as an outlier from Ben Starav or Glas Bheinn Mhor.",
     "normalRoute": {
@@ -359,13 +536,22 @@
       "description": "From the ridge east of Ben Starav, descend south to the bealach and climb the rough north-east ridge to the summit. Return to the bealach and continue to Glas Bheinn Mhor or back to Glen Etive."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Remote: help is far away", "Navigation on pathless ground"],
+    "hazards": [
+      "Remote: help is far away",
+      "Navigation on pathless ground"
+    ],
     "nearestTown": "Glencoe village"
   },
   "GB-245": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "Paths and grassy ridges from Glen Etive.",
     "summary": "Glas Bheinn Mhor is a grassy hill east of Ben Starav at the head of Glen Etive. It is often climbed as part of a round with Ben Starav.",
     "normalRoute": {
@@ -377,13 +563,21 @@
       "description": "Follow the path up the Allt nam Meirleach and climb to the bealach with Ben Starav, then climb east along the ridge to the summit. Return the same way."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Boggy path up the glen"],
+    "hazards": [
+      "Boggy path up the glen"
+    ],
     "nearestTown": "Glencoe village"
   },
   "GB-241": {
-    "difficulty": "yellow",
+    "difficulty": "challenging",
     "difficultyReason": "Rough, mostly pathless ground with granite slabs and crags to avoid.",
     "summary": "Stob Coir' an Albannaich is a big, rugged hill between Glen Etive and Glen Kinglass. It is often climbed with Meall nan Eun in a round from Glen Etive.",
     "normalRoute": {
@@ -395,13 +589,22 @@
       "description": "Cross the River Etive at Coileitir and climb the steep north-west ridge to the summit. Continue east over rough ground to Meall nan Eun and descend into the Allt Ceitlein glen."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Crags and slabs on the descent", "Navigation in mist on pathless ground"],
+    "hazards": [
+      "Crags and slabs on the descent",
+      "Navigation in mist on pathless ground"
+    ],
     "nearestTown": "Glencoe village"
   },
   "GB-258": {
-    "difficulty": "yellow",
+    "difficulty": "challenging",
     "difficultyReason": "Remote and pathless, with steep crags ringing the summit plateau.",
     "summary": "Meall nan Eun is a flat-topped hill east of Stob Coir' an Albannaich, deep in the hills of Glen Etive. It is normally climbed with its higher neighbour.",
     "normalRoute": {
@@ -413,13 +616,22 @@
       "description": "From Stob Coir' an Albannaich, descend east and cross rough ground to the summit plateau of Meall nan Eun. Descend north-west into the Allt Ceitlein glen and follow the track back to Glen Etive."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Crags around the summit plateau", "Navigation in mist"],
+    "hazards": [
+      "Crags around the summit plateau",
+      "Navigation in mist"
+    ],
     "nearestTown": "Glencoe village"
   },
   "GB-249": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "Steep grassy slopes and a pleasant ridge with a path.",
     "summary": "Beinn Eunaich is a steep-sided hill north of Dalmally, the eastern neighbour of Ben Cruachan. It is usually climbed with Beinn a' Chochuill from the B8077.",
     "normalRoute": {
@@ -431,13 +643,21 @@
       "description": "Follow the farm track north up Glen Strae, then climb the steep south-east ridge to Beinn Eunaich. Descend west to the bealach and climb Beinn a' Chochuill, then return to the bealach and descend south to the track."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Steep grass slippery when wet"],
+    "hazards": [
+      "Steep grass slippery when wet"
+    ],
     "nearestTown": "Dalmally"
   },
   "GB-251": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "Narrow-ish grassy ridge with a path.",
     "summary": "Beinn a' Chochuill is a long ridge running west from Beinn Eunaich towards Glen Noe. It is normally climbed together with Beinn Eunaich.",
     "normalRoute": {
@@ -449,9 +669,17 @@
       "description": "From the bealach with Beinn Eunaich, climb west along the ridge to the summit. Return to the bealach and descend south to the track."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Steep slopes on the north side"],
+    "hazards": [
+      "Steep slopes on the north side"
+    ],
     "nearestTown": "Dalmally"
   }
 }

@@ -32,22 +32,27 @@ if (!iso) {
 
 // The map is downloaded in TILE x TILE degree tiles, each once (cached). A summit's route is searched
 // on its own tile plus RING tiles all round (2 for the long walk-ins of Scotland and Ireland).
-const TILE = 0.1;
-const RING = iso === "GB" || iso === "IE" ? 2 : 1;
+const SPARSE = iso === "GB" || iso === "IE"; // long walk-ins, sparse path network: bigger tiles
+const TILE = SPARSE ? 0.2 : 0.1;
+const RING = 1;
+const PAUSE_MS = 8000; // between Overpass requests, to stay within the public servers' fair use
 const MAX_SNAP_M = 1500; // summits further than this from any path get no estimate
 // Public Overpass servers, tried in turn when one is busy or throttling.
 const ENDPOINTS = [
+  "https://overpass.private.coffee/api/interpreter",
   "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
   "https://overpass-api.de/api/interpreter",
-  "https://overpass.private.coffee/api/interpreter",
   "https://overpass.kumi.systems/api/interpreter",
 ];
 const CACHE = p("data/cache/routes", iso);
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+let lastRequest = 0;
 async function overpass(query) {
-  let wait = 5000;
-  for (let attempt = 0; attempt < 8; attempt++) {
+  let wait = 60000;
+  for (let attempt = 0; attempt < 12; attempt++) {
+    await sleep(Math.max(0, lastRequest + PAUSE_MS - Date.now()));
+    lastRequest = Date.now();
     const url = ENDPOINTS[attempt % ENDPOINTS.length];
     try {
       const resp = await fetch(url, {
@@ -65,7 +70,7 @@ async function overpass(query) {
       process.stdout.write(`(${e.code ?? e.message})`);
     }
     await sleep(wait);
-    wait = Math.min(wait * 2, 60000);
+    wait = Math.min(wait * 2, 600000);
   }
   throw new Error("Overpass failed repeatedly");
 }
@@ -74,20 +79,13 @@ async function loadCell(key, [s, w, n, e]) {
   const file = path.join(CACHE, `${key}.json`);
   if (!refresh && fs.existsSync(file)) return JSON.parse(fs.readFileSync(file, "utf8"));
   const bbox = `${s.toFixed(4)},${w.toFixed(4)},${n.toFixed(4)},${e.toFixed(4)}`;
-  const query = `[out:json][timeout:300][bbox:${bbox}];
-way["highway"]["highway"!~"^(motorway|motorway_link|construction|proposed|raceway|bus_guideway|platform|corridor|elevator|abandoned|razed|disused|planned)$"];
-out body geom qt;
-way["aerialway"~"^(cable_car|gondola|mixed_lift|chair_lift)$"];
-out body geom qt;
-(
-  node["aerialway"="station"];
-  node["railway"~"^(station|halt)$"];
-  node["amenity"="parking"]["name"];
-  way["amenity"="parking"]["name"];
-  node["place"~"^(city|town|village)$"];
-);
-out body center qt;`;
-  const data = await overpass(query);
+  // Two plain requests per tile: some mirrors refuse longer queries with regex filters, so road
+  // types are filtered in lib/routing.js instead.
+  const head = `[out:json][timeout:300][bbox:${bbox}];`;
+  const roads = `${head}way["highway"];out body geom qt;`;
+  const extras = `${head}(way["aerialway"="cable_car"];way["aerialway"="gondola"];way["aerialway"="mixed_lift"];way["aerialway"="chair_lift"];);out body geom qt;(node["aerialway"="station"];node["railway"="station"];node["railway"="halt"];node["amenity"="parking"]["name"];way["amenity"="parking"]["name"];node["place"="city"];node["place"="town"];node["place"="village"];);out body center qt;`;
+  const data = await overpass(roads);
+  data.elements = [...(data.elements ?? []), ...((await overpass(extras)).elements ?? [])];
   fs.mkdirSync(CACHE, { recursive: true });
   fs.writeFileSync(file, JSON.stringify(data));
   return data;

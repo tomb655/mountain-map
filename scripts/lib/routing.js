@@ -4,6 +4,7 @@ export const SAC = { hiking: 1, mountain_hiking: 2, demanding_mountain_hiking: 3
 const SAC_COST = [1, 1, 1.1, 1.35, 1.8, 2.6, 3.5];
 const VIA_FERRATA_COST = 3;
 const NO = new Set(["no", "private", "agricultural", "forestry", "delivery", "permit", "military"]);
+const NOT_WALKABLE = /^(motorway|motorway_link|construction|proposed|raceway|bus_guideway|platform|corridor|elevator|abandoned|razed|disused|planned|bus_stop|emergency_bay)$/;
 export const DRIVABLE = /^(trunk|trunk_link|primary|primary_link|secondary|secondary_link|tertiary|tertiary_link|unclassified|residential|living_street|service|road)$/;
 
 const R = 6371000;
@@ -35,7 +36,7 @@ export function buildGraph(elements) {
   const stations = [], parkings = [], places = [], liftEnds = [], liftStationNames = [];
   for (const el of elements) {
     const t = el.tags ?? {};
-    if (el.type === "way" && t.highway && el.geometry) {
+    if (el.type === "way" && t.highway && el.geometry && !NOT_WALKABLE.test(t.highway)) {
       if (t.foot === "no" || (t.access === "no" && !/^(yes|designated|permissive)$/.test(t.foot ?? ""))) continue;
       if (t.area === "yes") continue;
       const isVF = t.highway === "via_ferrata" || "via_ferrata_scale" in t;

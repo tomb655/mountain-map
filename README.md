@@ -9,7 +9,7 @@ Four countries are covered so far:
 | United Kingdom | 3,000 ft (914.4 m): the 282 Munros plus the 21 Furths in England and Wales | 303 | DoBIH | All drafted |
 | Ireland | 3,000 ft (914.4 m): the Irish Furths | 13 | DoBIH | All drafted |
 | Slovenia | Named peaks of 2,000 m+ with 150 m+ prominence | 71 | OpenStreetMap, prominence from the Copernicus DEM | 15 well-known peaks drafted; the rest outlined from map data |
-| Switzerland | Named peaks of 2,500 m+ with 100 m+ prominence (border summits such as Monte Rosa and the Matterhorn included) | 1,361 | OpenStreetMap, prominence from the Copernicus DEM | The 37 peaks of 4,000 m+ drafted; the rest outlined from map data |
+| Switzerland | Named peaks of 2,000 m+ with 100 m+ prominence (border summits such as Monte Rosa and the Matterhorn included) | 1,762 | OpenStreetMap, prominence from the Copernicus DEM | The 37 peaks of 4,000 m+ drafted; the rest outlined from map data |
 
 Wherever a drafted entry has no distance, ascent or time, the panel shows an estimate, marked "≈". Mountains with no drafted entry get an outline worked out from map data, with an "Estimated from map data" badge. See "Route estimates" below.
 
@@ -41,11 +41,19 @@ Other commands:
 
 - **World view:** countries with data are blue and highlight on hover. Click one to zoom to it. Grey countries show "Coming soon".
 - **Country view:** each mountain is a triangle in its difficulty colour. Dense areas are clustered; zoom in or click a cluster to split it.
-- **Difficulty** (summer conditions, normal route), with a one-line reason stored for every mountain:
-  - **Green:** straightforward hillwalk on a path.
-  - **Yellow:** rough, steep or pathless ground, or long and remote; easy hands-on scrambling at most.
-  - **Red:** serious scrambling, exposure or technical sections.
-- **Controls:** "Back to world", a mountain-name search box (accents ignored; use the arrow keys and Enter), and green/yellow/red checkboxes.
+- **Difficulty** (summer conditions, normal route), five levels with a one-line reason stored for every mountain. The colours follow the ski-piste convention:
+  - **Easy** (green): a good path all the way, with no steep or exposed ground. Roughly SAC T1.
+  - **Moderate** (blue): steep or rough mountain paths that need sure footing. Roughly T2. Most British hillwalks.
+  - **Challenging** (amber): rough, pathless or remote ground, exposed in places, with occasional use of hands. Roughly T3.
+  - **Serious** (red): scrambling, exposure, fixed cables or via ferrata, where a slip could be serious. Roughly T4–T5.
+  - **Technical** (black): glacier travel or roped climbing that needs mountaineering skills, rope and specialist gear. T6 and alpine routes.
+- **Controls:** "Back to world", a mountain-name search box (accents ignored; use the arrow keys and Enter), a difficulty key, and a **Filters** panel:
+  - **Difficulty:** any of the five levels, plus "not rated yet".
+  - **Height:** a from/to band in 250 m steps (with feet shown), built from each country's own range. So Switzerland is stored down to 2,000 m, but you can show only 3,000 m+, or 2,500–2,750 m.
+  - **Gear you'll take:** helmet, via ferrata set, crampons and ice axe, rope and harness. Untick something you won't carry and the peaks that need it disappear. Walking gear is assumed.
+  - **Route information:** written routes, routes estimated from map data, or both.
+  - Difficulty, gear and route choices are remembered in the browser. Searching for a peak the filters hide clears them.
+- **Gear needed** (`gearNeeded`) is worked out at build time by `scripts/lib/gear.js` from each mountain's difficulty and summer gear list: optional items ("helmet advisable", "if traversing the pinnacles") don't count. Serious and Technical routes always need a helmet.
 - **Detail panel:** slides in from the right on desktop and up from the bottom on phones. Escape or × closes it.
 
 ## Project layout
@@ -75,7 +83,7 @@ src/                         the site (Vite + TypeScript + Leaflet)
 
 Each entry in `public/data/<ISO>.json` has:
 
-`id, name, heightM, heightFt, prominenceM, lat, lon, region, difficulty, difficultyReason, summary, normalRoute{start, parking, distanceKm, ascentM, typicalHours, description}, gear{summer[], winter[]}, bestMonths[], seasonNotes, hazards[], nearestTown, links[], contentSource ("ai-drafted" | "verified" | "generated" | "none"), lastUpdated`, and optionally `estimated[]` (which route fields are estimates) and `estimateBasis`
+`id, name, heightM, heightFt, prominenceM, lat, lon, region, difficulty, difficultyReason, summary, normalRoute{start, parking, distanceKm, ascentM, typicalHours, description}, gear{summer[], winter[]}, bestMonths[], seasonNotes, hazards[], nearestTown, links[], contentSource ("ai-drafted" | "verified" | "generated" | "none"), lastUpdated, gearNeeded[] ("helmet" | "viaFerrata" | "crampons" | "rope")`, and optionally `estimated[]` (which route fields are estimates) and `estimateBasis`
 
 - **From the source dataset only:** `name, heightM, heightFt, prominenceM, lat, lon, region`. Coordinates and heights are never typed by hand. The build ignores content files that try to override them, and the validator checks them against the source again.
 - **From content files:** everything descriptive. If a fact was uncertain, the field is left empty (`null` or `""`) rather than guessed. The panel shows "Unknown" for empty fields.
@@ -174,7 +182,7 @@ node scripts/build-country.js CH
 - **Route:** the cheapest path from the summit to the nearest road open to cars, passenger lift station or railway station. Harder SAC grades (`sac_scale`) and via ferratas cost more, so the route prefers the easier way up, as normal routes usually do. Path fragments within 300 m of each other are joined, because hill paths are often mapped in pieces. A summit more than 1.5 km from any connected path gets no estimate.
 - **Figures:** distance and ascent are for the round trip, out and back by the same route. Ascent is summed along the route from the Copernicus DEM (90 m), with the surveyed summit height. Time uses Naismith's rule (5 km/h plus 1 hour per 600 m), given as a range up to 30% longer.
 - **Drafted mountains:** only empty fields are filled. The panel marks them "≈" and says the written route may differ: the estimate is the shortest mapped route, which may not be the route described.
-- **Undrafted mountains** (`contentSource: "generated"`): the difficulty comes from the hardest SAC grade on the route. T1–T2 is green, and T3 is yellow. T4 and above, or a via ferrata, is red. More than 300 m off-path is yellow, or red above 3,000 m. Ungraded paths above 2,000 m are yellow. The start, parking, nearest village, time, months and generic hazards are filled in, and so is a gear list from the country's `_presets.json` (`alpinehike`, `highalpine` or `alps`). These outlines are clearly labelled and are no substitute for a guidebook.
+- **Undrafted mountains** (`contentSource: "generated"`): the difficulty comes from the hardest SAC grade on the route. T1 is Easy, T2 Moderate and T3 Challenging. T4–T5 or a via ferrata is Serious, and T6 Technical. More than 300 m off-path is Challenging, or Technical above 3,000 m. Ungraded paths above 2,000 m are Challenging. The start, parking, nearest village, time, months and generic hazards are filled in, and so is a gear list from the country's `_presets.json` (`alpinehike`, `highalpine` or `alps`). These outlines are clearly labelled and are no substitute for a guidebook.
 
 ### Writing a source adapter
 
@@ -201,7 +209,7 @@ Attribution for OpenStreetMap, OpenTopoMap, Natural Earth and DoBIH appears in t
 ### Notes on links
 
 - The "equivalent of Walkhighlands" link for UK and Irish hills is the mountain's page on Hill Bagging, the DoBIH's own site. Walkhighlands (and the Slovenian site hribi.net) block automated access, so their page addresses could not be checked and were not guessed. Slovenian peaks link to their OpenStreetMap node instead.
-- Wikipedia articles: 262 of 303 UK mountains, 12 of 13 Irish, 27 of 71 Slovenian and 770 of 1,361 Swiss. The rest get a Wikipedia search link.
+- Wikipedia articles: 262 of 303 UK mountains, 12 of 13 Irish, 27 of 71 Slovenian and 963 of 1,762 Swiss. The rest get a Wikipedia search link.
 
 ## Marking content as verified
 

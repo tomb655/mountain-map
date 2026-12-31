@@ -16,12 +16,39 @@
         <input id="search" type="search" placeholder="Search mountains…" autocomplete="off" aria-label="Search mountain names" aria-controls="search-results" />
         <ul id="search-results" role="listbox" hidden></ul>
       </div>
-      <fieldset class="filter" aria-label="Difficulty filter">
-        <label data-legend="green"><input type="checkbox" data-difficulty="green" checked /><span class="swatch green"></span>Green</label>
-        <label data-legend="yellow"><input type="checkbox" data-difficulty="yellow" checked /><span class="swatch yellow"></span>Yellow</label>
-        <label data-legend="red"><input type="checkbox" data-difficulty="red" checked /><span class="swatch red"></span>Red</label>
-        <span class="legend-est" title="Pale, dashed peaks have no written route: difficulty and route are estimated from map data"><span class="swatch est"></span>Pale = estimated</span>
-      </fieldset>
+      <div class="filters-wrap">
+        <button id="filters-btn" type="button" aria-expanded="false" aria-controls="filters">Filters<span id="filters-count" class="count" hidden></span></button>
+        <form id="filters" hidden aria-label="Filter mountains">
+          <fieldset>
+            <legend>Difficulty (summer)</legend>
+            <div id="f-difficulty" class="opts"></div>
+          </fieldset>
+          <fieldset>
+            <legend>Height</legend>
+            <div class="height-row">
+              <label>From <select id="f-min"></select></label>
+              <label>to <select id="f-max"></select></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Gear you'll take</legend>
+            <p class="hint">Walking gear is assumed. Untick anything you won't carry to hide the peaks that need it.</p>
+            <div id="f-gear" class="opts"></div>
+          </fieldset>
+          <fieldset>
+            <legend>Route information</legend>
+            <div class="opts">
+              <label><input type="checkbox" id="f-written" checked /> Written route</label>
+              <label><input type="checkbox" id="f-estimated" checked /> Estimated from map data <span class="swatch est"></span></label>
+            </div>
+          </fieldset>
+          <div class="filters-foot">
+            <span id="filters-summary"></span>
+            <button id="filters-reset" type="button">Reset</button>
+          </div>
+        </form>
+      </div>
+      <div id="legend" aria-label="Difficulty key"></div>
     </div>
 
     <div id="status" aria-live="polite">Click a highlighted country to explore its mountains.</div>
