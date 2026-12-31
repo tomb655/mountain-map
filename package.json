@@ -24,6 +24,7 @@
   "homepage": "https://github.com/tomb655/mountain-map#readme",
   "devDependencies": {
     "@types/leaflet": "^1.9.23",
+    "geotiff": "^2.1.3",
     "mdb-reader": "^4.0.0",
     "typescript": "^7.1.2",
     "vite": "^8.4.6"

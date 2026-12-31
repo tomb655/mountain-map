@@ -43,5 +43,40 @@
     },
     "notes": "Republic of Ireland summits of at least 600 m with at least 100 m prominence (DoBIH 'Drop'), from every DoBIH class. DoBIH country I covers the whole island, so hills lying only in the six Northern Ireland counties are left out (they are in the UK); border summits such as Cuilcagh stay. The 100 m rule leaves out some well-known tops with less drop, e.g. Beenkeragh and Caher beside Carrauntoohil. Source: Database of British and Irish Hills, CC BY 4.0.",
     "attribution": "Database of British and Irish Hills v18.6 (CC BY 4.0)"
+  },
+  {
+    "iso": "SI",
+    "name": "Slovenia",
+    "minHeightFt": null,
+    "minHeightM": 2000,
+    "minProminenceM": 100,
+    "source": "overpass",
+    "sourceOptions": {
+      "prominence": "dem",
+      "demResolution": 30,
+      "nameTags": [
+        "name:sl",
+        "name"
+      ],
+      "regions": [
+        {
+          "name": "Karawanks",
+          "minLat": 46.47
+        },
+        {
+          "name": "Julian Alps",
+          "maxLon": 14.1
+        },
+        {
+          "name": "Karawanks",
+          "minLat": 46.415
+        },
+        {
+          "name": "Kamnik–Savinja Alps"
+        }
+      ]
+    },
+    "notes": "Named OpenStreetMap peaks of at least 2,000 m with at least 100 m prominence. Heights and positions are OSM's; prominence is computed from the Copernicus 30 m DEM (approximate, typically within a few tens of metres), and duplicate OSM nodes on one summit are merged. Border summits shared with Austria or Italy are included. Regions are assigned by simple longitude/latitude boxes.",
+    "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-30 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)"
   }
 ]

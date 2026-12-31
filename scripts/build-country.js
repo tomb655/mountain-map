@@ -103,7 +103,11 @@ async function main() {
         ? { label: "Wikipedia", url: wiki[pt.sourceId] }
         : { label: "Search Wikipedia", url: `https://en.wikipedia.org/w/index.php?search=${encodeURIComponent(plainName + " mountain")}` },
     );
-    if (links.sourcePage) mountainLinks.push({ label: links.sourcePage.label, url: links.sourcePage.urlTemplate.replace("{sourceId}", pt.sourceId) });
+    if (links.sourcePage) {
+      // {sourceId} is the raw source id; {osmNodeId} is an OSM source id without its "osm" prefix.
+      const url = links.sourcePage.urlTemplate.replace("{sourceId}", pt.sourceId).replace("{osmNodeId}", pt.sourceId.replace(/^osm/, ""));
+      mountainLinks.push({ label: links.sourcePage.label, url });
+    }
     for (const extra of c.extraLinks ?? []) mountainLinks.push(extra);
     const areaKeys = links.weatherBySection?.[pt.section] ?? links.weatherDefault ?? [];
     for (const key of areaKeys) {
