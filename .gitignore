@@ -1,0 +1,6 @@
+node_modules
+dist
+# Raw source downloads (large, re-downloadable). See README "Data sources".
+data/raw/
+data/geo/ne_50m_admin_0_countries.geojson
+data/cache/

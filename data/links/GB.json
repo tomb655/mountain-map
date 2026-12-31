@@ -1,0 +1,236 @@
+{
+  "_comment": "Mountain weather forecast links. Areas are matched to DoBIH sections; the area boundaries are approximate.",
+  "sourcePage": {
+    "label": "Hill Bagging (DoBIH) page",
+    "urlTemplate": "https://www.hill-bagging.co.uk/mountaindetails.php?rf={sourceId}"
+  },
+  "weatherAreas": {
+    "west-highlands": {
+      "label": "MWIS: West Highlands",
+      "url": "https://www.mwis.org.uk/forecasts/scottish/west-highlands"
+    },
+    "southeastern-highlands": {
+      "label": "MWIS: Southeastern Highlands",
+      "url": "https://www.mwis.org.uk/forecasts/scottish/southeastern-highlands"
+    },
+    "cairngorms": {
+      "label": "MWIS: Cairngorms NP and Monadhliath",
+      "url": "https://www.mwis.org.uk/forecasts/scottish/cairngorms-np-and-monadhliath"
+    },
+    "northwest-highlands": {
+      "label": "MWIS: Northwest Highlands",
+      "url": "https://www.mwis.org.uk/forecasts/scottish/the-northwest-highlands"
+    },
+    "snowdonia": {
+      "label": "MWIS: Snowdonia National Park",
+      "url": "https://www.mwis.org.uk/forecasts/english-and-welsh/snowdonia-national-park"
+    },
+    "lake-district": {
+      "label": "MWIS: Lake District",
+      "url": "https://www.mwis.org.uk/forecasts/english-and-welsh/lake-district"
+    },
+    "mo-sw": {
+      "label": "Met Office: Southwest Highlands",
+      "url": "https://weather.metoffice.gov.uk/specialist-forecasts/mountain/southwest-highlands"
+    },
+    "mo-nw": {
+      "label": "Met Office: Northwest Highlands",
+      "url": "https://weather.metoffice.gov.uk/specialist-forecasts/mountain/northwest-highlands"
+    },
+    "mo-ng": {
+      "label": "Met Office: North Grampian",
+      "url": "https://weather.metoffice.gov.uk/specialist-forecasts/mountain/north-grampian"
+    },
+    "mo-sg": {
+      "label": "Met Office: South Grampian and Southeast Highlands",
+      "url": "https://weather.metoffice.gov.uk/specialist-forecasts/mountain/south-grampian-and-southeast-highlands"
+    },
+    "mo-snow": {
+      "label": "Met Office: Snowdonia",
+      "url": "https://weather.metoffice.gov.uk/specialist-forecasts/mountain/snowdonia"
+    },
+    "mo-lake": {
+      "label": "Met Office: Lake District",
+      "url": "https://weather.metoffice.gov.uk/specialist-forecasts/mountain/lake-district"
+    }
+  },
+  "weatherBySection": {
+    "01A": [
+      "southeastern-highlands",
+      "mo-sg"
+    ],
+    "01B": [
+      "west-highlands",
+      "mo-sw"
+    ],
+    "01C": [
+      "west-highlands",
+      "mo-sw"
+    ],
+    "01D": [
+      "west-highlands",
+      "mo-sw"
+    ],
+    "02A": [
+      "southeastern-highlands",
+      "mo-sg"
+    ],
+    "02B": [
+      "southeastern-highlands",
+      "mo-sg"
+    ],
+    "03A": [
+      "west-highlands",
+      "mo-sw"
+    ],
+    "03B": [
+      "west-highlands",
+      "mo-sw"
+    ],
+    "03C": [
+      "west-highlands",
+      "mo-sw"
+    ],
+    "04A": [
+      "west-highlands",
+      "mo-sw"
+    ],
+    "04B": [
+      "west-highlands",
+      "mo-sw"
+    ],
+    "05A": [
+      "cairngorms",
+      "mo-sg"
+    ],
+    "05B": [
+      "cairngorms",
+      "mo-sg"
+    ],
+    "06A": [
+      "cairngorms",
+      "mo-sg"
+    ],
+    "06B": [
+      "southeastern-highlands",
+      "mo-sg"
+    ],
+    "07A": [
+      "southeastern-highlands",
+      "mo-sg"
+    ],
+    "07B": [
+      "southeastern-highlands",
+      "mo-sg"
+    ],
+    "08A": [
+      "cairngorms",
+      "mo-ng"
+    ],
+    "08B": [
+      "cairngorms",
+      "mo-ng"
+    ],
+    "09B": [
+      "cairngorms",
+      "mo-ng"
+    ],
+    "09C": [
+      "west-highlands",
+      "mo-sw"
+    ],
+    "10A": [
+      "northwest-highlands",
+      "mo-nw"
+    ],
+    "10B": [
+      "northwest-highlands",
+      "mo-nw"
+    ],
+    "10C": [
+      "west-highlands",
+      "mo-sw"
+    ],
+    "10D": [
+      "west-highlands",
+      "mo-sw"
+    ],
+    "11A": [
+      "northwest-highlands",
+      "mo-nw"
+    ],
+    "11B": [
+      "northwest-highlands",
+      "mo-nw"
+    ],
+    "12A": [
+      "northwest-highlands",
+      "mo-nw"
+    ],
+    "12B": [
+      "northwest-highlands",
+      "mo-nw"
+    ],
+    "13A": [
+      "northwest-highlands",
+      "mo-nw"
+    ],
+    "13B": [
+      "northwest-highlands",
+      "mo-nw"
+    ],
+    "14A": [
+      "northwest-highlands",
+      "mo-nw"
+    ],
+    "14B": [
+      "northwest-highlands",
+      "mo-nw"
+    ],
+    "15A": [
+      "northwest-highlands",
+      "mo-nw"
+    ],
+    "15B": [
+      "northwest-highlands",
+      "mo-nw"
+    ],
+    "16B": [
+      "northwest-highlands",
+      "mo-nw"
+    ],
+    "16D": [
+      "northwest-highlands",
+      "mo-nw"
+    ],
+    "16E": [
+      "northwest-highlands",
+      "mo-nw"
+    ],
+    "17B": [
+      "northwest-highlands",
+      "mo-nw"
+    ],
+    "17E": [
+      "west-highlands",
+      "mo-sw"
+    ],
+    "30B": [
+      "snowdonia",
+      "mo-snow"
+    ],
+    "34A": [
+      "lake-district",
+      "mo-lake"
+    ],
+    "34B": [
+      "lake-district",
+      "mo-lake"
+    ],
+    "34C": [
+      "lake-district",
+      "mo-lake"
+    ]
+  },
+  "weatherDefault": []
+}

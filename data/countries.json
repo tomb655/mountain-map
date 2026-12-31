@@ -1,0 +1,23 @@
+[
+  {
+    "iso": "GB",
+    "name": "United Kingdom",
+    "minHeightFt": 3000,
+    "minHeightM": 914.4,
+    "minProminenceM": null,
+    "source": "dobih",
+    "sourceOptions": {
+      "classes": [
+        "M",
+        "F"
+      ],
+      "countries": [
+        "S",
+        "E",
+        "W"
+      ]
+    },
+    "notes": "Munros (DoBIH class M, all in Scotland) plus the Furths of England and Wales (DoBIH class F, 3,000 ft summits outside Scotland; Irish Furths excluded as they are not in the UK). Munro Tops (class MT) are left out. Source: Database of British and Irish Hills, CC BY 4.0.",
+    "attribution": "Database of British and Irish Hills v18.6 (CC BY 4.0)"
+  }
+]

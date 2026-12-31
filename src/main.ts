@@ -1,0 +1,298 @@
+import L from "leaflet";
+import "leaflet/dist/leaflet.css";
+import { MarkerClusterGroup } from "leaflet.markercluster";
+import "leaflet.markercluster/dist/MarkerCluster.Default.css";
+import "./style.css";
+import countryConfigs from "../data/countries.json";
+import type { CountryConfig, Difficulty, Mountain } from "./types";
+import { peakIcon, DIFFICULTY_LABEL } from "./icons";
+import { openPanel, closePanel } from "./panel";
+
+const configs = countryConfigs as CountryConfig[];
+const configByIso = new Map(configs.map((c) => [c.iso, c]));
+
+// ---------- Map ----------
+const WORLD_CENTER: L.LatLngTuple = [25, 10];
+const WORLD_ZOOM = 2;
+
+const map = L.map("map", {
+  center: WORLD_CENTER,
+  zoom: WORLD_ZOOM,
+  minZoom: 2,
+  maxZoom: 17,
+  maxBounds: [[-85, -200], [85, 200]],
+  maxBoundsViscosity: 0.8,
+  zoomControl: false,
+});
+L.control.zoom({ position: "bottomleft" }).addTo(map);
+
+L.tileLayer("https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png", {
+  subdomains: "abc",
+  maxZoom: 17,
+  noWrap: true,
+  attribution:
+    'Map data: &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, ' +
+    '<a href="http://viewfinderpanoramas.org">SRTM</a> | Map style: &copy; <a href="https://opentopomap.org">OpenTopoMap</a> ' +
+    '(<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC-BY-SA</a>) | Borders: <a href="https://www.naturalearthdata.com">Natural Earth</a> | ' +
+    'UK hills: <a href="https://www.hills-database.co.uk">DoBIH</a> (CC BY 4.0)',
+}).addTo(map);
+
+// ---------- State ----------
+let currentIso: string | null = null;
+const mountainsByIso = new Map<string, Mountain[]>();
+const markerById = new Map<string, L.Marker>();
+const enabled: Record<Difficulty, boolean> = { green: true, yellow: true, red: true };
+
+const cluster = new MarkerClusterGroup({
+  showCoverageOnHover: false,
+  maxClusterRadius: 40,
+  disableClusteringAtZoom: 12,
+  spiderfyOnMaxZoom: true,
+});
+// The plugin ships its own Leaflet typings, which don't line up with @types/leaflet; at runtime it is a normal layer.
+const clusterLayer = cluster as unknown as L.Layer;
+
+// ---------- Countries layer ----------
+const hasData = (iso: string) => configByIso.has(iso);
+
+function baseStyle(feature?: GeoJSON.Feature): L.PathOptions {
+  const iso = feature?.properties?.iso as string;
+  if (currentIso) {
+    // Zoomed in: show the selected country as an outline only, fade the rest.
+    if (iso === currentIso) return { color: "#1d4ed8", weight: 2, fillOpacity: 0, opacity: 0.9 };
+    return { color: "#6b7280", weight: 0.6, fillColor: "#e5e7eb", fillOpacity: 0.55, opacity: 0.6 };
+  }
+  return hasData(iso)
+    ? { color: "#1e3a8a", weight: 1.2, fillColor: "#2563eb", fillOpacity: 0.45, opacity: 0.9 }
+    : { color: "#6b7280", weight: 0.6, fillColor: "#e5e7eb", fillOpacity: 0.78, opacity: 0.8 };
+}
+
+function hoverStyle(iso: string): L.PathOptions {
+  if (currentIso === iso) return {};
+  return hasData(iso)
+    ? { weight: 2.5, color: "#1e3a8a", fillColor: "#3b82f6", fillOpacity: 0.55 }
+    : { weight: 2, color: "#1f2937", fillColor: "#cbd5e1", fillOpacity: 0.9 };
+}
+
+let countriesLayer: L.GeoJSON | null = null;
+
+async function loadCountries() {
+  const res = await fetch(`${import.meta.env.BASE_URL}geo/countries.geojson`);
+  const geo = (await res.json()) as GeoJSON.FeatureCollection;
+  countriesLayer = L.geoJSON(geo, {
+    style: baseStyle,
+    onEachFeature: (feature, layer) => {
+      const iso = feature.properties?.iso as string;
+      const name = feature.properties?.name as string;
+      layer.bindTooltip(hasData(iso) ? name : `${name} (coming soon)`, { sticky: true, direction: "top", className: "country-tip" });
+      layer.on({
+        mouseover: (e) => {
+          (e.target as L.Path).setStyle(hoverStyle(iso));
+          if (!currentIso) (e.target as L.Path).bringToFront();
+        },
+        mouseout: (e) => countriesLayer?.resetStyle(e.target as L.Path),
+        click: (e) => {
+          if (currentIso === iso) return; // clicks inside the open country go to the map/markers
+          if (!hasData(iso)) {
+            L.popup({ className: "coming-soon" })
+              .setLatLng(e.latlng)
+              .setContent(`<strong>${escapeHtml(name)}</strong><br>Coming soon: no mountain data for this country yet.`)
+              .openOn(map);
+            return;
+          }
+          void enterCountry(iso, (layer as L.Polygon).getBounds());
+        },
+      });
+    },
+  }).addTo(map);
+}
+
+// ---------- Country view ----------
+function attributionFor(id: string) {
+  return configByIso.get(id.split("-")[0])?.attribution;
+}
+
+async function loadMountains(iso: string): Promise<Mountain[]> {
+  const cached = mountainsByIso.get(iso);
+  if (cached) return cached;
+  const res = await fetch(`${import.meta.env.BASE_URL}data/${iso}.json`);
+  if (!res.ok) throw new Error(`No data file for ${iso}`);
+  const list = (await res.json()) as Mountain[];
+  mountainsByIso.set(iso, list);
+  return list;
+}
+
+function boundsFor(iso: string): L.LatLngBounds | null {
+  let b: L.LatLngBounds | null = null;
+  countriesLayer?.eachLayer((l) => {
+    const f = (l as L.GeoJSON & { feature?: GeoJSON.Feature }).feature;
+    if (f?.properties?.iso === iso) b = (l as L.Polygon).getBounds();
+  });
+  return b;
+}
+
+async function enterCountry(iso: string, bounds?: L.LatLngBounds | null, opts: { fit?: boolean } = { fit: true }) {
+  map.closePopup();
+  const list = await loadMountains(iso);
+  currentIso = iso;
+  countriesLayer?.setStyle(baseStyle);
+  const b = bounds ?? boundsFor(iso);
+  if (opts.fit !== false && b) map.fitBounds(b, { padding: [20, 20] });
+  renderMarkers(list);
+  if (!map.hasLayer(clusterLayer)) map.addLayer(clusterLayer);
+  document.body.classList.add("in-country");
+  const cfg = configByIso.get(iso)!;
+  const rule = [cfg.minHeightFt ? `${cfg.minHeightFt.toLocaleString()} ft+` : "", cfg.minProminenceM ? `${cfg.minProminenceM} m prominence` : ""].filter(Boolean).join(", ");
+  setStatus(`${cfg.name}: ${list.length} mountains${rule ? ` (${rule})` : ""}. Click a peak for details.`);
+}
+
+function backToWorld() {
+  closePanel();
+  currentIso = null;
+  map.removeLayer(clusterLayer);
+  countriesLayer?.setStyle(baseStyle);
+  map.flyTo(WORLD_CENTER, WORLD_ZOOM, { duration: 0.8 });
+  document.body.classList.remove("in-country");
+  setStatus("Click a highlighted country to explore its mountains.");
+}
+
+function renderMarkers(list: Mountain[]) {
+  cluster.clearLayers();
+  markerById.clear();
+  const markers: L.Marker[] = [];
+  for (const m of list) {
+    const diff = m.difficulty;
+    if (diff && !enabled[diff]) continue;
+    const marker = L.marker([m.lat, m.lon], { icon: peakIcon(diff), title: m.name, riseOnHover: true });
+    marker.bindTooltip(`${m.name} · ${m.heightM} m`, { direction: "top", offset: [0, -14] });
+    marker.on("click", () => openPanel(m, attributionFor(m.id)));
+    markerById.set(m.id, marker);
+    markers.push(marker);
+  }
+  cluster.addLayers(markers);
+}
+
+// ---------- Controls ----------
+const backBtn = document.getElementById("back") as HTMLButtonElement;
+backBtn.addEventListener("click", backToWorld);
+
+document.querySelectorAll<HTMLInputElement>("input[data-difficulty]").forEach((cb) => {
+  cb.addEventListener("change", () => {
+    enabled[cb.dataset.difficulty as Difficulty] = cb.checked;
+    if (currentIso) renderMarkers(mountainsByIso.get(currentIso) ?? []);
+  });
+});
+
+// Search: searches every country that has data (loaded on first focus).
+const searchInput = document.getElementById("search") as HTMLInputElement;
+const results = document.getElementById("search-results") as HTMLUListElement;
+let allMountains: { m: Mountain; iso: string }[] = [];
+let activeIndex = -1;
+
+async function ensureSearchIndex() {
+  if (allMountains.length) return;
+  for (const c of configs) {
+    try {
+      const list = await loadMountains(c.iso);
+      allMountains.push(...list.map((m) => ({ m, iso: c.iso })));
+    } catch {
+      /* country listed but not built yet */
+    }
+  }
+}
+
+const normalise = (s: string) =>
+  s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9 ]/g, " ").replace(/\s+/g, " ").trim();
+
+function updateResults() {
+  const q = normalise(searchInput.value);
+  results.innerHTML = "";
+  activeIndex = -1;
+  if (q.length < 2) {
+    results.hidden = true;
+    return;
+  }
+  const hits = allMountains
+    .filter(({ m }) => normalise(m.name).includes(q))
+    .sort((a, b) => {
+      const as = normalise(a.m.name).startsWith(q) ? 0 : 1;
+      const bs = normalise(b.m.name).startsWith(q) ? 0 : 1;
+      return as - bs || b.m.heightM - a.m.heightM;
+    })
+    .slice(0, 12);
+  if (!hits.length) {
+    results.innerHTML = `<li class="empty">No mountains match “${escapeHtml(searchInput.value)}”</li>`;
+  }
+  for (const { m, iso } of hits) {
+    const li = document.createElement("li");
+    li.setAttribute("role", "option");
+    li.innerHTML = `<span class="dot ${m.difficulty ?? "none"}"></span><span class="name">${escapeHtml(m.name)}</span><span class="meta">${m.heightM} m</span>`;
+    li.addEventListener("mousedown", (e) => {
+      e.preventDefault();
+      void selectMountain(m, iso);
+    });
+    results.appendChild(li);
+  }
+  results.hidden = false;
+}
+
+async function selectMountain(m: Mountain, iso: string) {
+  results.hidden = true;
+  searchInput.value = m.name;
+  searchInput.blur();
+  if (currentIso !== iso) await enterCountry(iso, null, { fit: false });
+  // If the filter hides this difficulty, switch it back on so the marker exists.
+  if (m.difficulty && !enabled[m.difficulty]) {
+    enabled[m.difficulty] = true;
+    const cb = document.querySelector<HTMLInputElement>(`input[data-difficulty="${m.difficulty}"]`);
+    if (cb) cb.checked = true;
+    renderMarkers(mountainsByIso.get(iso) ?? []);
+  }
+  map.flyTo([m.lat, m.lon], 13, { duration: 1 });
+  const marker = markerById.get(m.id);
+  map.once("moveend", () => {
+    if (marker) cluster.zoomToShowLayer(marker, () => undefined);
+  });
+  openPanel(m, configByIso.get(iso)?.attribution);
+}
+
+searchInput.addEventListener("focus", () => void ensureSearchIndex().then(updateResults));
+searchInput.addEventListener("input", updateResults);
+searchInput.addEventListener("blur", () => setTimeout(() => (results.hidden = true), 100));
+searchInput.addEventListener("keydown", (e) => {
+  const items = [...results.querySelectorAll<HTMLLIElement>("li[role=option]")];
+  if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+    e.preventDefault();
+    if (!items.length) return;
+    activeIndex = (activeIndex + (e.key === "ArrowDown" ? 1 : -1) + items.length) % items.length;
+    items.forEach((li, i) => li.classList.toggle("active", i === activeIndex));
+  } else if (e.key === "Enter") {
+    const target = items[activeIndex >= 0 ? activeIndex : 0];
+    target?.dispatchEvent(new MouseEvent("mousedown"));
+  } else if (e.key === "Escape") {
+    results.hidden = true;
+  }
+});
+
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && document.activeElement !== searchInput) closePanel();
+});
+
+// ---------- Legend + status ----------
+const statusEl = document.getElementById("status")!;
+function setStatus(text: string) {
+  statusEl.textContent = text;
+}
+
+document.querySelectorAll<HTMLElement>("[data-legend]").forEach((el) => {
+  el.title = DIFFICULTY_LABEL[el.dataset.legend as Difficulty];
+});
+
+function escapeHtml(s: string) {
+  return s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
+}
+
+// Expose a tiny hook for automated checks.
+(window as unknown as { mountainMap: unknown }).mountainMap = { map, enterCountry, backToWorld, markerById };
+
+void loadCountries();

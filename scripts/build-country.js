@@ -1,0 +1,140 @@
+// Builds public/data/<ISO>.json for one country.
+//   1. Reads the country's rule from data/countries.json.
+//   2. Loads raw summit points from the country's source adapter (scripts/sources/).
+//   3. Filters by minimum height and, if set, prominence.
+//   4. Merges the drafted descriptive content from data/content/<ISO>/*.json.
+//   5. Adds links from data/links/<ISO>.json and data/links/<ISO>.wikipedia.json.
+// Heights and coordinates always come from the source; content files cannot override them.
+// Usage: node scripts/build-country.js GB      (or: npm run build:data -- GB)
+import fs from "node:fs";
+import { p, readJson, writeJson, loadCountryConfig } from "./lib/paths.js";
+import { SOURCES } from "./sources/index.js";
+
+const PROTECTED = ["id", "name", "heightM", "heightFt", "prominenceM", "lat", "lon", "region"];
+const CONTENT_FIELDS = ["difficulty", "difficultyReason", "summary", "normalRoute", "gear", "bestMonths", "seasonNotes", "hazards", "nearestTown", "contentSource", "lastUpdated"];
+
+const EMPTY_CONTENT = () => ({
+  difficulty: null,
+  difficultyReason: "",
+  summary: "",
+  normalRoute: { start: "", parking: "", distanceKm: null, ascentM: null, typicalHours: "", description: "" },
+  gear: { summer: [], winter: [] },
+  bestMonths: [],
+  seasonNotes: "",
+  hazards: [],
+  nearestTown: "",
+  contentSource: "none",
+  lastUpdated: "",
+});
+
+export function loadContent(iso) {
+  const dir = p("data/content", iso);
+  const merged = {};
+  if (!fs.existsSync(dir)) return merged;
+  for (const f of fs.readdirSync(dir).filter((f) => f.endsWith(".json")).sort()) {
+    const batch = JSON.parse(fs.readFileSync(`${dir}/${f}`, "utf8"));
+    for (const [id, entry] of Object.entries(batch)) {
+      if (id.startsWith("_")) continue;
+      if (merged[id]) console.warn(`  ! ${id} appears in more than one content file; ${f} wins`);
+      merged[id] = { ...entry, _file: f };
+    }
+  }
+  return merged;
+}
+
+async function main() {
+  const iso = process.argv[2];
+  if (!iso) {
+    console.error("Usage: node scripts/build-country.js <ISO>");
+    process.exit(1);
+  }
+  const cfg = loadCountryConfig(iso);
+  const adapter = SOURCES[cfg.source];
+  if (!adapter) throw new Error(`Unknown source "${cfg.source}" for ${iso}. Known: ${Object.keys(SOURCES).join(", ")}`);
+
+  console.log(`Building ${cfg.name} (${iso}) from source "${cfg.source}"`);
+  const { points, sourceDescription } = await adapter.fetchPoints(cfg);
+  console.log(`  ${points.length} candidate summits from ${sourceDescription}`);
+
+  const minM = cfg.minHeightM ?? (cfg.minHeightFt != null ? cfg.minHeightFt * 0.3048 : null);
+  const kept = points.filter((pt) => {
+    if (minM != null && !(pt.heightM >= minM - 1e-6)) return false;
+    if (cfg.minProminenceM != null && !(pt.prominenceM >= cfg.minProminenceM)) return false;
+    return true;
+  });
+  console.log(`  ${kept.length} pass the rule (height >= ${minM ?? "-"} m${cfg.minProminenceM != null ? `, prominence >= ${cfg.minProminenceM} m` : ""})`);
+  if (cfg.source === "overpass" && kept.length > 2000) {
+    console.warn(`  ! ${kept.length} peaks: add or raise minProminenceM in data/countries.json for ${iso}.`);
+  }
+
+  const content = loadContent(iso);
+  const links = readJson(p("data/links", `${iso}.json`), {});
+  const wiki = readJson(p("data/links", `${iso}.wikipedia.json`), {});
+  const usedContent = new Set();
+
+  const out = kept.map((pt) => {
+    const id = `${iso}-${pt.sourceId}`;
+    const c = content[id] ?? {};
+    if (content[id]) usedContent.add(id);
+    for (const k of PROTECTED) if (k in c && k !== "id") console.warn(`  ! ${id}: content file tries to set "${k}"; ignored (source data wins)`);
+
+    const mountainLinks = [];
+    const plainName = pt.name.replace(/\s*\[.*?\]\s*/g, " ").trim();
+    mountainLinks.push(
+      wiki[pt.sourceId]
+        ? { label: "Wikipedia", url: wiki[pt.sourceId] }
+        : { label: "Search Wikipedia", url: `https://en.wikipedia.org/w/index.php?search=${encodeURIComponent(plainName + " mountain")}` },
+    );
+    if (links.sourcePage) mountainLinks.push({ label: links.sourcePage.label, url: links.sourcePage.urlTemplate.replace("{sourceId}", pt.sourceId) });
+    for (const extra of c.extraLinks ?? []) mountainLinks.push(extra);
+    const areaKeys = links.weatherBySection?.[pt.section] ?? links.weatherDefault ?? [];
+    for (const key of areaKeys) {
+      const a = links.weatherAreas[key];
+      mountainLinks.push({ label: `Mountain forecast (${a.label})`, url: a.url });
+    }
+    if (!areaKeys.length) {
+      mountainLinks.push({ label: "Mountain forecast (mountain-forecast.com search)", url: `https://www.mountain-forecast.com/search?q=${encodeURIComponent(plainName)}` });
+    }
+
+    const base = EMPTY_CONTENT();
+    const merged = {};
+    for (const k of CONTENT_FIELDS) merged[k] = c[k] !== undefined ? c[k] : base[k];
+    merged.normalRoute = { ...base.normalRoute, ...(c.normalRoute ?? {}) };
+    merged.gear = { ...base.gear, ...(c.gear ?? {}) };
+
+    return {
+      id,
+      name: pt.name,
+      heightM: pt.heightM,
+      heightFt: pt.heightFt,
+      prominenceM: pt.prominenceM,
+      lat: pt.lat,
+      lon: pt.lon,
+      region: pt.region,
+      difficulty: merged.difficulty,
+      difficultyReason: merged.difficultyReason,
+      summary: merged.summary,
+      normalRoute: merged.normalRoute,
+      gear: merged.gear,
+      bestMonths: merged.bestMonths,
+      seasonNotes: merged.seasonNotes,
+      hazards: merged.hazards,
+      nearestTown: merged.nearestTown,
+      links: mountainLinks,
+      contentSource: merged.contentSource,
+      lastUpdated: merged.lastUpdated,
+    };
+  });
+
+  out.sort((a, b) => b.heightM - a.heightM || a.name.localeCompare(b.name));
+  for (const id of Object.keys(content)) if (!usedContent.has(id)) console.warn(`  ! content for ${id} (${content[id]._file}) matches no mountain`);
+
+  writeJson(p("public/data", `${iso}.json`), out);
+  const drafted = out.filter((m) => m.contentSource !== "none").length;
+  console.log(`  wrote public/data/${iso}.json: ${out.length} mountains, ${drafted} with descriptive content`);
+}
+
+main().catch((e) => {
+  console.error(`\nERROR: ${e.message}`);
+  process.exit(1);
+});
