@@ -1,0 +1,572 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2026-12-31",
+    "sections": "49A-B Dingle Peninsula, 51A Beara Peninsula, 52A Shehy Mountains and Mangerton (Kerry/Cork)"
+  },
+  "IE-20009": {
+    "difficulty": "green",
+    "difficultyReason": "The Saints' Road pilgrim path from the west is marked by posts all the way to the summit; long and steady but not technical.",
+    "summary": "Brandon Mountain is the second-highest separate mountain in Ireland, rising straight out of the Atlantic at the end of the Dingle Peninsula. It is a place of pilgrimage linked to St Brendan, with an oratory ruin and cross on the summit.",
+    "normalRoute": {
+      "start": "Ballybrack, north of Ventry (start of the Cosán na Naomh / Saints' Road)",
+      "parking": "Car park at Ballybrack",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "4-5",
+      "description": "Follow the pilgrim path marked by white posts and Stations of the Cross up the broad western slopes to the summit. Return the same way. The eastern side, above the Paternoster lakes and Faha, is a line of cliffs: in cloud stay on the marked path and keep away from the edge."
+    },
+    "gearPreset": "ireland",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "",
+    "hazards": [
+      "Cliffs on the east side of the summit ridge",
+      "Sudden Atlantic weather and hill fog",
+      "Navigation in cloud"
+    ],
+    "nearestTown": "Dingle"
+  },
+  "IE-20021": {
+    "difficulty": "yellow",
+    "difficultyReason": "Rough, narrow ridge with steep drops on the east side; mostly pathless.",
+    "summary": "Brandon Peak is a sharp summit on the ridge running south from Brandon Mountain, with steep corries dropping east towards Cloghane. It is usually climbed along the ridge from Brandon.",
+    "normalRoute": {
+      "start": "Ballybrack (via Brandon Mountain) or the Cloghane side",
+      "parking": "Car park at Ballybrack, or limited parking near Cloghane",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-7",
+      "description": "Climb Brandon Mountain by the pilgrim path, then follow the ridge south over rough ground to Brandon Peak. Keep back from the steep eastern edge."
+    },
+    "gearPreset": "ireland",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "",
+    "hazards": [
+      "Steep drops on the east side of the ridge",
+      "Navigation in cloud"
+    ],
+    "nearestTown": "Dingle"
+  },
+  "IE-20055": {
+    "difficulty": "yellow",
+    "difficultyReason": "Pathless grass and bog on a remote, cliff-edged ridge north of Brandon.",
+    "summary": "Masatiompan is the northern end of the Brandon ridge, dropping in cliffs to the sea near Brandon Point. An ancient ogham stone stands at the pass below it on the old route across the peninsula.",
+    "normalRoute": {
+      "start": "Road end near the Arraglen pass, or Brandon Mountain",
+      "parking": "Limited roadside parking",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "4-6",
+      "description": "Climb to the pass with the ogham stone and follow the ridge north-east to the summit. It can also be reached along the ridge from Brandon Mountain on a longer walk."
+    },
+    "gearPreset": "ireland",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "",
+    "hazards": [
+      "Sea cliffs and steep ground on the north and east",
+      "Navigation in cloud"
+    ],
+    "nearestTown": "Dingle"
+  },
+  "IE-20201": {
+    "difficulty": "yellow",
+    "difficultyReason": "Steep, pathless grass and heather above Dingle; boggy in places.",
+    "summary": "Ballysitteragh is a broad hill above Dingle town on the west side of the Conor Pass road. It gives fine views over Dingle Harbour and the Blasket Islands.",
+    "normalRoute": {
+      "start": "Dingle, or the Conor Pass road",
+      "parking": "Dingle town car parks, or laybys on the Conor Pass road",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "3-4",
+      "description": "Climb rough slopes from the Conor Pass road or from the lanes above Dingle to the summit ridge. Ground is wet and pathless."
+    },
+    "gearPreset": "ireland",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "",
+    "hazards": [
+      "Navigation in cloud",
+      "Access is often over private farmland: keep dogs at home and use gates"
+    ],
+    "nearestTown": "Dingle"
+  },
+  "IE-20015": {
+    "difficulty": "yellow",
+    "difficultyReason": "Long, pathless approach up a glen and steep grassy slopes; featureless top.",
+    "summary": "Baurtregaum is the highest summit of the Slieve Mish Mountains, the spine of the eastern Dingle Peninsula near Tralee. Its corries hold several small lakes.",
+    "normalRoute": {
+      "start": "Derrymore Glen, off the N86 west of Tralee",
+      "parking": "Limited roadside parking near the mouth of the glen",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-6",
+      "description": "Walk up Derrymore Glen beside the river to the corrie lakes, then climb steep slopes to the ridge and the summit. A horseshoe of the glen is a fine round in good weather."
+    },
+    "gearPreset": "ireland",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "",
+    "hazards": [
+      "Navigation in cloud",
+      "Bog and river crossings after rain",
+      "Access is often over private farmland: keep dogs at home and use gates"
+    ],
+    "nearestTown": "Tralee"
+  },
+  "IE-20022": {
+    "difficulty": "yellow",
+    "difficultyReason": "Steep, rough climb from the mountain road, then a rocky promontory and broad ridge.",
+    "summary": "Caherconree is a summit in the Slieve Mish Mountains famous for the Iron Age stone fort on a rocky spur below its top. It is tied to legends of Cú Chulainn and Cú Roí.",
+    "normalRoute": {
+      "start": "Mountain road between Camp and Aughils (Bóthar na gCloch)",
+      "parking": "Small parking area on the mountain road below the fort",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "3-4",
+      "description": "Climb from the mountain road to the promontory fort, then continue up the broad ridge to the summit. It is often combined with Baurtregaum to the east."
+    },
+    "gearPreset": "ireland",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "",
+    "hazards": [
+      "Steep ground below the fort",
+      "Navigation in cloud"
+    ],
+    "nearestTown": "Tralee"
+  },
+  "IE-20024": {
+    "difficulty": "yellow",
+    "difficultyReason": "Steep, pathless slopes and a broad summit; boggy and exposed.",
+    "summary": "Beenoskee is the highest point of the Central Dingle hills, above Stradbally and the Castlegregory peninsula. It has wide views over Tralee Bay and the Maharees.",
+    "normalRoute": {
+      "start": "Stradbally or the Glennahoo valley",
+      "parking": "Limited roadside parking",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "4-5",
+      "description": "Climb rough slopes from the north or from the Glennahoo valley to the summit. It is often combined with Stradbally Mountain."
+    },
+    "gearPreset": "ireland",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "",
+    "hazards": [
+      "Navigation in cloud",
+      "Access is often over private farmland: keep dogs at home and use gates"
+    ],
+    "nearestTown": "Castlegregory"
+  },
+  "IE-20130": {
+    "difficulty": "yellow",
+    "difficultyReason": "Steep, pathless ground with cliffs above the Conor Pass lakes.",
+    "summary": "Slievanea is a summit just east of the Conor Pass, with steep cliffs dropping to a chain of corrie lakes. Its top gives views to both sides of the Dingle Peninsula.",
+    "normalRoute": {
+      "start": "Conor Pass summit car park",
+      "parking": "Car park at the top of the Conor Pass",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2-4",
+      "description": "From the top of the Conor Pass climb east over rough, boggy ground to the summit. Keep back from the cliffs above the lakes on the north side."
+    },
+    "gearPreset": "ireland",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "",
+    "hazards": [
+      "Cliffs above the corrie lakes",
+      "Navigation in cloud"
+    ],
+    "nearestTown": "Dingle"
+  },
+  "IE-20174": {
+    "difficulty": "yellow",
+    "difficultyReason": "Pathless, boggy upland in the central Dingle hills.",
+    "summary": "An Bhánóg is a summit in the hills between the Conor Pass and Anascaul. It is quiet and rarely visited on its own.",
+    "normalRoute": {
+      "start": "Conor Pass or the valleys north of Anascaul",
+      "parking": "Conor Pass car park or limited roadside parking",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "4-5",
+      "description": "Approach along the high ground from the Conor Pass or climb from the south. Expect wet, pathless ground."
+    },
+    "gearPreset": "ireland",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "",
+    "hazards": [
+      "Navigation in cloud"
+    ],
+    "nearestTown": "Dingle"
+  },
+  "IE-20111": {
+    "difficulty": "yellow",
+    "difficultyReason": "Steep, rocky and pathless in places, with crags and slabs; navigation needed.",
+    "summary": "Hungry Hill is the highest mountain on the Beara Peninsula, a big, rocky hill above Adrigole and Bantry Bay. The Mare's Tail waterfall on its flank is one of the tallest in Ireland.",
+    "normalRoute": {
+      "start": "Adrigole (south side) or the Healy Pass road",
+      "parking": "Limited roadside parking near Adrigole",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "4-6",
+      "description": "Climb from the Adrigole side up rough slopes and rock steps to the summit ridge, or approach from the north via the lakes. Rocky terraces need careful route-finding, especially in cloud."
+    },
+    "gearPreset": "ireland",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "",
+    "hazards": [
+      "Crags and slabs, slippery when wet",
+      "Navigation in cloud"
+    ],
+    "nearestTown": "Castletownbere"
+  },
+  "IE-20147": {
+    "difficulty": "yellow",
+    "difficultyReason": "Rough, rocky slopes from the Healy Pass with no clear path.",
+    "summary": "Knockowen rises on the east side of the Healy Pass on the Cork–Kerry border. It gives views over Glanmore Lake and Bantry Bay.",
+    "normalRoute": {
+      "start": "Healy Pass summit",
+      "parking": "Parking at the top of the Healy Pass",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2-4",
+      "description": "From the top of the Healy Pass climb east up rough, rocky ground to the summit. Return the same way."
+    },
+    "gearPreset": "ireland",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "",
+    "hazards": [
+      "Rocky outcrops",
+      "Navigation in cloud"
+    ],
+    "nearestTown": "Glengarriff"
+  },
+  "IE-20170": {
+    "difficulty": "yellow",
+    "difficultyReason": "Pathless, rocky upland on the Cork–Kerry border.",
+    "summary": "Coomnadiha is the highest summit of the hills east of the Healy Pass on the Beara Peninsula. It looks over Glengarriff and Bantry Bay.",
+    "normalRoute": {
+      "start": "Valleys north-west of Glengarriff",
+      "parking": "Limited roadside parking",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "4-6",
+      "description": "Climb rough ground to the ridge and follow it to the summit. Navigation is needed on the broken ground."
+    },
+    "gearPreset": "ireland",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "",
+    "hazards": [
+      "Navigation in cloud",
+      "Rocky, broken ground"
+    ],
+    "nearestTown": "Glengarriff"
+  },
+  "IE-20203": {
+    "difficulty": "yellow",
+    "difficultyReason": "Rough, rocky ground; a short but steep climb.",
+    "summary": "Maulin is a rocky summit in the western Beara hills above Castletownbere. It is often combined with neighbouring tops.",
+    "normalRoute": {
+      "start": "Roads north of Castletownbere",
+      "parking": "Limited roadside parking",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "3-4",
+      "description": "Climb rough, rocky slopes to the summit, choosing a line between outcrops."
+    },
+    "gearPreset": "ireland",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "",
+    "hazards": [
+      "Navigation in cloud",
+      "Rocky outcrops"
+    ],
+    "nearestTown": "Castletownbere"
+  },
+  "IE-20217": {
+    "difficulty": "yellow",
+    "difficultyReason": "Rough, pathless ground on the Cork–Kerry border ridge.",
+    "summary": "Lackabane is a summit on the ridge west of the Healy Pass on the Beara Peninsula. It is usually walked with Eskatarriff on a horseshoe above Cummeengeera.",
+    "normalRoute": {
+      "start": "Cummeengeera valley near Lauragh",
+      "parking": "Limited parking at the valley entrance",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-6",
+      "description": "From the Cummeengeera valley climb to the ridge and follow it over Lackabane and Eskatarriff. Ground is rough and rocky."
+    },
+    "gearPreset": "ireland",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "",
+    "hazards": [
+      "Navigation in cloud",
+      "Steep corrie walls"
+    ],
+    "nearestTown": "Kenmare"
+  },
+  "IE-20608": {
+    "difficulty": "yellow",
+    "difficultyReason": "Rough, rocky ridge with steep drops into Cummeengeera.",
+    "summary": "Eskatarriff stands at the head of the Cummeengeera valley on the Cork–Kerry border. It is part of a fine horseshoe of rocky summits.",
+    "normalRoute": {
+      "start": "Cummeengeera valley near Lauragh",
+      "parking": "Limited parking at the valley entrance",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-6",
+      "description": "Climb to the ridge from the Cummeengeera valley and follow it to the summit, usually with Lackabane."
+    },
+    "gearPreset": "ireland",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "",
+    "hazards": [
+      "Navigation in cloud",
+      "Steep corrie walls"
+    ],
+    "nearestTown": "Kenmare"
+  },
+  "IE-20020": {
+    "difficulty": "green",
+    "difficultyReason": "A rough path climbs from the Mangerton road to the Devil's Punch Bowl and the summit plateau.",
+    "summary": "Mangerton Mountain rises south of Killarney, with the dark corrie lake of the Devil's Punch Bowl cut into its north side. The broad summit plateau has views over the Lakes of Killarney.",
+    "normalRoute": {
+      "start": "End of the Mangerton road south of Killarney",
+      "parking": "Small car park at the end of the Mangerton road",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "4-5",
+      "description": "Follow the track and path up to the Devil's Punch Bowl, then climb onto the ridge above it and on to the flat summit plateau. The top is broad and boggy: take a bearing in cloud."
+    },
+    "gearPreset": "ireland",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "",
+    "hazards": [
+      "Navigation in cloud",
+      "Steep ground around the Devil's Punch Bowl"
+    ],
+    "nearestTown": "Killarney"
+  },
+  "IE-20151": {
+    "difficulty": "yellow",
+    "difficultyReason": "Steep, pathless slopes; a rough hill with crags on its north face.",
+    "summary": "Crohane is a steep-sided summit east of Mangerton, overlooking the Flesk valley. It is quiet and gives a good view of the Paps.",
+    "normalRoute": {
+      "start": "Lanes south of the N22 near Glenflesk",
+      "parking": "Limited roadside parking",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "3-5",
+      "description": "Climb rough, steep slopes to the summit, avoiding the crags. It can be linked to Mangerton on a longer walk."
+    },
+    "gearPreset": "ireland",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "",
+    "hazards": [
+      "Navigation in cloud",
+      "Crags on the north side"
+    ],
+    "nearestTown": "Killarney"
+  },
+  "IE-20088": {
+    "difficulty": "yellow",
+    "difficultyReason": "Rough, boggy ground with rock outcrops; no clear path.",
+    "summary": "Knockboy is the highest point of County Cork, on the border with Kerry in the Shehy Mountains. It is a quiet, rugged hill above the Priest's Leap road.",
+    "normalRoute": {
+      "start": "Priest's Leap road or the Coomhola valley",
+      "parking": "Limited roadside parking on the Priest's Leap road",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "3-4",
+      "description": "Climb rough, wet ground from the high road near Priest's Leap to the summit. Navigation is needed in cloud."
+    },
+    "gearPreset": "ireland",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "",
+    "hazards": [
+      "Navigation in cloud",
+      "Bog"
+    ],
+    "nearestTown": "Bantry"
+  },
+  "IE-20103": {
+    "difficulty": "yellow",
+    "difficultyReason": "Rough, pathless upland in the Shehy Mountains.",
+    "summary": "Caoinkeen is a summit in the Shehy Mountains near Knockboy, on the Cork–Kerry border. It is usually climbed with its neighbours.",
+    "normalRoute": {
+      "start": "Priest's Leap road or the Coomhola valley",
+      "parking": "Limited roadside parking",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "3-5",
+      "description": "Follow the high ground from Knockboy or climb from the surrounding valleys. Ground is rough and wet."
+    },
+    "gearPreset": "ireland",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "",
+    "hazards": [
+      "Navigation in cloud"
+    ],
+    "nearestTown": "Bantry"
+  },
+  "IE-20184": {
+    "difficulty": "yellow",
+    "difficultyReason": "Rough, pathless upland; navigation needed.",
+    "summary": "Knocknamanagh is a summit in the Shehy Mountains north of Knockboy. It is quiet and rarely visited.",
+    "normalRoute": {
+      "start": "Valleys north of Kealkill or near Gougane Barra",
+      "parking": "Limited roadside parking",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "3-5",
+      "description": "Climb rough ground to the summit from a valley approach. Plan the route on the map."
+    },
+    "gearPreset": "ireland",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "",
+    "hazards": [
+      "Navigation in cloud"
+    ],
+    "nearestTown": "Kenmare"
+  },
+  "IE-20215": {
+    "difficulty": "yellow",
+    "difficultyReason": "Rough, pathless upland in the hills near Gougane Barra.",
+    "summary": "Carran is a summit in the hills on the Cork–Kerry border near Gougane Barra. It is a quiet hill with wide views over the Shehy Mountains.",
+    "normalRoute": {
+      "start": "Near Gougane Barra or the Kerry side",
+      "parking": "Limited roadside parking",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "3-5",
+      "description": "Climb rough ground to the summit from a valley approach. Navigation is needed in cloud."
+    },
+    "gearPreset": "ireland",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "",
+    "hazards": [
+      "Navigation in cloud"
+    ],
+    "nearestTown": "Kenmare"
+  }
+}

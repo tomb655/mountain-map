@@ -2,9 +2,10 @@
 // Input:  data/geo/ne_50m_admin_0_countries.geojson (download with `npm run geo:download`)
 // Output: public/geo/countries.geojson
 import fs from "node:fs";
+import { fileURLToPath } from "node:url";
 import path from "node:path";
 
-const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const src = path.join(root, "data/geo/ne_50m_admin_0_countries.geojson");
 const out = path.join(root, "public/geo/countries.geojson");
 

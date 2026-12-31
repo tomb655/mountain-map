@@ -1,6 +1,7 @@
 import path from "node:path";
 import fs from "node:fs";
-export const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "../..");
+import { fileURLToPath } from "node:url";
+export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 export const p = (...parts) => path.join(ROOT, ...parts);
 export const readJson = (file, fallback) => (fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf8")) : fallback);
 export const writeJson = (file, data) => {

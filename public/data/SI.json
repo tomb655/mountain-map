@@ -1,0 +1,3494 @@
+[
+  {
+    "id": "SI-osm26864958",
+    "name": "Triglav",
+    "heightM": 2864,
+    "heightFt": 9396,
+    "prominenceM": null,
+    "lat": 46.3782982,
+    "lon": 13.8365822,
+    "region": "Julian Alps",
+    "difficulty": "red",
+    "difficultyReason": "Every normal route ends on an exposed, cable- and peg-protected limestone ridge with big drops; a fall would be serious.",
+    "summary": "Triglav is the highest mountain in Slovenia and the Julian Alps, and a national symbol that appears on the Slovenian flag. It is said that every Slovene should climb it once.",
+    "normalRoute": {
+      "start": "Rudno polje on the Pokljuka plateau, or the Krma or Vrata valleys",
+      "parking": "Rudno polje car park (Pokljuka), or the car parks at the head of Krma or Vrata",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2 days (with a hut night)",
+      "description": "Most people climb over two days, sleeping at a hut such as Dom Planika or Triglavski dom na Kredarici. From either hut a marked route crosses to Mali Triglav, then follows the narrow summit ridge, protected with steel cables and pegs, to the Aljaž tower on the top. Expect queues on the ridge on summer weekends."
+    },
+    "gear": {
+      "summer": [
+        "Via ferrata set (harness, lanyard with energy absorber) for the cabled sections",
+        "Helmet",
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Huts are normally open from late June to September; snow can linger on high routes into July.",
+    "hazards": [
+      "Exposure on the summit ridge",
+      "Stonefall, especially below other parties",
+      "Afternoon thunderstorms in summer: start early and be off exposed ground by early afternoon",
+      "Old snow in gullies and on north sides until mid-summer"
+    ],
+    "nearestTown": "Mojstrana",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Triglav"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/26864958"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "SI-osm26864590",
+    "name": "Škrlatica",
+    "heightM": 2740,
+    "heightFt": 8990,
+    "prominenceM": 952,
+    "lat": 46.432805,
+    "lon": 13.8209596,
+    "region": "Julian Alps",
+    "difficulty": "red",
+    "difficultyReason": "Very difficult marked route with long cable-protected sections, steep scree and exposure.",
+    "summary": "Škrlatica is the second-highest mountain in Slovenia, a big, remote limestone peak north of Triglav above the Vrata valley. It is a serious climb even by its normal route.",
+    "normalRoute": {
+      "start": "Vrata valley (Aljažev dom)",
+      "parking": "Car park near Aljažev dom in Vrata (road toll in summer)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "9-11 (or 2 days via Bivak IV)",
+      "description": "From Vrata climb towards the Bivak IV shelter below the peak, then follow the marked route up scree and protected rock steps to the summit. Many parties split the climb with a night at the bivouac."
+    },
+    "gear": {
+      "summer": [
+        "Via ferrata set (harness, lanyard with energy absorber) for the cabled sections",
+        "Helmet",
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Huts are normally open from late June to September; snow can linger on high routes into July.",
+    "hazards": [
+      "Exposure on protected sections",
+      "Stonefall, especially below other parties",
+      "Afternoon thunderstorms in summer: start early and be off exposed ground by early afternoon",
+      "Old snow in gullies and on north sides until mid-summer",
+      "Few water sources"
+    ],
+    "nearestTown": "Kranjska Gora",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/%C5%A0krlatica"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/26864590"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "SI-osm474849673",
+    "name": "Mangart",
+    "heightM": 2679,
+    "heightFt": 8789,
+    "prominenceM": 1064,
+    "lat": 46.4394708,
+    "lon": 13.6546659,
+    "region": "Julian Alps",
+    "difficulty": "yellow",
+    "difficultyReason": "The easiest (Italian) route from the Mangart saddle is a marked path with short, easy cable-protected steps.",
+    "summary": "Mangart is the third-highest mountain in Slovenia, on the border with Italy above the head of the Koritnica valley. The Mangart saddle road, the highest road in Slovenia, gives an unusually high starting point.",
+    "normalRoute": {
+      "start": "Mangart saddle (Mangartsko sedlo), at the end of the Mangart road",
+      "parking": "Car park at the end of the Mangart road (toll road, open in summer)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "3-4",
+      "description": "From the end of the road follow the marked path towards the Italian side and up the Italian route, which has short protected steps, to the summit. The Slovenian route is a much harder via ferrata. Return the same way."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Huts are normally open from late June to September; snow can linger on high routes into July.",
+    "hazards": [
+      "Short exposed steps",
+      "Stonefall, especially below other parties",
+      "Afternoon thunderstorms in summer: start early and be off exposed ground by early afternoon"
+    ],
+    "nearestTown": "Bovec",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mangart"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/474849673"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "SI-osm1330277039",
+    "name": "Jalovec",
+    "heightM": 2645,
+    "heightFt": 8678,
+    "prominenceM": 558,
+    "lat": 46.4215623,
+    "lon": 13.6800326,
+    "region": "Julian Alps",
+    "difficulty": "red",
+    "difficultyReason": "Very difficult routes: steep, often snow-filled gullies and cable-protected rock with serious exposure.",
+    "summary": "Jalovec is a sharp limestone peak in the western Julian Alps, often called the most beautiful mountain in Slovenia; it is the emblem of the Alpine Association of Slovenia. All routes to its summit are demanding.",
+    "normalRoute": {
+      "start": "Tamar (from Planica) or the Trenta valley near the source of the Soča",
+      "parking": "Car park at the end of the Planica road, or at the Soča source in Trenta",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "9-11",
+      "description": "From Tamar climb towards the Jalovec gully and the Kotova škrbina, or from Trenta via the Zavetišče pod Špičkom; both lines finish up steep, protected rock to the summit. The gully can hold hard snow well into summer and may need an ice axe and crampons."
+    },
+    "gear": {
+      "summer": [
+        "Via ferrata set (harness, lanyard with energy absorber) for the cabled sections",
+        "Helmet",
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Huts are normally open from late June to September; snow can linger on high routes into July.",
+    "hazards": [
+      "Snow and ice in the gully into summer",
+      "Stonefall, especially below other parties",
+      "Afternoon thunderstorms in summer: start early and be off exposed ground by early afternoon",
+      "Exposure on protected sections"
+    ],
+    "nearestTown": "Kranjska Gora",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jalovec_(mountain)"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1330277039"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "SI-osm2914618312",
+    "name": "Veliki Oltar",
+    "heightM": 2628,
+    "heightFt": 8622,
+    "prominenceM": 187,
+    "lat": 46.4388149,
+    "lon": 13.8298161,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Veliki%20Oltar%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/2914618312"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm4980134620",
+    "name": "Razor",
+    "heightM": 2601,
+    "heightFt": 8533,
+    "prominenceM": 362,
+    "lat": 46.4119028,
+    "lon": 13.7914537,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Razor_(mountain)"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/4980134620"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm2914618212",
+    "name": "Dolkova špica",
+    "heightM": 2591,
+    "heightFt": 8501,
+    "prominenceM": 182,
+    "lat": 46.4257046,
+    "lon": 13.8148111,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Dolkova%20%C5%A1pica%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/2914618212"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm2143684695",
+    "name": "Mali Kanin",
+    "heightM": 2577,
+    "heightFt": 8455,
+    "prominenceM": 1387,
+    "lat": 46.3571964,
+    "lon": 13.4375803,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Mali%20Kanin%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/2143684695"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm363608488",
+    "name": "Kanjavec",
+    "heightM": 2569,
+    "heightFt": 8428,
+    "prominenceM": 404,
+    "lat": 46.3601085,
+    "lon": 13.8098203,
+    "region": "Julian Alps",
+    "difficulty": "yellow",
+    "difficultyReason": "A marked path over rocky high-alpine ground and scree; no real climbing but rough underfoot.",
+    "summary": "Kanjavec is a high summit in the heart of the Triglav Lakes plateau, west of Triglav. Its top gives a superb view of Triglav's north and west faces.",
+    "normalRoute": {
+      "start": "Usually from a hut on the Triglav plateau (e.g. Koča na Doliču or Zasavska koča na Prehodavcih)",
+      "parking": "Depends on the approach valley (Trenta, Bohinj or Krma)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "1-2 from the nearest hut",
+      "description": "Reach one of the high huts on the plateau, then follow the marked path over rocky ground to the summit. Most people climb it as part of a multi-day hut tour."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Huts are normally open from late June to September; snow can linger on high routes into July.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early and be off exposed ground by early afternoon",
+      "Old snow in gullies and on north sides until mid-summer",
+      "Navigation on the karst plateau in mist"
+    ],
+    "nearestTown": "Bohinj",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kanjavec"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/363608488"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "SI-osm10234455751",
+    "name": "Grintovec",
+    "heightM": 2558,
+    "heightFt": 8392,
+    "prominenceM": 1696,
+    "lat": 46.3571314,
+    "lon": 14.5354023,
+    "region": "Kamnik–Savinja Alps",
+    "difficulty": "yellow",
+    "difficultyReason": "Long, steep marked paths with loose scree near the top; easy hands-on in places but no protected climbing on the normal route.",
+    "summary": "Grintovec is the highest peak of the Kamnik–Savinja Alps, a big limestone mountain above the Kokra and Kamniška Bistrica valleys. Its summit looks over most of central Slovenia.",
+    "normalRoute": {
+      "start": "Kamniška Bistrica, or the Kokra valley (via Cojzova koča on Kokrsko sedlo)",
+      "parking": "Car park at Kamniška Bistrica, or in the Kokra valley",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "7-9",
+      "description": "Climb to Cojzova koča on Kokrsko sedlo, then follow the marked path up the scree-covered slopes to the summit. Return the same way, taking care on the loose scree."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Huts are normally open from late June to September; snow can linger on high routes into July.",
+    "hazards": [
+      "Loose scree",
+      "Stonefall, especially below other parties",
+      "Afternoon thunderstorms in summer: start early and be off exposed ground by early afternoon"
+    ],
+    "nearestTown": "Kamnik",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Grintovec"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/10234455751"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "SI-osm26864358",
+    "name": "Prisojnik",
+    "heightM": 2547,
+    "heightFt": 8356,
+    "prominenceM": 598,
+    "lat": 46.4247004,
+    "lon": 13.7697143,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Prisojnik"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/26864358"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm2914618216",
+    "name": "Dovški križ",
+    "heightM": 2542,
+    "heightFt": 8340,
+    "prominenceM": 191,
+    "lat": 46.440825,
+    "lon": 13.8422141,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Dov%C5%A1ki%20kri%C5%BE%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/2914618216"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm2959489693",
+    "name": "Jezerska Kočna",
+    "heightM": 2540,
+    "heightFt": 8333,
+    "prominenceM": 318,
+    "lat": 46.3587572,
+    "lon": 14.5219669,
+    "region": "Kamnik–Savinja Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ko%C4%8Dna"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/2959489693"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm1595165507",
+    "name": "Rjavina",
+    "heightM": 2532,
+    "heightFt": 8307,
+    "prominenceM": 277,
+    "lat": 46.3919168,
+    "lon": 13.8808316,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rjavina"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1595165507"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm4491766056",
+    "name": "Skuta",
+    "heightM": 2532,
+    "heightFt": 8307,
+    "prominenceM": 198,
+    "lat": 46.3632574,
+    "lon": 14.5577388,
+    "region": "Kamnik–Savinja Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Skuta"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/4491766056"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm1330277049",
+    "name": "Stenar",
+    "heightM": 2501,
+    "heightFt": 8205,
+    "prominenceM": 223,
+    "lat": 46.4079857,
+    "lon": 13.8185588,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Stenar"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1330277049"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm10200234739",
+    "name": "Vrh Žlebičev",
+    "heightM": 2486,
+    "heightFt": 8156,
+    "prominenceM": 167,
+    "lat": 46.4091004,
+    "lon": 13.7939646,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Vrh%20%C5%BDlebi%C4%8Dev%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/10200234739"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm2914618916",
+    "name": "Široka peč",
+    "heightM": 2477,
+    "heightFt": 8127,
+    "prominenceM": 189,
+    "lat": 46.4438381,
+    "lon": 13.8417104,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=%C5%A0iroka%20pe%C4%8D%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/2914618916"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm2376257108",
+    "name": "Špik",
+    "heightM": 2473,
+    "heightFt": 8114,
+    "prominenceM": 303,
+    "lat": 46.448813,
+    "lon": 13.8143473,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/%C5%A0pik"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/2376257108"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm1369757759",
+    "name": "Triglavski steber",
+    "heightM": 2470,
+    "heightFt": 8104,
+    "prominenceM": 205,
+    "lat": 46.3826875,
+    "lon": 13.8317845,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Triglav"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1369757759"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm2143684697",
+    "name": "Vrh Laške Planje",
+    "heightM": 2448,
+    "heightFt": 8031,
+    "prominenceM": 245,
+    "lat": 46.3441175,
+    "lon": 13.4442668,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Vrh%20La%C5%A1ke%20Planje%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/2143684697"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm5171115987",
+    "name": "Pelc nad Klonicami",
+    "heightM": 2443,
+    "heightFt": 8015,
+    "prominenceM": 293,
+    "lat": 46.4057204,
+    "lon": 13.6720607,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Pelc%20nad%20Klonicami%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/5171115987"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm2418090660",
+    "name": "Kukova špica",
+    "heightM": 2427,
+    "heightFt": 7963,
+    "prominenceM": 186,
+    "lat": 46.4475309,
+    "lon": 13.8548087,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Kukova%20%C5%A1pica%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/2418090660"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm2376255709",
+    "name": "Lipnica",
+    "heightM": 2417,
+    "heightFt": 7930,
+    "prominenceM": 168,
+    "lat": 46.4464823,
+    "lon": 13.8122333,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Lipnica%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/2376255709"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm5182200408",
+    "name": "Pihavec",
+    "heightM": 2417,
+    "heightFt": 7930,
+    "prominenceM": 242,
+    "lat": 46.3929118,
+    "lon": 13.8064705,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Pihavec%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/5182200408"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm2510809399",
+    "name": "Lopa",
+    "heightM": 2403,
+    "heightFt": 7884,
+    "prominenceM": 337,
+    "lat": 46.3703093,
+    "lon": 13.4942748,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Lopa%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/2510809399"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm363301055",
+    "name": "Veliko Špičje",
+    "heightM": 2398,
+    "heightFt": 7867,
+    "prominenceM": 376,
+    "lat": 46.3438701,
+    "lon": 13.7669612,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Veliko%20%C5%A0pi%C4%8Dje%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/363301055"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm9139683499",
+    "name": "Planjava - Zahodni vrh",
+    "heightM": 2397,
+    "heightFt": 7864,
+    "prominenceM": 528,
+    "lat": 46.3563883,
+    "lon": 14.6100406,
+    "region": "Kamnik–Savinja Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Planjava"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/9139683499"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm471529350",
+    "name": "Bovški Gamsovec",
+    "heightM": 2392,
+    "heightFt": 7848,
+    "prominenceM": 163,
+    "lat": 46.3982169,
+    "lon": 13.8126688,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Bov%C5%A1ki%20Gamsovec%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/471529350"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm2418090672",
+    "name": "Travnik",
+    "heightM": 2378,
+    "heightFt": 7802,
+    "prominenceM": 349,
+    "lat": 46.4289677,
+    "lon": 13.7129738,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Travnik%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/2418090672"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm3100005184",
+    "name": "Kotova špica",
+    "heightM": 2376,
+    "heightFt": 7795,
+    "prominenceM": 258,
+    "lat": 46.4353327,
+    "lon": 13.6837297,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Kotova%20%C5%A1pica%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/3100005184"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm1843185025",
+    "name": "Ojstrica",
+    "heightM": 2350,
+    "heightFt": 7710,
+    "prominenceM": 246,
+    "lat": 46.3639212,
+    "lon": 14.6372395,
+    "region": "Kamnik–Savinja Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ojstrica"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1843185025"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm1675512681",
+    "name": "Bavški Grintavec",
+    "heightM": 2347,
+    "heightFt": 7700,
+    "prominenceM": 372,
+    "lat": 46.3693436,
+    "lon": 13.6708609,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Bav%C5%A1ki%20Grintavec%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1675512681"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm1676708361",
+    "name": "Briceljk",
+    "heightM": 2346,
+    "heightFt": 7697,
+    "prominenceM": 366,
+    "lat": 46.3950132,
+    "lon": 13.6318875,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Briceljk%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1676708361"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm2510809383",
+    "name": "Velika Črnelska špica",
+    "heightM": 2334,
+    "heightFt": 7657,
+    "prominenceM": 202,
+    "lat": 46.3765619,
+    "lon": 13.5156618,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Velika%20%C4%8Crnelska%20%C5%A1pica%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/2510809383"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm2914618330",
+    "name": "Zadnji Vogel",
+    "heightM": 2327,
+    "heightFt": 7635,
+    "prominenceM": 160,
+    "lat": 46.3404465,
+    "lon": 13.7979168,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Zadnji%20Vogel%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/2914618330"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm5510746523",
+    "name": "Šite",
+    "heightM": 2308,
+    "heightFt": 7572,
+    "prominenceM": 184,
+    "lat": 46.423074,
+    "lon": 13.6916189,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=%C5%A0ite%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/5510746523"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm2914618221",
+    "name": "Gornja kopica",
+    "heightM": 2305,
+    "heightFt": 7562,
+    "prominenceM": 176,
+    "lat": 46.4364853,
+    "lon": 13.8472994,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Gornja%20kopica%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/2914618221"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm11962546130",
+    "name": "Frdamane police",
+    "heightM": 2281,
+    "heightFt": 7484,
+    "prominenceM": 180,
+    "lat": 46.4519699,
+    "lon": 13.8085204,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Frdamane%20police%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/11962546130"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm304095171",
+    "name": "Tosc",
+    "heightM": 2273,
+    "heightFt": 7457,
+    "prominenceM": 303,
+    "lat": 46.3567226,
+    "lon": 13.8683704,
+    "region": "Julian Alps",
+    "difficulty": "green",
+    "difficultyReason": "A marked path over grass and easy rock from the Pokljuka side; a straightforward high-mountain walk.",
+    "summary": "Tosc is a broad summit at the eastern edge of the Triglav massif, above the Pokljuka plateau. It has one of the best close views of Triglav for relatively little effort.",
+    "normalRoute": {
+      "start": "Rudno polje (Pokljuka) or Vodnikov dom",
+      "parking": "Rudno polje car park",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-6",
+      "description": "From Pokljuka follow the marked paths towards Vodnikov dom and up onto the grassy slopes of Tosc. Return the same way."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Huts are normally open from late June to September; snow can linger on high routes into July.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early and be off exposed ground by early afternoon"
+    ],
+    "nearestTown": "Bohinj",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tosc_(mountain)"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/304095171"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "SI-osm459740371",
+    "name": "Brana",
+    "heightM": 2253,
+    "heightFt": 7392,
+    "prominenceM": 328,
+    "lat": 46.3548859,
+    "lon": 14.5875496,
+    "region": "Kamnik–Savinja Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brana_(mountain)"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/459740371"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm26863438",
+    "name": "Krn",
+    "heightM": 2244,
+    "heightFt": 7362,
+    "prominenceM": 613,
+    "lat": 46.2662832,
+    "lon": 13.6589151,
+    "region": "Julian Alps",
+    "difficulty": "green",
+    "difficultyReason": "A long but straightforward marked path to a summit with a hut close by.",
+    "summary": "Krn is a prominent mountain above the Soča valley, best known as a front-line peak of the First World War Isonzo Front. Trenches, tunnels and memorials remain near its summit.",
+    "normalRoute": {
+      "start": "Planina Kuhinja, above Kobarid",
+      "parking": "Car park at Planina Kuhinja",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-6",
+      "description": "From Planina Kuhinja follow the marked path up grassy slopes to the Gomiščkovo zavetišče hut just below the summit, and on to the top. Return the same way."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "The summit hut is normally open in summer; the south-facing slopes are hot on summer afternoons.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early and be off exposed ground by early afternoon",
+      "War relics: do not enter unstable tunnels or touch old munitions"
+    ],
+    "nearestTown": "Kobarid",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Krn"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/26863438"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "SI-osm474857405",
+    "name": "Stol",
+    "heightM": 2237,
+    "heightFt": 7339,
+    "prominenceM": 1020,
+    "lat": 46.433999,
+    "lon": 14.1739772,
+    "region": "Karawanks",
+    "difficulty": "green",
+    "difficultyReason": "A long, steep marked path but no technical ground; the summit has a hut nearby.",
+    "summary": "Stol is the highest summit of the Karawanks, on the border between Slovenia and Austria. It towers over the Upper Sava valley and Lake Bled.",
+    "normalRoute": {
+      "start": "Završnica valley or Valvasorjev dom, above Žirovnica",
+      "parking": "Car parks in the Završnica valley or near Valvasorjev dom",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-7",
+      "description": "From Valvasorjev dom climb the marked path to Prešernova koča below the summit, then on to the top. Return the same way."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early and be off exposed ground by early afternoon",
+      "Strong winds on the border ridge"
+    ],
+    "nearestTown": "Žirovnica",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Stol_(Karawanks)"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/474857405"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "SI-osm13042711137",
+    "name": "Kalški greben",
+    "heightM": 2225,
+    "heightFt": 7300,
+    "prominenceM": 433,
+    "lat": 46.332239,
+    "lon": 14.5385633,
+    "region": "Kamnik–Savinja Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kalce_Ridge"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/13042711137"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm2914618315",
+    "name": "Vernar",
+    "heightM": 2216,
+    "heightFt": 7270,
+    "prominenceM": 193,
+    "lat": 46.3612048,
+    "lon": 13.8614735,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Vernar%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/2914618315"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm2513074861",
+    "name": "Rombon",
+    "heightM": 2208,
+    "heightFt": 7244,
+    "prominenceM": 324,
+    "lat": 46.3672956,
+    "lon": 13.5544036,
+    "region": "Julian Alps",
+    "difficulty": "yellow",
+    "difficultyReason": "Very long, steep ascent on marked paths with rocky sections near the top.",
+    "summary": "Rombon is a mountain above Bovec in the Soča valley, heavily fortified during the First World War. Trenches and caverns can still be seen along the route.",
+    "normalRoute": {
+      "start": "Bovec",
+      "parking": "Bovec",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "7-9",
+      "description": "From Bovec climb the long marked path past the war fortifications to the summit. The ascent is long and largely exposed to the sun."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early and be off exposed ground by early afternoon",
+      "Heat and little water on the south side",
+      "War relics: do not enter unstable tunnels"
+    ],
+    "nearestTown": "Bovec",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Rombon%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/2513074861"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "SI-osm2466988785",
+    "name": "Mrzla gora",
+    "heightM": 2203,
+    "heightFt": 7228,
+    "prominenceM": 212,
+    "lat": 46.3771654,
+    "lon": 14.5783248,
+    "region": "Kamnik–Savinja Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cold_Mountain_(Slovenia)"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/2466988785"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm474855258",
+    "name": "Kepa",
+    "heightM": 2145,
+    "heightFt": 7037,
+    "prominenceM": 709,
+    "lat": 46.5073622,
+    "lon": 13.9525151,
+    "region": "Karawanks",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mittagskogel"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/474855258"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm26863420",
+    "name": "Košutnikov turn",
+    "heightM": 2133,
+    "heightFt": 6998,
+    "prominenceM": 757,
+    "lat": 46.4464282,
+    "lon": 14.4101188,
+    "region": "Karawanks",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Ko%C5%A1utnikov%20turn%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/26863420"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm1936298585",
+    "name": "Mali Draški vrh",
+    "heightM": 2132,
+    "heightFt": 6995,
+    "prominenceM": 197,
+    "lat": 46.3629699,
+    "lon": 13.8915731,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Mali%20Dra%C5%A1ki%20vrh%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1936298585"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm26864845",
+    "name": "Storžič",
+    "heightM": 2132,
+    "heightFt": 6995,
+    "prominenceM": 657,
+    "lat": 46.3502354,
+    "lon": 14.4047511,
+    "region": "Kamnik–Savinja Alps",
+    "difficulty": "yellow",
+    "difficultyReason": "Steep marked paths with rocky steps; some routes have short protected sections.",
+    "summary": "Storžič is a shapely peak at the western end of the Kamnik–Savinja Alps, prominent from Kranj and the Ljubljana basin. It is one of the most popular mountains in Gorenjska.",
+    "normalRoute": {
+      "start": "Dom pod Storžičem (from Tržič), or the Jezerca side",
+      "parking": "Car park near Dom pod Storžičem",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-6",
+      "description": "Climb from Dom pod Storžičem on one of the marked paths to the summit. Choose the easiest-graded line in a current guide: some approaches have protected sections."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "",
+    "hazards": [
+      "Stonefall, especially below other parties",
+      "Afternoon thunderstorms in summer: start early and be off exposed ground by early afternoon"
+    ],
+    "nearestTown": "Tržič",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Stor%C5%BEi%C4%8D"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/26864845"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "SI-osm474860432",
+    "name": "Velika Baba",
+    "heightM": 2127,
+    "heightFt": 6978,
+    "prominenceM": 196,
+    "lat": 46.3793731,
+    "lon": 14.5559588,
+    "region": "Kamnik–Savinja Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Velika%20Baba%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/474860432"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm474863256",
+    "name": "Kordeževa glava",
+    "heightM": 2126,
+    "heightFt": 6975,
+    "prominenceM": 881,
+    "lat": 46.5003144,
+    "lon": 14.779998,
+    "region": "Karawanks",
+    "difficulty": "green",
+    "difficultyReason": "A short marked path from the hut on Peca to the summit.",
+    "summary": "Kordeževa glava is the highest point of Peca, a massif in the eastern Karawanks on the border with Austria. Legend says King Matjaž sleeps inside the mountain.",
+    "normalRoute": {
+      "start": "Koča na Peci (from Mežica)",
+      "parking": "Parking below Koča na Peci",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2-3",
+      "description": "From the parking area walk up to Koča na Peci, then follow the marked path to the summit. Return the same way."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early and be off exposed ground by early afternoon"
+    ],
+    "nearestTown": "Mežica",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Korde%C5%BEeva%20glava%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/474863256"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "SI-osm2418090673",
+    "name": "Trentski Pelc",
+    "heightM": 2116,
+    "heightFt": 6942,
+    "prominenceM": 320,
+    "lat": 46.3860889,
+    "lon": 13.7095943,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Trentski%20Pelc%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/2418090673"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm3849384685",
+    "name": "Velika Zelenica",
+    "heightM": 2114,
+    "heightFt": 6936,
+    "prominenceM": 244,
+    "lat": 46.3611717,
+    "lon": 14.6673557,
+    "region": "Kamnik–Savinja Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Velika%20Zelenica%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/3849384685"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm1330277041",
+    "name": "Kladivo",
+    "heightM": 2094,
+    "heightFt": 6870,
+    "prominenceM": 220,
+    "lat": 46.437301,
+    "lon": 14.3439771,
+    "region": "Karawanks",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Kladivo%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1330277041"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm8942557424",
+    "name": "Srebrnjak",
+    "heightM": 2092,
+    "heightFt": 6864,
+    "prominenceM": 169,
+    "lat": 46.3787371,
+    "lon": 13.6991552,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Srebrnjak%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/8942557424"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm1330277050",
+    "name": "Veliki vrh",
+    "heightM": 2088,
+    "heightFt": 6850,
+    "prominenceM": 172,
+    "lat": 46.4306629,
+    "lon": 14.309553,
+    "region": "Karawanks",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Veliki%20vrh%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1330277050"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm1369928139",
+    "name": "Tolminski Kuk",
+    "heightM": 2086,
+    "heightFt": 6844,
+    "prominenceM": 280,
+    "lat": 46.2605885,
+    "lon": 13.7569367,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Tolminski%20Kuk%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1369928139"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm2402201041",
+    "name": "Krofička",
+    "heightM": 2083,
+    "heightFt": 6834,
+    "prominenceM": 308,
+    "lat": 46.3745707,
+    "lon": 14.6450274,
+    "region": "Kamnik–Savinja Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Krofi%C4%8Dka"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/2402201041"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm2418090685",
+    "name": "Zadnjiški Ozebnik",
+    "heightM": 2083,
+    "heightFt": 6834,
+    "prominenceM": 449,
+    "lat": 46.3690894,
+    "lon": 13.782333,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Zadnji%C5%A1ki%20Ozebnik%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/2418090685"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm1594993025",
+    "name": "Raduha",
+    "heightM": 2062,
+    "heightFt": 6765,
+    "prominenceM": 797,
+    "lat": 46.4099488,
+    "lon": 14.7376934,
+    "region": "Kamnik–Savinja Alps",
+    "difficulty": "yellow",
+    "difficultyReason": "Steep marked paths with rocky sections; the direct routes have protected passages.",
+    "summary": "Raduha is the easternmost high peak of the Kamnik–Savinja Alps, above the Upper Savinja valley. Its summit gives views east into Styria and Carinthia.",
+    "normalRoute": {
+      "start": "Koča na Loki pod Raduho (from Luče) or Koča na Grohatu",
+      "parking": "Parking below the huts (forest roads)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "4-6",
+      "description": "From one of the huts follow the marked path to the summit. Choose the easiest-graded line in a current guide."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "",
+    "hazards": [
+      "Stonefall, especially below other parties",
+      "Afternoon thunderstorms in summer: start early and be off exposed ground by early afternoon"
+    ],
+    "nearestTown": "Luče",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Raduha_(mountain)"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1594993025"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "SI-osm4208908065",
+    "name": "Veliki vrh",
+    "heightM": 2060,
+    "heightFt": 6759,
+    "prominenceM": 513,
+    "lat": 46.4216784,
+    "lon": 14.2297565,
+    "region": "Karawanks",
+    "difficulty": "green",
+    "difficultyReason": "Marked paths along a grassy ridge; steep in places but no technical ground.",
+    "summary": "Veliki vrh is the highest point of Begunjščica, a long grassy ridge in the Karawanks above Begunje and Tržič. It is a popular walk with views over the Julian Alps.",
+    "normalRoute": {
+      "start": "Ljubelj pass or Roblekov dom (from Begunje)",
+      "parking": "Car park at the Ljubelj pass or below Roblekov dom",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "4-5",
+      "description": "From Roblekov dom or the Ljubelj side follow the marked paths onto the ridge and along it to Veliki vrh."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
+    },
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early and be off exposed ground by early afternoon",
+      "Steep grass, slippery when wet"
+    ],
+    "nearestTown": "Tržič",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Begunj%C5%A1%C4%8Dica"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/4208908065"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "SI-osm1369928071",
+    "name": "Vrh nad Škrbino",
+    "heightM": 2054,
+    "heightFt": 6739,
+    "prominenceM": 165,
+    "lat": 46.2544636,
+    "lon": 13.7800602,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Vrh%20nad%20%C5%A0krbino%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1369928071"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm10159978179",
+    "name": "Kucerji",
+    "heightM": 2045,
+    "heightFt": 6709,
+    "prominenceM": 401,
+    "lat": 46.3971884,
+    "lon": 13.5677767,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Kucerji%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/10159978179"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm1595165486",
+    "name": "Veliki Lemež",
+    "heightM": 2035,
+    "heightFt": 6677,
+    "prominenceM": 186,
+    "lat": 46.2883751,
+    "lon": 13.6734877,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Veliki%20Leme%C5%BE%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1595165486"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm3889296711",
+    "name": "Mala glava",
+    "heightM": 2031,
+    "heightFt": 6663,
+    "prominenceM": 331,
+    "lat": 46.4392312,
+    "lon": 14.2156921,
+    "region": "Karawanks",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Mala%20glava%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/3889296711"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm5531281406",
+    "name": "Gorenjski turnc",
+    "heightM": 2016,
+    "heightFt": 6614,
+    "prominenceM": 173,
+    "lat": 46.3847518,
+    "lon": 13.8347,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Gorenjski%20turnc%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/5531281406"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm2377793271",
+    "name": "Debela peč",
+    "heightM": 2014,
+    "heightFt": 6608,
+    "prominenceM": 226,
+    "lat": 46.3906244,
+    "lon": 13.933402,
+    "region": "Julian Alps",
+    "difficulty": "green",
+    "difficultyReason": "A marked path from the Pokljuka plateau via Blejska koča; straightforward walking.",
+    "summary": "Debela peč is a broad limestone summit on the eastern edge of the Julian Alps, above the Pokljuka plateau. It is a classic viewpoint over Triglav and the Krma valley.",
+    "normalRoute": {
+      "start": "Pokljuka plateau (e.g. Rudno polje or near Lipanca)",
+      "parking": "Car parks on the Pokljuka plateau",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "4-5",
+      "description": "From the Pokljuka plateau walk to Blejska koča na Lipanci, then up the marked path to the summit. Return the same way."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early and be off exposed ground by early afternoon",
+      "Steep drops on the north side of the summit"
+    ],
+    "nearestTown": "Bled",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Debela%20pe%C4%8D%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/2377793271"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "SI-osm1595165450",
+    "name": "Velika Baba",
+    "heightM": 2013,
+    "heightFt": 6604,
+    "prominenceM": 182,
+    "lat": 46.2946246,
+    "lon": 13.7082713,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Velika%20Baba%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1595165450"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm826487944",
+    "name": "Mahavšček",
+    "heightM": 2005,
+    "heightFt": 6578,
+    "prominenceM": 168,
+    "lat": 46.2773744,
+    "lon": 13.7362383,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Mahav%C5%A1%C4%8Dek%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/826487944"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  }
+]

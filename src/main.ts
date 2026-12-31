@@ -34,7 +34,8 @@ L.tileLayer("https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png", {
     'Map data: &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, ' +
     '<a href="http://viewfinderpanoramas.org">SRTM</a> | Map style: &copy; <a href="https://opentopomap.org">OpenTopoMap</a> ' +
     '(<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC-BY-SA</a>) | Borders: <a href="https://www.naturalearthdata.com">Natural Earth</a> | ' +
-    'UK hills: <a href="https://www.hills-database.co.uk">DoBIH</a> (CC BY 4.0)',
+    'UK and Irish hills: <a href="https://www.hills-database.co.uk">DoBIH</a> (CC BY 4.0) | ' +
+    'Alpine prominence: <a href="https://registry.opendata.aws/copernicus-dem/">Copernicus DEM</a> (&copy; DLR, Airbus; EU/ESA)',
 }).addTo(map);
 
 // ---------- State ----------
@@ -142,7 +143,7 @@ async function enterCountry(iso: string, bounds?: L.LatLngBounds | null, opts: {
   if (!map.hasLayer(clusterLayer)) map.addLayer(clusterLayer);
   document.body.classList.add("in-country");
   const cfg = configByIso.get(iso)!;
-  const rule = [cfg.minHeightFt ? `${cfg.minHeightFt.toLocaleString()} ft+` : "", cfg.minProminenceM ? `${cfg.minProminenceM} m prominence` : ""].filter(Boolean).join(", ");
+  const rule = [cfg.minHeightFt ? `${cfg.minHeightFt.toLocaleString()} ft+` : cfg.minHeightM ? `${cfg.minHeightM.toLocaleString()} m+` : "", cfg.minProminenceM ? `${cfg.minProminenceM} m prominence` : ""].filter(Boolean).join(", ");
   setStatus(`${cfg.name}: ${list.length} mountains${rule ? ` (${rule})` : ""}. Click a peak for details.`);
 }
 

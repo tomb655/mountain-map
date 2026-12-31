@@ -1,0 +1,16 @@
+{
+  "_comment": "OSM peaks have no curated hill page, so the source page is the OSM node. ARSO (Slovenian Environment Agency) publishes the official mountain forecast.",
+  "sourcePage": {
+    "label": "OpenStreetMap peak",
+    "urlTemplate": "https://www.openstreetmap.org/node/{osmNodeId}"
+  },
+  "weatherAreas": {
+    "arso": {
+      "label": "ARSO mountain forecast",
+      "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+    }
+  },
+  "weatherDefault": [
+    "arso"
+  ]
+}
