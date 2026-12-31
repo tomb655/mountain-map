@@ -1,0 +1,381 @@
+{
+  "_meta": { "contentSource": "ai-drafted", "lastUpdated": "2026-12-31", "sections": "04B, 05A, 05B: Ben Alder, Corrour, Loch Laggan, Drumochter" },
+  "GB-345": {
+    "difficulty": "yellow",
+    "difficultyReason": "Very long and remote, with a choice of steep ridge routes; the Leachas ridges involve easy scrambling.",
+    "summary": "Ben Alder is a huge, remote plateau mountain above Loch Ericht, one of the most isolated Munros in the central Highlands. It is famous for Cluny's Cage, where Bonnie Prince Charlie hid in 1746.",
+    "normalRoute": {
+      "start": "Dalwhinnie (or Corrour station)",
+      "parking": "Parking near Dalwhinnie station",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "10-12 (less with a bike to Loch Pattack)",
+      "description": "Walk or cycle the track along Loch Ericht to Loch Pattack, then continue to the Culra area. Climb the Long Leachas ridge onto the plateau and walk to the summit, then descend via the Bealach Breabag or over Beinn Bheoil. Many people split the trip with a night out."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "Culra bothy has been closed; check the Mountain Bothies Association for current status before relying on any shelter.",
+    "hazards": ["Remote: help is many hours away", "Huge plateau where navigation is hard in mist", "Cornices on the corrie rims in winter"],
+    "nearestTown": "Dalwhinnie"
+  },
+  "GB-354": {
+    "difficulty": "yellow",
+    "difficultyReason": "Long and remote; usually combined with Ben Alder.",
+    "summary": "Beinn Bheoil is a long ridge east of Ben Alder, rising above Loch Ericht. It is normally climbed together with Ben Alder on the long day from Dalwhinnie.",
+    "normalRoute": {
+      "start": "Dalwhinnie",
+      "parking": "Parking near Dalwhinnie station",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "10-12 (with Ben Alder)",
+      "description": "From the Bealach Breabag between Ben Alder and Beinn Bheoil, climb north-east along the ridge to the summit. Descend the north ridge towards Culra and Loch Pattack."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Remote", "Long day"],
+    "nearestTown": "Dalwhinnie"
+  },
+  "GB-346": {
+    "difficulty": "yellow",
+    "difficultyReason": "Long and remote; the popular Lancet Edge approach is an easy scramble.",
+    "summary": "Geal-charn (Ben Alder Forest) is the highest of the group of four Munros west of Culra, linked to Ben Alder by the Bealach Dubh. Its eastern ridge, the Lancet Edge, is one of the finest approaches in the area.",
+    "normalRoute": {
+      "start": "Dalwhinnie (via Loch Pattack)",
+      "parking": "Parking near Dalwhinnie station",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "10-12 (group of four)",
+      "description": "From the Culra area, climb onto the Lancet Edge and follow it to Sgor Iutharn and onto Geal-charn's plateau. Continue west to Aonach Beag and Beinn Eibhinn, then return over Carn Dearg."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Remote", "Flat summit plateau in mist"],
+    "nearestTown": "Dalwhinnie"
+  },
+  "GB-347": {
+    "difficulty": "yellow",
+    "difficultyReason": "Remote, reached on a long day from Dalwhinnie or Corrour.",
+    "summary": "Aonach Beag (Ben Alder Forest) is a central summit of the Geal-charn group west of Ben Alder. It is usually climbed on a long traverse of the group.",
+    "normalRoute": {
+      "start": "Dalwhinnie or Corrour station",
+      "parking": "Parking near Dalwhinnie station",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "10-12 (group of four)",
+      "description": "Reached along the ridge between Geal-charn and Beinn Eibhinn, crossing a narrow-ish bealach. Continue to Beinn Eibhinn or return to Geal-charn."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Remote", "Steep north face"],
+    "nearestTown": "Dalwhinnie"
+  },
+  "GB-348": {
+    "difficulty": "yellow",
+    "difficultyReason": "Remote; usually the furthest summit of a long day.",
+    "summary": "Beinn Eibhinn is the western end of the Ben Alder Forest group, overlooking Loch Ossian. It can be reached from Corrour station or as the far end of the traverse from Dalwhinnie.",
+    "normalRoute": {
+      "start": "Corrour station or Dalwhinnie",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "8-12",
+      "description": "From Corrour, walk to the east end of Loch Ossian and climb the long south-west ridge. From Dalwhinnie, reach it along the ridge from Aonach Beag."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "Corrour has no road access: plan around train times.",
+    "hazards": ["Remote", "Navigation in mist"],
+    "nearestTown": "Fort William (by train to Corrour)"
+  },
+  "GB-352": {
+    "difficulty": "yellow",
+    "difficultyReason": "Remote; long approach from Dalwhinnie.",
+    "summary": "Carn Dearg (Ben Alder Forest) is the northern outlier of the Geal-charn group, above Loch Pattack. It is often the last summit of the group of four before returning to Culra.",
+    "normalRoute": {
+      "start": "Dalwhinnie (via Loch Pattack)",
+      "parking": "Parking near Dalwhinnie station",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "10-12 (group of four)",
+      "description": "From Geal-charn's plateau, follow the ridge north-east to Carn Dearg, then descend east towards Culra and the Loch Pattack track."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Remote", "Boggy return"],
+    "nearestTown": "Dalwhinnie"
+  },
+  "GB-364": {
+    "difficulty": "green",
+    "difficultyReason": "Short, easy climb from Corrour station on grassy slopes.",
+    "summary": "Beinn na Lap is a rounded hill above Loch Ossian, reached from Corrour station on the West Highland Line. Starting high on Rannoch Moor, it is one of the easiest Munros to climb, though only accessible by train or long walk.",
+    "normalRoute": {
+      "start": "Corrour station",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "4-5",
+      "description": "Walk the track towards Loch Ossian, then climb the broad south-west slopes to the summit ridge. Return the same way in time for the train."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "No road access: plan around train times.",
+    "hazards": ["Boggy ground", "Missing the last train"],
+    "nearestTown": "Fort William (by train to Corrour)"
+  },
+  "GB-361": {
+    "difficulty": "green",
+    "difficultyReason": "Grassy slopes and ridges from Corrour; remote but straightforward.",
+    "summary": "Sgor Gaibhre is a broad hill east of Loch Ossian on the edge of Rannoch Moor. It is usually climbed with Carn Dearg from Corrour station.",
+    "normalRoute": {
+      "start": "Corrour station",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-7 (with Carn Dearg)",
+      "description": "Climb Carn Dearg from the Road to the Isles path, then follow the ridge north-east over the Mam Ban bealach to Sgor Gaibhre. Descend to Loch Ossian."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "No road access: plan around train times.",
+    "hazards": ["Boggy ground", "Missing the last train"],
+    "nearestTown": "Fort William (by train to Corrour)"
+  },
+  "GB-363": {
+    "difficulty": "green",
+    "difficultyReason": "Grassy slopes from the Road to the Isles path.",
+    "summary": "Carn Dearg (Corrour) is a grassy hill east of Corrour station overlooking Loch Ossian and Rannoch Moor. It is usually paired with Sgor Gaibhre.",
+    "normalRoute": {
+      "start": "Corrour station",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-7 (with Sgor Gaibhre)",
+      "description": "Follow the Road to the Isles path east from Corrour, then climb the grassy south-west ridge to the summit. Continue to Sgor Gaibhre."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "No road access: plan around train times.",
+    "hazards": ["Boggy ground"],
+    "nearestTown": "Fort William (by train to Corrour)"
+  },
+  "GB-351": {
+    "difficulty": "green",
+    "difficultyReason": "Grassy slopes from Fersit; boggy lower ground.",
+    "summary": "Chno Dearg is a broad hill east of Loch Treig, climbed from Fersit. It is normally combined with Stob Coire Sgriodain.",
+    "normalRoute": {
+      "start": "Fersit, near Tulloch station",
+      "parking": "Car park near Fersit",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-7 (with Stob Coire Sgriodain)",
+      "description": "Cross boggy moorland south-east from Fersit and climb the broad north-west slopes of Chno Dearg. Traverse west over Meall Garbh to Stob Coire Sgriodain and descend its north ridge."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Boggy approach"],
+    "nearestTown": "Spean Bridge"
+  },
+  "GB-356": {
+    "difficulty": "green",
+    "difficultyReason": "A knolly, rocky ridge but no scrambling on the usual route.",
+    "summary": "Stob Coire Sgriodain is a rocky hill above Loch Treig and the West Highland railway. It is usually climbed with Chno Dearg from Fersit.",
+    "normalRoute": {
+      "start": "Fersit, near Tulloch station",
+      "parking": "Car park near Fersit",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-7 (with Chno Dearg)",
+      "description": "Climb the knolly north ridge from Fersit to the summit, then continue south-east to Chno Dearg. Return across the moor to Fersit."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Knolly ground confusing in mist"],
+    "nearestTown": "Spean Bridge"
+  },
+  "GB-349": {
+    "difficulty": "green",
+    "difficultyReason": "Track and path approaches; steep, bouldery final slopes.",
+    "summary": "Beinn a' Chlachair is a bulky hill south of Loch Laggan with a fine north-east corrie. It is usually climbed with Geal Charn and Creag Pitridh in a round from Moy.",
+    "normalRoute": {
+      "start": "Moy, A86 by Loch Laggan",
+      "parking": "Parking near the Moy Lodge track on the A86",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "8-9 (round of three)",
+      "description": "Follow the track past Lochan na h-Earba, then climb Beinn a' Chlachair by its north-east ridge. Cross to Geal Charn and Creag Pitridh and return to the track."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Boulder fields", "Cornices on the north-east corrie in winter"],
+    "nearestTown": "Newtonmore"
+  },
+  "GB-350": {
+    "difficulty": "green",
+    "difficultyReason": "Stalkers' paths and broad slopes.",
+    "summary": "Geal Charn (Laggan) is a broad, flat-topped hill between Beinn a' Chlachair and Creag Pitridh. It is usually climbed in a round of all three from Moy.",
+    "normalRoute": {
+      "start": "Moy, A86 by Loch Laggan",
+      "parking": "Parking near the Moy Lodge track on the A86",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "8-9 (round of three)",
+      "description": "From the bealach with Creag Pitridh, climb the broad slopes to the flat summit plateau. Continue south-west to Beinn a' Chlachair or return the same way."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Flat plateau in mist"],
+    "nearestTown": "Newtonmore"
+  },
+  "GB-367": {
+    "difficulty": "green",
+    "difficultyReason": "A short, steep climb on grass from the bealach.",
+    "summary": "Creag Pitridh is a small, rocky-topped Munro above Lochan na h-Earba. It is one of the smallest Munros and is usually added to Geal Charn.",
+    "normalRoute": {
+      "start": "Moy, A86 by Loch Laggan",
+      "parking": "Parking near the Moy Lodge track on the A86",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "8-9 (round of three)",
+      "description": "From the bealach with Geal Charn, climb west to the summit. Descend back to the bealach and down the stalkers' path to the track."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Steep slopes on the west side"],
+    "nearestTown": "Newtonmore"
+  },
+  "GB-383": {
+    "difficulty": "green",
+    "difficultyReason": "Grassy, rounded hills from a high start on the A9.",
+    "summary": "Beinn Udlamain is the highest of the Drumochter hills west of the A9 pass. It is usually climbed in a round with Sgairneach Mhor, A' Mharconaich and Geal-charn.",
+    "normalRoute": {
+      "start": "Drumochter Pass, A9 (lay-by near the Allt Coire Dhomhain)",
+      "parking": "Lay-by on the A9 at Drumochter",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-8 (round of four)",
+      "description": "Follow the track up Coire Dhomhain, climb Sgairneach Mhor, then follow the broad ridge west and north along a fence line to Beinn Udlamain, A' Mharconaich and Geal-charn. Descend to Balsporran Cottages and walk back."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep", "Oct"],
+    "seasonNotes": "A popular easy winter round in good conditions, but very exposed to wind.",
+    "hazards": ["Featureless plateaus in mist", "Exposed to strong winds"],
+    "nearestTown": "Dalwhinnie"
+  },
+  "GB-384": {
+    "difficulty": "green",
+    "difficultyReason": "Track and grassy slopes; short.",
+    "summary": "Sgairneach Mhor is a broad hill above the Drumochter Pass, with a steep corrie facing the A9. It is often the first summit of the Drumochter west round.",
+    "normalRoute": {
+      "start": "Drumochter Pass, A9",
+      "parking": "Lay-by on the A9 at Drumochter",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "3-4 (alone)",
+      "description": "Walk up the track into Coire Dhomhain and climb the grassy slopes north-west to the summit. Continue to Beinn Udlamain or return the same way."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep", "Oct"],
+    "seasonNotes": "",
+    "hazards": ["Cornice above the north-east corrie in winter"],
+    "nearestTown": "Dalwhinnie"
+  },
+  "GB-386": {
+    "difficulty": "green",
+    "difficultyReason": "Grassy ridges with a path.",
+    "summary": "A' Mharconaich is a flat-topped hill west of the Drumochter Pass, named 'the horse place'. It sits between Beinn Udlamain and Geal-charn.",
+    "normalRoute": {
+      "start": "Balsporran Cottages, A9",
+      "parking": "Parking near Balsporran Cottages",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "4-5 (with Geal-charn)",
+      "description": "Cross the railway at Balsporran and climb to the bealach between Geal-charn and A' Mharconaich, then climb south-west to the summit."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep", "Oct"],
+    "seasonNotes": "",
+    "hazards": ["Featureless ground in mist"],
+    "nearestTown": "Dalwhinnie"
+  },
+  "GB-392": {
+    "difficulty": "green",
+    "difficultyReason": "A short, easy ascent from Balsporran.",
+    "summary": "Geal-charn (Drumochter) is a rounded, stony hill above Balsporran Cottages. It is one of the quickest Munros to climb from the A9.",
+    "normalRoute": {
+      "start": "Balsporran Cottages, A9",
+      "parking": "Parking near Balsporran Cottages",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "3-4",
+      "description": "Cross the railway and follow the path up the Allt Beul an Sporain, then climb the north-east ridge to the summit. Return the same way, or continue to A' Mharconaich."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep", "Oct"],
+    "seasonNotes": "",
+    "hazards": ["Stony, featureless summit in mist"],
+    "nearestTown": "Dalwhinnie"
+  },
+  "GB-388": {
+    "difficulty": "green",
+    "difficultyReason": "Track and path to a rounded summit.",
+    "summary": "Meall Chuaich is an isolated rounded hill east of the A9 near Dalwhinnie, above Loch Cuaich. It is a straightforward climb on a hydro track and path.",
+    "normalRoute": {
+      "start": "Cuaich, A9 south of Dalwhinnie",
+      "parking": "Lay-by on the A9 near Cuaich",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "4-5",
+      "description": "Follow the aqueduct track to Loch Cuaich, then a path up the steep west slopes to the summit cairn. Return the same way."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep", "Oct"],
+    "seasonNotes": "",
+    "hazards": ["Exposed to strong winds"],
+    "nearestTown": "Dalwhinnie"
+  },
+  "GB-389": {
+    "difficulty": "green",
+    "difficultyReason": "A track and broad moorland plateau.",
+    "summary": "Carn na Caim is a flat, rounded hill on the plateau east of the Drumochter Pass. It is usually combined with A' Bhuidheanach Bheag.",
+    "normalRoute": {
+      "start": "A9 near Balsporran / Drumochter (old quarry track)",
+      "parking": "Lay-by on the A9 near the quarry track",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-6 (with A' Bhuidheanach Bheag)",
+      "description": "Climb the quarry track onto the plateau, then follow the broad ridge north to Carn na Caim. Return south across the plateau to A' Bhuidheanach Bheag."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep", "Oct"],
+    "seasonNotes": "",
+    "hazards": ["Featureless plateau in mist", "Peat hags"],
+    "nearestTown": "Dalwhinnie"
+  },
+  "GB-390": {
+    "difficulty": "green",
+    "difficultyReason": "A track and broad moorland plateau.",
+    "summary": "A' Bhuidheanach Bheag is a flat hill on the plateau east of the Drumochter Pass. It is usually combined with Carn na Caim.",
+    "normalRoute": {
+      "start": "A9 near Drumochter (old quarry track)",
+      "parking": "Lay-by on the A9 near the quarry track",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-6 (with Carn na Caim)",
+      "description": "Climb the quarry track onto the plateau and head south over peat hags and a fence line to the summit trig point."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep", "Oct"],
+    "seasonNotes": "",
+    "hazards": ["Featureless plateau in mist", "Peat hags"],
+    "nearestTown": "Dalwhinnie"
+  }
+}

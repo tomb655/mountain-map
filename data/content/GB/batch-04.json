@@ -1,0 +1,345 @@
+{
+  "_meta": { "contentSource": "ai-drafted", "lastUpdated": "2026-12-31", "sections": "04A: Nevis range, Grey Corries, Easains, Mamores" },
+  "GB-279": {
+    "difficulty": "green",
+    "difficultyReason": "Reached across Aonach Mor's broad plateau; steep slopes nearby but no scrambling on the usual route.",
+    "summary": "Aonach Beag is the higher of the two Aonachs east of Ben Nevis, a broad dome with steep cliffs on its north and east sides. It is usually climbed with Aonach Mor using the Nevis Range gondola.",
+    "normalRoute": {
+      "start": "Nevis Range gondola, Torlundy (or Glen Nevis via Steall)",
+      "parking": "Nevis Range car park",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-7 (with Aonach Mor, using the gondola)",
+      "description": "From the top gondola station, climb the ski area to Aonach Mor's summit plateau, then follow its edge south to the bealach and up to Aonach Beag. Return the same way."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "Check the gondola's operating times. Huge cornices form on the summit edges in winter.",
+    "hazards": ["Cornices and cliff edges close to the summit", "Featureless plateau in mist"],
+    "nearestTown": "Fort William"
+  },
+  "GB-281": {
+    "difficulty": "green",
+    "difficultyReason": "Paths and ski slopes from the gondola onto a broad plateau.",
+    "summary": "Aonach Mor carries the Nevis Range ski area on its northern slopes, and the gondola makes it one of the easiest big Munros to reach. Its long summit plateau has cliffs on the east side.",
+    "normalRoute": {
+      "start": "Nevis Range gondola, Torlundy",
+      "parking": "Nevis Range car park",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "3-4 (from the gondola)",
+      "description": "Take the gondola, then walk up beside the ski tows and onto the summit plateau. Follow the plateau south to the cairn. Return the same way."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "Without the gondola, add a steep forest climb of about 600 m.",
+    "hazards": ["Cliffs and cornices on the east side of the plateau", "Ski infrastructure in winter"],
+    "nearestTown": "Fort William"
+  },
+  "GB-282": {
+    "difficulty": "yellow",
+    "difficultyReason": "Usually linked to Ben Nevis by the Carn Mor Dearg Arete, a narrow bouldery ridge with easy hands-on moves.",
+    "summary": "Carn Mor Dearg is Ben Nevis's shapely neighbour, joined to it by the elegant Carn Mor Dearg (CMD) Arete. Climbing it gives the finest walking route up Ben Nevis and superb views of the north face.",
+    "normalRoute": {
+      "start": "North Face car park, Torlundy",
+      "parking": "Forestry 'North Face' car park at Torlundy",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "9-11 (with Ben Nevis)",
+      "description": "Walk up the Allt a' Mhuilinn path, then climb east onto Carn Beag Dearg and follow the ridge over Carn Dearg Meadhonach to Carn Mor Dearg. Cross the CMD Arete to Ben Nevis and descend the Mountain Track to Glen Nevis."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "In winter the arete is a mountaineering route needing axe, crampons and experience.",
+    "hazards": ["Steep drops on both sides of the arete", "Long day with no easy escape once on the arete", "Ben Nevis summit navigation in mist"],
+    "nearestTown": "Fort William"
+  },
+  "GB-285": {
+    "difficulty": "green",
+    "difficultyReason": "Long walk on a path along a rough quartzite ridge; no real scrambling.",
+    "summary": "Stob Choire Claurigh is the highest of the Grey Corries, a long ridge of pale quartzite east of the Aonachs. It is the usual first summit of the Grey Corries traverse from Spean Bridge.",
+    "normalRoute": {
+      "start": "Coirechoille, near Spean Bridge",
+      "parking": "Small parking area near Coirechoille at the end of the Corriechoille road",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "8-10 (Grey Corries traverse)",
+      "description": "Follow the track towards the Lairig Leacach, then climb the north-east ridge to Stob Choire Claurigh. Traverse west along the quartzite ridge over Stob Coire an Laoigh and descend north back towards the forest and Coirechoille."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Blocky quartzite is slippery when wet", "Long ridge with few escape routes"],
+    "nearestTown": "Spean Bridge"
+  },
+  "GB-289": {
+    "difficulty": "green",
+    "difficultyReason": "On the Grey Corries ridge path; rough but not technical.",
+    "summary": "Stob Coire an Laoigh is the western main summit of the Grey Corries ridge. It is usually reached on the traverse from Stob Choire Claurigh.",
+    "normalRoute": {
+      "start": "Coirechoille, near Spean Bridge",
+      "parking": "Small parking area near Coirechoille",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "8-10 (Grey Corries traverse)",
+      "description": "Follow the Grey Corries ridge west from Stob Choire Claurigh over several tops to Stob Coire an Laoigh, then descend its north ridge to the Allt Choimhlidh and back to Coirechoille."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Long ridge with few escape routes"],
+    "nearestTown": "Spean Bridge"
+  },
+  "GB-296": {
+    "difficulty": "yellow",
+    "difficultyReason": "Remote, with a narrow and steep ridge at the end of the Grey Corries.",
+    "summary": "Sgurr Choinnich Mor is the separated western end of the Grey Corries, a fine pointed peak above Glen Nevis. It is usually added to the Grey Corries traverse or climbed from Glen Nevis.",
+    "normalRoute": {
+      "start": "Coirechoille (as an extension of the Grey Corries) or Glen Nevis via Steall",
+      "parking": "Small parking area near Coirechoille, or the Glen Nevis road-end car park",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "9-11 (with the Grey Corries)",
+      "description": "From Stob Coire an Laoigh descend west over Stob Coire Easain (Grey Corries top) to the bealach and climb the narrow ridge to Sgurr Choinnich Mor. Return to the bealach and descend north, or descend south into Glen Nevis."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Narrow ridge with steep drops", "Long, remote day"],
+    "nearestTown": "Spean Bridge"
+  },
+  "GB-314": {
+    "difficulty": "green",
+    "difficultyReason": "Steep, stony slopes and a path from the Lairig Leacach; no scrambling.",
+    "summary": "Stob Ban (Grey Corries) is a pale quartzite cone at the east end of the Grey Corries, above the Lairig Leacach bothy. It is often climbed on its own or added to Stob Choire Claurigh.",
+    "normalRoute": {
+      "start": "Coirechoille, near Spean Bridge",
+      "parking": "Small parking area near Coirechoille",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-7",
+      "description": "Walk the track through the Lairig Leacach to the bothy, then climb the north ridge to the summit. Return the same way, or continue to Stob Choire Claurigh."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Loose quartzite scree"],
+    "nearestTown": "Spean Bridge"
+  },
+  "GB-290": {
+    "difficulty": "green",
+    "difficultyReason": "Paths and grassy and stony ridges above Loch Treig.",
+    "summary": "Stob Coire Easain is the higher of the 'Easains', a pair of Munros above the west shore of Loch Treig. It is usually climbed with Stob a' Choire Mheadhoin from Fersit.",
+    "normalRoute": {
+      "start": "Fersit, near Tulloch station",
+      "parking": "Car park near Fersit",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-8 (with Stob a' Choire Mheadhoin)",
+      "description": "Climb the long north-east ridge from Fersit over Meall Cian Dearg to Stob a' Choire Mheadhoin, then continue south-west to Stob Coire Easain. Return the same way."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Steep slopes on the west side"],
+    "nearestTown": "Spean Bridge"
+  },
+  "GB-292": {
+    "difficulty": "green",
+    "difficultyReason": "A long ridge with a path; a short rocky step on Meall Cian Dearg is easy.",
+    "summary": "Stob a' Choire Mheadhoin is the northern Easain, a long ridge rising from Fersit above Loch Treig. It is normally combined with Stob Coire Easain.",
+    "normalRoute": {
+      "start": "Fersit, near Tulloch station",
+      "parking": "Car park near Fersit",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-8 (with Stob Coire Easain)",
+      "description": "Follow the track south from Fersit, then climb onto the north-east ridge and follow it over Meall Cian Dearg to the summit."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Rocky step on Meall Cian Dearg when icy"],
+    "nearestTown": "Spean Bridge"
+  },
+  "GB-295": {
+    "difficulty": "green",
+    "difficultyReason": "A steep but clear path from Glen Nevis; the Devil's Ridge beyond is optional.",
+    "summary": "Sgurr a' Mhaim is a big quartzite-capped peak above Glen Nevis, often mistaken for snow-covered from below. Its narrow Devil's Ridge connects it to Stob Coire a' Mhail and the rest of the Mamores.",
+    "normalRoute": {
+      "start": "Achriabhach, Glen Nevis",
+      "parking": "Car park at the Lower Falls / Achriabhach in Glen Nevis",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-6",
+      "description": "Climb the path up the north-west ridge directly from Achriabhach to the summit. Return the same way, or cross the exposed Devil's Ridge (easy scrambling) for a longer round."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Exposed Devil's Ridge if continuing", "Steep, loose quartzite near the top"],
+    "nearestTown": "Fort William"
+  },
+  "GB-309": {
+    "difficulty": "green",
+    "difficultyReason": "Stalkers' path and ridge; the quartzite summit cone is steep and stony.",
+    "summary": "Stob Ban (Mamores) is a striking pale-topped peak at the west end of the Mamores. It is often combined with Mullach nan Coirean from Achriabhach in Glen Nevis.",
+    "normalRoute": {
+      "start": "Achriabhach, Glen Nevis",
+      "parking": "Car park at the Lower Falls / Achriabhach in Glen Nevis",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-8 (with Mullach nan Coirean)",
+      "description": "Follow the path up the Allt Coire a' Mhusgain to the bealach east of Stob Ban, then climb the stony east ridge to the summit. Continue west along the ridge to Mullach nan Coirean and descend through the forest."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Steep cliffs on the north-east face", "Loose quartzite"],
+    "nearestTown": "Fort William"
+  },
+  "GB-321": {
+    "difficulty": "green",
+    "difficultyReason": "Grassy ridges and paths at the gentle west end of the Mamores.",
+    "summary": "Mullach nan Coirean is the westernmost Munro of the Mamores, a broad hill above Glen Nevis. It is usually climbed with Stob Ban.",
+    "normalRoute": {
+      "start": "Achriabhach, Glen Nevis",
+      "parking": "Car park at the Lower Falls / Achriabhach in Glen Nevis",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-8 (with Stob Ban)",
+      "description": "Climb through the forest onto the north-east ridge and follow it to the summit, or reach it along the ridge from Stob Ban. Descend the north-east ridge to Glen Nevis."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Confusing forest tracks on the descent"],
+    "nearestTown": "Fort William"
+  },
+  "GB-303": {
+    "difficulty": "green",
+    "difficultyReason": "Steep, stony paths on the Ring of Steall; no scrambling on the usual line.",
+    "summary": "Am Bodach is a steep, rocky Mamore peak above Kinlochleven and the Steall gorge. It is a key summit on the Ring of Steall, one of Scotland's classic ridge walks.",
+    "normalRoute": {
+      "start": "Glen Nevis road end (upper car park), for the Ring of Steall",
+      "parking": "Glen Nevis upper (road-end) car park",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "8-10 (Ring of Steall)",
+      "description": "Walk through the Nevis Gorge, cross the Steall wire bridge (or ford the river) and climb An Gearanach. Follow the ridge to Stob Coire a' Chairn and Am Bodach, then descend over Sgurr an Iubhair and the Devil's Ridge to Sgurr a' Mhaim and down to Glen Nevis."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Steep, loose slopes", "Long ridge with limited escape"],
+    "nearestTown": "Kinlochleven"
+  },
+  "GB-312": {
+    "difficulty": "yellow",
+    "difficultyReason": "Its narrow summit ridge (An Garbhanach) has short sections of easy, exposed scrambling.",
+    "summary": "An Gearanach is a slender Mamore peak rising above the Steall waterfall. It is usually the first summit of the Ring of Steall from Glen Nevis.",
+    "normalRoute": {
+      "start": "Glen Nevis road end (upper car park)",
+      "parking": "Glen Nevis upper (road-end) car park",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "8-10 (Ring of Steall)",
+      "description": "Walk through the Nevis Gorge, cross the Steall wire bridge and climb the zigzag stalkers' path to An Gearanach. Continue south along the narrow, rocky crest to An Garbhanach and Stob Coire a' Chairn."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "The wire bridge is a tightrope crossing; the ford beside it is impassable in spate.",
+    "hazards": ["Steall wire bridge and ford", "Exposed narrow crest", "Nevis Gorge path has steep drops"],
+    "nearestTown": "Fort William"
+  },
+  "GB-313": {
+    "difficulty": "green",
+    "difficultyReason": "Clear ridge path in the middle of the Mamores.",
+    "summary": "Stob Coire a' Chairn is a central Mamore summit where several ridges meet. It is crossed on the Ring of Steall and the Mamores traverse.",
+    "normalRoute": {
+      "start": "Glen Nevis road end (Ring of Steall) or Kinlochleven",
+      "parking": "Glen Nevis upper (road-end) car park",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "8-10 (Ring of Steall)",
+      "description": "Reached along the ridge from An Gearanach, or from Kinlochleven by the stalkers' path to the bealach with Am Bodach. Continue along the ridge in either direction."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Steep slopes on both sides"],
+    "nearestTown": "Kinlochleven"
+  },
+  "GB-301": {
+    "difficulty": "green",
+    "difficultyReason": "Steep, rocky path to a twin-topped summit; no scrambling.",
+    "summary": "Na Gruagaichean (the maidens) is a twin-topped Mamore peak above Kinlochleven. It is usually climbed with Binnein Mor from Mamore Lodge.",
+    "normalRoute": {
+      "start": "Kinlochleven (or Mamore Lodge track)",
+      "parking": "Car park in Kinlochleven",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "7-9 (with Binnein Mor)",
+      "description": "Follow the stalkers' path up Coire na Ba to the bealach west of Na Gruagaichean, then climb steeply to the summit. Continue east to Binnein Mor."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Steep descent between the two tops"],
+    "nearestTown": "Kinlochleven"
+  },
+  "GB-287": {
+    "difficulty": "green",
+    "difficultyReason": "A path to a narrow but straightforward summit ridge.",
+    "summary": "Binnein Mor is the highest of the Mamores, a fine peak with ridges radiating in four directions. It is usually climbed from Kinlochleven with Na Gruagaichean.",
+    "normalRoute": {
+      "start": "Kinlochleven (or Mamore Lodge track)",
+      "parking": "Car park in Kinlochleven",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "7-9 (with Na Gruagaichean)",
+      "description": "From Na Gruagaichean, follow the narrow ridge north-east to Binnein Mor's summit. Descend by the north ridge towards Binnein Beag or return the same way."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Narrow summit ridge with steep drops"],
+    "nearestTown": "Kinlochleven"
+  },
+  "GB-320": {
+    "difficulty": "green",
+    "difficultyReason": "Steep scree cone but on a path; short climb from the lochan.",
+    "summary": "Binnein Beag is a small, isolated cone at the north-east end of the Mamores above Glen Nevis. It is often added to Binnein Mor or climbed from the Steall meadows.",
+    "normalRoute": {
+      "start": "Glen Nevis road end via Steall, or Kinlochleven via Binnein Mor",
+      "parking": "Glen Nevis upper (road-end) car park",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-8",
+      "description": "From the bealach near Lochan Coire an Lochain, climb the steep scree path to the summit. Return to the bealach."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Loose scree"],
+    "nearestTown": "Kinlochleven"
+  },
+  "GB-305": {
+    "difficulty": "green",
+    "difficultyReason": "Stalkers' path then a steep, stony slope to the summit.",
+    "summary": "Sgurr Eilde Mor is the easternmost Mamore, a red-scree cone above Loch Eilde Mor. It is usually climbed from Mamore Lodge above Kinlochleven.",
+    "normalRoute": {
+      "start": "Mamore Lodge track above Kinlochleven",
+      "parking": "Parking near Mamore Lodge (or in Kinlochleven)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-7",
+      "description": "Follow the track east towards Loch Eilde Mor and the stalkers' path to Coire an Lochain. Climb the steep, stony south-west slopes to the summit. Return the same way."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Steep loose scree"],
+    "nearestTown": "Kinlochleven"
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "_meta": { "contentSource": "ai-drafted", "lastUpdated": "2026-12-31", "sections": "06A-06B: Atholl, Glen Tilt, Beinn a' Ghlo, Glenshee" },
+  "GB-406": {
+    "difficulty": "green",
+    "difficultyReason": "Long estate tracks then a rough path to a stony summit; long but not technical.",
+    "summary": "Beinn Dearg (Atholl) is a remote, red-granite hill north of Blair Atholl. The long approach up Glen Bruar or Glen Banvie is often cycled.",
+    "normalRoute": {
+      "start": "Old Bridge of Tilt, Blair Atholl",
+      "parking": "Car park at Old Bridge of Tilt",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "7-9 (less with a bike)",
+      "description": "Follow estate tracks through Glen Banvie and up the Allt Slanaidh to the Allt Scheicheachan bothy area, then climb the track and path onto the summit ridge. Return the same way."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "Check for stalking activity in late summer and autumn on the Atholl Estates.",
+    "hazards": ["Long distance from help", "Featureless ground in mist"],
+    "nearestTown": "Blair Atholl"
+  },
+  "GB-407": {
+    "difficulty": "yellow",
+    "difficultyReason": "Very long and remote; usually a big day with a bike approach.",
+    "summary": "An Sgarsoch is one of the most remote Munros, a broad hill in the empty country between Deeside and Atholl. It is usually paired with Carn an Fhidhleir.",
+    "normalRoute": {
+      "start": "Linn of Dee, Braemar",
+      "parking": "Linn of Dee car park (National Trust for Scotland)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "9-11 (with Carn an Fhidhleir, bike recommended)",
+      "description": "Cycle or walk the track west to White Bridge and up Glen Geldie. Climb An Sgarsoch's grassy slopes, cross the bealach to Carn an Fhidhleir and return to the Geldie track."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "The Geldie Burn ford can be difficult after rain.",
+    "hazards": ["Remote", "River fords in spate"],
+    "nearestTown": "Braemar"
+  },
+  "GB-408": {
+    "difficulty": "yellow",
+    "difficultyReason": "Very long and remote; pathless upper slopes.",
+    "summary": "Carn an Fhidhleir (Carn Ealar) is a remote hill where three watersheds meet, west of An Sgarsoch. It is normally climbed with An Sgarsoch from Deeside.",
+    "normalRoute": {
+      "start": "Linn of Dee, Braemar",
+      "parking": "Linn of Dee car park (National Trust for Scotland)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "9-11 (with An Sgarsoch, bike recommended)",
+      "description": "From An Sgarsoch descend west to the bealach and climb Carn an Fhidhleir's grassy east slopes. Descend north to the Geldie Burn and return along the track."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Remote", "River fords in spate"],
+    "nearestTown": "Braemar"
+  },
+  "GB-409": {
+    "difficulty": "green",
+    "difficultyReason": "Long walk up Glen Tilt then a track and path.",
+    "summary": "Carn a' Chlamain is a pointed hill on the north side of Glen Tilt. It is reached by a long walk or cycle up the glen from Blair Atholl.",
+    "normalRoute": {
+      "start": "Old Bridge of Tilt, Blair Atholl",
+      "parking": "Car park at Old Bridge of Tilt",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-8",
+      "description": "Follow the Glen Tilt track to near Gilbert's Bridge, then climb the stalkers' track zigzagging up the hillside and continue to the summit. Return the same way."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Long walk-out"],
+    "nearestTown": "Blair Atholl"
+  },
+  "GB-429": {
+    "difficulty": "green",
+    "difficultyReason": "A steep, eroded path from Loch Moraig.",
+    "summary": "Carn Liath is the first and most visible of Beinn a' Ghlo's three Munros, above Blair Atholl. Its scarred quartzite path is visible from far away.",
+    "normalRoute": {
+      "start": "Loch Moraig, near Blair Atholl",
+      "parking": "Small car park near Loch Moraig",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "7-9 (all three Beinn a' Ghlo Munros)",
+      "description": "Follow the track towards Shinagag, then climb the steep, eroded path up Carn Liath's south-west slope. Continue along the ridge to Braigh Coire Chruinn-bhalgain and Carn nan Gabhar."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Loose, eroded path"],
+    "nearestTown": "Blair Atholl"
+  },
+  "GB-422": {
+    "difficulty": "green",
+    "difficultyReason": "A clear ridge path in the middle of Beinn a' Ghlo.",
+    "summary": "Braigh Coire Chruinn-bhalgain is the central Munro of Beinn a' Ghlo, with one of the longest names among the Munros. It is crossed on the traverse from Carn Liath to Carn nan Gabhar.",
+    "normalRoute": {
+      "start": "Loch Moraig, near Blair Atholl",
+      "parking": "Small car park near Loch Moraig",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "7-9 (all three)",
+      "description": "From Carn Liath descend north-east to the bealach and follow the ridge to the summit. Continue east to Carn nan Gabhar."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Navigation in mist on broad ridges"],
+    "nearestTown": "Blair Atholl"
+  },
+  "GB-421": {
+    "difficulty": "green",
+    "difficultyReason": "Broad ridges with paths; long but straightforward.",
+    "summary": "Carn nan Gabhar is the highest summit of Beinn a' Ghlo, the great hill massif north-east of Blair Atholl. Its summit lies at the far end of a broad ridge from the trig point.",
+    "normalRoute": {
+      "start": "Loch Moraig, near Blair Atholl",
+      "parking": "Small car park near Loch Moraig",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "7-9 (all three)",
+      "description": "From Braigh Coire Chruinn-bhalgain descend to the Bealach an Fhiodha and climb to Carn nan Gabhar. Note the summit cairn lies beyond the trig point. Return by the bealach and the path back towards Loch Moraig."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["The trig point is not the highest point", "Long walk-out"],
+    "nearestTown": "Blair Atholl"
+  },
+  "GB-424": {
+    "difficulty": "green",
+    "difficultyReason": "Track and ridge path from Glen Lochsie.",
+    "summary": "Glas Tulaichean is a graceful, grassy hill north-west of Spittal of Glenshee. It is often combined with Carn an Righ.",
+    "normalRoute": {
+      "start": "Dalmunzie, near Spittal of Glenshee",
+      "parking": "Dalmunzie car park (charge)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-6 (alone)",
+      "description": "Follow the old railway track up Glen Lochsie, then climb the long south-east ridge to the summit. Return the same way, or continue to Carn an Righ."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Corrie edges in winter"],
+    "nearestTown": "Blairgowrie"
+  },
+  "GB-426": {
+    "difficulty": "green",
+    "difficultyReason": "Remote but on grassy slopes; no scrambling.",
+    "summary": "Carn an Righ (hill of the king) is a remote, rounded hill beyond Glas Tulaichean. It is usually added to Glas Tulaichean from Dalmunzie.",
+    "normalRoute": {
+      "start": "Dalmunzie, near Spittal of Glenshee",
+      "parking": "Dalmunzie car park (charge)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "7-9 (with Glas Tulaichean)",
+      "description": "From Glas Tulaichean descend north-west to the bealach and climb Carn an Righ's south-east slopes. Return via Glen Lochsie."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Remote"],
+    "nearestTown": "Blairgowrie"
+  },
+  "GB-425": {
+    "difficulty": "green",
+    "difficultyReason": "Long approach but grassy slopes and paths.",
+    "summary": "Beinn Iutharn Mhor is a remote, steep-sided hill between Glen Ey and Glen Shee. It is often climbed with Carn Bhac from Inverey, or with Glas Tulaichean from the south.",
+    "normalRoute": {
+      "start": "Inverey (Glen Ey), near Braemar",
+      "parking": "Small parking area at Inverey",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "8-10 (with Carn Bhac)",
+      "description": "Walk or cycle up the Glen Ey track to the old lodge, then climb Beinn Iutharn Mhor's north ridge. Traverse to Carn Bhac and return to Glen Ey."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Remote", "Long day"],
+    "nearestTown": "Braemar"
+  },
+  "GB-432": {
+    "difficulty": "green",
+    "difficultyReason": "Grassy, featureless slopes from Glen Ey.",
+    "summary": "Carn Bhac is a sprawling, flat-topped hill above Glen Ey south of Braemar. Its summit is hard to locate in poor visibility.",
+    "normalRoute": {
+      "start": "Inverey (Glen Ey), near Braemar",
+      "parking": "Small parking area at Inverey",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-8",
+      "description": "Follow the Glen Ey track south, then climb the broad north-east slopes to the summit plateau. Return the same way or continue to Beinn Iutharn Mhor."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Featureless plateau in mist"],
+    "nearestTown": "Braemar"
+  },
+  "GB-433": {
+    "difficulty": "green",
+    "difficultyReason": "Track and grassy slopes from the Baddoch Burn.",
+    "summary": "An Socach (Glen Ey/Glenshee) is a long, flat ridge west of the A93 Cairnwell road. It is a short day from the Baddoch, north of the Glenshee ski area.",
+    "normalRoute": {
+      "start": "Baddoch, A93 north of the Cairnwell pass",
+      "parking": "Roadside parking near the Baddoch track",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "4-5",
+      "description": "Follow the Baddoch Burn track west, then climb the grassy slopes onto the ridge and walk west along it to the summit. Return the same way."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Featureless ridge in mist"],
+    "nearestTown": "Braemar"
+  },
+  "GB-428": {
+    "difficulty": "green",
+    "difficultyReason": "High start and easy ridges from the ski area.",
+    "summary": "Carn a' Gheoidh is a stony hill west of the Glenshee ski area, linked by a broad ridge to The Cairnwell. It is often climbed with The Cairnwell and Carn Aosda.",
+    "normalRoute": {
+      "start": "Glenshee ski centre, Cairnwell pass (A93)",
+      "parking": "Glenshee ski centre car park",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "4-6 (with The Cairnwell)",
+      "description": "Climb The Cairnwell beside the ski tows, then follow the broad ridge south-west and west to Carn a' Gheoidh. Return the same way."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep", "Oct"],
+    "seasonNotes": "",
+    "hazards": ["Featureless ground in mist"],
+    "nearestTown": "Braemar"
+  },
+  "GB-435": {
+    "difficulty": "green",
+    "difficultyReason": "A short climb from the high Cairnwell pass, partly beside ski tows.",
+    "summary": "The Cairnwell rises directly above the Glenshee ski centre at the top of Britain's highest main road pass. Starting at about 650 m, it is one of the quickest Munros to climb.",
+    "normalRoute": {
+      "start": "Glenshee ski centre, Cairnwell pass (A93)",
+      "parking": "Glenshee ski centre car park",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "1.5-2.5",
+      "description": "Climb the steep slope west of the ski centre beside the tows to the summit, which has a weather station. Return the same way or continue to Carn a' Gheoidh or Carn Aosda."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep", "Oct"],
+    "seasonNotes": "In winter the slopes are ski runs: keep clear of pistes and machinery.",
+    "hazards": ["Ski infrastructure in winter"],
+    "nearestTown": "Braemar"
+  },
+  "GB-438": {
+    "difficulty": "green",
+    "difficultyReason": "A short walk on ski-area tracks.",
+    "summary": "Carn Aosda is a small, stony Munro just north-west of the Glenshee ski centre. It is often climbed in a few hours along with The Cairnwell.",
+    "normalRoute": {
+      "start": "Glenshee ski centre, Cairnwell pass (A93)",
+      "parking": "Glenshee ski centre car park",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "1.5-2.5",
+      "description": "Follow the ski area track north-west up the slopes to the summit. Return the same way."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep", "Oct"],
+    "seasonNotes": "",
+    "hazards": ["Ski infrastructure in winter"],
+    "nearestTown": "Braemar"
+  }
+}

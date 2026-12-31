@@ -1,0 +1,552 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2026-12-31",
+    "sections": "01A-01D: Loch Earn, Crianlarich, Loch Lomond, Arrochar, Tyndrum"
+  },
+  "GB-1": {
+    "difficulty": "green",
+    "difficultyReason": "Estate track then a boggy but clear path up broad grassy slopes; no rock.",
+    "summary": "Ben Chonzie is a broad, rounded hill above Glen Lednock north of Comrie, often called one of the easiest Munros. It is known for its mountain hares and its featureless, gently domed summit.",
+    "normalRoute": {
+      "start": "Invergeldie, Glen Lednock",
+      "parking": "Small parking area near Invergeldie in Glen Lednock",
+      "distanceKm": 14,
+      "ascentM": 720,
+      "typicalHours": "4-5.5",
+      "description": "Follow the estate track north up the Invergeldie Burn, then a path up the grassy ridge to the summit plateau. Follow the line of old fence posts to the summit cairn and windbreak. Return the same way."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "A reasonable first winter Munro in settled conditions, but the flat summit is confusing in mist.",
+    "hazards": [
+      "Featureless summit plateau in poor visibility",
+      "Boggy ground after rain"
+    ],
+    "nearestTown": "Comrie"
+  },
+  "GB-17": {
+    "difficulty": "green",
+    "difficultyReason": "A clear, steady path up the north ridge from Loch Earn.",
+    "summary": "Ben Vorlich is the shapely peak that dominates the south side of Loch Earn. It is a popular hill with a good path and wide views over the southern Highlands and the Forth valley.",
+    "normalRoute": {
+      "start": "Ardvorlich, south Loch Earn road",
+      "parking": "Roadside parking near the Ardvorlich estate entrance",
+      "distanceKm": 11,
+      "ascentM": 930,
+      "typicalHours": "4.5-6",
+      "description": "Follow the estate track south through Glen Vorlich and onto the long north ridge. The path climbs steadily to the summit ridge, which has a trig point and a cairn a short way apart. Most return the same way; Stuc a' Chroin can be added to the south-west."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Popular all year; in winter the upper ridge can be icy.",
+    "hazards": [
+      "Steep ground on the north-east face beside the upper ridge",
+      "Icy summit ridge in winter"
+    ],
+    "nearestTown": "Lochearnhead"
+  },
+  "GB-18": {
+    "difficulty": "yellow",
+    "difficultyReason": "The direct line up its north-east buttress needs easy hands-on scrambling; a rough path bypasses it on the right.",
+    "summary": "Stuc a' Chroin is Ben Vorlich's rugged neighbour, guarded by a steep rocky buttress above the Bealach an Dubh Choirein. It is usually climbed together with Ben Vorlich from Loch Earn.",
+    "normalRoute": {
+      "start": "Ardvorlich, south Loch Earn road (via Ben Vorlich)",
+      "parking": "Roadside parking near the Ardvorlich estate entrance",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-8",
+      "description": "Climb Ben Vorlich, then descend south-west along a fence line to the bealach. Either scramble up the buttress directly or take the path that traverses right (north-west) and climbs a stony gully to the ridge, then walk to the summit. Return over the bealach and contour back, or reclimb Ben Vorlich."
+    },
+    "gearPreset": "scotland",
+    "gearExtra": {
+      "summer": [
+        "Gloves help on the rough rock of the buttress"
+      ]
+    },
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "The buttress is serious under snow or ice; the bypass path is easier but still steep.",
+    "hazards": [
+      "Steep rocky buttress with loose stones",
+      "Navigation in mist on the descent from the bealach"
+    ],
+    "nearestTown": "Lochearnhead"
+  },
+  "GB-26": {
+    "difficulty": "green",
+    "difficultyReason": "Relentlessly steep but on grass and paths with no scrambling.",
+    "summary": "Ben More is the highest hill south of Strath Tay, a massive cone rising above Crianlarich. It is usually paired with its neighbour Stob Binnein, which is linked by a high bealach.",
+    "normalRoute": {
+      "start": "Benmore Farm on the A85 east of Crianlarich",
+      "parking": "Lay-by on the A85 near Benmore Farm",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-8 (with Stob Binnein)",
+      "description": "Follow the farm track a short way, then climb directly up the very steep north-west slopes to the summit. Descend south to the Bealach-eadar-dha Beinn and climb Stob Binnein, then return to the bealach and descend into the Benmore glen and back down the track."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Its north-east slopes hold snow well and have been the scene of serious avalanche and slip accidents in winter.",
+    "hazards": [
+      "Avalanche-prone and icy slopes on the north-east side in winter",
+      "Very steep descent that is hard on the knees"
+    ],
+    "nearestTown": "Crianlarich"
+  },
+  "GB-27": {
+    "difficulty": "green",
+    "difficultyReason": "Steep grassy and stony slopes on a clear path from the bealach with Ben More.",
+    "summary": "Stob Binnein is the elegant, flat-topped twin of Ben More, prominent in views from Loch Lomond and Balquhidder. It is most often climbed together with Ben More from the A85.",
+    "normalRoute": {
+      "start": "Benmore Farm on the A85 (with Ben More), or Inverlochlarig in Balquhidder Glen",
+      "parking": "Lay-by on the A85 near Benmore Farm",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-8 (with Ben More)",
+      "description": "From the bealach between the two peaks, follow the path up the stony north ridge to the small summit. From Balquhidder, the long south ridge over Stob Coire an Lochain gives a quieter ascent."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow lingers on the north side well into spring.",
+    "hazards": [
+      "Steep slopes falling from the bealach in winter",
+      "Navigation between the two peaks in mist"
+    ],
+    "nearestTown": "Crianlarich"
+  },
+  "GB-30": {
+    "difficulty": "green",
+    "difficultyReason": "Paths over grassy ridges with some steep, stony ground near the top.",
+    "summary": "Cruach Ardrain is a complex, many-ridged hill south-east of Crianlarich. It is often combined with Beinn Tulaichean from Balquhidder or approached through the forest from Crianlarich.",
+    "normalRoute": {
+      "start": "Inverlochlarig, Balquhidder Glen (or Crianlarich)",
+      "parking": "Car park at Inverlochlarig at the end of the Balquhidder Glen road",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-7 (with Beinn Tulaichean)",
+      "description": "From Inverlochlarig climb the steep grassy south ridge to Beinn Tulaichean, then continue north along the rocky ridge to Cruach Ardrain. Return the same way."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "The north-east face above the Y-Gully holds snow and cornices in winter.",
+    "hazards": [
+      "Several ridges meet near the summit, which is confusing in mist",
+      "Cornices above the north-east corrie in winter"
+    ],
+    "nearestTown": "Crianlarich"
+  },
+  "GB-35": {
+    "difficulty": "green",
+    "difficultyReason": "A steep but straightforward grassy ridge from Balquhidder Glen.",
+    "summary": "Beinn Tulaichean is a southern outlier of Cruach Ardrain, rising steeply above the head of Balquhidder Glen. It is almost always climbed on the way to Cruach Ardrain.",
+    "normalRoute": {
+      "start": "Inverlochlarig, Balquhidder Glen",
+      "parking": "Car park at Inverlochlarig at the end of the Balquhidder Glen road",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-7 (with Cruach Ardrain)",
+      "description": "Follow the track west from Inverlochlarig, then climb the steep south ridge on a faint path to the summit. Continue north to Cruach Ardrain and return the same way."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "",
+    "hazards": [
+      "Steep grassy slopes are slippery when wet"
+    ],
+    "nearestTown": "Callander"
+  },
+  "GB-31": {
+    "difficulty": "green",
+    "difficultyReason": "Clear path along Twistin Hill with only a short rocky step near the top.",
+    "summary": "An Caisteal (the castle) is named after the rocky knoll on its north ridge, above Glen Falloch. It is usually climbed with Beinn a' Chroin in a horseshoe from the A82.",
+    "normalRoute": {
+      "start": "A82 in Glen Falloch, south of Crianlarich",
+      "parking": "Lay-by on the A82 near the bridge over the River Falloch (Derrydaroch track)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-8 (with Beinn a' Chroin)",
+      "description": "Walk the track up Glen Falloch and climb onto Sron Gharbh, then follow the long ridge of Twistin Hill to the summit. Continue to Beinn a' Chroin over a rocky bealach, or return the same way."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "",
+    "hazards": [
+      "River crossings on the approach can be difficult after heavy rain"
+    ],
+    "nearestTown": "Crianlarich"
+  },
+  "GB-2925": {
+    "difficulty": "yellow",
+    "difficultyReason": "Its craggy west end needs some easy hands-on scrambling, and the summit ridge is rough and knolly.",
+    "summary": "Beinn a' Chroin is a craggy, many-topped ridge east of An Caisteal. Its true summit lies towards the east end of the ridge, which has caused confusion over the years.",
+    "normalRoute": {
+      "start": "A82 in Glen Falloch (via An Caisteal)",
+      "parking": "Lay-by on the A82 near the bridge over the River Falloch",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-8 (with An Caisteal)",
+      "description": "From An Caisteal descend to the bealach and climb the rocky west end of the ridge, using hands in places. Follow the undulating ridge east to the summit cairn, then descend north towards the Allt Coire Earb and back down Glen Falloch."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "The rocky steps become awkward when iced.",
+    "hazards": [
+      "Rocky steps and small crags on the west end of the ridge",
+      "Knolly summit ridge is confusing in mist"
+    ],
+    "nearestTown": "Crianlarich"
+  },
+  "GB-38": {
+    "difficulty": "green",
+    "difficultyReason": "Paths most of the way, with some boggy ground and a knobbly upper ridge.",
+    "summary": "Beinn Chabhair rises above the head of Loch Lomond near Inverarnan. Its summit ridge is a series of rocky knolls, and the route passes the attractive Lochan Beinn Chabhair.",
+    "normalRoute": {
+      "start": "Beinglas Farm, Inverarnan",
+      "parking": "Beinglas Farm car park (charge)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-7",
+      "description": "Climb past the Beinglas Falls on a boggy path and follow the Ben Glas Burn to Lochan Beinn Chabhair. Climb north-east onto the ridge and follow it over rocky knolls to the summit. Return the same way."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Very wet underfoot after rain.",
+    "hazards": [
+      "Boggy, slippery path beside the falls",
+      "Knolly summit ridge is confusing in mist"
+    ],
+    "nearestTown": "Crianlarich"
+  },
+  "GB-32": {
+    "difficulty": "green",
+    "difficultyReason": "A well-made, heavily used path all the way from Rowardennan.",
+    "summary": "Ben Lomond is the most southerly Munro, rising above the east shore of Loch Lomond. It is one of Scotland's most climbed mountains, with a well-made tourist path and the Ptarmigan ridge as an alternative.",
+    "normalRoute": {
+      "start": "Rowardennan, east Loch Lomond",
+      "parking": "Rowardennan pay-and-display car park",
+      "distanceKm": 12,
+      "ascentM": 950,
+      "typicalHours": "5-6",
+      "description": "Follow the tourist path through woodland and up the long south ridge to the summit ridge, then along the edge of the north-east corrie to the trig point. Descend the same way or by the Ptarmigan ridge to the west."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": [
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "Very busy at summer weekends; the car park fills early.",
+    "hazards": [
+      "Steep drops into the north-east corrie beside the summit ridge",
+      "Cornices on the corrie rim in winter"
+    ],
+    "nearestTown": "Drymen"
+  },
+  "GB-65": {
+    "difficulty": "yellow",
+    "difficultyReason": "The usual north-east ridge is steep and rocky, with occasional easy use of hands near the top.",
+    "summary": "Ben Lui is one of the finest mountains in the southern Highlands, with the great snow-filled Central Gully splitting its north-east face. It is often climbed with Beinn a' Chleibh, or approached from Tyndrum via Cononish.",
+    "normalRoute": {
+      "start": "Dalrigh or Tyndrum Lower, then the track to Cononish",
+      "parking": "Dalrigh car park off the A82 south of Tyndrum",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "7-9",
+      "description": "Walk or cycle the track past Cononish Farm into Coire Gaothaich. Climb onto the north-east ridge on the north side of the corrie and follow it steeply to the summit. Return the same way, or descend south-west to Beinn a' Chleibh."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Central Gully is a classic easy winter climb, and the summit carries big cornices; avoid the corrie rim in winter unless experienced.",
+    "hazards": [
+      "Cornices and steep slopes above Coire Gaothaich in winter",
+      "Rocky ridge is slippery when wet"
+    ],
+    "nearestTown": "Tyndrum"
+  },
+  "GB-75": {
+    "difficulty": "green",
+    "difficultyReason": "A short climb on grass from Ben Lui's bealach, though the Glen Lochy approach crosses a river and boggy forest.",
+    "summary": "Beinn a' Chleibh is Ben Lui's smaller western neighbour, a grassy hill with steep crags on its north-east side. It is usually climbed with Ben Lui from Glen Lochy.",
+    "normalRoute": {
+      "start": "Glen Lochy, A85",
+      "parking": "Forestry car park in Glen Lochy on the A85",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-7 (with Ben Lui)",
+      "description": "Cross the River Lochy and the railway, then climb the muddy forest path up the Eas Daimh to the bealach between Ben Lui and Beinn a' Chleibh. Turn south-west to the summit, then return to the bealach to add Ben Lui."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "The River Lochy can be impassable after heavy rain.",
+    "hazards": [
+      "River Lochy crossing after rain",
+      "Crags on the north-east side close to the summit"
+    ],
+    "nearestTown": "Tyndrum"
+  },
+  "GB-67": {
+    "difficulty": "green",
+    "difficultyReason": "Grassy ridges with a path; mainly boggy on the approach.",
+    "summary": "Ben Oss is a graceful peak between Ben Lui and Beinn Dubhchraig, overlooking Loch Oss. It is normally climbed together with Beinn Dubhchraig from Dalrigh.",
+    "normalRoute": {
+      "start": "Dalrigh, south of Tyndrum",
+      "parking": "Dalrigh car park off the A82",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "7-9 (with Beinn Dubhchraig)",
+      "description": "Cross the railway and climb through the old pinewood of Coille Coire Chuilc on a boggy path to Beinn Dubhchraig. Descend west to the bealach above Loch Oss and climb the ridge to Ben Oss, then return over or around Beinn Dubhchraig."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "The approach path is notoriously boggy.",
+    "hazards": [
+      "Very boggy approach",
+      "River crossing near the railway after heavy rain"
+    ],
+    "nearestTown": "Tyndrum"
+  },
+  "GB-69": {
+    "difficulty": "green",
+    "difficultyReason": "A boggy path through old pinewood leads onto easy grassy slopes.",
+    "summary": "Beinn Dubhchraig is a broad hill above Strath Fillan, reached through a fine remnant of Caledonian pine forest. It is usually paired with Ben Oss.",
+    "normalRoute": {
+      "start": "Dalrigh, south of Tyndrum",
+      "parking": "Dalrigh car park off the A82",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-6 (alone)",
+      "description": "Cross the railway and follow the path up the Allt Coire Dubhchraig through the pinewood. Climb the open slopes of the corrie to the summit ridge. Return the same way, or continue to Ben Oss."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "",
+    "hazards": [
+      "Very boggy ground",
+      "River crossing near the railway after heavy rain"
+    ],
+    "nearestTown": "Tyndrum"
+  },
+  "GB-70": {
+    "difficulty": "green",
+    "difficultyReason": "Long approach on a private estate road, then a steep path beside a burn to a grassy ridge.",
+    "summary": "Beinn Bhuidhe is a fairly isolated hill at the head of Loch Fyne, approached up the long private road through Glen Fyne. Many people cycle the first part of the approach.",
+    "normalRoute": {
+      "start": "Head of Loch Fyne (Glen Fyne road end near Achadunan)",
+      "parking": "Small parking area at the start of the Glen Fyne private road",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "7-8 (less with a bike)",
+      "description": "Walk or cycle up the Glen Fyne road past Inverchorachan. Climb the steep path beside the burn into the corrie, then follow the ridge to the summit trig point. Return the same way."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "",
+    "hazards": [
+      "Steep, slippery path beside waterfalls",
+      "Long day on foot without a bike"
+    ],
+    "nearestTown": "Inveraray"
+  },
+  "GB-68": {
+    "difficulty": "green",
+    "difficultyReason": "Clear paths from the Bealach a' Mhaim onto a grassy and stony summit.",
+    "summary": "Beinn Ime is the highest of the Arrochar Alps, a bulky hill north of The Cobbler. It is usually climbed from Succoth, often together with Beinn Narnain.",
+    "normalRoute": {
+      "start": "Succoth, head of Loch Long, Arrochar",
+      "parking": "Succoth car park (pay-and-display) on the A83",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-7",
+      "description": "Climb the zigzag path through the forest towards The Cobbler, then follow the Allt a' Bhalachain to the Bealach a' Mhaim. Climb the path north-east up Beinn Ime's slopes to the summit. Return to the bealach and add Beinn Narnain if wanted."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "",
+    "hazards": [
+      "Boggy ground at the Bealach a' Mhaim",
+      "Steep north-east face in winter"
+    ],
+    "nearestTown": "Arrochar"
+  },
+  "GB-74": {
+    "difficulty": "green",
+    "difficultyReason": "Straightforward from the Bealach a' Mhaim; the direct Spearhead route has optional scrambling.",
+    "summary": "Beinn Narnain is a rocky hill above Arrochar, crowned by a crag called the Spearhead and a flat stony summit. It is usually combined with Beinn Ime.",
+    "normalRoute": {
+      "start": "Succoth, head of Loch Long, Arrochar",
+      "parking": "Succoth car park (pay-and-display) on the A83",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-7 (with Beinn Ime)",
+      "description": "Follow the path up the Allt a' Bhalachain to the Bealach a' Mhaim, then climb the easy north-west slopes to the summit plateau. The direct route up the south-east ridge past Jean's Cave and the Spearhead involves easy scrambling."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "",
+    "hazards": [
+      "Crags around the Spearhead on the direct route",
+      "Flat summit plateau is confusing in mist"
+    ],
+    "nearestTown": "Arrochar"
+  },
+  "GB-76": {
+    "difficulty": "yellow",
+    "difficultyReason": "Very steep, with a series of short rocky steps on the upper ridge that need hands.",
+    "summary": "Ben Vane is the smallest of the Arrochar Munros but one of the steepest, rising abruptly above Loch Sloy. Its rocky south-east ridge gives a short but strenuous climb.",
+    "normalRoute": {
+      "start": "Inveruglas, A82 on Loch Lomond",
+      "parking": "Inveruglas visitor centre car park",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-6",
+      "description": "Follow the Loch Sloy hydro road west, then leave it to climb the steep south-east ridge. The path weaves through small crags with some easy hands-on steps to the summit. Return the same way."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "The rocky steps are tricky when wet or icy.",
+    "hazards": [
+      "Rocky steps on a steep slope",
+      "Slippery when wet"
+    ],
+    "nearestTown": "Arrochar"
+  },
+  "GB-71": {
+    "difficulty": "green",
+    "difficultyReason": "A steep but clear path up its ridges from Loch Lomond or Loch Sloy.",
+    "summary": "Ben Vorlich (Arrochar) is a long ridged hill at the north end of the Arrochar Alps, rising above Loch Lomond. Its narrow summit ridge has several tops with fine views of the loch.",
+    "normalRoute": {
+      "start": "Inveruglas (Loch Sloy road) or Ardlui",
+      "parking": "Inveruglas visitor centre car park",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-6",
+      "description": "From the Loch Sloy road, climb the steep slopes of the south-east ridge onto the summit ridge and follow it north to the trig point and summit. Return the same way."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "",
+    "hazards": [
+      "Steep grassy slopes are slippery when wet",
+      "Several tops on the summit ridge confuse navigation in mist"
+    ],
+    "nearestTown": "Arrochar"
+  }
+}
