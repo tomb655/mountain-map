@@ -1,7 +1,11 @@
 {
-  "_meta": { "contentSource": "ai-drafted", "lastUpdated": "2026-12-31", "sections": "13A, 14A: Torridon, An Teallach, Fisherfield, Slioch" },
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2026-12-31",
+    "sections": "13A, 14A: Torridon, An Teallach, Fisherfield, Slioch"
+  },
   "GB-953": {
-    "difficulty": "yellow",
+    "difficulty": "challenging",
     "difficultyReason": "Very steep, rocky path with some hands-on steps; the full traverse over the pinnacles is a serious scramble.",
     "summary": "Spidean a' Choire Leith is the highest point of Liathach, the immense terraced sandstone wall above Glen Torridon. Liathach is one of the most impressive mountains in Britain, and its full traverse is a classic scramble.",
     "normalRoute": {
@@ -13,14 +17,28 @@
       "description": "Climb the very steep, eroded path into Coire Liath Mhor and up to the ridge, with some rocky steps. Turn west over Stob a' Choire Liath Mhor and cross a boulder field to the summit of Spidean a' Choire Leith. Return the same way, unless experienced enough to traverse the Am Fasarinen pinnacles to Mullach an Rathain."
     },
     "gearPreset": "scotland",
-    "gearExtra": { "summer": ["Helmet if traversing the pinnacles"] },
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "gearExtra": {
+      "summer": [
+        "Helmet if traversing the pinnacles"
+      ]
+    },
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "A serious winter mountain; covered by the SAIS Torridon forecast.",
-    "hazards": ["Very steep, loose path", "Exposed pinnacles on the traverse", "Few safe descents from the ridge"],
+    "hazards": [
+      "Very steep, loose path",
+      "Exposed pinnacles on the traverse",
+      "Few safe descents from the ridge"
+    ],
     "nearestTown": "Kinlochewe"
   },
   "GB-954": {
-    "difficulty": "yellow",
+    "difficulty": "challenging",
     "difficultyReason": "Steep, rocky and stony climb; reaching it along the ridge means passing the exposed Am Fasarinen pinnacles.",
     "summary": "Mullach an Rathain is the western Munro of Liathach, with the Northern Pinnacles running off its summit. It looks out over Upper Loch Torridon.",
     "normalRoute": {
@@ -32,13 +50,22 @@
       "description": "Climb the steep path up the Allt an Tuill Bhain into the stony corrie and onto the ridge, then walk to the summit. Return the same way, or reach it along the ridge from Spidean a' Choire Leith."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Steep, loose stone chutes", "Exposed pinnacles on the traverse"],
+    "hazards": [
+      "Steep, loose stone chutes",
+      "Exposed pinnacles on the traverse"
+    ],
     "nearestTown": "Kinlochewe"
   },
   "GB-955": {
-    "difficulty": "yellow",
+    "difficulty": "challenging",
     "difficultyReason": "A long approach and a steep, loose scree gully or rocky ridge to reach the summit.",
     "summary": "Ruadh-stac Mor is the highest point of Beinn Eighe, standing on a spur north of the main ridge. Its approach passes Coire Mhic Fhearchair and the famous Triple Buttress, one of the finest corries in Scotland.",
     "normalRoute": {
@@ -50,13 +77,22 @@
       "description": "Follow the path between Liathach and Beinn Eighe and round into Coire Mhic Fhearchair. Climb the steep, loose scree gully at the head of the corrie to the ridge, then walk north to Ruadh-stac Mor. Return to the ridge to add Spidean Coire nan Clach, or reverse the route."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Loose scree gully with stonefall", "Long day"],
+    "hazards": [
+      "Loose scree gully with stonefall",
+      "Long day"
+    ],
     "nearestTown": "Kinlochewe"
   },
   "GB-956": {
-    "difficulty": "yellow",
+    "difficulty": "challenging",
     "difficultyReason": "Steep, rocky quartzite ridge with some easy hands-on sections between the tops.",
     "summary": "Spidean Coire nan Clach is the central summit of Beinn Eighe's long quartzite ridge. A good path from Glen Torridon reaches it via Coire an Laoigh.",
     "normalRoute": {
@@ -68,13 +104,22 @@
       "description": "Climb the stalkers' path into Coire an Laoigh and up the stony slopes to the ridge, then walk to the summit beside the trig point top. Continue west along the ridge to Ruadh-stac Mor, or return the same way."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Loose quartzite", "Steep drops from the ridge"],
+    "hazards": [
+      "Loose quartzite",
+      "Steep drops from the ridge"
+    ],
     "nearestTown": "Kinlochewe"
   },
   "GB-968": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "A steep but clear path up Coir nan Laogh.",
     "summary": "Tom na Gruagaich is the southern Munro of Beinn Alligin, the 'jewelled mountain' of Torridon. It is the first summit of the classic Beinn Alligin horseshoe.",
     "normalRoute": {
@@ -86,13 +131,22 @@
       "description": "Climb the path north-west over moorland and up the steep Coir nan Laogh to the summit. Continue north along the ridge to Sgurr Mhor."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Steep corrie path", "Cliffs on the east side"],
+    "hazards": [
+      "Steep corrie path",
+      "Cliffs on the east side"
+    ],
     "nearestTown": "Kinlochewe"
   },
   "GB-957": {
-    "difficulty": "yellow",
+    "difficulty": "challenging",
     "difficultyReason": "Rough, steep ground on the ridge beside the Eag Dubh gash; the Horns of Alligin beyond are an optional scramble.",
     "summary": "Sgurr Mhor is the highest point of Beinn Alligin, next to the Eag Dubh, a huge gash in the mountain's face. The horseshoe continues over the Horns of Alligin, three rocky pinnacles.",
     "normalRoute": {
@@ -104,13 +158,22 @@
       "description": "From Tom na Gruagaich descend to the bealach and climb north-east past the top of the Eag Dubh to the summit. Return the same way, or continue over the Horns of Alligin (scrambling, with a bypass path) to complete the horseshoe."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Cliff edges and the Eag Dubh gash", "Scrambling on the Horns of Alligin"],
+    "hazards": [
+      "Cliff edges and the Eag Dubh gash",
+      "Scrambling on the Horns of Alligin"
+    ],
     "nearestTown": "Kinlochewe"
   },
   "GB-1003": {
-    "difficulty": "yellow",
+    "difficulty": "challenging",
     "difficultyReason": "Steep, rough paths; the summit ridge is rocky with occasional hands-on sections.",
     "summary": "Bidein a' Ghlas Thuill is the highest summit of An Teallach, the great sandstone mountain above Little Loch Broom. An Teallach is widely considered the finest mountain on the Scottish mainland.",
     "normalRoute": {
@@ -122,13 +185,22 @@
       "description": "Climb the path south from Dundonnell onto Meall Garbh and up to Bidein a' Ghlas Thuill. Continue to Sgurr Fiona and return the same way, unless experienced enough to continue over the pinnacles of Corrag Bhuidhe."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Steep drops into Toll an Lochain", "Exposed pinnacles beyond Sgurr Fiona"],
+    "hazards": [
+      "Steep drops into Toll an Lochain",
+      "Exposed pinnacles beyond Sgurr Fiona"
+    ],
     "nearestTown": "Ullapool"
   },
   "GB-1004": {
-    "difficulty": "yellow",
+    "difficulty": "challenging",
     "difficultyReason": "Rocky summit ridge with occasional easy hands-on moves; the pinnacles beyond are a serious scramble.",
     "summary": "Sgurr Fiona is An Teallach's second Munro, a sharp peak just beyond Bidein a' Ghlas Thuill. Its summit looks along the pinnacles of Corrag Bhuidhe and down to Toll an Lochain.",
     "normalRoute": {
@@ -140,13 +212,22 @@
       "description": "From Bidein a' Ghlas Thuill descend to the bealach and climb the rocky ridge to Sgurr Fiona. Walkers return the same way; the traverse onwards over Lord Berkeley's Seat and Corrag Bhuidhe is an exposed scramble with bypass paths that are themselves loose."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Exposure on the summit ridge", "Loose bypass paths below the pinnacles"],
+    "hazards": [
+      "Exposure on the summit ridge",
+      "Loose bypass paths below the pinnacles"
+    ],
     "nearestTown": "Ullapool"
   },
   "GB-1014": {
-    "difficulty": "yellow",
+    "difficulty": "challenging",
     "difficultyReason": "Among the most remote Munros in Britain, with rough, pathless ground and river crossings.",
     "summary": "A' Mhaighdean is often called the most remote Munro, deep in the Fisherfield Forest wilderness. Its summit gives one of the finest views in Scotland over Fionn Loch and the Dubh Loch.",
     "normalRoute": {
@@ -158,14 +239,27 @@
       "description": "Usually climbed on the Fisherfield round from Corrie Hallie via Shenavall bothy, together with Ruadh Stac Mor, Beinn Tarsuinn, Mullach Coire Mhic Fhearchair and Sgurr Ban. From the bealach with Ruadh Stac Mor, walk south-west over grassy slopes to the summit."
     },
     "gearPreset": "scotland",
-    "gearExtra": { "summer": ["Overnight kit if camping or using Shenavall bothy"] },
-    "bestMonths": ["Jun", "Jul", "Aug", "Sep"],
+    "gearExtra": {
+      "summer": [
+        "Overnight kit if camping or using Shenavall bothy"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "The Abhainn Strath na Sealga near Shenavall can be impassable after rain; there is no bridge.",
-    "hazards": ["Extremely remote: no phone signal and help is many hours away", "Dangerous river crossings in spate", "Cliffs on the north-west side"],
+    "hazards": [
+      "Extremely remote: no phone signal and help is many hours away",
+      "Dangerous river crossings in spate",
+      "Cliffs on the north-west side"
+    ],
     "nearestTown": "Ullapool"
   },
   "GB-1023": {
-    "difficulty": "yellow",
+    "difficulty": "challenging",
     "difficultyReason": "Extremely remote, with a steep, rocky summit cone that needs a little scrambling.",
     "summary": "Ruadh Stac Mor is a remote sandstone peak beside A' Mhaighdean in the Fisherfield Forest. It is climbed on the Fisherfield round.",
     "normalRoute": {
@@ -177,13 +271,22 @@
       "description": "From the bealach with A' Mhaighdean, climb the steep, rocky slopes north to the summit trig point, finding a way through small sandstone crags."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Extremely remote", "Steep, rocky cone", "River crossings in spate"],
+    "hazards": [
+      "Extremely remote",
+      "Steep, rocky cone",
+      "River crossings in spate"
+    ],
     "nearestTown": "Ullapool"
   },
   "GB-1019": {
-    "difficulty": "yellow",
+    "difficulty": "challenging",
     "difficultyReason": "Very remote; its summit ridge is narrow with a rocky 'tail'.",
     "summary": "Beinn Tarsuinn is a remote Fisherfield Munro with a striking flat 'tennis court' rock slab on its ridge. It is crossed on the Fisherfield round.",
     "normalRoute": {
@@ -195,13 +298,21 @@
       "description": "From Mullach Coire Mhic Fhearchair descend west to the bealach and climb the ridge to Beinn Tarsuinn, then continue west and descend towards A' Mhaighdean."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Extremely remote", "Narrow ridge"],
+    "hazards": [
+      "Extremely remote",
+      "Narrow ridge"
+    ],
     "nearestTown": "Ullapool"
   },
   "GB-1007": {
-    "difficulty": "yellow",
+    "difficulty": "challenging",
     "difficultyReason": "Very remote, with steep quartzite scree and a rocky ridge.",
     "summary": "Mullach Coire Mhic Fhearchair is the highest of the Fisherfield Munros, a quartzite peak on the east side of the wilderness. It is crossed on the Fisherfield round.",
     "normalRoute": {
@@ -213,13 +324,21 @@
       "description": "From Sgurr Ban descend south to the bealach and climb the steep, stony slopes to the summit. Continue west to Beinn Tarsuinn."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Extremely remote", "Loose quartzite scree"],
+    "hazards": [
+      "Extremely remote",
+      "Loose quartzite scree"
+    ],
     "nearestTown": "Ullapool"
   },
   "GB-1009": {
-    "difficulty": "yellow",
+    "difficulty": "challenging",
     "difficultyReason": "Very remote, with slabby quartzite slopes.",
     "summary": "Sgurr Ban is a pale quartzite dome in the Fisherfield Forest, crossed on the Fisherfield round. Its slopes are covered in tilted quartzite slabs.",
     "normalRoute": {
@@ -231,13 +350,21 @@
       "description": "From the bealach south of Beinn a' Chlaidheimh, climb the slabby quartzite slopes to Sgurr Ban's summit. Continue south to Mullach Coire Mhic Fhearchair."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Extremely remote", "Slippery quartzite slabs when wet"],
+    "hazards": [
+      "Extremely remote",
+      "Slippery quartzite slabs when wet"
+    ],
     "nearestTown": "Ullapool"
   },
   "GB-1010": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "Long but on paths, with a steep final climb.",
     "summary": "Slioch is the great sandstone castle above Loch Maree, one of the most recognisable mountains in the north-west. Its summit gives superb views over Loch Maree and the Fisherfield wilderness.",
     "normalRoute": {
@@ -249,9 +376,18 @@
       "description": "Follow the path along the Kinlochewe River to the head of Loch Maree, cross the Abhainn an Fhasaigh by the bridge and climb to Coire na Sleaghaich. Climb to the bealach and up the south ridge to the summit, then traverse to Sgurr an Tuill Bhain and return through the corrie."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Long day", "Steep drops on the north-west side"],
+    "hazards": [
+      "Long day",
+      "Steep drops on the north-west side"
+    ],
     "nearestTown": "Kinlochewe"
   }
 }

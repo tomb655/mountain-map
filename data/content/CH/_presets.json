@@ -1,5 +1,5 @@
 {
-  "_comment": "Shared gear lists for Swiss 4000 m peaks. Entries add mountain-specific items with gearExtra, which are listed first.",
+  "_comment": "Shared gear lists for Swiss peaks. 'highalpine' is for glacier and alpine climbs; 'alpinehike' for marked mountain paths. Entries add mountain-specific items with gearExtra, which are listed first.",
   "highalpine": {
     "summer": [
       "Mountaineering boots that take crampons, crampons and an ice axe",
@@ -12,6 +12,19 @@
     "winter": [
       "Ski-mountaineering or winter alpinism only: full avalanche kit (transceiver, shovel, probe) and training",
       "Check the SLF avalanche bulletin; most huts are unguarded outside spring and summer"
+    ]
+  },
+  "alpinehike": {
+    "summer": [
+      "Sturdy mountain boots with a good grip",
+      "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+      "Hiking map at 1:25,000 (e.g. swisstopo) or a map app with offline maps",
+      "Food, plenty of water, sun cream and sunglasses",
+      "Helmet on rocky T4+ routes"
+    ],
+    "winter": [
+      "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+      "Check the SLF avalanche bulletin; many summer paths are not marked or safe in winter"
     ]
   }
 }

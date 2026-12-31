@@ -1,7 +1,11 @@
 {
-  "_meta": { "contentSource": "ai-drafted", "lastUpdated": "2026-12-31", "sections": "09B, 09C, 10A: Monadhliath, Creag Meagaidh, South Glen Shiel, Loch Quoich, Loch Hourn" },
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2026-12-31",
+    "sections": "09B, 09C, 10A: Monadhliath, Creag Meagaidh, South Glen Shiel, Loch Quoich, Loch Hourn"
+  },
   "GB-621": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "Tracks and paths, then broad, boggy plateau.",
     "summary": "Carn Dearg (Monadhliath) is the highest point of a long ridge on the edge of the Monadhliath plateau above Glen Banchor. It is usually climbed with A' Chailleach and Carn Sgulain from Newtonmore.",
     "normalRoute": {
@@ -13,13 +17,21 @@
       "description": "Walk up Glen Banchor and the Allt Fionndrigh, climb onto Carn Dearg's ridge and follow it to the summit. Cross the plateau to Carn Sgulain and A' Chailleach, then descend to Glen Banchor."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Featureless, boggy plateau in mist"],
+    "hazards": [
+      "Featureless, boggy plateau in mist"
+    ],
     "nearestTown": "Newtonmore"
   },
   "GB-623": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "Path and grassy slopes from Glen Banchor.",
     "summary": "A' Chailleach (Monadhliath) is a rounded hill with a prominent summit cairn above Newtonmore. It is the easiest of the Newtonmore group.",
     "normalRoute": {
@@ -31,13 +43,21 @@
       "description": "Follow the track up the Allt a' Chaorainn, then climb the slopes to the summit. Return the same way or continue to Carn Sgulain."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Boggy ground"],
+    "hazards": [
+      "Boggy ground"
+    ],
     "nearestTown": "Newtonmore"
   },
   "GB-626": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "Gentle plateau walking with a fence line to follow.",
     "summary": "Carn Sgulain is a low swelling on the Monadhliath plateau between A' Chailleach and Carn Dearg. It is one of the least distinctive Munros.",
     "normalRoute": {
@@ -49,13 +69,21 @@
       "description": "Reached across the plateau from A' Chailleach or Carn Dearg, following old fence posts."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Featureless plateau in mist"],
+    "hazards": [
+      "Featureless plateau in mist"
+    ],
     "nearestTown": "Newtonmore"
   },
   "GB-624": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "Grassy and boggy slopes from the Corrieyairack road.",
     "summary": "Geal Charn (Monadhliath) is an isolated, flat-topped hill north of the upper Spey near Garva Bridge. It is a quiet, straightforward climb.",
     "normalRoute": {
@@ -67,13 +95,21 @@
       "description": "Follow the track north from near Garva Bridge, then climb the broad south slopes to the summit plateau. Return the same way."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Featureless plateau in mist"],
+    "hazards": [
+      "Featureless plateau in mist"
+    ],
     "nearestTown": "Newtonmore"
   },
   "GB-658": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "A good path into Coire Ardair and up through 'the Window'; no scrambling.",
     "summary": "Creag Meagaidh is a sprawling mountain above Loch Laggan with one of the finest corries in Scotland, Coire Ardair, a famous winter climbing venue. The mountain is a National Nature Reserve where the native woodland is regenerating.",
     "normalRoute": {
@@ -85,13 +121,23 @@
       "description": "Follow the path into Coire Ardair to the lochan, then climb the steep, loose path to the Window, a notch in the ridge. Turn south to the plateau and the summit. Return via the Window or continue east over Stob Poite Coire Ardair and Carn Liath."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "Covered by the SAIS Creag Meagaidh forecast in winter; the Window can be avalanche-prone.",
-    "hazards": ["Featureless plateau where navigation is hard in mist", "Avalanche-prone slopes in winter", "Cornices on the corrie rim"],
+    "hazards": [
+      "Featureless plateau where navigation is hard in mist",
+      "Avalanche-prone slopes in winter",
+      "Cornices on the corrie rim"
+    ],
     "nearestTown": "Newtonmore"
   },
   "GB-662": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "A broad ridge walk above Coire Ardair.",
     "summary": "Stob Poite Coire Ardair is the high point of the ridge between Creag Meagaidh and Carn Liath, above the cliffs of Coire Ardair. It is crossed on the Creag Meagaidh traverse.",
     "normalRoute": {
@@ -103,13 +149,21 @@
       "description": "From the Window climb east onto the ridge and follow it to the summit, then continue to Carn Liath and descend south-east to Aberarder."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Cliff edges above Coire Ardair"],
+    "hazards": [
+      "Cliff edges above Coire Ardair"
+    ],
     "nearestTown": "Newtonmore"
   },
   "GB-668": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "A path up grassy slopes from Aberarder.",
     "summary": "Carn Liath (Creag Meagaidh) is the eastern end of the Creag Meagaidh ridge. It is a straightforward climb from Aberarder, often the first summit of the traverse.",
     "normalRoute": {
@@ -121,13 +175,21 @@
       "description": "Follow the Coire Ardair path a short way, then climb north up the grassy slopes to the summit. Return the same way, or continue west along the ridge."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Featureless summit in mist"],
+    "hazards": [
+      "Featureless summit in mist"
+    ],
     "nearestTown": "Newtonmore"
   },
   "GB-663": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "Forest track and grassy ridges; the corrie edge is the only hazard.",
     "summary": "Beinn a' Chaorainn (Glen Spean) is a three-topped ridge north of Loch Laggan with steep corries on its east side. It is usually climbed with Beinn Teallach from Roughburn.",
     "normalRoute": {
@@ -139,13 +201,22 @@
       "description": "Follow the forest track north, then climb the south ridge onto Beinn a' Chaorainn and follow the edge north over its tops. Descend west to the bealach and climb Beinn Teallach, then return down the Allt a' Chaorainn."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "Large cornices form on the east edge in winter, close to the summit.",
-    "hazards": ["Cornices on the east edge in winter", "Boggy lower slopes"],
+    "hazards": [
+      "Cornices on the east edge in winter",
+      "Boggy lower slopes"
+    ],
     "nearestTown": "Spean Bridge"
   },
   "GB-675": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "Grassy slopes from the bealach with Beinn a' Chaorainn.",
     "summary": "Beinn Teallach is a modest, grassy hill north of Loch Laggan, one of the lowest Munros. It was promoted to Munro status in 1984 after resurvey.",
     "normalRoute": {
@@ -157,13 +228,21 @@
       "description": "From the bealach with Beinn a' Chaorainn, climb north-west up grassy slopes to the summit. Descend the south-west ridge to the Allt a' Chaorainn and the forest track."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Boggy ground"],
+    "hazards": [
+      "Boggy ground"
+    ],
     "nearestTown": "Spean Bridge"
   },
   "GB-692": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "A good stalkers' path and ridge path along the South Glen Shiel ridge.",
     "summary": "Druim Shionnach is the eastern end of the South Glen Shiel ridge, a classic seven-Munro traverse above the A87. It is usually the first summit of the ridge from Cluanie.",
     "normalRoute": {
@@ -175,13 +254,21 @@
       "description": "Follow the old road south from Cluanie, then a stalkers' path onto Creag a' Mhaim. Follow the ridge west over Druim Shionnach, Aonach air Chrith, Maol Chinn-dearg, Sgurr an Doire Leathain, Sgurr an Lochain and Creag nan Damh, then descend north to the A87."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "Arrange transport between the ends of the ridge.",
-    "hazards": ["Long ridge with steep north-facing corries"],
+    "hazards": [
+      "Long ridge with steep north-facing corries"
+    ],
     "nearestTown": "Kyle of Lochalsh"
   },
   "GB-700": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "Old road and stalkers' path to a straightforward summit.",
     "summary": "Creag a' Mhaim is the eastern start of the South Glen Shiel ridge, above Loch Cluanie. It is reached by the old road to Tomdoun and a good stalkers' path.",
     "normalRoute": {
@@ -193,13 +280,21 @@
       "description": "Walk the old road south, then the stalkers' path that zigzags up the south-east ridge to the summit. Continue west along the ridge."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Steep north-facing corrie"],
+    "hazards": [
+      "Steep north-facing corrie"
+    ],
     "nearestTown": "Kyle of Lochalsh"
   },
   "GB-685": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "On the main ridge path; its narrow north spur is optional.",
     "summary": "Aonach air Chrith is the highest summit of the South Glen Shiel ridge. A narrow rocky spur runs north from its summit.",
     "normalRoute": {
@@ -211,13 +306,21 @@
       "description": "Reached along the ridge from Druim Shionnach. Continue west to Maol Chinn-dearg."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Steep drops to the north"],
+    "hazards": [
+      "Steep drops to the north"
+    ],
     "nearestTown": "Kyle of Lochalsh"
   },
   "GB-693": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "Ridge path; a good escape route north via its Druim Coire nan Eirecheanach spur.",
     "summary": "Maol Chinn-dearg is a central summit of the South Glen Shiel ridge. Its north spur gives the most popular escape or short route from the A87.",
     "normalRoute": {
@@ -229,13 +332,21 @@
       "description": "Reached along the ridge, or directly from the A87 by the Druim Coire nan Eirecheanach spur."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Steep slopes to the north"],
+    "hazards": [
+      "Steep slopes to the north"
+    ],
     "nearestTown": "Kyle of Lochalsh"
   },
   "GB-687": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "Ridge path along the South Glen Shiel ridge.",
     "summary": "Sgurr an Doire Leathain is a summit of the South Glen Shiel ridge whose top lies a short way north of the main ridge. It is crossed on the full traverse.",
     "normalRoute": {
@@ -247,13 +358,21 @@
       "description": "Reached along the ridge from Maol Chinn-dearg; the summit cairn sits on a short spur north of the main ridge path."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Easy to miss the summit on its spur"],
+    "hazards": [
+      "Easy to miss the summit on its spur"
+    ],
     "nearestTown": "Kyle of Lochalsh"
   },
   "GB-690": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "Ridge path along the South Glen Shiel ridge.",
     "summary": "Sgurr an Lochain is a shapely cone on the South Glen Shiel ridge, above a small lochan in its north corrie. It is crossed on the full traverse.",
     "normalRoute": {
@@ -265,13 +384,21 @@
       "description": "Reached along the ridge from Sgurr an Doire Leathain. Continue west to Creag nan Damh."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Steep slopes on the north side"],
+    "hazards": [
+      "Steep slopes on the north side"
+    ],
     "nearestTown": "Kyle of Lochalsh"
   },
   "GB-708": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "Ridge path, then a steep descent to the A87.",
     "summary": "Creag nan Damh is the western end of the South Glen Shiel ridge. Most walkers descend from here to the A87 in Glen Shiel.",
     "normalRoute": {
@@ -283,13 +410,21 @@
       "description": "Reached along the ridge from Sgurr an Lochain. Descend steeply north-east to the A87 near the Glen Shiel battle site."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Steep descent"],
+    "hazards": [
+      "Steep descent"
+    ],
     "nearestTown": "Kyle of Lochalsh"
   },
   "GB-688": {
-    "difficulty": "yellow",
+    "difficulty": "challenging",
     "difficultyReason": "The walkers' route is steep and rough; the classic Forcan Ridge is an exposed Grade 1/2 scramble.",
     "summary": "The Saddle is one of the finest mountains in the western Highlands, a complex peak above Glen Shiel. Its Forcan Ridge is a classic scramble, while a steeper walkers' route avoids it.",
     "normalRoute": {
@@ -301,14 +436,28 @@
       "description": "Climb the stalkers' path to the Bealach na Craoibhe. Scramblers follow the Forcan Ridge to the summit. Walkers instead traverse to the Bealach Coire Mhalagain and climb the steep, rocky slopes to the summit ridge, then walk to the trig point and the true summit."
     },
     "gearPreset": "scotland",
-    "gearExtra": { "summer": ["Helmet if taking the Forcan Ridge"] },
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "gearExtra": {
+      "summer": [
+        "Helmet if taking the Forcan Ridge"
+      ]
+    },
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "The Forcan Ridge is a serious winter climb.",
-    "hazards": ["Exposure on the Forcan Ridge", "Steep, rocky slopes on the walkers' route", "Navigation on a complex summit in mist"],
+    "hazards": [
+      "Exposure on the Forcan Ridge",
+      "Steep, rocky slopes on the walkers' route",
+      "Navigation on a complex summit in mist"
+    ],
     "nearestTown": "Kyle of Lochalsh"
   },
   "GB-701": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "Steep but walkable slopes from the Bealach Coire Mhalagain.",
     "summary": "Sgurr na Sgine is the Saddle's southern neighbour, a rocky peak with a steep north-east face. It is usually climbed together with the Saddle.",
     "normalRoute": {
@@ -320,13 +469,21 @@
       "description": "From the Bealach Coire Mhalagain, climb south-east up steep slopes to the north-west top and on to the summit. Return to the bealach."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Steep, rocky slopes"],
+    "hazards": [
+      "Steep, rocky slopes"
+    ],
     "nearestTown": "Kyle of Lochalsh"
   },
   "GB-683": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "An excellent stalkers' path up the ridge; a narrow but easy summit ridge.",
     "summary": "Gleouraich is a fine peak above Loch Quoich, reached by one of the best stalkers' paths in the Highlands. It is usually climbed with Spidean Mialach.",
     "normalRoute": {
@@ -338,13 +495,21 @@
       "description": "Climb the stalkers' path up the south-west ridge to the summit. Follow the ridge east to Spidean Mialach and descend its south slopes back to the road."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Steep drops on the north side of the ridge"],
+    "hazards": [
+      "Steep drops on the north side of the ridge"
+    ],
     "nearestTown": "Fort William"
   },
   "GB-691": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "Ridge walk and grassy descent.",
     "summary": "Spidean Mialach is the eastern partner of Gleouraich above Loch Quoich. Its corries face north over Glen Quoich.",
     "normalRoute": {
@@ -356,13 +521,21 @@
       "description": "From Gleouraich follow the ridge east past the corrie rims to Spidean Mialach. Descend the grassy south slopes to the road."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Corrie edges"],
+    "hazards": [
+      "Corrie edges"
+    ],
     "nearestTown": "Fort William"
   },
   "GB-684": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "A stalkers' path and rocky ridge without scrambling.",
     "summary": "Sgurr a' Mhaoraich is a big, isolated mountain on the peninsula between Loch Quoich and Loch Hourn. Its summit gives superb views of Knoydart.",
     "normalRoute": {
@@ -374,13 +547,21 @@
       "description": "Climb the stalkers' path up the south ridge over Bac nam Foid to the summit. Return the same way."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Rocky steps on the ridge"],
+    "hazards": [
+      "Rocky steps on the ridge"
+    ],
     "nearestTown": "Fort William"
   },
   "GB-695": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "Very steep, loose scree slopes on a path; no scrambling.",
     "summary": "Beinn Sgritheall rises steeply from the shore of Loch Hourn above Arnisdale. Its summit gives some of the best sea and island views from any Munro.",
     "normalRoute": {
@@ -392,9 +573,18 @@
       "description": "Climb the very steep path from Arnisdale up the scree slopes to the bealach east of the summit, then follow the ridge west to the top. Return the same way or descend via the west ridge."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "",
-    "hazards": ["Steep, loose scree", "Starts at sea level: a big climb"],
+    "hazards": [
+      "Steep, loose scree",
+      "Starts at sea level: a big climb"
+    ],
     "nearestTown": "Glenelg"
   }
 }

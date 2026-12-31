@@ -1,0 +1,1569 @@
+{
+  "_meta": {
+    "generated": "2026-12-31",
+    "method": "Cheapest route on OpenStreetMap paths (weighted for SAC grade) from the summit to the nearest road open to cars, lift station or railway station; out and back. Ascent from Copernicus DEM GLO-90 with the surveyed summit height.",
+    "attribution": "© OpenStreetMap contributors (ODbL); Copernicus DEM GLO-90 (© DLR, Airbus; EU/ESA)"
+  },
+  "SI-osm26864958": {
+    "status": "ok",
+    "oneWayKm": 6.06,
+    "distanceKm": 12.1,
+    "ascentM": 2248,
+    "startElevationM": 963,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.37625,
+      "lon": 13.79722
+    },
+    "offPathM": 1,
+    "maxSac": 5,
+    "viaFerrata": true,
+    "nearestPlace": {
+      "name": "Ukanc",
+      "place": "village",
+      "km": 11.1
+    }
+  },
+  "SI-osm363608488": {
+    "status": "ok",
+    "oneWayKm": 4.83,
+    "distanceKm": 9.7,
+    "ascentM": 1778,
+    "startElevationM": 1008,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.37562,
+      "lon": 13.79968
+    },
+    "offPathM": 0,
+    "maxSac": 6,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ukanc",
+      "place": "village",
+      "km": 11
+    }
+  },
+  "SI-osm1595165507": {
+    "status": "ok",
+    "oneWayKm": 8.65,
+    "distanceKm": 17.3,
+    "ascentM": 1854,
+    "startElevationM": 960,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.38494,
+      "lon": 13.90723
+    },
+    "offPathM": 0,
+    "maxSac": 6,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Mojstrana",
+      "place": "village",
+      "km": 8.8
+    }
+  },
+  "SI-osm1369757759": {
+    "status": "ok",
+    "oneWayKm": 5.9,
+    "distanceKm": 11.8,
+    "ascentM": 2152,
+    "startElevationM": 963,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.37625,
+      "lon": 13.79722
+    },
+    "offPathM": 192,
+    "maxSac": 5,
+    "viaFerrata": true,
+    "nearestPlace": {
+      "name": "Ukanc",
+      "place": "village",
+      "km": 11.1
+    }
+  },
+  "SI-osm5182200408": {
+    "status": "ok",
+    "oneWayKm": 1.91,
+    "distanceKm": 3.8,
+    "ascentM": 611,
+    "startElevationM": 2028,
+    "start": {
+      "kind": "lift",
+      "name": "a lift station",
+      "parking": "",
+      "lat": 46.40201,
+      "lon": 13.80032
+    },
+    "offPathM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kranjska Gora",
+      "place": "village",
+      "km": 9.3
+    }
+  },
+  "SI-osm471529350": {
+    "status": "ok",
+    "oneWayKm": 1.84,
+    "distanceKm": 3.7,
+    "ascentM": 398,
+    "startElevationM": 2028,
+    "start": {
+      "kind": "lift",
+      "name": "a lift station",
+      "parking": "",
+      "lat": 46.40201,
+      "lon": 13.80032
+    },
+    "offPathM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kranjska Gora",
+      "place": "village",
+      "km": 9.3
+    }
+  },
+  "SI-osm304095171": {
+    "status": "ok",
+    "oneWayKm": 6.71,
+    "distanceKm": 13.4,
+    "ascentM": 1184,
+    "startElevationM": 1316,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.33867,
+      "lon": 13.90464
+    },
+    "offPathM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Srednja vas v Bohinju",
+      "place": "village",
+      "km": 4.9
+    }
+  },
+  "SI-osm2914618315": {
+    "status": "ok",
+    "oneWayKm": 5.98,
+    "distanceKm": 12,
+    "ascentM": 1351,
+    "startElevationM": 960,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.38494,
+      "lon": 13.90723
+    },
+    "offPathM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Mojstrana",
+      "place": "village",
+      "km": 8.8
+    }
+  },
+  "SI-osm1936298585": {
+    "status": "ok",
+    "oneWayKm": 3.01,
+    "distanceKm": 6,
+    "ascentM": 1005,
+    "startElevationM": 1426,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.3508,
+      "lon": 13.91452
+    },
+    "offPathM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Podjelje",
+      "place": "village",
+      "km": 5.4
+    }
+  },
+  "SI-osm5531281406": {
+    "status": "ok",
+    "oneWayKm": 6.12,
+    "distanceKm": 12.2,
+    "ascentM": 2773,
+    "startElevationM": 963,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.37625,
+      "lon": 13.79722
+    },
+    "offPathM": 274,
+    "maxSac": 5,
+    "viaFerrata": true,
+    "nearestPlace": {
+      "name": "Ukanc",
+      "place": "village",
+      "km": 11.1
+    }
+  },
+  "SI-osm2377793271": {
+    "status": "ok",
+    "oneWayKm": 3.81,
+    "distanceKm": 7.6,
+    "ascentM": 682,
+    "startElevationM": 1524,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.38767,
+      "lon": 13.97099
+    },
+    "offPathM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Krnica",
+      "place": "village",
+      "km": 6.6
+    }
+  },
+  "SI-osm26864590": {
+    "status": "ok",
+    "oneWayKm": 5.48,
+    "distanceKm": 11,
+    "ascentM": 1974,
+    "startElevationM": 2028,
+    "start": {
+      "kind": "lift",
+      "name": "a lift station",
+      "parking": "",
+      "lat": 46.40201,
+      "lon": 13.80032
+    },
+    "offPathM": 1,
+    "maxSac": 4,
+    "viaFerrata": true,
+    "nearestPlace": {
+      "name": "Kranjska Gora",
+      "place": "village",
+      "km": 9.3
+    }
+  },
+  "SI-osm2914618312": {
+    "status": "ok",
+    "oneWayKm": 4.12,
+    "distanceKm": 8.2,
+    "ascentM": 1850,
+    "startElevationM": 967,
+    "start": {
+      "kind": "road",
+      "name": "Triglavska cesta",
+      "parking": "",
+      "lat": 46.42024,
+      "lon": 13.86113
+    },
+    "offPathM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Belca",
+      "place": "village",
+      "km": 7.2
+    }
+  },
+  "SI-osm2914618212": {
+    "status": "ok",
+    "oneWayKm": 4.06,
+    "distanceKm": 8.1,
+    "ascentM": 1386,
+    "startElevationM": 2028,
+    "start": {
+      "kind": "lift",
+      "name": "a lift station",
+      "parking": "",
+      "lat": 46.40201,
+      "lon": 13.80032
+    },
+    "offPathM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kranjska Gora",
+      "place": "village",
+      "km": 9.3
+    }
+  },
+  "SI-osm2914618216": {
+    "status": "ok",
+    "oneWayKm": 3.76,
+    "distanceKm": 7.5,
+    "ascentM": 1612,
+    "startElevationM": 967,
+    "start": {
+      "kind": "road",
+      "name": "Triglavska cesta",
+      "parking": "",
+      "lat": 46.42024,
+      "lon": 13.86113
+    },
+    "offPathM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Belca",
+      "place": "village",
+      "km": 7.2
+    }
+  },
+  "SI-osm1330277049": {
+    "status": "ok",
+    "oneWayKm": 2.4,
+    "distanceKm": 4.8,
+    "ascentM": 524,
+    "startElevationM": 2028,
+    "start": {
+      "kind": "lift",
+      "name": "a lift station",
+      "parking": "",
+      "lat": 46.40201,
+      "lon": 13.80032
+    },
+    "offPathM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kranjska Gora",
+      "place": "village",
+      "km": 9.3
+    }
+  },
+  "SI-osm2914618916": {
+    "status": "ok",
+    "oneWayKm": 5.59,
+    "distanceKm": 11.2,
+    "ascentM": 1847,
+    "startElevationM": 748,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.48084,
+      "lon": 13.83616
+    },
+    "offPathM": 332,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Gozd Martuljek",
+      "place": "village",
+      "km": 0.4
+    }
+  },
+  "SI-osm2376257108": {
+    "status": "ok",
+    "oneWayKm": 4.48,
+    "distanceKm": 9,
+    "ascentM": 1796,
+    "startElevationM": 1014,
+    "start": {
+      "kind": "road",
+      "name": "Vršiška cesta",
+      "parking": "",
+      "lat": 46.45191,
+      "lon": 13.77837
+    },
+    "offPathM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kranjska Gora",
+      "place": "village",
+      "km": 3.7
+    }
+  },
+  "SI-osm2418090660": {
+    "status": "ok",
+    "oneWayKm": 4.36,
+    "distanceKm": 8.7,
+    "ascentM": 1655,
+    "startElevationM": 935,
+    "start": {
+      "kind": "road",
+      "name": "Parkirišče Plaz Črlovec",
+      "parking": "Parkirišče Plaz Črlovec",
+      "lat": 46.43118,
+      "lon": 13.87829
+    },
+    "offPathM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Belca",
+      "place": "village",
+      "km": 5.5
+    }
+  },
+  "SI-osm2376255709": {
+    "status": "ok",
+    "oneWayKm": 4.65,
+    "distanceKm": 9.3,
+    "ascentM": 1705,
+    "startElevationM": 1014,
+    "start": {
+      "kind": "road",
+      "name": "Vršiška cesta",
+      "parking": "",
+      "lat": 46.45191,
+      "lon": 13.77837
+    },
+    "offPathM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kranjska Gora",
+      "place": "village",
+      "km": 3.7
+    }
+  },
+  "SI-osm2914618221": {
+    "status": "ok",
+    "oneWayKm": 3.13,
+    "distanceKm": 6.3,
+    "ascentM": 1355,
+    "startElevationM": 967,
+    "start": {
+      "kind": "road",
+      "name": "Triglavska cesta",
+      "parking": "",
+      "lat": 46.42024,
+      "lon": 13.86113
+    },
+    "offPathM": 287,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Belca",
+      "place": "village",
+      "km": 7.2
+    }
+  },
+  "SI-osm11962546130": {
+    "status": "ok",
+    "oneWayKm": 4.01,
+    "distanceKm": 8,
+    "ascentM": 1462,
+    "startElevationM": 1014,
+    "start": {
+      "kind": "road",
+      "name": "Vršiška cesta",
+      "parking": "",
+      "lat": 46.45191,
+      "lon": 13.77837
+    },
+    "offPathM": 246,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kranjska Gora",
+      "place": "village",
+      "km": 3.7
+    }
+  },
+  "SI-osm474855258": {
+    "status": "ok",
+    "oneWayKm": 1.3,
+    "distanceKm": 2.6,
+    "ascentM": 661,
+    "startElevationM": 1504,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.51652,
+      "lon": 13.95964
+    },
+    "offPathM": 3,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Untergreuth/Spodnje Rute",
+      "place": "village",
+      "km": 3.7
+    }
+  },
+  "SI-osm474849673": {
+    "status": "ok",
+    "oneWayKm": 2.97,
+    "distanceKm": 5.9,
+    "ascentM": 1082,
+    "startElevationM": 1851,
+    "start": {
+      "kind": "road",
+      "name": "Cesta na Mangart",
+      "parking": "",
+      "lat": 46.43708,
+      "lon": 13.63955
+    },
+    "offPathM": 3,
+    "maxSac": 4,
+    "viaFerrata": true,
+    "nearestPlace": {
+      "name": "Log pod Mangartom",
+      "place": "village",
+      "km": 4.4
+    }
+  },
+  "SI-osm1330277039": {
+    "status": "ok",
+    "oneWayKm": 5.44,
+    "distanceKm": 10.9,
+    "ascentM": 2168,
+    "startElevationM": 967,
+    "start": {
+      "kind": "road",
+      "name": "Trenta",
+      "parking": "",
+      "lat": 46.40422,
+      "lon": 13.70966
+    },
+    "offPathM": 1,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Soča",
+      "place": "village",
+      "km": 7.6
+    }
+  },
+  "SI-osm4980134620": {
+    "status": "ok",
+    "oneWayKm": 2.09,
+    "distanceKm": 4.2,
+    "ascentM": 616,
+    "startElevationM": 2028,
+    "start": {
+      "kind": "lift",
+      "name": "a lift station",
+      "parking": "",
+      "lat": 46.40201,
+      "lon": 13.80032
+    },
+    "offPathM": 0,
+    "maxSac": 6,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kranjska Gora",
+      "place": "village",
+      "km": 9.3
+    }
+  },
+  "SI-osm26864358": {
+    "status": "ok",
+    "oneWayKm": 3.94,
+    "distanceKm": 7.9,
+    "ascentM": 1444,
+    "startElevationM": 1355,
+    "start": {
+      "kind": "road",
+      "name": "Trenta",
+      "parking": "",
+      "lat": 46.41236,
+      "lon": 13.74594
+    },
+    "offPathM": 1,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kranjska Gora",
+      "place": "village",
+      "km": 8.6
+    }
+  },
+  "SI-osm10200234739": {
+    "status": "ok",
+    "oneWayKm": 1.38,
+    "distanceKm": 2.8,
+    "ascentM": 475,
+    "startElevationM": 2028,
+    "start": {
+      "kind": "lift",
+      "name": "a lift station",
+      "parking": "",
+      "lat": 46.40201,
+      "lon": 13.80032
+    },
+    "offPathM": 216,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kranjska Gora",
+      "place": "village",
+      "km": 9.3
+    }
+  },
+  "SI-osm5171115987": {
+    "status": "ok",
+    "oneWayKm": 4.8,
+    "distanceKm": 9.6,
+    "ascentM": 1551,
+    "startElevationM": 967,
+    "start": {
+      "kind": "road",
+      "name": "Trenta",
+      "parking": "",
+      "lat": 46.40422,
+      "lon": 13.70966
+    },
+    "offPathM": 184,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Soča",
+      "place": "village",
+      "km": 7.6
+    }
+  },
+  "SI-osm2418090672": {
+    "status": "ok",
+    "oneWayKm": 4.09,
+    "distanceKm": 8.2,
+    "ascentM": 1135,
+    "startElevationM": 1634,
+    "start": {
+      "kind": "road",
+      "name": "Prelaz Vršič parkirišče",
+      "parking": "Prelaz Vršič parkirišče",
+      "lat": 46.43508,
+      "lon": 13.74399
+    },
+    "offPathM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kranjska Gora",
+      "place": "village",
+      "km": 6.4
+    }
+  },
+  "SI-osm3100005184": {
+    "status": "ok",
+    "oneWayKm": 6.13,
+    "distanceKm": 12.3,
+    "ascentM": 2393,
+    "startElevationM": 1864,
+    "start": {
+      "kind": "road",
+      "name": "Cesta na Mangart",
+      "parking": "",
+      "lat": 46.43427,
+      "lon": 13.63925
+    },
+    "offPathM": 295,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Log pod Mangartom",
+      "place": "village",
+      "km": 4.1
+    }
+  },
+  "SI-osm5510746523": {
+    "status": "ok",
+    "oneWayKm": 4.21,
+    "distanceKm": 8.4,
+    "ascentM": 1451,
+    "startElevationM": 967,
+    "start": {
+      "kind": "road",
+      "name": "Trenta",
+      "parking": "",
+      "lat": 46.40422,
+      "lon": 13.70966
+    },
+    "offPathM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Soča",
+      "place": "village",
+      "km": 7.6
+    }
+  },
+  "SI-osm2143684695": {
+    "status": "ok",
+    "oneWayKm": 3.01,
+    "distanceKm": 6,
+    "ascentM": 791,
+    "startElevationM": 1965,
+    "start": {
+      "kind": "lift",
+      "name": "a lift station",
+      "parking": "",
+      "lat": 46.37393,
+      "lon": 13.45347
+    },
+    "offPathM": 0,
+    "maxSac": 4,
+    "viaFerrata": true,
+    "nearestPlace": {
+      "name": "Plužna",
+      "place": "village",
+      "km": 6.6
+    }
+  },
+  "SI-osm2143684697": {
+    "status": "ok",
+    "oneWayKm": 4.34,
+    "distanceKm": 8.7,
+    "ascentM": 969,
+    "startElevationM": 2247,
+    "start": {
+      "kind": "lift",
+      "name": "a lift station",
+      "parking": "",
+      "lat": 46.35919,
+      "lon": 13.47422
+    },
+    "offPathM": 1,
+    "maxSac": 6,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Plužna",
+      "place": "village",
+      "km": 4.3
+    }
+  },
+  "SI-osm2510809399": {
+    "status": "ok",
+    "oneWayKm": 2.09,
+    "distanceKm": 4.2,
+    "ascentM": 381,
+    "startElevationM": 2070,
+    "start": {
+      "kind": "lift",
+      "name": "a lift station",
+      "parking": "",
+      "lat": 46.36727,
+      "lon": 13.48108
+    },
+    "offPathM": 0,
+    "maxSac": 6,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Plužna",
+      "place": "village",
+      "km": 4.6
+    }
+  },
+  "SI-osm2510809383": {
+    "status": "ok",
+    "oneWayKm": 4.4,
+    "distanceKm": 8.8,
+    "ascentM": 884,
+    "startElevationM": 2070,
+    "start": {
+      "kind": "lift",
+      "name": "a lift station",
+      "parking": "",
+      "lat": 46.36727,
+      "lon": 13.48108
+    },
+    "offPathM": 1,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Plužna",
+      "place": "village",
+      "km": 4.6
+    }
+  },
+  "SI-osm2513074861": {
+    "status": "ok",
+    "oneWayKm": 4.67,
+    "distanceKm": 9.3,
+    "ascentM": 1582,
+    "startElevationM": 701,
+    "start": {
+      "kind": "road",
+      "name": "Zavrzelno",
+      "parking": "Zavrzelno",
+      "lat": 46.34428,
+      "lon": 13.53981
+    },
+    "offPathM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Bovec",
+      "place": "town",
+      "km": 1.2
+    }
+  },
+  "SI-osm10159978179": {
+    "status": "ok",
+    "oneWayKm": 5.38,
+    "distanceKm": 10.8,
+    "ascentM": 1435,
+    "startElevationM": 1017,
+    "start": {
+      "kind": "road",
+      "name": "SP76",
+      "parking": "",
+      "lat": 46.40885,
+      "lon": 13.5339
+    },
+    "offPathM": 230,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Cave del Predil / Raibl / Rabelj / Rabil",
+      "place": "village",
+      "km": 4.6
+    }
+  },
+  "SI-osm10234455751": {
+    "status": "ok",
+    "oneWayKm": 2.66,
+    "distanceKm": 5.3,
+    "ascentM": 857,
+    "startElevationM": 1798,
+    "start": {
+      "kind": "lift",
+      "name": "a lift station",
+      "parking": "",
+      "lat": 46.34411,
+      "lon": 14.54702
+    },
+    "offPathM": 4,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kokra",
+      "place": "village",
+      "km": 4.3
+    }
+  },
+  "SI-osm2959489693": {
+    "status": "ok",
+    "oneWayKm": 4.14,
+    "distanceKm": 8.3,
+    "ascentM": 1344,
+    "startElevationM": 1798,
+    "start": {
+      "kind": "lift",
+      "name": "a lift station",
+      "parking": "",
+      "lat": 46.34411,
+      "lon": 14.54702
+    },
+    "offPathM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kokra",
+      "place": "village",
+      "km": 4.3
+    }
+  },
+  "SI-osm4491766056": {
+    "status": "ok",
+    "oneWayKm": 4.14,
+    "distanceKm": 8.3,
+    "ascentM": 1015,
+    "startElevationM": 1798,
+    "start": {
+      "kind": "lift",
+      "name": "a lift station",
+      "parking": "",
+      "lat": 46.34411,
+      "lon": 14.54702
+    },
+    "offPathM": 1,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kokra",
+      "place": "village",
+      "km": 4.3
+    }
+  },
+  "SI-osm459740371": {
+    "status": "ok",
+    "oneWayKm": 5.5,
+    "distanceKm": 11,
+    "ascentM": 1603,
+    "startElevationM": 981,
+    "start": {
+      "kind": "road",
+      "name": "Logarska dolina",
+      "parking": "",
+      "lat": 46.36988,
+      "lon": 14.60583
+    },
+    "offPathM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Podolševa",
+      "place": "village",
+      "km": 8.5
+    }
+  },
+  "SI-osm13042711137": {
+    "status": "ok",
+    "oneWayKm": 1.74,
+    "distanceKm": 3.5,
+    "ascentM": 558,
+    "startElevationM": 1798,
+    "start": {
+      "kind": "lift",
+      "name": "a lift station",
+      "parking": "",
+      "lat": 46.34411,
+      "lon": 14.54702
+    },
+    "offPathM": 3,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kokra",
+      "place": "village",
+      "km": 4.3
+    }
+  },
+  "SI-osm2466988785": {
+    "status": "ok",
+    "oneWayKm": 4.75,
+    "distanceKm": 9.5,
+    "ascentM": 1301,
+    "startElevationM": 981,
+    "start": {
+      "kind": "road",
+      "name": "Logarska dolina",
+      "parking": "",
+      "lat": 46.36988,
+      "lon": 14.60583
+    },
+    "offPathM": 1,
+    "maxSac": 4,
+    "viaFerrata": true,
+    "nearestPlace": {
+      "name": "Podolševa",
+      "place": "village",
+      "km": 8.5
+    }
+  },
+  "SI-osm26864845": {
+    "status": "ok",
+    "oneWayKm": 3.52,
+    "distanceKm": 7,
+    "ascentM": 1400,
+    "startElevationM": 809,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.33032,
+      "lon": 14.38348
+    },
+    "offPathM": 1,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Orle",
+      "place": "village",
+      "km": 1.9
+    }
+  },
+  "SI-osm474860432": {
+    "status": "ok",
+    "oneWayKm": 4.11,
+    "distanceKm": 8.2,
+    "ascentM": 1124,
+    "startElevationM": 1003,
+    "start": {
+      "kind": "road",
+      "name": "Ravenska kočna",
+      "parking": "Ravenska kočna",
+      "lat": 46.38806,
+      "lon": 14.53597
+    },
+    "offPathM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Zgornje Jezersko",
+      "place": "village",
+      "km": 3
+    }
+  },
+  "SI-osm363301055": {
+    "status": "ok",
+    "oneWayKm": 8.51,
+    "distanceKm": 17,
+    "ascentM": 2501,
+    "startElevationM": 1008,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.37562,
+      "lon": 13.79968
+    },
+    "offPathM": 1,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Soča",
+      "place": "village",
+      "km": 10.7
+    }
+  },
+  "SI-osm1675512681": {
+    "status": "ok",
+    "oneWayKm": 5.77,
+    "distanceKm": 11.5,
+    "ascentM": 2032,
+    "startElevationM": 506,
+    "start": {
+      "kind": "road",
+      "name": "206",
+      "parking": "",
+      "lat": 46.34249,
+      "lon": 13.6692
+    },
+    "offPathM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Soča",
+      "place": "village",
+      "km": 0.1
+    }
+  },
+  "SI-osm1676708361": {
+    "status": "ok",
+    "oneWayKm": 6.07,
+    "distanceKm": 12.1,
+    "ascentM": 1852,
+    "startElevationM": 712,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.36985,
+      "lon": 13.62975
+    },
+    "offPathM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Soča",
+      "place": "village",
+      "km": 4.2
+    }
+  },
+  "SI-osm2914618330": {
+    "status": "ok",
+    "oneWayKm": 7.17,
+    "distanceKm": 14.3,
+    "ascentM": 1269,
+    "startElevationM": 1175,
+    "start": {
+      "kind": "road",
+      "name": "Planina Blato",
+      "parking": "Planina Blato",
+      "lat": 46.31084,
+      "lon": 13.84933
+    },
+    "offPathM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ukanc",
+      "place": "village",
+      "km": 3.8
+    }
+  },
+  "SI-osm26863438": {
+    "status": "ok",
+    "oneWayKm": 4.85,
+    "distanceKm": 9.7,
+    "ascentM": 1811,
+    "startElevationM": 1017,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.24359,
+      "lon": 13.66193
+    },
+    "offPathM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Vrsno",
+      "place": "village",
+      "km": 2.5
+    }
+  },
+  "SI-osm2418090673": {
+    "status": "ok",
+    "oneWayKm": 4.68,
+    "distanceKm": 9.4,
+    "ascentM": 1712,
+    "startElevationM": 720,
+    "start": {
+      "kind": "road",
+      "name": "Trenta",
+      "parking": "",
+      "lat": 46.39641,
+      "lon": 13.74509
+    },
+    "offPathM": 14,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Soča",
+      "place": "village",
+      "km": 8.4
+    }
+  },
+  "SI-osm8942557424": {
+    "status": "ok",
+    "oneWayKm": 4.4,
+    "distanceKm": 8.8,
+    "ascentM": 1592,
+    "startElevationM": 590,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.37358,
+      "lon": 13.7386
+    },
+    "offPathM": 640,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Soča",
+      "place": "village",
+      "km": 6.4
+    }
+  },
+  "SI-osm1369928139": {
+    "status": "ok",
+    "oneWayKm": 5.7,
+    "distanceKm": 11.4,
+    "ascentM": 1394,
+    "startElevationM": 913,
+    "start": {
+      "kind": "road",
+      "name": "Tolminske Ravne",
+      "parking": "",
+      "lat": 46.22913,
+      "lon": 13.77094
+    },
+    "offPathM": 2,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Čadrg",
+      "place": "village",
+      "km": 2.9
+    }
+  },
+  "SI-osm2418090685": {
+    "status": "ok",
+    "oneWayKm": 4.54,
+    "distanceKm": 9.1,
+    "ascentM": 1221,
+    "startElevationM": 1008,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.37562,
+      "lon": 13.79968
+    },
+    "offPathM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Soča",
+      "place": "village",
+      "km": 10.7
+    }
+  },
+  "SI-osm1369928071": {
+    "status": "ok",
+    "oneWayKm": 4.6,
+    "distanceKm": 9.2,
+    "ascentM": 1236,
+    "startElevationM": 913,
+    "start": {
+      "kind": "road",
+      "name": "Tolminske Ravne",
+      "parking": "",
+      "lat": 46.22913,
+      "lon": 13.77094
+    },
+    "offPathM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Čadrg",
+      "place": "village",
+      "km": 2.9
+    }
+  },
+  "SI-osm1595165486": {
+    "status": "ok",
+    "oneWayKm": 8.42,
+    "distanceKm": 16.8,
+    "ascentM": 1629,
+    "startElevationM": 696,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.30369,
+      "lon": 13.68146
+    },
+    "offPathM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Soča",
+      "place": "village",
+      "km": 4.4
+    }
+  },
+  "SI-osm1595165450": {
+    "status": "ok",
+    "oneWayKm": 5.76,
+    "distanceKm": 11.5,
+    "ascentM": 834,
+    "startElevationM": 1506,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.28784,
+      "lon": 13.76319
+    },
+    "offPathM": 1,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ukanc",
+      "place": "village",
+      "km": 5.2
+    }
+  },
+  "SI-osm826487944": {
+    "status": "ok",
+    "oneWayKm": 4.18,
+    "distanceKm": 8.4,
+    "ascentM": 633,
+    "startElevationM": 1506,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.28784,
+      "lon": 13.76319
+    },
+    "offPathM": 6,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ukanc",
+      "place": "village",
+      "km": 5.2
+    }
+  },
+  "SI-osm9139683499": {
+    "status": "ok",
+    "oneWayKm": 6.75,
+    "distanceKm": 13.5,
+    "ascentM": 1986,
+    "startElevationM": 651,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.32956,
+      "lon": 14.58723
+    },
+    "offPathM": 193,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Klemenčevo",
+      "place": "village",
+      "km": 6.1
+    }
+  },
+  "SI-osm1843185025": {
+    "status": "ok",
+    "oneWayKm": 5.12,
+    "distanceKm": 10.2,
+    "ascentM": 2040,
+    "startElevationM": 844,
+    "start": {
+      "kind": "road",
+      "name": "Logarska dolina",
+      "parking": "",
+      "lat": 46.38327,
+      "lon": 14.62186
+    },
+    "offPathM": 6,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Podolševa",
+      "place": "village",
+      "km": 6.6
+    }
+  },
+  "SI-osm3849384685": {
+    "status": "ok",
+    "oneWayKm": 3.76,
+    "distanceKm": 7.5,
+    "ascentM": 736,
+    "startElevationM": 1595,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.35735,
+      "lon": 14.70017
+    },
+    "offPathM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Luče",
+      "place": "village",
+      "km": 3.5
+    }
+  },
+  "SI-osm2402201041": {
+    "status": "ok",
+    "oneWayKm": 4.25,
+    "distanceKm": 8.5,
+    "ascentM": 1286,
+    "startElevationM": 844,
+    "start": {
+      "kind": "road",
+      "name": "Logarska dolina",
+      "parking": "",
+      "lat": 46.38327,
+      "lon": 14.62186
+    },
+    "offPathM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Podolševa",
+      "place": "village",
+      "km": 6.6
+    }
+  },
+  "SI-osm474857405": {
+    "status": "ok",
+    "oneWayKm": 3.26,
+    "distanceKm": 6.5,
+    "ascentM": 712,
+    "startElevationM": 1674,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.44669,
+      "lon": 14.18282
+    },
+    "offPathM": 6,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Bodental/Poden",
+      "place": "village",
+      "km": 5
+    }
+  },
+  "SI-osm26863420": {
+    "status": "ok",
+    "oneWayKm": 2.39,
+    "distanceKm": 4.8,
+    "ascentM": 1015,
+    "startElevationM": 1297,
+    "start": {
+      "kind": "road",
+      "name": "Mautstraße Koschutahaus",
+      "parking": "",
+      "lat": 46.45145,
+      "lon": 14.38703
+    },
+    "offPathM": 0,
+    "maxSac": 4,
+    "viaFerrata": true,
+    "nearestPlace": {
+      "name": "Zell-Pfarre/Sele-Cerkev",
+      "place": "village",
+      "km": 2.2
+    }
+  },
+  "SI-osm474863256": {
+    "status": "ok",
+    "oneWayKm": 2,
+    "distanceKm": 4,
+    "ascentM": 452,
+    "startElevationM": 1712,
+    "start": {
+      "kind": "lift",
+      "name": "a lift station",
+      "parking": "",
+      "lat": 46.49066,
+      "lon": 14.79241
+    },
+    "offPathM": 2,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Črna na Koroškem",
+      "place": "village",
+      "km": 5
+    }
+  },
+  "SI-osm1594993025": {
+    "status": "ok",
+    "oneWayKm": 1.74,
+    "distanceKm": 3.5,
+    "ascentM": 706,
+    "startElevationM": 1529,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.41988,
+      "lon": 14.74376
+    },
+    "offPathM": 2,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Solčava",
+      "place": "village",
+      "km": 4
+    }
+  },
+  "SI-osm1330277041": {
+    "status": "ok",
+    "oneWayKm": 1.85,
+    "distanceKm": 3.7,
+    "ascentM": 541,
+    "startElevationM": 1574,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.42517,
+      "lon": 14.33592
+    },
+    "offPathM": 2,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Podljubelj",
+      "place": "village",
+      "km": 4.9
+    }
+  },
+  "SI-osm1330277050": {
+    "status": "ok",
+    "oneWayKm": 2.72,
+    "distanceKm": 5.4,
+    "ascentM": 747,
+    "startElevationM": 1559,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.42495,
+      "lon": 14.33548
+    },
+    "offPathM": 2,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Podljubelj",
+      "place": "village",
+      "km": 4.9
+    }
+  },
+  "SI-osm4208908065": {
+    "status": "ok",
+    "oneWayKm": 2.32,
+    "distanceKm": 4.6,
+    "ascentM": 792,
+    "startElevationM": 1330,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.41083,
+      "lon": 14.24317
+    },
+    "offPathM": 1,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Podljubelj",
+      "place": "village",
+      "km": 3.7
+    }
+  },
+  "SI-osm3889296711": {
+    "status": "ok",
+    "oneWayKm": 3.55,
+    "distanceKm": 7.1,
+    "ascentM": 807,
+    "startElevationM": 1674,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.44669,
+      "lon": 14.18282
+    },
+    "offPathM": 12,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Bodental/Poden",
+      "place": "village",
+      "km": 5
+    }
+  }
+}

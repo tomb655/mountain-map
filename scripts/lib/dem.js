@@ -88,3 +88,35 @@ export async function demGrid({ west, south, east, north }, res = 30) {
   process.stdout.write("\n");
   return { width, height, west, north, dLon, dLat, elev };
 }
+
+/**
+ * Returns an async function (lat, lon) => elevation in metres, bilinearly interpolated from the
+ * Copernicus DEM. Tiles are loaded (and downloaded once) on demand and kept in memory.
+ * Sea or missing tiles give 0.
+ */
+export function demSampler(res = 90) {
+  const tiles = new Map();
+  const get = async (la, lo) => {
+    const key = `${la},${lo}`;
+    if (!tiles.has(key)) tiles.set(key, loadTile(la, lo, res));
+    return tiles.get(key);
+  };
+  const at = (t, r, c) => {
+    r = Math.min(Math.max(r, 0), t.h - 1);
+    c = Math.min(Math.max(c, 0), t.w - 1);
+    const v = t.data[r * t.w + c];
+    return v > -500 ? v : 0;
+  };
+  return async (lat, lon) => {
+    const t = await get(Math.floor(lat), Math.floor(lon));
+    if (!t) return 0;
+    const fr = (t.north - lat) / t.ry - 0.5;
+    const fc = (lon - t.west) / t.rx - 0.5;
+    const r = Math.floor(fr), c = Math.floor(fc);
+    const dr = fr - r, dc = fc - c;
+    return (
+      at(t, r, c) * (1 - dr) * (1 - dc) + at(t, r, c + 1) * (1 - dr) * dc +
+      at(t, r + 1, c) * dr * (1 - dc) + at(t, r + 1, c + 1) * dr * dc
+    );
+  };
+}

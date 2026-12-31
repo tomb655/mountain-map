@@ -11,7 +11,8 @@
 //   prominence: "dem"          compute prominence from the Copernicus DEM instead of OSM tags
 //   demResolution: 30 | 90     DEM resolution in metres (default 30)
 //   nameTags: ["name:sl", ...] tags to try for the name, in order (default name:en, then name)
-//   regions: [{ name, minLat, maxLat, minLon, maxLon }, ...]  first matching box gives the region
+//   regions: [{ name, minLat, maxLat, minLon, maxLon } or { name, polygon: [[lon, lat], ...] }, ...]
+//            first match gives the region
 import fs from "node:fs";
 import { p } from "../lib/paths.js";
 import { computeProminence } from "../lib/prominence.js";
@@ -54,8 +55,22 @@ export async function fetchPoints(cfg) {
   }
   const opts = cfg.sourceOptions ?? {};
   const nameTags = opts.nameTags ?? ["name:en", "name"];
+  // A region is a box ({minLat, maxLat, minLon, maxLon}, any may be omitted) or a polygon
+  // ({polygon: [[lon, lat], ...]}). The first match wins.
+  const inPoly = (lat, lon, ring) => {
+    let inside = false;
+    for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+      const [xi, yi] = ring[i], [xj, yj] = ring[j];
+      if ((yi > lat) !== (yj > lat) && lon < ((xj - xi) * (lat - yi)) / (yj - yi) + xi) inside = !inside;
+    }
+    return inside;
+  };
   const regionFor = (lat, lon) =>
-    (opts.regions ?? []).find((r) => !(lat < (r.minLat ?? -90) || lat > (r.maxLat ?? 90) || lon < (r.minLon ?? -180) || lon > (r.maxLon ?? 180)))?.name;
+    (opts.regions ?? []).find((r) =>
+      r.polygon
+        ? inPoly(lat, lon, r.polygon)
+        : !(lat < (r.minLat ?? -90) || lat > (r.maxLat ?? 90) || lon < (r.minLon ?? -180) || lon > (r.maxLon ?? 180)),
+    )?.name;
   let points = data.elements
     .map((el) => {
       const heightM = parseEle(el.tags.ele);

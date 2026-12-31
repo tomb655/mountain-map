@@ -1,0 +1,280 @@
+{
+  "_meta": {
+    "generated": "2026-12-31",
+    "method": "Cheapest route on OpenStreetMap paths (weighted for SAC grade) from the summit to the nearest road open to cars, lift station or railway station; out and back. Ascent from Copernicus DEM GLO-90 with the surveyed summit height.",
+    "attribution": "© OpenStreetMap contributors (ODbL); Copernicus DEM GLO-90 (© DLR, Airbus; EU/ESA)"
+  },
+  "IE-20001": {
+    "status": "ok",
+    "oneWayKm": 5.43,
+    "distanceKm": 10.9,
+    "ascentM": 888,
+    "startElevationM": 189,
+    "start": {
+      "kind": "road",
+      "name": "Lisleibane",
+      "lat": 52.0258,
+      "lon": -9.70993
+    },
+    "offPathM": 3,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Beaufort",
+      "place": "village",
+      "km": 6.9
+    }
+  },
+  "IE-20003": {
+    "status": "ok",
+    "oneWayKm": 4.69,
+    "distanceKm": 9.4,
+    "ascentM": 890,
+    "startElevationM": 126,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "lat": 52.02296,
+      "lon": -9.78954
+    },
+    "offPathM": 8,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Glencar",
+      "place": "village",
+      "km": 5.6
+    }
+  },
+  "IE-20004": {
+    "status": "ok",
+    "oneWayKm": 8.29,
+    "distanceKm": 16.6,
+    "ascentM": 1213,
+    "startElevationM": 98,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "lat": 52.03584,
+      "lon": -9.63641
+    },
+    "offPathM": 4,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Beaufort",
+      "place": "village",
+      "km": 3.7
+    }
+  },
+  "IE-20005": {
+    "status": "ok",
+    "oneWayKm": 4.4,
+    "distanceKm": 8.8,
+    "ascentM": 848,
+    "startElevationM": 126,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "lat": 52.02296,
+      "lon": -9.78954
+    },
+    "offPathM": 12,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Glencar",
+      "place": "village",
+      "km": 5.6
+    }
+  },
+  "IE-20006": {
+    "status": "ok",
+    "oneWayKm": 7.67,
+    "distanceKm": 15.3,
+    "ascentM": 1153,
+    "startElevationM": 189,
+    "start": {
+      "kind": "road",
+      "name": "Lisleibane",
+      "lat": 52.0258,
+      "lon": -9.70993
+    },
+    "offPathM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Beaufort",
+      "place": "village",
+      "km": 6.9
+    }
+  },
+  "IE-20008": {
+    "status": "ok",
+    "oneWayKm": 6.57,
+    "distanceKm": 13.1,
+    "ascentM": 930,
+    "startElevationM": 189,
+    "start": {
+      "kind": "road",
+      "name": "Lisleibane",
+      "lat": 52.0258,
+      "lon": -9.70993
+    },
+    "offPathM": 3,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Beaufort",
+      "place": "village",
+      "km": 6.9
+    }
+  },
+  "IE-20002": {
+    "status": "ok",
+    "oneWayKm": 4.94,
+    "distanceKm": 9.9,
+    "ascentM": 900,
+    "startElevationM": 126,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "lat": 52.02296,
+      "lon": -9.78954
+    },
+    "offPathM": 10,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Glencar",
+      "place": "village",
+      "km": 5.6
+    }
+  },
+  "IE-20007": {
+    "status": "ok",
+    "oneWayKm": 5.23,
+    "distanceKm": 10.5,
+    "ascentM": 806,
+    "startElevationM": 189,
+    "start": {
+      "kind": "road",
+      "name": "Lisleibane",
+      "lat": 52.0258,
+      "lon": -9.70993
+    },
+    "offPathM": 3,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Beaufort",
+      "place": "village",
+      "km": 6.9
+    }
+  },
+  "IE-20010": {
+    "status": "ok",
+    "oneWayKm": 7.62,
+    "distanceKm": 15.2,
+    "ascentM": 1073,
+    "startElevationM": 98,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "lat": 52.03584,
+      "lon": -9.63641
+    },
+    "offPathM": 5,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Beaufort",
+      "place": "village",
+      "km": 3.7
+    }
+  },
+  "IE-20011": {
+    "status": "ok",
+    "oneWayKm": 7.26,
+    "distanceKm": 14.5,
+    "ascentM": 1028,
+    "startElevationM": 98,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "lat": 52.03584,
+      "lon": -9.63641
+    },
+    "offPathM": 3,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Beaufort",
+      "place": "village",
+      "km": 3.7
+    }
+  },
+  "IE-20009": {
+    "status": "ok",
+    "oneWayKm": 3.5,
+    "distanceKm": 7,
+    "ascentM": 727,
+    "startElevationM": 224,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "lat": 52.21689,
+      "lon": -10.28772
+    },
+    "offPathM": 3,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Bóthar Buí",
+      "place": "village",
+      "km": 5.1
+    }
+  },
+  "IE-20012": {
+    "status": "ok",
+    "oneWayKm": 5.34,
+    "distanceKm": 10.7,
+    "ascentM": 717,
+    "startElevationM": 304,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "lat": 52.95527,
+      "lon": -6.53262
+    },
+    "offPathM": 7,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Rathdangan",
+      "place": "village",
+      "km": 4
+    }
+  },
+  "IE-20013": {
+    "status": "ok",
+    "oneWayKm": 4.55,
+    "distanceKm": 9.1,
+    "ascentM": 693,
+    "startElevationM": 225,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "lat": 52.33181,
+      "lon": -8.18375
+    },
+    "offPathM": 19,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kilbehenny",
+      "place": "village",
+      "km": 4.4
+    }
+  }
+}

@@ -1,7 +1,11 @@
 {
-  "_meta": { "contentSource": "ai-drafted", "lastUpdated": "2026-12-31", "note": "Step 3 sample mountains used to build the detail panel." },
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2026-12-31",
+    "note": "Step 3 sample mountains used to build the detail panel."
+  },
   "GB-278": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "The Mountain Track is a long but well-made path all the way to the summit plateau; navigation off the top in mist is the main difficulty.",
     "summary": "Ben Nevis is the highest mountain in the British Isles, a huge whaleback above Fort William with a vast cliff-lined north face. Its Mountain Track (also called the Pony Track or Tourist Path) zigzags up the western flank to the summit plateau and observatory ruins.",
     "normalRoute": {
@@ -13,7 +17,12 @@
       "description": "Cross the River Nevis and climb the Mountain Track to the halfway lochan (Lochan Meall an t-Suidhe), then follow the long zigzags up the stony slopes onto the summit plateau. The final section crosses cairned stony ground to the trig point and shelter. Descend the same way; in mist, follow the standard compass bearings off the summit to avoid Gardyloo Gully and Five Finger Gully."
     },
     "gearPreset": "scotland",
-    "bestMonths": ["Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "Snow often lies on the summit plateau into June, and the top can be in cloud on most days of the year. Treat it as a serious winter mountain from October to May.",
     "hazards": [
       "Summit plateau is often in thick cloud; the cliff edges and gully tops (Gardyloo Gully, Five Finger Gully) are close to the path",
@@ -24,7 +33,7 @@
     "nearestTown": "Fort William"
   },
   "GB-1963": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "The Llanberis Path is a broad, gently graded path the whole way; in summer it needs fitness but no scrambling.",
     "summary": "Yr Wyddfa (Snowdon) is the highest mountain in Wales and the busiest in Britain, with a summit café and the Snowdon Mountain Railway. Six main paths reach the top, ranging from easy walking to the exposed Crib Goch ridge.",
     "normalRoute": {
@@ -36,7 +45,13 @@
       "description": "The Llanberis Path climbs steadily beside the mountain railway past Halfway House and Clogwyn station to Bwlch Glas, where it joins the other paths for the short final climb to the summit cairn. It is the longest but the most gently graded route. Descend the same way, or by the Pyg Track or Miners' Track to Pen-y-Pass if transport is arranged."
     },
     "gearPreset": "wales",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "Very busy at summer weekends. The summit buildings and railway only operate in the main season. In winter the slope above Clogwyn station becomes icy and dangerous.",
     "hazards": [
       "Steep icy slope above Clogwyn station on the Llanberis Path in winter, a known accident blackspot",
@@ -47,7 +62,7 @@
     "nearestTown": "Llanberis"
   },
   "GB-2359": {
-    "difficulty": "green",
+    "difficulty": "moderate",
     "difficultyReason": "Clear path all the way via Brown Tongue and Lingmell Col, though the top section crosses a rough boulder field.",
     "summary": "Scafell Pike is the highest mountain in England, a rocky summit in the heart of the Lake District's Southern Fells. Its summit is a stony plateau with a large cairn and a war memorial.",
     "normalRoute": {
@@ -59,7 +74,13 @@
       "description": "Follow the path up Lingmell Gill and the steep, pitched path of Brown Tongue into Hollow Stones. Bear left to Lingmell Col and follow the cairned path over boulders to the summit. Descend the same way."
     },
     "gearPreset": "lakes",
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "Popular with Three Peaks challenge groups, so busy at summer weekends. The summit boulder field is slippery when wet or icy.",
     "hazards": [
       "Navigation on the bouldery summit plateau in mist, where paths are faint and cliffs lie close by",
@@ -69,7 +90,7 @@
     "nearestTown": "Whitehaven (Gosforth is the nearest village)"
   },
   "GB-1240": {
-    "difficulty": "red",
+    "difficulty": "technical",
     "difficultyReason": "The true summit is the Inaccessible Pinnacle, a rock climb (Moderate) on an exposed blade that needs a rope and an abseil to descend.",
     "summary": "Sgurr Dearg's highest point is the Inaccessible Pinnacle, a fin of rock on the Black Cuillin of Skye and the hardest Munro summit to reach. The mountain itself is a rough scramble from Glen Brittle, and many hillwalkers hire a guide for the Pinnacle.",
     "normalRoute": {
@@ -82,10 +103,21 @@
     },
     "gearPreset": "scotland",
     "gearExtra": {
-      "summer": ["Climbing helmet", "Harness, rope and abseil kit for the Inaccessible Pinnacle (or go with a qualified guide)"],
-      "winter": ["Full winter climbing equipment: a winter mountaineering route, not a walk"]
+      "summer": [
+        "Climbing helmet",
+        "Harness, rope and abseil kit for the Inaccessible Pinnacle (or go with a qualified guide)"
+      ],
+      "winter": [
+        "Full winter climbing equipment: a winter mountaineering route, not a walk"
+      ]
     },
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "Needs a dry, calm day: the Pinnacle is unpleasant and dangerous in wind or rain. Queues for the Pinnacle form on good summer days.",
     "hazards": [
       "Serious exposure on the Inaccessible Pinnacle",
@@ -96,7 +128,7 @@
     "nearestTown": "Portree"
   },
   "GB-178": {
-    "difficulty": "red",
+    "difficulty": "serious",
     "difficultyReason": "Usually climbed by the Aonach Eagach traverse, an exposed Grade 2 scramble over pinnacles with no safe escape routes once committed.",
     "summary": "Sgorr nam Fiannaidh is the western Munro of the Aonach Eagach, the notched ridge that forms the north wall of Glen Coe and Britain's most famous mainland scramble. It is normally climbed as part of the full east-to-west traverse together with Meall Dearg.",
     "normalRoute": {
@@ -109,10 +141,21 @@
     },
     "gearPreset": "scotland",
     "gearExtra": {
-      "summer": ["Climbing helmet", "A short rope can help less confident members of a party"],
-      "winter": ["A winter mountaineering route (about Grade II): rope, helmet and climbing experience needed"]
+      "summer": [
+        "Climbing helmet",
+        "A short rope can help less confident members of a party"
+      ],
+      "winter": [
+        "A winter mountaineering route (about Grade II): rope, helmet and climbing experience needed"
+      ]
     },
-    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
     "seasonNotes": "Best done on a dry, calm day; the rock becomes greasy in the wet. Arrange transport between the two ends, or walk back along the busy A82.",
     "hazards": [
       "Sustained exposure on the pinnacles in the middle of the ridge",

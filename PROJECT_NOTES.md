@@ -198,3 +198,15 @@ Open the cloned folder and say something like:
 > "Read PROJECT_NOTES.md and README.md. This is my mountain map project. I want to …"
 
 Keep the rule from the original brief: **ask before adding any paid service or API key.**
+
+## Session: filters, five difficulty levels, Ireland 3,000 ft, Switzerland 2,000 m (31 Dec 2026)
+
+- **Ireland** is now the 13 Irish Furths (3,000 ft+), all drafted. The 600 m content is archived in `data/content-archive/IE-600m/`.
+- **Switzerland** is now 2,000 m+ with 100 m prominence: 1,762 peaks, using the 90 m DEM. New Prealps regions (Vaud and Fribourg, Bernese, Central Swiss, Schwyz). `borderToleranceKm` raised to 5 for Piz Chavalatsch, a genuine border summit cut off by the generalised border.
+- **Five difficulty levels** replace green/yellow/red: easy (green), moderate (blue), challenging (amber), serious (red), technical (black), on the ski-piste colour scale.
+  - Drafted content was migrated: green became moderate, yellow became challenging, red became serious.
+  - Exceptions: the 37 Swiss 4000ers, and 7 Skye Cuillin peaks that need a rope (Inaccessible Pinnacle, Sgurr nan Gillean, Am Basteir and others), became technical.
+  - Nothing drafted was put into "easy"; that level is for estimated routes on T1 paths and for future content.
+- **Gear needed** (`gearNeeded`: helmet, viaFerrata, crampons, rope) is derived at build time by `scripts/lib/gear.js` from the difficulty and the summer gear list.
+- **Filters panel** (`src/filters.ts`): difficulty, a 250 m height band built from each country's range, "gear you'll take" (hides peaks needing gear you won't carry), and written vs estimated routes. Choices other than height are saved in localStorage.
+- **Route estimator** (`scripts/estimate-routes.js`, `scripts/lib/routing.js`, `scripts/lib/estimates.js`): shortest mapped route from OSM, DEM ascent, Naismith time; it fills empty route fields (marked ≈) and outlines undrafted peaks. Results so far: IE and SI. Swiss and GB runs are blocked because the public Overpass servers mostly refuse requests; the plan is to read Geofabrik extracts locally instead (about 1.8 GB, awaiting the owner's OK).

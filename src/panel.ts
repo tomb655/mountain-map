@@ -1,5 +1,5 @@
 import type { Mountain } from "./types";
-import { DIFFICULTY_LABEL } from "./icons";
+import { DIFFICULTY_LABEL, DIFFICULTY_NAME, GEAR_NAME } from "./icons";
 
 const panel = document.getElementById("panel") as HTMLElement;
 const body = document.getElementById("panel-body") as HTMLElement;
@@ -29,14 +29,22 @@ export function openPanel(m: Mountain, attribution = "") {
   const r = m.normalRoute ?? ({} as Mountain["normalRoute"]);
   const diff = m.difficulty;
   const diffBadge = diff
-    ? `<span class="badge ${diff}" title="${esc(DIFFICULTY_LABEL[diff])}">${diff}</span>`
+    ? `<span class="badge ${diff}" title="${esc(DIFFICULTY_LABEL[diff])}">${DIFFICULTY_NAME[diff]}</span>`
     : `<span class="badge none">not rated</span>`;
   const source =
     m.contentSource === "verified"
       ? `<span class="source verified">Verified</span>`
       : m.contentSource === "ai-drafted"
         ? `<span class="source drafted">AI-drafted</span>`
-        : `<span class="source none">No description yet</span>`;
+        : m.contentSource === "generated"
+          ? `<span class="source generated">Estimated from map data</span>`
+          : `<span class="source none">No description yet</span>`;
+  const est = new Set<string>(m.estimated ?? []);
+  const approx = (key: string, text: string | null) => (text != null && est.has(key) ? `≈ ${text}` : text);
+  const disclaimer =
+    m.contentSource === "generated"
+      ? "No one has written up this mountain yet. Its route, time and difficulty are worked out automatically from OpenStreetMap paths and elevation data, and may be badly wrong. Check a current guidebook, map and mountain forecast before you go."
+      : "Route and gear info is AI-drafted and may be wrong. Check a current guidebook, map and mountain forecast before you go.";
 
   body.innerHTML = `
     <header class="panel-head">
@@ -46,7 +54,7 @@ export function openPanel(m: Mountain, attribution = "") {
     </header>
 
     <div class="disclaimer" role="note">
-      Route and gear info is AI-drafted and may be wrong. Check a current guidebook, map and mountain forecast before you go.
+      ${disclaimer}
     </div>
 
     <dl class="facts">
@@ -71,15 +79,24 @@ export function openPanel(m: Mountain, attribution = "") {
       <dl class="facts route">
         ${fact("Start", r.start)}
         ${fact("Parking", r.parking)}
-        ${fact("Distance", r.distanceKm, r.distanceKm != null ? " km" : "")}
-        ${fact("Ascent", r.ascentM, r.ascentM != null ? " m" : "")}
-        ${fact("Typical time", formatHours(r.typicalHours))}
+        ${fact("Distance", approx("distanceKm", r.distanceKm != null ? `${r.distanceKm} km` : null))}
+        ${fact("Ascent", approx("ascentM", r.ascentM != null ? `${r.ascentM.toLocaleString("en-GB")} m` : null))}
+        ${fact("Typical time", approx("typicalHours", formatHours(r.typicalHours)))}
       </dl>
+      ${est.size && m.contentSource !== "generated" ? `<p class="estimate-note">≈ Estimated: ${esc(m.estimateBasis)}, from OpenStreetMap paths and Copernicus elevation data. The written route below may differ.</p>` : ""}
+      ${est.size && m.contentSource === "generated" ? `<p class="estimate-note">≈ Estimated: ${esc(m.estimateBasis)}, from OpenStreetMap paths and Copernicus elevation data.</p>` : ""}
       ${para(r.description)}
     </section>
 
     <section>
       <h3>Gear</h3>
+      ${
+        m.contentSource === "none"
+          ? ""
+          : m.gearNeeded?.length
+            ? `<p class="gear-label">Specialist gear needed in summer:</p><ul class="gear-needed">${m.gearNeeded.map((g) => `<li>${esc(GEAR_NAME[g])}</li>`).join("")}</ul>`
+            : `<p class="gear-label">No specialist gear needed in summer: walking gear only.</p>`
+      }
       <div class="gear">
         <div><h4>Summer</h4>${list(m.gear?.summer)}</div>
         <div><h4>Winter</h4>${list(m.gear?.winter)}</div>
