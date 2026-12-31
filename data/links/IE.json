@@ -1,0 +1,16 @@
+{
+  "_comment": "Met Éireann publishes one mountain forecast page with provincial sections (Munster, Connacht, Leinster, Ulster).",
+  "sourcePage": {
+    "label": "Hill Bagging (DoBIH) page",
+    "urlTemplate": "https://www.hill-bagging.co.uk/mountaindetails.php?rf={sourceId}"
+  },
+  "weatherAreas": {
+    "met-eireann": {
+      "label": "Met Éireann mountain forecast",
+      "url": "https://www.met.ie/forecasts/mountains-forecast"
+    }
+  },
+  "weatherDefault": [
+    "met-eireann"
+  ]
+}

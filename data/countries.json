@@ -19,5 +19,29 @@
     },
     "notes": "Munros (DoBIH class M, all in Scotland) plus the Furths of England and Wales (DoBIH class F, 3,000 ft summits outside Scotland; Irish Furths excluded as they are not in the UK). Munro Tops (class MT) are left out. Source: Database of British and Irish Hills, CC BY 4.0.",
     "attribution": "Database of British and Irish Hills v18.6 (CC BY 4.0)"
+  },
+  {
+    "iso": "IE",
+    "name": "Ireland",
+    "minHeightFt": null,
+    "minHeightM": 600,
+    "minProminenceM": 100,
+    "source": "dobih",
+    "sourceOptions": {
+      "classes": null,
+      "countries": [
+        "I"
+      ],
+      "excludeCounties": [
+        "Antrim",
+        "Armagh",
+        "Down",
+        "Fermanagh",
+        "Londonderry",
+        "Tyrone"
+      ]
+    },
+    "notes": "Republic of Ireland summits of at least 600 m with at least 100 m prominence (DoBIH 'Drop'), from every DoBIH class. DoBIH country I covers the whole island, so hills lying only in the six Northern Ireland counties are left out (they are in the UK); border summits such as Cuilcagh stay. The 100 m rule leaves out some well-known tops with less drop, e.g. Beenkeragh and Caher beside Carrauntoohil. Source: Database of British and Irish Hills, CC BY 4.0.",
+    "attribution": "Database of British and Irish Hills v18.6 (CC BY 4.0)"
   }
 ]

@@ -42,11 +42,14 @@ function loadMdb(file) {
   const hills = reader.getTable("Hills").getData();
   const areas = Object.fromEntries(reader.getTable("Areas").getData().map((a) => [a.Arearef, a.Areaname]));
   // Section areas have refs like "M04A" and names like "04A: Fort William to Loch Treig and Loch Leven".
+  // County areas have refs like "C112" (Kerry). A hill on a county boundary links to both counties.
   const sectionOf = {};
+  const countiesOf = {};
   for (const link of reader.getTable("Arealink").getData()) {
     if (/^M\d\d[A-Z]$/.test(link.Arearef) && !link.Alt_Area) sectionOf[link.Hillnumber] = areas[link.Arearef];
+    if (/^C\d+$/.test(link.Arearef)) (countiesOf[link.Hillnumber] ??= []).push(areas[link.Arearef]);
   }
-  return hills.map((h) => ({ ...h, sectionName: sectionOf[h.Hillnumber] ?? null }));
+  return hills.map((h) => ({ ...h, sectionName: sectionOf[h.Hillnumber] ?? null, counties: countiesOf[h.Hillnumber] ?? [] }));
 }
 
 function loadCsv(file) {
@@ -82,11 +85,17 @@ export function fetchPoints(cfg) {
     );
   }
   const rows = file.endsWith(".mdb") ? loadMdb(file) : loadCsv(file);
-  const { classes = ["M"], countries = null } = cfg.sourceOptions ?? {};
+  // classes: keep hills in any of these DoBIH classes; null keeps every class (use the height/prominence rule instead).
+  // countries: DoBIH country codes (S, E, W, I, ...).
+  // excludeCounties: drop hills whose counties are ALL in this list (a border summit with one county outside it stays).
+  //   Needs the .mdb file, which has county links; the CSV does not.
+  const { classes = ["M"], countries = null, excludeCounties = null } = cfg.sourceOptions ?? {};
+  if (excludeCounties && !file.endsWith(".mdb")) throw new Error("sourceOptions.excludeCounties needs the DoBIH .mdb file (the CSV has no county links).");
   const selected = rows.filter((h) => {
-    const cls = String(h.Classification ?? "").split(",");
-    if (!classes.some((c) => cls.includes(c))) return false;
+    const cls = String(h.Classification ?? "").split(",").map((c) => c.trim());
+    if (classes && !classes.some((c) => cls.includes(c))) return false;
     if (countries && !countries.includes(h.Country)) return false;
+    if (excludeCounties && h.counties.length && h.counties.every((c) => excludeCounties.includes(c))) return false;
     return true;
   });
   const points = selected.map((h) => ({
@@ -101,6 +110,7 @@ export function fetchPoints(cfg) {
     section: h.sectionName ? h.sectionName.split(":")[0] : String(h._Section),
     subCountry: h.Country,
     classes: String(h.Classification ?? "").split(","),
+    counties: h.counties ?? [],
   }));
   return { points, sourceDescription: `DoBIH (${path.basename(file)})` };
 }

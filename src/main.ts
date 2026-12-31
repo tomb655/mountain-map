@@ -142,7 +142,7 @@ async function enterCountry(iso: string, bounds?: L.LatLngBounds | null, opts: {
   if (!map.hasLayer(clusterLayer)) map.addLayer(clusterLayer);
   document.body.classList.add("in-country");
   const cfg = configByIso.get(iso)!;
-  const rule = [cfg.minHeightFt ? `${cfg.minHeightFt.toLocaleString()} ft+` : "", cfg.minProminenceM ? `${cfg.minProminenceM} m prominence` : ""].filter(Boolean).join(", ");
+  const rule = [cfg.minHeightFt ? `${cfg.minHeightFt.toLocaleString()} ft+` : cfg.minHeightM ? `${cfg.minHeightM.toLocaleString()} m+` : "", cfg.minProminenceM ? `${cfg.minProminenceM} m prominence` : ""].filter(Boolean).join(", ");
   setStatus(`${cfg.name}: ${list.length} mountains${rule ? ` (${rule})` : ""}. Click a peak for details.`);
 }
 
