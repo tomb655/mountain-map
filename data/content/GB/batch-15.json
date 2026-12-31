@@ -1,0 +1,229 @@
+{
+  "_meta": { "contentSource": "ai-drafted", "lastUpdated": "2026-12-31", "sections": "17B, 17E: Skye Cuillin, Mull", "note": "Cuillin routes are serious: many walkers hire a qualified mountain guide for the red-rated peaks." },
+  "GB-1239": {
+    "difficulty": "red",
+    "difficultyReason": "Reached by the loose Great Stone Chute, then a short but exposed scramble to the summit.",
+    "summary": "Sgurr Alasdair is the highest point of the Black Cuillin and of Skye, a sharp peak above Coire Lagan. It is named after Alexander Nicolson, who made the first recorded ascent in 1873.",
+    "normalRoute": {
+      "start": "Glen Brittle campsite / Coire Lagan path",
+      "parking": "Glen Brittle campsite area",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-8",
+      "description": "Follow the path into Coire Lagan to the lochan, then climb the Great Stone Chute, a long, steep gully of loose stones and rock, to the ridge. A short, exposed scramble leads to the tiny summit. Return the same way, taking great care on the chute."
+    },
+    "gearPreset": "scotland",
+    "gearExtra": { "summer": ["Climbing helmet", "Consider a qualified guide"], "winter": ["A winter mountaineering route: full climbing equipment and experience"] },
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "Choose a dry day; the Cuillin rock is unforgiving in the wet.",
+    "hazards": ["Loose rock and stonefall in the Great Stone Chute", "Exposure on the summit", "Compasses are unreliable on the magnetic gabbro"],
+    "nearestTown": "Portree"
+  },
+  "GB-1243": {
+    "difficulty": "red",
+    "difficultyReason": "An exposed, narrow Cuillin ridge with sustained scrambling around Grade 2.",
+    "summary": "Sgurr a' Ghreadaidh is a twin-topped Cuillin peak above Coire a' Ghreadaidh and Coir' an Uaigneis. Its narrow summit ridge is one of the most exposed sections of the main Cuillin ridge.",
+    "normalRoute": {
+      "start": "Glen Brittle youth hostel area",
+      "parking": "Parking near the Glen Brittle youth hostel",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "7-9",
+      "description": "Climb into Coire a' Ghreadaidh and up to An Dorus, a gap in the ridge, then scramble south along the exposed ridge to the summit. Many combine it with Sgurr a' Mhadaidh from An Dorus. Return the same way."
+    },
+    "gearPreset": "scotland",
+    "gearExtra": { "summer": ["Climbing helmet", "Rope and the skills to use it, or a qualified guide"], "winter": ["A winter mountaineering route: full climbing equipment and experience"] },
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Severe exposure", "Loose rock in the gullies", "Compasses are unreliable on the gabbro"],
+    "nearestTown": "Portree"
+  },
+  "GB-1259": {
+    "difficulty": "red",
+    "difficultyReason": "Exposed scrambling on a multi-topped Cuillin ridge.",
+    "summary": "Sgurr a' Mhadaidh is a multi-topped peak on the main Cuillin ridge north of Sgurr a' Ghreadaidh. Its highest top lies at the south-west end, above An Dorus.",
+    "normalRoute": {
+      "start": "Glen Brittle youth hostel area",
+      "parking": "Parking near the Glen Brittle youth hostel",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "7-9 (with Sgurr a' Ghreadaidh)",
+      "description": "Climb into Coire a' Ghreadaidh and up the loose gully to An Dorus, then scramble north-east to the summit. Return to An Dorus and descend the same way."
+    },
+    "gearPreset": "scotland",
+    "gearExtra": { "summer": ["Climbing helmet", "Rope and the skills to use it, or a qualified guide"], "winter": ["A winter mountaineering route: full climbing equipment and experience"] },
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Exposure", "Loose gully at An Dorus", "Compasses are unreliable on the gabbro"],
+    "nearestTown": "Portree"
+  },
+  "GB-1246": {
+    "difficulty": "red",
+    "difficultyReason": "Even the 'Tourist Route' ends with an exposed Grade 3 scramble to a tiny summit.",
+    "summary": "Sgurr nan Gillean is the spectacular pointed peak at the northern end of the Black Cuillin, towering over Sligachan. Its easiest route, the south-east ridge or 'Tourist Route', is still a serious scramble.",
+    "normalRoute": {
+      "start": "Sligachan",
+      "parking": "Sligachan car park (by the hotel and bridge)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "7-8",
+      "description": "Follow the path across the moor towards Coire Riabhach, then climb the stony path into Coire nan Allt Geala. Scramble up the south-east ridge, which becomes narrow and exposed near the top, to the small summit. Return the same way."
+    },
+    "gearPreset": "scotland",
+    "gearExtra": { "summer": ["Climbing helmet", "Rope and the skills to use it, or a qualified guide"], "winter": ["A winter mountaineering route: full climbing equipment and experience"] },
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Exposed summit ridge", "Small summit with big drops", "Navigation on the boulder slopes in mist"],
+    "nearestTown": "Portree"
+  },
+  "GB-1254": {
+    "difficulty": "red",
+    "difficultyReason": "Its east ridge includes an exposed 'Bad Step'; there is no walking route.",
+    "summary": "Am Basteir (the executioner) is a dramatic blade of rock next to the Basteir Tooth, between Sgurr nan Gillean and Bruach na Frithe. It is one of the harder Cuillin Munros.",
+    "normalRoute": {
+      "start": "Sligachan",
+      "parking": "Sligachan car park",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "7-8",
+      "description": "Walk up Fionn Choire or Coire a' Bhasteir to the Bealach a' Bhasteir, then scramble up the east ridge, where the Bad Step can be climbed directly or abseiled, to the summit. Return the same way."
+    },
+    "gearPreset": "scotland",
+    "gearExtra": { "summer": ["Climbing helmet", "Rope, harness and abseil kit, or a qualified guide"], "winter": ["A winter mountaineering route: full climbing equipment and experience"] },
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Severe exposure", "The Bad Step", "Loose rock"],
+    "nearestTown": "Portree"
+  },
+  "GB-1247": {
+    "difficulty": "yellow",
+    "difficultyReason": "The easiest Cuillin Munro: rough, steep scree and boulders, with only easy hands-on moves near the top.",
+    "summary": "Bruach na Frithe is often called the easiest Munro of the Black Cuillin, reached from Sligachan through Fionn Choire. It gives a superb view along the ridge to Sgurr nan Gillean and the Basteir Tooth.",
+    "normalRoute": {
+      "start": "Sligachan",
+      "parking": "Sligachan car park",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-7",
+      "description": "Follow the path up the Allt Dearg Mor and into Fionn Choire, then climb the scree to the Bealach nan Lice. Follow the ridge west to the summit. Return the same way."
+    },
+    "gearPreset": "scotland",
+    "gearExtra": { "summer": ["Climbing helmet advisable"] },
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Compasses are unreliable on the gabbro", "Steep drops either side of the ridge", "Navigation in mist"],
+    "nearestTown": "Portree"
+  },
+  "GB-1245": {
+    "difficulty": "yellow",
+    "difficultyReason": "Steep, rough ground and a little easy scrambling; one of the easier Cuillin Munros.",
+    "summary": "Sgurr na Banachdich is a central peak of the Black Cuillin and one of its easier summits, reached from Glen Brittle. Its summit gives fine views of the In Pinn on neighbouring Sgurr Dearg.",
+    "normalRoute": {
+      "start": "Glen Brittle youth hostel area",
+      "parking": "Parking near the Glen Brittle youth hostel",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-7",
+      "description": "Climb into Coir' an Eich and up the scree and rocky slopes onto the west ridge, then follow it to the summit. Return the same way."
+    },
+    "gearPreset": "scotland",
+    "gearExtra": { "summer": ["Climbing helmet advisable"] },
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Compasses are unreliable on the gabbro", "Steep drops on the east side", "Loose scree"],
+    "nearestTown": "Portree"
+  },
+  "GB-1248": {
+    "difficulty": "red",
+    "difficultyReason": "Requires exposed scrambling on Collie's Ledge or a rock climb (King's Chimney).",
+    "summary": "Sgurr Mhic Choinnich is a narrow Cuillin peak named after the guide John Mackenzie. Its usual route traverses the airy Collie's Ledge, while King's Chimney is a short rock climb.",
+    "normalRoute": {
+      "start": "Glen Brittle campsite / Coire Lagan path",
+      "parking": "Glen Brittle campsite area",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "7-9",
+      "description": "Climb from Coire Lagan to the Bealach Mhic Choinnich via the loose An Stac screes, then traverse Collie's Ledge across the west face and scramble to the summit. Return the same way, or continue along the ridge."
+    },
+    "gearPreset": "scotland",
+    "gearExtra": { "summer": ["Climbing helmet", "Rope and the skills to use it, or a qualified guide"], "winter": ["A winter mountaineering route: full climbing equipment and experience"] },
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Severe exposure on Collie's Ledge", "Loose screes", "Compasses are unreliable on the gabbro"],
+    "nearestTown": "Portree"
+  },
+  "GB-1250": {
+    "difficulty": "red",
+    "difficultyReason": "Exposed scrambling up to about Grade 2/3 from Coire a' Ghrunnda.",
+    "summary": "Sgurr Dubh Mor is a remote Cuillin peak on a side ridge above Coir' a' Ghrunnda and Coruisk. It is one of the more complex Cuillin Munros to reach.",
+    "normalRoute": {
+      "start": "Glen Brittle campsite",
+      "parking": "Glen Brittle campsite area",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "8-10",
+      "description": "Climb into Coir' a' Ghrunnda over the slabs, reach the main ridge near Sgurr Dubh an Da Bheinn and scramble east along the side ridge to Sgurr Dubh Mor. Return the same way."
+    },
+    "gearPreset": "scotland",
+    "gearExtra": { "summer": ["Climbing helmet", "Rope and the skills to use it, or a qualified guide"], "winter": ["A winter mountaineering route: full climbing equipment and experience"] },
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Exposure", "Slabs in Coir' a' Ghrunnda are slippery when wet", "Compasses are unreliable on the gabbro"],
+    "nearestTown": "Portree"
+  },
+  "GB-1258": {
+    "difficulty": "yellow",
+    "difficultyReason": "Rough slabs and boulders in Coir' a' Ghrunnda, with easy hands-on scrambling to the summit.",
+    "summary": "Sgurr nan Eag is the southernmost Munro of the main Cuillin ridge, rising above Coir' a' Ghrunnda. It is one of the easier Cuillin summits.",
+    "normalRoute": {
+      "start": "Glen Brittle campsite",
+      "parking": "Glen Brittle campsite area",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "7-8",
+      "description": "Follow the path round to Coir' a' Ghrunnda, climb the slabs beside the outflow to the upper corrie and lochan, then climb to the ridge and follow it south-east to the summit. Return the same way."
+    },
+    "gearPreset": "scotland",
+    "gearExtra": { "summer": ["Climbing helmet advisable"] },
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Slabs slippery when wet", "Compasses are unreliable on the gabbro", "Navigation in mist"],
+    "nearestTown": "Portree"
+  },
+  "GB-1255": {
+    "difficulty": "yellow",
+    "difficultyReason": "Steep, rough path with easy hands-on moves near the top; the rock is gabbro like the main Cuillin.",
+    "summary": "Bla Bheinn (Blaven) is the magnificent outlier of the Cuillin, standing alone across Glen Sligachan above Loch Slapin. Its summit view across to the main Cuillin ridge is one of the finest in Scotland.",
+    "normalRoute": {
+      "start": "Loch Slapin (Allt na Dunaiche car park), B8083",
+      "parking": "Car park by the Allt na Dunaiche on the B8083",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-7",
+      "description": "Follow the path up the Allt na Dunaiche into Coire Uaigneich, then climb the steep east ridge on a rough path with occasional easy scrambling to the summit. Return the same way."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Steep, rocky ground", "Compasses unreliable near the summit", "Cliffs on the north and west sides"],
+    "nearestTown": "Broadford"
+  },
+  "GB-1301": {
+    "difficulty": "green",
+    "difficultyReason": "A good path from the shore of Loch na Keal to the summit.",
+    "summary": "Ben More is the highest mountain on Mull and the only island Munro outside Skye. Its summit rises from sea level and gives views across the Hebrides.",
+    "normalRoute": {
+      "start": "Dhiseig, Loch na Keal (B8035)",
+      "parking": "Roadside parking near Dhiseig on the B8035",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-6",
+      "description": "Follow the path up beside the Abhainn Dhiseig and climb the west ridge on a well-trodden path over stony ground to the summit. Return the same way, or descend via the A' Chioch ridge (easy scrambling)."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "Check ferry times if visiting for the day.",
+    "hazards": ["Starts at sea level: a big climb", "Compasses can be unreliable near the summit", "Cloud and wind off the Atlantic"],
+    "nearestTown": "Salen (Mull)"
+  }
+}

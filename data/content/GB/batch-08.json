@@ -1,0 +1,327 @@
+{
+  "_meta": { "contentSource": "ai-drafted", "lastUpdated": "2026-12-31", "sections": "08A-08B: Cairngorms" },
+  "GB-518": {
+    "difficulty": "green",
+    "difficultyReason": "Paths across the high plateau in summer; distance and arctic-style weather are the challenges, not the terrain.",
+    "summary": "Ben Macdui is the second highest mountain in Britain, the high point of the vast Cairngorm plateau. It is said to be haunted by the Big Grey Man (Am Fear Liath Mor).",
+    "normalRoute": {
+      "start": "Cairngorm ski centre (Coire Cas car park)",
+      "parking": "Coire Cas car park, Cairngorm Mountain (charge)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-8",
+      "description": "Climb the path up the Fiacaill a' Choire Chais ridge or skirt the rim of Coire an t-Sneachda onto the plateau. Head south past Lochan Buidhe and climb the gentle stony slopes to the summit and its view indicator. Return the same way."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "The plateau has a subarctic climate: winds can be extreme and snow can fall in any month. Covered by the SAIS Northern Cairngorms forecast in winter.",
+    "hazards": ["Very exposed plateau with extreme winds", "White-out navigation and cornices on the corrie rims in winter", "Steep drops into the Lairig Ghru and Loch Avon basin"],
+    "nearestTown": "Aviemore"
+  },
+  "GB-525": {
+    "difficulty": "green",
+    "difficultyReason": "A well-made path from the ski centre up Windy Ridge.",
+    "summary": "Cairn Gorm gives its name to the whole range and carries the Cairngorm Mountain ski area and funicular railway on its slopes. Its summit has a weather station and wide views over the plateau.",
+    "normalRoute": {
+      "start": "Cairngorm ski centre (Coire Cas car park)",
+      "parking": "Coire Cas car park, Cairngorm Mountain (charge)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "3-4",
+      "description": "Follow the path up the Fiacaill a' Choire Chais (Windy Ridge) to the Ptarmigan top station area, then climb the stony path to the summit. Return the same way, or continue round the northern corries."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["May", "Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "The funicular does not let walkers out at the top in most circumstances.",
+    "hazards": ["Extreme winds", "Cornices on the corrie rims in winter"],
+    "nearestTown": "Aviemore"
+  },
+  "GB-519": {
+    "difficulty": "yellow",
+    "difficultyReason": "A long day with a bouldery pass (the Chalamain Gap) and a high, exposed plateau.",
+    "summary": "Braeriach is the third highest mountain in Britain, with a vast plateau rimmed by huge corries above the Lairig Ghru. The River Dee rises from springs on its plateau, the Wells of Dee.",
+    "normalRoute": {
+      "start": "Sugar Bowl car park, Cairngorm ski road",
+      "parking": "Sugar Bowl car park on the Cairngorm ski road",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "8-10",
+      "description": "Cross the Allt Mor and follow the path through the bouldery Chalamain Gap into the Lairig Ghru. Climb the Sron na Lairige ridge and follow the rim of Coire Bhrochain to the summit. Return the same way."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Cliff edges of Coire Bhrochain beside the summit", "Long day on an exposed plateau", "Boulders in the Chalamain Gap"],
+    "nearestTown": "Aviemore"
+  },
+  "GB-521": {
+    "difficulty": "yellow",
+    "difficultyReason": "Very long and remote, with steep, bouldery slopes.",
+    "summary": "Cairn Toul is the fourth highest mountain in Britain, a shapely peak on the west side of the Lairig Ghru. It is usually climbed from Corrour bothy or on a long traverse from Braeriach.",
+    "normalRoute": {
+      "start": "Linn of Dee, Braemar (via Corrour bothy)",
+      "parking": "Linn of Dee car park (National Trust for Scotland)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "10-12 (or overnight at Corrour)",
+      "description": "Walk to Derry Lodge and up Glen Luibeg into the Lairig Ghru to Corrour bothy. Climb to the bealach with The Devil's Point, then follow the bouldery ridge north over Stob Coire an t-Saighdeir to Cairn Toul. Return the same way or continue to Sgor an Lochain Uaine."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Remote: help is many hours away", "Boulder fields", "Exposed plateau weather"],
+    "nearestTown": "Braemar"
+  },
+  "GB-523": {
+    "difficulty": "yellow",
+    "difficultyReason": "Remote and high, reached only on a long day over bouldery ground.",
+    "summary": "Sgor an Lochain Uaine (the Angel's Peak) is a pointed summit between Cairn Toul and Braeriach. It overlooks a small green lochan in its corrie.",
+    "normalRoute": {
+      "start": "Linn of Dee (via Corrour) or Sugar Bowl (via Braeriach)",
+      "parking": "Linn of Dee car park or Sugar Bowl car park",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "10-12",
+      "description": "Reached along the plateau edge from Cairn Toul or from Braeriach. Its short summit ridge is rocky but straightforward."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Remote", "Cliff edges and cornices"],
+    "nearestTown": "Aviemore"
+  },
+  "GB-575": {
+    "difficulty": "yellow",
+    "difficultyReason": "Remote: a long walk-in to Corrour bothy before a short, steep climb.",
+    "summary": "The Devil's Point is a dramatic rock prow above Corrour bothy in the Lairig Ghru. Its Gaelic name was famously softened for Queen Victoria.",
+    "normalRoute": {
+      "start": "Linn of Dee, Braemar",
+      "parking": "Linn of Dee car park (National Trust for Scotland)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "8-10",
+      "description": "Walk to Derry Lodge and through Glen Luibeg to Corrour bothy. Climb the stalkers' path to the bealach north of the summit and walk south to the top. Return the same way."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Remote", "Steep cliffs on the south-east side"],
+    "nearestTown": "Braemar"
+  },
+  "GB-531": {
+    "difficulty": "yellow",
+    "difficultyReason": "Long and remote, reached via the Loch Avon basin with rough ground and stream crossings.",
+    "summary": "Beinn Mheadhoin is a remote hill in the heart of the Cairngorms, topped by granite tors called barns. Its summit tor needs an easy scramble to reach the very top.",
+    "normalRoute": {
+      "start": "Cairngorm ski centre (Coire Cas car park)",
+      "parking": "Coire Cas car park, Cairngorm Mountain (charge)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "8-10",
+      "description": "Cross the plateau and descend Coire Raibeirt to the head of Loch Avon. Cross the outflow (difficult in spate) and climb to Loch Etchachan, then north-east to the summit tor. Return the same way."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Remote", "Stream crossings in spate", "Steep descent into the Loch Avon basin"],
+    "nearestTown": "Aviemore"
+  },
+  "GB-539": {
+    "difficulty": "green",
+    "difficultyReason": "Long but on tracks and paths, with a bouldery summit cone.",
+    "summary": "Derry Cairngorm is a stony, rounded hill above Glen Derry. It is usually climbed from Linn of Dee, sometimes with Ben Macdui.",
+    "normalRoute": {
+      "start": "Linn of Dee, Braemar",
+      "parking": "Linn of Dee car park (National Trust for Scotland)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "7-9 (bike to Derry Lodge helps)",
+      "description": "Walk or cycle to Derry Lodge, then climb the path up Carn Crom's ridge and on over boulders to the summit. Return the same way or continue to Ben Macdui."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Boulder field near the summit"],
+    "nearestTown": "Braemar"
+  },
+  "GB-567": {
+    "difficulty": "green",
+    "difficultyReason": "A path up a pleasant ridge from Glen Luibeg.",
+    "summary": "Carn a' Mhaim is a narrow ridge standing apart from Ben Macdui above the Lairig Ghru. It is often climbed from Linn of Dee or added to Ben Macdui.",
+    "normalRoute": {
+      "start": "Linn of Dee, Braemar",
+      "parking": "Linn of Dee car park (National Trust for Scotland)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "7-8",
+      "description": "Walk to Derry Lodge and along Glen Luibeg, then climb the south ridge of Carn a' Mhaim to the summit. Return the same way."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Long walk-out"],
+    "nearestTown": "Braemar"
+  },
+  "GB-538": {
+    "difficulty": "yellow",
+    "difficultyReason": "Long and remote, with pathless upper slopes.",
+    "summary": "Beinn Bhrotain is a remote, bouldery hill at the south-west edge of the Cairngorm plateau. It is usually climbed with Monadh Mor from Linn of Dee.",
+    "normalRoute": {
+      "start": "Linn of Dee, Braemar",
+      "parking": "Linn of Dee car park (National Trust for Scotland)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "9-11 (with Monadh Mor, bike helps)",
+      "description": "Cycle or walk west to White Bridge and up the Dee to Glen Geusachan. Climb Beinn Bhrotain's south-east slopes, cross to Monadh Mor and return the same way."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Remote", "Boulder fields", "River crossings in spate"],
+    "nearestTown": "Braemar"
+  },
+  "GB-549": {
+    "difficulty": "yellow",
+    "difficultyReason": "Remote, featureless plateau with no paths.",
+    "summary": "Monadh Mor is a long, flat plateau hill west of Glen Geusachan in the remote south-west Cairngorms. It is usually climbed with Beinn Bhrotain.",
+    "normalRoute": {
+      "start": "Linn of Dee, Braemar",
+      "parking": "Linn of Dee car park (National Trust for Scotland)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "9-11 (with Beinn Bhrotain)",
+      "description": "From Beinn Bhrotain descend north to the bealach and climb the broad slopes to Monadh Mor's plateau, then walk to the summit."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Remote", "Featureless plateau in mist"],
+    "nearestTown": "Braemar"
+  },
+  "GB-548": {
+    "difficulty": "green",
+    "difficultyReason": "A good path from Achlean onto the plateau edge.",
+    "summary": "Sgor Gaoith is a rocky point on the edge of the Moine Mhor plateau, with a sheer drop to Loch Einich. It is climbed from Glen Feshie.",
+    "normalRoute": {
+      "start": "Achlean, Glen Feshie",
+      "parking": "Car park near Achlean",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-6",
+      "description": "Climb through the forest and up the ridge of Carn Ban Mor onto the plateau, then walk north to Sgor Gaoith's summit above Loch Einich. Return the same way."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Sheer cliff edge beside the summit", "Exposed plateau weather"],
+    "nearestTown": "Kingussie"
+  },
+  "GB-571": {
+    "difficulty": "green",
+    "difficultyReason": "Estate tracks most of the way to a rounded summit.",
+    "summary": "Mullach Clach a' Bhlair is a broad hill on the Moine Mhor plateau above Glen Feshie. Vehicle tracks reach almost to its summit.",
+    "normalRoute": {
+      "start": "Auchlean area, Glen Feshie",
+      "parking": "Car park near Achlean",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-7",
+      "description": "Walk up Glen Feshie, then climb the estate track onto the plateau and follow it south to the summit. Return the same way."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Featureless plateau in mist"],
+    "nearestTown": "Kingussie"
+  },
+  "GB-557": {
+    "difficulty": "green",
+    "difficultyReason": "Good paths from Glenmore up a long ridge.",
+    "summary": "Bynack More is a shapely hill north-east of Cairn Gorm, with fine granite tors (the Barns of Bynack). It is climbed from Glenmore past the Ryvoan Pass.",
+    "normalRoute": {
+      "start": "Glenmore (Allt Mor or Glenmore Lodge)",
+      "parking": "Car park near Glenmore Lodge",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-7",
+      "description": "Follow the track past Glenmore Lodge, cross the Bynack Stable bridge and climb the path up the long north ridge to the summit. Return the same way."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Exposed to strong winds"],
+    "nearestTown": "Aviemore"
+  },
+  "GB-529": {
+    "difficulty": "yellow",
+    "difficultyReason": "Long and remote, with a big plateau that is hard to navigate in mist.",
+    "summary": "Beinn a' Bhuird is a huge plateau hill in the eastern Cairngorms with dramatic corries on its east side. Its summit is the North Top, at the far end of the plateau.",
+    "normalRoute": {
+      "start": "Keiloch, near Invercauld (Braemar)",
+      "parking": "Keiloch car park",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "8-10 (bike helps)",
+      "description": "Walk or cycle up Glen Quoich or the Gleann an t-Slugain track, then climb onto the plateau and walk north to the summit. Return the same way or continue to Ben Avon."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Remote", "Featureless plateau", "Corrie edges and cornices in winter"],
+    "nearestTown": "Braemar"
+  },
+  "GB-536": {
+    "difficulty": "yellow",
+    "difficultyReason": "Very long and remote; the summit tor needs an easy scramble.",
+    "summary": "Ben Avon is a vast plateau mountain in the eastern Cairngorms, dotted with granite tors. Its summit, Leabaidh an Daimh Bhuidhe, is a tor that needs some hands to reach the very top.",
+    "normalRoute": {
+      "start": "Keiloch, near Invercauld (Braemar)",
+      "parking": "Keiloch car park",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "9-11 (bike helps)",
+      "description": "Walk or cycle up Gleann an t-Slugain to the Fords of Avon area, climb onto the plateau via the Sneck or Carn Eas and walk to the summit tor. Return the same way, or combine with Beinn a' Bhuird."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Remote", "Featureless plateau", "Easy scramble on the summit tor"],
+    "nearestTown": "Braemar"
+  },
+  "GB-559": {
+    "difficulty": "green",
+    "difficultyReason": "Long walk-in on paths, then steep but straightforward slopes.",
+    "summary": "Beinn a' Chaorainn (Cairngorms) is a rounded hill on the east side of Glen Derry. It is usually paired with Beinn Bhreac from Linn of Dee.",
+    "normalRoute": {
+      "start": "Linn of Dee, Braemar",
+      "parking": "Linn of Dee car park (National Trust for Scotland)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "8-9 (with Beinn Bhreac)",
+      "description": "Walk to Derry Lodge and up Glen Derry, then climb the west slopes of Beinn a' Chaorainn. Walk south over the Moine Bhealaidh to Beinn Bhreac and descend back to Derry Lodge."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Boggy plateau", "Long day"],
+    "nearestTown": "Braemar"
+  },
+  "GB-587": {
+    "difficulty": "green",
+    "difficultyReason": "Paths and boggy moorland; long but easy.",
+    "summary": "Beinn Bhreac is a low, rounded Munro above Derry Lodge. It is often climbed with Beinn a' Chaorainn across the boggy Moine Bhealaidh.",
+    "normalRoute": {
+      "start": "Linn of Dee, Braemar",
+      "parking": "Linn of Dee car park (National Trust for Scotland)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-7 (alone)",
+      "description": "Walk to Derry Lodge, then climb north-east through old pines and up the slopes to the summit. Return the same way, or continue to Beinn a' Chaorainn."
+    },
+    "gearPreset": "scotland",
+    "bestMonths": ["Jun", "Jul", "Aug", "Sep"],
+    "seasonNotes": "",
+    "hazards": ["Boggy ground"],
+    "nearestTown": "Braemar"
+  }
+}
