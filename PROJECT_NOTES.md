@@ -64,7 +64,10 @@ Branch `fix/paths-with-spaces` (not yet merged or pushed):
 - **Fix:** the scripts failed when the folder name contained a space (`new URL(import.meta.url).pathname` keeps `%20`). They now use `fileURLToPath`.
 - **Ireland (IE), 121 mountains, all drafted** (15 green, 106 yellow, 0 red). The rule is Republic of Ireland summits of 600 m+ with 100 m+ prominence, from DoBIH, any class. Hills lying only in the six NI counties are excluded with the new `excludeCounties` option; border summits such as Cuilcagh stay. The links are Hill Bagging and the Met Éireann mountain forecast. Content is in `data/content/IE/batch-01..06.json` with the `ireland` gear preset.
 - **DEM prominence:** `scripts/lib/dem.js` and `scripts/lib/prominence.js`. This makes OSM countries with a prominence rule usable (see README, "Prominence from the DEM"). It adds one free dev dependency, `geotiff` (MIT), and no paid service or key.
-- **Slovenia (SI), 71 peaks** of 2,000 m+ with 100 m+ DEM prominence, from OSM. **15 are drafted** (3 red, 6 yellow, 6 green). The other 56 are deliberately left undrafted and show as grey "not rated": they are lesser peaks whose routes and grades I could not state confidently, and hribi.net, the main source, blocks automated access. Links are the OSM node and the ARSO mountain forecast.
+- **Slovenia (SI), 71 peaks** of 2,000 m+ with 150 m+ DEM prominence (raised from 100 m once burn-in of surveyed heights made more ridge towers count; 100 m gives 131), from OSM. **15 are drafted** (3 red, 6 yellow, 6 green). The other 56 are deliberately left undrafted and show as grey "not rated": they are lesser peaks whose routes and grades I could not state confidently, and hribi.net, the main source, blocks automated access. Links are the OSM node and the ARSO mountain forecast.
+- **Switzerland (CH), 37 peaks** of 4,000 m+ with 100 m+ DEM prominence, **all drafted, all red**, with the `highalpine` gear preset, plus MeteoSwiss weather links. The list matches the usual Swiss 4000er peaks; Monte Rosa's Grenzgipfel and Dunantspitze are excluded as unreliable (DEM under-read). Border summits are allowed up to 4 km outside the generalised border (`borderToleranceKm`).
+- **Prominence improvements:** surveyed OSM heights are burned into the DEM; summits are handed to the highest nearby named peak; far-apart peaks are computed in separate boxes; values within the DEM's under-reading are flagged as unreliable.
+- **Panel:** typical time now reads "6-8 hours (with Ben More)" rather than "6-8 (with Ben More) hours", and day-based values are shown as written.
 - **Wikipedia:** a name-and-position fallback in `fetch-wikipedia-links.js` brings the counts to 262/303 UK (was 248), 78/121 IE and 27/71 SI.
 - `node scripts/validate.js` → **PASS, 0 errors** for GB, IE and SI. `npm run build` and `tsc` pass. Browser-checked: Ireland zooms and shows 121 markers, Carrauntoohil's panel is complete, and the Triglav icon sits on its summit label.
 
@@ -117,7 +120,7 @@ Difficulty counts: **203 green, 88 yellow, 12 red.**
 ## 5. How the code fits together
 
 ```
-data/countries.json              country rules (GB, IE, SI)
+data/countries.json              country rules (GB, IE, SI, CH)
 data/raw/                        source downloads (git-ignored)
 data/content/GB/_presets.json    shared gear lists: "scotland", "lakes", "wales"
 data/content/GB/batch-*.json     content, keyed by id (batch-00-samples … batch-16)

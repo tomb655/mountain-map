@@ -2,13 +2,14 @@
 
 An interactive map of the world's mountains. Open the site, pick a country, and every qualifying summit appears as a peak icon coloured by summer difficulty. Click an icon for the normal route, gear, best months, hazards and links.
 
-Three countries are covered so far:
+Four countries are covered so far:
 
 | Country | Rule | Mountains | Source | Content |
 | --- | --- | --- | --- | --- |
 | United Kingdom | 3,000 ft (914.4 m): the 282 Munros plus the 21 Furths in England and Wales | 303 | DoBIH | All drafted |
 | Ireland | Republic of Ireland summits of 600 m+ with 100 m+ prominence | 121 | DoBIH | All drafted |
-| Slovenia | Named peaks of 2,000 m+ with 100 m+ prominence | 71 | OpenStreetMap, prominence from the Copernicus DEM | 15 well-known peaks drafted; the rest show "not rated" |
+| Slovenia | Named peaks of 2,000 m+ with 150 m+ prominence | 71 | OpenStreetMap, prominence from the Copernicus DEM | 15 well-known peaks drafted; the rest show "not rated" |
+| Switzerland | Named peaks of 4,000 m+ with 100 m+ prominence (border summits such as Monte Rosa and the Matterhorn included) | 37 | OpenStreetMap, prominence from the Copernicus DEM | All drafted (all red: glacier or alpine climbs) |
 
 Other countries are greyed out and show "Coming soon" until they are added.
 
@@ -145,11 +146,14 @@ Each entry in `public/data/<ISO>.json` has:
 
 With `"prominence": "dem"`, the Overpass adapter downloads 1°×1° tiles of the free [Copernicus DEM](https://registry.opendata.aws/copernicus-dem/) from AWS Open Data (no account or key) and caches them in `data/cache/dem/`. It then works out every summit's prominence with the standard watershed (union-find) method:
 
-- Each OSM peak takes the prominence of the highest DEM summit within 400 m. If there is none, the peak is only a shoulder and its prominence is 0.
-- When several OSM nodes mark the same DEM summit (e.g. "Kanjavec" and "Kanjavec (west top)"), only the highest is kept.
+- The DEM is a surface model that badly under-reads sharp summits: Finsteraarhorn reads about 4,090 m against a surveyed 4,274 m. So the surveyed `ele` of every named OSM peak is burned into the grid first. Summit heights come from the survey and col heights from the DEM.
+- DEM summits are handed out most prominent first, each to the highest named peak within 400 m that has none yet. A peak left with no summit is a shoulder or duplicate, and its prominence is 0. Duplicate OSM nodes on one summit are then dropped.
+- A top right beside a higher one can get a "prominence" that is really just the DEM's under-reading. Values that do not exceed that under-reading by 30 m are treated as unknown, which fails a prominence rule. This drops Monte Rosa's Grenzgipfel and Dunantspitze, for example.
+- Peaks far apart (the Valais and the Bernina) are computed in separate DEM boxes.
 - The highest summit in the area has no key col inside the downloaded box, so its prominence is shown as unknown. It still passes the rule.
 - The values are approximate, typically within a few tens of metres: for example 1,658 m for Grintovec, against a published 1,706 m. Peaks near the edge of the box whose key col lies outside it can be overestimated.
-- A 30 m DEM for Slovenia (about 22 million cells) takes about 25 seconds and a few hundred MB of memory. Use `demResolution: 90` for large countries.
+- A 30 m DEM for Slovenia or the Valais (about 22–24 million cells) takes about 30 seconds and up to 1.2 GB of memory. Use `demResolution: 90` for large countries.
+- Countries whose summits sit on the border can set `borderToleranceKm` (default 1.5) in `data/countries.json`. Natural Earth borders are generalised, and Monte Rosa's summits fall up to 3.4 km outside them.
 
 ### Writing a source adapter
 
@@ -160,12 +164,12 @@ An adapter in `scripts/sources/` exports `fetchPoints(cfg)` and returns an array
 | Data | Source | Licence |
 | --- | --- | --- |
 | UK and Irish hills (names, heights, prominence, coordinates, regions) | [Database of British and Irish Hills](https://www.hills-database.co.uk/) v18.6 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Peaks for other countries (Slovenia) | [OpenStreetMap](https://www.openstreetmap.org/) via the [Overpass API](https://overpass-api.de/) | [ODbL](https://opendatacommons.org/licenses/odbl/) |
+| Peaks for other countries (Slovenia, Switzerland) | [OpenStreetMap](https://www.openstreetmap.org/) via the [Overpass API](https://overpass-api.de/) | [ODbL](https://opendatacommons.org/licenses/odbl/) |
 | Prominence for OSM countries | [Copernicus DEM GLO-30](https://registry.opendata.aws/copernicus-dem/) © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA | Free, with attribution |
 | Map tiles | [OpenTopoMap](https://opentopomap.org/) (OSM data, SRTM elevation) | Map style [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/); data ODbL |
 | Country borders | [Natural Earth](https://www.naturalearthdata.com/) 1:50m Admin 0 | Public domain |
 | Wikipedia links | [Wikidata](https://www.wikidata.org/) (DoBIH number P6515, or name and position) | CC0 |
-| Weather links | [MWIS](https://www.mwis.org.uk/), [Met Office mountain forecasts](https://www.metoffice.gov.uk/weather/specialist-forecasts/mountain), [Met Éireann mountain forecast](https://www.met.ie/forecasts/mountains-forecast), [ARSO mountain forecast](https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/) | Links only; no data is copied |
+| Weather links | [MWIS](https://www.mwis.org.uk/), [Met Office mountain forecasts](https://www.metoffice.gov.uk/weather/specialist-forecasts/mountain), [Met Éireann mountain forecast](https://www.met.ie/forecasts/mountains-forecast), [ARSO mountain forecast](https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/), [MeteoSwiss](https://www.meteoswiss.admin.ch/weather.html) | Links only; no data is copied |
 | Descriptive content | AI-drafted for this project (`contentSource: "ai-drafted"`) | Unverified; check before use |
 
 Attribution for OpenStreetMap, OpenTopoMap, Natural Earth and DoBIH appears in the map's attribution bar.
@@ -175,7 +179,7 @@ Attribution for OpenStreetMap, OpenTopoMap, Natural Earth and DoBIH appears in t
 ### Notes on links
 
 - The "equivalent of Walkhighlands" link for UK and Irish hills is the mountain's page on Hill Bagging, the DoBIH's own site. Walkhighlands (and the Slovenian site hribi.net) block automated access, so their page addresses could not be checked and were not guessed. Slovenian peaks link to their OpenStreetMap node instead.
-- Wikipedia articles: 262 of 303 UK mountains, 78 of 121 Irish and 27 of 71 Slovenian. The rest get a Wikipedia search link.
+- Wikipedia articles: 262 of 303 UK mountains, 78 of 121 Irish, 27 of 71 Slovenian and 36 of 37 Swiss. The rest get a Wikipedia search link.
 
 ## Marking content as verified
 

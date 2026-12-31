@@ -1,0 +1,16 @@
+{
+  "_comment": "OSM peaks have no curated hill page, so the source page is the OSM node. MeteoSwiss local forecasts include mountain huts; SLF publishes the avalanche bulletin.",
+  "sourcePage": {
+    "label": "OpenStreetMap peak",
+    "urlTemplate": "https://www.openstreetmap.org/node/{osmNodeId}"
+  },
+  "weatherAreas": {
+    "meteoswiss": {
+      "label": "MeteoSwiss forecast",
+      "url": "https://www.meteoswiss.admin.ch/weather.html"
+    }
+  },
+  "weatherDefault": [
+    "meteoswiss"
+  ]
+}

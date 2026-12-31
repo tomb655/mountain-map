@@ -71,7 +71,7 @@
     "name": "Škrlatica",
     "heightM": 2740,
     "heightFt": 8990,
-    "prominenceM": 867,
+    "prominenceM": 952,
     "lat": 46.432805,
     "lon": 13.8209596,
     "region": "Julian Alps",
@@ -139,7 +139,7 @@
     "name": "Mangart",
     "heightM": 2679,
     "heightFt": 8789,
-    "prominenceM": 1015,
+    "prominenceM": 1064,
     "lat": 46.4394708,
     "lon": 13.6546659,
     "region": "Julian Alps",
@@ -203,7 +203,7 @@
     "name": "Jalovec",
     "heightM": 2645,
     "heightFt": 8678,
-    "prominenceM": 499,
+    "prominenceM": 558,
     "lat": 46.4215623,
     "lon": 13.6800326,
     "region": "Julian Alps",
@@ -266,13 +266,13 @@
     "lastUpdated": "2026-12-31"
   },
   {
-    "id": "SI-osm2914618308",
-    "name": "Velika Ponca",
-    "heightM": 2602,
-    "heightFt": 8537,
-    "prominenceM": 109,
-    "lat": 46.4418398,
-    "lon": 13.8252288,
+    "id": "SI-osm2914618312",
+    "name": "Veliki Oltar",
+    "heightM": 2628,
+    "heightFt": 8622,
+    "prominenceM": 187,
+    "lat": 46.4388149,
+    "lon": 13.8298161,
     "region": "Julian Alps",
     "difficulty": null,
     "difficultyReason": "",
@@ -296,11 +296,11 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Velika%20Ponca%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Veliki%20Oltar%20mountain"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/2914618308"
+        "url": "https://www.openstreetmap.org/node/2914618312"
       },
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
@@ -315,7 +315,7 @@
     "name": "Razor",
     "heightM": 2601,
     "heightFt": 8533,
-    "prominenceM": 281,
+    "prominenceM": 362,
     "lat": 46.4119028,
     "lon": 13.7914537,
     "region": "Julian Alps",
@@ -356,11 +356,56 @@
     "lastUpdated": ""
   },
   {
+    "id": "SI-osm2914618212",
+    "name": "Dolkova špica",
+    "heightM": 2591,
+    "heightFt": 8501,
+    "prominenceM": 182,
+    "lat": 46.4257046,
+    "lon": 13.8148111,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Dolkova%20%C5%A1pica%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/2914618212"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
     "id": "SI-osm2143684695",
     "name": "Mali Kanin",
     "heightM": 2577,
     "heightFt": 8455,
-    "prominenceM": 1337,
+    "prominenceM": 1387,
     "lat": 46.3571964,
     "lon": 13.4375803,
     "region": "Julian Alps",
@@ -405,7 +450,7 @@
     "name": "Kanjavec",
     "heightM": 2569,
     "heightFt": 8428,
-    "prominenceM": 396,
+    "prominenceM": 404,
     "lat": 46.3601085,
     "lon": 13.8098203,
     "region": "Julian Alps",
@@ -469,7 +514,7 @@
     "name": "Grintovec",
     "heightM": 2558,
     "heightFt": 8392,
-    "prominenceM": 1658,
+    "prominenceM": 1696,
     "lat": 46.3571314,
     "lon": 14.5354023,
     "region": "Kamnik–Savinja Alps",
@@ -533,7 +578,7 @@
     "name": "Prisojnik",
     "heightM": 2547,
     "heightFt": 8356,
-    "prominenceM": 565,
+    "prominenceM": 598,
     "lat": 46.4247004,
     "lon": 13.7697143,
     "region": "Julian Alps",
@@ -578,7 +623,7 @@
     "name": "Dovški križ",
     "heightM": 2542,
     "heightFt": 8340,
-    "prominenceM": 147,
+    "prominenceM": 191,
     "lat": 46.440825,
     "lon": 13.8422141,
     "region": "Julian Alps",
@@ -623,7 +668,7 @@
     "name": "Jezerska Kočna",
     "heightM": 2540,
     "heightFt": 8333,
-    "prominenceM": 286,
+    "prominenceM": 318,
     "lat": 46.3587572,
     "lon": 14.5219669,
     "region": "Kamnik–Savinja Alps",
@@ -668,7 +713,7 @@
     "name": "Rjavina",
     "heightM": 2532,
     "heightFt": 8307,
-    "prominenceM": 249,
+    "prominenceM": 277,
     "lat": 46.3919168,
     "lon": 13.8808316,
     "region": "Julian Alps",
@@ -713,7 +758,7 @@
     "name": "Skuta",
     "heightM": 2532,
     "heightFt": 8307,
-    "prominenceM": 159,
+    "prominenceM": 198,
     "lat": 46.3632574,
     "lon": 14.5577388,
     "region": "Kamnik–Savinja Alps",
@@ -754,56 +799,11 @@
     "lastUpdated": ""
   },
   {
-    "id": "SI-osm10200259608",
-    "name": "Kaninski Vršič",
-    "heightM": 2518,
-    "heightFt": 8261,
-    "prominenceM": 120,
-    "lat": 46.3608652,
-    "lon": 13.4440227,
-    "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
-    "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
-    },
-    "gear": {
-      "summer": [],
-      "winter": []
-    },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
-    "links": [
-      {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Kaninski%20Vr%C5%A1i%C4%8D%20mountain"
-      },
-      {
-        "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/10200259608"
-      },
-      {
-        "label": "Mountain forecast (ARSO mountain forecast)",
-        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
-      }
-    ],
-    "contentSource": "none",
-    "lastUpdated": ""
-  },
-  {
     "id": "SI-osm1330277049",
     "name": "Stenar",
     "heightM": 2501,
     "heightFt": 8205,
-    "prominenceM": 212,
+    "prominenceM": 223,
     "lat": 46.4079857,
     "lon": 13.8185588,
     "region": "Julian Alps",
@@ -844,11 +844,101 @@
     "lastUpdated": ""
   },
   {
+    "id": "SI-osm10200234739",
+    "name": "Vrh Žlebičev",
+    "heightM": 2486,
+    "heightFt": 8156,
+    "prominenceM": 167,
+    "lat": 46.4091004,
+    "lon": 13.7939646,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Vrh%20%C5%BDlebi%C4%8Dev%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/10200234739"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm2914618916",
+    "name": "Široka peč",
+    "heightM": 2477,
+    "heightFt": 8127,
+    "prominenceM": 189,
+    "lat": 46.4438381,
+    "lon": 13.8417104,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=%C5%A0iroka%20pe%C4%8D%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/2914618916"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
     "id": "SI-osm2376257108",
     "name": "Špik",
     "heightM": 2473,
     "heightFt": 8114,
-    "prominenceM": 222,
+    "prominenceM": 303,
     "lat": 46.448813,
     "lon": 13.8143473,
     "region": "Julian Alps",
@@ -889,11 +979,56 @@
     "lastUpdated": ""
   },
   {
+    "id": "SI-osm1369757759",
+    "name": "Triglavski steber",
+    "heightM": 2470,
+    "heightFt": 8104,
+    "prominenceM": 205,
+    "lat": 46.3826875,
+    "lon": 13.8317845,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Triglav"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1369757759"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
     "id": "SI-osm2143684697",
     "name": "Vrh Laške Planje",
     "heightM": 2448,
     "heightFt": 8031,
-    "prominenceM": 209,
+    "prominenceM": 245,
     "lat": 46.3441175,
     "lon": 13.4442668,
     "region": "Julian Alps",
@@ -938,7 +1073,7 @@
     "name": "Pelc nad Klonicami",
     "heightM": 2443,
     "heightFt": 8015,
-    "prominenceM": 235,
+    "prominenceM": 293,
     "lat": 46.4057204,
     "lon": 13.6720607,
     "region": "Julian Alps",
@@ -983,7 +1118,7 @@
     "name": "Kukova špica",
     "heightM": 2427,
     "heightFt": 7963,
-    "prominenceM": 116,
+    "prominenceM": 186,
     "lat": 46.4475309,
     "lon": 13.8548087,
     "region": "Julian Alps",
@@ -1024,11 +1159,56 @@
     "lastUpdated": ""
   },
   {
+    "id": "SI-osm2376255709",
+    "name": "Lipnica",
+    "heightM": 2417,
+    "heightFt": 7930,
+    "prominenceM": 168,
+    "lat": 46.4464823,
+    "lon": 13.8122333,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Lipnica%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/2376255709"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
     "id": "SI-osm5182200408",
     "name": "Pihavec",
     "heightM": 2417,
     "heightFt": 7930,
-    "prominenceM": 198,
+    "prominenceM": 242,
     "lat": 46.3929118,
     "lon": 13.8064705,
     "region": "Julian Alps",
@@ -1073,7 +1253,7 @@
     "name": "Lopa",
     "heightM": 2403,
     "heightFt": 7884,
-    "prominenceM": 328,
+    "prominenceM": 337,
     "lat": 46.3703093,
     "lon": 13.4942748,
     "region": "Julian Alps",
@@ -1118,7 +1298,7 @@
     "name": "Veliko Špičje",
     "heightM": 2398,
     "heightFt": 7867,
-    "prominenceM": 336,
+    "prominenceM": 376,
     "lat": 46.3438701,
     "lon": 13.7669612,
     "region": "Julian Alps",
@@ -1163,7 +1343,7 @@
     "name": "Planjava - Zahodni vrh",
     "heightM": 2397,
     "heightFt": 7864,
-    "prominenceM": 501,
+    "prominenceM": 528,
     "lat": 46.3563883,
     "lon": 14.6100406,
     "region": "Kamnik–Savinja Alps",
@@ -1204,11 +1384,56 @@
     "lastUpdated": ""
   },
   {
+    "id": "SI-osm471529350",
+    "name": "Bovški Gamsovec",
+    "heightM": 2392,
+    "heightFt": 7848,
+    "prominenceM": 163,
+    "lat": 46.3982169,
+    "lon": 13.8126688,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Bov%C5%A1ki%20Gamsovec%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/471529350"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
     "id": "SI-osm2418090672",
     "name": "Travnik",
     "heightM": 2378,
     "heightFt": 7802,
-    "prominenceM": 329,
+    "prominenceM": 349,
     "lat": 46.4289677,
     "lon": 13.7129738,
     "region": "Julian Alps",
@@ -1249,11 +1474,56 @@
     "lastUpdated": ""
   },
   {
+    "id": "SI-osm3100005184",
+    "name": "Kotova špica",
+    "heightM": 2376,
+    "heightFt": 7795,
+    "prominenceM": 258,
+    "lat": 46.4353327,
+    "lon": 13.6837297,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Kotova%20%C5%A1pica%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/3100005184"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
     "id": "SI-osm1843185025",
     "name": "Ojstrica",
     "heightM": 2350,
     "heightFt": 7710,
-    "prominenceM": 193,
+    "prominenceM": 246,
     "lat": 46.3639212,
     "lon": 14.6372395,
     "region": "Kamnik–Savinja Alps",
@@ -1294,56 +1564,11 @@
     "lastUpdated": ""
   },
   {
-    "id": "SI-osm777929314",
-    "name": "V Koncu špica",
-    "heightM": 2350,
-    "heightFt": 7710,
-    "prominenceM": 199,
-    "lat": 46.4374472,
-    "lon": 13.6841696,
-    "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
-    "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
-    },
-    "gear": {
-      "summer": [],
-      "winter": []
-    },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
-    "links": [
-      {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=V%20Koncu%20%C5%A1pica%20mountain"
-      },
-      {
-        "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/777929314"
-      },
-      {
-        "label": "Mountain forecast (ARSO mountain forecast)",
-        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
-      }
-    ],
-    "contentSource": "none",
-    "lastUpdated": ""
-  },
-  {
     "id": "SI-osm1675512681",
     "name": "Bavški Grintavec",
     "heightM": 2347,
     "heightFt": 7700,
-    "prominenceM": 359,
+    "prominenceM": 372,
     "lat": 46.3693436,
     "lon": 13.6708609,
     "region": "Julian Alps",
@@ -1388,7 +1613,7 @@
     "name": "Briceljk",
     "heightM": 2346,
     "heightFt": 7697,
-    "prominenceM": 345,
+    "prominenceM": 366,
     "lat": 46.3950132,
     "lon": 13.6318875,
     "region": "Julian Alps",
@@ -1433,7 +1658,7 @@
     "name": "Velika Črnelska špica",
     "heightM": 2334,
     "heightFt": 7657,
-    "prominenceM": 122,
+    "prominenceM": 202,
     "lat": 46.3765619,
     "lon": 13.5156618,
     "region": "Julian Alps",
@@ -1478,7 +1703,7 @@
     "name": "Zadnji Vogel",
     "heightM": 2327,
     "heightFt": 7635,
-    "prominenceM": 150,
+    "prominenceM": 160,
     "lat": 46.3404465,
     "lon": 13.7979168,
     "region": "Julian Alps",
@@ -1519,13 +1744,13 @@
     "lastUpdated": ""
   },
   {
-    "id": "SI-osm2914618245",
-    "name": "Velika Zelnarica",
-    "heightM": 2320,
-    "heightFt": 7612,
-    "prominenceM": 107,
-    "lat": 46.3428801,
-    "lon": 13.7910674,
+    "id": "SI-osm5510746523",
+    "name": "Šite",
+    "heightM": 2308,
+    "heightFt": 7572,
+    "prominenceM": 184,
+    "lat": 46.423074,
+    "lon": 13.6916189,
     "region": "Julian Alps",
     "difficulty": null,
     "difficultyReason": "",
@@ -1549,11 +1774,56 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Velika%20Zelnarica%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=%C5%A0ite%20mountain"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/2914618245"
+        "url": "https://www.openstreetmap.org/node/5510746523"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
+    "id": "SI-osm2914618221",
+    "name": "Gornja kopica",
+    "heightM": 2305,
+    "heightFt": 7562,
+    "prominenceM": 176,
+    "lat": 46.4364853,
+    "lon": 13.8472994,
+    "region": "Julian Alps",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Gornja%20kopica%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/2914618221"
       },
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
@@ -1568,7 +1838,7 @@
     "name": "Frdamane police",
     "heightM": 2281,
     "heightFt": 7484,
-    "prominenceM": 101,
+    "prominenceM": 180,
     "lat": 46.4519699,
     "lon": 13.8085204,
     "region": "Julian Alps",
@@ -1613,7 +1883,7 @@
     "name": "Tosc",
     "heightM": 2273,
     "heightFt": 7457,
-    "prominenceM": 273,
+    "prominenceM": 303,
     "lat": 46.3567226,
     "lon": 13.8683704,
     "region": "Julian Alps",
@@ -1675,7 +1945,7 @@
     "name": "Brana",
     "heightM": 2253,
     "heightFt": 7392,
-    "prominenceM": 314,
+    "prominenceM": 328,
     "lat": 46.3548859,
     "lon": 14.5875496,
     "region": "Kamnik–Savinja Alps",
@@ -1720,7 +1990,7 @@
     "name": "Krn",
     "heightM": 2244,
     "heightFt": 7362,
-    "prominenceM": 577,
+    "prominenceM": 613,
     "lat": 46.2662832,
     "lon": 13.6589151,
     "region": "Julian Alps",
@@ -1780,56 +2050,11 @@
     "lastUpdated": "2026-12-31"
   },
   {
-    "id": "SI-osm2377793265",
-    "name": "Veliki Draški vrh",
-    "heightM": 2240,
-    "heightFt": 7349,
-    "prominenceM": 123,
-    "lat": 46.360202,
-    "lon": 13.87578,
-    "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
-    "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
-    },
-    "gear": {
-      "summer": [],
-      "winter": []
-    },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
-    "links": [
-      {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Veliki_Dra%C5%A1ki_vrh"
-      },
-      {
-        "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/2377793265"
-      },
-      {
-        "label": "Mountain forecast (ARSO mountain forecast)",
-        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
-      }
-    ],
-    "contentSource": "none",
-    "lastUpdated": ""
-  },
-  {
     "id": "SI-osm474857405",
     "name": "Stol",
     "heightM": 2237,
     "heightFt": 7339,
-    "prominenceM": 1010,
+    "prominenceM": 1020,
     "lat": 46.433999,
     "lon": 14.1739772,
     "region": "Karawanks",
@@ -1893,7 +2118,7 @@
     "name": "Kalški greben",
     "heightM": 2225,
     "heightFt": 7300,
-    "prominenceM": 425,
+    "prominenceM": 433,
     "lat": 46.332239,
     "lon": 14.5385633,
     "region": "Kamnik–Savinja Alps",
@@ -1938,7 +2163,7 @@
     "name": "Vernar",
     "heightM": 2216,
     "heightFt": 7270,
-    "prominenceM": 126,
+    "prominenceM": 193,
     "lat": 46.3612048,
     "lon": 13.8614735,
     "region": "Julian Alps",
@@ -1983,7 +2208,7 @@
     "name": "Rombon",
     "heightM": 2208,
     "heightFt": 7244,
-    "prominenceM": 281,
+    "prominenceM": 324,
     "lat": 46.3672956,
     "lon": 13.5544036,
     "region": "Julian Alps",
@@ -2048,7 +2273,7 @@
     "name": "Mrzla gora",
     "heightM": 2203,
     "heightFt": 7228,
-    "prominenceM": 155,
+    "prominenceM": 212,
     "lat": 46.3771654,
     "lon": 14.5783248,
     "region": "Kamnik–Savinja Alps",
@@ -2089,101 +2314,11 @@
     "lastUpdated": ""
   },
   {
-    "id": "SI-osm3840602071",
-    "name": "Plešivec",
-    "heightM": 2184,
-    "heightFt": 7165,
-    "prominenceM": 111,
-    "lat": 46.4101946,
-    "lon": 13.6604332,
-    "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
-    "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
-    },
-    "gear": {
-      "summer": [],
-      "winter": []
-    },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
-    "links": [
-      {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Ple%C5%A1ivec%20mountain"
-      },
-      {
-        "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/3840602071"
-      },
-      {
-        "label": "Mountain forecast (ARSO mountain forecast)",
-        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
-      }
-    ],
-    "contentSource": "none",
-    "lastUpdated": ""
-  },
-  {
-    "id": "SI-osm2910761416",
-    "name": "Vrh nad Peski",
-    "heightM": 2176,
-    "heightFt": 7139,
-    "prominenceM": 107,
-    "lat": 46.264356,
-    "lon": 13.6770486,
-    "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
-    "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
-    },
-    "gear": {
-      "summer": [],
-      "winter": []
-    },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
-    "links": [
-      {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Vrh%20nad%20Peski%20mountain"
-      },
-      {
-        "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/2910761416"
-      },
-      {
-        "label": "Mountain forecast (ARSO mountain forecast)",
-        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
-      }
-    ],
-    "contentSource": "none",
-    "lastUpdated": ""
-  },
-  {
     "id": "SI-osm474855258",
     "name": "Kepa",
     "heightM": 2145,
     "heightFt": 7037,
-    "prominenceM": 695,
+    "prominenceM": 709,
     "lat": 46.5073622,
     "lon": 13.9525151,
     "region": "Karawanks",
@@ -2224,11 +2359,56 @@
     "lastUpdated": ""
   },
   {
+    "id": "SI-osm26863420",
+    "name": "Košutnikov turn",
+    "heightM": 2133,
+    "heightFt": 6998,
+    "prominenceM": 757,
+    "lat": 46.4464282,
+    "lon": 14.4101188,
+    "region": "Karawanks",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": ""
+    },
+    "gear": {
+      "summer": [],
+      "winter": []
+    },
+    "bestMonths": [],
+    "seasonNotes": "",
+    "hazards": [],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Ko%C5%A1utnikov%20turn%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/26863420"
+      },
+      {
+        "label": "Mountain forecast (ARSO mountain forecast)",
+        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      }
+    ],
+    "contentSource": "none",
+    "lastUpdated": ""
+  },
+  {
     "id": "SI-osm1936298585",
     "name": "Mali Draški vrh",
     "heightM": 2132,
     "heightFt": 6995,
-    "prominenceM": 166,
+    "prominenceM": 197,
     "lat": 46.3629699,
     "lon": 13.8915731,
     "region": "Julian Alps",
@@ -2273,7 +2453,7 @@
     "name": "Storžič",
     "heightM": 2132,
     "heightFt": 6995,
-    "prominenceM": 638,
+    "prominenceM": 657,
     "lat": 46.3502354,
     "lon": 14.4047511,
     "region": "Kamnik–Savinja Alps",
@@ -2333,56 +2513,11 @@
     "lastUpdated": "2026-12-31"
   },
   {
-    "id": "SI-osm4421506709",
-    "name": "Macesje",
-    "heightM": 2130,
-    "heightFt": 6988,
-    "prominenceM": 737,
-    "lat": 46.4447015,
-    "lon": 14.4010554,
-    "region": "Karawanks",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
-    "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
-    },
-    "gear": {
-      "summer": [],
-      "winter": []
-    },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
-    "links": [
-      {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Macesje%20mountain"
-      },
-      {
-        "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4421506709"
-      },
-      {
-        "label": "Mountain forecast (ARSO mountain forecast)",
-        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
-      }
-    ],
-    "contentSource": "none",
-    "lastUpdated": ""
-  },
-  {
     "id": "SI-osm474860432",
     "name": "Velika Baba",
     "heightM": 2127,
     "heightFt": 6978,
-    "prominenceM": 135,
+    "prominenceM": 196,
     "lat": 46.3793731,
     "lon": 14.5559588,
     "region": "Kamnik–Savinja Alps",
@@ -2427,7 +2562,7 @@
     "name": "Kordeževa glava",
     "heightM": 2126,
     "heightFt": 6975,
-    "prominenceM": 876,
+    "prominenceM": 881,
     "lat": 46.5003144,
     "lon": 14.779998,
     "region": "Karawanks",
@@ -2491,7 +2626,7 @@
     "name": "Trentski Pelc",
     "heightM": 2116,
     "heightFt": 6942,
-    "prominenceM": 282,
+    "prominenceM": 320,
     "lat": 46.3860889,
     "lon": 13.7095943,
     "region": "Julian Alps",
@@ -2536,7 +2671,7 @@
     "name": "Velika Zelenica",
     "heightM": 2114,
     "heightFt": 6936,
-    "prominenceM": 238,
+    "prominenceM": 244,
     "lat": 46.3611717,
     "lon": 14.6673557,
     "region": "Kamnik–Savinja Alps",
@@ -2581,7 +2716,7 @@
     "name": "Kladivo",
     "heightM": 2094,
     "heightFt": 6870,
-    "prominenceM": 159,
+    "prominenceM": 220,
     "lat": 46.437301,
     "lon": 14.3439771,
     "region": "Karawanks",
@@ -2626,7 +2761,7 @@
     "name": "Srebrnjak",
     "heightM": 2092,
     "heightFt": 6864,
-    "prominenceM": 151,
+    "prominenceM": 169,
     "lat": 46.3787371,
     "lon": 13.6991552,
     "region": "Julian Alps",
@@ -2671,7 +2806,7 @@
     "name": "Veliki vrh",
     "heightM": 2088,
     "heightFt": 6850,
-    "prominenceM": 204,
+    "prominenceM": 172,
     "lat": 46.4306629,
     "lon": 14.309553,
     "region": "Karawanks",
@@ -2712,56 +2847,11 @@
     "lastUpdated": ""
   },
   {
-    "id": "SI-osm2914618258",
-    "name": "Ogradi",
-    "heightM": 2087,
-    "heightFt": 6847,
-    "prominenceM": 135,
-    "lat": 46.334709,
-    "lon": 13.8332665,
-    "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
-    "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
-    },
-    "gear": {
-      "summer": [],
-      "winter": []
-    },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
-    "links": [
-      {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Ogradi%20mountain"
-      },
-      {
-        "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/2914618258"
-      },
-      {
-        "label": "Mountain forecast (ARSO mountain forecast)",
-        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
-      }
-    ],
-    "contentSource": "none",
-    "lastUpdated": ""
-  },
-  {
     "id": "SI-osm1369928139",
     "name": "Tolminski Kuk",
     "heightM": 2086,
     "heightFt": 6844,
-    "prominenceM": 269,
+    "prominenceM": 280,
     "lat": 46.2605885,
     "lon": 13.7569367,
     "region": "Julian Alps",
@@ -2806,7 +2896,7 @@
     "name": "Krofička",
     "heightM": 2083,
     "heightFt": 6834,
-    "prominenceM": 253,
+    "prominenceM": 308,
     "lat": 46.3745707,
     "lon": 14.6450274,
     "region": "Kamnik–Savinja Alps",
@@ -2851,7 +2941,7 @@
     "name": "Zadnjiški Ozebnik",
     "heightM": 2083,
     "heightFt": 6834,
-    "prominenceM": 437,
+    "prominenceM": 449,
     "lat": 46.3690894,
     "lon": 13.782333,
     "region": "Julian Alps",
@@ -2892,56 +2982,11 @@
     "lastUpdated": ""
   },
   {
-    "id": "SI-osm2914618290",
-    "name": "Vrtaško Sleme",
-    "heightM": 2077,
-    "heightFt": 6814,
-    "prominenceM": 104,
-    "lat": 46.4518008,
-    "lon": 13.8717958,
-    "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
-    "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
-    },
-    "gear": {
-      "summer": [],
-      "winter": []
-    },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
-    "links": [
-      {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Vrta%C5%A1ko%20Sleme%20mountain"
-      },
-      {
-        "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/2914618290"
-      },
-      {
-        "label": "Mountain forecast (ARSO mountain forecast)",
-        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
-      }
-    ],
-    "contentSource": "none",
-    "lastUpdated": ""
-  },
-  {
     "id": "SI-osm1594993025",
     "name": "Raduha",
     "heightM": 2062,
     "heightFt": 6765,
-    "prominenceM": 788,
+    "prominenceM": 797,
     "lat": 46.4099488,
     "lon": 14.7376934,
     "region": "Kamnik–Savinja Alps",
@@ -3005,7 +3050,7 @@
     "name": "Veliki vrh",
     "heightM": 2060,
     "heightFt": 6759,
-    "prominenceM": 504,
+    "prominenceM": 513,
     "lat": 46.4216784,
     "lon": 14.2297565,
     "region": "Karawanks",
@@ -3071,7 +3116,7 @@
     "name": "Vrh nad Škrbino",
     "heightM": 2054,
     "heightFt": 6739,
-    "prominenceM": 144,
+    "prominenceM": 165,
     "lat": 46.2544636,
     "lon": 13.7800602,
     "region": "Julian Alps",
@@ -3161,7 +3206,7 @@
     "name": "Veliki Lemež",
     "heightM": 2035,
     "heightFt": 6677,
-    "prominenceM": 182,
+    "prominenceM": 186,
     "lat": 46.2883751,
     "lon": 13.6734877,
     "region": "Julian Alps",
@@ -3247,14 +3292,14 @@
     "lastUpdated": ""
   },
   {
-    "id": "SI-osm818878279",
-    "name": "Lučki Dedec",
-    "heightM": 2023,
-    "heightFt": 6637,
-    "prominenceM": 117,
-    "lat": 46.3523963,
-    "lon": 14.6377765,
-    "region": "Kamnik–Savinja Alps",
+    "id": "SI-osm5531281406",
+    "name": "Gorenjski turnc",
+    "heightM": 2016,
+    "heightFt": 6614,
+    "prominenceM": 173,
+    "lat": 46.3847518,
+    "lon": 13.8347,
+    "region": "Julian Alps",
     "difficulty": null,
     "difficultyReason": "",
     "summary": "",
@@ -3277,11 +3322,11 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Lu%C4%8Dki%20Dedec%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Gorenjski%20turnc%20mountain"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/818878279"
+        "url": "https://www.openstreetmap.org/node/5531281406"
       },
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
@@ -3296,7 +3341,7 @@
     "name": "Debela peč",
     "heightM": 2014,
     "heightFt": 6608,
-    "prominenceM": 211,
+    "prominenceM": 226,
     "lat": 46.3906244,
     "lon": 13.933402,
     "region": "Julian Alps",
@@ -3361,7 +3406,7 @@
     "name": "Velika Baba",
     "heightM": 2013,
     "heightFt": 6604,
-    "prominenceM": 105,
+    "prominenceM": 182,
     "lat": 46.2946246,
     "lon": 13.7082713,
     "region": "Julian Alps",
@@ -3406,7 +3451,7 @@
     "name": "Mahavšček",
     "heightM": 2005,
     "heightFt": 6578,
-    "prominenceM": 158,
+    "prominenceM": 168,
     "lat": 46.2773744,
     "lon": 13.7362383,
     "region": "Julian Alps",
@@ -3437,51 +3482,6 @@
       {
         "label": "OpenStreetMap peak",
         "url": "https://www.openstreetmap.org/node/826487944"
-      },
-      {
-        "label": "Mountain forecast (ARSO mountain forecast)",
-        "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
-      }
-    ],
-    "contentSource": "none",
-    "lastUpdated": ""
-  },
-  {
-    "id": "SI-osm1595165300",
-    "name": "Lanževica",
-    "heightM": 2003,
-    "heightFt": 6572,
-    "prominenceM": 167,
-    "lat": 46.2967658,
-    "lon": 13.7247645,
-    "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
-    "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
-    },
-    "gear": {
-      "summer": [],
-      "winter": []
-    },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
-    "links": [
-      {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Lan%C5%BEevica%20mountain"
-      },
-      {
-        "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/1595165300"
       },
       {
         "label": "Mountain forecast (ARSO mountain forecast)",

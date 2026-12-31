@@ -130,7 +130,10 @@ function check(iso) {
     // Inside the country?
     if (feature && isNum(m.lat) && isNum(m.lon) && !pointInFeature(m.lon, m.lat, feature)) {
       const d = distanceToFeatureKm(m.lon, m.lat, feature);
-      if (d > BORDER_TOLERANCE_KM) err(id, `coordinates (${m.lat}, ${m.lon}) are ${d.toFixed(1)} km outside ${iso}`);
+      // Countries whose summits sit on the border (e.g. the Swiss-Italian crest) can set a wider
+      // borderToleranceKm in data/countries.json; Natural Earth 1:50m borders are generalised.
+      const tol = cfg?.borderToleranceKm ?? BORDER_TOLERANCE_KM;
+      if (d > tol) err(id, `coordinates (${m.lat}, ${m.lon}) are ${d.toFixed(1)} km outside ${iso}`);
       else warn(id, `coordinates are just outside the generalised ${iso} border (${d.toFixed(2)} km)`);
     }
   });

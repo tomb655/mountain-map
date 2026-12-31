@@ -49,7 +49,7 @@
     "name": "Slovenia",
     "minHeightFt": null,
     "minHeightM": 2000,
-    "minProminenceM": 100,
+    "minProminenceM": 150,
     "source": "overpass",
     "sourceOptions": {
       "prominence": "dem",
@@ -76,7 +76,43 @@
         }
       ]
     },
-    "notes": "Named OpenStreetMap peaks of at least 2,000 m with at least 100 m prominence. Heights and positions are OSM's; prominence is computed from the Copernicus 30 m DEM (approximate, typically within a few tens of metres), and duplicate OSM nodes on one summit are merged. Border summits shared with Austria or Italy are included. Regions are assigned by simple longitude/latitude boxes.",
+    "notes": "Named OpenStreetMap peaks of at least 2,000 m with at least 150 m prominence. Heights and positions are OSM's; prominence is computed from the Copernicus 30 m DEM with OSM summit heights burned in (approximate, typically within a few tens of metres). 150 m rather than 100 m keeps the list to distinct mountains rather than every ridge tower, and duplicate OSM nodes on one summit are merged. Border summits shared with Austria or Italy are included. Regions are assigned by simple longitude/latitude boxes.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-30 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)"
+  },
+  {
+    "iso": "CH",
+    "name": "Switzerland",
+    "minHeightFt": null,
+    "minHeightM": 4000,
+    "minProminenceM": 100,
+    "source": "overpass",
+    "sourceOptions": {
+      "prominence": "dem",
+      "demResolution": 30,
+      "regions": [
+        {
+          "name": "Bernina Range",
+          "minLon": 9.5
+        },
+        {
+          "name": "Bernese Alps",
+          "minLat": 46.3
+        },
+        {
+          "name": "Grand Combin massif",
+          "maxLon": 7.45
+        },
+        {
+          "name": "Pennine Alps"
+        }
+      ],
+      "nameTags": [
+        "name:de",
+        "name"
+      ]
+    },
+    "notes": "Named OpenStreetMap peaks of at least 4,000 m with at least 100 m prominence, computed from the Copernicus 30 m DEM (approximate). Summits on the Italian border (Monte Rosa, Matterhorn, Liskamm...) are included. Duplicate OSM nodes on one summit are merged. Regions are assigned by simple boxes.",
+    "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-30 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
+    "borderToleranceKm": 4
   }
 ]

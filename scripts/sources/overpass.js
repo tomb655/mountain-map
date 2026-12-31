@@ -78,12 +78,17 @@ export async function fetchPoints(cfg) {
   if (opts.prominence === "dem") {
     // Only peaks that pass the height rule need a prominence; this keeps the DEM area small.
     const minM = cfg.minHeightM ?? (cfg.minHeightFt ? cfg.minHeightFt * 0.3048 : 0);
+    const allPeaks = points;
     points = points.filter((pt) => pt.heightM >= minM - 1e-6);
     console.log(`  computing prominence for ${points.length} peaks from the Copernicus DEM...`);
-    const prom = await computeProminence(points, { demResolution: opts.demResolution ?? 30 });
+    // Every named OSM peak's surveyed height is burned into the DEM, not just the candidates, so that
+    // lower peaks on the way to a key col are not under-read either.
+    const prom = await computeProminence(points, { demResolution: opts.demResolution ?? 30, burnIn: allPeaks });
     for (const pt of points) {
       const r = prom.get(pt.sourceId);
-      pt.prominenceM = r?.prominenceM ?? null;
+      // An "unreliable" value is no bigger than the DEM's under-reading of the summit (a top right
+      // beside a higher one): report it as unknown, so it also fails a prominence rule.
+      pt.prominenceM = r?.unreliable ? null : r?.prominenceM ?? null;
       // The highest summit in the area: its key col is outside the DEM box, so its prominence is
       // unknown but certainly large. The builder lets it pass a prominence rule.
       if (r?.unbounded) pt.prominenceUnknownButHigh = true;

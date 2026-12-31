@@ -73,7 +73,7 @@ export function openPanel(m: Mountain, attribution = "") {
         ${fact("Parking", r.parking)}
         ${fact("Distance", r.distanceKm, r.distanceKm != null ? " km" : "")}
         ${fact("Ascent", r.ascentM, r.ascentM != null ? " m" : "")}
-        ${fact("Typical time", r.typicalHours, r.typicalHours ? " hours" : "")}
+        ${fact("Typical time", formatHours(r.typicalHours))}
       </dl>
       ${para(r.description)}
     </section>
@@ -119,4 +119,13 @@ export function openPanel(m: Mountain, attribution = "") {
 export function closePanel() {
   panel.classList.remove("open");
   panel.setAttribute("aria-hidden", "true");
+}
+
+// "6-8" -> "6-8 hours"; "6-8 (with Ben More)" -> "6-8 hours (with Ben More)". Values that already
+// say "day" or "hour" (e.g. "2 days (hut night)") are shown as written.
+function formatHours(v: string | number | null | undefined): string | null {
+  if (v == null || v === "") return null;
+  const s = String(v);
+  if (/day|hour/i.test(s)) return s;
+  return s.replace(/^(\d[\d.,–-]*)/, "$1 hours");
 }
