@@ -8,25 +8,48 @@
     "lat": 56.796891,
     "lon": -5.003675,
     "region": "Fort William to Loch Treig and Loch Leven",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "green",
+    "difficultyReason": "The Mountain Track is a long but well-made path all the way to the summit plateau; navigation off the top in mist is the main difficulty.",
+    "summary": "Ben Nevis is the highest mountain in the British Isles, a huge whaleback above Fort William with a vast cliff-lined north face. Its Mountain Track (also called the Pony Track or Tourist Path) zigzags up the western flank to the summit plateau and observatory ruins.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "Glen Nevis Visitor Centre (or Achintee Farm), Glen Nevis",
+      "parking": "Glen Nevis Visitor Centre pay-and-display car park",
+      "distanceKm": 17,
+      "ascentM": 1350,
+      "typicalHours": "7-9",
+      "description": "Cross the River Nevis and climb the Mountain Track to the halfway lochan (Lochan Meall an t-Suidhe), then follow the long zigzags up the stony slopes onto the summit plateau. The final section crosses cairned stony ground to the trig point and shelter. Descend the same way; in mist, follow the standard compass bearings off the summit to avoid Gardyloo Gully and Five Finger Gully."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Walking boots with a good grip",
+        "Waterproof jacket and overtrousers",
+        "Warm layer, hat and gloves (summits are often near freezing even in summer)",
+        "Map and compass, and the skills to use them",
+        "Food, water and a head torch",
+        "Midge repellent and head net (June to August)"
+      ],
+      "winter": [
+        "Ice axe and crampons, and the skills to use them",
+        "Stiff winter boots that take crampons",
+        "Full winter clothing, spare gloves, goggles",
+        "Map, compass and head torch with spare batteries",
+        "Check the Scottish Avalanche Information Service (SAIS) forecast where one covers the area"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow often lies on the summit plateau into June, and the top can be in cloud on most days of the year. Treat it as a serious winter mountain from October to May.",
+    "hazards": [
+      "Summit plateau is often in thick cloud; the cliff edges and gully tops (Gardyloo Gully, Five Finger Gully) are close to the path",
+      "Cornices overhang the north face in winter and spring",
+      "Much colder and windier on top than in the glen",
+      "Long day: allow enough daylight for the descent"
+    ],
+    "nearestTown": "Fort William",
     "links": [
       {
         "label": "Wikipedia",
@@ -45,8 +68,8 @@
         "url": "https://weather.metoffice.gov.uk/specialist-forecasts/mountain/southwest-highlands"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2026-12-31"
   },
   {
     "id": "GB-518",
@@ -2752,25 +2775,48 @@
     "lat": 53.068496,
     "lon": -4.076231,
     "region": "Snowdonia",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "green",
+    "difficultyReason": "The Llanberis Path is a broad, gently graded path the whole way; in summer it needs fitness but no scrambling.",
+    "summary": "Yr Wyddfa (Snowdon) is the highest mountain in Wales and the busiest in Britain, with a summit café and the Snowdon Mountain Railway. Six main paths reach the top, ranging from easy walking to the exposed Crib Goch ridge.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "Llanberis village (Llanberis Path)",
+      "parking": "Pay-and-display car parks in Llanberis",
+      "distanceKm": 14.5,
+      "ascentM": 975,
+      "typicalHours": "5-7",
+      "description": "The Llanberis Path climbs steadily beside the mountain railway past Halfway House and Clogwyn station to Bwlch Glas, where it joins the other paths for the short final climb to the summit cairn. It is the longest but the most gently graded route. Descend the same way, or by the Pyg Track or Miners' Track to Pen-y-Pass if transport is arranged."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Walking boots with a good grip",
+        "Waterproof jacket and overtrousers",
+        "Warm layer, hat and gloves",
+        "Map and compass, and the skills to use them",
+        "Food, water and a head torch"
+      ],
+      "winter": [
+        "Ice axe and crampons, and the skills to use them",
+        "Stiff winter boots that take crampons",
+        "Full winter clothing, spare gloves, goggles",
+        "Map, compass and head torch",
+        "Check the Eryri (Snowdonia) National Park winter conditions updates"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Very busy at summer weekends. The summit buildings and railway only operate in the main season. In winter the slope above Clogwyn station becomes icy and dangerous.",
+    "hazards": [
+      "Steep icy slope above Clogwyn station on the Llanberis Path in winter, a known accident blackspot",
+      "Cloud and strong wind on the summit ridge",
+      "Do not mistake the Crib Goch ridge for a walking path: it is an exposed scramble",
+      "Crowds and erosion on the main paths"
+    ],
+    "nearestTown": "Llanberis",
     "links": [
       {
         "label": "Wikipedia",
@@ -2789,8 +2835,8 @@
         "url": "https://weather.metoffice.gov.uk/specialist-forecasts/mountain/snowdonia"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2026-12-31"
   },
   {
     "id": "GB-1062",
@@ -8191,25 +8237,52 @@
     "lat": 57.213261,
     "lon": -6.234818,
     "region": "Minginish and the Cuillin Hills",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "red",
+    "difficultyReason": "The true summit is the Inaccessible Pinnacle, a rock climb (Moderate) on an exposed blade that needs a rope and an abseil to descend.",
+    "summary": "Sgurr Dearg's highest point is the Inaccessible Pinnacle, a fin of rock on the Black Cuillin of Skye and the hardest Munro summit to reach. The mountain itself is a rough scramble from Glen Brittle, and many hillwalkers hire a guide for the Pinnacle.",
     "normalRoute": {
-      "start": "",
+      "start": "Glen Brittle (Memorial Hut / campsite area)",
       "parking": "",
       "distanceKm": null,
       "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "typicalHours": "6-8",
+      "description": "Climb the west ridge of Sgurr Dearg from Glen Brittle over steepening rocky ground to the top of Sgurr Dearg. The In Pinn is climbed by its long, exposed east ridge (graded Moderate), and the usual descent is an abseil down the short west side. Return by the same ridge."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Climbing helmet",
+        "Harness, rope and abseil kit for the Inaccessible Pinnacle (or go with a qualified guide)",
+        "Walking boots with a good grip",
+        "Waterproof jacket and overtrousers",
+        "Warm layer, hat and gloves (summits are often near freezing even in summer)",
+        "Map and compass, and the skills to use them",
+        "Food, water and a head torch",
+        "Midge repellent and head net (June to August)"
+      ],
+      "winter": [
+        "Full winter climbing equipment: a winter mountaineering route, not a walk",
+        "Ice axe and crampons, and the skills to use them",
+        "Stiff winter boots that take crampons",
+        "Full winter clothing, spare gloves, goggles",
+        "Map, compass and head torch with spare batteries",
+        "Check the Scottish Avalanche Information Service (SAIS) forecast where one covers the area"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Needs a dry, calm day: the Pinnacle is unpleasant and dangerous in wind or rain. Queues for the Pinnacle form on good summer days.",
+    "hazards": [
+      "Serious exposure on the Inaccessible Pinnacle",
+      "Compasses are unreliable on the magnetic Cuillin gabbro",
+      "Basalt sections are very slippery when wet",
+      "Loose rock and stonefall from other parties"
+    ],
+    "nearestTown": "Portree",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -8228,8 +8301,8 @@
         "url": "https://weather.metoffice.gov.uk/specialist-forecasts/mountain/northwest-highlands"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2026-12-31"
   },
   {
     "id": "GB-17",
@@ -8926,25 +8999,47 @@
     "lat": 54.454263,
     "lon": -3.211682,
     "region": "Lake District - Central & Western Fells",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "green",
+    "difficultyReason": "Clear path all the way via Brown Tongue and Lingmell Col, though the top section crosses a rough boulder field.",
+    "summary": "Scafell Pike is the highest mountain in England, a rocky summit in the heart of the Lake District's Southern Fells. Its summit is a stony plateau with a large cairn and a war memorial.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "Wasdale Head",
+      "parking": "National Trust car park at the head of Wast Water (Lake Head), Wasdale",
+      "distanceKm": 9,
+      "ascentM": 900,
+      "typicalHours": "5-6",
+      "description": "Follow the path up Lingmell Gill and the steep, pitched path of Brown Tongue into Hollow Stones. Bear left to Lingmell Col and follow the cairned path over boulders to the summit. Descend the same way."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Walking boots with a good grip",
+        "Waterproof jacket and overtrousers",
+        "Warm layer, hat and gloves",
+        "Map and compass, and the skills to use them",
+        "Food, water and a head torch"
+      ],
+      "winter": [
+        "Ice axe and crampons, and the skills to use them",
+        "Stiff winter boots that take crampons",
+        "Full winter clothing, spare gloves, goggles",
+        "Map, compass and head torch",
+        "Check the Lake District Weatherline felltop conditions report"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Popular with Three Peaks challenge groups, so busy at summer weekends. The summit boulder field is slippery when wet or icy.",
+    "hazards": [
+      "Navigation on the bouldery summit plateau in mist, where paths are faint and cliffs lie close by",
+      "Rough boulders are slippery when wet",
+      "Quickly changing weather"
+    ],
+    "nearestTown": "Whitehaven (Gosforth is the nearest village)",
     "links": [
       {
         "label": "Wikipedia",
@@ -8963,8 +9058,8 @@
         "url": "https://weather.metoffice.gov.uk/specialist-forecasts/mountain/lake-district"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2026-12-31"
   },
   {
     "id": "GB-1063",
@@ -9514,25 +9609,52 @@
     "lat": 56.679387,
     "lon": -5.037143,
     "region": "Loch Leven to Rannoch Station",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "red",
+    "difficultyReason": "Usually climbed by the Aonach Eagach traverse, an exposed Grade 2 scramble over pinnacles with no safe escape routes once committed.",
+    "summary": "Sgorr nam Fiannaidh is the western Munro of the Aonach Eagach, the notched ridge that forms the north wall of Glen Coe and Britain's most famous mainland scramble. It is normally climbed as part of the full east-to-west traverse together with Meall Dearg.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
+      "start": "Allt-na-reigh, A82 Glen Coe (east end of the ridge)",
+      "parking": "Lay-by car park near Allt-na-reigh on the A82",
       "distanceKm": null,
       "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "typicalHours": "6-9",
+      "description": "Climb steeply to Am Bodach and scramble down its awkward north side, then follow the ridge west over Meall Dearg and the Crazy Pinnacles to Stob Coire Leith and Sgorr nam Fiannaidh. Descend west towards the col with the Pap of Glencoe and down to the Glencoe village road. Avoid descending beside Clachaig Gully, which has been the scene of many accidents."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Climbing helmet",
+        "A short rope can help less confident members of a party",
+        "Walking boots with a good grip",
+        "Waterproof jacket and overtrousers",
+        "Warm layer, hat and gloves (summits are often near freezing even in summer)",
+        "Map and compass, and the skills to use them",
+        "Food, water and a head torch",
+        "Midge repellent and head net (June to August)"
+      ],
+      "winter": [
+        "A winter mountaineering route (about Grade II): rope, helmet and climbing experience needed",
+        "Ice axe and crampons, and the skills to use them",
+        "Stiff winter boots that take crampons",
+        "Full winter clothing, spare gloves, goggles",
+        "Map, compass and head torch with spare batteries",
+        "Check the Scottish Avalanche Information Service (SAIS) forecast where one covers the area"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Best done on a dry, calm day; the rock becomes greasy in the wet. Arrange transport between the two ends, or walk back along the busy A82.",
+    "hazards": [
+      "Sustained exposure on the pinnacles in the middle of the ridge",
+      "No safe escape routes from the crest: the gullies on both sides are dangerous",
+      "Dangerous descent beside Clachaig Gully; use the Pap of Glencoe col path instead",
+      "Polished and slippery rock in the wet"
+    ],
+    "nearestTown": "Glencoe village",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -9551,8 +9673,8 @@
         "url": "https://weather.metoffice.gov.uk/specialist-forecasts/mountain/southwest-highlands"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2026-12-31"
   },
   {
     "id": "GB-118",

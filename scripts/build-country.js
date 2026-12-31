@@ -27,15 +27,33 @@ const EMPTY_CONTENT = () => ({
   lastUpdated: "",
 });
 
+// Content files: data/content/<ISO>/batch-NN.json = { "_meta": {defaults}, "<id>": {fields}, ... }
+// Shared gear lists live in data/content/<ISO>/_presets.json; an entry can say
+//   "gearPreset": "scotland" and "gearExtra": { "summer": [...], "winter": [...] }
+// instead of writing out the full gear lists.
 export function loadContent(iso) {
   const dir = p("data/content", iso);
   const merged = {};
   if (!fs.existsSync(dir)) return merged;
-  for (const f of fs.readdirSync(dir).filter((f) => f.endsWith(".json")).sort()) {
+  const presets = readJson(`${dir}/_presets.json`, {});
+  for (const f of fs.readdirSync(dir).filter((f) => /^batch-.*\.json$/.test(f)).sort()) {
     const batch = JSON.parse(fs.readFileSync(`${dir}/${f}`, "utf8"));
-    for (const [id, entry] of Object.entries(batch)) {
+    const meta = batch._meta ?? {};
+    for (const [id, raw] of Object.entries(batch)) {
       if (id.startsWith("_")) continue;
       if (merged[id]) console.warn(`  ! ${id} appears in more than one content file; ${f} wins`);
+      const entry = { contentSource: meta.contentSource, lastUpdated: meta.lastUpdated, ...raw };
+      if (entry.gearPreset) {
+        const preset = presets[entry.gearPreset];
+        if (!preset) throw new Error(`${f}: ${id} uses unknown gearPreset "${entry.gearPreset}"`);
+        const extra = entry.gearExtra ?? {};
+        entry.gear = {
+          summer: [...(extra.summer ?? []), ...preset.summer],
+          winter: [...(extra.winter ?? []), ...preset.winter],
+        };
+      }
+      delete entry.gearPreset;
+      delete entry.gearExtra;
       merged[id] = { ...entry, _file: f };
     }
   }

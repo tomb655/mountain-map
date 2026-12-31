@@ -1,0 +1,52 @@
+{
+  "_comment": "Shared gear lists. Entries add mountain-specific items with gearExtra, which are listed first.",
+  "scotland": {
+    "summer": [
+      "Walking boots with a good grip",
+      "Waterproof jacket and overtrousers",
+      "Warm layer, hat and gloves (summits are often near freezing even in summer)",
+      "Map and compass, and the skills to use them",
+      "Food, water and a head torch",
+      "Midge repellent and head net (June to August)"
+    ],
+    "winter": [
+      "Ice axe and crampons, and the skills to use them",
+      "Stiff winter boots that take crampons",
+      "Full winter clothing, spare gloves, goggles",
+      "Map, compass and head torch with spare batteries",
+      "Check the Scottish Avalanche Information Service (SAIS) forecast where one covers the area"
+    ]
+  },
+  "lakes": {
+    "summer": [
+      "Walking boots with a good grip",
+      "Waterproof jacket and overtrousers",
+      "Warm layer, hat and gloves",
+      "Map and compass, and the skills to use them",
+      "Food, water and a head torch"
+    ],
+    "winter": [
+      "Ice axe and crampons, and the skills to use them",
+      "Stiff winter boots that take crampons",
+      "Full winter clothing, spare gloves, goggles",
+      "Map, compass and head torch",
+      "Check the Lake District Weatherline felltop conditions report"
+    ]
+  },
+  "wales": {
+    "summer": [
+      "Walking boots with a good grip",
+      "Waterproof jacket and overtrousers",
+      "Warm layer, hat and gloves",
+      "Map and compass, and the skills to use them",
+      "Food, water and a head torch"
+    ],
+    "winter": [
+      "Ice axe and crampons, and the skills to use them",
+      "Stiff winter boots that take crampons",
+      "Full winter clothing, spare gloves, goggles",
+      "Map, compass and head torch",
+      "Check the Eryri (Snowdonia) National Park winter conditions updates"
+    ]
+  }
+}
