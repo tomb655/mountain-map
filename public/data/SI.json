@@ -14,8 +14,8 @@
     "normalRoute": {
       "start": "Rudno polje on the Pokljuka plateau, or the Krma or Vrata valleys",
       "parking": "Rudno polje car park (Pokljuka), or the car parks at the head of Krma or Vrata",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 12,
+      "ascentM": 2250,
       "typicalHours": "2 days (with a hut night)",
       "description": "Most people climb over two days, sleeping at a hut such as Dom Planika or Triglavski dom na Kredarici. From either hut a marked route crosses to Mali Triglav, then follows the narrow summit ridge, protected with steel cables and pegs, to the Aljaž tower on the top. Expect queues on the ridge on summer weekends."
     },
@@ -64,7 +64,12 @@
       }
     ],
     "contentSource": "ai-drafted",
-    "lastUpdated": "2026-12-31"
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Ukanc, out and back"
   },
   {
     "id": "SI-osm26864590",
@@ -81,8 +86,8 @@
     "normalRoute": {
       "start": "Vrata valley (Aljažev dom)",
       "parking": "Car park near Aljažev dom in Vrata (road toll in summer)",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 11,
+      "ascentM": 1970,
       "typicalHours": "9-11 (or 2 days via Bivak IV)",
       "description": "From Vrata climb towards the Bivak IV shelter below the peak, then follow the marked route up scree and protected rock steps to the summit. Many parties split the climb with a night at the bivouac."
     },
@@ -132,7 +137,12 @@
       }
     ],
     "contentSource": "ai-drafted",
-    "lastUpdated": "2026-12-31"
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from a lift station (lift station), out and back"
   },
   {
     "id": "SI-osm474849673",
@@ -149,8 +159,8 @@
     "normalRoute": {
       "start": "Mangart saddle (Mangartsko sedlo), at the end of the Mangart road",
       "parking": "Car park at the end of the Mangart road (toll road, open in summer)",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 5.9,
+      "ascentM": 1080,
       "typicalHours": "3-4",
       "description": "From the end of the road follow the marked path towards the Italian side and up the Italian route, which has short protected steps, to the summit. The Slovenian route is a much harder via ferrata. Return the same way."
     },
@@ -196,7 +206,12 @@
       }
     ],
     "contentSource": "ai-drafted",
-    "lastUpdated": "2026-12-31"
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Cesta na Mangart, near Log pod Mangartom, out and back"
   },
   {
     "id": "SI-osm1330277039",
@@ -213,8 +228,8 @@
     "normalRoute": {
       "start": "Tamar (from Planica) or the Trenta valley near the source of the Soča",
       "parking": "Car park at the end of the Planica road, or at the Soča source in Trenta",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 11,
+      "ascentM": 2170,
       "typicalHours": "9-11",
       "description": "From Tamar climb towards the Jalovec gully and the Kotova škrbina, or from Trenta via the Zavetišče pod Špičkom; both lines finish up steep, protected rock to the summit. The gully can hold hard snow well into summer and may need an ice axe and crampons."
     },
@@ -263,7 +278,12 @@
       }
     ],
     "contentSource": "ai-drafted",
-    "lastUpdated": "2026-12-31"
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Trenta, near Soča, out and back"
   },
   {
     "id": "SI-osm2914618312",
@@ -274,25 +294,44 @@
     "lat": 46.4388149,
     "lon": 13.8298161,
     "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "red",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Veliki Oltar is a 2,628 m peak in the Julian Alps, with about 187 m of prominence. The nearest village to the start of its shortest mapped route is Belca.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "Triglavska cesta, near Belca",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 8.2,
+      "ascentM": 1850,
+      "typicalHours": "4.5-6",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,660 m over 4.1 km from Triglavska cesta, near Belca to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
+    ],
+    "nearestTown": "Belca",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -307,8 +346,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Triglavska cesta, near Belca, out and back"
   },
   {
     "id": "SI-osm4980134620",
@@ -319,25 +364,44 @@
     "lat": 46.4119028,
     "lon": 13.7914537,
     "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "red",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T6 (difficult alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Razor is a 2,601 m peak in the Julian Alps, with about 362 m of prominence. The nearest village to the start of its shortest mapped route is Kranjska Gora.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "A lift station (lift station)",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 4.2,
+      "ascentM": 620,
+      "typicalHours": "2-2.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 570 m over 2.1 km from a lift station (lift station) to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
+    ],
+    "nearestTown": "Kranjska Gora",
     "links": [
       {
         "label": "Wikipedia",
@@ -352,8 +416,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from a lift station (lift station), out and back"
   },
   {
     "id": "SI-osm2914618212",
@@ -364,25 +434,44 @@
     "lat": 46.4257046,
     "lon": 13.8148111,
     "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "red",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Dolkova špica is a 2,591 m peak in the Julian Alps, with about 182 m of prominence. The nearest village to the start of its shortest mapped route is Kranjska Gora.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "A lift station (lift station)",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 8.1,
+      "ascentM": 1390,
+      "typicalHours": "4-5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 560 m over 4.1 km from a lift station (lift station) to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
+    ],
+    "nearestTown": "Kranjska Gora",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -397,8 +486,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from a lift station (lift station), out and back"
   },
   {
     "id": "SI-osm2143684695",
@@ -409,25 +504,45 @@
     "lat": 46.3571964,
     "lon": 13.4375803,
     "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "red",
+    "difficultyReason": "The shortest mapped route includes a via ferrata (fixed cables and ladders).",
+    "summary": "Mali Kanin is a 2,577 m peak in the Julian Alps, with about 1,387 m of prominence. The nearest village to the start of its shortest mapped route is Plužna.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "A lift station (lift station)",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 6,
+      "ascentM": 790,
+      "typicalHours": "2.5-3.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 610 m over 3 km from a lift station (lift station) to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious",
+      "Via ferrata: needs a via ferrata set and helmet"
+    ],
+    "nearestTown": "Plužna",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -442,8 +557,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from a lift station (lift station), out and back"
   },
   {
     "id": "SI-osm363608488",
@@ -460,8 +581,8 @@
     "normalRoute": {
       "start": "Usually from a hut on the Triglav plateau (e.g. Koča na Doliču or Zasavska koča na Prehodavcih)",
       "parking": "Depends on the approach valley (Trenta, Bohinj or Krma)",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 9.7,
+      "ascentM": 1780,
       "typicalHours": "1-2 from the nearest hut",
       "description": "Reach one of the high huts on the plateau, then follow the marked path over rocky ground to the summit. Most people climb it as part of a multi-day hut tour."
     },
@@ -507,7 +628,12 @@
       }
     ],
     "contentSource": "ai-drafted",
-    "lastUpdated": "2026-12-31"
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Ukanc, out and back"
   },
   {
     "id": "SI-osm10234455751",
@@ -524,8 +650,8 @@
     "normalRoute": {
       "start": "Kamniška Bistrica, or the Kokra valley (via Cojzova koča on Kokrsko sedlo)",
       "parking": "Car park at Kamniška Bistrica, or in the Kokra valley",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 5.3,
+      "ascentM": 860,
       "typicalHours": "7-9",
       "description": "Climb to Cojzova koča on Kokrsko sedlo, then follow the marked path up the scree-covered slopes to the summit. Return the same way, taking care on the loose scree."
     },
@@ -571,7 +697,12 @@
       }
     ],
     "contentSource": "ai-drafted",
-    "lastUpdated": "2026-12-31"
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from a lift station (lift station), out and back"
   },
   {
     "id": "SI-osm26864358",
@@ -582,25 +713,44 @@
     "lat": 46.4247004,
     "lon": 13.7697143,
     "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "red",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Prisojnik is a 2,547 m peak in the Julian Alps, with about 598 m of prominence. The nearest village to the start of its shortest mapped route is Kranjska Gora.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "Trenta, near Kranjska Gora",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 7.9,
+      "ascentM": 1440,
+      "typicalHours": "4-5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,190 m over 3.9 km from Trenta, near Kranjska Gora to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
+    ],
+    "nearestTown": "Kranjska Gora",
     "links": [
       {
         "label": "Wikipedia",
@@ -615,8 +765,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Trenta, near Kranjska Gora, out and back"
   },
   {
     "id": "SI-osm2914618216",
@@ -627,25 +783,44 @@
     "lat": 46.440825,
     "lon": 13.8422141,
     "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "red",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Dovški križ is a 2,542 m peak in the Julian Alps, with about 191 m of prominence. The nearest village to the start of its shortest mapped route is Belca.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "Triglavska cesta, near Belca",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 7.5,
+      "ascentM": 1610,
+      "typicalHours": "4-5.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,580 m over 3.8 km from Triglavska cesta, near Belca to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
+    ],
+    "nearestTown": "Belca",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -660,8 +835,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Triglavska cesta, near Belca, out and back"
   },
   {
     "id": "SI-osm2959489693",
@@ -672,25 +853,44 @@
     "lat": 46.3587572,
     "lon": 14.5219669,
     "region": "Kamnik–Savinja Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "red",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Jezerska Kočna is a 2,540 m peak in the Kamnik–Savinja Alps, with about 318 m of prominence. The nearest village to the start of its shortest mapped route is Kokra.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "A lift station (lift station)",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 8.3,
+      "ascentM": 1340,
+      "typicalHours": "4-5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 740 m over 4.1 km from a lift station (lift station) to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
+    ],
+    "nearestTown": "Kokra",
     "links": [
       {
         "label": "Wikipedia",
@@ -705,8 +905,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from a lift station (lift station), out and back"
   },
   {
     "id": "SI-osm1595165507",
@@ -717,25 +923,44 @@
     "lat": 46.3919168,
     "lon": 13.8808316,
     "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "red",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T6 (difficult alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Rjavina is a 2,532 m peak in the Julian Alps, with about 277 m of prominence. The nearest village to the start of its shortest mapped route is Mojstrana.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "The road end near Mojstrana",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 17,
+      "ascentM": 1850,
+      "typicalHours": "6.5-8.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,570 m over 8.7 km from the road end near Mojstrana to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
+    ],
+    "nearestTown": "Mojstrana",
     "links": [
       {
         "label": "Wikipedia",
@@ -750,8 +975,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Mojstrana, out and back"
   },
   {
     "id": "SI-osm4491766056",
@@ -762,25 +993,43 @@
     "lat": 46.3632574,
     "lon": 14.5577388,
     "region": "Kamnik–Savinja Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "yellow",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "summary": "Skuta is a 2,532 m peak in the Kamnik–Savinja Alps, with about 198 m of prominence. The nearest village to the start of its shortest mapped route is Kokra.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "A lift station (lift station)",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 8.3,
+      "ascentM": 1020,
+      "typicalHours": "3.5-4.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 730 m over 4.1 km from a lift station (lift station) to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Kokra",
     "links": [
       {
         "label": "Wikipedia",
@@ -795,8 +1044,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from a lift station (lift station), out and back"
   },
   {
     "id": "SI-osm1330277049",
@@ -807,25 +1062,43 @@
     "lat": 46.4079857,
     "lon": 13.8185588,
     "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "yellow",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "summary": "Stenar is a 2,501 m peak in the Julian Alps, with about 223 m of prominence. The nearest village to the start of its shortest mapped route is Kranjska Gora.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "A lift station (lift station)",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 4.8,
+      "ascentM": 520,
+      "typicalHours": "2-2.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 470 m over 2.4 km from a lift station (lift station) to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Kranjska Gora",
     "links": [
       {
         "label": "Wikipedia",
@@ -840,8 +1113,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from a lift station (lift station), out and back"
   },
   {
     "id": "SI-osm10200234739",
@@ -852,25 +1131,44 @@
     "lat": 46.4091004,
     "lon": 13.7939646,
     "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "yellow",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "summary": "Vrh Žlebičev is a 2,486 m peak in the Julian Alps, with about 167 m of prominence. The nearest village to the start of its shortest mapped route is Kranjska Gora.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "A lift station (lift station)",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 2.8,
+      "ascentM": 480,
+      "typicalHours": "1.5-2",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 460 m over 1.4 km from a lift station (lift station) to the summit; the last 200 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Kranjska Gora",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -885,8 +1183,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from a lift station (lift station), out and back"
   },
   {
     "id": "SI-osm2914618916",
@@ -897,25 +1201,44 @@
     "lat": 46.4438381,
     "lon": 13.8417104,
     "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "yellow",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "summary": "Široka peč is a 2,477 m peak in the Julian Alps, with about 189 m of prominence. The nearest village to the start of its shortest mapped route is Gozd Martuljek.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "The road end near Gozd Martuljek",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 11,
+      "ascentM": 1850,
+      "typicalHours": "5.5-7",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,730 m over 5.6 km from the road end near Gozd Martuljek to the summit; the last 350 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Gozd Martuljek",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -930,8 +1253,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Gozd Martuljek, out and back"
   },
   {
     "id": "SI-osm2376257108",
@@ -942,25 +1271,45 @@
     "lat": 46.448813,
     "lon": 13.8143473,
     "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "red",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Špik is a 2,473 m peak in the Julian Alps, with about 303 m of prominence. The nearest village to the start of its shortest mapped route is Kranjska Gora.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "Vršiška cesta, near Kranjska Gora",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 9,
+      "ascentM": 1800,
+      "typicalHours": "5-6",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,460 m over 4.5 km from Vršiška cesta, near Kranjska Gora to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
+    ],
+    "nearestTown": "Kranjska Gora",
     "links": [
       {
         "label": "Wikipedia",
@@ -975,8 +1324,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Vršiška cesta, near Kranjska Gora, out and back"
   },
   {
     "id": "SI-osm1369757759",
@@ -987,25 +1342,46 @@
     "lat": 46.3826875,
     "lon": 13.8317845,
     "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "red",
+    "difficultyReason": "The shortest mapped route includes a via ferrata (fixed cables and ladders).",
+    "summary": "Triglavski steber is a 2,470 m peak in the Julian Alps, with about 205 m of prominence. The nearest village to the start of its shortest mapped route is Ukanc.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "The road end near Ukanc",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 12,
+      "ascentM": 2150,
+      "typicalHours": "6-7.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,510 m over 5.9 km from the road end near Ukanc to the summit; the last 200 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious",
+      "Via ferrata: needs a via ferrata set and helmet"
+    ],
+    "nearestTown": "Ukanc",
     "links": [
       {
         "label": "Wikipedia",
@@ -1020,8 +1396,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Ukanc, out and back"
   },
   {
     "id": "SI-osm2143684697",
@@ -1032,25 +1414,45 @@
     "lat": 46.3441175,
     "lon": 13.4442668,
     "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "red",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T6 (difficult alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Vrh Laške Planje is a 2,448 m peak in the Julian Alps, with about 245 m of prominence. The nearest village to the start of its shortest mapped route is Plužna.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "A lift station (lift station)",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 8.7,
+      "ascentM": 970,
+      "typicalHours": "3.5-4.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 200 m over 4.3 km from a lift station (lift station) to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
+    ],
+    "nearestTown": "Plužna",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -1065,8 +1467,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from a lift station (lift station), out and back"
   },
   {
     "id": "SI-osm5171115987",
@@ -1077,25 +1485,44 @@
     "lat": 46.4057204,
     "lon": 13.6720607,
     "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "green",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Pelc nad Klonicami is a 2,443 m peak in the Julian Alps, with about 293 m of prominence. The nearest village to the start of its shortest mapped route is Soča.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "Trenta, near Soča",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 9.6,
+      "ascentM": 1550,
+      "typicalHours": "4.5-6",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,480 m over 4.8 km from Trenta, near Soča to the summit; the last 200 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Soča",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -1110,8 +1537,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Trenta, near Soča, out and back"
   },
   {
     "id": "SI-osm2418090660",
@@ -1122,25 +1555,45 @@
     "lat": 46.4475309,
     "lon": 13.8548087,
     "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "red",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Kukova špica is a 2,427 m peak in the Julian Alps, with about 186 m of prominence. The nearest village to the start of its shortest mapped route is Belca.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "Parkirišče Plaz Črlovec",
+      "parking": "Parkirišče Plaz Črlovec",
+      "distanceKm": 8.7,
+      "ascentM": 1660,
+      "typicalHours": "4.5-6",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,490 m over 4.4 km from Parkirišče Plaz Črlovec to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
+    ],
+    "nearestTown": "Belca",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -1155,8 +1608,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Parkirišče Plaz Črlovec, out and back"
   },
   {
     "id": "SI-osm2376255709",
@@ -1167,25 +1626,45 @@
     "lat": 46.4464823,
     "lon": 13.8122333,
     "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "red",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Lipnica is a 2,417 m peak in the Julian Alps, with about 168 m of prominence. The nearest village to the start of its shortest mapped route is Kranjska Gora.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "Vršiška cesta, near Kranjska Gora",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 9.3,
+      "ascentM": 1710,
+      "typicalHours": "4.5-6",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,400 m over 4.7 km from Vršiška cesta, near Kranjska Gora to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
+    ],
+    "nearestTown": "Kranjska Gora",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -1200,8 +1679,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Vršiška cesta, near Kranjska Gora, out and back"
   },
   {
     "id": "SI-osm5182200408",
@@ -1212,25 +1697,45 @@
     "lat": 46.3929118,
     "lon": 13.8064705,
     "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "red",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T5 (demanding alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Pihavec is a 2,417 m peak in the Julian Alps, with about 242 m of prominence. The nearest village to the start of its shortest mapped route is Kranjska Gora.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "A lift station (lift station)",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 3.8,
+      "ascentM": 610,
+      "typicalHours": "2-2.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 390 m over 1.9 km from a lift station (lift station) to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
+    ],
+    "nearestTown": "Kranjska Gora",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -1245,8 +1750,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from a lift station (lift station), out and back"
   },
   {
     "id": "SI-osm2510809399",
@@ -1257,25 +1768,45 @@
     "lat": 46.3703093,
     "lon": 13.4942748,
     "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "red",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T6 (difficult alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Lopa is a 2,403 m peak in the Julian Alps, with about 337 m of prominence. The nearest village to the start of its shortest mapped route is Plužna.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "A lift station (lift station)",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 4.2,
+      "ascentM": 380,
+      "typicalHours": "1.5-2",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 330 m over 2.1 km from a lift station (lift station) to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
+    ],
+    "nearestTown": "Plužna",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -1290,8 +1821,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from a lift station (lift station), out and back"
   },
   {
     "id": "SI-osm363301055",
@@ -1302,25 +1839,45 @@
     "lat": 46.3438701,
     "lon": 13.7669612,
     "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "red",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Veliko Špičje is a 2,398 m peak in the Julian Alps, with about 376 m of prominence. The nearest village to the start of its shortest mapped route is Soča.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "The road end near Soča",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 17,
+      "ascentM": 2500,
+      "typicalHours": "7.5-10",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,390 m over 8.5 km from the road end near Soča to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
+    ],
+    "nearestTown": "Soča",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -1335,8 +1892,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Soča, out and back"
   },
   {
     "id": "SI-osm9139683499",
@@ -1347,25 +1910,44 @@
     "lat": 46.3563883,
     "lon": 14.6100406,
     "region": "Kamnik–Savinja Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "yellow",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "summary": "Planjava - Zahodni vrh is a 2,397 m peak in the Kamnik–Savinja Alps, with about 528 m of prominence. The nearest village to the start of its shortest mapped route is Klemenčevo.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "The road end near Klemenčevo",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 14,
+      "ascentM": 1990,
+      "typicalHours": "6-8",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,750 m over 6.8 km from the road end near Klemenčevo to the summit; the last 200 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Klemenčevo",
     "links": [
       {
         "label": "Wikipedia",
@@ -1380,8 +1962,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Klemenčevo, out and back"
   },
   {
     "id": "SI-osm471529350",
@@ -1392,25 +1980,45 @@
     "lat": 46.3982169,
     "lon": 13.8126688,
     "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "red",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T5 (demanding alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Bovški Gamsovec is a 2,392 m peak in the Julian Alps, with about 163 m of prominence. The nearest village to the start of its shortest mapped route is Kranjska Gora.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "A lift station (lift station)",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 3.7,
+      "ascentM": 400,
+      "typicalHours": "1.5-2",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 360 m over 1.8 km from a lift station (lift station) to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
+    ],
+    "nearestTown": "Kranjska Gora",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -1425,8 +2033,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from a lift station (lift station), out and back"
   },
   {
     "id": "SI-osm2418090672",
@@ -1437,25 +2051,45 @@
     "lat": 46.4289677,
     "lon": 13.7129738,
     "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "red",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Travnik is a 2,378 m peak in the Julian Alps, with about 349 m of prominence. The nearest village to the start of its shortest mapped route is Kranjska Gora.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "Prelaz Vršič parkirišče",
+      "parking": "Prelaz Vršič parkirišče",
+      "distanceKm": 8.2,
+      "ascentM": 1140,
+      "typicalHours": "3.5-4.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 740 m over 4.1 km from Prelaz Vršič parkirišče to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
+    ],
+    "nearestTown": "Kranjska Gora",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -1470,8 +2104,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Prelaz Vršič parkirišče, out and back"
   },
   {
     "id": "SI-osm3100005184",
@@ -1482,25 +2122,44 @@
     "lat": 46.4353327,
     "lon": 13.6837297,
     "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "yellow",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "summary": "Kotova špica is a 2,376 m peak in the Julian Alps, with about 258 m of prominence. The nearest village to the start of its shortest mapped route is Log pod Mangartom.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "Cesta na Mangart, near Log pod Mangartom",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 12,
+      "ascentM": 2390,
+      "typicalHours": "6.5-8.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 510 m over 6.1 km from Cesta na Mangart, near Log pod Mangartom to the summit; the last 300 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Log pod Mangartom",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -1515,8 +2174,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Cesta na Mangart, near Log pod Mangartom, out and back"
   },
   {
     "id": "SI-osm1843185025",
@@ -1527,25 +2192,45 @@
     "lat": 46.3639212,
     "lon": 14.6372395,
     "region": "Kamnik–Savinja Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "red",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Ojstrica is a 2,350 m peak in the Kamnik–Savinja Alps, with about 246 m of prominence. The nearest village to the start of its shortest mapped route is Podolševa.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "Logarska dolina, near Podolševa",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 10,
+      "ascentM": 2040,
+      "typicalHours": "5.5-7",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,510 m over 5.1 km from Logarska dolina, near Podolševa to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
+    ],
+    "nearestTown": "Podolševa",
     "links": [
       {
         "label": "Wikipedia",
@@ -1560,8 +2245,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Logarska dolina, near Podolševa, out and back"
   },
   {
     "id": "SI-osm1675512681",
@@ -1572,25 +2263,45 @@
     "lat": 46.3693436,
     "lon": 13.6708609,
     "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "red",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Bavški Grintavec is a 2,347 m peak in the Julian Alps, with about 372 m of prominence. The nearest village to the start of its shortest mapped route is Soča.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "206, near Soča",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 12,
+      "ascentM": 2030,
+      "typicalHours": "5.5-7.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,840 m over 5.8 km from 206, near Soča to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
+    ],
+    "nearestTown": "Soča",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -1605,8 +2316,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from 206, near Soča, out and back"
   },
   {
     "id": "SI-osm1676708361",
@@ -1617,25 +2334,44 @@
     "lat": 46.3950132,
     "lon": 13.6318875,
     "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "yellow",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "summary": "Briceljk is a 2,346 m peak in the Julian Alps, with about 366 m of prominence. The nearest village to the start of its shortest mapped route is Soča.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "The road end near Soča",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 12,
+      "ascentM": 1850,
+      "typicalHours": "5.5-7",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,630 m over 6.1 km from the road end near Soča to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Soča",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -1650,8 +2386,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Soča, out and back"
   },
   {
     "id": "SI-osm2510809383",
@@ -1662,25 +2404,44 @@
     "lat": 46.3765619,
     "lon": 13.5156618,
     "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "yellow",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "summary": "Velika Črnelska špica is a 2,334 m peak in the Julian Alps, with about 202 m of prominence. The nearest village to the start of its shortest mapped route is Plužna.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "A lift station (lift station)",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 8.8,
+      "ascentM": 880,
+      "typicalHours": "3-4",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 260 m over 4.4 km from a lift station (lift station) to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Plužna",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -1695,8 +2456,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from a lift station (lift station), out and back"
   },
   {
     "id": "SI-osm2914618330",
@@ -1707,25 +2474,44 @@
     "lat": 46.3404465,
     "lon": 13.7979168,
     "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "green",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Zadnji Vogel is a 2,327 m peak in the Julian Alps, with about 160 m of prominence. The nearest village to the start of its shortest mapped route is Ukanc.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "Planina Blato",
+      "parking": "Planina Blato",
+      "distanceKm": 14,
+      "ascentM": 1270,
+      "typicalHours": "5-6.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,150 m over 7.2 km from Planina Blato to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Ukanc",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -1740,8 +2526,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Planina Blato, out and back"
   },
   {
     "id": "SI-osm5510746523",
@@ -1752,25 +2544,44 @@
     "lat": 46.423074,
     "lon": 13.6916189,
     "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "yellow",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "summary": "Šite is a 2,308 m peak in the Julian Alps, with about 184 m of prominence. The nearest village to the start of its shortest mapped route is Soča.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "Trenta, near Soča",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 8.4,
+      "ascentM": 1450,
+      "typicalHours": "4-5.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,340 m over 4.2 km from Trenta, near Soča to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Soča",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -1785,8 +2596,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Trenta, near Soča, out and back"
   },
   {
     "id": "SI-osm2914618221",
@@ -1797,25 +2614,44 @@
     "lat": 46.4364853,
     "lon": 13.8472994,
     "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "yellow",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "summary": "Gornja kopica is a 2,305 m peak in the Julian Alps, with about 176 m of prominence. The nearest village to the start of its shortest mapped route is Belca.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "Triglavska cesta, near Belca",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 6.3,
+      "ascentM": 1360,
+      "typicalHours": "3.5-4.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,340 m over 3.1 km from Triglavska cesta, near Belca to the summit; the last 300 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Belca",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -1830,8 +2666,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Triglavska cesta, near Belca, out and back"
   },
   {
     "id": "SI-osm11962546130",
@@ -1842,25 +2684,44 @@
     "lat": 46.4519699,
     "lon": 13.8085204,
     "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "yellow",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "summary": "Frdamane police is a 2,281 m peak in the Julian Alps, with about 180 m of prominence. The nearest village to the start of its shortest mapped route is Kranjska Gora.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "Vršiška cesta, near Kranjska Gora",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 8,
+      "ascentM": 1460,
+      "typicalHours": "4-5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,270 m over 4 km from Vršiška cesta, near Kranjska Gora to the summit; the last 250 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Kranjska Gora",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -1875,8 +2736,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Vršiška cesta, near Kranjska Gora, out and back"
   },
   {
     "id": "SI-osm304095171",
@@ -1893,8 +2760,8 @@
     "normalRoute": {
       "start": "Rudno polje (Pokljuka) or Vodnikov dom",
       "parking": "Rudno polje car park",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 13,
+      "ascentM": 1180,
       "typicalHours": "5-6",
       "description": "From Pokljuka follow the marked paths towards Vodnikov dom and up onto the grassy slopes of Tosc. Return the same way."
     },
@@ -1938,7 +2805,12 @@
       }
     ],
     "contentSource": "ai-drafted",
-    "lastUpdated": "2026-12-31"
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Srednja vas v Bohinju, out and back"
   },
   {
     "id": "SI-osm459740371",
@@ -1949,25 +2821,44 @@
     "lat": 46.3548859,
     "lon": 14.5875496,
     "region": "Kamnik–Savinja Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "yellow",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "summary": "Brana is a 2,253 m peak in the Kamnik–Savinja Alps, with about 328 m of prominence. The nearest village to the start of its shortest mapped route is Podolševa.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "Logarska dolina, near Podolševa",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 11,
+      "ascentM": 1600,
+      "typicalHours": "5-6.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,270 m over 5.5 km from Logarska dolina, near Podolševa to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Podolševa",
     "links": [
       {
         "label": "Wikipedia",
@@ -1982,8 +2873,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Logarska dolina, near Podolševa, out and back"
   },
   {
     "id": "SI-osm26863438",
@@ -2000,8 +2897,8 @@
     "normalRoute": {
       "start": "Planina Kuhinja, above Kobarid",
       "parking": "Car park at Planina Kuhinja",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 9.7,
+      "ascentM": 1810,
       "typicalHours": "5-6",
       "description": "From Planina Kuhinja follow the marked path up grassy slopes to the Gomiščkovo zavetišče hut just below the summit, and on to the top. Return the same way."
     },
@@ -2047,7 +2944,12 @@
       }
     ],
     "contentSource": "ai-drafted",
-    "lastUpdated": "2026-12-31"
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Vrsno, out and back"
   },
   {
     "id": "SI-osm474857405",
@@ -2064,8 +2966,8 @@
     "normalRoute": {
       "start": "Završnica valley or Valvasorjev dom, above Žirovnica",
       "parking": "Car parks in the Završnica valley or near Valvasorjev dom",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 6.5,
+      "ascentM": 710,
       "typicalHours": "6-7",
       "description": "From Valvasorjev dom climb the marked path to Prešernova koča below the summit, then on to the top. Return the same way."
     },
@@ -2111,7 +3013,12 @@
       }
     ],
     "contentSource": "ai-drafted",
-    "lastUpdated": "2026-12-31"
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Bodental/Poden, out and back"
   },
   {
     "id": "SI-osm13042711137",
@@ -2122,25 +3029,45 @@
     "lat": 46.332239,
     "lon": 14.5385633,
     "region": "Kamnik–Savinja Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "red",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T5 (demanding alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Kalški greben is a 2,225 m peak in the Kamnik–Savinja Alps, with about 433 m of prominence. The nearest village to the start of its shortest mapped route is Kokra.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "A lift station (lift station)",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 3.5,
+      "ascentM": 560,
+      "typicalHours": "1.5-2",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 430 m over 1.7 km from a lift station (lift station) to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
+    ],
+    "nearestTown": "Kokra",
     "links": [
       {
         "label": "Wikipedia",
@@ -2155,8 +3082,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from a lift station (lift station), out and back"
   },
   {
     "id": "SI-osm2914618315",
@@ -2167,25 +3100,45 @@
     "lat": 46.3612048,
     "lon": 13.8614735,
     "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "red",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T5 (demanding alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Vernar is a 2,216 m peak in the Julian Alps, with about 193 m of prominence. The nearest village to the start of its shortest mapped route is Mojstrana.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "The road end near Mojstrana",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 12,
+      "ascentM": 1350,
+      "typicalHours": "4.5-6",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,260 m over 6 km from the road end near Mojstrana to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
+    ],
+    "nearestTown": "Mojstrana",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -2200,8 +3153,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Mojstrana, out and back"
   },
   {
     "id": "SI-osm2513074861",
@@ -2218,8 +3177,8 @@
     "normalRoute": {
       "start": "Bovec",
       "parking": "Bovec",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 9.3,
+      "ascentM": 1580,
       "typicalHours": "7-9",
       "description": "From Bovec climb the long marked path past the war fortifications to the summit. The ascent is long and largely exposed to the sun."
     },
@@ -2266,7 +3225,12 @@
       }
     ],
     "contentSource": "ai-drafted",
-    "lastUpdated": "2026-12-31"
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Zavrzelno, out and back"
   },
   {
     "id": "SI-osm2466988785",
@@ -2277,25 +3241,46 @@
     "lat": 46.3771654,
     "lon": 14.5783248,
     "region": "Kamnik–Savinja Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "red",
+    "difficultyReason": "The shortest mapped route includes a via ferrata (fixed cables and ladders).",
+    "summary": "Mrzla gora is a 2,203 m peak in the Kamnik–Savinja Alps, with about 212 m of prominence. The nearest village to the start of its shortest mapped route is Podolševa.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "Logarska dolina, near Podolševa",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 9.5,
+      "ascentM": 1300,
+      "typicalHours": "4-5.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,220 m over 4.8 km from Logarska dolina, near Podolševa to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious",
+      "Via ferrata: needs a via ferrata set and helmet"
+    ],
+    "nearestTown": "Podolševa",
     "links": [
       {
         "label": "Wikipedia",
@@ -2310,8 +3295,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Logarska dolina, near Podolševa, out and back"
   },
   {
     "id": "SI-osm474855258",
@@ -2322,25 +3313,45 @@
     "lat": 46.5073622,
     "lon": 13.9525151,
     "region": "Karawanks",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "red",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T5 (demanding alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Kepa is a 2,145 m peak in the Karawanks, with about 709 m of prominence. The nearest village to the start of its shortest mapped route is Untergreuth/Spodnje Rute.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "The road end near Untergreuth/Spodnje Rute",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 2.6,
+      "ascentM": 660,
+      "typicalHours": "1.5-2",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 640 m over 1.3 km from the road end near Untergreuth/Spodnje Rute to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
+    ],
+    "nearestTown": "Untergreuth/Spodnje Rute",
     "links": [
       {
         "label": "Wikipedia",
@@ -2355,8 +3366,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Untergreuth/Spodnje Rute, out and back"
   },
   {
     "id": "SI-osm26863420",
@@ -2367,25 +3384,46 @@
     "lat": 46.4464282,
     "lon": 14.4101188,
     "region": "Karawanks",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "red",
+    "difficultyReason": "The shortest mapped route includes a via ferrata (fixed cables and ladders).",
+    "summary": "Košutnikov turn is a 2,133 m peak in the Karawanks, with about 757 m of prominence. The nearest village to the start of its shortest mapped route is Zell-Pfarre/Sele-Cerkev.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "Mautstraße Koschutahaus, near Zell-Pfarre/Sele-Cerkev",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 4.8,
+      "ascentM": 1020,
+      "typicalHours": "2.5-3.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 840 m over 2.4 km from Mautstraße Koschutahaus, near Zell-Pfarre/Sele-Cerkev to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious",
+      "Via ferrata: needs a via ferrata set and helmet"
+    ],
+    "nearestTown": "Zell-Pfarre/Sele-Cerkev",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -2400,8 +3438,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Mautstraße Koschutahaus, near Zell-Pfarre/Sele-Cerkev, out and back"
   },
   {
     "id": "SI-osm1936298585",
@@ -2412,25 +3456,44 @@
     "lat": 46.3629699,
     "lon": 13.8915731,
     "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "yellow",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "summary": "Mali Draški vrh is a 2,132 m peak in the Julian Alps, with about 197 m of prominence. The nearest village to the start of its shortest mapped route is Podjelje.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "The road end near Podjelje",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 6,
+      "ascentM": 1010,
+      "typicalHours": "3-3.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 710 m over 3 km from the road end near Podjelje to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Podjelje",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -2445,8 +3508,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Podjelje, out and back"
   },
   {
     "id": "SI-osm26864845",
@@ -2463,8 +3532,8 @@
     "normalRoute": {
       "start": "Dom pod Storžičem (from Tržič), or the Jezerca side",
       "parking": "Car park near Dom pod Storžičem",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 7,
+      "ascentM": 1400,
       "typicalHours": "5-6",
       "description": "Climb from Dom pod Storžičem on one of the marked paths to the summit. Choose the easiest-graded line in a current guide: some approaches have protected sections."
     },
@@ -2510,7 +3579,12 @@
       }
     ],
     "contentSource": "ai-drafted",
-    "lastUpdated": "2026-12-31"
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Orle, out and back"
   },
   {
     "id": "SI-osm474860432",
@@ -2521,25 +3595,45 @@
     "lat": 46.3793731,
     "lon": 14.5559588,
     "region": "Kamnik–Savinja Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "red",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Velika Baba is a 2,127 m peak in the Kamnik–Savinja Alps, with about 196 m of prominence. The nearest village to the start of its shortest mapped route is Zgornje Jezersko.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "Ravenska kočna",
+      "parking": "Ravenska kočna",
+      "distanceKm": 8.2,
+      "ascentM": 1120,
+      "typicalHours": "3.5-4.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,120 m over 4.1 km from Ravenska kočna to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
+    ],
+    "nearestTown": "Zgornje Jezersko",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -2554,8 +3648,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Ravenska kočna, out and back"
   },
   {
     "id": "SI-osm474863256",
@@ -2572,8 +3672,8 @@
     "normalRoute": {
       "start": "Koča na Peci (from Mežica)",
       "parking": "Parking below Koča na Peci",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 4,
+      "ascentM": 450,
       "typicalHours": "2-3",
       "description": "From the parking area walk up to Koča na Peci, then follow the marked path to the summit. Return the same way."
     },
@@ -2619,7 +3719,12 @@
       }
     ],
     "contentSource": "ai-drafted",
-    "lastUpdated": "2026-12-31"
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from a lift station (lift station), out and back"
   },
   {
     "id": "SI-osm2418090673",
@@ -2630,25 +3735,45 @@
     "lat": 46.3860889,
     "lon": 13.7095943,
     "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "red",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Trentski Pelc is a 2,116 m peak in the Julian Alps, with about 320 m of prominence. The nearest village to the start of its shortest mapped route is Soča.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "Trenta, near Soča",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 9.4,
+      "ascentM": 1710,
+      "typicalHours": "4.5-6",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,400 m over 4.7 km from Trenta, near Soča to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
+    ],
+    "nearestTown": "Soča",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -2663,8 +3788,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Trenta, near Soča, out and back"
   },
   {
     "id": "SI-osm3849384685",
@@ -2675,25 +3806,44 @@
     "lat": 46.3611717,
     "lon": 14.6673557,
     "region": "Kamnik–Savinja Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "yellow",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "summary": "Velika Zelenica is a 2,114 m peak in the Kamnik–Savinja Alps, with about 244 m of prominence. The nearest village to the start of its shortest mapped route is Luče.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "The road end near Luče",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 7.5,
+      "ascentM": 740,
+      "typicalHours": "2.5-3.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 520 m over 3.8 km from the road end near Luče to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Luče",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -2708,8 +3858,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Luče, out and back"
   },
   {
     "id": "SI-osm1330277041",
@@ -2720,25 +3876,44 @@
     "lat": 46.437301,
     "lon": 14.3439771,
     "region": "Karawanks",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "green",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Kladivo is a 2,094 m peak in the Karawanks, with about 220 m of prominence. The nearest village to the start of its shortest mapped route is Podljubelj.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "The road end near Podljubelj",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 3.7,
+      "ascentM": 540,
+      "typicalHours": "1.5-2",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 520 m over 1.9 km from the road end near Podljubelj to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Podljubelj",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -2753,8 +3928,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Podljubelj, out and back"
   },
   {
     "id": "SI-osm8942557424",
@@ -2765,25 +3946,44 @@
     "lat": 46.3787371,
     "lon": 13.6991552,
     "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "yellow",
+    "difficultyReason": "No mapped path reaches the summit: the last 650 m are pathless, rough ground.",
+    "summary": "Srebrnjak is a 2,092 m peak in the Julian Alps, with about 169 m of prominence. The nearest village to the start of its shortest mapped route is Soča.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "The road end near Soča",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 8.8,
+      "ascentM": 1590,
+      "typicalHours": "4.5-5.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,500 m over 4.4 km from the road end near Soča to the summit; the last 650 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Soča",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -2798,8 +3998,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Soča, out and back"
   },
   {
     "id": "SI-osm1330277050",
@@ -2810,25 +4016,44 @@
     "lat": 46.4306629,
     "lon": 14.309553,
     "region": "Karawanks",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "green",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Veliki vrh is a 2,088 m peak in the Karawanks, with about 172 m of prominence. The nearest village to the start of its shortest mapped route is Podljubelj.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "The road end near Podljubelj",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 5.4,
+      "ascentM": 750,
+      "typicalHours": "2.5-3",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 530 m over 2.7 km from the road end near Podljubelj to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Podljubelj",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -2843,8 +4068,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Podljubelj, out and back"
   },
   {
     "id": "SI-osm1369928139",
@@ -2855,25 +4086,44 @@
     "lat": 46.2605885,
     "lon": 13.7569367,
     "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "yellow",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "summary": "Tolminski Kuk is a 2,086 m peak in the Julian Alps, with about 280 m of prominence. The nearest village to the start of its shortest mapped route is Čadrg.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "Tolminske Ravne, near Čadrg",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 11,
+      "ascentM": 1390,
+      "typicalHours": "4.5-6",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,170 m over 5.7 km from Tolminske Ravne, near Čadrg to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Čadrg",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -2888,8 +4138,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Tolminske Ravne, near Čadrg, out and back"
   },
   {
     "id": "SI-osm2402201041",
@@ -2900,25 +4156,45 @@
     "lat": 46.3745707,
     "lon": 14.6450274,
     "region": "Kamnik–Savinja Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "red",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Krofička is a 2,083 m peak in the Kamnik–Savinja Alps, with about 308 m of prominence. The nearest village to the start of its shortest mapped route is Podolševa.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "Logarska dolina, near Podolševa",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 8.5,
+      "ascentM": 1290,
+      "typicalHours": "4-5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,240 m over 4.3 km from Logarska dolina, near Podolševa to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
+    ],
+    "nearestTown": "Podolševa",
     "links": [
       {
         "label": "Wikipedia",
@@ -2933,8 +4209,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Logarska dolina, near Podolševa, out and back"
   },
   {
     "id": "SI-osm2418090685",
@@ -2945,25 +4227,44 @@
     "lat": 46.3690894,
     "lon": 13.782333,
     "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "yellow",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "summary": "Zadnjiški Ozebnik is a 2,083 m peak in the Julian Alps, with about 449 m of prominence. The nearest village to the start of its shortest mapped route is Soča.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "The road end near Soča",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 9.1,
+      "ascentM": 1220,
+      "typicalHours": "4-5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,080 m over 4.5 km from the road end near Soča to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Soča",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -2978,8 +4279,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Soča, out and back"
   },
   {
     "id": "SI-osm1594993025",
@@ -2996,8 +4303,8 @@
     "normalRoute": {
       "start": "Koča na Loki pod Raduho (from Luče) or Koča na Grohatu",
       "parking": "Parking below the huts (forest roads)",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 3.5,
+      "ascentM": 710,
       "typicalHours": "4-6",
       "description": "From one of the huts follow the marked path to the summit. Choose the easiest-graded line in a current guide."
     },
@@ -3043,7 +4350,12 @@
       }
     ],
     "contentSource": "ai-drafted",
-    "lastUpdated": "2026-12-31"
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Solčava, out and back"
   },
   {
     "id": "SI-osm4208908065",
@@ -3060,8 +4372,8 @@
     "normalRoute": {
       "start": "Ljubelj pass or Roblekov dom (from Begunje)",
       "parking": "Car park at the Ljubelj pass or below Roblekov dom",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 4.6,
+      "ascentM": 790,
       "typicalHours": "4-5",
       "description": "From Roblekov dom or the Ljubelj side follow the marked paths onto the ridge and along it to Veliki vrh."
     },
@@ -3109,7 +4421,12 @@
       }
     ],
     "contentSource": "ai-drafted",
-    "lastUpdated": "2026-12-31"
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Podljubelj, out and back"
   },
   {
     "id": "SI-osm1369928071",
@@ -3120,25 +4437,45 @@
     "lat": 46.2544636,
     "lon": 13.7800602,
     "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "red",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T5 (demanding alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Vrh nad Škrbino is a 2,054 m peak in the Julian Alps, with about 165 m of prominence. The nearest village to the start of its shortest mapped route is Čadrg.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "Tolminske Ravne, near Čadrg",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 9.2,
+      "ascentM": 1240,
+      "typicalHours": "4-5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,140 m over 4.6 km from Tolminske Ravne, near Čadrg to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
+    ],
+    "nearestTown": "Čadrg",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -3153,8 +4490,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Tolminske Ravne, near Čadrg, out and back"
   },
   {
     "id": "SI-osm10159978179",
@@ -3165,25 +4508,45 @@
     "lat": 46.3971884,
     "lon": 13.5677767,
     "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "red",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Kucerji is a 2,045 m peak in the Julian Alps, with about 401 m of prominence. The nearest village to the start of its shortest mapped route is Cave del Predil / Raibl / Rabelj / Rabil.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "SP76, near Cave del Predil / Raibl / Rabelj / Rabil",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 11,
+      "ascentM": 1440,
+      "typicalHours": "4.5-6",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,030 m over 5.4 km from SP76, near Cave del Predil / Raibl / Rabelj / Rabil to the summit; the last 250 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
+    ],
+    "nearestTown": "Cave del Predil / Raibl / Rabelj / Rabil",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -3198,8 +4561,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from SP76, near Cave del Predil / Raibl / Rabelj / Rabil, out and back"
   },
   {
     "id": "SI-osm1595165486",
@@ -3210,25 +4579,45 @@
     "lat": 46.2883751,
     "lon": 13.6734877,
     "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "red",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Veliki Lemež is a 2,035 m peak in the Julian Alps, with about 186 m of prominence. The nearest village to the start of its shortest mapped route is Soča.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "The road end near Soča",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 17,
+      "ascentM": 1630,
+      "typicalHours": "6-8",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,340 m over 8.4 km from the road end near Soča to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
+    ],
+    "nearestTown": "Soča",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -3243,8 +4632,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Soča, out and back"
   },
   {
     "id": "SI-osm3889296711",
@@ -3255,25 +4650,45 @@
     "lat": 46.4392312,
     "lon": 14.2156921,
     "region": "Karawanks",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "red",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T5 (demanding alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Mala glava is a 2,031 m peak in the Karawanks, with about 331 m of prominence. The nearest village to the start of its shortest mapped route is Bodental/Poden.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "The road end near Bodental/Poden",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 7.1,
+      "ascentM": 810,
+      "typicalHours": "3-3.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 360 m over 3.5 km from the road end near Bodental/Poden to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
+    ],
+    "nearestTown": "Bodental/Poden",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -3288,8 +4703,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Bodental/Poden, out and back"
   },
   {
     "id": "SI-osm5531281406",
@@ -3300,25 +4721,46 @@
     "lat": 46.3847518,
     "lon": 13.8347,
     "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "red",
+    "difficultyReason": "The shortest mapped route includes a via ferrata (fixed cables and ladders).",
+    "summary": "Gorenjski turnc is a 2,016 m peak in the Julian Alps, with about 173 m of prominence. The nearest village to the start of its shortest mapped route is Ukanc.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "The road end near Ukanc",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 12,
+      "ascentM": 2770,
+      "typicalHours": "7-9",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,050 m over 6.1 km from the road end near Ukanc to the summit; the last 250 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious",
+      "Via ferrata: needs a via ferrata set and helmet"
+    ],
+    "nearestTown": "Ukanc",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -3333,8 +4775,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Ukanc, out and back"
   },
   {
     "id": "SI-osm2377793271",
@@ -3351,8 +4799,8 @@
     "normalRoute": {
       "start": "Pokljuka plateau (e.g. Rudno polje or near Lipanca)",
       "parking": "Car parks on the Pokljuka plateau",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 7.6,
+      "ascentM": 680,
       "typicalHours": "4-5",
       "description": "From the Pokljuka plateau walk to Blejska koča na Lipanci, then up the marked path to the summit. Return the same way."
     },
@@ -3399,7 +4847,12 @@
       }
     ],
     "contentSource": "ai-drafted",
-    "lastUpdated": "2026-12-31"
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Krnica, out and back"
   },
   {
     "id": "SI-osm1595165450",
@@ -3410,25 +4863,44 @@
     "lat": 46.2946246,
     "lon": 13.7082713,
     "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "green",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Velika Baba is a 2,013 m peak in the Julian Alps, with about 182 m of prominence. The nearest village to the start of its shortest mapped route is Ukanc.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "The road end near Ukanc",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 12,
+      "ascentM": 830,
+      "typicalHours": "3.5-5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 510 m over 5.8 km from the road end near Ukanc to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Ukanc",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -3443,8 +4915,14 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Ukanc, out and back"
   },
   {
     "id": "SI-osm826487944",
@@ -3455,25 +4933,44 @@
     "lat": 46.2773744,
     "lon": 13.7362383,
     "region": "Julian Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "",
+    "difficulty": "green",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Mahavšček is a 2,005 m peak in the Julian Alps, with about 168 m of prominence. The nearest village to the start of its shortest mapped route is Ukanc.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": ""
+      "start": "The road end near Ukanc",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 8.4,
+      "ascentM": 630,
+      "typicalHours": "2.5-3.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 500 m over 4.2 km from the road end near Ukanc to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
-      "summer": [],
-      "winter": []
+      "summer": [
+        "Sturdy mountain boots with a stiff sole",
+        "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+        "Helmet on rocky routes, where stonefall from parties above is common",
+        "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+        "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+      ],
+      "winter": [
+        "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+        "Avalanche transceiver, shovel and probe, and the training to use them",
+        "Check the ARSO avalanche bulletin and mountain forecast",
+        "Most huts are closed outside summer: plan for a much longer day or a winter room"
+      ]
     },
-    "bestMonths": [],
-    "seasonNotes": "",
-    "hazards": [],
-    "nearestTown": "",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Ukanc",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -3488,7 +4985,13 @@
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
       }
     ],
-    "contentSource": "none",
-    "lastUpdated": ""
+    "contentSource": "generated",
+    "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Ukanc, out and back"
   }
 ]

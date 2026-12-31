@@ -76,8 +76,10 @@ function check(iso) {
     }
 
     // Descriptive content
-    const drafted = m.contentSource === "ai-drafted" || m.contentSource === "verified";
-    need("contentSource", (v) => ["ai-drafted", "verified", "none"].includes(v), '"ai-drafted", "verified" or "none"');
+    const drafted = ["ai-drafted", "verified", "generated"].includes(m.contentSource);
+    need("contentSource", (v) => ["ai-drafted", "verified", "generated", "none"].includes(v), '"ai-drafted", "verified", "generated" or "none"');
+    if ("estimated" in m && !(Array.isArray(m.estimated) && m.estimated.every((k) => ["distanceKm", "ascentM", "typicalHours"].includes(k)))) err(id, '"estimated" should list distanceKm, ascentM and/or typicalHours');
+    if (m.estimated && typeof m.estimateBasis !== "string") err(id, '"estimateBasis" should explain the estimate');
     if (m.contentSource === "none") warn(id, "no descriptive content drafted yet");
     need("difficulty", (v) => (drafted ? ["green", "yellow", "red"].includes(v) : v === null || ["green", "yellow", "red"].includes(v)), drafted ? '"green", "yellow" or "red"' : '"green", "yellow", "red" or null');
     if (need("difficultyReason", isStr, "a string") && drafted) {

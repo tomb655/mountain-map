@@ -23,25 +23,19 @@
   {
     "iso": "IE",
     "name": "Ireland",
-    "minHeightFt": null,
-    "minHeightM": 600,
-    "minProminenceM": 100,
+    "minHeightFt": 3000,
+    "minHeightM": 914.4,
+    "minProminenceM": null,
     "source": "dobih",
     "sourceOptions": {
-      "classes": null,
+      "classes": [
+        "F"
+      ],
       "countries": [
         "I"
-      ],
-      "excludeCounties": [
-        "Antrim",
-        "Armagh",
-        "Down",
-        "Fermanagh",
-        "Londonderry",
-        "Tyrone"
       ]
     },
-    "notes": "Republic of Ireland summits of at least 600 m with at least 100 m prominence (DoBIH 'Drop'), from every DoBIH class. DoBIH country I covers the whole island, so hills lying only in the six Northern Ireland counties are left out (they are in the UK); border summits such as Cuilcagh stay. The 100 m rule leaves out some well-known tops with less drop, e.g. Beenkeragh and Caher beside Carrauntoohil. Source: Database of British and Irish Hills, CC BY 4.0.",
+    "notes": "Irish summits of 3,000 ft (914.4 m) or more: the Irish Furths (DoBIH class F, country I), matching the 3,000 ft rule used for the UK. All lie in the Republic of Ireland. Source: Database of British and Irish Hills, CC BY 4.0.",
     "attribution": "Database of British and Irish Hills v18.6 (CC BY 4.0)"
   },
   {
@@ -83,27 +77,223 @@
     "iso": "CH",
     "name": "Switzerland",
     "minHeightFt": null,
-    "minHeightM": 4000,
+    "minHeightM": 2500,
     "minProminenceM": 100,
     "source": "overpass",
     "sourceOptions": {
       "prominence": "dem",
-      "demResolution": 30,
+      "demResolution": 90,
       "regions": [
         {
-          "name": "Bernina Range",
-          "minLon": 9.5
+          "name": "Mont Blanc massif",
+          "maxLon": 7.08,
+          "maxLat": 46.08
+        },
+        {
+          "name": "Chablais Alps",
+          "maxLon": 6.98,
+          "maxLat": 46.32
+        },
+        {
+          "name": "Pennine Alps",
+          "polygon": [
+            [
+              7.07,
+              46.11
+            ],
+            [
+              7.36,
+              46.23
+            ],
+            [
+              7.63,
+              46.3
+            ],
+            [
+              7.99,
+              46.31
+            ],
+            [
+              8.03,
+              46.2
+            ],
+            [
+              8.1,
+              45.8
+            ],
+            [
+              6.95,
+              45.8
+            ],
+            [
+              6.95,
+              46.08
+            ]
+          ]
         },
         {
           "name": "Bernese Alps",
-          "minLat": 46.3
+          "polygon": [
+            [
+              6.85,
+              46.4
+            ],
+            [
+              6.95,
+              46.25
+            ],
+            [
+              7.07,
+              46.11
+            ],
+            [
+              7.36,
+              46.23
+            ],
+            [
+              7.63,
+              46.3
+            ],
+            [
+              7.99,
+              46.31
+            ],
+            [
+              8.15,
+              46.42
+            ],
+            [
+              8.36,
+              46.53
+            ],
+            [
+              8.42,
+              46.62
+            ],
+            [
+              8.32,
+              46.8
+            ],
+            [
+              7.0,
+              46.68
+            ],
+            [
+              6.7,
+              46.5
+            ]
+          ]
         },
         {
-          "name": "Grand Combin massif",
-          "maxLon": 7.45
+          "name": "Lepontine Alps",
+          "polygon": [
+            [
+              7.99,
+              46.31
+            ],
+            [
+              8.03,
+              46.2
+            ],
+            [
+              8.1,
+              45.8
+            ],
+            [
+              9.2,
+              45.8
+            ],
+            [
+              9.33,
+              46.5
+            ],
+            [
+              8.8,
+              46.63
+            ],
+            [
+              8.36,
+              46.53
+            ],
+            [
+              8.15,
+              46.42
+            ]
+          ]
         },
         {
-          "name": "Pennine Alps"
+          "name": "Appenzell Alps",
+          "minLat": 47.15,
+          "minLon": 9.1,
+          "maxLon": 9.6
+        },
+        {
+          "name": "Uri Alps",
+          "minLon": 8.3,
+          "maxLon": 8.75,
+          "minLat": 46.55,
+          "maxLat": 47.05
+        },
+        {
+          "name": "Glarus Alps",
+          "minLon": 8.75,
+          "maxLon": 9.4,
+          "minLat": 46.6,
+          "maxLat": 47.15
+        },
+        {
+          "name": "Bernina Range",
+          "minLon": 9.6,
+          "maxLon": 10.15,
+          "minLat": 46.2,
+          "maxLat": 46.47
+        },
+        {
+          "name": "Sesvenna and Ortler Alps",
+          "minLon": 10.15,
+          "maxLat": 46.78
+        },
+        {
+          "name": "Oberhalbstein Alps",
+          "minLon": 9.33,
+          "maxLon": 9.75,
+          "minLat": 46.3,
+          "maxLat": 46.6
+        },
+        {
+          "name": "Albula Alps",
+          "minLon": 9.5,
+          "maxLon": 10.15,
+          "minLat": 46.47,
+          "maxLat": 46.75
+        },
+        {
+          "name": "Silvretta",
+          "minLon": 9.85,
+          "minLat": 46.75,
+          "maxLat": 46.96
+        },
+        {
+          "name": "Rätikon",
+          "minLat": 46.95,
+          "minLon": 9.45
+        },
+        {
+          "name": "Plessur Alps",
+          "minLon": 9.45,
+          "maxLon": 9.85,
+          "minLat": 46.7,
+          "maxLat": 46.95
+        },
+        {
+          "name": "Adula Alps",
+          "minLon": 9.0,
+          "maxLon": 9.45,
+          "minLat": 46.4,
+          "maxLat": 46.7
+        },
+        {
+          "name": "Graubünden Alps"
         }
       ],
       "nameTags": [
@@ -111,8 +301,8 @@
         "name"
       ]
     },
-    "notes": "Named OpenStreetMap peaks of at least 4,000 m with at least 100 m prominence, computed from the Copernicus 30 m DEM (approximate). Summits on the Italian border (Monte Rosa, Matterhorn, Liskamm...) are included. Duplicate OSM nodes on one summit are merged. Regions are assigned by simple boxes.",
-    "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-30 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
+    "notes": "Named OpenStreetMap peaks of at least 2,500 m with at least 100 m prominence, computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Summits on the borders (e.g. Monte Rosa, Matterhorn) are included; duplicate OSM nodes on one summit are merged. Regions are assigned by simple boxes and polygons and are approximate near range boundaries.",
+    "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
     "borderToleranceKm": 4
   }
 ]

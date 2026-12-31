@@ -7,9 +7,11 @@ Four countries are covered so far:
 | Country | Rule | Mountains | Source | Content |
 | --- | --- | --- | --- | --- |
 | United Kingdom | 3,000 ft (914.4 m): the 282 Munros plus the 21 Furths in England and Wales | 303 | DoBIH | All drafted |
-| Ireland | Republic of Ireland summits of 600 m+ with 100 m+ prominence | 121 | DoBIH | All drafted |
-| Slovenia | Named peaks of 2,000 m+ with 150 m+ prominence | 71 | OpenStreetMap, prominence from the Copernicus DEM | 15 well-known peaks drafted; the rest show "not rated" |
-| Switzerland | Named peaks of 4,000 m+ with 100 m+ prominence (border summits such as Monte Rosa and the Matterhorn included) | 37 | OpenStreetMap, prominence from the Copernicus DEM | All drafted (all red: glacier or alpine climbs) |
+| Ireland | 3,000 ft (914.4 m): the Irish Furths | 13 | DoBIH | All drafted |
+| Slovenia | Named peaks of 2,000 m+ with 150 m+ prominence | 71 | OpenStreetMap, prominence from the Copernicus DEM | 15 well-known peaks drafted; the rest outlined from map data |
+| Switzerland | Named peaks of 2,500 m+ with 100 m+ prominence (border summits such as Monte Rosa and the Matterhorn included) | 1,361 | OpenStreetMap, prominence from the Copernicus DEM | The 37 peaks of 4,000 m+ drafted; the rest outlined from map data |
+
+Wherever a drafted entry has no distance, ascent or time, the panel shows an estimate, marked "≈". Mountains with no drafted entry get an outline worked out from map data, with an "Estimated from map data" badge. See "Route estimates" below.
 
 Other countries are greyed out and show "Coming soon" until they are added.
 
@@ -60,6 +62,9 @@ scripts/validate.js          schema and data checks
 scripts/sources/             source adapters (dobih, overpass)
 scripts/lib/dem.js           downloads and mosaics Copernicus DEM tiles (cached in data/cache/dem/)
 scripts/lib/prominence.js    computes topographic prominence from the DEM
+scripts/estimate-routes.js   estimates a route for every mountain from OSM paths (writes data/routes/<ISO>.json)
+scripts/lib/routing.js       path network and shortest-route search used by estimate-routes.js
+scripts/lib/estimates.js     applies route estimates at build time, and outlines undrafted mountains
 scripts/fetch-wikipedia-links.js
 scripts/prepare-geo.js       simplifies Natural Earth borders
 public/data/<ISO>.json       built mountain data served to the site
@@ -70,7 +75,7 @@ src/                         the site (Vite + TypeScript + Leaflet)
 
 Each entry in `public/data/<ISO>.json` has:
 
-`id, name, heightM, heightFt, prominenceM, lat, lon, region, difficulty, difficultyReason, summary, normalRoute{start, parking, distanceKm, ascentM, typicalHours, description}, gear{summer[], winter[]}, bestMonths[], seasonNotes, hazards[], nearestTown, links[], contentSource ("ai-drafted" | "verified"), lastUpdated`
+`id, name, heightM, heightFt, prominenceM, lat, lon, region, difficulty, difficultyReason, summary, normalRoute{start, parking, distanceKm, ascentM, typicalHours, description}, gear{summer[], winter[]}, bestMonths[], seasonNotes, hazards[], nearestTown, links[], contentSource ("ai-drafted" | "verified" | "generated" | "none"), lastUpdated`, and optionally `estimated[]` (which route fields are estimates) and `estimateBasis`
 
 - **From the source dataset only:** `name, heightM, heightFt, prominenceM, lat, lon, region`. Coordinates and heights are never typed by hand. The build ignores content files that try to override them, and the validator checks them against the source again.
 - **From content files:** everything descriptive. If a fact was uncertain, the field is left empty (`null` or `""`) rather than guessed. The panel shows "Unknown" for empty fields.
@@ -87,7 +92,7 @@ Each entry in `public/data/<ISO>.json` has:
    node scripts/validate.js
    ```
 
-   Ireland uses `sourceOptions.excludeCounties` to leave out hills that lie only in the six Northern Ireland counties. That needs the `.mdb` file, because the CSV has no county links.
+   The `dobih` adapter also supports `sourceOptions.excludeCounties`, which leaves out hills that lie only in the listed counties (it needs the `.mdb` file, because the CSV has no county links). It was used for the earlier 600 m Irish rule; that rule's 121 drafted entries are kept in `data/content-archive/`.
 
 3. Optional: refresh the Wikipedia links (needs network access to query.wikidata.org):
 
@@ -155,6 +160,22 @@ With `"prominence": "dem"`, the Overpass adapter downloads 1°×1° tiles of the
 - A 30 m DEM for Slovenia or the Valais (about 22–24 million cells) takes about 30 seconds and up to 1.2 GB of memory. Use `demResolution: 90` for large countries.
 - Countries whose summits sit on the border can set `borderToleranceKm` (default 1.5) in `data/countries.json`. Natural Earth borders are generalised, and Monte Rosa's summits fall up to 3.4 km outside them.
 
+### Route estimates
+
+No open dataset gives a route, distance and ascent for every summit, so `scripts/estimate-routes.js <ISO>` works one out from open data and writes `data/routes/<ISO>.json`. Run it after building a country, then build again:
+
+```bash
+node scripts/build-country.js CH
+node scripts/estimate-routes.js CH
+node scripts/build-country.js CH
+```
+
+- **Map data:** OpenStreetMap paths, roads, passenger lifts, railway stations, named car parks and villages, downloaded from the Overpass API in 0.1° tiles and cached in `data/cache/routes/<ISO>/`. Switzerland is about 300 tiles and takes a few hours the first time, as the public Overpass servers throttle heavy use.
+- **Route:** the cheapest path from the summit to the nearest road open to cars, passenger lift station or railway station. Harder SAC grades (`sac_scale`) and via ferratas cost more, so the route prefers the easier way up, as normal routes usually do. Path fragments within 300 m of each other are joined, because hill paths are often mapped in pieces. A summit more than 1.5 km from any connected path gets no estimate.
+- **Figures:** distance and ascent are for the round trip, out and back by the same route. Ascent is summed along the route from the Copernicus DEM (90 m), with the surveyed summit height. Time uses Naismith's rule (5 km/h plus 1 hour per 600 m), given as a range up to 30% longer.
+- **Drafted mountains:** only empty fields are filled. The panel marks them "≈" and says the written route may differ: the estimate is the shortest mapped route, which may not be the route described.
+- **Undrafted mountains** (`contentSource: "generated"`): the difficulty comes from the hardest SAC grade on the route. T1–T2 is green, and T3 is yellow. T4 and above, or a via ferrata, is red. More than 300 m off-path is yellow, or red above 3,000 m. Ungraded paths above 2,000 m are yellow. The start, parking, nearest village, time, months and generic hazards are filled in, and so is a gear list from the country's `_presets.json` (`alpinehike`, `highalpine` or `alps`). These outlines are clearly labelled and are no substitute for a guidebook.
+
 ### Writing a source adapter
 
 An adapter in `scripts/sources/` exports `fetchPoints(cfg)` and returns an array of objects of the form `{sourceId, name, heightM, heightFt, prominenceM, lat, lon, region}`. Register it in `scripts/sources/index.js`. The builder applies the height and prominence rules, and the validator re-reads the adapter to check that built coordinates and heights still match the source exactly.
@@ -165,12 +186,13 @@ An adapter in `scripts/sources/` exports `fetchPoints(cfg)` and returns an array
 | --- | --- | --- |
 | UK and Irish hills (names, heights, prominence, coordinates, regions) | [Database of British and Irish Hills](https://www.hills-database.co.uk/) v18.6 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Peaks for other countries (Slovenia, Switzerland) | [OpenStreetMap](https://www.openstreetmap.org/) via the [Overpass API](https://overpass-api.de/) | [ODbL](https://opendatacommons.org/licenses/odbl/) |
-| Prominence for OSM countries | [Copernicus DEM GLO-30](https://registry.opendata.aws/copernicus-dem/) © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA | Free, with attribution |
+| Route estimates (paths, lifts, stations, car parks, villages) | [OpenStreetMap](https://www.openstreetmap.org/) via the [Overpass API](https://overpass-api.de/) | [ODbL](https://opendatacommons.org/licenses/odbl/) |
+| Prominence and route ascent | [Copernicus DEM GLO-30/GLO-90](https://registry.opendata.aws/copernicus-dem/) © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA | Free, with attribution |
 | Map tiles | [OpenTopoMap](https://opentopomap.org/) (OSM data, SRTM elevation) | Map style [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/); data ODbL |
 | Country borders | [Natural Earth](https://www.naturalearthdata.com/) 1:50m Admin 0 | Public domain |
 | Wikipedia links | [Wikidata](https://www.wikidata.org/) (DoBIH number P6515, or name and position) | CC0 |
 | Weather links | [MWIS](https://www.mwis.org.uk/), [Met Office mountain forecasts](https://www.metoffice.gov.uk/weather/specialist-forecasts/mountain), [Met Éireann mountain forecast](https://www.met.ie/forecasts/mountains-forecast), [ARSO mountain forecast](https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/), [MeteoSwiss](https://www.meteoswiss.admin.ch/weather.html) | Links only; no data is copied |
-| Descriptive content | AI-drafted for this project (`contentSource: "ai-drafted"`) | Unverified; check before use |
+| Descriptive content | AI-drafted for this project (`contentSource: "ai-drafted"`), or generated from map data (`"generated"`) | Unverified; check before use |
 
 Attribution for OpenStreetMap, OpenTopoMap, Natural Earth and DoBIH appears in the map's attribution bar.
 
@@ -179,7 +201,7 @@ Attribution for OpenStreetMap, OpenTopoMap, Natural Earth and DoBIH appears in t
 ### Notes on links
 
 - The "equivalent of Walkhighlands" link for UK and Irish hills is the mountain's page on Hill Bagging, the DoBIH's own site. Walkhighlands (and the Slovenian site hribi.net) block automated access, so their page addresses could not be checked and were not guessed. Slovenian peaks link to their OpenStreetMap node instead.
-- Wikipedia articles: 262 of 303 UK mountains, 78 of 121 Irish, 27 of 71 Slovenian and 36 of 37 Swiss. The rest get a Wikipedia search link.
+- Wikipedia articles: 262 of 303 UK mountains, 12 of 13 Irish, 27 of 71 Slovenian and 770 of 1,361 Swiss. The rest get a Wikipedia search link.
 
 ## Marking content as verified
 

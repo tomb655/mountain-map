@@ -33,7 +33,11 @@ export interface Mountain {
   hazards: string[];
   nearestTown: string;
   links: Link[];
-  contentSource: "ai-drafted" | "verified" | "none";
+  contentSource: "ai-drafted" | "verified" | "generated" | "none";
+  /** Route fields filled from the automatic route estimate rather than drafted content. */
+  estimated?: ("distanceKm" | "ascentM" | "typicalHours")[];
+  /** What the estimate is, e.g. "Shortest mapped route from Lisleibane, out and back". */
+  estimateBasis?: string;
   lastUpdated: string;
 }
 

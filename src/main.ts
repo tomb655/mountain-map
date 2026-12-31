@@ -164,8 +164,9 @@ function renderMarkers(list: Mountain[]) {
   for (const m of list) {
     const diff = m.difficulty;
     if (diff && !enabled[diff]) continue;
-    const marker = L.marker([m.lat, m.lon], { icon: peakIcon(diff), title: m.name, riseOnHover: true });
-    marker.bindTooltip(`${m.name} · ${m.heightM} m`, { direction: "top", offset: [0, -14] });
+    const est = m.contentSource === "generated";
+    const marker = L.marker([m.lat, m.lon], { icon: peakIcon(diff, est), title: m.name, riseOnHover: true });
+    marker.bindTooltip(`${m.name} · ${m.heightM} m${est ? " · estimated" : ""}`, { direction: "top", offset: [0, -14] });
     marker.on("click", () => openPanel(m, attributionFor(m.id)));
     markerById.set(m.id, marker);
     markers.push(marker);

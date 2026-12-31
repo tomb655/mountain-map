@@ -4,11 +4,14 @@
 //   3. Filters by minimum height and, if set, prominence.
 //   4. Merges the drafted descriptive content from data/content/<ISO>/*.json.
 //   5. Adds links from data/links/<ISO>.json and data/links/<ISO>.wikipedia.json.
+//   6. Fills empty route fields from data/routes/<ISO>.json (scripts/estimate-routes.js) and outlines
+//      undrafted mountains from it (see scripts/lib/estimates.js).
 // Heights and coordinates always come from the source; content files cannot override them.
 // Usage: node scripts/build-country.js GB      (or: npm run build:data -- GB)
 import fs from "node:fs";
 import { p, readJson, writeJson, loadCountryConfig } from "./lib/paths.js";
 import { SOURCES } from "./sources/index.js";
+import { applyEstimate } from "./lib/estimates.js";
 
 const PROTECTED = ["id", "name", "heightM", "heightFt", "prominenceM", "lat", "lon", "region"];
 const CONTENT_FIELDS = ["difficulty", "difficultyReason", "summary", "normalRoute", "gear", "bestMonths", "seasonNotes", "hazards", "nearestTown", "contentSource", "lastUpdated"];
@@ -89,6 +92,8 @@ async function main() {
   const links = readJson(p("data/links", `${iso}.json`), {});
   const wiki = readJson(p("data/links", `${iso}.wikipedia.json`), {});
   const usedContent = new Set();
+  const routes = readJson(p("data/routes", `${iso}.json`), {});
+  const presets = readJson(p("data/content", iso, "_presets.json"), {});
 
   const out = kept.map((pt) => {
     const id = `${iso}-${pt.sourceId}`;
@@ -124,7 +129,7 @@ async function main() {
     merged.normalRoute = { ...base.normalRoute, ...(c.normalRoute ?? {}) };
     merged.gear = { ...base.gear, ...(c.gear ?? {}) };
 
-    return {
+    const mountain = {
       id,
       name: pt.name,
       heightM: pt.heightM,
@@ -146,14 +151,19 @@ async function main() {
       contentSource: merged.contentSource,
       lastUpdated: merged.lastUpdated,
     };
+    return applyEstimate(mountain, routes[id], presets);
   });
 
   out.sort((a, b) => b.heightM - a.heightM || a.name.localeCompare(b.name));
   for (const id of Object.keys(content)) if (!usedContent.has(id)) console.warn(`  ! content for ${id} (${content[id]._file}) matches no mountain`);
 
   writeJson(p("public/data", `${iso}.json`), out);
-  const drafted = out.filter((m) => m.contentSource !== "none").length;
-  console.log(`  wrote public/data/${iso}.json: ${out.length} mountains, ${drafted} with descriptive content`);
+  const count = (cs) => out.filter((m) => m.contentSource === cs).length;
+  const estimated = out.filter((m) => m.estimated).length;
+  console.log(
+    `  wrote public/data/${iso}.json: ${out.length} mountains, ${count("ai-drafted") + count("verified")} drafted, ` +
+      `${count("generated")} outlined from map data, ${count("none")} without content; ${estimated} with estimated route figures`,
+  );
 }
 
 main().catch((e) => {
