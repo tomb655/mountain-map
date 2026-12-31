@@ -54,7 +54,11 @@ if (wanted.length && !process.argv.includes("--no-nearby")) {
     ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> .
     ?item rdfs:label ?label . FILTER(LANG(?label) = "en") }`);
   const norm = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/\b(mountain|mount|hill|the)\b/g, "").replace(/[^a-z]/g, "");
-  const names = (s) => [s, ...[...s.matchAll(/\[([^\]]+)\]/g)].map((m) => m[1]), s.replace(/\s*\[.*?\]\s*/g, " ")].map(norm).filter((n) => n.length >= 3);
+  // Name variants: the full name, bracketed alternatives, and each part of "Massif - Summit" names.
+  const names = (s) => {
+    const plain = s.replace(/\s*\[.*?\]\s*/g, " ").trim();
+    return [s, plain, ...[...s.matchAll(/\[([^\]]+)\]/g)].map((m) => m[1]), ...plain.split(/\s+-\s+/)].map(norm).filter((n) => n.length >= 3);
+  };
   const km = (a, b, c, d) => { const r = Math.PI / 180, x = (d - b) * r * Math.cos(((a + c) / 2) * r), y = (c - a) * r; return Math.hypot(x, y) * 6371; };
   const cands = rows.map((r) => { const m = r.coord.value.match(/Point\(([-\d.]+) ([-\d.]+)\)/); return { article: r.article.value, label: r.label.value, lon: +m[1], lat: +m[2] }; });
   let added = 0;
