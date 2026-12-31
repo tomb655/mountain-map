@@ -11,7 +11,8 @@
 //
 // Limits: the DEM (30 m by default) smooths sharp summits and cols, so values are approximate (typically within
 // a few tens of metres). Peaks whose key col lies outside the padded bounding box may be overestimated;
-// pad the box generously. The highest peak in the box gets its height above the lowest point as prominence.
+// pad the box generously. The highest peak in the box has no key col inside it: it is returned with
+// prominenceM null and unbounded: true.
 import { demGrid } from "./dem.js";
 
 export async function computeProminence(points, { padDeg = 0.3, matchRadiusM = 400, demResolution = 30 } = {}) {
@@ -84,9 +85,10 @@ export async function computeProminence(points, { padDeg = 0.3, matchRadiusM = 4
     }
     parent[c] = best;
   }
-  // Islands never merged (normally just the highest one): prominence above the lowest cell.
-  const lowest = elev[order[N - 1]];
-  for (let i = 0; i < N; i++) if (parent[i] === i && Number.isNaN(prom[summitOf[i]])) prom[summitOf[i]] = elev[summitOf[i]] - lowest;
+  // Islands that never merged (normally just the highest one in the box): their key col lies outside
+  // the box, so the prominence is unknown. Mark them; callers treat them as prominent but show no figure.
+  const unbounded = new Set();
+  for (let i = 0; i < N; i++) if (parent[i] === i) unbounded.add(summitOf[i]);
 
   // Match each point to a DEM summit. Prefer the highest DEM summit within the radius; if there is none
   // (the named point is on a slope or shoulder), its prominence is 0.
@@ -107,13 +109,19 @@ export async function computeProminence(points, { padDeg = 0.3, matchRadiusM = 4
         if (dx * dx + dy * dy > matchRadiusM * matchRadiusM) continue;
         const cell = rr * W + cc;
         if (bestCell === -1 || elev[cell] > elev[bestCell]) bestCell = cell;
-        if (!Number.isNaN(prom[cell]) && (bestSummit === -1 || elev[cell] > elev[bestSummit])) bestSummit = cell;
+        if ((!Number.isNaN(prom[cell]) || unbounded.has(cell)) && (bestSummit === -1 || elev[cell] > elev[bestSummit])) bestSummit = cell;
       }
     }
     if (bestCell === -1) continue;
     const cell = bestSummit !== -1 ? bestSummit : bestCell;
     const v = prom[cell];
-    out.set(pt.sourceId, { prominenceM: Number.isNaN(v) ? 0 : Math.round(v), demHeightM: Math.round(elev[cell]), demSummit: bestSummit !== -1 ? bestSummit : null });
+    const isUnbounded = unbounded.has(cell);
+    out.set(pt.sourceId, {
+      prominenceM: isUnbounded ? null : Number.isNaN(v) ? 0 : Math.round(v),
+      unbounded: isUnbounded,
+      demHeightM: Math.round(elev[cell]),
+      demSummit: bestSummit !== -1 ? bestSummit : null,
+    });
   }
   return out;
 }

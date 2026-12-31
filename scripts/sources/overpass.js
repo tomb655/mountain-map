@@ -81,20 +81,26 @@ export async function fetchPoints(cfg) {
     points = points.filter((pt) => pt.heightM >= minM - 1e-6);
     console.log(`  computing prominence for ${points.length} peaks from the Copernicus DEM...`);
     const prom = await computeProminence(points, { demResolution: opts.demResolution ?? 30 });
-    for (const pt of points) pt.prominenceM = prom.get(pt.sourceId)?.prominenceM ?? null;
+    for (const pt of points) {
+      const r = prom.get(pt.sourceId);
+      pt.prominenceM = r?.prominenceM ?? null;
+      // The highest summit in the area: its key col is outside the DEM box, so its prominence is
+      // unknown but certainly large. The builder lets it pass a prominence rule.
+      if (r?.unbounded) pt.prominenceUnknownButHigh = true;
+    }
     // Several OSM nodes can mark one summit (e.g. "X" and "X (west top)"). Keep one per DEM summit:
     // the highest, then the one with the shortest name.
     const bySummit = new Map();
     for (const pt of points) {
       const s = prom.get(pt.sourceId)?.demSummit;
-      if (s == null || !(pt.prominenceM > 0)) continue;
+      if (s == null || !(pt.prominenceM > 0 || pt.prominenceUnknownButHigh)) continue;
       const cur = bySummit.get(s);
       if (!cur || pt.heightM > cur.heightM || (pt.heightM === cur.heightM && pt.name.length < cur.name.length)) bySummit.set(s, pt);
     }
     const before = points.length;
     points = points.filter((pt) => {
       const s = prom.get(pt.sourceId)?.demSummit;
-      return s == null || !(pt.prominenceM > 0) || bySummit.get(s) === pt;
+      return s == null || !(pt.prominenceM > 0 || pt.prominenceUnknownButHigh) || bySummit.get(s) === pt;
     });
     if (before !== points.length) console.log(`  dropped ${before - points.length} duplicate OSM nodes on the same summit`);
   }

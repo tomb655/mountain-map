@@ -1,0 +1,424 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2026-12-31",
+    "sections": "Julian Alps, Karawanks, Kamnik–Savinja Alps: well-known summits only; the rest are left undrafted"
+  },
+  "SI-osm26864958": {
+    "difficulty": "red",
+    "difficultyReason": "Every normal route ends on an exposed, cable- and peg-protected limestone ridge with big drops; a fall would be serious.",
+    "summary": "Triglav is the highest mountain in Slovenia and the Julian Alps, and a national symbol that appears on the Slovenian flag. It is said that every Slovene should climb it once.",
+    "normalRoute": {
+      "start": "Rudno polje on the Pokljuka plateau, or the Krma or Vrata valleys",
+      "parking": "Rudno polje car park (Pokljuka), or the car parks at the head of Krma or Vrata",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2 days (with a hut night)",
+      "description": "Most people climb over two days, sleeping at a hut such as Dom Planika or Triglavski dom na Kredarici. From either hut a marked route crosses to Mali Triglav, then follows the narrow summit ridge, protected with steel cables and pegs, to the Aljaž tower on the top. Expect queues on the ridge on summer weekends."
+    },
+    "gearPreset": "alps",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Huts are normally open from late June to September; snow can linger on high routes into July.",
+    "hazards": [
+      "Exposure on the summit ridge",
+      "Stonefall, especially below other parties",
+      "Afternoon thunderstorms in summer: start early and be off exposed ground by early afternoon",
+      "Old snow in gullies and on north sides until mid-summer"
+    ],
+    "nearestTown": "Mojstrana",
+    "gearExtra": {
+      "summer": [
+        "Via ferrata set (harness, lanyard with energy absorber) for the cabled sections",
+        "Helmet"
+      ],
+      "winter": []
+    }
+  },
+  "SI-osm26864590": {
+    "difficulty": "red",
+    "difficultyReason": "Very difficult marked route with long cable-protected sections, steep scree and exposure.",
+    "summary": "Škrlatica is the second-highest mountain in Slovenia, a big, remote limestone peak north of Triglav above the Vrata valley. It is a serious climb even by its normal route.",
+    "normalRoute": {
+      "start": "Vrata valley (Aljažev dom)",
+      "parking": "Car park near Aljažev dom in Vrata (road toll in summer)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "9-11 (or 2 days via Bivak IV)",
+      "description": "From Vrata climb towards the Bivak IV shelter below the peak, then follow the marked route up scree and protected rock steps to the summit. Many parties split the climb with a night at the bivouac."
+    },
+    "gearPreset": "alps",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Huts are normally open from late June to September; snow can linger on high routes into July.",
+    "hazards": [
+      "Exposure on protected sections",
+      "Stonefall, especially below other parties",
+      "Afternoon thunderstorms in summer: start early and be off exposed ground by early afternoon",
+      "Old snow in gullies and on north sides until mid-summer",
+      "Few water sources"
+    ],
+    "nearestTown": "Kranjska Gora",
+    "gearExtra": {
+      "summer": [
+        "Via ferrata set (harness, lanyard with energy absorber) for the cabled sections",
+        "Helmet"
+      ],
+      "winter": []
+    }
+  },
+  "SI-osm474849673": {
+    "difficulty": "yellow",
+    "difficultyReason": "The easiest (Italian) route from the Mangart saddle is a marked path with short, easy cable-protected steps.",
+    "summary": "Mangart is the third-highest mountain in Slovenia, on the border with Italy above the head of the Koritnica valley. The Mangart saddle road, the highest road in Slovenia, gives an unusually high starting point.",
+    "normalRoute": {
+      "start": "Mangart saddle (Mangartsko sedlo), at the end of the Mangart road",
+      "parking": "Car park at the end of the Mangart road (toll road, open in summer)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "3-4",
+      "description": "From the end of the road follow the marked path towards the Italian side and up the Italian route, which has short protected steps, to the summit. The Slovenian route is a much harder via ferrata. Return the same way."
+    },
+    "gearPreset": "alps",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Huts are normally open from late June to September; snow can linger on high routes into July.",
+    "hazards": [
+      "Short exposed steps",
+      "Stonefall, especially below other parties",
+      "Afternoon thunderstorms in summer: start early and be off exposed ground by early afternoon"
+    ],
+    "nearestTown": "Bovec"
+  },
+  "SI-osm1330277039": {
+    "difficulty": "red",
+    "difficultyReason": "Very difficult routes: steep, often snow-filled gullies and cable-protected rock with serious exposure.",
+    "summary": "Jalovec is a sharp limestone peak in the western Julian Alps, often called the most beautiful mountain in Slovenia; it is the emblem of the Alpine Association of Slovenia. All routes to its summit are demanding.",
+    "normalRoute": {
+      "start": "Tamar (from Planica) or the Trenta valley near the source of the Soča",
+      "parking": "Car park at the end of the Planica road, or at the Soča source in Trenta",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "9-11",
+      "description": "From Tamar climb towards the Jalovec gully and the Kotova škrbina, or from Trenta via the Zavetišče pod Špičkom; both lines finish up steep, protected rock to the summit. The gully can hold hard snow well into summer and may need an ice axe and crampons."
+    },
+    "gearPreset": "alps",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Huts are normally open from late June to September; snow can linger on high routes into July.",
+    "hazards": [
+      "Snow and ice in the gully into summer",
+      "Stonefall, especially below other parties",
+      "Afternoon thunderstorms in summer: start early and be off exposed ground by early afternoon",
+      "Exposure on protected sections"
+    ],
+    "nearestTown": "Kranjska Gora",
+    "gearExtra": {
+      "summer": [
+        "Via ferrata set (harness, lanyard with energy absorber) for the cabled sections",
+        "Helmet"
+      ],
+      "winter": []
+    }
+  },
+  "SI-osm363608488": {
+    "difficulty": "yellow",
+    "difficultyReason": "A marked path over rocky high-alpine ground and scree; no real climbing but rough underfoot.",
+    "summary": "Kanjavec is a high summit in the heart of the Triglav Lakes plateau, west of Triglav. Its top gives a superb view of Triglav's north and west faces.",
+    "normalRoute": {
+      "start": "Usually from a hut on the Triglav plateau (e.g. Koča na Doliču or Zasavska koča na Prehodavcih)",
+      "parking": "Depends on the approach valley (Trenta, Bohinj or Krma)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "1-2 from the nearest hut",
+      "description": "Reach one of the high huts on the plateau, then follow the marked path over rocky ground to the summit. Most people climb it as part of a multi-day hut tour."
+    },
+    "gearPreset": "alps",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Huts are normally open from late June to September; snow can linger on high routes into July.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early and be off exposed ground by early afternoon",
+      "Old snow in gullies and on north sides until mid-summer",
+      "Navigation on the karst plateau in mist"
+    ],
+    "nearestTown": "Bohinj"
+  },
+  "SI-osm10234455751": {
+    "difficulty": "yellow",
+    "difficultyReason": "Long, steep marked paths with loose scree near the top; easy hands-on in places but no protected climbing on the normal route.",
+    "summary": "Grintovec is the highest peak of the Kamnik–Savinja Alps, a big limestone mountain above the Kokra and Kamniška Bistrica valleys. Its summit looks over most of central Slovenia.",
+    "normalRoute": {
+      "start": "Kamniška Bistrica, or the Kokra valley (via Cojzova koča on Kokrsko sedlo)",
+      "parking": "Car park at Kamniška Bistrica, or in the Kokra valley",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "7-9",
+      "description": "Climb to Cojzova koča on Kokrsko sedlo, then follow the marked path up the scree-covered slopes to the summit. Return the same way, taking care on the loose scree."
+    },
+    "gearPreset": "alps",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Huts are normally open from late June to September; snow can linger on high routes into July.",
+    "hazards": [
+      "Loose scree",
+      "Stonefall, especially below other parties",
+      "Afternoon thunderstorms in summer: start early and be off exposed ground by early afternoon"
+    ],
+    "nearestTown": "Kamnik"
+  },
+  "SI-osm304095171": {
+    "difficulty": "green",
+    "difficultyReason": "A marked path over grass and easy rock from the Pokljuka side; a straightforward high-mountain walk.",
+    "summary": "Tosc is a broad summit at the eastern edge of the Triglav massif, above the Pokljuka plateau. It has one of the best close views of Triglav for relatively little effort.",
+    "normalRoute": {
+      "start": "Rudno polje (Pokljuka) or Vodnikov dom",
+      "parking": "Rudno polje car park",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-6",
+      "description": "From Pokljuka follow the marked paths towards Vodnikov dom and up onto the grassy slopes of Tosc. Return the same way."
+    },
+    "gearPreset": "alps",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Huts are normally open from late June to September; snow can linger on high routes into July.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early and be off exposed ground by early afternoon"
+    ],
+    "nearestTown": "Bohinj"
+  },
+  "SI-osm26863438": {
+    "difficulty": "green",
+    "difficultyReason": "A long but straightforward marked path to a summit with a hut close by.",
+    "summary": "Krn is a prominent mountain above the Soča valley, best known as a front-line peak of the First World War Isonzo Front. Trenches, tunnels and memorials remain near its summit.",
+    "normalRoute": {
+      "start": "Planina Kuhinja, above Kobarid",
+      "parking": "Car park at Planina Kuhinja",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-6",
+      "description": "From Planina Kuhinja follow the marked path up grassy slopes to the Gomiščkovo zavetišče hut just below the summit, and on to the top. Return the same way."
+    },
+    "gearPreset": "alps",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "The summit hut is normally open in summer; the south-facing slopes are hot on summer afternoons.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early and be off exposed ground by early afternoon",
+      "War relics: do not enter unstable tunnels or touch old munitions"
+    ],
+    "nearestTown": "Kobarid"
+  },
+  "SI-osm474857405": {
+    "difficulty": "green",
+    "difficultyReason": "A long, steep marked path but no technical ground; the summit has a hut nearby.",
+    "summary": "Stol is the highest summit of the Karawanks, on the border between Slovenia and Austria. It towers over the Upper Sava valley and Lake Bled.",
+    "normalRoute": {
+      "start": "Završnica valley or Valvasorjev dom, above Žirovnica",
+      "parking": "Car parks in the Završnica valley or near Valvasorjev dom",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-7",
+      "description": "From Valvasorjev dom climb the marked path to Prešernova koča below the summit, then on to the top. Return the same way."
+    },
+    "gearPreset": "alps",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early and be off exposed ground by early afternoon",
+      "Strong winds on the border ridge"
+    ],
+    "nearestTown": "Žirovnica"
+  },
+  "SI-osm2513074861": {
+    "difficulty": "yellow",
+    "difficultyReason": "Very long, steep ascent on marked paths with rocky sections near the top.",
+    "summary": "Rombon is a mountain above Bovec in the Soča valley, heavily fortified during the First World War. Trenches and caverns can still be seen along the route.",
+    "normalRoute": {
+      "start": "Bovec",
+      "parking": "Bovec",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "7-9",
+      "description": "From Bovec climb the long marked path past the war fortifications to the summit. The ascent is long and largely exposed to the sun."
+    },
+    "gearPreset": "alps",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early and be off exposed ground by early afternoon",
+      "Heat and little water on the south side",
+      "War relics: do not enter unstable tunnels"
+    ],
+    "nearestTown": "Bovec"
+  },
+  "SI-osm26864845": {
+    "difficulty": "yellow",
+    "difficultyReason": "Steep marked paths with rocky steps; some routes have short protected sections.",
+    "summary": "Storžič is a shapely peak at the western end of the Kamnik–Savinja Alps, prominent from Kranj and the Ljubljana basin. It is one of the most popular mountains in Gorenjska.",
+    "normalRoute": {
+      "start": "Dom pod Storžičem (from Tržič), or the Jezerca side",
+      "parking": "Car park near Dom pod Storžičem",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-6",
+      "description": "Climb from Dom pod Storžičem on one of the marked paths to the summit. Choose the easiest-graded line in a current guide: some approaches have protected sections."
+    },
+    "gearPreset": "alps",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "",
+    "hazards": [
+      "Stonefall, especially below other parties",
+      "Afternoon thunderstorms in summer: start early and be off exposed ground by early afternoon"
+    ],
+    "nearestTown": "Tržič"
+  },
+  "SI-osm474863256": {
+    "difficulty": "green",
+    "difficultyReason": "A short marked path from the hut on Peca to the summit.",
+    "summary": "Kordeževa glava is the highest point of Peca, a massif in the eastern Karawanks on the border with Austria. Legend says King Matjaž sleeps inside the mountain.",
+    "normalRoute": {
+      "start": "Koča na Peci (from Mežica)",
+      "parking": "Parking below Koča na Peci",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2-3",
+      "description": "From the parking area walk up to Koča na Peci, then follow the marked path to the summit. Return the same way."
+    },
+    "gearPreset": "alps",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early and be off exposed ground by early afternoon"
+    ],
+    "nearestTown": "Mežica"
+  },
+  "SI-osm4208908065": {
+    "difficulty": "green",
+    "difficultyReason": "Marked paths along a grassy ridge; steep in places but no technical ground.",
+    "summary": "Veliki vrh is the highest point of Begunjščica, a long grassy ridge in the Karawanks above Begunje and Tržič. It is a popular walk with views over the Julian Alps.",
+    "normalRoute": {
+      "start": "Ljubelj pass or Roblekov dom (from Begunje)",
+      "parking": "Car park at the Ljubelj pass or below Roblekov dom",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "4-5",
+      "description": "From Roblekov dom or the Ljubelj side follow the marked paths onto the ridge and along it to Veliki vrh."
+    },
+    "gearPreset": "alps",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early and be off exposed ground by early afternoon",
+      "Steep grass, slippery when wet"
+    ],
+    "nearestTown": "Tržič"
+  },
+  "SI-osm1594993025": {
+    "difficulty": "yellow",
+    "difficultyReason": "Steep marked paths with rocky sections; the direct routes have protected passages.",
+    "summary": "Raduha is the easternmost high peak of the Kamnik–Savinja Alps, above the Upper Savinja valley. Its summit gives views east into Styria and Carinthia.",
+    "normalRoute": {
+      "start": "Koča na Loki pod Raduho (from Luče) or Koča na Grohatu",
+      "parking": "Parking below the huts (forest roads)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "4-6",
+      "description": "From one of the huts follow the marked path to the summit. Choose the easiest-graded line in a current guide."
+    },
+    "gearPreset": "alps",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "",
+    "hazards": [
+      "Stonefall, especially below other parties",
+      "Afternoon thunderstorms in summer: start early and be off exposed ground by early afternoon"
+    ],
+    "nearestTown": "Luče"
+  },
+  "SI-osm2377793271": {
+    "difficulty": "green",
+    "difficultyReason": "A marked path from the Pokljuka plateau via Blejska koča; straightforward walking.",
+    "summary": "Debela peč is a broad limestone summit on the eastern edge of the Julian Alps, above the Pokljuka plateau. It is a classic viewpoint over Triglav and the Krma valley.",
+    "normalRoute": {
+      "start": "Pokljuka plateau (e.g. Rudno polje or near Lipanca)",
+      "parking": "Car parks on the Pokljuka plateau",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "4-5",
+      "description": "From the Pokljuka plateau walk to Blejska koča na Lipanci, then up the marked path to the summit. Return the same way."
+    },
+    "gearPreset": "alps",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early and be off exposed ground by early afternoon",
+      "Steep drops on the north side of the summit"
+    ],
+    "nearestTown": "Bled"
+  }
+}

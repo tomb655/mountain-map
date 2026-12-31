@@ -77,7 +77,7 @@ async function main() {
   const minM = cfg.minHeightM ?? (cfg.minHeightFt != null ? cfg.minHeightFt * 0.3048 : null);
   const kept = points.filter((pt) => {
     if (minM != null && !(pt.heightM >= minM - 1e-6)) return false;
-    if (cfg.minProminenceM != null && !(pt.prominenceM >= cfg.minProminenceM)) return false;
+    if (cfg.minProminenceM != null && !(pt.prominenceM >= cfg.minProminenceM) && !pt.prominenceUnknownButHigh) return false;
     return true;
   });
   console.log(`  ${kept.length} pass the rule (height >= ${minM ?? "-"} m${cfg.minProminenceM != null ? `, prominence >= ${cfg.minProminenceM} m` : ""})`);

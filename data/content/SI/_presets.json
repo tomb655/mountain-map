@@ -1,0 +1,18 @@
+{
+  "_comment": "Shared gear lists for the Slovenian Alps. Entries add mountain-specific items with gearExtra, which are listed first.",
+  "alps": {
+    "summer": [
+      "Sturdy mountain boots with a stiff sole",
+      "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
+      "Helmet on rocky routes, where stonefall from parties above is common",
+      "Map, and the route description from a current guidebook or the PZS (Alpine Association of Slovenia)",
+      "Food, at least 1.5 litres of water (springs are rare on limestone), sun protection and a head torch"
+    ],
+    "winter": [
+      "Winter mountaineering only: ice axe, crampons, and the skills to use them",
+      "Avalanche transceiver, shovel and probe, and the training to use them",
+      "Check the ARSO avalanche bulletin and mountain forecast",
+      "Most huts are closed outside summer: plan for a much longer day or a winter room"
+    ]
+  }
+}
