@@ -17,14 +17,16 @@ npm run dev
 
 Open http://localhost:5173.
 
-The built data (`public/data/GB.json`) and borders (`public/geo/countries.geojson`) are committed, so the site runs straight away. Two files are git-ignored, and you only need them to **rebuild** data:
+The built data (`public/data/*.json`) and borders (`public/geo/countries.geojson`) are committed, so the site runs straight away. Two files are git-ignored, and you only need them to **rebuild** data:
 
 | File | Needed for | How to get it |
 | --- | --- | --- |
-| `data/raw/DoBIH_v18_6.mdb` | Rebuilding UK data (`node scripts/build-country.js GB`) and the validator's source cross-check | Download **hillmdb.zip** from https://www.hills-database.co.uk/downloads.html and unzip it into `data/raw/` |
+| `data/raw/DoBIH_v18_6.mdb` | Rebuilding UK and Irish data (`node scripts/build-country.js GB` / `IE`) and the validator's source cross-check | Download **hillmdb.zip** from https://www.hills-database.co.uk/downloads.html and unzip it into `data/raw/` |
 | `data/geo/ne_50m_admin_0_countries.geojson` | Rebuilding borders | `npm run geo:download && npm run geo:prepare` |
 
 Without the `.mdb` file, `node scripts/validate.js` can't run its check against the source dataset. Put the file in `data/raw/` first.
+
+Slovenia needs no manual download. Its build and validation fetch OpenStreetMap peaks (cached in `data/cache/overpass-SI.json`) and Copernicus DEM tiles (cached in `data/cache/dem/`, about 150 MB for Slovenia at 30 m). `data/cache/` is git-ignored, so the first validation run on a new computer downloads them.
 
 ---
 
@@ -53,7 +55,20 @@ A local website: an interactive map of the world's mountains.
 
 ---
 
-## 3. Status: v1 (UK) is complete
+## 3. Status
+
+### Session 2 (2026-12-31): Ireland, Slovenia, DEM prominence
+
+Branch `fix/paths-with-spaces` (not yet merged or pushed):
+
+- **Fix:** the scripts failed when the folder name contained a space (`new URL(import.meta.url).pathname` keeps `%20`). They now use `fileURLToPath`.
+- **Ireland (IE), 121 mountains, all drafted** (15 green, 106 yellow, 0 red). The rule is Republic of Ireland summits of 600 m+ with 100 m+ prominence, from DoBIH, any class. Hills lying only in the six NI counties are excluded with the new `excludeCounties` option; border summits such as Cuilcagh stay. The links are Hill Bagging and the Met Éireann mountain forecast. Content is in `data/content/IE/batch-01..06.json` with the `ireland` gear preset.
+- **DEM prominence:** `scripts/lib/dem.js` and `scripts/lib/prominence.js`. This makes OSM countries with a prominence rule usable (see README, "Prominence from the DEM"). It adds one free dev dependency, `geotiff` (MIT), and no paid service or key.
+- **Slovenia (SI), 71 peaks** of 2,000 m+ with 100 m+ DEM prominence, from OSM. **15 are drafted** (3 red, 6 yellow, 6 green). The other 56 are deliberately left undrafted and show as grey "not rated": they are lesser peaks whose routes and grades I could not state confidently, and hribi.net, the main source, blocks automated access. Links are the OSM node and the ARSO mountain forecast.
+- **Wikipedia:** a name-and-position fallback in `fetch-wikipedia-links.js` brings the counts to 262/303 UK (was 248), 78/121 IE and 27/71 SI.
+- `node scripts/validate.js` → **PASS, 0 errors** for GB, IE and SI. `npm run build` and `tsc` pass. Browser-checked: Ireland zooms and shows 121 markers, Carrauntoohil's panel is complete, and the Triglav icon sits on its summit label.
+
+### v1 (UK)
 
 | Step | Status |
 | --- | --- |
@@ -102,14 +117,16 @@ Difficulty counts: **203 green, 88 yellow, 12 red.**
 ## 5. How the code fits together
 
 ```
-data/countries.json              country rules (only GB for now)
+data/countries.json              country rules (GB, IE, SI)
 data/raw/                        source downloads (git-ignored)
 data/content/GB/_presets.json    shared gear lists: "scotland", "lakes", "wales"
 data/content/GB/batch-*.json     content, keyed by id (batch-00-samples … batch-16)
 data/links/GB.json               source page template + weather areas by DoBIH section
 data/links/GB.wikipedia.json     Wikidata-resolved Wikipedia links
 scripts/sources/dobih.js         reads DoBIH .mdb/.csv
-scripts/sources/overpass.js      OSM natural=peak via Overpass (for future countries; caches to data/cache/)
+scripts/sources/overpass.js      OSM natural=peak via Overpass (caches to data/cache/); optional DEM prominence
+scripts/lib/dem.js               Copernicus DEM tiles (AWS Open Data, cached in data/cache/dem/)
+scripts/lib/prominence.js        prominence by the union-find watershed method; matches OSM peaks to DEM summits
 scripts/build-country.js <ISO>   source → rules → merge content/presets/links → public/data/<ISO>.json
 scripts/validate.js [ISO] [--quiet]  schema + source cross-check; exit 1 on any error
 scripts/check-batch.sh           build + validate, hiding "is empty" noise (handy after editing content)
@@ -154,13 +171,16 @@ Full steps and the Alps warning are in README.md, under "Adding a country".
 
 A country turns blue on the world map as soon as it has a config entry, so build its data file before committing the entry.
 
-Ireland would be a natural next country: DoBIH already covers it (country code `I`), so it could reuse the `dobih` adapter instead of OSM.
+For high mountain countries, use `"sourceOptions": { "prominence": "dem" }` (see the `SI` entry). For a big country (Norway, Austria) consider `demResolution: 90`, since the 30 m grid for Slovenia alone is about 22 million cells.
 
 ---
 
 ## 7. Ideas / possible next steps
 
 - Hand-check content against guidebooks and switch entries to `"contentSource": "verified"`.
+- Draft the remaining 56 Slovenian peaks from a guidebook (e.g. the PZS guides or hribi.net, read by hand). Many are "very difficult" (cabled) routes, so check the grades carefully.
+- Northern Ireland: the Mournes and Sperrins have 14 summits of 600 m+ with 100 m+ prominence, but they sit in the UK polygon and the UK rule is 3,000 ft. Decide whether the UK should get a second rule or an "island of Ireland" view.
+- Merge `fix/paths-with-spaces` into `main` and push.
 - Fill in the `null` distance and ascent figures from reliable sources.
 - Add Walkhighlands links by hand: for example an `extraLinks` field per mountain in a content file, which the build already supports.
 - Add the next country (see section 6).
