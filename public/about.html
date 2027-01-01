@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Mountain Map: data, safety and privacy</title>
+    <meta name="description" content="What Mountain Map is, where its peaks, routes and forecasts come from, how to stay safe using it, and how to report a mistake." />
+    <meta name="theme-color" content="#1d4ed8" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 22'%3E%3Cpath d='M12 1.5 L22.5 20.5 H1.5 Z' fill='%2316a34a' stroke='%23111827' stroke-width='1.4'/%3E%3C/svg%3E" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="About Mountain Map" />
+    <meta property="og:description" content="Where the peaks, routes and forecasts come from, and how to use them safely." />
+    <meta property="og:image" content="og-image.png" />
+    <style>
+      :root { --ink: #0f172a; --muted: #475569; --line: #e2e8f0; --blue: #1d4ed8; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); }
+      body { margin: 0; background: #f8fafc; line-height: 1.55; }
+      header { background: #fff; border-bottom: 1px solid var(--line); }
+      .wrap { max-width: 44rem; margin: 0 auto; padding: 0 20px; }
+      header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 14px; padding-bottom: 14px; }
+      .brand { font-weight: 700; color: var(--ink); text-decoration: none; }
+      .open { background: var(--blue); color: #fff; padding: 8px 14px; border-radius: 8px; text-decoration: none; font-weight: 600; }
+      .open:hover { background: #1e40af; }
+      main { padding: 8px 0 48px; }
+      h1 { font-size: 1.7rem; line-height: 1.2; margin: 28px 0 8px; }
+      h2 { font-size: 1.15rem; margin: 32px 0 6px; }
+      p, li { max-width: 40rem; }
+      a { color: var(--blue); }
+      .lead { font-size: 1.08rem; color: var(--muted); margin-top: 0; }
+      .safety { background: #fff7ed; border: 1px solid #fed7aa; border-left: 4px solid #ea580c; border-radius: 8px; padding: 4px 18px; margin: 20px 0; }
+      .safety h2 { margin-top: 14px; }
+      dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 16px; margin: 8px 0; }
+      dt { font-weight: 600; }
+      dd { margin: 0; }
+      @media (max-width: 560px) { dl { grid-template-columns: 1fr; } dd { margin-bottom: 8px; } }
+      footer { color: var(--muted); font-size: 0.9rem; border-top: 1px solid var(--line); padding: 16px 0 32px; }
+      a:focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <a class="brand" href="./"><span aria-hidden="true">⛰ </span>Mountain Map</a>
+        <a class="open" href="./">Open the map</a>
+      </div>
+    </header>
+    <main class="wrap">
+      <h1>About Mountain Map</h1>
+      <p class="lead">A free map of the high peaks of Europe and beyond: how hard each one is, the usual way up, the gear it needs, when to go and the forecast at the summit.</p>
+
+      <div class="safety" role="note">
+        <h2>Use it to plan, not to navigate</h2>
+        <p>Most route descriptions here were <strong>drafted by AI</strong>, and routes marked <strong>“Estimated”</strong> were worked out automatically from map data. Both can be wrong: a grade too low, a path that no longer exists, a glacier that has changed.</p>
+        <ul>
+          <li>Check a current guidebook, a proper map and the local mountain forecast before you go.</li>
+          <li>Ask hut wardens or local guides about conditions. Snow, ice and rockfall change from week to week.</li>
+          <li>Carry a map and compass, or a device with offline maps and a spare battery. Don't rely on this site on the hill.</li>
+          <li>If a route is beyond your experience, hire a certified mountain guide.</li>
+        </ul>
+        <p>The summit forecast is a computer model for the summit's height, not an official mountain forecast.</p>
+      </div>
+
+      <h2>How to use it</h2>
+      <ul>
+        <li>Pick a country on the world map, or search for a peak by name.</li>
+        <li>Use <strong>Filters</strong> to find peaks for your day: difficulty, height, time, month and the gear you'll carry.</li>
+        <li>Open a peak for its route, gear, hazards and forecast. <strong>Print route card</strong> gives you a one-page summary.</li>
+        <li>Tick peaks you've climbed, and add peaks to a <strong>trip</strong> to see them together and share them as one link.</li>
+        <li>Countries and map areas you've opened keep working with no signal. On a phone, add the site to your home screen.</li>
+      </ul>
+
+      <h2>Where the information comes from</h2>
+      <dl>
+        <dt>Peaks</dt>
+        <dd><a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors (ODbL). UK and Irish hills come from the <a href="https://www.hills-database.co.uk">Database of British and Irish Hills</a> (CC BY 4.0). Each country's rule for which peaks are included is shown in its list.</dd>
+        <dt>Prominence and estimates</dt>
+        <dd><a href="https://registry.opendata.aws/copernicus-dem/">Copernicus DEM</a> elevation data (© DLR, Airbus; EU/ESA). Estimated routes are the shortest mapped path from a road, car park or lift, out and back.</dd>
+        <dt>Grades</dt>
+        <dd>Route grades listed on <a href="https://www.camptocamp.org">Camptocamp</a> (CC BY-SA) help set difficulty where they exist.</dd>
+        <dt>Routes and gear</dt>
+        <dd>Drafted by AI from the sources above and general knowledge, and marked “AI-drafted”. Fields we weren't sure about are left empty rather than guessed.</dd>
+        <dt>Map</dt>
+        <dd><a href="https://opentopomap.org">OpenTopoMap</a> (CC BY-SA), with borders from <a href="https://www.naturalearthdata.com">Natural Earth</a>.</dd>
+        <dt>Forecast</dt>
+        <dd><a href="https://open-meteo.com">Open-Meteo</a> (CC BY 4.0).</dd>
+      </dl>
+
+      <h2>Found a mistake?</h2>
+      <p>Open the peak and choose <strong>Report a problem</strong>. It opens a short form on GitHub with the peak already filled in (you'll need a free GitHub account). You can also <a href="https://github.com/tomb655/mountain-map/issues/new/choose">open a report directly</a>.</p>
+
+      <h2>Privacy</h2>
+      <p>No accounts, no cookies, no ads and no tracking. Your filters, climbed peaks and trip are saved only in your own browser; export your climbed list from Filters to back it up. To show a forecast, the browser asks Open-Meteo for the weather at that summit's coordinates. Map tiles come from OpenTopoMap.</p>
+
+      <h2>The code</h2>
+      <p>Mountain Map is open source: <a href="https://github.com/tomb655/mountain-map">github.com/tomb655/mountain-map</a>.</p>
+    </main>
+    <footer>
+      <div class="wrap"><a href="./">Back to the map</a></div>
+    </footer>
+  </body>
+</html>

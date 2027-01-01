@@ -14,6 +14,8 @@ export interface PanelContext {
   position?: { index: number; total: number };
   /** Shareable link to this peak. */
   shareUrl: string;
+  /** Where "Report a problem" goes. */
+  reportUrl?: string;
   /** Extra HTML for the header (e.g. the climbed toggle). */
   headerExtra?: string;
   /** Extra HTML section after the hazards (e.g. nearby peaks). */
@@ -144,10 +146,13 @@ export function openPanel(m: Mountain, ctx: PanelContext, opts: { focus?: boolea
       <button type="button" class="act" data-copy="${esc(ctx.shareUrl)}" data-share="1">Copy link</button>
       <button type="button" class="act" data-print="1">Print route card</button>
     </div>
-    <p class="print-only print-link">Online: ${esc(ctx.shareUrl)}<br>Printed ${esc(new Date().toLocaleDateString(undefined, { day: "numeric", month: "long", year: "numeric" }))} from Mountain Map. Check conditions and a mountain forecast before you go.</p>
+    <p class="print-only print-link"><span class="print-qr" data-qr="${esc(ctx.shareUrl)}" role="img" aria-label="QR code for this page"></span>Online: ${esc(ctx.shareUrl)}<br>Printed ${esc(new Date().toLocaleDateString(undefined, { day: "numeric", month: "long", year: "numeric" }))} from Mountain Map. Check conditions and a mountain forecast before you go.</p>
 
     <div class="disclaimer" role="note">
       ${disclaimer}
+      <p class="disclaimer-links">
+        ${ctx.reportUrl ? `<a href="${esc(ctx.reportUrl)}" target="_blank" rel="noopener">Report a problem<span class="sr-only"> with ${esc(m.name)} (opens GitHub)</span></a> · ` : ""}<a href="${import.meta.env.BASE_URL}about.html">About this data</a>
+      </p>
     </div>
 
     <div class="units" role="group" aria-label="Units">

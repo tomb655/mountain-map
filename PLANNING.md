@@ -106,15 +106,28 @@ Fourth batch (branch `claude/round-four`):
 - [x] Offline and installable (`public/sw.js`, manifest, icons)
 - [x] Screen-reader names reviewed from the accessibility tree and cleaned up
 
+Fifth batch (branch `claude/round-five`):
+
+- [x] Published on GitHub Pages: https://tomb655.github.io/mountain-map/ (`npm run deploy` from an up-to-date main)
+- [x] A page per peak and country (`deploy/pages.mjs`, run by `npm run deploy`) with title, description, preview tags and picture (`public/og-image.png`), plus `sitemap.xml`; Copy link shares the peak's page
+- [x] About, data sources, safety and privacy page (`public/about.html`)
+- [x] Report a problem: a GitHub issue form with the peak filled in (`.github/ISSUE_TEMPLATE/peak-problem.yml`)
+- [x] Trips: add peaks, reorder, see them numbered on the map, share as `#/trip?p=…`, print
+- [x] QR code on printed route cards and trips (uqr, loaded on first use)
+- [x] Split data for IT, AT, CH, FR is live
+
 Still to do:
 
 - [ ] A listen-through with a real screen reader. The names are checked from the accessibility tree, but VoiceOver itself couldn't be driven here
-- [x] Published on GitHub Pages: https://tomb655.github.io/mountain-map/ (`npm run deploy` from an up-to-date main)
-- [ ] Switch big countries to split files once the data build writes them (no front-end change needed)
-- [ ] A QR code on the printed card (needs a small QR encoder)
-- [ ] Elevation profiles (needs route geometry); photos
+- [ ] Switch on the workflows in `deploy/github-workflows/` (tests on every PR, publish on every merge): needs `gh auth refresh -h github.com -s workflow`
+- [ ] Submit `https://tomb655.github.io/mountain-map/sitemap.xml` in Google Search Console (needs the owner's Google account); a project site can't have its own robots.txt
+- [ ] Route line and elevation profile, link kinds, photos: asked of the data build (below)
 
 ## Requests for the data build
+
+- **Route line** (asked 2027-01-01): `route.line: [[lat, lon, eleM], …]` in the full record (not the lite file), simplified to about 10 m, for a line on the map and an elevation profile.
+- **Link `kind`**: `"guidebook" | "hut" | "webcam" | "forecast" | "wiki" | "other"` on each link.
+- **Photo**, optional: `photo: {url, thumb, author, license, page}` from Wikimedia Commons (Wikidata P18), attribution-only licences.
 
 - **`public/data/index.json`**: one row per peak across all countries: `{id, name, region, iso, heightM, heightFt, difficulty}`. Search uses it when present; without it, search covers only countries already opened.
 - **`peakCount`** (and optionally `groupName`, `area`) in `countries.json`, for the world card.
@@ -125,6 +138,7 @@ Still to do:
 
 - `window.mountainMap` exposes `map`, `enterCountry`, `backToWorld`, `markerById` and `configByIso` for automated checks.
 - Tests: `npm test` (unit and data contract, Node's own runner) and `npm run test:e2e` (Playwright; first run `npx playwright install chromium`).
+- Peak pages: `deploy/pages.mjs` copies the built `index.html` for each peak (`/p/<id>/`) and country (`/c/<ISO>/`), so chat apps and search engines (which don't run the app or read the `#` part) see that peak. `src/router.ts` `adoptPathRoute` turns such an address back into the usual hash route.
 - Publishing: `npm run deploy` builds with the `/mountain-map/` base and force-pushes `dist/` as the only commit on `gh-pages`. Run it after merging to main; GitHub updates the site a minute or two later.
 - The service worker only registers in the built site. After changing `public/sw.js`, bump its `VERSION` so old caches are cleared.
 - localStorage keys: `mountain-map-filters-v1`, `mountain-map-list-v1`, `mountain-map-units-v1`, `mountain-map-climbed-v1`, `mountain-map-climbed-filter-v1`, `mountain-map-countries-hidden-v1`.

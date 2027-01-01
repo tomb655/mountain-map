@@ -3,7 +3,7 @@
 // - country and peak data: saved copy straight away, refreshed in the background;
 // - map tiles you've looked at: saved copy first (at most MAX_TILES, oldest dropped first).
 // Nothing is downloaded in advance, and the forecast is never cached.
-const VERSION = "v2";
+const VERSION = "v3";
 const SHELL = `shell-${VERSION}`;
 const DATA = `data-${VERSION}`;
 const TILES = `tiles-${VERSION}`;
@@ -51,13 +51,31 @@ self.addEventListener("fetch", (event) => {
   if (url.origin !== self.location.origin) return; // forecast and other sites: straight to the network
 
   if (req.mode === "navigate") {
-    event.respondWith(networkFirst(req, SHELL, new URL("./", self.registration.scope).href));
+    event.respondWith(page(req));
   } else if (url.pathname.includes("/data/") || url.pathname.includes("/geo/")) {
     event.respondWith(staleWhileRevalidate(event, req, DATA));
   } else {
     event.respondWith(networkFirst(req, SHELL));
   }
 });
+
+// Pages: the network first. The map's own page is kept for offline use; a peak or country page
+// (/p/<id>/, /c/<ISO>/) is the same app, so offline it falls back to the saved map page, which then
+// opens that peak.
+async function page(req) {
+  const root = new URL("./", self.registration.scope).href;
+  const cache = await caches.open(SHELL);
+  const isRoot = new URL(req.url).pathname === new URL(root).pathname;
+  try {
+    const res = await fetch(req);
+    if (res.ok && isRoot) await cache.put(root, res.clone());
+    return res;
+  } catch (err) {
+    const hit = (await cache.match(req)) ?? (await cache.match(root));
+    if (hit) return hit;
+    throw err;
+  }
+}
 
 async function networkFirst(req, cacheName, fallbackKey) {
   const cache = await caches.open(cacheName);

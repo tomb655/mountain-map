@@ -1,7 +1,7 @@
 // Unit tests for the parts of the front end that don't need a browser. Run: npm test
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { parseHash, buildHash } from "../src/router.ts";
+import { parseHash, buildHash, routeFromPath } from "../src/router.ts";
 import { esc, normalise, distanceKm, maxHoursOf } from "../src/util.ts";
 import { areaOf, AREA_ORDER } from "../src/continents.ts";
 
@@ -67,4 +67,16 @@ test("areaOf: continent table, override, and fallback", () => {
   assert.equal(areaOf("CH", "Alps"), "Alps");
   assert.equal(areaOf("ZZ"), "Other", "unknown codes go under Other, sorted last");
   assert.ok(!AREA_ORDER.includes("Other"));
+});
+
+test("router: peak and country pages become routes", () => {
+  const peak = routeFromPath("/p/CH-osm365064161/");
+  assert.equal(peak?.iso, "CH");
+  assert.equal(peak?.peakId, "CH-osm365064161");
+  assert.equal(routeFromPath("/p/GB-278/index.html")?.peakId, "GB-278");
+  const country = routeFromPath("/c/it/");
+  assert.equal(country?.iso, "IT");
+  assert.equal(country?.peakId, null);
+  assert.equal(routeFromPath("/"), null);
+  assert.equal(routeFromPath("/about.html"), null);
 });
