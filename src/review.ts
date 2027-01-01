@@ -149,6 +149,22 @@ export function initReview(api: ReviewApi) {
       render();
     }
   });
-  document.addEventListener("mm:change", render);
+  // On a phone the floating bar would cover the toolbar and the peak's sheet, so while a peak is open it
+  // sits inside the sheet, above the peak's details. Desktop keeps the floating bar.
+  const phone = matchMedia("(max-width: 720px)");
+  const place = () => {
+    if (!bar.isConnected && !document.body.classList.contains("reviewing")) return; // stopped
+    const panel = document.getElementById("panel");
+    const body = document.getElementById("panel-body");
+    if (phone.matches && api.peak() && panel && body) {
+      if (bar.nextElementSibling !== body) panel.insertBefore(bar, body);
+    } else if (bar.parentElement !== document.body) document.body.append(bar);
+  };
+  phone.addEventListener("change", place);
+  document.addEventListener("mm:change", () => {
+    place();
+    render();
+  });
+  place();
   render();
 }

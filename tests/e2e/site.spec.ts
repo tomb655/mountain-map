@@ -517,3 +517,20 @@ test("browse by range: pick a range to list just its peaks and frame them on the
   await sel.selectOption("");
   await expect(page.locator("#list-count")).toHaveText(/^[\d,]+ peaks$/);
 });
+
+test("@phone the satellite switch sits where the map shows, and the checking bar moves into the peak sheet", async ({ page }) => {
+  await page.goto("/");
+  const toggle = page.locator("#base-toggle");
+  await expect(toggle).toBeVisible();
+  const world = await toggle.boundingBox();
+  expect(world!.y).toBeLessThan(200); // top right, not behind the bottom card
+  await toggle.click();
+  await expect(page.locator("body")).toHaveClass(/satellite/);
+  await expect(toggle).toHaveAttribute("aria-label", "Switch to the topographic map");
+
+  await page.goto("/?review#/GB/GB-278");
+  await expect(page.locator("#panel-title")).toHaveText(/Ben Nevis/);
+  await expect(page.locator("#panel > #review")).toBeVisible();
+  await page.locator("#panel-close").click();
+  await expect(page.locator("body > #review")).toBeVisible();
+});

@@ -568,6 +568,54 @@ const isPhone = () => window.matchMedia("(max-width: 720px)").matches;
 const panelEl = document.getElementById("panel")!;
 const listEl = document.getElementById("list")!;
 
+// Phone only: the map/satellite switch floats at the top right of the part of the map that shows, just
+// below the toolbar (and the country card when it is at the top), and hides when a sheet leaves no room.
+// Desktop keeps it at the bottom left, placed by Leaflet.
+function placeBaseToggle() {
+  const b = document.getElementById("base-toggle");
+  if (!b) return;
+  if (!isPhone()) {
+    b.style.top = "";
+    b.style.visibility = "";
+    return;
+  }
+  const bottomOf = (el: Element | null) => (el && (el as HTMLElement).offsetWidth ? el.getBoundingClientRect().bottom : 0);
+  const status = document.getElementById("status");
+  const statusBox = status?.getBoundingClientRect();
+  const statusOnTop = statusBox && statusBox.height && statusBox.top < window.innerHeight / 2;
+  const top = Math.max(bottomOf(document.getElementById("toolbar")), statusOnTop ? statusBox.bottom : 0) + 10;
+  // The highest top edge of anything covering the lower part of the screen (sheets, the bottom card).
+  let floor = window.innerHeight;
+  for (const el of [panelEl, listEl, document.getElementById("trip"), statusOnTop ? null : status]) {
+    if (!el || !(el as HTMLElement).offsetWidth) continue;
+    const r = el.getBoundingClientRect();
+    if (r.top < window.innerHeight && r.bottom > 0) floor = Math.min(floor, r.top);
+  }
+  b.style.top = `${Math.round(top)}px`;
+  b.style.visibility = floor - top >= 52 ? "" : "hidden";
+}
+{
+  let queued = false;
+  const queue = () => {
+    if (queued) return;
+    queued = true;
+    requestAnimationFrame(() => {
+      queued = false;
+      placeBaseToggle();
+    });
+  };
+  const watched = ["toolbar", "status", "panel", "list", "trip"].map((id) => document.getElementById(id)).filter(Boolean) as HTMLElement[];
+  const ro = new ResizeObserver(queue);
+  const mo = new MutationObserver(queue);
+  for (const el of watched) {
+    ro.observe(el);
+    mo.observe(el, { attributes: true, attributeFilter: ["class", "hidden", "style"] });
+  }
+  document.addEventListener("transitionend", queue);
+  window.addEventListener("resize", queue);
+  queue();
+}
+
 /** Space taken by the toolbar, list and panel, so fits and flights land in the part of the map you can see. */
 function viewPadding(): { paddingTopLeft: L.PointTuple; paddingBottomRight: L.PointTuple } {
   let top = (document.getElementById("toolbar")?.offsetHeight ?? 0) + 24;
