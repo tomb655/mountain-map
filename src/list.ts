@@ -5,6 +5,7 @@ import { DIFFICULTIES, type Mountain } from "./types";
 import { DIFFICULTY_NAME } from "./icons";
 import { passes } from "./filters";
 import { esc, normalise } from "./util";
+import { height } from "./units";
 
 type SortKey = "height" | "name" | "prominence" | "difficulty";
 const SORTS: Record<SortKey, { label: string; cmp: (a: Mountain, b: Mountain) => number }> = {
@@ -151,7 +152,7 @@ export function refreshList() {
         `<span class="swatch ${d}${est ? " est-swatch" : ""}" title="${m.difficulty ? DIFFICULTY_NAME[m.difficulty] : "Not rated"}"></span>` +
         `<span class="nm"><span class="name">${esc(m.name)}</span><span class="rg">${esc(m.region)}</span></span>` +
         extraRow(m) +
-        `<span class="ht">${m.heightM.toLocaleString("en-GB")} m</span></button></li>`
+        `<span class="ht">${height(m.heightM, m.heightFt)}</span></button></li>`
       );
     })
     .join("");

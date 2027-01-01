@@ -7,9 +7,9 @@ import countryConfigs from "../data/countries.json";
 import { DIFFICULTIES, type CountryConfig, type Mountain } from "./types";
 import { peakIcon, DIFFICULTY_LABEL, DIFFICULTY_NAME, DIFFICULTY_COLOUR } from "./icons";
 import { initFilters, passes, setCountry, resetFilters, closeFilters, toParams, fromParams } from "./filters";
-import { openPanel, closePanel, setOnUserClose } from "./panel";
-import { parseHash, buildHash, type Route } from "./router";
-import { initList, setListData, refreshList, setActive } from "./list";
+import { openPanel, closePanel, setPanelHandlers } from "./panel";
+import { parseHash, buildHash, urlFor, type Route } from "./router";
+import { initList, setListData, refreshList, setActive, orderedPeaks } from "./list";
 import { esc, normalise } from "./util";
 
 const configs = countryConfigs as CountryConfig[];
@@ -206,7 +206,7 @@ function renderMarkers(list: Mountain[]) {
     const marker = L.marker([m.lat, m.lon], { icon: peakIcon(diff, est), title: m.name, riseOnHover: true });
     diffOfMarker.set(marker, diff ?? "none");
     marker.bindTooltip(`${m.name} · ${m.heightM} m${est ? " · estimated" : ""}`, { direction: "top", offset: [0, -14] });
-    marker.on("click", () => showPeak(m));
+    marker.on("click", () => showPeak(m, { focus: true }));
     markerById.set(m.id, marker);
     markers.push(marker);
   }
@@ -280,17 +280,17 @@ async function selectMountain(m: Mountain, iso: string) {
   searchInput.value = m.name;
   searchInput.blur();
   if (currentIso !== iso) await enterCountry(iso, null, { fit: false });
-  focusPeak(m);
+  focusPeak(m, { focus: true });
   syncUrl("push");
 }
 
 /** Fly to a peak and open its panel, clearing the filters if they hide it. */
-function focusPeak(m: Mountain) {
+function focusPeak(m: Mountain, opts: { focus?: boolean } = {}) {
   if (!passes(m)) {
     resetFilters();
     flashStatus(`Filters cleared to show ${m.name}.`);
   }
-  showPeak(m, { push: false });
+  showPeak(m, { push: false, focus: opts.focus });
   flyToVisible(L.latLng(m.lat, m.lon), Math.max(map.getZoom(), 13));
   const marker = markerById.get(m.id);
   map.once("moveend", () => {
@@ -334,7 +334,7 @@ function zoomToResults() {
 
 initList({
   onSelect: (m) => {
-    focusPeak(m);
+    focusPeak(m, { focus: true });
     syncUrl("push");
   },
   getBounds: () => (currentIso ? map.getBounds() : null),
@@ -344,12 +344,38 @@ map.on("moveend", () => {
 });
 
 // ---------- Peak panel + URL ----------
-function showPeak(m: Mountain, opts: { push?: boolean } = {}) {
+function showPeak(m: Mountain, opts: { push?: boolean; focus?: boolean; keepScroll?: boolean } = {}) {
   currentPeak = m;
   setActive(m.id);
-  openPanel(m, attributionFor(m.id));
+  const order = orderedPeaks();
+  const index = order.findIndex((x) => x.id === m.id);
+  openPanel(
+    m,
+    {
+      attribution: attributionFor(m.id),
+      position: index >= 0 ? { index, total: order.length } : undefined,
+      shareUrl: urlFor({ iso: currentIso, peakId: m.id, params: toParams() }),
+    },
+    { focus: opts.focus, keepScroll: opts.keepScroll },
+  );
   updateTitle();
   if (opts.push !== false) syncUrl("push");
+}
+
+/** Previous/next peak in the list's order (filters and sort). */
+function stepPeak(delta: number) {
+  if (!currentPeak) return;
+  const order = orderedPeaks();
+  const next = order[order.findIndex((x) => x.id === currentPeak!.id) + delta];
+  if (!next) return;
+  focusPeak(next);
+  syncUrl("push");
+  // Keep keyboard focus on the button that was used (the nav is re-rendered).
+  if (document.activeElement === document.body || !document.activeElement?.isConnected)
+    (
+      document.querySelector<HTMLElement>(`#panel-nav button[data-step="${delta}"]:not([disabled])`) ??
+      document.querySelector<HTMLElement>("#panel-title")
+    )?.focus();
 }
 
 function hidePeak(opts: { sync?: boolean } = {}) {
@@ -360,7 +386,21 @@ function hidePeak(opts: { sync?: boolean } = {}) {
   updateTitle();
   if (opts.sync !== false) syncUrl("push");
 }
-setOnUserClose(() => hidePeak());
+setPanelHandlers({ onClose: () => hidePeak(), onStep: stepPeak });
+
+window.addEventListener("unitschange", () => {
+  if (currentPeak) showPeak(currentPeak, { push: false, keepScroll: true });
+  refreshList();
+});
+
+// ← / → step through peaks while the panel is open (not while typing, or while the map has focus for panning).
+document.addEventListener("keydown", (e) => {
+  if (!currentPeak || (e.key !== "ArrowLeft" && e.key !== "ArrowRight") || e.altKey || e.ctrlKey || e.metaKey) return;
+  const t = e.target as HTMLElement;
+  if (t instanceof Element && t.closest("input, select, textarea, #map, #list-items")) return;
+  e.preventDefault();
+  stepPeak(e.key === "ArrowLeft" ? -1 : 1);
+});
 
 function updateTitle() {
   const country = currentIso ? configByIso.get(currentIso)?.name : null;
@@ -390,9 +430,9 @@ async function applyRoute(r: Route) {
       else hidePeak();
       return;
     }
-    if (currentIso !== r.iso) await enterCountry(r.iso, null, { fit: !r.peakId });
+    const m = r.peakId ? (await loadMountains(r.iso)).find((x) => x.id === r.peakId) : null;
+    if (currentIso !== r.iso) await enterCountry(r.iso, null, { fit: !m });
     fromParams(r.params);
-    const m = r.peakId ? mountainsByIso.get(r.iso)?.find((x) => x.id === r.peakId) : null;
     if (m) {
       if (currentPeak?.id !== m.id) focusPeak(m);
     } else hidePeak();
