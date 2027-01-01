@@ -243,3 +243,25 @@ test("the interface can be switched to German; route text stays English", async 
   await expect(page.locator("#filters legend").first()).toHaveText("Schwierigkeit (Sommer)");
   await expect(page.locator("#filters-done")).toHaveText(/Gipfel zeigen/);
 });
+
+test("a peak photo shows with its credit; links are grouped by kind", async ({ page }) => {
+  await page.route(/\/data\/CH\.details-\d+\.json/, async (r) => {
+    const res = await r.fetch();
+    const json = await res.json();
+    const m = json["CH-osm365064161"];
+    if (m) {
+      m.photo = { url: "https://upload.wikimedia.org/wikipedia/commons/8/89/Breithorn.jpg", author: "A. Climber.", license: "CC BY 4.0", page: "https://commons.wikimedia.org/wiki/File:Breithorn.jpg" };
+      m.links = [
+        { label: "Routes on Camptocamp", url: "https://www.camptocamp.org/", kind: "guidebook" },
+        { label: "Mountain forecast (MeteoSwiss)", url: "https://www.meteoswiss.admin.ch/", kind: "forecast" },
+      ];
+    }
+    await r.fulfill({ response: res, json });
+  });
+  await page.route("https://upload.wikimedia.org/**", (r) => r.fulfill({ status: 200, contentType: "image/svg+xml", body: '<svg xmlns="http://www.w3.org/2000/svg" width="500" height="300"><rect width="500" height="300" fill="#8ab"/></svg>' }));
+  await page.goto("/#/CH/CH-osm365064161");
+  await expect(page.locator(".peak-photo img")).toHaveAttribute("src", /\/thumb\/8\/89\/Breithorn\.jpg\/500px-Breithorn\.jpg$/);
+  await expect(page.getByRole("link", { name: "Photo: A. Climber, CC BY 4.0" })).toHaveAttribute("href", /File:Breithorn\.jpg/);
+  await expect(page.getByRole("link", { name: "Mountain forecast", exact: true })).toHaveAttribute("href", /meteoswiss/);
+  await expect(page.locator(".link-group")).toHaveText(["Guidebooks and route reports", "Weather"]);
+});

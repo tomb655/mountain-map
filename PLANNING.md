@@ -121,7 +121,8 @@ Still to do:
 - [ ] A listen-through with a real screen reader. The names are checked from the accessibility tree, but VoiceOver itself couldn't be driven here
 - [ ] Switch on the workflows in `deploy/github-workflows/` (tests on every PR, publish on every merge): needs `gh auth refresh -h github.com -s workflow`
 - [ ] Submit `https://tomb655.github.io/mountain-map/sitemap.xml` in Google Search Console (needs the owner's Google account); a project site can't have its own robots.txt
-- [ ] Link kinds and photos: asked of the data build (below)
+- [x] Link kinds and photos (from data PR #13): the forecast and Wikipedia buttons use `kind`, the Links section is grouped by kind, and a peak's photo shows under the buttons with its credit. Commons only serves standard thumbnail widths (500 and 960 work, 640 is refused), so the panel builds a 500 px `/thumb/` address from the full file
+- [x] Route lines checked with the real data: drawn, profiled and exported for the 10,429 peaks that have one
 
 Sixth batch (branch `claude/round-six`):
 

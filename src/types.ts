@@ -18,6 +18,18 @@ export interface NormalRoute {
 export interface Link {
   label: string;
   url: string;
+  /** Optional: what the link is, so the panel can pick the forecast and group the rest. */
+  kind?: "forecast" | "wiki" | "guidebook" | "hut" | "webcam" | "other";
+}
+
+/** Optional: a photo of the peak from Wikimedia Commons, with its credit. */
+export interface Photo {
+  url: string;
+  thumb?: string;
+  author?: string;
+  license?: string;
+  /** The file's page on Commons, for the credit link. */
+  page?: string;
 }
 
 export interface Mountain {
@@ -46,6 +58,8 @@ export interface Mountain {
   estimated?: ("distanceKm" | "ascentM" | "typicalHours")[];
   /** What the estimate is, e.g. "Shortest mapped route from Lisleibane, out and back". */
   estimateBasis?: string;
+  /** Optional, full records only. */
+  photo?: Photo;
   /**
    * Optional, full records only: the estimated route as [lat, lon, eleM] points, summit last, simplified
    * to about 10 m. Drawn on the map with an elevation profile, and exported as a GPX track.

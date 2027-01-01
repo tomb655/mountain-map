@@ -3,7 +3,9 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync, existsSync } from "node:fs";
-import { maxHoursOf } from "../src/util.ts";
+import { maxHoursOf, distanceKm } from "../src/util.ts";
+
+const LINK_KINDS = new Set(["forecast", "wiki", "guidebook", "hut", "webcam", "other"]);
 
 const dir = new URL("../public/data/", import.meta.url);
 const DIFF = new Set(["easy", "moderate", "challenging", "serious", "technical", null, undefined]);
@@ -34,6 +36,14 @@ for (const f of files) {
       if (!(m.heightM > 0)) p("no heightM");
       if (!DIFF.has(m.difficulty)) p(`unknown difficulty ${m.difficulty}`);
       if (!Array.isArray(m.links)) p("links is not an array");
+      // Optional fields: fine to leave out, but must have the right shape when present.
+      for (const l of m.links ?? []) if (l.kind != null && !LINK_KINDS.has(l.kind)) p(`unknown link kind ${l.kind}`);
+      const line = m.route?.line;
+      if (line != null) {
+        if (!Array.isArray(line) || line.length < 2 || line.some((q: unknown) => !Array.isArray(q) || q.length !== 3 || q.some((v) => typeof v !== "number"))) p("route.line must be [[lat, lon, eleM], ...] with 2+ points");
+        else if (distanceKm({ lat: line.at(-1)[0], lon: line.at(-1)[1] }, m) > 0.5) p("route.line should end at the summit");
+      }
+      if (m.photo != null && !/^https:\/\//.test(m.photo.url ?? "")) p("photo.url must be https");
       const th = m.normalRoute?.typicalHours;
       // Plain notes ("Closed to climbing") are fine: those peaks just drop out under a time limit.
       // A time the filter can't read is not.
