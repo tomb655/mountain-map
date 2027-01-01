@@ -273,6 +273,29 @@
       "km": 10.6
     }
   },
+  "TR-osm2608015053": {
+    "status": "ok",
+    "oneWayKm": 5.74,
+    "distanceKm": 11.5,
+    "ascentM": 1476,
+    "startElevationM": 2773,
+    "start": {
+      "kind": "lift",
+      "name": "11 - Zumrut tesisi",
+      "parking": "",
+      "lat": 38.53317,
+      "lon": 35.49347
+    },
+    "offPathM": 100,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Çomaklı",
+      "place": "village",
+      "km": 10.6
+    }
+  },
   "TR-osm6364348149": {
     "status": "ok",
     "oneWayKm": 3.63,
@@ -1463,29 +1486,6 @@
       "km": 6.9
     }
   },
-  "TR-osm10658871775": {
-    "status": "ok",
-    "oneWayKm": 0.99,
-    "distanceKm": 2,
-    "ascentM": 221,
-    "startElevationM": 3322,
-    "start": {
-      "kind": "road",
-      "name": "",
-      "parking": "",
-      "lat": 38.24045,
-      "lon": 44.39031
-    },
-    "offPathM": 360,
-    "gapsM": 0,
-    "maxSac": 0,
-    "viaFerrata": false,
-    "nearestPlace": {
-      "name": "Özpınar",
-      "place": "village",
-      "km": 7.1
-    }
-  },
   "TR-osm3207462720": {
     "status": "no-path",
     "nearestPlace": {
@@ -1909,14 +1909,6 @@
       "km": 0.2
     }
   },
-  "TR-osm8679922527": {
-    "status": "no-path",
-    "nearestPlace": {
-      "name": "کوران",
-      "place": "village",
-      "km": 5.4
-    }
-  },
   "TR-osm7312123628": {
     "status": "no-path",
     "nearestPlace": {
@@ -2174,29 +2166,6 @@
       "km": 5.8
     }
   },
-  "TR-osm8667824067": {
-    "status": "ok",
-    "oneWayKm": 1.09,
-    "distanceKm": 2.2,
-    "ascentM": 572,
-    "startElevationM": 2710,
-    "start": {
-      "kind": "road",
-      "name": "",
-      "parking": "",
-      "lat": 37.2299,
-      "lon": 44.77156
-    },
-    "offPathM": 1091,
-    "gapsM": 0,
-    "maxSac": 0,
-    "viaFerrata": false,
-    "nearestPlace": {
-      "name": "Alan",
-      "place": "village",
-      "km": 8
-    }
-  },
   "TR-osm2309684477": {
     "status": "no-path",
     "nearestPlace": {
@@ -2234,14 +2203,6 @@
       "name": "Dibekkaya",
       "place": "village",
       "km": 6.4
-    }
-  },
-  "TR-osm8424848677": {
-    "status": "no-path",
-    "nearestPlace": {
-      "name": "Alan",
-      "place": "village",
-      "km": 4.4
     }
   },
   "TR-osm2041723303": {
@@ -2344,52 +2305,6 @@
       "name": "Altıparmak",
       "place": "village",
       "km": 5.6
-    }
-  },
-  "TR-osm3506860807": {
-    "status": "ok",
-    "oneWayKm": 0.56,
-    "distanceKm": 1.1,
-    "ascentM": 148,
-    "startElevationM": 3094,
-    "start": {
-      "kind": "road",
-      "name": "",
-      "parking": "",
-      "lat": 38.36652,
-      "lon": 44.46344
-    },
-    "offPathM": 565,
-    "gapsM": 0,
-    "maxSac": 0,
-    "viaFerrata": false,
-    "nearestPlace": {
-      "name": "Kaşkol",
-      "place": "village",
-      "km": 3.8
-    }
-  },
-  "TR-osm10658871773": {
-    "status": "ok",
-    "oneWayKm": 0.49,
-    "distanceKm": 1,
-    "ascentM": 146,
-    "startElevationM": 3109,
-    "start": {
-      "kind": "road",
-      "name": "",
-      "parking": "",
-      "lat": 37.32908,
-      "lon": 44.77076
-    },
-    "offPathM": 487,
-    "gapsM": 0,
-    "maxSac": 0,
-    "viaFerrata": false,
-    "nearestPlace": {
-      "name": "Alan",
-      "place": "village",
-      "km": 3.5
     }
   },
   "TR-osm2517613906": {
@@ -2720,29 +2635,6 @@
       "km": 4.8
     }
   },
-  "TR-osm8741291195": {
-    "status": "ok",
-    "oneWayKm": 0.35,
-    "distanceKm": 0.7,
-    "ascentM": 150,
-    "startElevationM": 2978,
-    "start": {
-      "kind": "road",
-      "name": "",
-      "parking": "",
-      "lat": 37.88137,
-      "lon": 44.23673
-    },
-    "offPathM": 353,
-    "gapsM": 0,
-    "maxSac": 0,
-    "viaFerrata": false,
-    "nearestPlace": {
-      "name": "قلعه رش بالا",
-      "place": "village",
-      "km": 4.5
-    }
-  },
   "TR-osm2309684581": {
     "status": "no-path",
     "nearestPlace": {
@@ -2873,29 +2765,6 @@
       "name": "Koçköy",
       "place": "village",
       "km": 4
-    }
-  },
-  "TR-osm13511779918": {
-    "status": "ok",
-    "oneWayKm": 0.04,
-    "distanceKm": 0.1,
-    "ascentM": 18,
-    "startElevationM": 3067,
-    "start": {
-      "kind": "road",
-      "name": "",
-      "parking": "",
-      "lat": 39.09416,
-      "lon": 44.22411
-    },
-    "offPathM": 41,
-    "gapsM": 0,
-    "maxSac": 0,
-    "viaFerrata": false,
-    "nearestPlace": {
-      "name": "سگریک",
-      "place": "village",
-      "km": 3.3
     }
   },
   "TR-osm2451265656": {
@@ -3200,29 +3069,6 @@
       "name": "Kızılmezraa",
       "place": "village",
       "km": 0.1
-    }
-  },
-  "TR-osm8668932400": {
-    "status": "ok",
-    "oneWayKm": 5.44,
-    "distanceKm": 10.9,
-    "ascentM": 509,
-    "startElevationM": 2559,
-    "start": {
-      "kind": "road",
-      "name": "",
-      "parking": "",
-      "lat": 41.11784,
-      "lon": 43.51004
-    },
-    "offPathM": 641,
-    "gapsM": 0,
-    "maxSac": 0,
-    "viaFerrata": false,
-    "nearestPlace": {
-      "name": "Ոսկեհասկ",
-      "place": "village",
-      "km": 10.3
     }
   },
   "TR-osm2322750896": {

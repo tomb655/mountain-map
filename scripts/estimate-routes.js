@@ -203,6 +203,10 @@ async function main() {
       profile.push(m.heightM);
       const { up, down } = climbs(profile);
       const startEl = profile[0];
+      // The route as drawn on the map: start to summit, [lat, lon, eleM], simplified to about 10 m.
+      const line = simplifyLine([...pts.map(([la, lo], i) => [la, lo, profile[i]]), [m.lat, m.lon, m.heightM]], 10).map(
+        ([la, lo, el]) => [+la.toFixed(5), +lo.toFixed(5), Math.round(el)],
+      );
 
       const startNode = route.end;
       const st = g.startInfo.get(startNode);
@@ -233,6 +237,7 @@ async function main() {
         start: { kind: startKind, name: startName, parking, lat: +g.lat[startNode].toFixed(5), lon: +g.lon[startNode].toFixed(5) },
         offPathM: Math.round(snap.d),
         gapsM: Math.round(bridgedM),
+        line,
         maxSac,
         viaFerrata,
         nearestPlace: place,
@@ -240,7 +245,7 @@ async function main() {
       done++;
     }
     console.log(`done (${done} ok, ${failed} without estimate so far)`);
-    writeJson(p("data/routes", `${iso}.json`), out);
+    saveRoutes(out);
   }
   // Remote summits (Sarek, the Norwegian fells) can have no village in the tiles round them: fall back
   // to the nearest village or town in any tile downloaded for the country.
@@ -274,7 +279,7 @@ async function main() {
     }
     console.log(`  nearest village for remote summits: ${orphans.filter((r) => r.nearestPlace).length} of ${orphans.length}`);
   }
-  writeJson(p("data/routes", `${iso}.json`), out);
+  saveRoutes(out);
   console.log(`Wrote data/routes/${iso}.json: ${done} estimates, ${failed} without (no path within ${MAX_SNAP_M} m or no start found).`);
 }
 
@@ -282,3 +287,47 @@ main().catch((e) => {
   console.error(`\nERROR: ${e.message}`);
   process.exit(1);
 });
+
+// Douglas-Peucker on a local flat projection: drops points within tolM of the simplified line.
+function simplifyLine(pts, tolM) {
+  if (pts.length < 3) return pts;
+  const k = Math.cos((pts[0][0] * Math.PI) / 180);
+  const xy = pts.map(([la, lo]) => [lo * 111320 * k, la * 110540]);
+  const keep = new Uint8Array(pts.length);
+  keep[0] = keep[pts.length - 1] = 1;
+  const stack = [[0, pts.length - 1]];
+  while (stack.length) {
+    const [a, b] = stack.pop();
+    const [ax, ay] = xy[a], [bx, by] = xy[b];
+    const dx = bx - ax, dy = by - ay, len2 = dx * dx + dy * dy;
+    let worst = -1, worstD = tolM;
+    for (let i = a + 1; i < b; i++) {
+      const [px, py] = xy[i];
+      const t = len2 ? Math.max(0, Math.min(1, ((px - ax) * dx + (py - ay) * dy) / len2)) : 0;
+      const d = Math.hypot(px - (ax + t * dx), py - (ay + t * dy));
+      if (d > worstD) (worst = i), (worstD = d);
+    }
+    if (worst > 0) {
+      keep[worst] = 1;
+      stack.push([a, worst], [worst, b]);
+    }
+  }
+  return pts.filter((_, i) => keep[i]);
+}
+
+// Route lines are large, so they go to the git-ignored cache (data/cache/lines/<ISO>.json) and the
+// committed data/routes/<ISO>.json keeps only the figures. build-country.js joins them again.
+function saveRoutes(out) {
+  const lines = {};
+  const figures = {};
+  for (const [id, r] of Object.entries(out)) {
+    if (r?.line) {
+      lines[id] = r.line;
+      const { line, ...rest } = r;
+      figures[id] = rest;
+    } else figures[id] = r;
+  }
+  writeJson(p("data/routes", `${iso}.json`), figures);
+  fs.mkdirSync(p("data/cache/lines"), { recursive: true });
+  writeJson(p("data/cache/lines", `${iso}.json`), lines);
+}

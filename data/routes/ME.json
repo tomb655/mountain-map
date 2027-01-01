@@ -602,29 +602,6 @@
       "km": 4.3
     }
   },
-  "ME-osm4510978499": {
-    "status": "ok",
-    "oneWayKm": 2.19,
-    "distanceKm": 4.4,
-    "ascentM": 555,
-    "startElevationM": 1851,
-    "start": {
-      "kind": "road",
-      "name": "",
-      "parking": "",
-      "lat": 42.54673,
-      "lon": 20.07347
-    },
-    "offPathM": 28,
-    "gapsM": 0,
-    "maxSac": 2,
-    "viaFerrata": false,
-    "nearestPlace": {
-      "name": "Dobërdol",
-      "place": "village",
-      "km": 0.5
-    }
-  },
   "ME-osm3642840353": {
     "status": "ok",
     "oneWayKm": 2.78,
@@ -1982,22 +1959,6 @@
       "km": 6.8
     }
   },
-  "ME-osm5172935830": {
-    "status": "no-path",
-    "nearestPlace": {
-      "name": "Jablanica",
-      "place": "village",
-      "km": 7.3
-    }
-  },
-  "ME-osm3961755304": {
-    "status": "no-path",
-    "nearestPlace": {
-      "name": "Bać",
-      "place": "village",
-      "km": 6.8
-    }
-  },
   "ME-osm4155162725": {
     "status": "ok",
     "oneWayKm": 3.68,
@@ -2234,6 +2195,14 @@
       "name": "Zagrad",
       "place": "village",
       "km": 4.4
+    }
+  },
+  "ME-osm3961755304": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Bać",
+      "place": "village",
+      "km": 6.8
     }
   },
   "ME-osm4639966897": {

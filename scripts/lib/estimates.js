@@ -63,6 +63,8 @@ export function applyEstimate(m, est, presets, c2c) {
   if (est?.status === "ok" && est.oneWayKm > 20) est = { status: "too-long", nearestPlace: est.nearestPlace };
   // A road to (almost) the summit, such as an old military road, gives a useless 0 km "route".
   if (est?.status === "ok" && est.oneWayKm < 0.3) est = { status: "summit-road", nearestPlace: est.nearestPlace };
+  // The estimated route as a line for the map and an elevation profile ([lat, lon, eleM], start to summit).
+  if (est?.status === "ok" && est.line?.length > 1) m.route = { line: est.line };
   if (c2c?.url) m.links = [...(m.links ?? []), { label: pick ? `Routes on Camptocamp (${pick.n})` : "Camptocamp", url: c2c.url }];
   if (!est || est.status !== "ok") {
     const generated = m.contentSource === "none";

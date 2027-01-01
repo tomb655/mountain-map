@@ -428,7 +428,11 @@
     "gapsM": 0,
     "maxSac": 6,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Vent",
+      "place": "village",
+      "km": 15.9
+    }
   },
   "AT-osm7856110125": {
     "status": "ok",
@@ -447,7 +451,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Vent",
+      "place": "village",
+      "km": 11.9
+    }
   },
   "AT-osm515661342": {
     "status": "ok",
@@ -466,7 +474,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Vent",
+      "place": "village",
+      "km": 13.4
+    }
   },
   "AT-osm256041740": {
     "status": "ok",
@@ -1944,7 +1956,11 @@
   },
   "AT-osm333899881": {
     "status": "no-path",
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Ginzling",
+      "place": "village",
+      "km": 15.5
+    }
   },
   "AT-osm1412369169": {
     "status": "ok",
@@ -1963,11 +1979,19 @@
     "gapsM": 0,
     "maxSac": 6,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Ginzling",
+      "place": "village",
+      "km": 12.2
+    }
   },
   "AT-osm256041797": {
     "status": "no-path",
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Ginzling",
+      "place": "village",
+      "km": 15.3
+    }
   },
   "AT-osm8899266552": {
     "status": "ok",
@@ -1986,7 +2010,11 @@
     "gapsM": 0,
     "maxSac": 5,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Ginzling",
+      "place": "village",
+      "km": 14.7
+    }
   },
   "AT-osm2795891781": {
     "status": "ok",
@@ -2005,7 +2033,11 @@
     "gapsM": 0,
     "maxSac": 4,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Hintertux",
+      "place": "village",
+      "km": 13.3
+    }
   },
   "AT-osm410930695": {
     "status": "ok",
@@ -4770,7 +4802,11 @@
   },
   "AT-osm8866847174": {
     "status": "no-path",
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Ginzling",
+      "place": "village",
+      "km": 12.2
+    }
   },
   "AT-osm5153211060": {
     "status": "ok",
@@ -10967,7 +11003,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "St. Jakob",
+      "place": "village",
+      "km": 12.9
+    }
   },
   "AT-osm12215654588": {
     "status": "ok",
@@ -10986,7 +11026,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "St. Jakob",
+      "place": "village",
+      "km": 13.9
+    }
   },
   "AT-osm1534554099": {
     "status": "ok",
@@ -11005,7 +11049,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "St. Jakob",
+      "place": "village",
+      "km": 13.8
+    }
   },
   "AT-osm2671047920": {
     "status": "ok",
@@ -11024,7 +11072,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "St. Jakob",
+      "place": "village",
+      "km": 13.3
+    }
   },
   "AT-osm1446390364": {
     "status": "ok",
@@ -11043,7 +11095,11 @@
     "gapsM": 0,
     "maxSac": 4,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "St. Jakob",
+      "place": "village",
+      "km": 11.9
+    }
   },
   "AT-osm2633735959": {
     "status": "ok",
@@ -11062,7 +11118,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "St. Jakob",
+      "place": "village",
+      "km": 11.9
+    }
   },
   "AT-osm8901084919": {
     "status": "ok",
@@ -11081,7 +11141,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "St. Jakob",
+      "place": "village",
+      "km": 15.5
+    }
   },
   "AT-osm2633735954": {
     "status": "ok",
@@ -11100,7 +11164,11 @@
     "gapsM": 0,
     "maxSac": 4,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "St. Jakob",
+      "place": "village",
+      "km": 12.4
+    }
   },
   "AT-osm5150362365": {
     "status": "ok",
@@ -11119,7 +11187,11 @@
     "gapsM": 0,
     "maxSac": 4,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "St. Jakob",
+      "place": "village",
+      "km": 10.6
+    }
   },
   "AT-osm1446393924": {
     "status": "ok",
@@ -11138,7 +11210,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "St. Jakob",
+      "place": "village",
+      "km": 16.2
+    }
   },
   "AT-osm2667085136": {
     "status": "ok",
@@ -11664,11 +11740,19 @@
   },
   "AT-osm6530362827": {
     "status": "no-path",
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Hinterbichl",
+      "place": "village",
+      "km": 13.4
+    }
   },
   "AT-osm2671047807": {
     "status": "no-path",
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Hinterbichl",
+      "place": "village",
+      "km": 13.5
+    }
   },
   "AT-osm1446395251": {
     "status": "ok",
@@ -11687,11 +11771,19 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Hinterbichl",
+      "place": "village",
+      "km": 15.9
+    }
   },
   "AT-osm1446395940": {
     "status": "no-path",
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Hinterbichl",
+      "place": "village",
+      "km": 14.7
+    }
   },
   "AT-osm1446395005": {
     "status": "ok",
@@ -11710,15 +11802,27 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Hinterbichl",
+      "place": "village",
+      "km": 16.6
+    }
   },
   "AT-osm1446395781": {
     "status": "no-path",
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Hinterbichl",
+      "place": "village",
+      "km": 12.7
+    }
   },
   "AT-osm8901086449": {
     "status": "no-path",
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Hinterbichl",
+      "place": "village",
+      "km": 12.2
+    }
   },
   "AT-osm8899263060": {
     "status": "ok",
@@ -11737,7 +11841,11 @@
     "gapsM": 0,
     "maxSac": 4,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Hinterbichl",
+      "place": "village",
+      "km": 14.6
+    }
   },
   "AT-osm2694333804": {
     "status": "ok",
@@ -11756,7 +11864,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Krimml",
+      "place": "village",
+      "km": 14.9
+    }
   },
   "AT-osm333901269": {
     "status": "ok",
@@ -11775,11 +11887,19 @@
     "gapsM": 0,
     "maxSac": 4,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Krimml",
+      "place": "village",
+      "km": 16
+    }
   },
   "AT-osm1630130220": {
     "status": "no-path",
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Hinterbichl",
+      "place": "village",
+      "km": 12.5
+    }
   },
   "AT-osm1446400822": {
     "status": "ok",
@@ -11798,7 +11918,11 @@
     "gapsM": 0,
     "maxSac": 4,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Hinterbichl",
+      "place": "village",
+      "km": 13.4
+    }
   },
   "AT-osm333901224": {
     "status": "ok",
@@ -11817,7 +11941,11 @@
     "gapsM": 0,
     "maxSac": 4,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Krimml",
+      "place": "village",
+      "km": 17.1
+    }
   },
   "AT-osm1446401050": {
     "status": "ok",
@@ -11836,7 +11964,11 @@
     "gapsM": 0,
     "maxSac": 4,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Hinterbichl",
+      "place": "village",
+      "km": 14
+    }
   },
   "AT-osm1446399130": {
     "status": "ok",
@@ -11855,7 +11987,11 @@
     "gapsM": 0,
     "maxSac": 4,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Hinterbichl",
+      "place": "village",
+      "km": 15.9
+    }
   },
   "AT-osm2588688269": {
     "status": "ok",
@@ -50410,7 +50546,11 @@
     "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Achenkirch",
+      "place": "village",
+      "km": 16.5
+    }
   },
   "AT-osm418116782": {
     "status": "ok",

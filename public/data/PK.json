@@ -50,19 +50,23 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/K2"
+        "url": "https://en.wikipedia.org/wiki/K2",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/13681846534"
+        "url": "https://www.openstreetmap.org/node/13681846534",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Routes on Camptocamp (9)",
-        "url": "https://www.camptocamp.org/waypoints/156131"
+        "url": "https://www.camptocamp.org/waypoints/156131",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "ai-drafted",
@@ -123,19 +127,23 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Nanga_Parbat"
+        "url": "https://en.wikipedia.org/wiki/Nanga_Parbat",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/290594790"
+        "url": "https://www.openstreetmap.org/node/290594790",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Routes on Camptocamp (17)",
-        "url": "https://www.camptocamp.org/waypoints/156146"
+        "url": "https://www.camptocamp.org/waypoints/156146",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "ai-drafted",
@@ -195,19 +203,23 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Gasherbrum_I"
+        "url": "https://en.wikipedia.org/wiki/Gasherbrum_I",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/271971145"
+        "url": "https://www.openstreetmap.org/node/271971145",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/156140"
+        "url": "https://www.camptocamp.org/waypoints/156140",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -268,19 +280,23 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Broad_Peak"
+        "url": "https://en.wikipedia.org/wiki/Broad_Peak",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/565159951"
+        "url": "https://www.openstreetmap.org/node/565159951",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/139776"
+        "url": "https://www.camptocamp.org/waypoints/139776",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "ai-drafted",
@@ -341,23 +357,34 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Gasherbrum_II"
+        "url": "https://en.wikipedia.org/wiki/Gasherbrum_II",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/565159952"
+        "url": "https://www.openstreetmap.org/node/565159952",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/156141"
+        "url": "https://www.camptocamp.org/waypoints/156141",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2027-01-01",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Gasherbrum2.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/37/Gasherbrum2.jpg",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Gasherbrum2.jpg"
+    },
     "gearNeeded": [
       "helmet",
       "crampons",
@@ -413,15 +440,18 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Broad_Peak_Central"
+        "url": "https://en.wikipedia.org/wiki/Broad_Peak_Central",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/3529317125"
+        "url": "https://www.openstreetmap.org/node/3529317125",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -481,23 +511,34 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Gasherbrum_III"
+        "url": "https://en.wikipedia.org/wiki/Gasherbrum_III",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/271970869"
+        "url": "https://www.openstreetmap.org/node/271970869",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/1628267"
+        "url": "https://www.camptocamp.org/waypoints/1628267",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Gasherbrum2.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/37/Gasherbrum2.jpg",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Gasherbrum2.jpg"
+    },
     "gearNeeded": [
       "helmet",
       "crampons",
@@ -553,19 +594,23 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Gasherbrum_IV"
+        "url": "https://en.wikipedia.org/wiki/Gasherbrum_IV",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/3529317129"
+        "url": "https://www.openstreetmap.org/node/3529317129",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/260360"
+        "url": "https://www.camptocamp.org/waypoints/260360",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -625,19 +670,23 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Distaghil_Sar"
+        "url": "https://en.wikipedia.org/wiki/Distaghil_Sar",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/290490347"
+        "url": "https://www.openstreetmap.org/node/290490347",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/1213838"
+        "url": "https://www.camptocamp.org/waypoints/1213838",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -697,19 +746,23 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Kunyang_Chhish"
+        "url": "https://en.wikipedia.org/wiki/Kunyang_Chhish",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4465040564"
+        "url": "https://www.openstreetmap.org/node/4465040564",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/1805845"
+        "url": "https://www.camptocamp.org/waypoints/1805845",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -769,19 +822,23 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Masherbrum"
+        "url": "https://en.wikipedia.org/wiki/Masherbrum",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/316476204"
+        "url": "https://www.openstreetmap.org/node/316476204",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/1074881"
+        "url": "https://www.camptocamp.org/waypoints/1074881",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -841,19 +898,23 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Batura_Sar"
+        "url": "https://en.wikipedia.org/wiki/Batura_Sar",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/290484625"
+        "url": "https://www.openstreetmap.org/node/290484625",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/1166736"
+        "url": "https://www.camptocamp.org/waypoints/1166736",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -914,19 +975,23 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Rakaposhi"
+        "url": "https://en.wikipedia.org/wiki/Rakaposhi",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/272011266"
+        "url": "https://www.openstreetmap.org/node/272011266",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/1213452"
+        "url": "https://www.camptocamp.org/waypoints/1213452",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "ai-drafted",
@@ -986,19 +1051,23 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Kanjut_Sar"
+        "url": "https://en.wikipedia.org/wiki/Kanjut_Sar",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4465040560"
+        "url": "https://www.openstreetmap.org/node/4465040560",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/1805838"
+        "url": "https://www.camptocamp.org/waypoints/1805838",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -1058,19 +1127,23 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Saltoro_Kangri"
+        "url": "https://en.wikipedia.org/wiki/Saltoro_Kangri",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/1975850546"
+        "url": "https://www.openstreetmap.org/node/1975850546",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/1213383"
+        "url": "https://www.camptocamp.org/waypoints/1213383",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -1130,19 +1203,23 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Terich_Mir"
+        "url": "https://en.wikipedia.org/wiki/Terich_Mir",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/310520916"
+        "url": "https://www.openstreetmap.org/node/310520916",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/778417"
+        "url": "https://www.camptocamp.org/waypoints/778417",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -1202,23 +1279,34 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Chogolisa"
+        "url": "https://en.wikipedia.org/wiki/Chogolisa",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/2872204365"
+        "url": "https://www.openstreetmap.org/node/2872204365",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/1159783"
+        "url": "https://www.camptocamp.org/waypoints/1159783",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Chogolisa_from_K2.JPG",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Chogolisa_from_K2.JPG",
+      "author": "Liban_K2_sumit_1_resize.JPG: Libor Uher. The original uploader was Libor uher at Czech Wikipedia. derivative work: Rupert Pupkin (talk)",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Chogolisa_from_K2.JPG"
+    },
     "gearNeeded": [
       "helmet",
       "crampons",
@@ -1274,19 +1362,23 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Shispare"
+        "url": "https://en.wikipedia.org/wiki/Shispare",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4466545591"
+        "url": "https://www.openstreetmap.org/node/4466545591",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/1269106"
+        "url": "https://www.camptocamp.org/waypoints/1269106",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -1342,19 +1434,22 @@
       "Glaciers, crevasses, avalanches and serac fall",
       "Climbing permits and a licensed agency are usually required"
     ],
-    "nearestTown": "",
+    "nearestTown": "Hispar",
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Trivor"
+        "url": "https://en.wikipedia.org/wiki/Trivor",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4465042554"
+        "url": "https://www.openstreetmap.org/node/4465042554",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -1414,15 +1509,18 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Noshaq"
+        "url": "https://en.wikipedia.org/wiki/Noshaq",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/2833999967"
+        "url": "https://www.openstreetmap.org/node/2833999967",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -1482,15 +1580,18 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Passu_Sar"
+        "url": "https://en.wikipedia.org/wiki/Passu_Sar",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/11111025589"
+        "url": "https://www.openstreetmap.org/node/11111025589",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -1550,23 +1651,34 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Malubiting"
+        "url": "https://en.wikipedia.org/wiki/Malubiting",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4466545519"
+        "url": "https://www.openstreetmap.org/node/4466545519",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/1806173"
+        "url": "https://www.camptocamp.org/waypoints/1806173",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Rush_lake_small.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/05/Rush_lake_small.jpg",
+      "author": "Rush_lake.JPG: Rajaislam derivative work: Woudloper (talk)",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Rush_lake_small.jpg"
+    },
     "gearNeeded": [
       "helmet",
       "crampons",
@@ -1622,15 +1734,18 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Sia_Kangri"
+        "url": "https://en.wikipedia.org/wiki/Sia_Kangri",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/3382740067"
+        "url": "https://www.openstreetmap.org/node/3382740067",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -1690,19 +1805,23 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Skil_Brum"
+        "url": "https://en.wikipedia.org/wiki/Skil_Brum",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4574906013"
+        "url": "https://www.openstreetmap.org/node/4574906013",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/1692289"
+        "url": "https://www.camptocamp.org/waypoints/1692289",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -1762,15 +1881,18 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Istor-o-Nal"
+        "url": "https://en.wikipedia.org/wiki/Istor-o-Nal",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/2872199476"
+        "url": "https://www.openstreetmap.org/node/2872199476",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -1830,15 +1952,18 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Haramosh_Peak"
+        "url": "https://en.wikipedia.org/wiki/Haramosh_Peak",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/6052735233"
+        "url": "https://www.openstreetmap.org/node/6052735233",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -1898,15 +2023,18 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Ultar"
+        "url": "https://en.wikipedia.org/wiki/Ultar",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/299063646"
+        "url": "https://www.openstreetmap.org/node/299063646",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -1966,15 +2094,18 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Sherpi_Kangri"
+        "url": "https://en.wikipedia.org/wiki/Sherpi_Kangri",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4574820719"
+        "url": "https://www.openstreetmap.org/node/4574820719",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -2034,19 +2165,23 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Momhil_Sar"
+        "url": "https://en.wikipedia.org/wiki/Momhil_Sar",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4465040569"
+        "url": "https://www.openstreetmap.org/node/4465040569",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/1805854"
+        "url": "https://www.camptocamp.org/waypoints/1805854",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -2106,19 +2241,23 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Saraghrar"
+        "url": "https://en.wikipedia.org/wiki/Saraghrar",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4459493841"
+        "url": "https://www.openstreetmap.org/node/4459493841",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Routes on Camptocamp (1)",
-        "url": "https://www.camptocamp.org/waypoints/1353557"
+        "url": "https://www.camptocamp.org/waypoints/1353557",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -2178,15 +2317,18 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Yutmaru_Sar"
+        "url": "https://en.wikipedia.org/wiki/Yutmaru_Sar",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4465042557"
+        "url": "https://www.openstreetmap.org/node/4465042557",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -2246,19 +2388,23 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Bojohagur_Duanasir"
+        "url": "https://en.wikipedia.org/wiki/Bojohagur_Duanasir",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4466545516"
+        "url": "https://www.openstreetmap.org/node/4466545516",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/1535079"
+        "url": "https://www.camptocamp.org/waypoints/1535079",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -2318,19 +2464,23 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Baltoro_Kangri"
+        "url": "https://en.wikipedia.org/wiki/Baltoro_Kangri",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/271987891"
+        "url": "https://www.openstreetmap.org/node/271987891",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/1692669"
+        "url": "https://www.camptocamp.org/waypoints/1692669",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -2390,15 +2540,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Shingeik%20Zom%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Shingeik%20Zom%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/11868047219"
+        "url": "https://www.openstreetmap.org/node/11868047219",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -2458,19 +2611,23 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Baintha_Brakk"
+        "url": "https://en.wikipedia.org/wiki/Baintha_Brakk",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/3726324816"
+        "url": "https://www.openstreetmap.org/node/3726324816",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/1154384"
+        "url": "https://www.camptocamp.org/waypoints/1154384",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -2530,19 +2687,23 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/K6_(mountain)"
+        "url": "https://en.wikipedia.org/wiki/K6_(mountain)",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/3956655065"
+        "url": "https://www.openstreetmap.org/node/3956655065",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/1258884"
+        "url": "https://www.camptocamp.org/waypoints/1258884",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -2602,19 +2763,23 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Muztagh_Tower"
+        "url": "https://en.wikipedia.org/wiki/Muztagh_Tower",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/13681846533"
+        "url": "https://www.openstreetmap.org/node/13681846533",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/1117366"
+        "url": "https://www.camptocamp.org/waypoints/1117366",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -2674,23 +2839,34 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Diran"
+        "url": "https://en.wikipedia.org/wiki/Diran",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4362520785"
+        "url": "https://www.openstreetmap.org/node/4362520785",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/1294384"
+        "url": "https://www.camptocamp.org/waypoints/1294384",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Diran_P8050944.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/82/Diran_P8050944.jpg",
+      "author": "Waqas Usman",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Diran_P8050944.jpg"
+    },
     "gearNeeded": [
       "helmet",
       "crampons",
@@ -2746,15 +2922,18 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Urdok_Ridge"
+        "url": "https://en.wikipedia.org/wiki/Urdok_Ridge",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/3529317141"
+        "url": "https://www.openstreetmap.org/node/3529317141",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -2810,19 +2989,22 @@
       "Glaciers, crevasses, avalanches and serac fall",
       "Climbing permits and a licensed agency are usually required"
     ],
-    "nearestTown": "",
+    "nearestTown": "Khyber",
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Passu_Sar"
+        "url": "https://en.wikipedia.org/wiki/Passu_Sar",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4362528689"
+        "url": "https://www.openstreetmap.org/node/4362528689",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -2882,15 +3064,18 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Malangutti_Sar"
+        "url": "https://en.wikipedia.org/wiki/Malangutti_Sar",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/3729186346"
+        "url": "https://www.openstreetmap.org/node/3729186346",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -2950,19 +3135,23 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Lupghar_Sar"
+        "url": "https://en.wikipedia.org/wiki/Lupghar_Sar",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/6415692717"
+        "url": "https://www.openstreetmap.org/node/6415692717",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/1806104"
+        "url": "https://www.camptocamp.org/waypoints/1806104",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -3022,19 +3211,23 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Gasherbrum_V"
+        "url": "https://en.wikipedia.org/wiki/Gasherbrum_V",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/3529317131"
+        "url": "https://www.openstreetmap.org/node/3529317131",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Routes on Camptocamp (2)",
-        "url": "https://www.camptocamp.org/waypoints/1316057"
+        "url": "https://www.camptocamp.org/waypoints/1316057",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -3094,19 +3287,23 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Latok_group"
+        "url": "https://en.wikipedia.org/wiki/Latok_group",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4465040566"
+        "url": "https://www.openstreetmap.org/node/4465040566",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Routes on Camptocamp (1)",
-        "url": "https://www.camptocamp.org/waypoints/1032736"
+        "url": "https://www.camptocamp.org/waypoints/1032736",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -3166,15 +3363,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Kampire%20Dior%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Kampire%20Dior%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4572863559"
+        "url": "https://www.openstreetmap.org/node/4572863559",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -3234,15 +3434,18 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Udren_Zom"
+        "url": "https://en.wikipedia.org/wiki/Udren_Zom",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4459493843"
+        "url": "https://www.openstreetmap.org/node/4459493843",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -3302,15 +3505,18 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Bularung_Sar"
+        "url": "https://en.wikipedia.org/wiki/Bularung_Sar",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4465040558"
+        "url": "https://www.openstreetmap.org/node/4465040558",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -3370,19 +3576,23 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Praqpa_Kangri"
+        "url": "https://en.wikipedia.org/wiki/Praqpa_Kangri",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4574906011"
+        "url": "https://www.openstreetmap.org/node/4574906011",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/1692298"
+        "url": "https://www.camptocamp.org/waypoints/1692298",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -3442,15 +3652,18 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Mandu_Kangri"
+        "url": "https://en.wikipedia.org/wiki/Mandu_Kangri",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4574820722"
+        "url": "https://www.openstreetmap.org/node/4574820722",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -3510,15 +3723,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Kunyang%20Chhish%20North%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Kunyang%20Chhish%20North%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4465040563"
+        "url": "https://www.openstreetmap.org/node/4465040563",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -3578,19 +3794,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Latok%20II%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Latok%20II%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4465040565"
+        "url": "https://www.openstreetmap.org/node/4465040565",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Routes on Camptocamp (1)",
-        "url": "https://www.camptocamp.org/waypoints/1162943"
+        "url": "https://www.camptocamp.org/waypoints/1162943",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -3650,15 +3870,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Koh-e%20Langar%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Koh-e%20Langar%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5607878590"
+        "url": "https://www.openstreetmap.org/node/5607878590",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -3718,15 +3941,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Nobaism%20Zom%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Nobaism%20Zom%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/11868047218"
+        "url": "https://www.openstreetmap.org/node/11868047218",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -3786,15 +4012,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Kohe%20Shakawr%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Kohe%20Shakawr%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/3969465981"
+        "url": "https://www.openstreetmap.org/node/3969465981",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -3854,15 +4083,18 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Link_Sar"
+        "url": "https://en.wikipedia.org/wiki/Link_Sar",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4574820724"
+        "url": "https://www.openstreetmap.org/node/4574820724",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -3922,15 +4154,18 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Shah_Dhar"
+        "url": "https://en.wikipedia.org/wiki/Shah_Dhar",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5960289380"
+        "url": "https://www.openstreetmap.org/node/5960289380",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -3990,19 +4225,23 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Spantik"
+        "url": "https://en.wikipedia.org/wiki/Spantik",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4466545592"
+        "url": "https://www.openstreetmap.org/node/4466545592",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/1292660"
+        "url": "https://www.camptocamp.org/waypoints/1292660",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -4062,15 +4301,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Koh-e%20Urgunt%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Koh-e%20Urgunt%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4423875530"
+        "url": "https://www.openstreetmap.org/node/4423875530",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -4130,15 +4372,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pamir%20Sar%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Pamir%20Sar%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4572863560"
+        "url": "https://www.openstreetmap.org/node/4572863560",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -4198,15 +4443,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Kohe%20Tez%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Kohe%20Tez%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4423875531"
+        "url": "https://www.openstreetmap.org/node/4423875531",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -4266,15 +4514,18 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Laila_Peak_(Haramosh_Valley)"
+        "url": "https://en.wikipedia.org/wiki/Laila_Peak_(Haramosh_Valley)",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/11885804068"
+        "url": "https://www.openstreetmap.org/node/11885804068",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -4334,15 +4585,18 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Gasherbrum_VI"
+        "url": "https://en.wikipedia.org/wiki/Gasherbrum_VI",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/3529317132"
+        "url": "https://www.openstreetmap.org/node/3529317132",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -4402,19 +4656,23 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Karun_Kuh"
+        "url": "https://en.wikipedia.org/wiki/Karun_Kuh",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4362520787"
+        "url": "https://www.openstreetmap.org/node/4362520787",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/1492518"
+        "url": "https://www.camptocamp.org/waypoints/1492518",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -4474,15 +4732,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Kaberi%20Kangri%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Kaberi%20Kangri%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/11867637809"
+        "url": "https://www.openstreetmap.org/node/11867637809",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -4542,15 +4803,18 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Sangemarmar_Sar"
+        "url": "https://en.wikipedia.org/wiki/Sangemarmar_Sar",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4572863555"
+        "url": "https://www.openstreetmap.org/node/4572863555",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -4610,19 +4874,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Latok%20III%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Latok%20III%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4465040567"
+        "url": "https://www.openstreetmap.org/node/4465040567",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/1808679"
+        "url": "https://www.camptocamp.org/waypoints/1808679",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -4682,15 +4950,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=K7%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=K7%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4574820717"
+        "url": "https://www.openstreetmap.org/node/4574820717",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -4750,15 +5021,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Kuk%20Sar%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Kuk%20Sar%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4572863561"
+        "url": "https://www.openstreetmap.org/node/4572863561",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -4818,15 +5092,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Lunkho-e-Hawar%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Lunkho-e-Hawar%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5607878575"
+        "url": "https://www.openstreetmap.org/node/5607878575",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -4886,15 +5163,18 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Koyo_Zom"
+        "url": "https://en.wikipedia.org/wiki/Koyo_Zom",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4563877022"
+        "url": "https://www.openstreetmap.org/node/4563877022",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -4954,15 +5234,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Hachindar%20Chhish%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Hachindar%20Chhish%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4572863556"
+        "url": "https://www.openstreetmap.org/node/4572863556",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -5022,15 +5305,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Khumil%20Gri%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Khumil%20Gri%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/11867637808"
+        "url": "https://www.openstreetmap.org/node/11867637808",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -5090,15 +5376,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Kanjut%20Sar%20II%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Kanjut%20Sar%20II%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4465040561"
+        "url": "https://www.openstreetmap.org/node/4465040561",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -5158,19 +5447,23 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Chongra_Peak"
+        "url": "https://en.wikipedia.org/wiki/Chongra_Peak",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/2678662921"
+        "url": "https://www.openstreetmap.org/node/2678662921",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/1805900"
+        "url": "https://www.camptocamp.org/waypoints/1805900",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -5230,15 +5523,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Emerald%20Peak%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Emerald%20Peak%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/11948987839"
+        "url": "https://www.openstreetmap.org/node/11948987839",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -5298,15 +5594,18 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Miar_Peak"
+        "url": "https://en.wikipedia.org/wiki/Miar_Peak",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/290602197"
+        "url": "https://www.openstreetmap.org/node/290602197",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -5366,15 +5665,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Kohe%20Nadir%20Shah%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Kohe%20Nadir%20Shah%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/9944795619"
+        "url": "https://www.openstreetmap.org/node/9944795619",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -5434,19 +5736,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Gondogoro%20Ri%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Gondogoro%20Ri%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4574820723"
+        "url": "https://www.openstreetmap.org/node/4574820723",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/1699334"
+        "url": "https://www.camptocamp.org/waypoints/1699334",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -5506,19 +5812,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Angelus%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Angelus%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/6309967805"
+        "url": "https://www.openstreetmap.org/node/6309967805",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/1692293"
+        "url": "https://www.camptocamp.org/waypoints/1692293",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -5578,19 +5888,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Ogre%20II%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Ogre%20II%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4465040570"
+        "url": "https://www.openstreetmap.org/node/4465040570",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/1808682"
+        "url": "https://www.camptocamp.org/waypoints/1808682",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -5650,19 +5964,23 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Biarchedi"
+        "url": "https://en.wikipedia.org/wiki/Biarchedi",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/271989609"
+        "url": "https://www.openstreetmap.org/node/271989609",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/1802970"
+        "url": "https://www.camptocamp.org/waypoints/1802970",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -5722,19 +6040,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Biale%20Kangri%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Biale%20Kangri%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4574906008"
+        "url": "https://www.openstreetmap.org/node/4574906008",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/1699237"
+        "url": "https://www.camptocamp.org/waypoints/1699237",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -5794,19 +6116,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Choricho%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Choricho%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4574906001"
+        "url": "https://www.openstreetmap.org/node/4574906001",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/1805897"
+        "url": "https://www.camptocamp.org/waypoints/1805897",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -5866,15 +6192,18 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Chumik_Kangri"
+        "url": "https://en.wikipedia.org/wiki/Chumik_Kangri",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4466545517"
+        "url": "https://www.openstreetmap.org/node/4466545517",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -5934,15 +6263,18 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Gyong_Kangri"
+        "url": "https://en.wikipedia.org/wiki/Gyong_Kangri",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4574820721"
+        "url": "https://www.openstreetmap.org/node/4574820721",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -6002,15 +6334,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Mani%20Peak%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Mani%20Peak%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/14070016286"
+        "url": "https://www.openstreetmap.org/node/14070016286",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -6070,15 +6405,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Koz%20Sar%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Koz%20Sar%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4572863554"
+        "url": "https://www.openstreetmap.org/node/4572863554",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -6138,15 +6476,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Thui%20I%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Thui%20I%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4563877021"
+        "url": "https://www.openstreetmap.org/node/4563877021",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -6206,19 +6547,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Thui%20II%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Thui%20II%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4563877020"
+        "url": "https://www.openstreetmap.org/node/4563877020",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Routes on Camptocamp (2)",
-        "url": "https://www.camptocamp.org/waypoints/1830035"
+        "url": "https://www.camptocamp.org/waypoints/1830035",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -6278,15 +6623,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Sirkish%20Sar%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Sirkish%20Sar%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/14069886434"
+        "url": "https://www.openstreetmap.org/node/14069886434",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -6346,15 +6694,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Kruksum%20South%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Kruksum%20South%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4574906009"
+        "url": "https://www.openstreetmap.org/node/4574906009",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -6414,19 +6765,23 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Paiju_Peak"
+        "url": "https://en.wikipedia.org/wiki/Paiju_Peak",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4574906000"
+        "url": "https://www.openstreetmap.org/node/4574906000",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/1294373"
+        "url": "https://www.camptocamp.org/waypoints/1294373",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -6486,15 +6841,18 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Ganalo_Peak"
+        "url": "https://en.wikipedia.org/wiki/Ganalo_Peak",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/2678904227"
+        "url": "https://www.openstreetmap.org/node/2678904227",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -6554,15 +6912,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Ardver%20Sar%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Ardver%20Sar%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/12177528131"
+        "url": "https://www.openstreetmap.org/node/12177528131",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -6622,15 +6983,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Rahozon%20Zom%20S%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Rahozon%20Zom%20S%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5607878573"
+        "url": "https://www.openstreetmap.org/node/5607878573",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -6690,15 +7054,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Thanda%20Parbat%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Thanda%20Parbat%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/11911087844"
+        "url": "https://www.openstreetmap.org/node/11911087844",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -6758,15 +7125,18 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Buni_Zom"
+        "url": "https://en.wikipedia.org/wiki/Buni_Zom",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/3559576902"
+        "url": "https://www.openstreetmap.org/node/3559576902",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -6826,15 +7196,18 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Ghamubar_Zom"
+        "url": "https://en.wikipedia.org/wiki/Ghamubar_Zom",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4563877018"
+        "url": "https://www.openstreetmap.org/node/4563877018",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -6894,15 +7267,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Koh-e%20Baba%20Tangi%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Koh-e%20Baba%20Tangi%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5607878597"
+        "url": "https://www.openstreetmap.org/node/5607878597",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -6962,15 +7338,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Rahozon%20Zom%20N%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Rahozon%20Zom%20N%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5607878574"
+        "url": "https://www.openstreetmap.org/node/5607878574",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -7030,15 +7409,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Awi%20Zom%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Awi%20Zom%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/6743228857"
+        "url": "https://www.openstreetmap.org/node/6743228857",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -7098,15 +7480,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Chapchingal%20Sar%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Chapchingal%20Sar%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4546687661"
+        "url": "https://www.openstreetmap.org/node/4546687661",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -7166,19 +7551,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Khardopin%20Sar%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Khardopin%20Sar%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/14069886435"
+        "url": "https://www.openstreetmap.org/node/14069886435",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Routes on Camptocamp (1)",
-        "url": "https://www.camptocamp.org/waypoints/1857984"
+        "url": "https://www.camptocamp.org/waypoints/1857984",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -7238,15 +7627,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Honboro%20Peak%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Honboro%20Peak%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/10777860385"
+        "url": "https://www.openstreetmap.org/node/10777860385",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -7306,19 +7698,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Latok%20IV%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Latok%20IV%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4465040568"
+        "url": "https://www.openstreetmap.org/node/4465040568",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/1808680"
+        "url": "https://www.camptocamp.org/waypoints/1808680",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -7378,15 +7774,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Borondo%20Sar%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Borondo%20Sar%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/14069919516"
+        "url": "https://www.openstreetmap.org/node/14069919516",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -7446,15 +7845,18 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Drifika"
+        "url": "https://en.wikipedia.org/wiki/Drifika",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/11911087841"
+        "url": "https://www.openstreetmap.org/node/11911087841",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -7514,15 +7916,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Khani%20Basa%20Sar%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Khani%20Basa%20Sar%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4465040562"
+        "url": "https://www.openstreetmap.org/node/4465040562",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -7582,19 +7987,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Uzun%20Brakk%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Uzun%20Brakk%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4465042555"
+        "url": "https://www.openstreetmap.org/node/4465042555",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/1808681"
+        "url": "https://www.camptocamp.org/waypoints/1808681",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -7654,15 +8063,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Chiantar%20Sar%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Chiantar%20Sar%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4563877017"
+        "url": "https://www.openstreetmap.org/node/4563877017",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -7722,15 +8134,18 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Sosbun_Brakk"
+        "url": "https://en.wikipedia.org/wiki/Sosbun_Brakk",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/12708518168"
+        "url": "https://www.openstreetmap.org/node/12708518168",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -7790,15 +8205,18 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Sarwali_Peak"
+        "url": "https://en.wikipedia.org/wiki/Sarwali_Peak",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/2678784110"
+        "url": "https://www.openstreetmap.org/node/2678784110",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -7858,15 +8276,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Hispar%20Sar%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Hispar%20Sar%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4465040559"
+        "url": "https://www.openstreetmap.org/node/4465040559",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -7926,15 +8347,18 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/NJ9842"
+        "url": "https://en.wikipedia.org/wiki/NJ9842",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/2973373512"
+        "url": "https://www.openstreetmap.org/node/2973373512",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -7994,15 +8418,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Kachek%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Kachek%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5607878599"
+        "url": "https://www.openstreetmap.org/node/5607878599",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -8062,15 +8489,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Trango%20Ri%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Trango%20Ri%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/6314607085"
+        "url": "https://www.openstreetmap.org/node/6314607085",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -8130,15 +8560,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Rahman%20Zom%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Rahman%20Zom%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/6743228852"
+        "url": "https://www.openstreetmap.org/node/6743228852",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -8198,15 +8631,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Namika%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Namika%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/11911087838"
+        "url": "https://www.openstreetmap.org/node/11911087838",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -8266,15 +8702,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Toshe%20II%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Toshe%20II%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/2678784111"
+        "url": "https://www.openstreetmap.org/node/2678784111",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -8334,15 +8773,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Kohanha-e%20Sarqi%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Kohanha-e%20Sarqi%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5607878579"
+        "url": "https://www.openstreetmap.org/node/5607878579",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -8402,15 +8844,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Bullah%20Peak%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Bullah%20Peak%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/14165056495"
+        "url": "https://www.openstreetmap.org/node/14165056495",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -8470,15 +8915,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Purian%20Sar%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Purian%20Sar%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4572863557"
+        "url": "https://www.openstreetmap.org/node/4572863557",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -8538,19 +8986,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Mango%20Gusor%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Mango%20Gusor%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4574820725"
+        "url": "https://www.openstreetmap.org/node/4574820725",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/1814379"
+        "url": "https://www.camptocamp.org/waypoints/1814379",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -8610,19 +9062,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Great%20Trango%20Tower%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Great%20Trango%20Tower%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4574906003"
+        "url": "https://www.openstreetmap.org/node/4574906003",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/1166495"
+        "url": "https://www.camptocamp.org/waypoints/1166495",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -8682,15 +9138,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Dongbar%20Peak%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Dongbar%20Peak%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/14165056496"
+        "url": "https://www.openstreetmap.org/node/14165056496",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -8750,15 +9209,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Shah%20Dok%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Shah%20Dok%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/11034746851"
+        "url": "https://www.openstreetmap.org/node/11034746851",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -8818,15 +9280,18 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Sakar_Sar"
+        "url": "https://en.wikipedia.org/wiki/Sakar_Sar",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4423888274"
+        "url": "https://www.openstreetmap.org/node/4423888274",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -8886,15 +9351,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Koh-e%20Uparisina%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Koh-e%20Uparisina%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5607878580"
+        "url": "https://www.openstreetmap.org/node/5607878580",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -8954,19 +9422,23 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Marble_Peak_(British_Columbia)"
+        "url": "https://en.wikipedia.org/wiki/Marble_Peak_(British_Columbia)",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4574906010"
+        "url": "https://www.openstreetmap.org/node/4574906010",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/1806478"
+        "url": "https://www.camptocamp.org/waypoints/1806478",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -9026,15 +9498,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Ghochhar%20Sar%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Ghochhar%20Sar%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4563877015"
+        "url": "https://www.openstreetmap.org/node/4563877015",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -9094,15 +9569,18 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Shaigiri"
+        "url": "https://en.wikipedia.org/wiki/Shaigiri",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/2678784108"
+        "url": "https://www.openstreetmap.org/node/2678784108",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -9162,15 +9640,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Gordoghan%20Zom%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Gordoghan%20Zom%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/6743228853"
+        "url": "https://www.openstreetmap.org/node/6743228853",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -9230,15 +9711,18 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Karka"
+        "url": "https://en.wikipedia.org/wiki/Karka",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4563877016"
+        "url": "https://www.openstreetmap.org/node/4563877016",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -9298,15 +9782,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Buni%20Zom%20S%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Buni%20Zom%20S%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/6743228843"
+        "url": "https://www.openstreetmap.org/node/6743228843",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -9366,15 +9853,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Silver%20Throne%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Silver%20Throne%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/11999796369"
+        "url": "https://www.openstreetmap.org/node/11999796369",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -9434,15 +9924,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Faloling%20Chhish%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Faloling%20Chhish%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/14069920080"
+        "url": "https://www.openstreetmap.org/node/14069920080",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -9502,15 +9995,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Ali%20Chhish%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Ali%20Chhish%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/14070132935"
+        "url": "https://www.openstreetmap.org/node/14070132935",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -9570,15 +10066,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Buni%20Zom%20II%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Buni%20Zom%20II%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/6743228865"
+        "url": "https://www.openstreetmap.org/node/6743228865",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -9638,19 +10137,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Bilchhar%20Dobani%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Bilchhar%20Dobani%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/11034764418"
+        "url": "https://www.openstreetmap.org/node/11034764418",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/1806077"
+        "url": "https://www.camptocamp.org/waypoints/1806077",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -9710,15 +10213,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Dubbani%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Dubbani%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/11948987852"
+        "url": "https://www.openstreetmap.org/node/11948987852",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -9778,15 +10284,18 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Laila_Peak_(Rupal_Valley)"
+        "url": "https://en.wikipedia.org/wiki/Laila_Peak_(Rupal_Valley)",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/2678784114"
+        "url": "https://www.openstreetmap.org/node/2678784114",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -9846,19 +10355,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Uli%20Biaho%20Tower%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Uli%20Biaho%20Tower%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/6314609395"
+        "url": "https://www.openstreetmap.org/node/6314609395",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/1385114"
+        "url": "https://www.camptocamp.org/waypoints/1385114",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -9918,15 +10431,18 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Tupopdan"
+        "url": "https://en.wikipedia.org/wiki/Tupopdan",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4362528727"
+        "url": "https://www.openstreetmap.org/node/4362528727",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -9986,15 +10502,18 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Laila_Peak_(Hushe_Valley)"
+        "url": "https://en.wikipedia.org/wiki/Laila_Peak_(Hushe_Valley)",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/3956583349"
+        "url": "https://www.openstreetmap.org/node/3956583349",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "ai-drafted",
@@ -10054,15 +10573,18 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Ilford_Peak"
+        "url": "https://en.wikipedia.org/wiki/Ilford_Peak",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/11111045227"
+        "url": "https://www.openstreetmap.org/node/11111045227",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -10122,19 +10644,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Mungalig%20Sar%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Mungalig%20Sar%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5279828594"
+        "url": "https://www.openstreetmap.org/node/5279828594",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Routes on Camptocamp (1)",
-        "url": "https://www.camptocamp.org/waypoints/43139"
+        "url": "https://www.camptocamp.org/waypoints/43139",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -10194,15 +10720,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Shinka%20Mashkila%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Shinka%20Mashkila%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/14070017728"
+        "url": "https://www.openstreetmap.org/node/14070017728",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -10262,15 +10791,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Thalo%20Zom%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Thalo%20Zom%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/4563876966"
+        "url": "https://www.openstreetmap.org/node/4563876966",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -10330,19 +10862,23 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Khosar_Gang"
+        "url": "https://en.wikipedia.org/wiki/Khosar_Gang",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/14069944289"
+        "url": "https://www.openstreetmap.org/node/14069944289",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/1383830"
+        "url": "https://www.camptocamp.org/waypoints/1383830",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -10402,15 +10938,18 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Shayaz"
+        "url": "https://en.wikipedia.org/wiki/Shayaz",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/11034661429"
+        "url": "https://www.openstreetmap.org/node/11034661429",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -10470,15 +11009,18 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Chakholi%20Zom%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Chakholi%20Zom%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/6743228847"
+        "url": "https://www.openstreetmap.org/node/6743228847",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",

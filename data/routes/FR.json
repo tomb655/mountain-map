@@ -9424,7 +9424,11 @@
     "gapsM": 0,
     "maxSac": 5,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Saint-Véran",
+      "place": "village",
+      "km": 13
+    }
   },
   "FR-osm376785703": {
     "status": "ok",
@@ -18928,7 +18932,11 @@
     "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Auzat",
+      "place": "village",
+      "km": 19.5
+    }
   },
   "FR-osm1409255458": {
     "status": "ok",
@@ -18947,7 +18955,11 @@
     "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Auzat",
+      "place": "village",
+      "km": 18.8
+    }
   },
   "FR-osm7372325198": {
     "status": "ok",
@@ -26940,7 +26952,11 @@
     "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Meyronnes",
+      "place": "village",
+      "km": 10.9
+    }
   },
   "FR-osm1759343815": {
     "status": "ok",

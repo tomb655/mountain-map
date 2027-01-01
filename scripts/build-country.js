@@ -94,8 +94,13 @@ async function main() {
   const links = readJson(p("data/links", `${iso}.json`), {});
   const wiki = readJson(p("data/links", `${iso}.wikipedia.json`), {});
   const c2c = readJson(p("data/links", `${iso}.camptocamp.json`), {});
+  const photos = readJson(p("data/links", `${iso}.photos.json`), {});
   const usedContent = new Set();
   const routes = readJson(p("data/routes", `${iso}.json`), {});
+  // Route lines live in the git-ignored cache (written by estimate-routes.js): join them back on.
+  const lines = readJson(p("data/cache/lines", `${iso}.json`), null);
+  if (lines) for (const [rid, line] of Object.entries(lines)) if (routes[rid]) routes[rid].line = line;
+  else if (Object.values(routes).some((r) => r?.status === "ok")) console.warn(`  ! no data/cache/lines/${iso}.json: peaks get no route line (run estimate-routes.js)`);
   // Start and village names come straight from OSM; give Cyrillic and Greek ones in Latin script too.
   const tl = cfg.sourceOptions?.transliterate;
   if (tl) {
@@ -164,6 +169,9 @@ async function main() {
       lastUpdated: merged.lastUpdated,
     };
     applyEstimate(mountain, routes[id], presets, c2c[id]);
+    for (const l of mountain.links) l.kind ??= linkKind(l);
+    // One freely licensed Commons photo (public domain, CC0 or CC BY), from fetch-commons-photos.js.
+    if (photos[id]) mountain.photo = photos[id];
     mountain.gearNeeded = gearNeeded(mountain);
     return mountain;
   });
@@ -178,6 +186,17 @@ async function main() {
     `  wrote public/data/${iso}.json: ${out.length} mountains, ${count("ai-drafted") + count("verified")} drafted, ` +
       `${count("generated")} outlined from map data, ${count("none")} without content; ${estimated} with estimated route figures`,
   );
+}
+
+// What a link is, for the panel: guidebook | hut | webcam | forecast | wiki | other.
+function linkKind({ label = "", url = "" }) {
+  const t = `${label} ${url}`;
+  if (/webcam|foto-webcam|panomax|roundshot/i.test(t)) return "webcam";
+  if (/forecast|meteo|weather|\byr\.no|avalanche|lawinen|bulletin/i.test(t)) return "forecast";
+  if (/wikipedia\.org|wikidata\.org|wikivoyage/i.test(url)) return "wiki";
+  if (/\b(hut|h(ü|ue)tte|refuge|rifugio|refugio|koca|chata|schronisko|bothy)\b/i.test(label)) return "hut";
+  if (/camptocamp|hill-bagging|summitpost|peakbagger|hikr\.org|andeshandbook|guide/i.test(t)) return "guidebook";
+  return "other";
 }
 
 main().catch((e) => {

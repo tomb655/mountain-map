@@ -73,6 +73,29 @@
       "km": 4.8
     }
   },
+  "IT-osm7256451497": {
+    "status": "ok",
+    "oneWayKm": 6.69,
+    "distanceKm": 13.4,
+    "ascentM": 2889,
+    "startElevationM": 1506,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.8055,
+      "lon": 6.92395
+    },
+    "offPathM": 1283,
+    "gapsM": 0,
+    "maxSac": 6,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Courmayeur",
+      "place": "village",
+      "km": 4.3
+    }
+  },
   "IT-osm7256451496": {
     "status": "ok",
     "oneWayKm": 6.54,
@@ -165,6 +188,29 @@
       "km": 3.9
     }
   },
+  "IT-osm367945312": {
+    "status": "ok",
+    "oneWayKm": 5.4,
+    "distanceKm": 10.8,
+    "ascentM": 2439,
+    "startElevationM": 1506,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.8055,
+      "lon": 6.92395
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 6,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Courmayeur",
+      "place": "village",
+      "km": 4.3
+    }
+  },
   "IT-osm367945330": {
     "status": "ok",
     "oneWayKm": 11.08,
@@ -179,6 +225,29 @@
       "lon": 6.73924
     },
     "offPathM": 10,
+    "gapsM": 0,
+    "maxSac": 6,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Les Contamines-Montjoie",
+      "place": "village",
+      "km": 2.9
+    }
+  },
+  "IT-osm857445639": {
+    "status": "ok",
+    "oneWayKm": 10.82,
+    "distanceKm": 21.6,
+    "ascentM": 2909,
+    "startElevationM": 1135,
+    "start": {
+      "kind": "road",
+      "name": "Parking de la Gruvaz",
+      "parking": "Parking de la Gruvaz",
+      "lat": 45.8459,
+      "lon": 6.73924
+    },
+    "offPathM": 23,
     "gapsM": 0,
     "maxSac": 6,
     "viaFerrata": false,
@@ -533,6 +602,29 @@
       "km": 5
     }
   },
+  "IT-osm7276514779": {
+    "status": "ok",
+    "oneWayKm": 4.95,
+    "distanceKm": 9.9,
+    "ascentM": 1433,
+    "startElevationM": 2429,
+    "start": {
+      "kind": "lift",
+      "name": "Pancheron",
+      "parking": "",
+      "lat": 45.94778,
+      "lon": 7.64933
+    },
+    "offPathM": 64,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Breuil-Cervinia",
+      "place": "village",
+      "km": 2
+    }
+  },
   "IT-osm1749686878": {
     "status": "ok",
     "oneWayKm": 4.73,
@@ -616,6 +708,29 @@
       "lon": 7.21728
     },
     "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 6,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Bourg-Saint-Pierre",
+      "place": "village",
+      "km": 1
+    }
+  },
+  "IT-osm11538122349": {
+    "status": "ok",
+    "oneWayKm": 9.54,
+    "distanceKm": 19.1,
+    "ascentM": 2412,
+    "startElevationM": 1772,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.94237,
+      "lon": 7.21728
+    },
+    "offPathM": 866,
     "gapsM": 0,
     "maxSac": 6,
     "viaFerrata": false,
@@ -1155,6 +1270,52 @@
       "km": 8.5
     }
   },
+  "IT-osm367945276": {
+    "status": "ok",
+    "oneWayKm": 7.02,
+    "distanceKm": 14,
+    "ascentM": 1694,
+    "startElevationM": 1764,
+    "start": {
+      "kind": "lift",
+      "name": "Mer de Glace",
+      "parking": "",
+      "lat": 45.92694,
+      "lon": 6.92155
+    },
+    "offPathM": 893,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Chamonix-Mont-Blanc",
+      "place": "town",
+      "km": 4
+    }
+  },
+  "IT-osm3968754766": {
+    "status": "ok",
+    "oneWayKm": 3.17,
+    "distanceKm": 6.3,
+    "ascentM": 1325,
+    "startElevationM": 2172,
+    "start": {
+      "kind": "lift",
+      "name": "Pavillon/The Mountain",
+      "parking": "",
+      "lat": 45.82946,
+      "lon": 6.94982
+    },
+    "offPathM": 1108,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Courmayeur",
+      "place": "village",
+      "km": 5
+    }
+  },
   "IT-osm7259293214": {
     "status": "ok",
     "oneWayKm": 3.05,
@@ -1310,6 +1471,29 @@
     "offPathM": 966,
     "gapsM": 0,
     "maxSac": 6,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Chamonix-Mont-Blanc",
+      "place": "town",
+      "km": 4
+    }
+  },
+  "IT-osm1241260299": {
+    "status": "ok",
+    "oneWayKm": 5.55,
+    "distanceKm": 11.1,
+    "ascentM": 1734,
+    "startElevationM": 1764,
+    "start": {
+      "kind": "lift",
+      "name": "Mer de Glace",
+      "parking": "",
+      "lat": 45.92694,
+      "lon": 6.92155
+    },
+    "offPathM": 701,
+    "gapsM": 0,
+    "maxSac": 5,
     "viaFerrata": false,
     "nearestPlace": {
       "name": "Chamonix-Mont-Blanc",
@@ -1844,6 +2028,29 @@
       "name": "Pontresina",
       "place": "village",
       "km": 10.2
+    }
+  },
+  "IT-osm1372732761": {
+    "status": "ok",
+    "oneWayKm": 12.96,
+    "distanceKm": 25.9,
+    "ascentM": 2549,
+    "startElevationM": 1923,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.30342,
+      "lon": 9.9173
+    },
+    "offPathM": 302,
+    "gapsM": 0,
+    "maxSac": 6,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Lanzada",
+      "place": "village",
+      "km": 5.1
     }
   },
   "IT-osm516341440": {
@@ -3776,6 +3983,14 @@
       "km": 1.2
     }
   },
+  "IT-osm7276444703": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Bionaz",
+      "place": "village",
+      "km": 4.1
+    }
+  },
   "IT-osm964762762": {
     "status": "no-path",
     "nearestPlace": {
@@ -3790,6 +4005,14 @@
       "name": "Bionaz",
       "place": "village",
       "km": 3.8
+    }
+  },
+  "IT-osm11538274622": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Arolla",
+      "place": "village",
+      "km": 6.8
     }
   },
   "IT-osm11538239745": {
@@ -4067,6 +4290,29 @@
       "name": "Bionaz",
       "place": "village",
       "km": 1.3
+    }
+  },
+  "IT-osm943957769": {
+    "status": "ok",
+    "oneWayKm": 6.24,
+    "distanceKm": 12.5,
+    "ascentM": 1806,
+    "startElevationM": 1738,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.87097,
+      "lon": 7.40122
+    },
+    "offPathM": 1354,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Oyace",
+      "place": "village",
+      "km": 2.7
     }
   },
   "IT-osm11537899945": {
@@ -6117,6 +6363,29 @@
       "lon": 7.16456
     },
     "offPathM": 10,
+    "gapsM": 0,
+    "maxSac": 6,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Balme",
+      "place": "village",
+      "km": 4
+    }
+  },
+  "IT-osm11646993733": {
+    "status": "ok",
+    "oneWayKm": 7.33,
+    "distanceKm": 14.7,
+    "ascentM": 1942,
+    "startElevationM": 1834,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.3064,
+      "lon": 7.16456
+    },
+    "offPathM": 2,
     "gapsM": 0,
     "maxSac": 6,
     "viaFerrata": false,
@@ -14860,6 +15129,29 @@
       "km": 6
     }
   },
+  "IT-osm1456536455": {
+    "status": "ok",
+    "oneWayKm": 2.9,
+    "distanceKm": 5.8,
+    "ascentM": 1198,
+    "startElevationM": 1992,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.24604,
+      "lon": 8.02737
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Simplon Dorf",
+      "place": "village",
+      "km": 6
+    }
+  },
   "IT-osm11215181005": {
     "status": "ok",
     "oneWayKm": 6.33,
@@ -16555,6 +16847,14 @@
       "km": 2.3
     }
   },
+  "IT-osm2402858320": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Stampa",
+      "place": "village",
+      "km": 5.4
+    }
+  },
   "IT-osm2402841038": {
     "status": "ok",
     "oneWayKm": 4.18,
@@ -16615,6 +16915,29 @@
       "lon": 9.64316
     },
     "offPathM": 577,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Vicosoprano",
+      "place": "village",
+      "km": 2.3
+    }
+  },
+  "IT-osm4758368172": {
+    "status": "ok",
+    "oneWayKm": 3.15,
+    "distanceKm": 6.3,
+    "ascentM": 942,
+    "startElevationM": 2157,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.33671,
+      "lon": 9.64316
+    },
+    "offPathM": 578,
     "gapsM": 0,
     "maxSac": 4,
     "viaFerrata": false,
@@ -17650,6 +17973,29 @@
       "name": "Ponte / Zum Schtäg",
       "place": "village",
       "km": 5.1
+    }
+  },
+  "IT-osm6781586171": {
+    "status": "ok",
+    "oneWayKm": 3.9,
+    "distanceKm": 7.8,
+    "ascentM": 1081,
+    "startElevationM": 1807,
+    "start": {
+      "kind": "road",
+      "name": "Frazione Morasco",
+      "parking": "",
+      "lat": 46.42214,
+      "lon": 8.40263
+    },
+    "offPathM": 752,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ponte / Zum Schtäg",
+      "place": "village",
+      "km": 5.3
     }
   },
   "IT-osm915835030": {
@@ -19325,6 +19671,29 @@
     "offPathM": 0,
     "gapsM": 0,
     "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Pontechianale",
+      "place": "village",
+      "km": 6.9
+    }
+  },
+  "IT-osm921193424": {
+    "status": "ok",
+    "oneWayKm": 4.88,
+    "distanceKm": 9.8,
+    "ascentM": 1253,
+    "startElevationM": 1878,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 44.57467,
+      "lon": 6.97548
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
       "name": "Pontechianale",
@@ -21347,6 +21716,29 @@
       "name": "Entracque",
       "place": "village",
       "km": 13.3
+    }
+  },
+  "IT-osm919613049": {
+    "status": "ok",
+    "oneWayKm": 12.31,
+    "distanceKm": 24.6,
+    "ascentM": 2884,
+    "startElevationM": 1232,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 44.17543,
+      "lon": 7.38623
+    },
+    "offPathM": 183,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Entracque",
+      "place": "village",
+      "km": 7.4
     }
   },
   "IT-osm1113657468": {
@@ -25223,6 +25615,29 @@
       "km": 5.2
     }
   },
+  "IT-osm328329549": {
+    "status": "ok",
+    "oneWayKm": 7.67,
+    "distanceKm": 15.3,
+    "ascentM": 1457,
+    "startElevationM": 2644,
+    "start": {
+      "kind": "lift",
+      "name": "Tscheyeckbahn",
+      "parking": "",
+      "lat": 46.88863,
+      "lon": 10.57087
+    },
+    "offPathM": 309,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Nauders",
+      "place": "village",
+      "km": 5.2
+    }
+  },
   "IT-osm328329658": {
     "status": "ok",
     "oneWayKm": 7.94,
@@ -25294,27 +25709,51 @@
   },
   "IT-osm2148678917": {
     "status": "no-path",
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Pontechianale",
+      "place": "village",
+      "km": 11.7
+    }
   },
   "IT-osm2148682547": {
     "status": "no-path",
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Pontechianale",
+      "place": "village",
+      "km": 11.1
+    }
   },
   "IT-osm2044959484": {
     "status": "no-path",
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Pontechianale",
+      "place": "village",
+      "km": 12
+    }
   },
   "IT-osm11874527329": {
     "status": "no-path",
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Pontechianale",
+      "place": "village",
+      "km": 14
+    }
   },
   "IT-osm2148678916": {
     "status": "no-path",
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Pontechianale",
+      "place": "village",
+      "km": 13.6
+    }
   },
   "IT-osm839917802": {
     "status": "no-path",
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Pontechianale",
+      "place": "village",
+      "km": 15.2
+    }
   },
   "IT-osm6048543467": {
     "status": "ok",
@@ -25468,6 +25907,29 @@
       "lon": 6.65581
     },
     "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Fourneaux",
+      "place": "village",
+      "km": 5.7
+    }
+  },
+  "IT-osm3617032753": {
+    "status": "ok",
+    "oneWayKm": 7.3,
+    "distanceKm": 14.6,
+    "ascentM": 1043,
+    "startElevationM": 2343,
+    "start": {
+      "kind": "lift",
+      "name": "Envers du Col",
+      "parking": "",
+      "lat": 45.1402,
+      "lon": 6.65581
+    },
+    "offPathM": 0,
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
@@ -27925,6 +28387,29 @@
       "km": 1.8
     }
   },
+  "IT-osm2143346718": {
+    "status": "ok",
+    "oneWayKm": 6.07,
+    "distanceKm": 12.1,
+    "ascentM": 1865,
+    "startElevationM": 1199,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.21771,
+      "lon": 11.87564
+    },
+    "offPathM": 204,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Siror",
+      "place": "village",
+      "km": 4.7
+    }
+  },
   "IT-osm2235869446": {
     "status": "ok",
     "oneWayKm": 4.06,
@@ -28645,6 +29130,29 @@
       "lon": 11.74458
     },
     "offPathM": 400,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Campitello di Fassa - Ciampedel",
+      "place": "village",
+      "km": 3.2
+    }
+  },
+  "IT-osm9622414975": {
+    "status": "ok",
+    "oneWayKm": 1.88,
+    "distanceKm": 3.8,
+    "ascentM": 863,
+    "startElevationM": 2386,
+    "start": {
+      "kind": "lift",
+      "name": "5 Dita",
+      "parking": "",
+      "lat": 46.50451,
+      "lon": 11.74458
+    },
+    "offPathM": 311,
     "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
@@ -30288,6 +30796,29 @@
       "km": 3.4
     }
   },
+  "IT-osm1838256775": {
+    "status": "ok",
+    "oneWayKm": 6.32,
+    "distanceKm": 12.6,
+    "ascentM": 1139,
+    "startElevationM": 2016,
+    "start": {
+      "kind": "lift",
+      "name": "Stella Alpina",
+      "parking": "",
+      "lat": 46.56817,
+      "lon": 11.85042
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Calfosch - Kolfuschg - Colfosco",
+      "place": "village",
+      "km": 1.6
+    }
+  },
   "IT-osm279836254": {
     "status": "ok",
     "oneWayKm": 4.99,
@@ -30863,6 +31394,29 @@
       "km": 8.2
     }
   },
+  "IT-osm12471854981": {
+    "status": "ok",
+    "oneWayKm": 4.66,
+    "distanceKm": 9.3,
+    "ascentM": 541,
+    "startElevationM": 2363,
+    "start": {
+      "kind": "road",
+      "name": "Parcheggio Rifugio Auronzo (P4)",
+      "parking": "Parcheggio Rifugio Auronzo (P4)",
+      "lat": 46.6133,
+      "lon": 12.29583
+    },
+    "offPathM": 19,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Giralba",
+      "place": "village",
+      "km": 8.2
+    }
+  },
   "IT-osm26862689": {
     "status": "ok",
     "oneWayKm": 6.79,
@@ -31323,6 +31877,29 @@
       "km": 7
     }
   },
+  "IT-osm452491926": {
+    "status": "ok",
+    "oneWayKm": 7.7,
+    "distanceKm": 15.4,
+    "ascentM": 1138,
+    "startElevationM": 2368,
+    "start": {
+      "kind": "road",
+      "name": "Strada Statale 38 dello Stelvio",
+      "parking": "",
+      "lat": 46.53759,
+      "lon": 10.413
+    },
+    "offPathM": 759,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Valchava",
+      "place": "village",
+      "km": 7
+    }
+  },
   "IT-osm950673916": {
     "status": "ok",
     "oneWayKm": 10.22,
@@ -31431,6 +32008,29 @@
     "offPathM": 0,
     "gapsM": 0,
     "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Schmieden - Ferrara",
+      "place": "village",
+      "km": 7.8
+    }
+  },
+  "IT-osm12360497234": {
+    "status": "ok",
+    "oneWayKm": 3.47,
+    "distanceKm": 6.9,
+    "ascentM": 746,
+    "startElevationM": 1976,
+    "start": {
+      "kind": "road",
+      "name": "Plätzwiese - Prato Piazza",
+      "parking": "Plätzwiese - Prato Piazza",
+      "lat": 46.6564,
+      "lon": 12.1761
+    },
+    "offPathM": 863,
+    "gapsM": 0,
+    "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
       "name": "Schmieden - Ferrara",
@@ -33970,6 +34570,29 @@
       "km": 1.8
     }
   },
+  "IT-osm4806160104": {
+    "status": "ok",
+    "oneWayKm": 5.51,
+    "distanceKm": 11,
+    "ascentM": 1721,
+    "startElevationM": 1277,
+    "start": {
+      "kind": "road",
+      "name": "Parkplatz St. Anton - Parcheggio Sant'Antonio",
+      "parking": "Parkplatz St. Anton - Parcheggio Sant'Antonio",
+      "lat": 46.96603,
+      "lon": 11.34669
+    },
+    "offPathM": 443,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Innerpflersch - Fleres di Dentro",
+      "place": "village",
+      "km": 0.6
+    }
+  },
   "IT-osm3758538666": {
     "status": "ok",
     "oneWayKm": 5.32,
@@ -34500,6 +35123,29 @@
     "offPathM": 0,
     "gapsM": 0,
     "maxSac": 6,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Taufers im Münstertal - Tubre",
+      "place": "village",
+      "km": 3.4
+    }
+  },
+  "IT-osm8736685488": {
+    "status": "ok",
+    "oneWayKm": 5.15,
+    "distanceKm": 10.3,
+    "ascentM": 1278,
+    "startElevationM": 1784,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.66003,
+      "lon": 10.4256
+    },
+    "offPathM": 5,
+    "gapsM": 0,
+    "maxSac": 4,
     "viaFerrata": false,
     "nearestPlace": {
       "name": "Taufers im Münstertal - Tubre",
@@ -35933,6 +36579,29 @@
       "km": 8.3
     }
   },
+  "IT-osm3754139619": {
+    "status": "ok",
+    "oneWayKm": 11.69,
+    "distanceKm": 23.4,
+    "ascentM": 1752,
+    "startElevationM": 1257,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 44.17552,
+      "lon": 7.3894
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Entracque",
+      "place": "village",
+      "km": 7.4
+    }
+  },
   "IT-osm2360880983": {
     "status": "ok",
     "oneWayKm": 8.84,
@@ -36386,6 +37055,29 @@
     "offPathM": 0,
     "gapsM": 0,
     "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Gandellino",
+      "place": "village",
+      "km": 3.6
+    }
+  },
+  "IT-osm480705587": {
+    "status": "ok",
+    "oneWayKm": 9.28,
+    "distanceKm": 18.6,
+    "ascentM": 2338,
+    "startElevationM": 834,
+    "start": {
+      "kind": "road",
+      "name": "Via ponte",
+      "parking": "",
+      "lat": 46.02309,
+      "lon": 9.95738
+    },
+    "offPathM": 369,
+    "gapsM": 0,
+    "maxSac": 6,
     "viaFerrata": false,
     "nearestPlace": {
       "name": "Gandellino",
@@ -37612,6 +38304,29 @@
       "km": 2.3
     }
   },
+  "IT-osm665611685": {
+    "status": "ok",
+    "oneWayKm": 6.55,
+    "distanceKm": 13.1,
+    "ascentM": 1695,
+    "startElevationM": 1578,
+    "start": {
+      "kind": "road",
+      "name": "Via per Starleggia",
+      "parking": "",
+      "lat": 46.41433,
+      "lon": 9.33065
+    },
+    "offPathM": 5,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Campodolcino",
+      "place": "village",
+      "km": 2.3
+    }
+  },
   "IT-osm1372732622": {
     "status": "ok",
     "oneWayKm": 9.48,
@@ -38532,6 +39247,29 @@
       "km": 4.2
     }
   },
+  "IT-osm472136733": {
+    "status": "ok",
+    "oneWayKm": 2.63,
+    "distanceKm": 5.3,
+    "ascentM": 945,
+    "startElevationM": 2109,
+    "start": {
+      "kind": "lift",
+      "name": "Paolina",
+      "parking": "",
+      "lat": 46.41561,
+      "lon": 11.61449
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": true,
+    "nearestPlace": {
+      "name": "Karerpass - Jouf de Ciareja - passo Carezza",
+      "place": "village",
+      "km": 1.3
+    }
+  },
   "IT-osm2410765504": {
     "status": "ok",
     "oneWayKm": 1.05,
@@ -39429,6 +40167,29 @@
       "km": 5.1
     }
   },
+  "IT-osm11111758086": {
+    "status": "ok",
+    "oneWayKm": 5.62,
+    "distanceKm": 11.2,
+    "ascentM": 1554,
+    "startElevationM": 1624,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.67428,
+      "lon": 12.2967
+    },
+    "offPathM": 1087,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Sexten - Sesto",
+      "place": "village",
+      "km": 5.1
+    }
+  },
   "IT-osm920625315": {
     "status": "ok",
     "oneWayKm": 6.7,
@@ -39445,6 +40206,29 @@
     "offPathM": 0,
     "gapsM": 0,
     "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Sexten - Sesto",
+      "place": "village",
+      "km": 5.1
+    }
+  },
+  "IT-osm11111758085": {
+    "status": "ok",
+    "oneWayKm": 5.19,
+    "distanceKm": 10.4,
+    "ascentM": 1423,
+    "startElevationM": 1624,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.67428,
+      "lon": 12.2967
+    },
+    "offPathM": 655,
+    "gapsM": 0,
+    "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
       "name": "Sexten - Sesto",
@@ -39489,6 +40273,29 @@
       "lon": 12.2967
     },
     "offPathM": 512,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Sexten - Sesto",
+      "place": "village",
+      "km": 5.1
+    }
+  },
+  "IT-osm11111758087": {
+    "status": "ok",
+    "oneWayKm": 4.74,
+    "distanceKm": 9.5,
+    "ascentM": 1314,
+    "startElevationM": 1624,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.67428,
+      "lon": 12.2967
+    },
+    "offPathM": 293,
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
@@ -43578,6 +44385,29 @@
       "km": 2.6
     }
   },
+  "IT-osm1859950995": {
+    "status": "ok",
+    "oneWayKm": 4.32,
+    "distanceKm": 8.6,
+    "ascentM": 1144,
+    "startElevationM": 1785,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.04605,
+      "lon": 7.07943
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Fenestrelle",
+      "place": "village",
+      "km": 2.6
+    }
+  },
   "IT-osm2641588577": {
     "status": "ok",
     "oneWayKm": 5.57,
@@ -45589,7 +46419,11 @@
     "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Entracque",
+      "place": "village",
+      "km": 15.9
+    }
   },
   "IT-osm1618746472": {
     "status": "ok",
@@ -45608,7 +46442,11 @@
     "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Limonetto",
+      "place": "village",
+      "km": 16.5
+    }
   },
   "IT-osm3789216423": {
     "status": "ok",
@@ -45627,7 +46465,11 @@
     "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Entracque",
+      "place": "village",
+      "km": 15.8
+    }
   },
   "IT-osm1001250773": {
     "status": "ok",
@@ -47023,6 +47865,29 @@
       "lon": 8.39286
     },
     "offPathM": 317,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Crodo",
+      "place": "village",
+      "km": 5.3
+    }
+  },
+  "IT-osm1372950902": {
+    "status": "ok",
+    "oneWayKm": 7.76,
+    "distanceKm": 15.5,
+    "ascentM": 1380,
+    "startElevationM": 1325,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.22382,
+      "lon": 8.39286
+    },
+    "offPathM": 413,
     "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
@@ -53463,6 +54328,29 @@
       "lon": 7.13521
     },
     "offPathM": 238,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Elva",
+      "place": "village",
+      "km": 3.6
+    }
+  },
+  "IT-osm648759032": {
+    "status": "ok",
+    "oneWayKm": 0.9,
+    "distanceKm": 1.8,
+    "ascentM": 213,
+    "startElevationM": 2297,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 44.54455,
+      "lon": 7.13521
+    },
+    "offPathM": 13,
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
