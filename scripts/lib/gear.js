@@ -1,7 +1,7 @@
 // Works out which specialist gear a mountain's route needs in summer, from its difficulty and the
 // summer gear list. Optional items ("advisable", "if ...", "can help", "consider") don't count.
 // Keys: helmet, viaFerrata, crampons, rope. An empty list means walking gear only.
-const OPTIONAL = /advisable|\bif\b|can help|consider|T4\+|on rocky routes/i;
+const OPTIONAL = /advisable|\bif\b|can help|consider|T4\+|\bon rocky\b|cable-protected/i;
 
 export function gearNeeded(m) {
   const lines = m.gear?.summer ?? [];

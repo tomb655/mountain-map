@@ -267,6 +267,7 @@ Keep the rule from the original brief: **ask before adding any paid service or A
   3. Run `osm-places.py`, `osm-tiles.py` and `estimate-routes.js`.
   4. Run `fetch-wikipedia-links.js`, `fetch-wikidata-prominence.js` and `fetch-camptocamp.js`.
   5. Rebuild and validate.
+  6. Run `node scripts/build-index.js` to refresh `public/data/index.json` (site-wide search) and each country's `peakCount`.
 - **Still to do:**
   - Tanzania was downloading when this was written.
   - Candidate next countries: Kenya, Iran, Kyrgyzstan, Pakistan, India, the Andes, North America. Each needs a config and presets.
