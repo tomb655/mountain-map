@@ -7,10 +7,10 @@
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 22'%3E%3Cpath d='M12 1.5 L22.5 20.5 H1.5 Z' fill='%2316a34a' stroke='%23111827' stroke-width='1.4'/%3E%3C/svg%3E" />
   </head>
   <body>
-    <div id="map" aria-label="World map"></div>
+    <a class="skip" href="#map">Skip to map</a>
 
-    <div id="toolbar">
-      <div class="brand">⛰ Mountain Map</div>
+    <header id="toolbar">
+      <h1 class="brand">⛰ Mountain Map</h1>
       <button id="back" type="button">← Back to world</button>
       <div class="search-wrap">
         <input id="search" type="search" placeholder="Search mountains…" autocomplete="off" aria-label="Search mountain names" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results" />
@@ -30,6 +30,14 @@
               <label>From <select id="f-min"></select></label>
               <label>to <select id="f-max"></select></label>
             </div>
+          </fieldset>
+          <fieldset>
+            <legend>Your day</legend>
+            <div class="height-row trip-row">
+              <label>Time <select id="f-hours" aria-describedby="f-hours-note"></select></label>
+              <label>Good in <select id="f-month"></select></label>
+            </div>
+            <p class="hint" id="f-hours-note"></p>
           </fieldset>
           <fieldset>
             <legend>Gear you'll take</legend>
@@ -55,7 +63,7 @@
               <button type="button" id="climbed-csv">Export CSV</button>
               <button type="button" id="climbed-json">Export JSON</button>
               <button type="button" id="climbed-import">Import…</button>
-              <input type="file" id="climbed-file" accept=".csv,.json,text/csv,application/json" hidden />
+              <input type="file" id="climbed-file" aria-label="Climbed list file to import" accept=".csv,.json,text/csv,application/json" hidden />
             </div>
             <p class="hint" id="climbed-msg" aria-live="polite"></p>
           </fieldset>
@@ -65,10 +73,11 @@
           </div>
         </form>
       </div>
-      <div id="legend" aria-label="Difficulty key"></div>
-    </div>
+      <div id="legend" role="group" aria-label="Difficulty key"></div>
+    </header>
 
     <section id="list" hidden aria-label="Peak list">
+      <button id="list-grip" class="grip" type="button" aria-label="Make list taller" aria-expanded="false"></button>
       <div class="list-head">
         <input id="list-q" type="search" placeholder="Filter by name or region" autocomplete="off" aria-label="Filter the list by name or region" />
         <button id="list-close" type="button" aria-label="Close list">×</button>
@@ -82,14 +91,24 @@
     </section>
 
     <nav id="countries" aria-labelledby="countries-title">
-      <h2 id="countries-title">Countries with mountain data</h2>
-      <ul id="countries-list"></ul>
-      <p class="hint">Grey countries have no mountain data yet. More are being added.</p>
+      <div class="countries-head">
+        <h2 id="countries-title">Countries with mountain data <span id="countries-n"></span></h2>
+        <button id="countries-toggle" type="button" aria-expanded="true" aria-controls="countries-body">Hide</button>
+      </div>
+      <div id="countries-body">
+        <input id="countries-q" type="search" placeholder="Find a country" autocomplete="off" aria-label="Find a country in the list" />
+        <div id="countries-list"></div>
+        <p class="hint">Grey countries on the map have no mountain data yet. More are being added.</p>
+      </div>
     </nav>
 
-    <div id="status" aria-live="polite">Click a highlighted country to explore its mountains.</div>
+    <main id="map" tabindex="0" aria-label="Map"></main>
+
+    <div id="announcer" class="sr-only" aria-live="polite"></div>
+    <div id="status">Click a highlighted country to explore its mountains.</div>
 
     <aside id="panel" aria-hidden="true" inert aria-labelledby="panel-title">
+      <button id="panel-grip" class="grip" type="button" aria-label="Make details taller" aria-expanded="false"></button>
       <div class="panel-bar">
         <div id="panel-nav"></div>
         <button id="panel-close" type="button" aria-label="Close details" title="Close (Esc)">×</button>

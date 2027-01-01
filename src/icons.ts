@@ -8,7 +8,7 @@ export const DIFFICULTY_COLOUR: Record<Difficulty | "none", string> = {
   challenging: "#f59e0b",
   serious: "#dc2626",
   technical: "#111827",
-  none: "#9ca3af",
+  none: "#6b7280",
 };
 
 export const DIFFICULTY_NAME: Record<Difficulty, string> = {
@@ -47,7 +47,7 @@ export function peakIcon(difficulty: Difficulty | null, estimated = false, climb
   const fill = DIFFICULTY_COLOUR[difficulty ?? "none"];
   const svg =
     `<svg viewBox="0 0 24 22" width="22" height="20" aria-hidden="true">` +
-    `<path d="M12 1.5 L22.5 20.5 H1.5 Z" fill="${fill}" fill-opacity="${estimated ? 0.55 : 1}" stroke="#111827" stroke-width="1.4" stroke-linejoin="round"${estimated ? ' stroke-dasharray="2.5 1.8"' : ""}/>` +
+    `<path d="M12 1.5 L22.5 20.5 H1.5 Z" fill="${fill}" fill-opacity="${estimated ? 0.7 : 1}" stroke="#111827" stroke-width="1.4" stroke-linejoin="round"${estimated ? ' stroke-dasharray="2.5 1.8"' : ""}/>` +
     `<path d="M12 1.5 L15.6 8 L13.6 7 L12 8.6 L10.2 7 L8.4 8 Z" fill="#fff" opacity="0.9"/>` +
     // Climbed: a white disc with a green tick, top right.
     (climbed

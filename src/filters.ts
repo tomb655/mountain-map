@@ -18,6 +18,23 @@ interface State {
   estimated: boolean;
   minM: number; // 0 = no lower limit
   maxM: number; // 0 = no upper limit
+  hours: number; // longest typical time there and back, 0 = any
+  month: number; // 1-12: only peaks whose best months include it; 0 = any
+}
+
+export const HOUR_LIMITS = [3, 5, 7, 9, 12];
+export const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+const MONTH_NAMES = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+
+/** Upper end of a typical time in hours: "4.5-6" -> 6, "2 days (hut night)" -> 48, "" -> null. */
+export function maxHoursOf(v: string | number | null | undefined): number | null {
+  if (v == null || v === "") return null;
+  const s = String(v);
+  const days = s.match(/(\d+(?:\.\d+)?)\s*days?/i);
+  if (days) return Number(days[1]) * 24;
+  if (/day/i.test(s)) return 24;
+  const nums = s.match(/\d+(?:\.\d+)?/g);
+  return nums ? Math.max(...nums.map(Number)) : null;
 }
 
 const STORE_KEY = "mountain-map-filters-v1";
@@ -30,6 +47,8 @@ function defaults(): State {
     estimated: true,
     minM: 0,
     maxM: 0,
+    hours: 0,
+    month: 0,
   };
 }
 
@@ -41,6 +60,8 @@ function load(): State {
     for (const k of GEAR_KEYS) if (typeof saved.gear?.[k] === "boolean") s.gear[k] = saved.gear[k];
     if (typeof saved.written === "boolean") s.written = saved.written;
     if (typeof saved.estimated === "boolean") s.estimated = saved.estimated;
+    if (HOUR_LIMITS.includes(saved.hours)) s.hours = saved.hours;
+    if (Number.isInteger(saved.month) && saved.month >= 1 && saved.month <= 12) s.month = saved.month;
   } catch {
     /* ignore a corrupt or blocked store */
   }
@@ -50,8 +71,8 @@ function load(): State {
 const state = load();
 const save = () => {
   try {
-    const { diff, gear, written, estimated } = state;
-    localStorage.setItem(STORE_KEY, JSON.stringify({ diff, gear, written, estimated }));
+    const { diff, gear, written, estimated, hours, month } = state;
+    localStorage.setItem(STORE_KEY, JSON.stringify({ diff, gear, written, estimated, hours, month }));
   } catch {
     /* private mode */
   }
@@ -61,6 +82,11 @@ export function passes(m: Mountain): boolean {
   if (!state.diff[m.difficulty ?? "none"]) return false;
   if (state.minM && m.heightM < state.minM) return false;
   if (state.maxM && m.heightM >= state.maxM) return false;
+  if (state.hours) {
+    const h = maxHoursOf(m.normalRoute?.typicalHours);
+    if (h == null || h > state.hours) return false;
+  }
+  if (state.month && !(m.bestMonths ?? []).some((x) => x.slice(0, 3).toLowerCase() === MONTHS[state.month - 1].toLowerCase())) return false;
   for (const g of m.gearNeeded ?? []) if (!state.gear[g]) return false;
   const estimated = m.contentSource === "generated" || m.contentSource === "none";
   if (estimated ? !state.estimated : !state.written) return false;
@@ -76,6 +102,8 @@ function activeCount(): number {
     (state.estimated ? 0 : 1) +
     (state.minM ? 1 : 0) +
     (state.maxM ? 1 : 0) +
+    (state.hours ? 1 : 0) +
+    (state.month ? 1 : 0) +
     (getClimbedFilter() === "all" ? 0 : 1)
   );
 }
@@ -90,6 +118,8 @@ const minSel = document.getElementById("f-min") as HTMLSelectElement;
 const maxSel = document.getElementById("f-max") as HTMLSelectElement;
 const writtenCb = document.getElementById("f-written") as HTMLInputElement;
 const estimatedCb = document.getElementById("f-estimated") as HTMLInputElement;
+const hoursSel = document.getElementById("f-hours") as HTMLSelectElement;
+const monthSel = document.getElementById("f-month") as HTMLSelectElement;
 
 let list: Mountain[] = [];
 let onChange: () => void = () => undefined;
@@ -109,6 +139,14 @@ function buildStatic() {
   ).join("");
   writtenCb.checked = state.written;
   estimatedCb.checked = state.estimated;
+  const thisMonth = new Date().getMonth() + 1;
+  hoursSel.innerHTML =
+    `<option value="0">Any length</option>` +
+    HOUR_LIMITS.map((h) => `<option value="${h}"${state.hours === h ? " selected" : ""}>Up to ${h} hours</option>`).join("");
+  monthSel.innerHTML =
+    `<option value="0">Any month</option>` +
+    `<option value="${thisMonth}"${state.month === thisMonth ? " selected" : ""}>This month (${MONTH_NAMES[thisMonth - 1]})</option>` +
+    MONTH_NAMES.map((name, i) => (i + 1 === thisMonth ? "" : `<option value="${i + 1}"${state.month === i + 1 ? " selected" : ""}>${name}</option>`)).join("");
   for (const r of form.querySelectorAll<HTMLInputElement>('input[name="climbed"]')) r.checked = r.value === getClimbedFilter();
 }
 
@@ -141,6 +179,10 @@ function refresh() {
     const el = gearBox.querySelector<HTMLElement>(`[data-n-gear="${k}"]`);
     if (el) el.textContent = `${fmt(list.filter((m) => m.gearNeeded?.includes(k)).length)} need it`;
   }
+  const noTime = list.filter((m) => maxHoursOf(m.normalRoute?.typicalHours) == null).length;
+  document.getElementById("f-hours-note")!.textContent = state.hours && noTime
+    ? `${fmt(noTime)} peaks with no time worked out yet are hidden.`
+    : "";
   const done = climbedCount(list);
   form.querySelector('[data-n-climbed="climbed"]')!.textContent = fmt(done);
   form.querySelector('[data-n-climbed="todo"]')!.textContent = fmt(list.length - done);
@@ -209,6 +251,8 @@ export function initFilters(cb: () => void) {
     else if (t instanceof HTMLInputElement && t.dataset.gear) state.gear[t.dataset.gear as GearKey] = t.checked;
     else if (t instanceof HTMLInputElement && t.name === "climbed") setClimbedFilter(t.value as ClimbedFilter);
     else if (t === writtenCb) state.written = writtenCb.checked;
+    else if (t === hoursSel) state.hours = Number(hoursSel.value);
+    else if (t === monthSel) state.month = Number(monthSel.value);
     else if (t === estimatedCb) state.estimated = estimatedCb.checked;
     else if (t === minSel || t === maxSel) {
       state.minM = Number(minSel.value);
@@ -265,6 +309,8 @@ export function toParams(): URLSearchParams {
   if (noGear.length) p.set("nogear", noGear.join(","));
   if (state.minM) p.set("min", String(state.minM));
   if (state.maxM) p.set("max", String(state.maxM));
+  if (state.hours) p.set("hours", String(state.hours));
+  if (state.month) p.set("month", MONTHS[state.month - 1].toLowerCase());
   if (state.written !== state.estimated) p.set("routes", state.written ? "written" : state.estimated ? "estimated" : "none");
   else if (!state.written) p.set("routes", "none");
   return p;
@@ -287,6 +333,10 @@ export function fromParams(p: URLSearchParams) {
   next.minM = snap(p.get("min"));
   next.maxM = snap(p.get("max"));
   if (next.minM && next.maxM && next.maxM <= next.minM) next.maxM = 0;
+  const hours = Number(p.get("hours"));
+  if (HOUR_LIMITS.includes(hours)) next.hours = hours;
+  const month = MONTHS.findIndex((x) => x.toLowerCase() === (p.get("month") ?? "").slice(0, 3).toLowerCase());
+  if (month >= 0) next.month = month + 1;
   const routes = p.get("routes");
   if (routes === "written") next.estimated = false;
   else if (routes === "estimated") next.written = false;

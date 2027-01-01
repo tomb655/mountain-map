@@ -62,7 +62,7 @@ The front end works without all of these and hides the feature when a field is m
 
 ## Progress
 
-Ticked as features land on the `claude/site-features-06fd23` branch.
+First batch ([PR #4](https://github.com/tomb655/mountain-map/pull/4), merged):
 
 - [x] Shareable URLs and history (`src/router.ts`; `toParams`/`fromParams` in `filters.ts`)
 - [x] Peak list view (`src/list.ts`)
@@ -71,15 +71,40 @@ Ticked as features land on the `claude/site-features-06fd23` branch.
 - [x] Climbed list with progress, filter, CSV/JSON export and import (`src/climbed.ts`)
 - [x] World view country list
 - [x] Accessibility, part 1: search combobox ARIA, inert closed panel, Escape closes filters, focus rings, reduced motion
-- [ ] Mobile bottom sheet that drags between heights; full-screen filters with a "Show N peaks" button
-- [ ] Markers reachable by keyboard in a sensible order (Leaflet makes them focusable, but in DOM order)
-- [ ] Contrast check on pale "estimated" icons and the grey "not rated" segment of cluster rings
-- [ ] World view: peak counts before a country is opened (needs `peakCount` in `countries.json`)
-- [ ] Only rebuild markers when the filtered set actually changes (today every filter change rebuilds them all)
+
+Second batch, after an accessibility (WCAG 2.1 AA) and responsive audit with 42 countries loaded (branch `claude/a11y-review`):
+
+- [x] Toolbar before the map in the page, so Tab reaches the controls first; skip link, `h1`, `header`, `main`
+- [x] Difficulty in words in list rows and search results; hidden labels on the status counts; key visible on phones
+- [x] Markers announced with name, height, difficulty and climbed state; map label follows the view
+- [x] Swatches drawn as outlined SVG triangles (amber and grey now meet 3:1); estimated markers at 70% fill
+- [x] Quiet announcer instead of a live status line; 44 px touch targets on coarse pointers
+- [x] Tablets (721–1,100 px): one side panel at a time; panel 380 px
+- [x] Search no longer downloads every country (was 36 MB); uses `data/index.json` if present
+- [x] World card grouped by continent (`src/continents.ts`, or a config's `area`), with a filter and Hide
+- [x] Filters: time there and back ("Your day") and "Good in" month
+- [x] Nearby peaks in the panel; list sort by distance from you (browser location, asked on demand, never stored)
+- [x] Phone bottom sheets drag between heights, or down to close (`src/sheet.ts`)
+
+Still to do:
+
+- [ ] Full-screen filters on phones with a sticky "Show N peaks" button
+- [ ] Difficulty shown by more than colour on the map itself (e.g. a small mark per level), for colour-blind users; today the key, tooltips, list and panel carry the words
+- [ ] Split large country files into a light map file plus per-peak details (Italy is 7.2 MB, Austria 6.4 MB); needs the data build
+- [ ] Only rebuild markers when the filtered set actually changes
+- [ ] World view: fit the initial view to the countries with data, beside the card
+- [ ] Offline use for the open country; elevation profiles (needs route geometry); photos
+
+## Requests for the data build
+
+- **`public/data/index.json`**: one row per peak across all countries: `{id, name, region, iso, heightM, heightFt, difficulty}`. Search uses it when present; without it, search covers only countries already opened.
+- **`peakCount`** (and optionally `groupName`, `area`) in `countries.json`, for the world card.
+- **`gearNeeded`: helmet is listed for every peak in 37 of 42 countries** (e.g. all 2,278 in Austria, all 1,338 in France), which makes the Helmet filter useless. Probably a default that should apply only to scrambles and higher.
+- A `kind` on each link (`wikipedia | forecast | guide | osm`); the panel matches labels for now.
 
 ## Notes for whoever picks this up
 
 - `window.mountainMap` exposes `map`, `enterCountry`, `backToWorld` and `markerById` for automated checks.
-- localStorage keys: `mountain-map-filters-v1`, `mountain-map-list-v1`, `mountain-map-units-v1`, `mountain-map-climbed-v1`, `mountain-map-climbed-filter-v1`.
+- localStorage keys: `mountain-map-filters-v1`, `mountain-map-list-v1`, `mountain-map-units-v1`, `mountain-map-climbed-v1`, `mountain-map-climbed-filter-v1`, `mountain-map-countries-hidden-v1`.
 - The climbed filter is deliberately kept out of the URL: it's personal, so a shared link shouldn't depend on the sharer's list.
 - A shared link's filters apply without being saved, so opening someone's link doesn't overwrite your own saved filters until you change one.

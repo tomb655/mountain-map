@@ -10,8 +10,9 @@ import { initFilters, passes, setCountry, resetFilters, closeFilters, toParams, 
 import { openPanel, closePanel, setPanelHandlers } from "./panel";
 import { parseHash, buildHash, urlFor, type Route } from "./router";
 import { initList, setListData, refreshList, setActive, orderedPeaks } from "./list";
-import { esc, normalise } from "./util";
-import { height } from "./units";
+import { esc, normalise, distanceKm } from "./util";
+import { areaOf, AREA_ORDER } from "./continents";
+import { height, distance } from "./units";
 import { isClimbed, climbedEntry, setClimbed, setClimbedDate, climbedCount, climbedInCountry } from "./climbed";
 
 const configs = countryConfigs as CountryConfig[];
@@ -216,6 +217,8 @@ function renderMarkers(list: Mountain[]) {
     diffOfMarker.set(marker, diff ?? "none");
     marker.bindTooltip(`${m.name} · ${m.heightM} m${est ? " · estimated" : ""}${isClimbed(m.id) ? " · climbed" : ""}`, { direction: "top", offset: [0, -14] });
     marker.on("click", () => showPeak(m, { focus: true }));
+    // Spoken name: the icon is re-created each time a cluster opens, so label it on every add.
+    marker.on("add", () => marker.getElement()?.setAttribute("aria-label", markerLabel(m)));
     markerById.set(m.id, marker);
     markers.push(marker);
   }
@@ -229,28 +232,62 @@ backBtn.addEventListener("click", backToWorld);
 
 initFilters(() => {
   if (currentIso) renderMarkers(mountainsByIso.get(currentIso) ?? []);
+  if (currentIso && !applyingRoute) {
+    const all = mountainsByIso.get(currentIso) ?? [];
+    announce(`${n(all.filter(passes).length)} of ${n(all.length)} peaks shown`);
+  }
   refreshList();
   syncUrl("replace");
 });
 
-// Search: searches every country that has data (loaded on first focus).
+// Search. Uses data/index.json (one small row per peak, all countries) when the data build provides
+// it; otherwise searches country names plus the countries already opened, rather than downloading
+// every country's full data.
 const searchInput = document.getElementById("search") as HTMLInputElement;
 const results = document.getElementById("search-results") as HTMLUListElement;
-let allMountains: { m: Mountain; iso: string }[] = [];
 let activeIndex = -1;
 
+interface IndexRow {
+  id: string;
+  name: string;
+  region?: string;
+  iso: string;
+  heightM: number;
+  heightFt?: number;
+  difficulty?: Mountain["difficulty"];
+}
+let peakIndex: IndexRow[] | null = null;
+let indexTried = false;
+const normCache = new Map<string, string>();
+const norm = (s: string) => {
+  let v = normCache.get(s);
+  if (v === undefined) normCache.set(s, (v = normalise(s)));
+  return v;
+};
+
 async function ensureSearchIndex() {
-  if (allMountains.length) return;
-  for (const c of configs) {
-    try {
-      const list = await loadMountains(c.iso);
-      allMountains.push(...list.map((m) => ({ m, iso: c.iso })));
-    } catch {
-      /* country listed but not built yet */
+  if (indexTried) return;
+  indexTried = true;
+  try {
+    const res = await fetch(`${import.meta.env.BASE_URL}data/index.json`);
+    const type = res.headers.get("content-type") ?? "";
+    if (res.ok && type.includes("json")) {
+      const rows = (await res.json()) as IndexRow[];
+      if (Array.isArray(rows) && rows.length) peakIndex = rows.filter((r) => r && r.id && r.name && r.iso);
     }
+  } catch {
+    /* no index: fall back to loaded countries */
   }
 }
 
+function peakRows(): IndexRow[] {
+  if (peakIndex) return peakIndex;
+  const rows: IndexRow[] = [];
+  for (const [iso, list] of mountainsByIso) for (const m of list) rows.push({ ...m, iso });
+  return rows;
+}
+
+type Hit = { kind: "country"; iso: string; name: string } | { kind: "peak"; row: IndexRow };
 
 function updateResults() {
   const q = normalise(searchInput.value);
@@ -261,48 +298,78 @@ function updateResults() {
     showResults(false);
     return;
   }
-  const hits = allMountains
-    .filter(({ m }) => normalise(m.name).includes(q))
-    .sort((a, b) => {
-      const as = normalise(a.m.name).startsWith(q) ? 0 : 1;
-      const bs = normalise(b.m.name).startsWith(q) ? 0 : 1;
-      return as - bs || b.m.heightM - a.m.heightM;
-    })
-    .slice(0, 12);
+  const rank = (name: string) => (norm(name).startsWith(q) ? 0 : 1);
+  const countries: Hit[] = configs
+    .filter((c) => ` ${norm(c.name)}`.includes(` ${q}`))
+    .sort((a, b) => rank(a.name) - rank(b.name))
+    .slice(0, 3)
+    .map((c) => ({ kind: "country", iso: c.iso, name: c.name }));
+  const peaks: Hit[] = peakRows()
+    .filter((r) => norm(r.name).includes(q))
+    .sort((a, b) => rank(a.name) - rank(b.name) || b.heightM - a.heightM)
+    .slice(0, 12 - countries.length)
+    .map((row) => ({ kind: "peak", row }));
+  const hits = [...countries, ...peaks];
   if (!hits.length) {
-    results.innerHTML = `<li class="empty">No mountains match “${esc(searchInput.value)}”</li>`;
+    results.innerHTML = `<li class="empty">No mountains or countries match “${esc(searchInput.value)}”</li>`;
   }
-  hits.forEach(({ m, iso }, i) => {
+  hits.forEach((h, i) => {
     const li = document.createElement("li");
     li.setAttribute("role", "option");
     li.id = `search-opt-${i}`;
-    const country = configByIso.get(iso)?.name ?? iso;
-    li.innerHTML =
-      `<span class="dot ${m.difficulty ?? "none"}"></span>` +
-      `<span class="name">${esc(m.name)}<span class="where">${esc(m.region ? `${m.region}, ${country}` : country)}</span></span>` +
-      `<span class="meta">${height(m.heightM, m.heightFt)}</span>`;
+    if (h.kind === "country") {
+      const c = configByIso.get(h.iso)!;
+      li.innerHTML =
+        `<span class="cty" aria-hidden="true">⛰</span>` +
+        `<span class="name">${esc(h.name)}<span class="where">Country: ${esc(ruleText(c))}</span></span>`;
+    } else {
+      const m = h.row;
+      const country = configByIso.get(m.iso)?.name ?? m.iso;
+      li.innerHTML =
+        `<span class="dot ${m.difficulty ?? "none"}" aria-hidden="true"></span>` +
+        `<span class="name">${esc(m.name)}<span class="where">${esc(m.region ? `${m.region}, ${country}` : country)}</span></span>` +
+        `<span class="meta">${height(m.heightM, m.heightFt)}<span class="df">${m.difficulty ? DIFFICULTY_NAME[m.difficulty] : "Not rated"}</span></span>`;
+    }
     li.addEventListener("mousedown", (e) => {
       e.preventDefault();
-      void selectMountain(m, iso);
+      void selectHit(h);
     });
     results.appendChild(li);
   });
+  if (!peakIndex) {
+    const opened = mountainsByIso.size;
+    const li = document.createElement("li");
+    li.className = "empty note";
+    li.textContent = opened
+      ? `Searching peaks in the ${opened === 1 ? "country" : `${opened} countries`} you've opened, and all country names.`
+      : "Searching country names. Open a country to search its peaks by name.";
+    results.appendChild(li);
+  }
   showResults(true);
+}
+
+async function selectHit(h: Hit) {
+  showResults(false);
+  searchInput.blur();
+  if (h.kind === "country") {
+    searchInput.value = "";
+    if (currentIso !== h.iso) await enterCountry(h.iso);
+    syncUrl("push");
+    return;
+  }
+  searchInput.value = h.row.name;
+  const list = await loadMountains(h.row.iso);
+  const m = list.find((x) => x.id === h.row.id);
+  if (!m) return flashStatus(`Couldn't find ${h.row.name} in the ${configByIso.get(h.row.iso)?.name ?? ""} data.`);
+  if (currentIso !== h.row.iso) await enterCountry(h.row.iso, null, { fit: false });
+  focusPeak(m, { focus: true });
+  syncUrl("push");
 }
 
 function showResults(on: boolean) {
   results.hidden = !on;
   searchInput.setAttribute("aria-expanded", String(on));
   if (!on) searchInput.removeAttribute("aria-activedescendant");
-}
-
-async function selectMountain(m: Mountain, iso: string) {
-  showResults(false);
-  searchInput.value = m.name;
-  searchInput.blur();
-  if (currentIso !== iso) await enterCountry(iso, null, { fit: false });
-  focusPeak(m, { focus: true });
-  syncUrl("push");
 }
 
 /** Fly to a peak and open its panel, clearing the filters if they hide it. */
@@ -327,7 +394,8 @@ const listEl = document.getElementById("list")!;
 /** Space taken by the toolbar, list and panel, so fits and flights land in the part of the map you can see. */
 function viewPadding(): { paddingTopLeft: L.PointTuple; paddingBottomRight: L.PointTuple } {
   let top = (document.getElementById("toolbar")?.offsetHeight ?? 0) + 24;
-  const listOpen = !listEl.hidden && currentIso !== null;
+  // offsetWidth, not .hidden: on tablets CSS hides the list while a peak is open.
+  const listOpen = listEl.offsetWidth > 0 && currentIso !== null;
   const panelOpen = panelEl.classList.contains("open");
   if (isPhone()) {
     top += statusEl.offsetHeight + 8;
@@ -378,12 +446,58 @@ function showPeak(m: Mountain, opts: { push?: boolean; focus?: boolean; keepScro
       position: index >= 0 ? { index, total: order.length } : undefined,
       shareUrl: urlFor({ iso: currentIso, peakId: m.id, params: toParams() }),
       headerExtra: climbedControl(m),
+      extraSection: nearbySection(m),
     },
     { focus: opts.focus, keepScroll: opts.keepScroll },
   );
   updateTitle();
   if (opts.push !== false) syncUrl("push");
 }
+
+/** The closest summits in any loaded country, to link peaks into a day or find an easier neighbour. */
+function nearbySection(m: Mountain): string {
+  const near: { p: Mountain; km: number }[] = [];
+  for (const list of mountainsByIso.values())
+    for (const p of list) {
+      if (p.id === m.id || Math.abs(p.lat - m.lat) > 0.3 || Math.abs(p.lon - m.lon) > 0.5) continue;
+      near.push({ p, km: distanceKm(m, p) });
+    }
+  near.sort((a, b) => a.km - b.km);
+  const top = near.slice(0, 5);
+  if (!top.length) return "";
+  return (
+    `<section><h3>Nearby peaks</h3><ul class="nearby">` +
+    top
+      .map(({ p, km }) => {
+        const d = p.difficulty ?? "none";
+        const est = p.contentSource === "generated" || p.contentSource === "none";
+        return (
+          `<li><button type="button" data-goto="${esc(p.id)}">` +
+          `<span class="swatch ${d}${est ? " est-swatch" : ""}" aria-hidden="true"></span>` +
+          `<span class="nm">${esc(p.name)}<span class="df">${p.difficulty ? DIFFICULTY_NAME[p.difficulty] : "Not rated"}${isClimbed(p.id) ? ", climbed" : ""}</span></span>` +
+          `<span class="ht">${height(p.heightM, p.heightFt)}<span class="df">${distance(km)} away</span></span>` +
+          `</button></li>`
+        );
+      })
+      .join("") +
+    `</ul></section>`
+  );
+}
+
+document.getElementById("panel-body")!.addEventListener("click", (e) => {
+  const b = (e.target as HTMLElement).closest<HTMLButtonElement>("button[data-goto]");
+  if (!b) return;
+  for (const [iso, list] of mountainsByIso) {
+    const p = list.find((x) => x.id === b.dataset.goto);
+    if (!p) continue;
+    void (async () => {
+      if (currentIso !== iso) await enterCountry(iso, null, { fit: false });
+      focusPeak(p, { focus: true });
+      syncUrl("push");
+    })();
+    return;
+  }
+});
 
 function climbedControl(m: Mountain): string {
   const e = climbedEntry(m.id);
@@ -401,6 +515,7 @@ function climbedControl(m: Mountain): string {
 document.getElementById("panel-body")!.addEventListener("click", (e) => {
   if (!currentPeak || (e.target as HTMLElement).id !== "climb-toggle") return;
   setClimbed(currentPeak, !isClimbed(currentPeak.id));
+  announce(isClimbed(currentPeak.id) ? `${currentPeak.name} marked as climbed` : `${currentPeak.name} removed from your climbed list`);
   showPeak(currentPeak, { push: false, keepScroll: true });
   document.getElementById("climb-toggle")?.focus();
 });
@@ -414,7 +529,10 @@ window.addEventListener("climbedchange", () => {
   if (!currentIso) return;
   for (const m of mountainsByIso.get(currentIso) ?? []) {
     const marker = markerById.get(m.id);
-    if (marker) marker.setIcon(peakIcon(m.difficulty, m.contentSource === "generated", isClimbed(m.id)));
+    if (marker) {
+      marker.setIcon(peakIcon(m.difficulty, m.contentSource === "generated", isClimbed(m.id)));
+      marker.getElement()?.setAttribute("aria-label", markerLabel(m));
+    }
   }
   refreshList();
   renderStatus();
@@ -463,6 +581,16 @@ document.addEventListener("keydown", (e) => {
 function updateTitle() {
   const country = currentIso ? configByIso.get(currentIso)?.name : null;
   document.title = [currentPeak?.name, country, "Mountain Map"].filter(Boolean).join(" – ");
+  document.getElementById("map")!.setAttribute(
+    "aria-label",
+    country ? `Map of ${country}'s peaks. The List button gives the same peaks in order.` : "World map. Countries with mountain data are listed beside it.",
+  );
+}
+
+function markerLabel(m: Mountain) {
+  const d = m.difficulty ? DIFFICULTY_NAME[m.difficulty].toLowerCase() : "not rated";
+  const est = m.contentSource === "generated" || m.contentSource === "none";
+  return `${m.name}, ${height(m.heightM, m.heightFt)}, ${d}${est ? " (estimated)" : ""}${isClimbed(m.id) ? ", climbed" : ""}`;
 }
 
 function currentRoute(): Route {
@@ -543,7 +671,19 @@ function setStatus(text: string) {
 }
 
 let flash: { text: string; until: number } | null = null;
+/** Screen-reader announcement, spoken once things settle (the visual status line is not a live region). */
+let announceTimer = 0;
+function announce(text: string) {
+  clearTimeout(announceTimer);
+  announceTimer = window.setTimeout(() => {
+    const el = document.getElementById("announcer")!;
+    el.textContent = "";
+    requestAnimationFrame(() => (el.textContent = text));
+  }, 700);
+}
+
 function flashStatus(text: string) {
+  announce(text);
   flash = { text, until: Date.now() + 6000 };
   renderStatus();
   setTimeout(renderStatus, 6100);
@@ -562,24 +702,82 @@ function ruleText(cfg: CountryConfig) {
 }
 
 // ---------- World view: countries with data ----------
+// Grouped by continent (or a config's `area`), with a filter box; the card can be hidden, remembered.
+const countriesNav = document.getElementById("countries")!;
 const countriesList = document.getElementById("countries-list")!;
+const countriesQ = document.getElementById("countries-q") as HTMLInputElement;
+const countriesToggle = document.getElementById("countries-toggle") as HTMLButtonElement;
+const COUNTRIES_KEY = "mountain-map-countries-hidden-v1";
+
 function renderCountries() {
-  countriesList.innerHTML = [...configs]
-    .sort((a, b) => a.name.localeCompare(b.name))
-    .map((c) => {
-      const count = mountainsByIso.get(c.iso)?.length ?? c.peakCount;
-      const done = climbedInCountry(c.iso);
-      const bits = [count != null ? `${n(count)} ${c.groupName ?? "peaks"}` : "", ruleText(c)].filter(Boolean).join(", ");
+  document.getElementById("countries-n")!.textContent = `(${configs.length})`;
+  const q = normalise(countriesQ.value);
+  const groups = new Map<string, CountryConfig[]>();
+  for (const c of configs) {
+    if (q && !normalise(c.name).includes(q)) continue;
+    const a = areaOf(c.iso, c.area);
+    groups.set(a, [...(groups.get(a) ?? []), c]);
+  }
+  const order = [...groups.keys()].sort((a, b) => {
+    const ia = AREA_ORDER.indexOf(a), ib = AREA_ORDER.indexOf(b);
+    return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib) || a.localeCompare(b);
+  });
+  if (!order.length) {
+    countriesList.innerHTML = `<p class="empty">No country with data matches “${esc(countriesQ.value)}”.</p>`;
+    return;
+  }
+  countriesList.innerHTML = order
+    .map((area, gi) => {
+      const items = groups.get(area)!.sort((a, b) => a.name.localeCompare(b.name));
       return (
-        `<li><button type="button" data-iso="${esc(c.iso)}">` +
-        `<span class="cn">${esc(c.name)}</span>` +
-        `<span class="cr">${esc(bits)}</span>` +
-        (done ? `<span class="cd">✓ ${n(done)} climbed</span>` : "") +
-        `</button></li>`
+        `<h3 id="area-${gi}">${esc(area)} <span>${items.length}</span></h3><ul aria-labelledby="area-${gi}">` +
+        items
+          .map((c) => {
+            const count = mountainsByIso.get(c.iso)?.length ?? c.peakCount;
+            const done = climbedInCountry(c.iso);
+            const bits = [count != null ? `${n(count)} ${c.groupName ?? "peaks"}` : "", ruleText(c)].filter(Boolean).join(", ");
+            return (
+              `<li><button type="button" data-iso="${esc(c.iso)}">` +
+              `<span class="cn">${esc(c.name)}</span>` +
+              `<span class="cr">${esc(bits)}</span>` +
+              (done ? `<span class="cd">✓ ${n(done)} climbed</span>` : "") +
+              `</button></li>`
+            );
+          })
+          .join("") +
+        `</ul>`
       );
     })
     .join("");
 }
+
+function setCountriesHidden(hidden: boolean, remember = true) {
+  countriesNav.classList.toggle("collapsed", hidden);
+  countriesToggle.setAttribute("aria-expanded", String(!hidden));
+  countriesToggle.textContent = hidden ? "Show" : "Hide";
+  if (remember) {
+    try {
+      localStorage.setItem(COUNTRIES_KEY, hidden ? "1" : "0");
+    } catch {
+      /* ignore */
+    }
+  }
+}
+countriesToggle.addEventListener("click", () => setCountriesHidden(!countriesNav.classList.contains("collapsed")));
+{
+  let saved: string | null = null;
+  try {
+    saved = localStorage.getItem(COUNTRIES_KEY);
+  } catch {
+    /* ignore */
+  }
+  // Phones start with the card hidden so the map shows; after that, your choice is remembered.
+  setCountriesHidden(saved === null ? isPhone() : saved === "1", false);
+}
+countriesQ.addEventListener("input", renderCountries);
+countriesQ.addEventListener("keydown", (e) => {
+  if (e.key === "Enter") countriesList.querySelector<HTMLButtonElement>("button[data-iso]")?.click();
+});
 countriesList.addEventListener("click", (e) => {
   const b = (e.target as HTMLElement).closest<HTMLButtonElement>("button[data-iso]");
   if (b) void enterCountry(b.dataset.iso!).then(() => syncUrl("push"));
@@ -602,7 +800,10 @@ function renderStatus() {
     (shown.length === all.length ? `${n(all.length)} peaks` : `${n(shown.length)} of ${n(all.length)} peaks`) +
     `${rule ? ` <span class="rule">(${esc(rule)})</span>` : ""}</span>` +
     `<span class="mix">${counts
-      .map(([d, c]) => `<span title="${d === "none" ? "Not rated" : DIFFICULTY_NAME[d]}"><span class="swatch ${d}"></span>${n(c)}</span>`)
+      .map(([d, c]) => {
+        const name = d === "none" ? "not rated" : DIFFICULTY_NAME[d].toLowerCase();
+        return `<span title="${n(c)} ${name}"><span class="swatch ${d}" aria-hidden="true"></span>${n(c)}<span class="sr-only"> ${name},</span></span>`;
+      })
       .join("")}</span>` +
     (climbedCount(all) ? `<span class="progress" title="Peaks you've climbed in ${esc(cfg.name)}">✓ ${n(climbedCount(all))} of ${n(all.length)} climbed</span>` : "") +
     (shown.length ? `<button type="button" id="zoom-results">Zoom to these</button>` : "");
@@ -612,13 +813,14 @@ statusEl.addEventListener("click", (e) => {
 });
 
 document.getElementById("legend")!.innerHTML =
-  DIFFICULTIES.map((d) => `<span class="item" title="${DIFFICULTY_LABEL[d]}"><span class="swatch ${d}"></span>${DIFFICULTY_NAME[d]}</span>`).join("") +
-  `<span class="item est-item" title="Pale, dashed peaks have no written route: difficulty and route are estimated from map data"><span class="swatch est"></span>Estimated</span>`;
+  DIFFICULTIES.map((d) => `<span class="item" title="${DIFFICULTY_LABEL[d]}"><span class="swatch ${d}" aria-hidden="true"></span>${DIFFICULTY_NAME[d]}</span>`).join("") +
+  `<span class="item est-item" title="Pale, dashed peaks have no written route: difficulty and route are estimated from map data"><span class="swatch est" aria-hidden="true"></span>Estimated</span>`;
 
 
 // Expose a tiny hook for automated checks.
 (window as unknown as { mountainMap: unknown }).mountainMap = { map, enterCountry, backToWorld, markerById };
 
+updateTitle();
 void loadCountries().then(() => {
   if (location.hash) void applyRoute(parseHash());
 });

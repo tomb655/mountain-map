@@ -2,6 +2,7 @@ import type { Mountain } from "./types";
 import { DIFFICULTY_LABEL, DIFFICULTY_NAME, GEAR_NAME } from "./icons";
 import { esc } from "./util";
 import { getUnits, setUnits, heightBoth, distance, climb } from "./units";
+import { makeSheet } from "./sheet";
 
 const panel = document.getElementById("panel") as HTMLElement;
 const body = document.getElementById("panel-body") as HTMLElement;
@@ -15,6 +16,8 @@ export interface PanelContext {
   shareUrl: string;
   /** Extra HTML for the header (e.g. the climbed toggle). */
   headerExtra?: string;
+  /** Extra HTML section after the hazards (e.g. nearby peaks). */
+  extraSection?: string;
 }
 
 let handlers: { onClose: () => void; onStep: (delta: number) => void } = {
@@ -26,6 +29,7 @@ export function setPanelHandlers(h: typeof handlers) {
   handlers = h;
 }
 document.getElementById("panel-close")!.addEventListener("click", () => handlers.onClose());
+const sheet = makeSheet(panel, document.getElementById("panel-grip") as HTMLButtonElement, () => handlers.onClose());
 nav.addEventListener("click", (e) => {
   const b = (e.target as HTMLElement).closest<HTMLButtonElement>("button[data-step]");
   if (b && !b.disabled) handlers.onStep(Number(b.dataset.step));
@@ -201,6 +205,8 @@ export function openPanel(m: Mountain, ctx: PanelContext, opts: { focus?: boolea
       ${list(m.hazards)}
     </section>
 
+    ${ctx.extraSection ?? ""}
+
     <section>
       <h3>Links</h3>
       ${
@@ -216,6 +222,7 @@ export function openPanel(m: Mountain, ctx: PanelContext, opts: { focus?: boolea
     </footer>
   `;
   const wasOpen = panel.classList.contains("open");
+  if (!wasOpen) sheet.reset();
   panel.classList.add("open");
   document.body.classList.add("panel-open");
   panel.setAttribute("aria-hidden", "false");

@@ -4,10 +4,18 @@ import type L from "leaflet";
 import { DIFFICULTIES, type Mountain } from "./types";
 import { DIFFICULTY_NAME } from "./icons";
 import { passes } from "./filters";
-import { esc, normalise } from "./util";
-import { height } from "./units";
+import { esc, normalise, distanceKm } from "./util";
+import { height, distance } from "./units";
+import { makeSheet } from "./sheet";
 
-type SortKey = "height" | "name" | "prominence" | "difficulty";
+type SortKey = "height" | "name" | "prominence" | "difficulty" | "distance";
+
+/** Your position, once you've chosen "Distance from me" and the browser has allowed it. Never stored. */
+let here: { lat: number; lon: number } | null = null;
+let locating = false;
+let locateError = "";
+let locateErrorUntil = 0;
+const away = (m: Mountain) => (here ? distanceKm(here, m) : 0);
 const SORTS: Record<SortKey, { label: string; cmp: (a: Mountain, b: Mountain) => number }> = {
   height: { label: "Height", cmp: (a, b) => b.heightM - a.heightM },
   name: { label: "Name", cmp: (a, b) => a.name.localeCompare(b.name) },
@@ -16,6 +24,7 @@ const SORTS: Record<SortKey, { label: string; cmp: (a: Mountain, b: Mountain) =>
     label: "Difficulty",
     cmp: (a, b) => rank(a) - rank(b) || b.heightM - a.heightM,
   },
+  distance: { label: "Distance from me", cmp: (a, b) => away(a) - away(b) },
 };
 const rank = (m: Mountain) => (m.difficulty ? DIFFICULTIES.indexOf(m.difficulty) : DIFFICULTIES.length);
 
@@ -28,7 +37,8 @@ interface Prefs {
 const prefs: Prefs = { open: false, sort: "height", inView: false };
 try {
   Object.assign(prefs, JSON.parse(localStorage.getItem(STORE_KEY) ?? "{}"));
-  if (!(prefs.sort in SORTS)) prefs.sort = "height";
+  // Don't ask for your location on page load: "Distance from me" must be chosen each visit.
+  if (!(prefs.sort in SORTS) || prefs.sort === "distance") prefs.sort = "height";
 } catch {
   /* ignore */
 }
@@ -72,10 +82,13 @@ export function initList(opts: {
   setOpen(prefs.open);
   toggleBtn.addEventListener("click", () => setOpen(!prefs.open, true));
   document.getElementById("list-close")!.addEventListener("click", () => setOpen(false, true));
+  const sheet = makeSheet(box, document.getElementById("list-grip") as HTMLButtonElement, () => setOpen(false, true));
+  toggleBtn.addEventListener("click", () => sheet.reset());
   q.addEventListener("input", refreshList);
   sortSel.addEventListener("change", () => {
     prefs.sort = sortSel.value as SortKey;
     save();
+    if (prefs.sort === "distance" && !here) locate();
     refreshList();
   });
   inViewCb.addEventListener("change", () => {
@@ -99,6 +112,40 @@ export function initList(opts: {
       next.focus();
     }
   });
+}
+
+function locate() {
+  if (!("geolocation" in navigator)) {
+    locateError = "This browser can't share your location.";
+    locateErrorUntil = Date.now() + 8000;
+    return fallBack();
+  }
+  locating = true;
+  locateError = "";
+  navigator.geolocation.getCurrentPosition(
+    (pos) => {
+      locating = false;
+      here = { lat: pos.coords.latitude, lon: pos.coords.longitude };
+      refreshList();
+    },
+    (err) => {
+      locating = false;
+      locateError =
+        err.code === err.PERMISSION_DENIED
+          ? "Location not allowed, so the list is sorted by height. Allow location for this site to sort by distance."
+          : "Couldn't find your location, so the list is sorted by height.";
+      locateErrorUntil = Date.now() + 8000;
+      fallBack();
+    },
+    { maximumAge: 10 * 60 * 1000, timeout: 15000 },
+  );
+}
+
+function fallBack() {
+  prefs.sort = "height";
+  sortSel.value = "height";
+  save();
+  refreshList();
 }
 
 function setOpen(open: boolean, remember = false) {
@@ -131,6 +178,9 @@ export function refreshList() {
     (m) =>
       (!text || normalise(`${m.name} ${m.region}`).includes(text)) && (!bounds || bounds.contains([m.lat, m.lon])),
   );
+  if (locating || (locateError && Date.now() < locateErrorUntil)) {
+    countEl.textContent = locating ? "Finding your location…" : locateError;
+  } else
   countEl.textContent =
     shown.length === base.length ? `${base.length.toLocaleString("en-GB")} peaks` : `${shown.length.toLocaleString("en-GB")} of ${base.length.toLocaleString("en-GB")} peaks`;
   if (!shown.length) {
@@ -149,10 +199,12 @@ export function refreshList() {
       const est = m.contentSource === "generated" || m.contentSource === "none";
       return (
         `<li><button type="button" data-id="${esc(m.id)}"${m.id === activeId ? ' aria-current="true"' : ""}>` +
-        `<span class="swatch ${d}${est ? " est-swatch" : ""}" title="${m.difficulty ? DIFFICULTY_NAME[m.difficulty] : "Not rated"}"></span>` +
-        `<span class="nm"><span class="name">${esc(m.name)}</span><span class="rg">${esc(m.region)}</span></span>` +
+        `<span class="swatch ${d}${est ? " est-swatch" : ""}" aria-hidden="true"></span>` +
+        `<span class="nm"><span class="name">${esc(m.name)}</span><span class="rg">${esc(
+          prefs.sort === "distance" && here ? `${distance(away(m))} away, ${m.region}` : m.region,
+        )}</span></span>` +
         extraRow(m) +
-        `<span class="ht">${height(m.heightM, m.heightFt)}</span></button></li>`
+        `<span class="ht">${height(m.heightM, m.heightFt)}<span class="df">${m.difficulty ? DIFFICULTY_NAME[m.difficulty] : "Not rated"}${est ? " (est.)" : ""}</span></span></button></li>`
       );
     })
     .join("");
