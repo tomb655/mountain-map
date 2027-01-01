@@ -101,16 +101,20 @@ export function initList(opts: {
     const m = b && byId.get(b.dataset.id!);
     if (m) onSelect(m);
   });
-  // Arrow keys move between rows.
+  // The list is one Tab stop (a roving tabindex): arrow keys, Home/End and Page Up/Down move between rows.
   ul.addEventListener("keydown", (e) => {
-    if (e.key !== "ArrowDown" && e.key !== "ArrowUp") return;
+    const step: Record<string, number> = { ArrowDown: 1, ArrowUp: -1, PageDown: 10, PageUp: -10, Home: -Infinity, End: Infinity };
+    if (!(e.key in step)) return;
     const buttons = [...ul.querySelectorAll<HTMLButtonElement>("button[data-id]")];
     const i = buttons.indexOf(document.activeElement as HTMLButtonElement);
-    const next = buttons[i + (e.key === "ArrowDown" ? 1 : -1)];
-    if (next) {
-      e.preventDefault();
-      next.focus();
-    }
+    if (i < 0) return;
+    const j = Math.max(0, Math.min(buttons.length - 1, i + step[e.key]));
+    e.preventDefault();
+    if (j !== i) buttons[j].focus();
+  });
+  ul.addEventListener("focusin", (e) => {
+    const b = (e.target as HTMLElement).closest<HTMLButtonElement>("button[data-id]");
+    if (b) setRoving(b);
   });
 }
 
@@ -193,12 +197,13 @@ export function refreshList() {
     }</li>`;
     return;
   }
+  const focusId = shown.some((m) => m.id === activeId) ? activeId : shown[0].id;
   ul.innerHTML = shown
     .map((m) => {
       const d = m.difficulty ?? "none";
       const est = m.contentSource === "generated" || m.contentSource === "none";
       return (
-        `<li><button type="button" data-id="${esc(m.id)}"${m.id === activeId ? ' aria-current="true"' : ""}>` +
+        `<li><button type="button" data-id="${esc(m.id)}" tabindex="${m.id === focusId ? 0 : -1}"${m.id === activeId ? ' aria-current="true"' : ""}>` +
         `<span class="swatch ${d}${est ? " est-swatch" : ""}" aria-hidden="true"></span>` +
         `<span class="nm"><span class="name">${esc(m.name)}</span><span class="rg">${esc(
           prefs.sort === "distance" && here ? `${distance(away(m))} away, ${m.region}` : m.region,
@@ -218,5 +223,14 @@ export function setActive(id: string | null) {
   if (b) {
     b.setAttribute("aria-current", "true");
     b.scrollIntoView({ block: "nearest" });
+    setRoving(b);
   }
+}
+
+/** Make this row the list's single Tab stop. */
+function setRoving(b: HTMLButtonElement) {
+  const prev = ul.querySelector<HTMLButtonElement>('button[data-id][tabindex="0"]');
+  if (prev === b) return;
+  if (prev) prev.tabIndex = -1;
+  b.tabIndex = 0;
 }

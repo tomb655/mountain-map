@@ -5,12 +5,13 @@ import "leaflet.markercluster/dist/MarkerCluster.Default.css";
 import "./style.css";
 import countryConfigs from "../data/countries.json";
 import { DIFFICULTIES, type CountryConfig, type Mountain } from "./types";
-import { peakIcon, DIFFICULTY_LABEL, DIFFICULTY_NAME, DIFFICULTY_COLOUR } from "./icons";
+import { peakIcon, peakSvg, DIFFICULTY_DOTS, DIFFICULTY_LABEL, DIFFICULTY_NAME, DIFFICULTY_COLOUR } from "./icons";
 import { initFilters, passes, setCountry, resetFilters, closeFilters, toParams, fromParams } from "./filters";
 import { openPanel, closePanel, setPanelHandlers } from "./panel";
 import { parseHash, buildHash, urlFor, type Route } from "./router";
 import { initList, setListData, refreshList, setActive, orderedPeaks } from "./list";
 import { esc, normalise, distanceKm } from "./util";
+import { forecastSection, loadForecast } from "./forecast";
 import { areaOf, AREA_ORDER } from "./continents";
 import { height, distance } from "./units";
 import { isClimbed, climbedEntry, setClimbed, setClimbedDate, climbedCount, climbedInCountry } from "./climbed";
@@ -147,6 +148,27 @@ async function loadCountries() {
   }).addTo(map);
 }
 
+/**
+ * The world view: fit the countries that have data, beside the country card. Countries spanning more
+ * than 60° of longitude (Russia, whose data covers only the Caucasus) are left out of the fit.
+ */
+function worldView(animate: boolean) {
+  let b: L.LatLngBounds | null = null;
+  countriesLayer?.eachLayer((l) => {
+    const iso = (l as L.GeoJSON & { feature?: GeoJSON.Feature }).feature?.properties?.iso as string;
+    if (!hasData(iso)) return;
+    const lb = (l as L.Polygon).getBounds();
+    if (lb.getEast() - lb.getWest() > 60) return;
+    b = b ? b.extend(lb) : L.latLngBounds(lb.getSouthWest(), lb.getNorthEast());
+  });
+  if (!b) return map.flyTo(WORLD_CENTER, WORLD_ZOOM, { duration: 0.8 });
+  const card = document.getElementById("countries")!;
+  const cardW = card.offsetWidth && !card.classList.contains("collapsed") && window.innerWidth > 720 ? card.offsetWidth + 24 : 0;
+  const opts = { paddingTopLeft: L.point(cardW + 16, 70), paddingBottomRight: L.point(16, 40), maxZoom: 5 };
+  if (animate) map.flyToBounds(b, { ...opts, duration: 0.8 });
+  else map.fitBounds(b, opts);
+}
+
 // ---------- Country view ----------
 function attributionFor(id: string) {
   return configByIso.get(id.split("-")[0])?.attribution;
@@ -155,11 +177,53 @@ function attributionFor(id: string) {
 async function loadMountains(iso: string): Promise<Mountain[]> {
   const cached = mountainsByIso.get(iso);
   if (cached) return cached;
-  const res = await fetch(`${import.meta.env.BASE_URL}data/${iso}.json`);
-  if (!res.ok) throw new Error(`No data file for ${iso}`);
-  const list = (await res.json()) as Mountain[];
+  const name = configByIso.get(iso)?.name ?? iso;
+  setStatus(`Loading ${name}…`);
+  document.body.classList.add("loading");
+  let list: Mountain[];
+  try {
+    const res = await fetch(`${import.meta.env.BASE_URL}data/${iso}.json`);
+    if (!res.ok) throw new Error(`No data file for ${iso}`);
+    list = (await readWithProgress(res, (got, total) => {
+      const mb = (x: number) => (x / 1e6).toFixed(1);
+      setStatus(total ? `Loading ${name}… ${Math.round((got / total) * 100)}%` : `Loading ${name}… ${mb(got)} MB`);
+    })) as Mountain[];
+  } catch (err) {
+    setStatus(`Couldn't load ${name}. Check your connection and try again.`);
+    throw err;
+  } finally {
+    document.body.classList.remove("loading");
+  }
   mountainsByIso.set(iso, list);
   return list;
+}
+
+/** Read a JSON response, reporting bytes as they arrive (total only when the size is known and not compressed). */
+async function readWithProgress(res: Response, onProgress: (got: number, total: number) => void): Promise<unknown> {
+  if (!res.body) return res.json();
+  const len = Number(res.headers.get("content-length"));
+  const total = len && !res.headers.get("content-encoding") ? len : 0;
+  const reader = res.body.getReader();
+  const chunks: Uint8Array[] = [];
+  let got = 0;
+  let last = 0;
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    chunks.push(value);
+    got += value.length;
+    if (performance.now() - last > 120) {
+      last = performance.now();
+      onProgress(got, total);
+    }
+  }
+  const all = new Uint8Array(got);
+  let at = 0;
+  for (const c of chunks) {
+    all.set(c, at);
+    at += c.length;
+  }
+  return JSON.parse(new TextDecoder().decode(all));
 }
 
 function boundsFor(iso: string): L.LatLngBounds | null {
@@ -197,32 +261,66 @@ function backToWorld() {
   currentIso = null;
   map.removeLayer(clusterLayer);
   countriesLayer?.setStyle(baseStyle);
-  map.flyTo(WORLD_CENTER, WORLD_ZOOM, { duration: 0.8 });
   document.body.classList.remove("in-country");
+  worldView(true);
   updateTitle();
   setStatus("Click a highlighted country to explore its mountains.");
   renderCountries();
   syncUrl("push");
 }
 
+const isEstimated = (m: Mountain) => m.contentSource === "generated" || m.contentSource === "none";
+const tooltipText = (m: Mountain) =>
+  `${m.name} · ${m.heightM} m${isEstimated(m) ? " · estimated" : ""}${isClimbed(m.id) ? " · climbed" : ""}`;
+
+/** Every marker made so far for the open country, shown or not, so a filter change only adds and removes. */
+let markerPool = new Map<string, L.Marker>();
+let poolIso: string | null = null;
+/** Climbed state each pooled marker's icon was drawn with. */
+const drawnClimbed = new WeakMap<L.Marker, boolean>();
+
+function markerFor(m: Mountain): L.Marker {
+  let marker = markerPool.get(m.id);
+  if (marker) return marker;
+  const climbed = isClimbed(m.id);
+  marker = L.marker([m.lat, m.lon], { icon: peakIcon(m.difficulty, isEstimated(m), climbed), title: m.name, riseOnHover: true });
+  drawnClimbed.set(marker, climbed);
+  diffOfMarker.set(marker, m.difficulty ?? "none");
+  marker.bindTooltip(tooltipText(m), { direction: "top", offset: [0, -14] });
+  marker.on("click", () => showPeak(m, { focus: true }));
+  // Spoken name: the icon is re-created each time a cluster opens, so label it on every add.
+  const mk = marker;
+  mk.on("add", () => mk.getElement()?.setAttribute("aria-label", markerLabel(m)));
+  markerPool.set(m.id, marker);
+  return marker;
+}
+
+/** Show the markers that pass the filters: only the difference from what is on the map is added or removed. */
 function renderMarkers(list: Mountain[]) {
-  cluster.clearLayers();
-  markerById.clear();
-  const markers: L.Marker[] = [];
-  for (const m of list) {
-    if (!passes(m)) continue;
-    const diff = m.difficulty;
-    const est = m.contentSource === "generated";
-    const marker = L.marker([m.lat, m.lon], { icon: peakIcon(diff, est, isClimbed(m.id)), title: m.name, riseOnHover: true });
-    diffOfMarker.set(marker, diff ?? "none");
-    marker.bindTooltip(`${m.name} · ${m.heightM} m${est ? " · estimated" : ""}${isClimbed(m.id) ? " · climbed" : ""}`, { direction: "top", offset: [0, -14] });
-    marker.on("click", () => showPeak(m, { focus: true }));
-    // Spoken name: the icon is re-created each time a cluster opens, so label it on every add.
-    marker.on("add", () => marker.getElement()?.setAttribute("aria-label", markerLabel(m)));
-    markerById.set(m.id, marker);
-    markers.push(marker);
+  if (poolIso !== currentIso) {
+    cluster.clearLayers();
+    markerById.clear();
+    markerPool = new Map();
+    poolIso = currentIso;
   }
-  cluster.addLayers(markers);
+  const wanted = new Map<string, Mountain>();
+  for (const m of list) if (passes(m)) wanted.set(m.id, m);
+  const remove: L.Marker[] = [];
+  for (const [id, marker] of markerById) {
+    if (!wanted.has(id)) {
+      remove.push(marker);
+      markerById.delete(id);
+    }
+  }
+  const add: L.Marker[] = [];
+  for (const [id, m] of wanted) {
+    if (markerById.has(id)) continue;
+    const marker = markerFor(m);
+    markerById.set(id, marker);
+    add.push(marker);
+  }
+  if (remove.length) cluster.removeLayers(remove);
+  if (add.length) cluster.addLayers(add);
   renderStatus();
 }
 
@@ -446,10 +544,11 @@ function showPeak(m: Mountain, opts: { push?: boolean; focus?: boolean; keepScro
       position: index >= 0 ? { index, total: order.length } : undefined,
       shareUrl: urlFor({ iso: currentIso, peakId: m.id, params: toParams() }),
       headerExtra: climbedControl(m),
-      extraSection: nearbySection(m),
+      extraSection: forecastSection(m) + nearbySection(m),
     },
     { focus: opts.focus, keepScroll: opts.keepScroll },
   );
+  loadForecast(m, m.links?.find((l) => /forecast|weather/i.test(l.label))?.url);
   updateTitle();
   if (opts.push !== false) syncUrl("push");
 }
@@ -528,12 +627,16 @@ document.getElementById("panel-body")!.addEventListener("change", (e) => {
 window.addEventListener("climbedchange", () => {
   if (!currentIso) return;
   for (const m of mountainsByIso.get(currentIso) ?? []) {
-    const marker = markerById.get(m.id);
-    if (marker) {
-      marker.setIcon(peakIcon(m.difficulty, m.contentSource === "generated", isClimbed(m.id)));
-      marker.getElement()?.setAttribute("aria-label", markerLabel(m));
-    }
+    const marker = markerPool.get(m.id);
+    const climbed = isClimbed(m.id);
+    if (!marker || drawnClimbed.get(marker) === climbed) continue;
+    drawnClimbed.set(marker, climbed);
+    marker.setIcon(peakIcon(m.difficulty, isEstimated(m), climbed));
+    marker.setTooltipContent(tooltipText(m));
+    marker.getElement()?.setAttribute("aria-label", markerLabel(m));
   }
+  // The climbed filter may change which peaks pass; only the difference is redrawn.
+  renderMarkers(mountainsByIso.get(currentIso) ?? []);
   refreshList();
   renderStatus();
 });
@@ -813,8 +916,11 @@ statusEl.addEventListener("click", (e) => {
 });
 
 document.getElementById("legend")!.innerHTML =
-  DIFFICULTIES.map((d) => `<span class="item" title="${DIFFICULTY_LABEL[d]}"><span class="swatch ${d}" aria-hidden="true"></span>${DIFFICULTY_NAME[d]}</span>`).join("") +
-  `<span class="item est-item" title="Pale, dashed peaks have no written route: difficulty and route are estimated from map data"><span class="swatch est" aria-hidden="true"></span>Estimated</span>`;
+  DIFFICULTIES.map(
+    (d) =>
+      `<span class="item" title="${DIFFICULTY_LABEL[d]} (${DIFFICULTY_DOTS[d]} dot${DIFFICULTY_DOTS[d] > 1 ? "s" : ""} on the map)">${peakSvg(d, false, false, 20, 18)}${DIFFICULTY_NAME[d]}</span>`,
+  ).join("") +
+  `<span class="item est-item" title="Pale, dashed peaks have no written route: difficulty and route are estimated from map data">${peakSvg(null, true, false, 20, 18)}Estimated</span>`;
 
 
 // Expose a tiny hook for automated checks.
@@ -822,5 +928,6 @@ document.getElementById("legend")!.innerHTML =
 
 updateTitle();
 void loadCountries().then(() => {
+  if (!parseHash().iso) worldView(false);
   if (location.hash) void applyRoute(parseHash());
 });

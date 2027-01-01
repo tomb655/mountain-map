@@ -2,6 +2,8 @@
 // Difficulty, gear and route choices are remembered between visits; the height band is per country.
 import { DIFFICULTIES, GEAR_KEYS, type Difficulty, type GearKey, type Mountain } from "./types";
 import { DIFFICULTY_LABEL, DIFFICULTY_NAME, GEAR_NAME } from "./icons";
+import { maxHoursOf } from "./util";
+export { maxHoursOf };
 import {
   passesClimbed, getClimbedFilter, setClimbedFilter, climbedCount, exportCsv, exportJson, importText, totalClimbed,
   type ClimbedFilter,
@@ -26,16 +28,7 @@ export const HOUR_LIMITS = [3, 5, 7, 9, 12];
 export const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const MONTH_NAMES = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 
-/** Upper end of a typical time in hours: "4.5-6" -> 6, "2 days (hut night)" -> 48, "" -> null. */
-export function maxHoursOf(v: string | number | null | undefined): number | null {
-  if (v == null || v === "") return null;
-  const s = String(v);
-  const days = s.match(/(\d+(?:\.\d+)?)\s*days?/i);
-  if (days) return Number(days[1]) * 24;
-  if (/day/i.test(s)) return 24;
-  const nums = s.match(/\d+(?:\.\d+)?/g);
-  return nums ? Math.max(...nums.map(Number)) : null;
-}
+
 
 const STORE_KEY = "mountain-map-filters-v1";
 
@@ -162,9 +155,16 @@ function buildHeights() {
   maxSel.innerHTML = opt(0, "highest", !state.maxM) + steps.map((h) => opt(h, `${fmt(h)} m (${ft(h)} ft)`, state.maxM === h)).join("");
 }
 
+const isPhone = () => window.matchMedia("(max-width: 720px)").matches;
+
 function refresh() {
   const shown = list.filter(passes).length;
   summary.textContent = `Showing ${fmt(shown)} of ${fmt(list.length)}`;
+  document.getElementById("filters-done")!.textContent = list.length
+    ? shown === 0
+      ? "No peaks match"
+      : `Show ${fmt(shown)} peak${shown === 1 ? "" : "s"}`
+    : "Done";
   const n = activeCount();
   countBadge.hidden = n === 0;
   countBadge.textContent = String(n);
@@ -238,7 +238,18 @@ export function initFilters(cb: () => void) {
     const open = form.hidden;
     form.hidden = !open;
     btn.setAttribute("aria-expanded", String(open));
+    // On phones the filters fill the screen: start at the top, with focus inside.
+    if (open && isPhone()) {
+      form.scrollTop = 0;
+      (document.getElementById("filters-close") as HTMLButtonElement).focus();
+    }
   });
+  const closeAndReturn = () => {
+    closeFilters();
+    btn.focus();
+  };
+  document.getElementById("filters-close")!.addEventListener("click", closeAndReturn);
+  document.getElementById("filters-done")!.addEventListener("click", closeAndReturn);
   document.addEventListener("click", (e) => {
     if (!form.hidden && !form.contains(e.target as Node) && !btn.contains(e.target as Node)) {
       form.hidden = true;
