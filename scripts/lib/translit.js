@@ -20,6 +20,13 @@ const EL = {
   τ: "t", υ: "y", ύ: "y", ϋ: "y", ΰ: "y", φ: "f", χ: "ch", ψ: "ps", ω: "o", ώ: "o",
 };
 
+// Serbian and Macedonian Latin (Gaj's alphabet; Macedonian ќ ѓ as ḱ ǵ simplified to kj gj).
+const SR = {
+  а: "a", б: "b", в: "v", г: "g", д: "d", ђ: "đ", е: "e", ж: "ž", з: "z", и: "i", ј: "j", к: "k", л: "l",
+  љ: "lj", м: "m", н: "n", њ: "nj", о: "o", п: "p", р: "r", с: "s", т: "t", ћ: "ć", у: "u", ф: "f", х: "h",
+  ц: "c", ч: "č", џ: "dž", ш: "š", ќ: "kj", ѓ: "gj", ѕ: "dz",
+};
+
 function capitalise(out, src) {
   return src === src.toLowerCase() ? out : out.charAt(0).toUpperCase() + out.slice(1);
 }
@@ -29,9 +36,10 @@ export function transliterate(name, lang) {
   if (lang && /[\u0400-\u04FF]/.test(name)) {
     // "-ия" at the end of a word is "-ia" in the Streamlined System (София -> Sofia).
     name = name.replace(/[\u0400-\u04FF]+/g, (word) => {
-      const lower = word.toLowerCase().replace(/ия$/, "\u0001");
+      const south = lang === "sr" || lang === "mk";
+      const lower = south ? word.toLowerCase() : word.toLowerCase().replace(/ия$/, "\u0001");
       let out = "";
-      for (const ch of lower) out += ch === "\u0001" ? "ia" : BG[ch] ?? ch;
+      for (const ch of lower) out += ch === "\u0001" ? "ia" : (south ? SR[ch] : BG[ch]) ?? BG[ch] ?? ch;
       return capitalise(out, word);
     });
   }

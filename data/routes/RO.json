@@ -1,0 +1,2522 @@
+{
+  "_meta": {
+    "generated": "2027-01-01",
+    "method": "Cheapest route on OpenStreetMap paths (weighted for SAC grade) from the summit to the nearest road open to cars, lift station or railway station; out and back. Ascent from Copernicus DEM GLO-90 with the surveyed summit height.",
+    "attribution": "© OpenStreetMap contributors (ODbL); Copernicus DEM GLO-90 (© DLR, Airbus; EU/ESA)"
+  },
+  "RO-osm298202511": {
+    "status": "ok",
+    "oneWayKm": 5.34,
+    "distanceKm": 10.7,
+    "ascentM": 1363,
+    "startElevationM": 1449,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.58603,
+      "lon": 24.76886
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Stațiunea Climaterică Sâmbăta",
+      "place": "village",
+      "km": 12.2
+    }
+  },
+  "RO-osm3661116221": {
+    "status": "ok",
+    "oneWayKm": 5.2,
+    "distanceKm": 10.4,
+    "ascentM": 1177,
+    "startElevationM": 1449,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.58603,
+      "lon": 24.76886
+    },
+    "offPathM": 91,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Stațiunea Climaterică Sâmbăta",
+      "place": "village",
+      "km": 12.2
+    }
+  },
+  "RO-osm298257061": {
+    "status": "ok",
+    "oneWayKm": 6.82,
+    "distanceKm": 13.6,
+    "ascentM": 1622,
+    "startElevationM": 2040,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.60263,
+      "lon": 24.61355
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Cârțișoara",
+      "place": "village",
+      "km": 15.8
+    }
+  },
+  "RO-osm1005217693": {
+    "status": "ok",
+    "oneWayKm": 4.21,
+    "distanceKm": 8.4,
+    "ascentM": 1341,
+    "startElevationM": 1192,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.55623,
+      "lon": 24.60064
+    },
+    "offPathM": 6,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Cârțișoara",
+      "place": "village",
+      "km": 16.5
+    }
+  },
+  "RO-osm3925897872": {
+    "status": "ok",
+    "oneWayKm": 2.37,
+    "distanceKm": 4.7,
+    "ascentM": 649,
+    "startElevationM": 2040,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.60263,
+      "lon": 24.61355
+    },
+    "offPathM": 213,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Cârțișoara",
+      "place": "village",
+      "km": 14.6
+    }
+  },
+  "RO-osm298256956": {
+    "status": "ok",
+    "oneWayKm": 3.43,
+    "distanceKm": 6.9,
+    "ascentM": 846,
+    "startElevationM": 2040,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.60263,
+      "lon": 24.61355
+    },
+    "offPathM": 8,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Cârțișoara",
+      "place": "village",
+      "km": 15.4
+    }
+  },
+  "RO-osm298266099": {
+    "status": "ok",
+    "oneWayKm": 9.38,
+    "distanceKm": 18.8,
+    "ascentM": 2437,
+    "startElevationM": 2040,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.60263,
+      "lon": 24.61355
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Cârțișoara",
+      "place": "village",
+      "km": 16
+    }
+  },
+  "RO-osm298913224": {
+    "status": "ok",
+    "oneWayKm": 9.36,
+    "distanceKm": 18.7,
+    "ascentM": 1722,
+    "startElevationM": 706,
+    "start": {
+      "kind": "road",
+      "name": "DJ105F",
+      "parking": "",
+      "lat": 45.63649,
+      "lon": 24.47294
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Sebeșu de Sus",
+      "place": "village",
+      "km": 14
+    }
+  },
+  "RO-osm6094033604": {
+    "status": "ok",
+    "oneWayKm": 9.75,
+    "distanceKm": 19.5,
+    "ascentM": 1697,
+    "startElevationM": 706,
+    "start": {
+      "kind": "road",
+      "name": "DJ105F",
+      "parking": "",
+      "lat": 45.63649,
+      "lon": 24.47294
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Sebeșu de Sus",
+      "place": "village",
+      "km": 15.5
+    }
+  },
+  "RO-osm5135811845": {
+    "status": "ok",
+    "oneWayKm": 8.24,
+    "distanceKm": 16.5,
+    "ascentM": 1008,
+    "startElevationM": 1855,
+    "start": {
+      "kind": "road",
+      "name": "DJ709F",
+      "parking": "",
+      "lat": 45.38603,
+      "lon": 23.48256
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Jieț",
+      "place": "village",
+      "km": 6.2
+    }
+  },
+  "RO-osm912208557": {
+    "status": "ok",
+    "oneWayKm": 9.56,
+    "distanceKm": 19.1,
+    "ascentM": 1206,
+    "startElevationM": 2017,
+    "start": {
+      "kind": "road",
+      "name": "Transalpina",
+      "parking": "",
+      "lat": 45.34931,
+      "lon": 23.65263
+    },
+    "offPathM": 46,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Rânca",
+      "place": "village",
+      "km": 7
+    }
+  },
+  "RO-osm26865098": {
+    "status": "ok",
+    "oneWayKm": 5.04,
+    "distanceKm": 10.1,
+    "ascentM": 913,
+    "startElevationM": 1596,
+    "start": {
+      "kind": "road",
+      "name": "DJ685",
+      "parking": "",
+      "lat": 45.33814,
+      "lon": 22.89358
+    },
+    "offPathM": 5,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Râușor",
+      "place": "village",
+      "km": 9.8
+    }
+  },
+  "RO-osm597629287": {
+    "status": "ok",
+    "oneWayKm": 4.43,
+    "distanceKm": 8.9,
+    "ascentM": 1033,
+    "startElevationM": 1507,
+    "start": {
+      "kind": "lift",
+      "name": "Telescaun Râușor",
+      "parking": "",
+      "lat": 45.41117,
+      "lon": 22.8457
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Râușor",
+      "place": "village",
+      "km": 0.9
+    }
+  },
+  "RO-osm1001120725": {
+    "status": "ok",
+    "oneWayKm": 5.31,
+    "distanceKm": 10.6,
+    "ascentM": 910,
+    "startElevationM": 1596,
+    "start": {
+      "kind": "road",
+      "name": "DJ685",
+      "parking": "",
+      "lat": 45.33814,
+      "lon": 22.89358
+    },
+    "offPathM": 5,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Râușor",
+      "place": "village",
+      "km": 9.8
+    }
+  },
+  "RO-osm7997785483": {
+    "status": "ok",
+    "oneWayKm": 5.65,
+    "distanceKm": 11.3,
+    "ascentM": 902,
+    "startElevationM": 1596,
+    "start": {
+      "kind": "road",
+      "name": "DJ685",
+      "parking": "",
+      "lat": 45.33814,
+      "lon": 22.89358
+    },
+    "offPathM": 14,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Râușor",
+      "place": "village",
+      "km": 9.8
+    }
+  },
+  "RO-osm290083160": {
+    "status": "ok",
+    "oneWayKm": 5.47,
+    "distanceKm": 10.9,
+    "ascentM": 1034,
+    "startElevationM": 1596,
+    "start": {
+      "kind": "road",
+      "name": "DJ685",
+      "parking": "",
+      "lat": 45.33814,
+      "lon": 22.89358
+    },
+    "offPathM": 4,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Râușor",
+      "place": "village",
+      "km": 9.8
+    }
+  },
+  "RO-osm3357950835": {
+    "status": "ok",
+    "oneWayKm": 7.81,
+    "distanceKm": 15.6,
+    "ascentM": 1618,
+    "startElevationM": 1596,
+    "start": {
+      "kind": "road",
+      "name": "DJ685",
+      "parking": "",
+      "lat": 45.33814,
+      "lon": 22.89358
+    },
+    "offPathM": 53,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Râușor",
+      "place": "village",
+      "km": 9.8
+    }
+  },
+  "RO-osm3625735925": {
+    "status": "ok",
+    "oneWayKm": 5.16,
+    "distanceKm": 10.3,
+    "ascentM": 861,
+    "startElevationM": 1596,
+    "start": {
+      "kind": "road",
+      "name": "DJ685",
+      "parking": "",
+      "lat": 45.33814,
+      "lon": 22.89358
+    },
+    "offPathM": 7,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Râușor",
+      "place": "village",
+      "km": 9.8
+    }
+  },
+  "RO-osm3825051724": {
+    "status": "ok",
+    "oneWayKm": 8.03,
+    "distanceKm": 16.1,
+    "ascentM": 1400,
+    "startElevationM": 1596,
+    "start": {
+      "kind": "road",
+      "name": "DJ685",
+      "parking": "",
+      "lat": 45.33814,
+      "lon": 22.89358
+    },
+    "offPathM": 166,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Râușor",
+      "place": "village",
+      "km": 9.8
+    }
+  },
+  "RO-osm1311799965": {
+    "status": "ok",
+    "oneWayKm": 5.37,
+    "distanceKm": 10.7,
+    "ascentM": 992,
+    "startElevationM": 1124,
+    "start": {
+      "kind": "road",
+      "name": "DN66A",
+      "parking": "",
+      "lat": 45.27458,
+      "lon": 22.90117
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Câmpu lui Neag",
+      "place": "village",
+      "km": 11.1
+    }
+  },
+  "RO-osm539510901": {
+    "status": "ok",
+    "oneWayKm": 2.19,
+    "distanceKm": 4.4,
+    "ascentM": 780,
+    "startElevationM": 1964,
+    "start": {
+      "kind": "road",
+      "name": "Transfăgărășan",
+      "parking": "",
+      "lat": 45.59101,
+      "lon": 24.62534
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Cârțișoara",
+      "place": "village",
+      "km": 15.6
+    }
+  },
+  "RO-osm444970216": {
+    "status": "ok",
+    "oneWayKm": 5.98,
+    "distanceKm": 12,
+    "ascentM": 1400,
+    "startElevationM": 1672,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.58626,
+      "lon": 24.64391
+    },
+    "offPathM": 226,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Viștișoara",
+      "place": "village",
+      "km": 15.2
+    }
+  },
+  "RO-osm444970209": {
+    "status": "ok",
+    "oneWayKm": 6.97,
+    "distanceKm": 13.9,
+    "ascentM": 1657,
+    "startElevationM": 1672,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.58626,
+      "lon": 24.64391
+    },
+    "offPathM": 35,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Viștișoara",
+      "place": "village",
+      "km": 15.2
+    }
+  },
+  "RO-osm1864844973": {
+    "status": "ok",
+    "oneWayKm": 1.77,
+    "distanceKm": 3.5,
+    "ascentM": 402,
+    "startElevationM": 2034,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.60447,
+      "lon": 24.61888
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Cârțișoara",
+      "place": "village",
+      "km": 14
+    }
+  },
+  "RO-osm26864133": {
+    "status": "ok",
+    "oneWayKm": 3.1,
+    "distanceKm": 6.2,
+    "ascentM": 351,
+    "startElevationM": 2385,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.42669,
+      "lon": 25.472
+    },
+    "offPathM": 10,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Bușteni",
+      "place": "town",
+      "km": 5.1
+    }
+  },
+  "RO-osm1849801666": {
+    "status": "ok",
+    "oneWayKm": 0.06,
+    "distanceKm": 0.1,
+    "ascentM": 23,
+    "startElevationM": 2475,
+    "start": {
+      "kind": "road",
+      "name": "Drum către releul Coștila",
+      "parking": "",
+      "lat": 45.42721,
+      "lon": 25.48441
+    },
+    "offPathM": 9,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Bușteni",
+      "place": "town",
+      "km": 4.2
+    }
+  },
+  "RO-osm1434107827": {
+    "status": "ok",
+    "oneWayKm": 4.51,
+    "distanceKm": 9,
+    "ascentM": 585,
+    "startElevationM": 2385,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.42669,
+      "lon": 25.472
+    },
+    "offPathM": 10,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Bușteni",
+      "place": "town",
+      "km": 5.1
+    }
+  },
+  "RO-osm3838073235": {
+    "status": "ok",
+    "oneWayKm": 1.81,
+    "distanceKm": 3.6,
+    "ascentM": 256,
+    "startElevationM": 2385,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.42669,
+      "lon": 25.472
+    },
+    "offPathM": 164,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Bușteni",
+      "place": "town",
+      "km": 5.1
+    }
+  },
+  "RO-osm280992500": {
+    "status": "ok",
+    "oneWayKm": 5.17,
+    "distanceKm": 10.3,
+    "ascentM": 700,
+    "startElevationM": 2385,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.42669,
+      "lon": 25.472
+    },
+    "offPathM": 12,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Bușteni",
+      "place": "town",
+      "km": 5.1
+    }
+  },
+  "RO-osm4712974278": {
+    "status": "ok",
+    "oneWayKm": 4.67,
+    "distanceKm": 9.3,
+    "ascentM": 756,
+    "startElevationM": 1487,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.38354,
+      "lon": 25.43541
+    },
+    "offPathM": 33,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Bușteni",
+      "place": "town",
+      "km": 8.5
+    }
+  },
+  "RO-osm281201511": {
+    "status": "ok",
+    "oneWayKm": 8.18,
+    "distanceKm": 16.4,
+    "ascentM": 1576,
+    "startElevationM": 1276,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.6307,
+      "lon": 24.79334
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Stațiunea Climaterică Sâmbăta",
+      "place": "village",
+      "km": 6.9
+    }
+  },
+  "RO-osm444970198": {
+    "status": "ok",
+    "oneWayKm": 6.69,
+    "distanceKm": 13.4,
+    "ascentM": 1409,
+    "startElevationM": 1276,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.6307,
+      "lon": 24.79334
+    },
+    "offPathM": 23,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Stațiunea Climaterică Sâmbăta",
+      "place": "village",
+      "km": 6.9
+    }
+  },
+  "RO-osm443639723": {
+    "status": "ok",
+    "oneWayKm": 5.77,
+    "distanceKm": 11.5,
+    "ascentM": 1325,
+    "startElevationM": 1276,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.6307,
+      "lon": 24.79334
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Stațiunea Climaterică Sâmbăta",
+      "place": "village",
+      "km": 6.9
+    }
+  },
+  "RO-osm443639715": {
+    "status": "ok",
+    "oneWayKm": 4.95,
+    "distanceKm": 9.9,
+    "ascentM": 1583,
+    "startElevationM": 1276,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.6307,
+      "lon": 24.79334
+    },
+    "offPathM": 126,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Stațiunea Climaterică Sâmbăta",
+      "place": "village",
+      "km": 6.9
+    }
+  },
+  "RO-osm443639769": {
+    "status": "ok",
+    "oneWayKm": 4.61,
+    "distanceKm": 9.2,
+    "ascentM": 1178,
+    "startElevationM": 1446,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.5861,
+      "lon": 24.76869
+    },
+    "offPathM": 69,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Stațiunea Climaterică Sâmbăta",
+      "place": "village",
+      "km": 12.2
+    }
+  },
+  "RO-osm444970203": {
+    "status": "ok",
+    "oneWayKm": 6.01,
+    "distanceKm": 12,
+    "ascentM": 1716,
+    "startElevationM": 1446,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.5861,
+      "lon": 24.76869
+    },
+    "offPathM": 184,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Stațiunea Climaterică Sâmbăta",
+      "place": "village",
+      "km": 12.2
+    }
+  },
+  "RO-osm443639717": {
+    "status": "ok",
+    "oneWayKm": 3.89,
+    "distanceKm": 7.8,
+    "ascentM": 1170,
+    "startElevationM": 1276,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.6307,
+      "lon": 24.79334
+    },
+    "offPathM": 60,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Stațiunea Climaterică Sâmbăta",
+      "place": "village",
+      "km": 6.9
+    }
+  },
+  "RO-osm443639772": {
+    "status": "ok",
+    "oneWayKm": 5.04,
+    "distanceKm": 10.1,
+    "ascentM": 1429,
+    "startElevationM": 1446,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.5861,
+      "lon": 24.76869
+    },
+    "offPathM": 101,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Stațiunea Climaterică Sâmbăta",
+      "place": "village",
+      "km": 12.2
+    }
+  },
+  "RO-osm444970217": {
+    "status": "ok",
+    "oneWayKm": 4.78,
+    "distanceKm": 9.6,
+    "ascentM": 1034,
+    "startElevationM": 1672,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.58626,
+      "lon": 24.64391
+    },
+    "offPathM": 6,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Viștișoara",
+      "place": "village",
+      "km": 15.2
+    }
+  },
+  "RO-osm3658896727": {
+    "status": "ok",
+    "oneWayKm": 3.64,
+    "distanceKm": 7.3,
+    "ascentM": 940,
+    "startElevationM": 1672,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.58626,
+      "lon": 24.64391
+    },
+    "offPathM": 369,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Viștișoara",
+      "place": "village",
+      "km": 15.2
+    }
+  },
+  "RO-osm3658016655": {
+    "status": "ok",
+    "oneWayKm": 5.04,
+    "distanceKm": 10.1,
+    "ascentM": 1306,
+    "startElevationM": 1267,
+    "start": {
+      "kind": "road",
+      "name": "Transfăgărășan",
+      "parking": "",
+      "lat": 45.56241,
+      "lon": 24.60939
+    },
+    "offPathM": 9,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Viștișoara",
+      "place": "village",
+      "km": 18.9
+    }
+  },
+  "RO-osm443639388": {
+    "status": "ok",
+    "oneWayKm": 1.29,
+    "distanceKm": 2.6,
+    "ascentM": 441,
+    "startElevationM": 2068,
+    "start": {
+      "kind": "road",
+      "name": "Transfăgărășan - Bâlea (Tunel)",
+      "parking": "",
+      "lat": 45.59489,
+      "lon": 24.61972
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Viștișoara",
+      "place": "village",
+      "km": 15.7
+    }
+  },
+  "RO-osm6552382399": {
+    "status": "ok",
+    "oneWayKm": 1.24,
+    "distanceKm": 2.5,
+    "ascentM": 396,
+    "startElevationM": 2040,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.60263,
+      "lon": 24.61355
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Viștișoara",
+      "place": "village",
+      "km": 15.4
+    }
+  },
+  "RO-osm2609002057": {
+    "status": "ok",
+    "oneWayKm": 8.93,
+    "distanceKm": 17.9,
+    "ascentM": 1743,
+    "startElevationM": 980,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.44793,
+      "lon": 25.04016
+    },
+    "offPathM": 4,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Pojorâta",
+      "place": "village",
+      "km": 10.5
+    }
+  },
+  "RO-osm9845932081": {
+    "status": "ok",
+    "oneWayKm": 12.88,
+    "distanceKm": 25.8,
+    "ascentM": 2095,
+    "startElevationM": 980,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.44793,
+      "lon": 25.04016
+    },
+    "offPathM": 371,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Pojorâta",
+      "place": "village",
+      "km": 10.5
+    }
+  },
+  "RO-osm1656474413": {
+    "status": "ok",
+    "oneWayKm": 10.87,
+    "distanceKm": 21.7,
+    "ascentM": 2201,
+    "startElevationM": 706,
+    "start": {
+      "kind": "road",
+      "name": "DJ105F",
+      "parking": "",
+      "lat": 45.63649,
+      "lon": 24.47294
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Sebeșu de Sus",
+      "place": "village",
+      "km": 9.4
+    }
+  },
+  "RO-osm3664032601": {
+    "status": "ok",
+    "oneWayKm": 11.19,
+    "distanceKm": 22.4,
+    "ascentM": 2123,
+    "startElevationM": 706,
+    "start": {
+      "kind": "road",
+      "name": "DJ105F",
+      "parking": "",
+      "lat": 45.63649,
+      "lon": 24.47294
+    },
+    "offPathM": 6,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Sebeșu de Sus",
+      "place": "village",
+      "km": 9.4
+    }
+  },
+  "RO-osm3665450859": {
+    "status": "ok",
+    "oneWayKm": 11.05,
+    "distanceKm": 22.1,
+    "ascentM": 2203,
+    "startElevationM": 706,
+    "start": {
+      "kind": "road",
+      "name": "DJ105F",
+      "parking": "",
+      "lat": 45.63649,
+      "lon": 24.47294
+    },
+    "offPathM": 613,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Sebeșu de Sus",
+      "place": "village",
+      "km": 9.4
+    }
+  },
+  "RO-osm3382643198": {
+    "status": "ok",
+    "oneWayKm": 10.3,
+    "distanceKm": 20.6,
+    "ascentM": 1860,
+    "startElevationM": 519,
+    "start": {
+      "kind": "road",
+      "name": "Sebesu des Sus - Cabana Suru",
+      "parking": "",
+      "lat": 45.63631,
+      "lon": 24.36302
+    },
+    "offPathM": 25,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Sebeșu de Sus",
+      "place": "village",
+      "km": 2
+    }
+  },
+  "RO-osm2608454809": {
+    "status": "ok",
+    "oneWayKm": 7.89,
+    "distanceKm": 15.8,
+    "ascentM": 1482,
+    "startElevationM": 980,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.44793,
+      "lon": 25.04016
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Sătic",
+      "place": "village",
+      "km": 10.4
+    }
+  },
+  "RO-osm1809092321": {
+    "status": "ok",
+    "oneWayKm": 5.15,
+    "distanceKm": 10.3,
+    "ascentM": 632,
+    "startElevationM": 2017,
+    "start": {
+      "kind": "road",
+      "name": "Transalpina",
+      "parking": "",
+      "lat": 45.34931,
+      "lon": 23.65263
+    },
+    "offPathM": 54,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Rânca",
+      "place": "village",
+      "km": 7
+    }
+  },
+  "RO-osm1809092314": {
+    "status": "ok",
+    "oneWayKm": 2.43,
+    "distanceKm": 4.9,
+    "ascentM": 447,
+    "startElevationM": 2017,
+    "start": {
+      "kind": "road",
+      "name": "Transalpina",
+      "parking": "",
+      "lat": 45.34931,
+      "lon": 23.65263
+    },
+    "offPathM": 269,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Rânca",
+      "place": "village",
+      "km": 7
+    }
+  },
+  "RO-osm2353498910": {
+    "status": "ok",
+    "oneWayKm": 0.13,
+    "distanceKm": 0.3,
+    "ascentM": 95,
+    "startElevationM": 2133,
+    "start": {
+      "kind": "road",
+      "name": "Transalpina",
+      "parking": "",
+      "lat": 45.34458,
+      "lon": 23.65747
+    },
+    "offPathM": 132,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Rânca",
+      "place": "village",
+      "km": 6.3
+    }
+  },
+  "RO-osm2353498849": {
+    "status": "ok",
+    "oneWayKm": 1.62,
+    "distanceKm": 3.2,
+    "ascentM": 198,
+    "startElevationM": 1877,
+    "start": {
+      "kind": "road",
+      "name": "Strategica",
+      "parking": "",
+      "lat": 45.38623,
+      "lon": 23.65156
+    },
+    "offPathM": 55,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Rânca",
+      "place": "village",
+      "km": 10.9
+    }
+  },
+  "RO-osm2609002058": {
+    "status": "ok",
+    "oneWayKm": 7.32,
+    "distanceKm": 14.6,
+    "ascentM": 1379,
+    "startElevationM": 980,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.44793,
+      "lon": 25.04016
+    },
+    "offPathM": 9,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Sătic",
+      "place": "village",
+      "km": 10.4
+    }
+  },
+  "RO-osm237738790": {
+    "status": "ok",
+    "oneWayKm": 12.37,
+    "distanceKm": 24.7,
+    "ascentM": 1766,
+    "startElevationM": 738,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.67382,
+      "lon": 24.89341
+    },
+    "offPathM": 111,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Stațiunea Climaterică Sâmbăta",
+      "place": "village",
+      "km": 7.2
+    }
+  },
+  "RO-osm2336747046": {
+    "status": "ok",
+    "oneWayKm": 12.1,
+    "distanceKm": 24.2,
+    "ascentM": 1759,
+    "startElevationM": 753,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.6655,
+      "lon": 24.92485
+    },
+    "offPathM": 273,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Stațiunea Climaterică Sâmbăta",
+      "place": "village",
+      "km": 9.8
+    }
+  },
+  "RO-osm2336747043": {
+    "status": "ok",
+    "oneWayKm": 13.03,
+    "distanceKm": 26.1,
+    "ascentM": 1722,
+    "startElevationM": 1144,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.56681,
+      "lon": 25.09525
+    },
+    "offPathM": 19,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Stațiunea Climaterică Sâmbăta",
+      "place": "village",
+      "km": 26.6
+    }
+  },
+  "RO-osm2336747044": {
+    "status": "ok",
+    "oneWayKm": 11.9,
+    "distanceKm": 23.8,
+    "ascentM": 1711,
+    "startElevationM": 753,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.6655,
+      "lon": 24.92485
+    },
+    "offPathM": 378,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Stațiunea Climaterică Sâmbăta",
+      "place": "village",
+      "km": 9.8
+    }
+  },
+  "RO-osm286115305": {
+    "status": "ok",
+    "oneWayKm": 5.7,
+    "distanceKm": 11.4,
+    "ascentM": 1342,
+    "startElevationM": 1190,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 47.61833,
+      "lon": 24.64894
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Borșa",
+      "place": "town",
+      "km": 4.3
+    }
+  },
+  "RO-osm1121741459": {
+    "status": "ok",
+    "oneWayKm": 6.36,
+    "distanceKm": 12.7,
+    "ascentM": 1593,
+    "startElevationM": 1190,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 47.61833,
+      "lon": 24.64894
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Borșa",
+      "place": "town",
+      "km": 4.3
+    }
+  },
+  "RO-osm1113081774": {
+    "status": "ok",
+    "oneWayKm": 8.45,
+    "distanceKm": 16.9,
+    "ascentM": 1427,
+    "startElevationM": 782,
+    "start": {
+      "kind": "road",
+      "name": "Strada Repezi",
+      "parking": "",
+      "lat": 47.62176,
+      "lon": 24.69845
+    },
+    "offPathM": 448,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Borșa",
+      "place": "town",
+      "km": 4.5
+    }
+  },
+  "RO-osm1105435094": {
+    "status": "ok",
+    "oneWayKm": 14.32,
+    "distanceKm": 28.6,
+    "ascentM": 2571,
+    "startElevationM": 1190,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 47.61833,
+      "lon": 24.64894
+    },
+    "offPathM": 17,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Borșa",
+      "place": "town",
+      "km": 4.3
+    }
+  },
+  "RO-osm888297119": {
+    "status": "ok",
+    "oneWayKm": 10.99,
+    "distanceKm": 22,
+    "ascentM": 1744,
+    "startElevationM": 1086,
+    "start": {
+      "kind": "road",
+      "name": "DJ685",
+      "parking": "",
+      "lat": 45.31638,
+      "lon": 22.7563
+    },
+    "offPathM": 5,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Cerna-Sat",
+      "place": "village",
+      "km": 21.6
+    }
+  },
+  "RO-osm4003126357": {
+    "status": "ok",
+    "oneWayKm": 14.07,
+    "distanceKm": 28.1,
+    "ascentM": 2103,
+    "startElevationM": 1086,
+    "start": {
+      "kind": "road",
+      "name": "DJ685",
+      "parking": "",
+      "lat": 45.31638,
+      "lon": 22.7563
+    },
+    "offPathM": 32,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Cerna-Sat",
+      "place": "village",
+      "km": 21.6
+    }
+  },
+  "RO-osm4003126360": {
+    "status": "ok",
+    "oneWayKm": 16.16,
+    "distanceKm": 32.3,
+    "ascentM": 2457,
+    "startElevationM": 1086,
+    "start": {
+      "kind": "road",
+      "name": "DJ685",
+      "parking": "",
+      "lat": 45.31638,
+      "lon": 22.7563
+    },
+    "offPathM": 231,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Cerna-Sat",
+      "place": "village",
+      "km": 21.6
+    }
+  },
+  "RO-osm888297760": {
+    "status": "ok",
+    "oneWayKm": 15.89,
+    "distanceKm": 31.8,
+    "ascentM": 2051,
+    "startElevationM": 519,
+    "start": {
+      "kind": "road",
+      "name": "Strada Principală",
+      "parking": "",
+      "lat": 45.13124,
+      "lon": 22.68863
+    },
+    "offPathM": 1,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Cerna-Sat",
+      "place": "village",
+      "km": 0.4
+    }
+  },
+  "RO-osm456018794": {
+    "status": "ok",
+    "oneWayKm": 7.5,
+    "distanceKm": 15,
+    "ascentM": 1378,
+    "startElevationM": 1475,
+    "start": {
+      "kind": "lift",
+      "name": "",
+      "parking": "",
+      "lat": 47.47763,
+      "lon": 24.89838
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Valea Mare",
+      "place": "village",
+      "km": 4
+    }
+  },
+  "RO-osm456018798": {
+    "status": "ok",
+    "oneWayKm": 5.94,
+    "distanceKm": 11.9,
+    "ascentM": 1054,
+    "startElevationM": 1475,
+    "start": {
+      "kind": "lift",
+      "name": "",
+      "parking": "",
+      "lat": 47.47763,
+      "lon": 24.89838
+    },
+    "offPathM": 10,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Valea Mare",
+      "place": "village",
+      "km": 4
+    }
+  },
+  "RO-osm4018171218": {
+    "status": "ok",
+    "oneWayKm": 3.84,
+    "distanceKm": 7.7,
+    "ascentM": 743,
+    "startElevationM": 1547,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 47.58744,
+      "lon": 24.80901
+    },
+    "offPathM": 7,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Șesuri",
+      "place": "village",
+      "km": 11.6
+    }
+  },
+  "RO-osm4018171216": {
+    "status": "ok",
+    "oneWayKm": 9.48,
+    "distanceKm": 19,
+    "ascentM": 1396,
+    "startElevationM": 735,
+    "start": {
+      "kind": "road",
+      "name": "DJ172J",
+      "parking": "",
+      "lat": 47.48426,
+      "lon": 24.82929
+    },
+    "offPathM": 13,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Valea Vinului",
+      "place": "village",
+      "km": 0.5
+    }
+  },
+  "RO-osm2353498856": {
+    "status": "ok",
+    "oneWayKm": 3.99,
+    "distanceKm": 8,
+    "ascentM": 634,
+    "startElevationM": 1610,
+    "start": {
+      "kind": "road",
+      "name": "Transcindrel",
+      "parking": "",
+      "lat": 45.55608,
+      "lon": 23.81171
+    },
+    "offPathM": 15,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Păltiniș",
+      "place": "village",
+      "km": 14.3
+    }
+  },
+  "RO-osm26864783": {
+    "status": "ok",
+    "oneWayKm": 2.3,
+    "distanceKm": 4.6,
+    "ascentM": 517,
+    "startElevationM": 1725,
+    "start": {
+      "kind": "road",
+      "name": "Transcindrel",
+      "parking": "",
+      "lat": 45.54775,
+      "lon": 23.79398
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Păltiniș",
+      "place": "village",
+      "km": 15.9
+    }
+  },
+  "RO-osm1235950523": {
+    "status": "ok",
+    "oneWayKm": 7.03,
+    "distanceKm": 14.1,
+    "ascentM": 727,
+    "startElevationM": 1619,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.55452,
+      "lon": 23.90712
+    },
+    "offPathM": 265,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Păltiniș",
+      "place": "village",
+      "km": 11.1
+    }
+  },
+  "RO-osm1003831265": {
+    "status": "ok",
+    "oneWayKm": 5.6,
+    "distanceKm": 11.2,
+    "ascentM": 1387,
+    "startElevationM": 873,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.5571,
+      "lon": 25.1927
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Măgura",
+      "place": "village",
+      "km": 8.7
+    }
+  },
+  "RO-osm1003832598": {
+    "status": "ok",
+    "oneWayKm": 5.2,
+    "distanceKm": 10.4,
+    "ascentM": 1609,
+    "startElevationM": 833,
+    "start": {
+      "kind": "road",
+      "name": "DC50A",
+      "parking": "",
+      "lat": 45.56452,
+      "lon": 25.20623
+    },
+    "offPathM": 7,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Măgura",
+      "place": "village",
+      "km": 8.2
+    }
+  },
+  "RO-osm4003126356": {
+    "status": "ok",
+    "oneWayKm": 10.09,
+    "distanceKm": 20.2,
+    "ascentM": 1315,
+    "startElevationM": 1278,
+    "start": {
+      "kind": "road",
+      "name": "DN66A",
+      "parking": "",
+      "lat": 45.25329,
+      "lon": 22.85846
+    },
+    "offPathM": 124,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Cerna-Sat",
+      "place": "village",
+      "km": 19.4
+    }
+  },
+  "RO-osm3692843799": {
+    "status": "ok",
+    "oneWayKm": 13.82,
+    "distanceKm": 27.6,
+    "ascentM": 1605,
+    "startElevationM": 1278,
+    "start": {
+      "kind": "road",
+      "name": "DN66A",
+      "parking": "",
+      "lat": 45.25329,
+      "lon": 22.85846
+    },
+    "offPathM": 79,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Cerna-Sat",
+      "place": "village",
+      "km": 19.4
+    }
+  },
+  "RO-osm3980695235": {
+    "status": "ok",
+    "oneWayKm": 6.02,
+    "distanceKm": 12,
+    "ascentM": 967,
+    "startElevationM": 1278,
+    "start": {
+      "kind": "road",
+      "name": "DN66A",
+      "parking": "",
+      "lat": 45.25329,
+      "lon": 22.85846
+    },
+    "offPathM": 37,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Cerna-Sat",
+      "place": "village",
+      "km": 19.4
+    }
+  },
+  "RO-osm26863357": {
+    "status": "ok",
+    "oneWayKm": 9.9,
+    "distanceKm": 19.8,
+    "ascentM": 1594,
+    "startElevationM": 1221,
+    "start": {
+      "kind": "road",
+      "name": "DJ608A",
+      "parking": "",
+      "lat": 45.33666,
+      "lon": 22.48424
+    },
+    "offPathM": 6,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Poiana Mărului",
+      "place": "village",
+      "km": 8.6
+    }
+  },
+  "RO-osm1758204074": {
+    "status": "ok",
+    "oneWayKm": 10.52,
+    "distanceKm": 21,
+    "ascentM": 1566,
+    "startElevationM": 1129,
+    "start": {
+      "kind": "road",
+      "name": "Baraj Gura Apelor",
+      "parking": "",
+      "lat": 45.3412,
+      "lon": 22.72063
+    },
+    "offPathM": 60,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Poiana Mărului",
+      "place": "village",
+      "km": 15.7
+    }
+  },
+  "RO-osm1752391161": {
+    "status": "ok",
+    "oneWayKm": 12.56,
+    "distanceKm": 25.1,
+    "ascentM": 1787,
+    "startElevationM": 1129,
+    "start": {
+      "kind": "road",
+      "name": "Baraj Gura Apelor",
+      "parking": "",
+      "lat": 45.3412,
+      "lon": 22.72063
+    },
+    "offPathM": 20,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Poiana Mărului",
+      "place": "village",
+      "km": 15.7
+    }
+  },
+  "RO-osm1752391156": {
+    "status": "ok",
+    "oneWayKm": 9.19,
+    "distanceKm": 18.4,
+    "ascentM": 1082,
+    "startElevationM": 1221,
+    "start": {
+      "kind": "road",
+      "name": "DJ608A",
+      "parking": "",
+      "lat": 45.33666,
+      "lon": 22.48424
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Cozia",
+      "place": "village",
+      "km": 24.5
+    }
+  },
+  "RO-osm1758141174": {
+    "status": "ok",
+    "oneWayKm": 14.68,
+    "distanceKm": 29.4,
+    "ascentM": 1494,
+    "startElevationM": 1221,
+    "start": {
+      "kind": "road",
+      "name": "DJ608A",
+      "parking": "",
+      "lat": 45.33666,
+      "lon": 22.48424
+    },
+    "offPathM": 141,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Cozia",
+      "place": "village",
+      "km": 24.5
+    }
+  },
+  "RO-osm4196739062": {
+    "status": "ok",
+    "oneWayKm": 5.86,
+    "distanceKm": 11.7,
+    "ascentM": 1023,
+    "startElevationM": 1615,
+    "start": {
+      "kind": "road",
+      "name": "2",
+      "parking": "",
+      "lat": 47.60239,
+      "lon": 24.75574
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Borșa",
+      "place": "town",
+      "km": 9.1
+    }
+  },
+  "RO-osm5012116119": {
+    "status": "ok",
+    "oneWayKm": 5.01,
+    "distanceKm": 10,
+    "ascentM": 881,
+    "startElevationM": 1615,
+    "start": {
+      "kind": "road",
+      "name": "2",
+      "parking": "",
+      "lat": 47.60239,
+      "lon": 24.75574
+    },
+    "offPathM": 6,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Borșa",
+      "place": "town",
+      "km": 9.1
+    }
+  },
+  "RO-osm4018171217": {
+    "status": "ok",
+    "oneWayKm": 5.33,
+    "distanceKm": 10.7,
+    "ascentM": 710,
+    "startElevationM": 1547,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 47.58744,
+      "lon": 24.80901
+    },
+    "offPathM": 23,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Valea Vinului",
+      "place": "village",
+      "km": 12
+    }
+  },
+  "RO-osm2353498880": {
+    "status": "ok",
+    "oneWayKm": 5.95,
+    "distanceKm": 11.9,
+    "ascentM": 719,
+    "startElevationM": 1494,
+    "start": {
+      "kind": "road",
+      "name": "Transcindrel",
+      "parking": "",
+      "lat": 45.54417,
+      "lon": 23.74233
+    },
+    "offPathM": 25,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Voineasa",
+      "place": "village",
+      "km": 18.6
+    }
+  },
+  "RO-osm2354544091": {
+    "status": "ok",
+    "oneWayKm": 3.35,
+    "distanceKm": 6.7,
+    "ascentM": 602,
+    "startElevationM": 1614,
+    "start": {
+      "kind": "road",
+      "name": "Drum Agricol Plaiul Nedeiului",
+      "parking": "",
+      "lat": 45.34912,
+      "lon": 23.7853
+    },
+    "offPathM": 71,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Rânca",
+      "place": "village",
+      "km": 9.8
+    }
+  },
+  "RO-osm5940877789": {
+    "status": "ok",
+    "oneWayKm": 3.15,
+    "distanceKm": 6.3,
+    "ascentM": 285,
+    "startElevationM": 2015,
+    "start": {
+      "kind": "road",
+      "name": "Transalpina",
+      "parking": "",
+      "lat": 45.33356,
+      "lon": 23.67667
+    },
+    "offPathM": 18,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Rânca",
+      "place": "village",
+      "km": 4.7
+    }
+  },
+  "RO-osm2353498888": {
+    "status": "ok",
+    "oneWayKm": 0.27,
+    "distanceKm": 0.5,
+    "ascentM": 74,
+    "startElevationM": 1968,
+    "start": {
+      "kind": "road",
+      "name": "Strategica",
+      "parking": "",
+      "lat": 45.38902,
+      "lon": 23.74531
+    },
+    "offPathM": 267,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Rânca",
+      "place": "village",
+      "km": 11.6
+    }
+  },
+  "RO-osm2353498904": {
+    "status": "ok",
+    "oneWayKm": 11.71,
+    "distanceKm": 23.4,
+    "ascentM": 784,
+    "startElevationM": 1619,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.54146,
+      "lon": 23.94557
+    },
+    "offPathM": 49,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Păltiniș",
+      "place": "village",
+      "km": 12.5
+    }
+  },
+  "RO-osm2353498897": {
+    "status": "ok",
+    "oneWayKm": 13.81,
+    "distanceKm": 27.6,
+    "ascentM": 1127,
+    "startElevationM": 1619,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.54146,
+      "lon": 23.94557
+    },
+    "offPathM": 225,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Păltiniș",
+      "place": "village",
+      "km": 12.5
+    }
+  },
+  "RO-osm595012602": {
+    "status": "ok",
+    "oneWayKm": 6.26,
+    "distanceKm": 12.5,
+    "ascentM": 1269,
+    "startElevationM": 930,
+    "start": {
+      "kind": "road",
+      "name": "DC25",
+      "parking": "",
+      "lat": 45.30389,
+      "lon": 25.25428
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Valea Cetățuia",
+      "place": "village",
+      "km": 10.4
+    }
+  },
+  "RO-osm2354544090": {
+    "status": "ok",
+    "oneWayKm": 0.44,
+    "distanceKm": 0.9,
+    "ascentM": 49,
+    "startElevationM": 2081,
+    "start": {
+      "kind": "road",
+      "name": "Drum Agricol Plaiul Nedeiului",
+      "parking": "",
+      "lat": 45.32383,
+      "lon": 23.84555
+    },
+    "offPathM": 22,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ciungetu",
+      "place": "village",
+      "km": 10.9
+    }
+  },
+  "RO-osm2353498890": {
+    "status": "ok",
+    "oneWayKm": 5.27,
+    "distanceKm": 10.5,
+    "ascentM": 458,
+    "startElevationM": 1856,
+    "start": {
+      "kind": "road",
+      "name": "Strategica",
+      "parking": "",
+      "lat": 45.40825,
+      "lon": 23.81522
+    },
+    "offPathM": 246,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ciungetu",
+      "place": "village",
+      "km": 10.9
+    }
+  },
+  "RO-osm4256068155": {
+    "status": "ok",
+    "oneWayKm": 2.98,
+    "distanceKm": 6,
+    "ascentM": 356,
+    "startElevationM": 1792,
+    "start": {
+      "kind": "road",
+      "name": "DC68C",
+      "parking": "",
+      "lat": 45.55132,
+      "lon": 23.50244
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Răscoala",
+      "place": "village",
+      "km": 9.7
+    }
+  },
+  "RO-osm4340469307": {
+    "status": "ok",
+    "oneWayKm": 1.5,
+    "distanceKm": 3,
+    "ascentM": 221,
+    "startElevationM": 1903,
+    "start": {
+      "kind": "road",
+      "name": "Drum Vârful lui Roman",
+      "parking": "",
+      "lat": 45.31647,
+      "lon": 23.93206
+    },
+    "offPathM": 89,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ciungetu",
+      "place": "village",
+      "km": 8
+    }
+  },
+  "RO-osm2332977777": {
+    "status": "ok",
+    "oneWayKm": 4.07,
+    "distanceKm": 8.1,
+    "ascentM": 674,
+    "startElevationM": 1475,
+    "start": {
+      "kind": "lift",
+      "name": "",
+      "parking": "",
+      "lat": 47.47763,
+      "lon": 24.89838
+    },
+    "offPathM": 4,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Valea Mare",
+      "place": "village",
+      "km": 4
+    }
+  },
+  "RO-osm1842194023": {
+    "status": "ok",
+    "oneWayKm": 3.54,
+    "distanceKm": 7.1,
+    "ascentM": 633,
+    "startElevationM": 1470,
+    "start": {
+      "kind": "lift",
+      "name": "Telegondola Carp",
+      "parking": "",
+      "lat": 45.35522,
+      "lon": 25.51734
+    },
+    "offPathM": 49,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Sinaia",
+      "place": "town",
+      "km": 2.6
+    }
+  },
+  "RO-osm26864275": {
+    "status": "ok",
+    "oneWayKm": 3.82,
+    "distanceKm": 7.6,
+    "ascentM": 541,
+    "startElevationM": 1765,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 47.1084,
+      "lon": 25.22319
+    },
+    "offPathM": 1,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Gura Haitii",
+      "place": "village",
+      "km": 10.3
+    }
+  },
+  "RO-osm4683134812": {
+    "status": "ok",
+    "oneWayKm": 12.23,
+    "distanceKm": 24.5,
+    "ascentM": 1562,
+    "startElevationM": 654,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.36998,
+      "lon": 24.80903
+    },
+    "offPathM": 291,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Slatina",
+      "place": "village",
+      "km": 1.5
+    }
+  },
+  "RO-osm2354517141": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Paltin",
+      "place": "village",
+      "km": 9.1
+    }
+  },
+  "RO-osm5164591536": {
+    "status": "ok",
+    "oneWayKm": 1.84,
+    "distanceKm": 3.7,
+    "ascentM": 284,
+    "startElevationM": 1775,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.56879,
+      "lon": 23.50435
+    },
+    "offPathM": 48,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Răscoala",
+      "place": "village",
+      "km": 11.5
+    }
+  },
+  "RO-osm1311800152": {
+    "status": "ok",
+    "oneWayKm": 0.89,
+    "distanceKm": 1.8,
+    "ascentM": 72,
+    "startElevationM": 1981,
+    "start": {
+      "kind": "road",
+      "name": "Strategica",
+      "parking": "",
+      "lat": 45.40923,
+      "lon": 23.79937
+    },
+    "offPathM": 14,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ciungetu",
+      "place": "village",
+      "km": 12.2
+    }
+  },
+  "RO-osm3692801810": {
+    "status": "ok",
+    "oneWayKm": 5.53,
+    "distanceKm": 11.1,
+    "ascentM": 573,
+    "startElevationM": 1619,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 47.17333,
+      "lon": 25.27917
+    },
+    "offPathM": 8,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Gura Haitii",
+      "place": "village",
+      "km": 2.9
+    }
+  },
+  "RO-osm2353498852": {
+    "status": "ok",
+    "oneWayKm": 7.22,
+    "distanceKm": 14.4,
+    "ascentM": 710,
+    "startElevationM": 1402,
+    "start": {
+      "kind": "road",
+      "name": "Transcindrel",
+      "parking": "",
+      "lat": 45.5241,
+      "lon": 23.6919
+    },
+    "offPathM": 424,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Voineasa",
+      "place": "village",
+      "km": 19.5
+    }
+  },
+  "RO-osm3660873703": {
+    "status": "ok",
+    "oneWayKm": 1.88,
+    "distanceKm": 3.8,
+    "ascentM": 245,
+    "startElevationM": 1793,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 47.10262,
+      "lon": 25.22557
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Gura Haitii",
+      "place": "village",
+      "km": 10.9
+    }
+  },
+  "RO-osm888315754": {
+    "status": "ok",
+    "oneWayKm": 3.58,
+    "distanceKm": 7.2,
+    "ascentM": 812,
+    "startElevationM": 1202,
+    "start": {
+      "kind": "road",
+      "name": "DN66A",
+      "parking": "",
+      "lat": 45.26247,
+      "lon": 22.87076
+    },
+    "offPathM": 6,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Câmpu lui Neag",
+      "place": "village",
+      "km": 14.9
+    }
+  },
+  "RO-osm3825201300": {
+    "status": "ok",
+    "oneWayKm": 5.07,
+    "distanceKm": 10.1,
+    "ascentM": 967,
+    "startElevationM": 1202,
+    "start": {
+      "kind": "road",
+      "name": "DN66A",
+      "parking": "",
+      "lat": 45.26247,
+      "lon": 22.87076
+    },
+    "offPathM": 191,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Câmpu lui Neag",
+      "place": "village",
+      "km": 13.5
+    }
+  }
+}

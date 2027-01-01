@@ -1,0 +1,21 @@
+{
+  "_comment": "OSM peaks have no curated hill page, so the source page is the OSM node. The Icelandic Met Office (vedur.is) publishes forecasts and avalanche warnings; Safetravel carries alerts and trip plans.",
+  "sourcePage": {
+    "label": "OpenStreetMap peak",
+    "urlTemplate": "https://www.openstreetmap.org/node/{osmNodeId}"
+  },
+  "weatherAreas": {
+    "vedur": {
+      "label": "Icelandic Met Office",
+      "url": "https://en.vedur.is/"
+    },
+    "safetravel": {
+      "label": "Safetravel Iceland",
+      "url": "https://safetravel.is/"
+    }
+  },
+  "weatherDefault": [
+    "vedur",
+    "safetravel"
+  ]
+}

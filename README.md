@@ -23,6 +23,7 @@ Four countries are covered so far:
 | Sweden | Named peaks of 1,500 m+ with 150 m+ prominence (Kebnekaise, Sarek, Jämtland) | 103 | OpenStreetMap, prominence from the Copernicus DEM and Wikidata | 5 drafted (Kebnekaise, Sarektjåhkkå, Áhkká...); the rest outlined. Much of Sarek is trackless, so many peaks have no route estimate |
 | Bulgaria | Named peaks of 2,000 m+ with 150 m+ prominence (Rila, Pirin, Stara Planina) | 75 | OpenStreetMap (names transliterated to Latin script), prominence from the Copernicus DEM | 5 drafted (Musala, Vihren, Malyovitsa, Botev, Cherni Vrah); the rest outlined |
 | Greece | Named peaks of 2,000 m+ with 150 m+ prominence (Olympus, Pindus, Peloponnese, Crete) | 127 | OpenStreetMap (names transliterated to Latin script), prominence from the Copernicus DEM | 6 drafted (Mytikas, Smolikas, Gamila, Psiloritis...); the rest outlined |
+| Romania | Named peaks of 2,000 m+ with 100 m+ prominence (Făgăraș, Retezat, Bucegi, Rodna, Parâng) | 110 | OpenStreetMap, prominence from the Copernicus DEM | 7 drafted (Moldoveanu, Negoiu, Omu, Peleaga...); the rest outlined |
 
 Wherever a drafted entry has no distance, ascent or time, the panel shows an estimate, marked "≈". Mountains with no drafted entry get an outline worked out from map data, with an "Estimated from map data" badge. See "Route estimates" below.
 
