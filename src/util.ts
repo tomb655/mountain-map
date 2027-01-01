@@ -1,4 +1,4 @@
-import type { Photo } from "./types";
+import type { Photo, CountryConfig } from "./types";
 export const esc = (s: unknown) =>
   String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
 
@@ -60,4 +60,15 @@ export function downloadFile(name: string, type: string, data: string | Blob) {
   a.click();
   a.remove();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+/** A country's inclusion rule, e.g. "2,000 m+, 100 m prominence"; ruleLabel from the data wins over the single height. */
+export function ruleText(cfg: Pick<CountryConfig, "minHeightFt" | "minHeightM" | "minProminenceM" | "ruleLabel">) {
+  const n = (x: number) => x.toLocaleString("en-GB");
+  return [
+    cfg.ruleLabel || (cfg.minHeightFt ? `${n(cfg.minHeightFt)} ft+` : cfg.minHeightM ? `${n(cfg.minHeightM)} m+` : ""),
+    cfg.minProminenceM ? `${cfg.minProminenceM} m prominence` : "",
+  ]
+    .filter(Boolean)
+    .join(", ");
 }

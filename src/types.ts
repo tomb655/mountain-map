@@ -74,6 +74,8 @@ export interface CountryConfig {
   iso: string;
   name: string;
   minHeightFt: number | null;
+  /** Optional: the height part of the inclusion rule as shown, when one height doesn't describe it (e.g. "3,000 ft+ (England 800 m+)"). */
+  ruleLabel?: string;
   minHeightM: number | null;
   minProminenceM?: number | null;
   source: string;

@@ -15,7 +15,7 @@ import { renderClimbs, climbsPicture, type ClimbsView } from "./climbs";
 import { tripEntries, inTrip, toggleTrip, removeFromTrip, moveInTrip, clearTrip, setTrip, entriesFor, tripHash, renderTrip, type TripEntry } from "./trip";
 import { initList, setListData, refreshList, setActive, orderedPeaks, focusNearest, showNearest } from "./list";
 import { countryFor } from "./nearme";
-import { esc, normalise, distanceKm, miniPhoto, downloadFile } from "./util";
+import { esc, normalise, distanceKm, miniPhoto, downloadFile, ruleText } from "./util";
 import { forecastSection, loadForecast } from "./forecast";
 import { areaOf, AREA_ORDER } from "./continents";
 import { height, distance } from "./units";
@@ -1333,14 +1333,6 @@ function flashStatus(text: string) {
 const n = (x: number) => x.toLocaleString("en-GB");
 
 /** "3,000 ft+" or "2,000 m+, 100 m prominence". */
-function ruleText(cfg: CountryConfig) {
-  return [
-    cfg.minHeightFt ? `${n(cfg.minHeightFt)} ft+` : cfg.minHeightM ? `${n(cfg.minHeightM)} m+` : "",
-    cfg.minProminenceM ? `${cfg.minProminenceM} m prominence` : "",
-  ]
-    .filter(Boolean)
-    .join(", ");
-}
 
 // ---------- World view: countries with data ----------
 // Grouped by continent (or a config's `area`), with a filter box; the card can be hidden, remembered.

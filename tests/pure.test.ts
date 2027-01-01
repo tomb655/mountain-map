@@ -160,3 +160,10 @@ test("daylight: every country with peaks has a time zone", async () => {
   const missing = (Array.isArray(c) ? c : c.countries).filter((x: { iso: string; peakCount?: number }) => x.peakCount && !zoneFor({ id: `${x.iso}-1`, lon: 0 })).map((x: { iso: string }) => x.iso);
   assert.deepEqual(missing, []);
 });
+
+test("country rule: a ruleLabel from the data replaces the single height", async () => {
+  const { ruleText } = await import("../src/util.ts");
+  assert.equal(ruleText({ minHeightFt: 3000, minHeightM: null, minProminenceM: null }), "3,000 ft+");
+  assert.equal(ruleText({ minHeightFt: null, minHeightM: 2000, minProminenceM: 100 }), "2,000 m+, 100 m prominence");
+  assert.equal(ruleText({ minHeightFt: 3000, minHeightM: null, minProminenceM: null, ruleLabel: "3,000 ft+ (England 800 m+)" }), "3,000 ft+ (England 800 m+)");
+});
