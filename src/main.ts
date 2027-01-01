@@ -12,6 +12,7 @@ import { parseHash, buildHash, shareUrlFor, adoptPathRoute, type Route } from ".
 import { fillQr } from "./qr";
 import { gpxFor, downloadFile, fileSafe } from "./gpx";
 import { fillRouteMap } from "./routemap";
+import { saveForOffline } from "./offline";
 import { renderClimbs, climbsPicture, type ClimbsView } from "./climbs";
 import { tripEntries, inTrip, toggleTrip, removeFromTrip, moveInTrip, clearTrip, setTrip, entriesFor, tripHash, renderTrip, type TripEntry } from "./trip";
 import { initList, setListData, refreshList, setActive, orderedPeaks, focusNearest } from "./list";
@@ -883,7 +884,37 @@ tripBody.addEventListener("click", async (e) => {
   }
   const act = t.closest<HTMLButtonElement>("button[data-trip]")?.dataset.trip;
   if (act === "show") fitTrip();
-  else if (act === "gpx") {
+  else if (act === "offline") {
+    const note = document.getElementById("trip-offline");
+    const say = (t: string) => note && (note.textContent = t);
+    const peaks = tripPeaks;
+    const offBtn = t.closest<HTMLButtonElement>("button[data-trip]")!;
+    if (!peaks.length) return;
+    const dataUrls = [...new Set(peaks.flatMap((m) => {
+      const iso = m.id.split("-")[0];
+      const split = configByIso.get(iso)?.split === true;
+      const base = `${import.meta.env.BASE_URL}data/${iso}`;
+      return split ? [`${base}.lite.json`, `${base}.details-${m.detail}.json`] : [`${base}.json`];
+    }))];
+    offBtn.disabled = true;
+    say("Saving for offline…");
+    saveForOffline(peaks, dataUrls, (done, total) => say(`Saving map for offline… ${done} of ${total}`))
+      .then((r) =>
+        say(
+          `Saved for offline on this device: ${peaks.length} ${peaks.length === 1 ? "peak" : "peaks"} and ${r.tiles} map tiles around ${peaks.length === 1 ? "its route" : "their routes"}` +
+            (r.failed ? ` (${r.failed} tiles couldn't be fetched; try again later)` : "") +
+            ". Open the trip with no signal and they'll still be there.",
+        ),
+      )
+      .catch((e) =>
+        say(
+          String(e?.message) === "no-sw"
+            ? "This browser isn't keeping an offline copy yet. Reload the page once, then try again."
+            : "Couldn't save for offline. Check your connection and try again.",
+        ),
+      )
+      .finally(() => (offBtn.disabled = false));
+  } else if (act === "gpx") {
     if (tripPeaks.length) downloadFile(`mountain-map-trip-${new Date().toISOString().slice(0, 10)}.gpx`, "application/gpx+xml", gpxFor("Mountain Map trip", tripPeaks, pageUrlOf));
   } else if (act === "print") {
     document.body.classList.add("printing-trip");

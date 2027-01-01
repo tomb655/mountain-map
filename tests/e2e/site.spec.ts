@@ -102,7 +102,16 @@ test("offline: a country opened before still opens with no connection", async ({
   await page.evaluate(() => navigator.serviceWorker.ready);
   await page.locator("#countries-list").getByRole("button", { name: /^Slovenia/ }).click();
   await expect(page.locator("#status")).toContainText("Slovenia");
-  await page.waitForFunction(async () => (await (await caches.open("data-v2")).keys()).some((r) => r.url.endsWith("/data/SI.json")));
+  // (waitForFunction doesn't await an async check, so poll it instead.)
+  await expect
+    .poll(() =>
+      page.evaluate(async () => {
+        for (const name of await caches.keys())
+          if (name.startsWith("data-") && (await (await caches.open(name)).keys()).some((r) => r.url.endsWith("/data/SI.json"))) return true;
+        return false;
+      }),
+    )
+    .toBe(true);
   await context.setOffline(true);
   await page.goto("/#/SI");
   await page.reload();
@@ -340,4 +349,30 @@ test("a translated country page opens that country in its language; About follow
   await page.goto("/about.fr.html");
   await expect(page.locator("h1")).toHaveText("À propos de Mountain Map");
   await expect(page.getByRole("navigation", { name: "Langue" }).getByRole("link", { name: "Français" })).toHaveAttribute("aria-current", "page");
+});
+
+test("save a trip for offline: data and map tiles go into the offline cache", async ({ page, context }) => {
+  await context.route(/tile\.opentopomap\.org/, (r) =>
+    r.fulfill({ status: 200, contentType: "image/png", headers: { "access-control-allow-origin": "*" }, body: Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=", "base64") }),
+  );
+  await page.addInitScript(() => localStorage.setItem("mountain-map-trip-v1", JSON.stringify([{ id: "GB-519", name: "Braeriach", heightM: 1295.5, iso: "GB" }])));
+  await page.goto("/");
+  await page.evaluate(() => navigator.serviceWorker.ready);
+  await page.reload();
+  await page.evaluate(() => navigator.serviceWorker.ready);
+  await page.locator("#trip-btn").click();
+  await expect(page.locator(".trip-sum")).toBeVisible();
+  await page.getByRole("button", { name: "Save for offline" }).click();
+  await expect(page.locator("#trip-offline")).toContainText("Saved for offline on this device: 1 peak and", { timeout: 30000 });
+  const counts = await page.evaluate(async () => {
+    const names = await caches.keys();
+    const tiles = names.find((n) => n.startsWith("tiles-"))!;
+    const data = names.find((n) => n.startsWith("data-"))!;
+    const t = (await (await caches.open(tiles)).keys()).length;
+    const d = (await (await caches.open(data)).keys()).map((r) => r.url.split("/").pop());
+    return { t, d };
+  });
+  expect(counts.t).toBeGreaterThan(20);
+  expect(counts.d).toContain("GB.lite.json");
+  expect(counts.d.some((f) => /^GB\.details-\d+\.json$/.test(f!))).toBe(true);
 });

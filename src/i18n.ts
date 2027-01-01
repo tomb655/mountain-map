@@ -220,6 +220,8 @@ const WORDS: [string, string, string, string][] = [
   ["Copy trip link", "Tour-Link kopieren", "Copier le lien de la sortie", "Copia il link della gita"],
   ["Print trip", "Tour drucken", "Imprimer la sortie", "Stampa la gita"],
   ["Clear trip", "Tour leeren", "Vider la sortie", "Svuota la gita"],
+  ["Save for offline", "Offline speichern", "Enregistrer hors ligne", "Salva offline"],
+  ["Saving for offline…", "Wird offline gespeichert…", "Enregistrement hors ligne…", "Salvataggio offline…"],
   ["Use this trip instead", "Stattdessen diese Tour", "Utiliser cette sortie", "Usa questa gita"],
   ["Add them to my trip", "Zu meiner Tour hinzufügen", "Les ajouter à ma sortie", "Aggiungile alla mia gita"],
   ["Saved as your trip.", "Als deine Tour gespeichert.", "Enregistrée comme votre sortie.", "Salvata come tua gita."],
