@@ -81,7 +81,9 @@ async function main() {
 
   const minM = cfg.minHeightM ?? (cfg.minHeightFt != null ? cfg.minHeightFt * 0.3048 : null);
   const kept = points.filter((pt) => {
-    if (minM != null && !(pt.heightM >= minM - 1e-6)) return false;
+    // A source rule can set its own minimum (DoBIH sourceOptions.extra, e.g. England's 800 m Hewitts).
+    const min = pt.ruleMinM ?? minM;
+    if (min != null && !(pt.heightM >= min - 1e-6)) return false;
     if (cfg.minProminenceM != null && !(pt.prominenceM >= cfg.minProminenceM) && !pt.prominenceUnknownButHigh) return false;
     return true;
   });

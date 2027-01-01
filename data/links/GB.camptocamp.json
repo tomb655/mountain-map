@@ -1,0 +1,4439 @@
+{
+ "_meta": {
+  "source": "Camptocamp.org (CC BY-SA)",
+  "generated": "2027-01-01"
+ },
+ "GB-278": {
+  "waypoint": 42801,
+  "url": "https://www.camptocamp.org/waypoints/42801",
+  "matchedBy": "position",
+  "offsetM": 102,
+  "routes": [
+   {
+    "id": 1878219,
+    "title": "Slingsby's Chimney",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "AD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1878214,
+    "title": "Route 1934",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "AD-",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1658883,
+    "title": "Observatory Ridge",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "AD-",
+    "viaFerrata": null,
+    "gainM": 1290,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 1195395,
+    "title": "Gutless (IV/5)",
+    "titlePrefix": "Ben Nevis",
+    "lang": "en",
+    "activities": [
+     "snow_ice_mixed",
+     "ice_climbing"
+    ],
+    "hiking": null,
+    "alpine": "TD-",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 1195342,
+    "title": "Gemini (VI/6)",
+    "titlePrefix": "Ben Nevis",
+    "lang": "en",
+    "activities": [
+     "ice_climbing",
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "TD+",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 1194612,
+    "title": "South West Ridge",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "D+",
+    "viaFerrata": null,
+    "gainM": 180,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1194585,
+    "title": "Green Hollow Route",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "TD-",
+    "viaFerrata": null,
+    "gainM": 240,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1194580,
+    "title": "Minus One Gully",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed",
+     "ice_climbing"
+    ],
+    "hiking": null,
+    "alpine": "TD+",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 1190217,
+    "title": "Par Abseil Posts (col)",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "F+",
+    "viaFerrata": null,
+    "gainM": 664,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 1190216,
+    "title": "Douglas Boulder : Douglas gap west gully",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD-",
+    "viaFerrata": null,
+    "gainM": 664,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 1190215,
+    "title": "Little Brenva face : Moonwalk direct",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": 664,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 1061496,
+    "title": "Comb Gully Buttress",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "TD-",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 1061458,
+    "title": "Raeburn's wall : The Cascade",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "TD-",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 1032208,
+    "title": "Par Aonach Beag et Carn Mor Dearg",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T5",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1600,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 971261,
+    "title": "Douglas Boulder - East Ridge",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "medium"
+   },
+   {
+    "id": 921487,
+    "title": "Moonlight Gully Buttress - Right Hand Chimney",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 921458,
+    "title": "Militant Chimney",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "TD+",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 921455,
+    "title": "Stringfellow",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "TD+",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 864112,
+    "title": "Gardyloo Gully",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD+",
+    "viaFerrata": null,
+    "gainM": 170,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 864094,
+    "title": "North Gully",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD+",
+    "viaFerrata": null,
+    "gainM": 110,
+    "days": [],
+    "quality": "fine"
+   },
+   {
+    "id": 850251,
+    "title": "Astral Highway",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "TD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 732437,
+    "title": "Douglas Boulder - Left hand chimney",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "TD-",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 732412,
+    "title": "Harrisson's Direct",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "D+",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 720922,
+    "title": "Little Brenva face : Slalom",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed",
+     "ice_climbing"
+    ],
+    "hiking": null,
+    "alpine": "D+",
+    "viaFerrata": null,
+    "gainM": 600,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 608546,
+    "title": "Orion Direct",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "TD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 608536,
+    "title": "Good Friday Climb",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 575514,
+    "title": "versant W (Mountain Track)",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "hiking",
+     "skitouring",
+     "snowshoeing"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1385,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 499269,
+    "title": "Pinnacle Arete",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "D+",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 499255,
+    "title": "Raeburn's Buttress Original",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "TD+",
+    "viaFerrata": null,
+    "gainM": 500,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 499163,
+    "title": "Fawlty Towers",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "AD-",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 475466,
+    "title": "Castle ridge",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "AD-",
+    "viaFerrata": null,
+    "gainM": 1300,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 415764,
+    "title": "Number Five Gully",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 415759,
+    "title": "Number Four Gully",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 408733,
+    "title": "Tower Scoop ",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "ice_climbing"
+    ],
+    "hiking": null,
+    "alpine": "AD+",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 408711,
+    "title": "Tower Gully",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD+",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 331010,
+    "title": "Observatory Buttress",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "TD-",
+    "viaFerrata": null,
+    "gainM": 650,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 330992,
+    "title": "Two Step Corner",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "TD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 330963,
+    "title": "Gargoyle Wall",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "TD+",
+    "viaFerrata": null,
+    "gainM": 550,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 330946,
+    "title": "Winter Chimney",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "TD",
+    "viaFerrata": null,
+    "gainM": 550,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 308007,
+    "title": "Milngavie >> Fort William",
+    "titlePrefix": "West Highland Way",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "8"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 300358,
+    "title": "Green Gully",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": 744,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 265448,
+    "title": "Waterfall Gully",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 207408,
+    "title": "The Curtain",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 206894,
+    "title": "Minus 2",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 204806,
+    "title": "Pigott's- variante d'attaque par Mercury",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "TD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 204674,
+    "title": "Hadrian's Wall",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "TD-",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 204643,
+    "title": "Vanishing Gully",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "TD-",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 204279,
+    "title": "Carn Dearg Cascade",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "ice_climbing"
+    ],
+    "hiking": null,
+    "alpine": "TD-",
+    "viaFerrata": null,
+    "gainM": 45,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 139276,
+    "title": "Central Gully",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "D+",
+    "viaFerrata": null,
+    "gainM": 150,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 139272,
+    "title": "Point Five Gully",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "TD",
+    "viaFerrata": null,
+    "gainM": 650,
+    "days": [
+     "1"
+    ],
+    "quality": "great"
+   },
+   {
+    "id": 139268,
+    "title": "Indicator Wall",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "D+",
+    "viaFerrata": null,
+    "gainM": 150,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 133414,
+    "title": "Tower Ridge",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": 600,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 128971,
+    "title": "SW Ridge (Douglas Boulder)",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "AD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 128522,
+    "title": "Ledge Route",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "F+",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 106854,
+    "title": "Arête du CMD (Càrn Mòr Dearg)",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "hiking",
+     "snow_ice_mixed"
+    ],
+    "hiking": "T5",
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 1450,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 56472,
+    "title": "Comb Gully",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": 664,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 56471,
+    "title": "Thompson's route",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": 664,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 56470,
+    "title": "North East Buttress",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "D+",
+    "viaFerrata": null,
+    "gainM": 664,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 56469,
+    "title": "South gully",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": 664,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 56468,
+    "title": "Glover's Chimney",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": 664,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   }
+  ]
+ },
+ "GB-518": {
+  "waypoint": 584286,
+  "url": "https://www.camptocamp.org/waypoints/584286",
+  "matchedBy": "position",
+  "offsetM": 11,
+  "routes": [
+   {
+    "id": 1658851,
+    "title": "The Tallisman",
+    "titlePrefix": "Creagan a'Choire Etchachan",
+    "lang": "fr",
+    "activities": [
+     "rock_climbing"
+    ],
+    "hiking": null,
+    "alpine": "D+",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 1658704,
+    "title": "Fallout Corner",
+    "titlePrefix": "Cairn Lochan - Coire an Lochain",
+    "lang": "fr",
+    "activities": [
+     "rock_climbing"
+    ],
+    "hiking": null,
+    "alpine": "D+",
+    "viaFerrata": null,
+    "gainM": 570,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 1658693,
+    "title": "Savage Slit",
+    "titlePrefix": "Cairn Lochan - Coire an Lochain",
+    "lang": "fr",
+    "activities": [
+     "rock_climbing"
+    ],
+    "hiking": null,
+    "alpine": "D+",
+    "viaFerrata": null,
+    "gainM": 470,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 1455921,
+    "title": "En boucle depuis la station de Glenmore",
+    "titlePrefix": "Ben Mac Dui",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 800,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 1246015,
+    "title": "The milky way",
+    "titlePrefix": "Cairn Lochan - Coire an Lochain",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "AD-",
+    "viaFerrata": null,
+    "gainM": 100,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 1245956,
+    "title": "coire an t-sneachda : Western rib",
+    "titlePrefix": "Stob Coire an t-Sneachda",
+    "lang": "es",
+    "activities": [
+     "snow_ice_mixed",
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "AD",
+    "viaFerrata": null,
+    "gainM": 150,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 1195422,
+    "title": "The Melting Pot (V/7)",
+    "titlePrefix": "Coire an t-Sneachda - Mess of Pottage",
+    "lang": "en",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "TD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 1092331,
+    "title": "depuis Coire na Ciste",
+    "titlePrefix": "Creagan Cha-no",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T1",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 450,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 1092328,
+    "title": "Jenga Buttress",
+    "titlePrefix": "Creagan Cha-no",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 996551,
+    "title": "Aladdin's couloir",
+    "titlePrefix": "Stob Coire an t-Sneachda",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed",
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 981063,
+    "title": "Belhaven",
+    "titlePrefix": "Fiacaill Paroi",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "TD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 981061,
+    "title": "Fiacaill Couloir",
+    "titlePrefix": "Fiacaill Paroi",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 980766,
+    "title": "Fiacaill Ridge",
+    "titlePrefix": "Fiacaill Paroi",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed",
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": 690,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 980765,
+    "title": "Invernookie",
+    "titlePrefix": "Fiacaill Paroi",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 914756,
+    "title": "Boucle Coire an lochian / Coire an t sneachsda",
+    "titlePrefix": "Coire Cas",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 600,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 858274,
+    "title": "Coire an Sneachda: Fingers ridge",
+    "titlePrefix": "Cairngorms",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 606308,
+    "title": "Hidden chimney",
+    "titlePrefix": "Coire an t-Sneachda - Mess of Pottage",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "AD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 584290,
+    "title": "voie normale",
+    "titlePrefix": "Cairn Gorm",
+    "lang": "fr",
+    "activities": [
+     "hiking",
+     "skitouring",
+     "snowshoeing"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 584287,
+    "title": "voie normale",
+    "titlePrefix": "Ben Mac Dui",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "empty"
+   },
+   {
+    "id": 409659,
+    "title": "The Seam",
+    "titlePrefix": "Fiacaill Paroi",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "TD-",
+    "viaFerrata": null,
+    "gainM": 100,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 232600,
+    "title": "Delicatessen",
+    "titlePrefix": "Creagan a'Choire Etchachan",
+    "lang": "es",
+    "activities": [
+     "rock_climbing"
+    ],
+    "hiking": null,
+    "alpine": "D-",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   }
+  ]
+ },
+ "GB-525": {
+  "waypoint": 584289,
+  "url": "https://www.camptocamp.org/waypoints/584289",
+  "matchedBy": "name",
+  "offsetM": 63,
+  "routes": [
+   {
+    "id": 1195422,
+    "title": "The Melting Pot (V/7)",
+    "titlePrefix": "Coire an t-Sneachda - Mess of Pottage",
+    "lang": "en",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "TD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 584290,
+    "title": "voie normale",
+    "titlePrefix": "Cairn Gorm",
+    "lang": "fr",
+    "activities": [
+     "hiking",
+     "skitouring",
+     "snowshoeing"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-281": {
+  "waypoint": 608651,
+  "url": "https://www.camptocamp.org/waypoints/608651",
+  "matchedBy": "name",
+  "offsetM": 2,
+  "routes": [
+   {
+    "id": 1032208,
+    "title": "Par Aonach Beag et Carn Mor Dearg",
+    "titlePrefix": "Ben Nevis",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T5",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1600,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 608678,
+    "title": "Left Twin",
+    "titlePrefix": "Aonach Mòr",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "AD+",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 608666,
+    "title": "Aquafresh",
+    "titlePrefix": "Aonach Mòr",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "D+",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-529": {
+  "waypoint": 1678333,
+  "url": "https://www.camptocamp.org/waypoints/1678333",
+  "matchedBy": "position",
+  "offsetM": 29,
+  "routes": []
+ },
+ "GB-803": {
+  "waypoint": 1542694,
+  "url": "https://www.camptocamp.org/waypoints/1542694",
+  "matchedBy": "name",
+  "offsetM": 2,
+  "routes": [
+   {
+    "id": 1542706,
+    "title": "par le vallon de Leachavie",
+    "titlePrefix": "Càrn Eighe",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1100,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-804": {
+  "waypoint": 1542698,
+  "url": "https://www.camptocamp.org/waypoints/1542698",
+  "matchedBy": "name",
+  "offsetM": 45,
+  "routes": [
+   {
+    "id": 1542706,
+    "title": "par le vallon de Leachavie",
+    "titlePrefix": "Càrn Eighe",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1100,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-26": {
+  "waypoint": 380667,
+  "url": "https://www.camptocamp.org/waypoints/380667",
+  "matchedBy": "name",
+  "offsetM": 58,
+  "routes": [
+   {
+    "id": 380668,
+    "title": "De Crianlarich",
+    "titlePrefix": "Ben More",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   }
+  ]
+ },
+ "GB-457": {
+  "waypoint": 308492,
+  "url": "https://www.camptocamp.org/waypoints/308492",
+  "matchedBy": "position",
+  "offsetM": 48,
+  "routes": [
+   {
+    "id": 308533,
+    "title": "West Gully ",
+    "titlePrefix": "Lochnagar / Beinn Chìochan",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": 880,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 308503,
+    "title": "Parallel Gully A     ",
+    "titlePrefix": "Lochnagar / Beinn Chìochan",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": 880,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 308496,
+    "title": "Voie Normale depuis Spittal of Glenmuick et boucle par Glas-allt-Shiel.",
+    "titlePrefix": "Lochnagar / Beinn Chìochan",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 750,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "GB-805": {
+  "waypoint": 1542683,
+  "url": "https://www.camptocamp.org/waypoints/1542683",
+  "matchedBy": "position",
+  "offsetM": 2,
+  "routes": [
+   {
+    "id": 1542693,
+    "title": "Arête E depuis Alltbeithe (Glen Affric)",
+    "titlePrefix": "Sgùrr nan Ceathramhnan",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1000,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "GB-191": {
+  "waypoint": 499586,
+  "url": "https://www.camptocamp.org/waypoints/499586",
+  "matchedBy": "name",
+  "offsetM": 42,
+  "routes": [
+   {
+    "id": 1195324,
+    "title": "Chimney Route (VI/6)",
+    "titlePrefix": "Stob Coire nan Lochan",
+    "lang": "en",
+    "activities": [
+     "mountain_climbing",
+     "ice_climbing"
+    ],
+    "hiking": null,
+    "alpine": "TD+",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 1195310,
+    "title": "Central Grooves (VII/7)",
+    "titlePrefix": "Stob Coire nan Lochan",
+    "lang": "en",
+    "activities": [
+     "snow_ice_mixed",
+     "ice_climbing"
+    ],
+    "hiking": null,
+    "alpine": "ED",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 499596,
+    "title": "Raeburn's Route (Ordinary Route on Central Buttress)",
+    "titlePrefix": "Stob Coire nan Lochan",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": 1000,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 409582,
+    "title": "Twisting gully",
+    "titlePrefix": "Stob Coire nan Lochan",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-658": {
+  "waypoint": 300094,
+  "url": "https://www.camptocamp.org/waypoints/300094",
+  "matchedBy": "name",
+  "offsetM": 59,
+  "routes": [
+   {
+    "id": 981060,
+    "title": "Staghorn Gully",
+    "titlePrefix": "Creag Meagaidh",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "AD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 981059,
+    "title": "The Pumpkin",
+    "titlePrefix": "Creag Meagaidh",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "TD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 408765,
+    "title": "South Pipe Direct",
+    "titlePrefix": "Creag Meagaidh",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": 250,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 300175,
+    "title": "Diadem",
+    "titlePrefix": "Creag Meagaidh",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "D+",
+    "viaFerrata": null,
+    "gainM": 870,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 300112,
+    "title": "South Post Direct",
+    "titlePrefix": "Creag Meagaidh",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "D+",
+    "viaFerrata": null,
+    "gainM": 870,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "GB-233": {
+  "waypoint": 40929,
+  "url": "https://www.camptocamp.org/waypoints/40929",
+  "matchedBy": "name",
+  "offsetM": 68,
+  "routes": [
+   {
+    "id": 49939,
+    "title": "NE Face",
+    "titlePrefix": "Meall a Bhuiridh",
+    "lang": "en",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 447,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "GB-235": {
+  "waypoint": 814665,
+  "url": "https://www.camptocamp.org/waypoints/814665",
+  "matchedBy": "name",
+  "offsetM": 4,
+  "routes": [
+   {
+    "id": 814687,
+    "title": "Par l’arête NE du Sron na Creise",
+    "titlePrefix": "Creise",
+    "lang": "fr",
+    "activities": [
+     "rock_climbing"
+    ],
+    "hiking": null,
+    "alpine": "AD",
+    "viaFerrata": null,
+    "gainM": 900,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "GB-1963": {
+  "waypoint": 930015,
+  "url": "https://www.camptocamp.org/waypoints/930015",
+  "matchedBy": "name",
+  "offsetM": 0,
+  "routes": [
+   {
+    "id": 1486990,
+    "title": "The Cambrian Way",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 22500,
+    "days": [
+     "10+"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 1037661,
+    "title": "The Welsh 3000s Challenge",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "hiking",
+     "mountain_climbing"
+    ],
+    "hiking": "T5",
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 3000,
+    "days": [
+     "1",
+     "2",
+     "3"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 960119,
+    "title": "Horseshoe",
+    "titlePrefix": "Snowdon - Yr Wyddfa",
+    "lang": "fr",
+    "activities": [
+     "hiking",
+     "mountain_climbing"
+    ],
+    "hiking": "T5",
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 1100,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 930388,
+    "title": "Pyg Track",
+    "titlePrefix": "Snowdon - Yr Wyddfa",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 723,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "GB-194": {
+  "waypoint": 1103664,
+  "url": "https://www.camptocamp.org/waypoints/1103664",
+  "matchedBy": "position",
+  "offsetM": 14,
+  "routes": []
+ },
+ "GB-815": {
+  "waypoint": 1416109,
+  "url": "https://www.camptocamp.org/waypoints/1416109",
+  "matchedBy": "name",
+  "offsetM": 8,
+  "routes": [
+   {
+    "id": 1416128,
+    "title": "les 5 soeurs de Kintail",
+    "titlePrefix": "Sgùrr Fhuaran",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-1964": {
+  "waypoint": 959676,
+  "url": "https://www.camptocamp.org/waypoints/959676",
+  "matchedBy": "position",
+  "offsetM": 97,
+  "routes": [
+   {
+    "id": 1037661,
+    "title": "The Welsh 3000s Challenge",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "hiking",
+     "mountain_climbing"
+    ],
+    "hiking": "T5",
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 3000,
+    "days": [
+     "1",
+     "2",
+     "3"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 960119,
+    "title": "Horseshoe",
+    "titlePrefix": "Snowdon - Yr Wyddfa",
+    "lang": "fr",
+    "activities": [
+     "hiking",
+     "mountain_climbing"
+    ],
+    "hiking": "T5",
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 1100,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-1003": {
+  "waypoint": 1569958,
+  "url": "https://www.camptocamp.org/waypoints/1569958",
+  "matchedBy": "position",
+  "offsetM": 5,
+  "routes": [
+   {
+    "id": 1569960,
+    "title": "An Teallach traverse ",
+    "titlePrefix": "Bidean a' Ghlas Thuill",
+    "lang": "en",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-1965": {
+  "waypoint": 1037506,
+  "url": "https://www.camptocamp.org/waypoints/1037506",
+  "matchedBy": "name",
+  "offsetM": 9,
+  "routes": [
+   {
+    "id": 1037661,
+    "title": "The Welsh 3000s Challenge",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "hiking",
+     "mountain_climbing"
+    ],
+    "hiking": "T5",
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 3000,
+    "days": [
+     "1",
+     "2",
+     "3"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-1004": {
+  "waypoint": 1569959,
+  "url": "https://www.camptocamp.org/waypoints/1569959",
+  "matchedBy": "position",
+  "offsetM": 8,
+  "routes": [
+   {
+    "id": 1569960,
+    "title": "An Teallach traverse ",
+    "titlePrefix": "Bidean a' Ghlas Thuill",
+    "lang": "en",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-953": {
+  "waypoint": 1563689,
+  "url": "https://www.camptocamp.org/waypoints/1563689",
+  "matchedBy": "position",
+  "offsetM": 4,
+  "routes": [
+   {
+    "id": 1563691,
+    "title": "Liathach traverse ",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 1300,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-663": {
+  "waypoint": 973528,
+  "url": "https://www.camptocamp.org/waypoints/973528",
+  "matchedBy": "name",
+  "offsetM": 103,
+  "routes": [
+   {
+    "id": 973529,
+    "title": "Arête E",
+    "titlePrefix": "Beinn a Chaorainn",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-1088": {
+  "waypoint": 379271,
+  "url": "https://www.camptocamp.org/waypoints/379271",
+  "matchedBy": "position",
+  "offsetM": 10,
+  "routes": [
+   {
+    "id": 379301,
+    "title": "depuis le parking de la réserve",
+    "titlePrefix": "Ben Wyvis",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 935,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "GB-1966": {
+  "waypoint": 1037667,
+  "url": "https://www.camptocamp.org/waypoints/1037667",
+  "matchedBy": "name",
+  "offsetM": 3,
+  "routes": [
+   {
+    "id": 1037661,
+    "title": "The Welsh 3000s Challenge",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "hiking",
+     "mountain_climbing"
+    ],
+    "hiking": "T5",
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 3000,
+    "days": [
+     "1",
+     "2",
+     "3"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-821": {
+  "waypoint": 1416123,
+  "url": "https://www.camptocamp.org/waypoints/1416123",
+  "matchedBy": "name",
+  "offsetM": 8,
+  "routes": [
+   {
+    "id": 1416127,
+    "title": "les 3 frères de Kintail",
+    "titlePrefix": "Sgùrr a' Bhealaich Dheirg",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-823": {
+  "waypoint": 1413227,
+  "url": "https://www.camptocamp.org/waypoints/1413227",
+  "matchedBy": "position",
+  "offsetM": 123,
+  "routes": [
+   {
+    "id": 1543052,
+    "title": "depuis Glen Affric",
+    "titlePrefix": "Beinn Fhada / Ben Attow",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 950,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 1415547,
+    "title": "Sgùrr a' Choire Ghairbh ridge",
+    "titlePrefix": "Beinn Fhada / Ben Attow",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T5",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 1415545,
+    "title": "depuis Morvich",
+    "titlePrefix": "Beinn Fhada / Ben Attow",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1200,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "GB-825": {
+  "waypoint": 1416095,
+  "url": "https://www.camptocamp.org/waypoints/1416095",
+  "matchedBy": "name",
+  "offsetM": 12,
+  "routes": [
+   {
+    "id": 1416128,
+    "title": "les 5 soeurs de Kintail",
+    "titlePrefix": "Sgùrr Fhuaran",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-954": {
+  "waypoint": 1563690,
+  "url": "https://www.camptocamp.org/waypoints/1563690",
+  "matchedBy": "position",
+  "offsetM": 7,
+  "routes": [
+   {
+    "id": 1563691,
+    "title": "Liathach traverse ",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 1300,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-196": {
+  "waypoint": 219010,
+  "url": "https://www.camptocamp.org/waypoints/219010",
+  "matchedBy": "name",
+  "offsetM": 180,
+  "routes": [
+   {
+    "id": 977473,
+    "title": "Crowberry Gully",
+    "titlePrefix": "Buachaille Etive Mor - Stob Dearg",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "AD+",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 493058,
+    "title": "North Buttress (West route) ",
+    "titlePrefix": "Buachaille Etive Mor - Stob Dearg",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "D+",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "great"
+   },
+   {
+    "id": 308007,
+    "title": "Milngavie >> Fort William",
+    "titlePrefix": "West Highland Way",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "8"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 275571,
+    "title": "Voie normale",
+    "titlePrefix": "Buachaille Etive Mor - Stob Dearg",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 800,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 219011,
+    "title": "Curved Ridge",
+    "titlePrefix": "Buachaille Etive Mor - Stob Dearg",
+    "lang": "es",
+    "activities": [
+     "rock_climbing"
+    ],
+    "hiking": null,
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 621,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "GB-685": {
+  "waypoint": 971512,
+  "url": "https://www.camptocamp.org/waypoints/971512",
+  "matchedBy": "position",
+  "offsetM": 14,
+  "routes": [
+   {
+    "id": 1566515,
+    "title": "Glen Shiel south ridge ",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1750,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 971513,
+    "title": "North ridge",
+    "titlePrefix": "Aonach Air Crith",
+    "lang": "fr",
+    "activities": [
+     "mountain_climbing",
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-68": {
+  "waypoint": 584295,
+  "url": "https://www.camptocamp.org/waypoints/584295",
+  "matchedBy": "position",
+  "offsetM": 17,
+  "routes": [
+   {
+    "id": 584296,
+    "title": "voie normale",
+    "titlePrefix": "Ben Ime",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "empty"
+   }
+  ]
+ },
+ "GB-688": {
+  "waypoint": 971510,
+  "url": "https://www.camptocamp.org/waypoints/971510",
+  "matchedBy": "position",
+  "offsetM": 152,
+  "routes": [
+   {
+    "id": 971511,
+    "title": "Forcan ridge",
+    "titlePrefix": "Saddle",
+    "lang": "fr",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-955": {
+  "waypoint": 762981,
+  "url": "https://www.camptocamp.org/waypoints/762981",
+  "matchedBy": "name",
+  "offsetM": 16,
+  "routes": [
+   {
+    "id": 762982,
+    "title": "Beinn Eighe traverse",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   }
+  ]
+ },
+ "GB-687": {
+  "waypoint": 1566850,
+  "url": "https://www.camptocamp.org/waypoints/1566850",
+  "matchedBy": "name",
+  "offsetM": 3,
+  "routes": [
+   {
+    "id": 1566515,
+    "title": "Glen Shiel south ridge ",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1750,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-690": {
+  "waypoint": 1566841,
+  "url": "https://www.camptocamp.org/waypoints/1566841",
+  "matchedBy": "name",
+  "offsetM": 18,
+  "routes": [
+   {
+    "id": 1566515,
+    "title": "Glen Shiel south ridge ",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1750,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-827": {
+  "waypoint": 1416098,
+  "url": "https://www.camptocamp.org/waypoints/1416098",
+  "matchedBy": "name",
+  "offsetM": 8,
+  "routes": [
+   {
+    "id": 1416128,
+    "title": "les 5 soeurs de Kintail",
+    "titlePrefix": "Sgùrr Fhuaran",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-828": {
+  "waypoint": 1416124,
+  "url": "https://www.camptocamp.org/waypoints/1416124",
+  "matchedBy": "name",
+  "offsetM": 28,
+  "routes": [
+   {
+    "id": 1416127,
+    "title": "les 3 frères de Kintail",
+    "titlePrefix": "Sgùrr a' Bhealaich Dheirg",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-1967": {
+  "waypoint": 959627,
+  "url": "https://www.camptocamp.org/waypoints/959627",
+  "matchedBy": "name",
+  "offsetM": 69,
+  "routes": [
+   {
+    "id": 1486990,
+    "title": "The Cambrian Way",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 22500,
+    "days": [
+     "10+"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 1037661,
+    "title": "The Welsh 3000s Challenge",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "hiking",
+     "mountain_climbing"
+    ],
+    "hiking": "T5",
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 3000,
+    "days": [
+     "1",
+     "2",
+     "3"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 959662,
+    "title": "Devil's Kitchen",
+    "titlePrefix": "Glyder Fawr",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-1968": {
+  "waypoint": 42163,
+  "url": "https://www.camptocamp.org/waypoints/42163",
+  "matchedBy": "name",
+  "offsetM": 160,
+  "routes": [
+   {
+    "id": 1486990,
+    "title": "The Cambrian Way",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 22500,
+    "days": [
+     "10+"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 1037661,
+    "title": "The Welsh 3000s Challenge",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "hiking",
+     "mountain_climbing"
+    ],
+    "hiking": "T5",
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 3000,
+    "days": [
+     "1",
+     "2",
+     "3"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 55676,
+    "title": "Tryfan North Ridge and Bristly Ridge",
+    "titlePrefix": "Glyder Fach",
+    "lang": "en",
+    "activities": [
+     "rock_climbing"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": 900,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   }
+  ]
+ },
+ "GB-956": {
+  "waypoint": 762991,
+  "url": "https://www.camptocamp.org/waypoints/762991",
+  "matchedBy": "name",
+  "offsetM": 27,
+  "routes": [
+   {
+    "id": 762982,
+    "title": "Beinn Eighe traverse",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   }
+  ]
+ },
+ "GB-1239": {
+  "waypoint": 1093965,
+  "url": "https://www.camptocamp.org/waypoints/1093965",
+  "matchedBy": "name",
+  "offsetM": 2,
+  "routes": [
+   {
+    "id": 970869,
+    "title": "Travesía",
+    "titlePrefix": "Monts Cuillins",
+    "lang": "es",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "PD+",
+    "viaFerrata": null,
+    "gainM": 4000,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 301662,
+    "title": "Par Coire Lagan",
+    "titlePrefix": "Sgùrr Alasdair",
+    "lang": "es",
+    "activities": [
+     "hiking",
+     "mountain_climbing"
+    ],
+    "hiking": "T5",
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 980,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "GB-957": {
+  "waypoint": 971514,
+  "url": "https://www.camptocamp.org/waypoints/971514",
+  "matchedBy": "position",
+  "offsetM": 15,
+  "routes": [
+   {
+    "id": 971515,
+    "title": "Horns of Alligin",
+    "titlePrefix": "Ben Alligin",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed",
+     "mountain_climbing",
+     "hiking"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-1240": {
+  "waypoint": 924404,
+  "url": "https://www.camptocamp.org/waypoints/924404",
+  "matchedBy": "position",
+  "offsetM": 7,
+  "routes": [
+   {
+    "id": 1416321,
+    "title": "South Crack",
+    "titlePrefix": "The Inaccessible Pinnacle",
+    "lang": "fr",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "D-",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 970869,
+    "title": "Travesía",
+    "titlePrefix": "Monts Cuillins",
+    "lang": "es",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "PD+",
+    "viaFerrata": null,
+    "gainM": 4000,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 924408,
+    "title": "Arête E (voie normale) ",
+    "titlePrefix": "The Inaccessible Pinnacle",
+    "lang": "fr",
+    "activities": [
+     "mountain_climbing",
+     "rock_climbing"
+    ],
+    "hiking": null,
+    "alpine": "AD-",
+    "viaFerrata": null,
+    "gainM": 50,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   }
+  ]
+ },
+ "GB-692": {
+  "waypoint": 973531,
+  "url": "https://www.camptocamp.org/waypoints/973531",
+  "matchedBy": "name",
+  "offsetM": 6,
+  "routes": [
+   {
+    "id": 1566515,
+    "title": "Glen Shiel south ridge ",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1750,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 973532,
+    "title": "Versant N",
+    "titlePrefix": "Druim Shionnach",
+    "lang": "fr",
+    "activities": [
+     "skitouring",
+     "hiking"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 760,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-1010": {
+  "waypoint": 309338,
+  "url": "https://www.camptocamp.org/waypoints/309338",
+  "matchedBy": "name",
+  "offsetM": 97,
+  "routes": [
+   {
+    "id": 1595604,
+    "title": "Boucle par Sgurr Tuill Bhain, depuis Kinlochewe",
+    "titlePrefix": "Slioch",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1300,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "GB-834": {
+  "waypoint": 1416137,
+  "url": "https://www.camptocamp.org/waypoints/1416137",
+  "matchedBy": "name",
+  "offsetM": 12,
+  "routes": [
+   {
+    "id": 1416196,
+    "title": "depuis Glen Shiel",
+    "titlePrefix": "Ciste Dhubh",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 760,
+    "days": [
+     "1"
+    ],
+    "quality": "empty"
+   }
+  ]
+ },
+ "GB-693": {
+  "waypoint": 1566845,
+  "url": "https://www.camptocamp.org/waypoints/1566845",
+  "matchedBy": "position",
+  "offsetM": 5,
+  "routes": [
+   {
+    "id": 1566515,
+    "title": "Glen Shiel south ridge ",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1750,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-1969": {
+  "waypoint": 959983,
+  "url": "https://www.camptocamp.org/waypoints/959983",
+  "matchedBy": "name",
+  "offsetM": 105,
+  "routes": [
+   {
+    "id": 1037661,
+    "title": "The Welsh 3000s Challenge",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "hiking",
+     "mountain_climbing"
+    ],
+    "hiking": "T5",
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 3000,
+    "days": [
+     "1",
+     "2",
+     "3"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-2359": {
+  "waypoint": 584298,
+  "url": "https://www.camptocamp.org/waypoints/584298",
+  "matchedBy": "name",
+  "offsetM": 5,
+  "routes": [
+   {
+    "id": 1492027,
+    "title": "depuis Great Langdale",
+    "titlePrefix": "Scafell Pike",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 1492025,
+    "title": "depuis Borrowdale",
+    "titlePrefix": "Scafell Pike",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 750,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 584299,
+    "title": "depuis Wasdale Head",
+    "titlePrefix": "Scafell Pike",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-1970": {
+  "waypoint": 1037664,
+  "url": "https://www.camptocamp.org/waypoints/1037664",
+  "matchedBy": "name",
+  "offsetM": 1,
+  "routes": [
+   {
+    "id": 1037661,
+    "title": "The Welsh 3000s Challenge",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "hiking",
+     "mountain_climbing"
+    ],
+    "hiking": "T5",
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 3000,
+    "days": [
+     "1",
+     "2",
+     "3"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-32": {
+  "waypoint": 1678390,
+  "url": "https://www.camptocamp.org/waypoints/1678390",
+  "matchedBy": "name",
+  "offsetM": 10,
+  "routes": []
+ },
+ "GB-1243": {
+  "waypoint": 1415406,
+  "url": "https://www.camptocamp.org/waypoints/1415406",
+  "matchedBy": "name",
+  "offsetM": 8,
+  "routes": [
+   {
+    "id": 1415450,
+    "title": "Par l'An Dorus ",
+    "titlePrefix": "Sgùrr a' Ghreadaidh",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T5",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 970869,
+    "title": "Travesía",
+    "titlePrefix": "Monts Cuillins",
+    "lang": "es",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "PD+",
+    "viaFerrata": null,
+    "gainM": 4000,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   }
+  ]
+ },
+ "GB-178": {
+  "waypoint": 1413226,
+  "url": "https://www.camptocamp.org/waypoints/1413226",
+  "matchedBy": "position",
+  "offsetM": 1,
+  "routes": [
+   {
+    "id": 1415364,
+    "title": "Aonach Eagach",
+    "titlePrefix": "Sgor nam Fiannaidh",
+    "lang": "fr",
+    "activities": [
+     "mountain_climbing",
+     "hiking"
+    ],
+    "hiking": "T5",
+    "alpine": "F+",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "GB-1246": {
+  "waypoint": 1093836,
+  "url": "https://www.camptocamp.org/waypoints/1093836",
+  "matchedBy": "name",
+  "offsetM": 66,
+  "routes": [
+   {
+    "id": 1093852,
+    "title": "Tourist Route",
+    "titlePrefix": "Sgùrr nan Gillean",
+    "lang": "fr",
+    "activities": [
+     "hiking",
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 970869,
+    "title": "Travesía",
+    "titlePrefix": "Monts Cuillins",
+    "lang": "es",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "PD+",
+    "viaFerrata": null,
+    "gainM": 4000,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   }
+  ]
+ },
+ "GB-1245": {
+  "waypoint": 1415519,
+  "url": "https://www.camptocamp.org/waypoints/1415519",
+  "matchedBy": "position",
+  "offsetM": 5,
+  "routes": [
+   {
+    "id": 970869,
+    "title": "Travesía",
+    "titlePrefix": "Monts Cuillins",
+    "lang": "es",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "PD+",
+    "viaFerrata": null,
+    "gainM": 4000,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   }
+  ]
+ },
+ "GB-1971": {
+  "waypoint": 1037665,
+  "url": "https://www.camptocamp.org/waypoints/1037665",
+  "matchedBy": "name",
+  "offsetM": 0,
+  "routes": [
+   {
+    "id": 1037661,
+    "title": "The Welsh 3000s Challenge",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "hiking",
+     "mountain_climbing"
+    ],
+    "hiking": "T5",
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 3000,
+    "days": [
+     "1",
+     "2",
+     "3"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-774": {
+  "waypoint": 1455707,
+  "url": "https://www.camptocamp.org/waypoints/1455707",
+  "matchedBy": "name",
+  "offsetM": 49,
+  "routes": [
+   {
+    "id": 1455728,
+    "title": " En boucle par le Sgùrr nan Coireachan",
+    "titlePrefix": "Sgùrr Thuilm",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1400,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-1247": {
+  "waypoint": 974346,
+  "url": "https://www.camptocamp.org/waypoints/974346",
+  "matchedBy": "position",
+  "offsetM": 33,
+  "routes": [
+   {
+    "id": 974347,
+    "title": "depuis Sligachan",
+    "titlePrefix": "Buach na Frithe",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1300,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 970869,
+    "title": "Travesía",
+    "titlePrefix": "Monts Cuillins",
+    "lang": "es",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "PD+",
+    "viaFerrata": null,
+    "gainM": 4000,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   }
+  ]
+ },
+ "GB-839": {
+  "waypoint": 1416121,
+  "url": "https://www.camptocamp.org/waypoints/1416121",
+  "matchedBy": "name",
+  "offsetM": 24,
+  "routes": [
+   {
+    "id": 1416127,
+    "title": "les 3 frères de Kintail",
+    "titlePrefix": "Sgùrr a' Bhealaich Dheirg",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-776": {
+  "waypoint": 1455709,
+  "url": "https://www.camptocamp.org/waypoints/1455709",
+  "matchedBy": "name",
+  "offsetM": 126,
+  "routes": [
+   {
+    "id": 1455728,
+    "title": " En boucle par le Sgùrr nan Coireachan",
+    "titlePrefix": "Sgùrr Thuilm",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1400,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-179": {
+  "waypoint": 1413216,
+  "url": "https://www.camptocamp.org/waypoints/1413216",
+  "matchedBy": "position",
+  "offsetM": 25,
+  "routes": [
+   {
+    "id": 1415364,
+    "title": "Aonach Eagach",
+    "titlePrefix": "Sgor nam Fiannaidh",
+    "lang": "fr",
+    "activities": [
+     "mountain_climbing",
+     "hiking"
+    ],
+    "hiking": "T5",
+    "alpine": "F+",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "GB-2515": {
+  "waypoint": 936160,
+  "url": "https://www.camptocamp.org/waypoints/936160",
+  "matchedBy": "name",
+  "offsetM": 98,
+  "routes": [
+   {
+    "id": 970093,
+    "title": "Wall and Ramp",
+    "titlePrefix": "Helvellyn",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "AD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 970092,
+    "title": "V Corner",
+    "titlePrefix": "Helvellyn",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "AD+",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 970087,
+    "title": "Gully 3",
+    "titlePrefix": "Helvellyn",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "AD+",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 970086,
+    "title": "Viking Buttress",
+    "titlePrefix": "Red Tarn",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "TD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 970085,
+    "title": "Blade Runner",
+    "titlePrefix": "Helvellyn",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 970029,
+    "title": "Gully 1",
+    "titlePrefix": "Helvellyn",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "AD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 970028,
+    "title": "Gully 2",
+    "titlePrefix": "Helvellyn",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD+",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 936668,
+    "title": "Helvellyn and Dodds ridge traverse",
+    "titlePrefix": "Helvellyn",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1800,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 936663,
+    "title": "Striding Edge",
+    "titlePrefix": "Helvellyn",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 900,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "GB-1248": {
+  "waypoint": 1415542,
+  "url": "https://www.camptocamp.org/waypoints/1415542",
+  "matchedBy": "name",
+  "offsetM": 18,
+  "routes": [
+   {
+    "id": 970869,
+    "title": "Travesía",
+    "titlePrefix": "Monts Cuillins",
+    "lang": "es",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "PD+",
+    "viaFerrata": null,
+    "gainM": 4000,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   }
+  ]
+ },
+ "GB-700": {
+  "waypoint": 1566843,
+  "url": "https://www.camptocamp.org/waypoints/1566843",
+  "matchedBy": "name",
+  "offsetM": 6,
+  "routes": [
+   {
+    "id": 1566515,
+    "title": "Glen Shiel south ridge ",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1750,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-1972": {
+  "waypoint": 959630,
+  "url": "https://www.camptocamp.org/waypoints/959630",
+  "matchedBy": "name",
+  "offsetM": 113,
+  "routes": [
+   {
+    "id": 1037661,
+    "title": "The Welsh 3000s Challenge",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "hiking",
+     "mountain_climbing"
+    ],
+    "hiking": "T5",
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 3000,
+    "days": [
+     "1",
+     "2",
+     "3"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 959648,
+    "title": "Les bras du fauteuil (arête E)",
+    "titlePrefix": "Y Garn",
+    "lang": "fr",
+    "activities": [
+     "hiking",
+     "mountain_climbing"
+    ],
+    "hiking": "T5",
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 650,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "GB-621": {
+  "waypoint": 981068,
+  "url": "https://www.camptocamp.org/waypoints/981068",
+  "matchedBy": "position",
+  "offsetM": 99,
+  "routes": [
+   {
+    "id": 981069,
+    "title": "Les Munros de Monadhliath",
+    "titlePrefix": "Carn Dearg (Monadhliath)",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 950,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "GB-701": {
+  "waypoint": 1566840,
+  "url": "https://www.camptocamp.org/waypoints/1566840",
+  "matchedBy": "name",
+  "offsetM": 2,
+  "routes": []
+ },
+ "GB-1973": {
+  "waypoint": 1037666,
+  "url": "https://www.camptocamp.org/waypoints/1037666",
+  "matchedBy": "name",
+  "offsetM": 67,
+  "routes": [
+   {
+    "id": 1037661,
+    "title": "The Welsh 3000s Challenge",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "hiking",
+     "mountain_climbing"
+    ],
+    "hiking": "T5",
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 3000,
+    "days": [
+     "1",
+     "2",
+     "3"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-1250": {
+  "waypoint": 1415538,
+  "url": "https://www.camptocamp.org/waypoints/1415538",
+  "matchedBy": "name",
+  "offsetM": 17,
+  "routes": [
+   {
+    "id": 1415540,
+    "title": "The Dubh Ridge",
+    "titlePrefix": "Sgùrr Dubh Mòr",
+    "lang": "fr",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": 920,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-1254": {
+  "waypoint": 1415541,
+  "url": "https://www.camptocamp.org/waypoints/1415541",
+  "matchedBy": "name",
+  "offsetM": 31,
+  "routes": [
+   {
+    "id": 970869,
+    "title": "Travesía",
+    "titlePrefix": "Monts Cuillins",
+    "lang": "es",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "PD+",
+    "viaFerrata": null,
+    "gainM": 4000,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   }
+  ]
+ },
+ "GB-1": {
+  "waypoint": 1678373,
+  "url": "https://www.camptocamp.org/waypoints/1678373",
+  "matchedBy": "name",
+  "offsetM": 24,
+  "routes": []
+ },
+ "GB-2319": {
+  "waypoint": 985830,
+  "url": "https://www.camptocamp.org/waypoints/985830",
+  "matchedBy": "name",
+  "offsetM": 501,
+  "routes": []
+ },
+ "GB-623": {
+  "waypoint": 981065,
+  "url": "https://www.camptocamp.org/waypoints/981065",
+  "matchedBy": "position",
+  "offsetM": 8,
+  "routes": [
+   {
+    "id": 981069,
+    "title": "Les Munros de Monadhliath",
+    "titlePrefix": "Carn Dearg (Monadhliath)",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 950,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "GB-1255": {
+  "waypoint": 973762,
+  "url": "https://www.camptocamp.org/waypoints/973762",
+  "matchedBy": "position",
+  "offsetM": 15,
+  "routes": [
+   {
+    "id": 1415952,
+    "title": "traversée du Clach Glas",
+    "titlePrefix": "Blà Bheinn / Blaven",
+    "lang": "fr",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 973773,
+    "title": "depuis loch Slapin",
+    "titlePrefix": "Blà Bheinn / Blaven",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T1",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 930,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-1974": {
+  "waypoint": 1037663,
+  "url": "https://www.camptocamp.org/waypoints/1037663",
+  "matchedBy": "position",
+  "offsetM": 4,
+  "routes": [
+   {
+    "id": 1037661,
+    "title": "The Welsh 3000s Challenge",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "hiking",
+     "mountain_climbing"
+    ],
+    "hiking": "T5",
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 3000,
+    "days": [
+     "1",
+     "2",
+     "3"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-1975": {
+  "waypoint": 959643,
+  "url": "https://www.camptocamp.org/waypoints/959643",
+  "matchedBy": "name",
+  "offsetM": 29,
+  "routes": [
+   {
+    "id": 1037661,
+    "title": "The Welsh 3000s Challenge",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "hiking",
+     "mountain_climbing"
+    ],
+    "hiking": "T5",
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 3000,
+    "days": [
+     "1",
+     "2",
+     "3"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-1976": {
+  "waypoint": 930387,
+  "url": "https://www.camptocamp.org/waypoints/930387",
+  "matchedBy": "name",
+  "offsetM": 130,
+  "routes": [
+   {
+    "id": 1037661,
+    "title": "The Welsh 3000s Challenge",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "hiking",
+     "mountain_climbing"
+    ],
+    "hiking": "T5",
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 3000,
+    "days": [
+     "1",
+     "2",
+     "3"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 960119,
+    "title": "Horseshoe",
+    "titlePrefix": "Snowdon - Yr Wyddfa",
+    "lang": "fr",
+    "activities": [
+     "hiking",
+     "mountain_climbing"
+    ],
+    "hiking": "T5",
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 1100,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 959670,
+    "title": "Traversée",
+    "titlePrefix": "Crib Goch",
+    "lang": "fr",
+    "activities": [
+     "mountain_climbing",
+     "hiking"
+    ],
+    "hiking": "T5",
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-626": {
+  "waypoint": 981067,
+  "url": "https://www.camptocamp.org/waypoints/981067",
+  "matchedBy": "name",
+  "offsetM": 13,
+  "routes": [
+   {
+    "id": 981069,
+    "title": "Les Munros de Monadhliath",
+    "titlePrefix": "Carn Dearg (Monadhliath)",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 950,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "GB-845": {
+  "waypoint": 1542686,
+  "url": "https://www.camptocamp.org/waypoints/1542686",
+  "matchedBy": "position",
+  "offsetM": 22,
+  "routes": [
+   {
+    "id": 1542738,
+    "title": "Traversée W > E depuis Alltbeithe",
+    "titlePrefix": "An Socach (Glen Affric)",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 700,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-1259": {
+  "waypoint": 1415405,
+  "url": "https://www.camptocamp.org/waypoints/1415405",
+  "matchedBy": "name",
+  "offsetM": 5,
+  "routes": [
+   {
+    "id": 1415448,
+    "title": "Arête NW - Thuilm ridge",
+    "titlePrefix": "Sgùrr a' Mhadaidh",
+    "lang": "fr",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 970869,
+    "title": "Travesía",
+    "titlePrefix": "Monts Cuillins",
+    "lang": "es",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "PD+",
+    "viaFerrata": null,
+    "gainM": 4000,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   }
+  ]
+ },
+ "GB-1977": {
+  "waypoint": 43763,
+  "url": "https://www.camptocamp.org/waypoints/43763",
+  "matchedBy": "name",
+  "offsetM": 60,
+  "routes": [
+   {
+    "id": 1037661,
+    "title": "The Welsh 3000s Challenge",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "hiking",
+     "mountain_climbing"
+    ],
+    "hiking": "T5",
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 3000,
+    "days": [
+     "1",
+     "2",
+     "3"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 1000500,
+    "title": "Belle Vue Bastion",
+    "titlePrefix": "Tryfan",
+    "lang": "fr",
+    "activities": [
+     "rock_climbing"
+    ],
+    "hiking": null,
+    "alpine": "D+",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 57889,
+    "title": "Gashed Crag",
+    "titlePrefix": "Tryfan",
+    "lang": "fr",
+    "activities": [
+     "rock_climbing"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": 600,
+    "days": [
+     "1"
+    ],
+    "quality": "great"
+   },
+   {
+    "id": 57887,
+    "title": "Grooved Arete",
+    "titlePrefix": "Tryfan",
+    "lang": "fr",
+    "activities": [
+     "rock_climbing"
+    ],
+    "hiking": null,
+    "alpine": "D-",
+    "viaFerrata": null,
+    "gainM": 600,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 55676,
+    "title": "Tryfan North Ridge and Bristly Ridge",
+    "titlePrefix": "Glyder Fach",
+    "lang": "en",
+    "activities": [
+     "rock_climbing"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": 900,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   }
+  ]
+ },
+ "GB-708": {
+  "waypoint": 1566846,
+  "url": "https://www.camptocamp.org/waypoints/1566846",
+  "matchedBy": "name",
+  "offsetM": 5,
+  "routes": [
+   {
+    "id": 1566515,
+    "title": "Glen Shiel south ridge ",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1750,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-846": {
+  "waypoint": 1416136,
+  "url": "https://www.camptocamp.org/waypoints/1416136",
+  "matchedBy": "name",
+  "offsetM": 22,
+  "routes": [
+   {
+    "id": 1565518,
+    "title": "Par la cascade de Glomach ",
+    "titlePrefix": "A'Ghlas Bheinn",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 1416209,
+    "title": "depuis Morvich",
+    "titlePrefix": "A'Ghlas Bheinn",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "empty"
+   }
+  ]
+ },
+ "GB-2367": {
+  "waypoint": 985733,
+  "url": "https://www.camptocamp.org/waypoints/985733",
+  "matchedBy": "name",
+  "offsetM": 6,
+  "routes": []
+ },
+ "GB-2707": {
+  "waypoint": 584324,
+  "url": "https://www.camptocamp.org/waypoints/584324",
+  "matchedBy": "name",
+  "offsetM": 23,
+  "routes": [
+   {
+    "id": 584325,
+    "title": "depuis Garrigil",
+    "titlePrefix": "Cross Fell",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-2320": {
+  "waypoint": 959671,
+  "url": "https://www.camptocamp.org/waypoints/959671",
+  "matchedBy": "position",
+  "offsetM": 45,
+  "routes": [
+   {
+    "id": 982018,
+    "title": "Doddick Fell",
+    "titlePrefix": "Blencathra",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 700,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 982017,
+    "title": "Gategill Fell",
+    "titlePrefix": "Blencathra",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 700,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 982016,
+    "title": "Hall Fell",
+    "titlePrefix": "Blencathra",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 700,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 959672,
+    "title": "Sharp Edge",
+    "titlePrefix": "Blencathra",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GB-2525": {
+  "waypoint": 952990,
+  "url": "https://www.camptocamp.org/waypoints/952990",
+  "matchedBy": "name",
+  "offsetM": 23,
+  "routes": [
+   {
+    "id": 936668,
+    "title": "Helvellyn and Dodds ridge traverse",
+    "titlePrefix": "Helvellyn",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1800,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ }
+}
