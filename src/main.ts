@@ -148,6 +148,27 @@ async function loadCountries() {
   }).addTo(map);
 }
 
+/**
+ * The world view: fit the countries that have data, beside the country card. Countries spanning more
+ * than 60° of longitude (Russia, whose data covers only the Caucasus) are left out of the fit.
+ */
+function worldView(animate: boolean) {
+  let b: L.LatLngBounds | null = null;
+  countriesLayer?.eachLayer((l) => {
+    const iso = (l as L.GeoJSON & { feature?: GeoJSON.Feature }).feature?.properties?.iso as string;
+    if (!hasData(iso)) return;
+    const lb = (l as L.Polygon).getBounds();
+    if (lb.getEast() - lb.getWest() > 60) return;
+    b = b ? b.extend(lb) : L.latLngBounds(lb.getSouthWest(), lb.getNorthEast());
+  });
+  if (!b) return map.flyTo(WORLD_CENTER, WORLD_ZOOM, { duration: 0.8 });
+  const card = document.getElementById("countries")!;
+  const cardW = card.offsetWidth && !card.classList.contains("collapsed") && window.innerWidth > 720 ? card.offsetWidth + 24 : 0;
+  const opts = { paddingTopLeft: L.point(cardW + 16, 70), paddingBottomRight: L.point(16, 40), maxZoom: 5 };
+  if (animate) map.flyToBounds(b, { ...opts, duration: 0.8 });
+  else map.fitBounds(b, opts);
+}
+
 // ---------- Country view ----------
 function attributionFor(id: string) {
   return configByIso.get(id.split("-")[0])?.attribution;
@@ -240,8 +261,8 @@ function backToWorld() {
   currentIso = null;
   map.removeLayer(clusterLayer);
   countriesLayer?.setStyle(baseStyle);
-  map.flyTo(WORLD_CENTER, WORLD_ZOOM, { duration: 0.8 });
   document.body.classList.remove("in-country");
+  worldView(true);
   updateTitle();
   setStatus("Click a highlighted country to explore its mountains.");
   renderCountries();
@@ -907,5 +928,6 @@ document.getElementById("legend")!.innerHTML =
 
 updateTitle();
 void loadCountries().then(() => {
+  if (!parseHash().iso) worldView(false);
   if (location.hash) void applyRoute(parseHash());
 });
