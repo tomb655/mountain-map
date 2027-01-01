@@ -1,0 +1,136 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "sections": "Famous Swedish peaks: standard routes from general guidebook knowledge"
+  },
+  "SE-osm510337358": {
+    "difficulty": "challenging",
+    "difficultyReason": "Long marked western route (Västra leden, T3) from the Kebnekaise mountain station; the eastern route crosses a glacier and a via ferrata.",
+    "summary": "Kebnekaise is Sweden's highest mountain, in Lapland west of Kiruna. Its glaciated south top has melted below the rocky north top, which is now the highest point.",
+    "normalRoute": {
+      "start": "Kebnekaise fjällstation (walk in from Nikkaluokta, 19 km, or by helicopter)",
+      "parking": "Nikkaluokta",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "10-14 from the mountain station (plus the walk in)",
+      "description": "From the Kebnekaise mountain station follow the western route over Vierranvárri and up long boulder slopes to the summit hut and the top. The eastern route (Östra leden) crosses the Björlings glacier and a via ferrata and needs a guide or glacier skills."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Mid-June to mid-September; the mountain station is open in summer. Snow lingers high up into July.",
+    "hazards": [
+      "Long day with big height gain",
+      "Fog and sudden weather changes",
+      "Glacier on the eastern route"
+    ],
+    "nearestTown": "Kiruna"
+  },
+  "SE-osm2143279229": {
+    "difficulty": "technical",
+    "difficultyReason": "Remote wilderness climb in Sarek with glacier and scrambling sections; no marked trails or huts in the national park.",
+    "summary": "Sarektjåhkkå is the highest peak of Sarek National Park, Sweden's wildest mountain area, with no trails, huts or bridges.",
+    "normalRoute": {
+      "start": "Kvikkjokk or Suorva (several days' walk into Sarek)",
+      "parking": "Kvikkjokk or Suorva",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "Multi-day expedition",
+      "description": "Sarek has no trails or bridges; reaching the Sarek massif takes days of trackless walking and river crossings. The summit is usually climbed from the Sarek glacier side and needs glacier and scrambling skills."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug"
+    ],
+    "seasonNotes": "July and August; rivers are high with meltwater and weather is often poor.",
+    "hazards": [
+      "Unbridged river crossings",
+      "Remote: self-rescue only",
+      "Glaciers and crevasses"
+    ],
+    "nearestTown": "Kvikkjokk",
+    "gearExtra": {
+      "summer": [
+        "Crampons, ice axe and rope for the glacier; tent and food for several days"
+      ]
+    }
+  },
+  "SE-osm26862466": {
+    "difficulty": "technical",
+    "difficultyReason": "Remote glaciated massif ('the Queen of Lapland') above Akkajaure; routes involve glaciers and scrambling.",
+    "summary": "Áhkká is the 'Queen of Lapland', a glaciated massif in Stora Sjöfallet National Park above the Akkajaure reservoir.",
+    "normalRoute": {
+      "start": "Vakkotavare or Ritsem (boat across Akkajaure)",
+      "parking": "Ritsem",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "Long day from a lakeside camp",
+      "description": "The mountain is reached by boat across Akkajaure from Ritsem; ascents cross glaciers and steep rock and need mountaineering skills."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug"
+    ],
+    "seasonNotes": "July and August.",
+    "hazards": [
+      "Glaciers",
+      "Remote"
+    ],
+    "nearestTown": "Ritsem"
+  },
+  "SE-osm26863131": {
+    "difficulty": "moderate",
+    "difficultyReason": "Marked path (T2) from the STF Helags mountain station; Sweden's southernmost glacier lies on its north side.",
+    "summary": "Helagsfjället is the highest mountain in Härjedalen, with Sweden's southernmost glacier.",
+    "normalRoute": {
+      "start": "Helags fjällstation (walk in from Ljungdalen, about 12 km)",
+      "parking": "Kläppen, above Ljungdalen",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "3-4 from the mountain station",
+      "description": "From the Helags mountain station follow the marked path up the south ridge to the summit. Stay clear of the glacier on the north side."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September.",
+    "hazards": [
+      "Fog and wind on open fell",
+      "Glacier edge on the north side"
+    ],
+    "nearestTown": "Ljungdalen"
+  },
+  "SE-osm26864841": {
+    "difficulty": "challenging",
+    "difficultyReason": "Pathless boulder slopes (T3) from the Sylarna mountain station.",
+    "summary": "Storsylen is the highest peak of the Sylarna range on the Swedish-Norwegian border in Jämtland.",
+    "normalRoute": {
+      "start": "Sylarna fjällstation (walk in from Storulvån, about 16 km)",
+      "parking": "Storulvån",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-6 from the mountain station",
+      "description": "From the Sylarna mountain station climb pathless boulder and scree slopes to the summit ridge."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September.",
+    "hazards": [
+      "Boulders and route-finding in fog"
+    ],
+    "nearestTown": "Enafors"
+  }
+}

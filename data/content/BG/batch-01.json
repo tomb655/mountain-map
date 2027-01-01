@@ -1,0 +1,143 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "sections": "Famous Bulgarian peaks (Rila, Pirin, Stara Planina, Vitosha): standard routes from general guidebook knowledge"
+  },
+  "BG-osm274078231": {
+    "difficulty": "moderate",
+    "difficultyReason": "Marked trail (T2) from the Yastrebets gondola above Borovets, via the Musala hut and Everest hut; the highest peak in the Balkans.",
+    "summary": "Musala is the highest mountain in Bulgaria and the whole Balkan Peninsula, in the Rila range above Borovets.",
+    "normalRoute": {
+      "start": "Borovets (Yastrebets gondola)",
+      "parking": "Borovets",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-6 from the gondola top",
+      "description": "From the Yastrebets top station walk past the Musala hut and the Musala lakes to the Everest hut, then up the rocky ridge to the summit weather station."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October; snow can cover the summit ridge into June.",
+    "hazards": [
+      "Thunderstorms on the open ridge",
+      "Snow early in the season"
+    ],
+    "nearestTown": "Borovets"
+  },
+  "BG-osm274078063": {
+    "difficulty": "challenging",
+    "difficultyReason": "Marked trail (T2-T3) from the Vihren hut above Bansko; the Koncheto ridge traverse to Kutelo is a narrow, cabled knife-edge.",
+    "summary": "Vihren is the highest peak of the Pirin range and the second-highest in Bulgaria, a marble pyramid above Bansko.",
+    "normalRoute": {
+      "start": "Vihren hut (road from Bansko)",
+      "parking": "Vihren hut car park",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-6",
+      "description": "From the Vihren hut climb past the Kazanite cirque and up the steep marked path to the summit. The Koncheto ridge to Kutelo is a famous, exposed cabled traverse."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October.",
+    "hazards": [
+      "Steep, loose slopes near the top",
+      "Exposed Koncheto ridge"
+    ],
+    "nearestTown": "Bansko"
+  },
+  "BG-osm274078291": {
+    "difficulty": "challenging",
+    "difficultyReason": "Marked trail (T3) from the Malyovitsa hut with steep, rocky sections.",
+    "summary": "Malyovitsa is a famous Rila summit above the Malyovitsa hut, known for its north face and the Seven Rila Lakes nearby.",
+    "normalRoute": {
+      "start": "Malyovitsa hut (road from Govedartsi)",
+      "parking": "Malyovitsa resort",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-7",
+      "description": "From the Malyovitsa hut climb past the Elenino lake to the Malyovitsa saddle and the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October.",
+    "hazards": [
+      "Steep rocky ground",
+      "Storms"
+    ],
+    "nearestTown": "Samokov"
+  },
+  "BG-osm26862606": {
+    "difficulty": "moderate",
+    "difficultyReason": "Long marked trail (T2) from the Rai hut or from Karlovo; the highest peak of the Balkan Mountains.",
+    "summary": "Botev Peak is the highest summit of the Balkan Mountains (Stara Planina), with a weather station and TV tower on top.",
+    "normalRoute": {
+      "start": "Kalofer or Karlovo, via the Rai hut",
+      "parking": "Kalofer or Karlovo",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2 days (hut night), or a very long day",
+      "description": "From the Rai hut below the Rayskoto Praskalo waterfall climb the steep path to the ridge and the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October.",
+    "hazards": [
+      "Fog and strong winds on the ridge",
+      "Long day"
+    ],
+    "nearestTown": "Kalofer"
+  },
+  "BG-osm26862677": {
+    "difficulty": "easy",
+    "difficultyReason": "Easy paths (T1-T2) from Aleko or Zlatni Mostove above Sofia.",
+    "summary": "Cherni Vrah is the highest point of Vitosha, the mountain on the edge of Sofia.",
+    "normalRoute": {
+      "start": "Aleko hut (road or gondola from Simeonovo)",
+      "parking": "Aleko",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2-3",
+      "description": "From Aleko follow the broad path up the open slopes to the summit hut and weather station."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct",
+      "Nov"
+    ],
+    "seasonNotes": "May to November.",
+    "hazards": [
+      "Fog on the open plateau"
+    ],
+    "nearestTown": "Sofia"
+  }
+}

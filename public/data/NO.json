@@ -1314,7 +1314,7 @@
       "distanceKm",
       "ascentM"
     ],
-    "estimateBasis": "Shortest mapped route from Snøheimvegen, out and back",
+    "estimateBasis": "Shortest mapped route from Snøheimvegen, near Hjerkinn, out and back",
     "gearNeeded": []
   },
   {
@@ -1582,7 +1582,7 @@
       "distanceKm",
       "ascentM"
     ],
-    "estimateBasis": "Shortest mapped route from the road end, out and back",
+    "estimateBasis": "Shortest mapped route from the road end near Gjendesheim, out and back",
     "gearNeeded": []
   },
   {
@@ -2473,14 +2473,14 @@
     "region": "Jotunheimen",
     "difficulty": "challenging",
     "difficultyReason": "No mapped path reaches the summit: the last 850 m are pathless, rough ground.",
-    "summary": "Slettmarkhøe is a 2,190 m peak in the Jotunheimen, with about 450 m of prominence. Its details here are estimated from map data.",
+    "summary": "Slettmarkhøe is a 2,190 m peak in the Jotunheimen, with about 450 m of prominence. The nearest village to the start of its shortest mapped route is Eidsbugarden.",
     "normalRoute": {
-      "start": "The road end",
+      "start": "The road end near Eidsbugarden",
       "parking": "No named car park is mapped at the start: check local signs",
       "distanceKm": 23,
       "ascentM": 1350,
       "typicalHours": "7-9",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,130 m over 11.7 km from the road end to the summit; the last 850 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,130 m over 11.7 km from the road end near Eidsbugarden to the summit; the last 850 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -2505,7 +2505,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Eidsbugarden",
     "links": [
       {
         "label": "Wikipedia",
@@ -2527,7 +2527,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from the road end, out and back",
+    "estimateBasis": "Shortest mapped route from the road end near Eidsbugarden, out and back",
     "gearNeeded": []
   },
   {
@@ -4451,14 +4451,14 @@
     "region": "Dovrefjell",
     "difficulty": "challenging",
     "difficultyReason": "No mapped path reaches the summit: the last 500 m are pathless, rough ground.",
-    "summary": "Larstinden is a 2,106 m peak in the Dovrefjell, with about 267 m of prominence. Its details here are estimated from map data.",
+    "summary": "Larstinden is a 2,106 m peak in the Dovrefjell, with about 267 m of prominence. The nearest village to the start of its shortest mapped route is Hjerkinn.",
     "normalRoute": {
-      "start": "Snøheimvegen",
+      "start": "Snøheimvegen, near Hjerkinn",
       "parking": "No named car park is mapped at the start: check local signs",
       "distanceKm": 21,
       "ascentM": 760,
       "typicalHours": "5.5-7",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 630 m over 10.6 km from Snøheimvegen to the summit; the last 500 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 630 m over 10.6 km from Snøheimvegen, near Hjerkinn to the summit; the last 500 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -4483,7 +4483,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Hjerkinn",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -4505,7 +4505,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from Snøheimvegen, out and back",
+    "estimateBasis": "Shortest mapped route from Snøheimvegen, near Hjerkinn, out and back",
     "gearNeeded": []
   },
   {
@@ -4853,14 +4853,14 @@
     "region": "Dovrefjell",
     "difficulty": "moderate",
     "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
-    "summary": "Store Langvasstinden is a 2,085 m peak in the Dovrefjell, with about 174 m of prominence. Its details here are estimated from map data.",
+    "summary": "Store Langvasstinden is a 2,085 m peak in the Dovrefjell, with about 174 m of prominence. The nearest village to the start of its shortest mapped route is Hjerkinn.",
     "normalRoute": {
-      "start": "Snøheimvegen",
+      "start": "Snøheimvegen, near Hjerkinn",
       "parking": "No named car park is mapped at the start: check local signs",
       "distanceKm": 29,
       "ascentM": 1630,
       "typicalHours": "8.5-11",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 610 m over 14.3 km from Snøheimvegen to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 610 m over 14.3 km from Snøheimvegen, near Hjerkinn to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -4885,7 +4885,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Hjerkinn",
     "links": [
       {
         "label": "Wikipedia",
@@ -4907,7 +4907,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from Snøheimvegen, out and back",
+    "estimateBasis": "Shortest mapped route from Snøheimvegen, near Hjerkinn, out and back",
     "gearNeeded": []
   },
   {
@@ -5200,14 +5200,14 @@
     "region": "Jotunheimen",
     "difficulty": "challenging",
     "difficultyReason": "No mapped path reaches the summit: the last 1,950 m are pathless, rough ground.",
-    "summary": "Stølsnostinden is a 2,073 m peak in the Jotunheimen, with about 660 m of prominence. Its details here are estimated from map data.",
+    "summary": "Stølsnostinden is a 2,073 m peak in the Jotunheimen, with about 660 m of prominence. The nearest village to the start of its shortest mapped route is Tyinholmen.",
     "normalRoute": {
-      "start": "Køldedalsvegen",
+      "start": "Køldedalsvegen, near Tyinholmen",
       "parking": "No named car park is mapped at the start: check local signs",
       "distanceKm": 17,
       "ascentM": 1480,
       "typicalHours": "6-7.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 880 m over 8.5 km from Køldedalsvegen to the summit; the last 1,950 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 880 m over 8.5 km from Køldedalsvegen, near Tyinholmen to the summit; the last 1,950 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -5232,7 +5232,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Tyinholmen",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -5254,7 +5254,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from Køldedalsvegen, out and back",
+    "estimateBasis": "Shortest mapped route from Køldedalsvegen, near Tyinholmen, out and back",
     "gearNeeded": []
   },
   {
@@ -5405,14 +5405,14 @@
     "region": "Jotunheimen",
     "difficulty": "challenging",
     "difficultyReason": "No mapped path reaches the summit: the last 2,300 m are pathless, rough ground.",
-    "summary": "Falketind is a 2,067 m peak in the Jotunheimen, with about 211 m of prominence. Its details here are estimated from map data.",
+    "summary": "Falketind is a 2,067 m peak in the Jotunheimen, with about 211 m of prominence. The nearest village to the start of its shortest mapped route is Tyinholmen.",
     "normalRoute": {
-      "start": "The road end",
+      "start": "The road end near Tyinholmen",
       "parking": "No named car park is mapped at the start: check local signs",
       "distanceKm": 4.6,
       "ascentM": 880,
       "typicalHours": "2.5-3",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 880 m over 2.3 km from the road end to the summit; the last 2,300 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 880 m over 2.3 km from the road end near Tyinholmen to the summit; the last 2,300 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -5437,7 +5437,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Tyinholmen",
     "links": [
       {
         "label": "Wikipedia",
@@ -5459,7 +5459,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from the road end, out and back",
+    "estimateBasis": "Shortest mapped route from the road end near Tyinholmen, out and back",
     "gearNeeded": []
   },
   {
@@ -7527,14 +7527,14 @@
     "region": "Jotunheimen",
     "difficulty": "challenging",
     "difficultyReason": "No mapped path reaches the summit: the last 1,950 m are pathless, rough ground.",
-    "summary": "Hjelledalstinden is a 1,989 m peak in the Jotunheimen, with about 693 m of prominence. Its details here are estimated from map data.",
+    "summary": "Hjelledalstinden is a 1,989 m peak in the Jotunheimen, with about 693 m of prominence. The nearest village to the start of its shortest mapped route is Tyinholmen.",
     "normalRoute": {
-      "start": "The road end",
+      "start": "The road end near Tyinholmen",
       "parking": "No named car park is mapped at the start: check local signs",
       "distanceKm": 33,
       "ascentM": 2130,
       "typicalHours": "10-13",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 630 m over 16.3 km from the road end to the summit; the last 1,950 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 630 m over 16.3 km from the road end near Tyinholmen to the summit; the last 1,950 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -7559,7 +7559,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Tyinholmen",
     "links": [
       {
         "label": "Wikipedia",
@@ -7581,7 +7581,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from the road end, out and back",
+    "estimateBasis": "Shortest mapped route from the road end near Tyinholmen, out and back",
     "gearNeeded": []
   },
   {
@@ -8501,14 +8501,14 @@
     "region": "Jotunheimen",
     "difficulty": "challenging",
     "difficultyReason": "No mapped path reaches the summit: the last 750 m are pathless, rough ground.",
-    "summary": "Austre Hestlægerhøe is a 1,950 m peak in the Jotunheimen, with about 217 m of prominence. Its details here are estimated from map data.",
+    "summary": "Austre Hestlægerhøe is a 1,950 m peak in the Jotunheimen, with about 217 m of prominence. The nearest village to the start of its shortest mapped route is Russtangen.",
     "normalRoute": {
-      "start": "The road end",
+      "start": "The road end near Russtangen",
       "parking": "No named car park is mapped at the start: check local signs",
       "distanceKm": 25,
       "ascentM": 750,
       "typicalHours": "6.5-8",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 640 m over 12.7 km from the road end to the summit; the last 750 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 640 m over 12.7 km from the road end near Russtangen to the summit; the last 750 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -8533,7 +8533,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Russtangen",
     "links": [
       {
         "label": "Wikipedia",
@@ -8555,7 +8555,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from the road end, out and back",
+    "estimateBasis": "Shortest mapped route from the road end near Russtangen, out and back",
     "gearNeeded": []
   },
   {
@@ -9408,7 +9408,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Kabben",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -9542,7 +9542,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Sulitjelma - Sulisjielmmá",
     "links": [
       {
         "label": "Wikipedia",
@@ -9864,7 +9864,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Elvegården",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -9994,7 +9994,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Eidsbugarden",
     "links": [
       {
         "label": "Wikipedia",
@@ -14297,7 +14297,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Sulitjelma - Sulisjielmmá",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -15470,14 +15470,14 @@
     "region": "Central Norway",
     "difficulty": "moderate",
     "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
-    "summary": "Storsylen is a 1,762 m peak in the Central Norway, with about 646 m of prominence. Its details here are estimated from map data.",
+    "summary": "Storsylen is a 1,762 m peak in the Central Norway, with about 646 m of prominence. The nearest village to the start of its shortest mapped route is Stugudalen.",
     "normalRoute": {
-      "start": "Sylsjøvegen",
+      "start": "Sylsjøvegen, near Stugudalen",
       "parking": "No named car park is mapped at the start: check local signs",
       "distanceKm": 20,
       "ascentM": 1150,
       "typicalHours": "6-7.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 980 m over 10 km from Sylsjøvegen to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 980 m over 10 km from Sylsjøvegen, near Stugudalen to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -15502,7 +15502,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Stugudalen",
     "links": [
       {
         "label": "Wikipedia",
@@ -15528,7 +15528,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from Sylsjøvegen, out and back",
+    "estimateBasis": "Shortest mapped route from Sylsjøvegen, near Stugudalen, out and back",
     "gearNeeded": []
   },
   {
@@ -17435,14 +17435,14 @@
     "region": "Central Norway",
     "difficulty": "moderate",
     "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
-    "summary": "Templet is a 1,727 m peak in the Central Norway, with about 264 m of prominence. Its details here are estimated from map data.",
+    "summary": "Templet is a 1,727 m peak in the Central Norway, with about 264 m of prominence. The nearest village to the start of its shortest mapped route is Stugudalen.",
     "normalRoute": {
-      "start": "Sylsjøvegen",
+      "start": "Sylsjøvegen, near Stugudalen",
       "parking": "No named car park is mapped at the start: check local signs",
       "distanceKm": 17,
       "ascentM": 1050,
       "typicalHours": "5-6.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 950 m over 8.5 km from Sylsjøvegen to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 950 m over 8.5 km from Sylsjøvegen, near Stugudalen to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -17467,7 +17467,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Stugudalen",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -17489,7 +17489,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from Sylsjøvegen, out and back",
+    "estimateBasis": "Shortest mapped route from Sylsjøvegen, near Stugudalen, out and back",
     "gearNeeded": []
   },
   {
@@ -18271,7 +18271,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Frihetsli",
     "links": [
       {
         "label": "Wikipedia",
@@ -18337,7 +18337,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Пирамида",
     "links": [
       {
         "label": "Wikipedia",
@@ -18543,7 +18543,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Geitevasstølen",
     "links": [
       {
         "label": "Wikipedia",
@@ -20195,14 +20195,14 @@
     "region": "Northern Norway",
     "difficulty": "challenging",
     "difficultyReason": "No mapped path reaches the summit: the last 2,450 m are pathless, rough ground.",
-    "summary": "Sårjåstjåhkkå is a 1,690 m peak in the Northern Norway, with about 544 m of prominence. Its details here are estimated from map data.",
+    "summary": "Sårjåstjåhkkå is a 1,690 m peak in the Northern Norway, with about 544 m of prominence. The nearest village to the start of its shortest mapped route is Sulitjelma - Sulisjielmmá.",
     "normalRoute": {
-      "start": "Tverrfjellveien",
+      "start": "Tverrfjellveien, near Sulitjelma - Sulisjielmmá",
       "parking": "No named car park is mapped at the start: check local signs",
       "distanceKm": 22,
       "ascentM": 1490,
       "typicalHours": "7-9",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 860 m over 10.7 km from Tverrfjellveien to the summit; the last 2,450 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 860 m over 10.7 km from Tverrfjellveien, near Sulitjelma - Sulisjielmmá to the summit; the last 2,450 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -20227,7 +20227,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Sulitjelma - Sulisjielmmá",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -20249,7 +20249,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from Tverrfjellveien, out and back",
+    "estimateBasis": "Shortest mapped route from Tverrfjellveien, near Sulitjelma - Sulisjielmmá, out and back",
     "gearNeeded": []
   },
   {
@@ -22945,14 +22945,14 @@
     "region": "Jotunheimen",
     "difficulty": "challenging",
     "difficultyReason": "No mapped path reaches the summit: the last 1,050 m are pathless, rough ground.",
-    "summary": "Raudenibba is a 1,661 m peak in the Jotunheimen, with about 289 m of prominence. Its details here are estimated from map data.",
+    "summary": "Raudenibba is a 1,661 m peak in the Jotunheimen, with about 289 m of prominence. The nearest village to the start of its shortest mapped route is Tyinholmen.",
     "normalRoute": {
-      "start": "The road end",
+      "start": "The road end near Tyinholmen",
       "parking": "No named car park is mapped at the start: check local signs",
       "distanceKm": 33,
       "ascentM": 1740,
       "typicalHours": "9.5-12.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 300 m over 16.6 km from the road end to the summit; the last 1,050 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 300 m over 16.6 km from the road end near Tyinholmen to the summit; the last 1,050 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -22977,7 +22977,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Tyinholmen",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -22999,7 +22999,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from the road end, out and back",
+    "estimateBasis": "Shortest mapped route from the road end near Tyinholmen, out and back",
     "gearNeeded": []
   },
   {
@@ -23184,7 +23184,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Slåttmoberget",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -26863,14 +26863,14 @@
     "region": "Jotunheimen",
     "difficulty": "challenging",
     "difficultyReason": "No mapped path reaches the summit: the last 1,200 m are pathless, rough ground.",
-    "summary": "Hillerhø is a 1,622 m peak in the Jotunheimen, with about 181 m of prominence. Its details here are estimated from map data.",
+    "summary": "Hillerhø is a 1,622 m peak in the Jotunheimen, with about 181 m of prominence. The nearest village to the start of its shortest mapped route is Skjolden.",
     "normalRoute": {
-      "start": "The road end",
+      "start": "The road end near Skjolden",
       "parking": "No named car park is mapped at the start: check local signs",
       "distanceKm": 32,
       "ascentM": 1520,
       "typicalHours": "9-11.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 200 m over 15.9 km from the road end to the summit; the last 1,200 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 200 m over 15.9 km from the road end near Skjolden to the summit; the last 1,200 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -26895,7 +26895,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Skjolden",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -26917,7 +26917,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from the road end, out and back",
+    "estimateBasis": "Shortest mapped route from the road end near Skjolden, out and back",
     "gearNeeded": []
   },
   {
@@ -27845,7 +27845,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Nerskogen",
     "links": [
       {
         "label": "Wikipedia",
@@ -35695,7 +35695,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Innset",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -40812,7 +40812,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Harvasstua",
     "links": [
       {
         "label": "Wikipedia",

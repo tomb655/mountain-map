@@ -11,8 +11,10 @@
 //   prominence: "dem"          compute prominence from the Copernicus DEM instead of OSM tags
 //   demResolution: 30 | 90     DEM resolution in metres (default 30)
 //   nameTags: ["name:sl", ...] tags to try for the name, in order (default name:en, then name)
+//   transliterate: "bg" | "el" turns Cyrillic or Greek names into Latin script (scripts/lib/translit.js)
 //   regions: [{ name, minLat, maxLat, minLon, maxLon } or { name, polygon: [[lon, lat], ...] }, ...]
 //            first match gives the region
+import { transliterate } from "../lib/translit.js";
 import fs from "node:fs";
 import { p } from "../lib/paths.js";
 import { computeProminence } from "../lib/prominence.js";
@@ -77,7 +79,7 @@ export async function fetchPoints(cfg) {
       const prom = parseEle(el.tags.prominence);
       return {
         sourceId: `osm${el.id}`,
-        name: nameTags.map((t) => el.tags[t]).find(Boolean) ?? el.tags.name,
+        name: transliterate(nameTags.map((t) => el.tags[t]).find(Boolean) ?? el.tags.name, opts.transliterate),
         heightM: heightM == null ? null : Math.round(heightM * 10) / 10,
         heightFt: heightM == null ? null : Math.round(heightM / 0.3048),
         prominenceM: prom,

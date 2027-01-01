@@ -12,6 +12,7 @@ import fs from "node:fs";
 import { p, readJson, writeJson, loadCountryConfig } from "./lib/paths.js";
 import { SOURCES } from "./sources/index.js";
 import { applyEstimate } from "./lib/estimates.js";
+import { transliterate } from "./lib/translit.js";
 import { gearNeeded } from "./lib/gear.js";
 
 const PROTECTED = ["id", "name", "heightM", "heightFt", "prominenceM", "lat", "lon", "region"];
@@ -95,6 +96,15 @@ async function main() {
   const c2c = readJson(p("data/links", `${iso}.camptocamp.json`), {});
   const usedContent = new Set();
   const routes = readJson(p("data/routes", `${iso}.json`), {});
+  // Start and village names come straight from OSM; give Cyrillic and Greek ones in Latin script too.
+  const tl = cfg.sourceOptions?.transliterate;
+  if (tl) {
+    for (const r of Object.values(routes)) {
+      if (r?.start?.name) r.start.name = transliterate(r.start.name, tl);
+      if (r?.start?.parking) r.start.parking = transliterate(r.start.parking, tl);
+      if (r?.nearestPlace?.name) r.nearestPlace.name = transliterate(r.nearestPlace.name, tl);
+    }
+  }
   const presets = readJson(p("data/content", iso, "_presets.json"), {});
 
   const out = kept.map((pt) => {

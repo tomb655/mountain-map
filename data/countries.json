@@ -984,8 +984,8 @@
       "prominence": "dem",
       "demResolution": 90,
       "nameTags": [
-        "name:bg",
         "name:en",
+        "name:bg-Latn",
         "name"
       ],
       "regions": [
@@ -1020,7 +1020,8 @@
           "name": "Bulgarian mountains"
         }
       ],
-      "wikiFallback": "bg"
+      "wikiFallback": "bg",
+      "transliterate": "bg"
     },
     "notes": "Named OpenStreetMap peaks of at least 2,000 m with at least 150 m prominence (Rila, Pirin, Stara Planina, Rhodopes and Vitosha), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
@@ -1038,8 +1039,8 @@
       "demResolution": 90,
       "nameTags": [
         "name:en",
-        "name",
-        "name:el"
+        "name:el-Latn",
+        "name"
       ],
       "regions": [
         {
@@ -1061,7 +1062,8 @@
         {
           "name": "Pindus",
           "minLon": 20.5,
-          "maxLon": 21.9
+          "maxLon": 21.9,
+          "maxLat": 40.5
         },
         {
           "name": "Central Greece",
@@ -1071,7 +1073,8 @@
           "name": "Northern Greece"
         }
       ],
-      "wikiFallback": "el"
+      "wikiFallback": "el",
+      "transliterate": "el"
     },
     "notes": "Named OpenStreetMap peaks of at least 2,000 m with at least 150 m prominence (Olympus, the Pindus, Peloponnese and Crete), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",

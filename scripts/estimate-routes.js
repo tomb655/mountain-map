@@ -9,7 +9,7 @@
 //      public road open to cars, a lift station or a railway station. Path cost is length, weighted
 //      up for harder SAC grades (sac_scale) and via ferratas, so the route prefers the easier way up,
 //      as normal routes usually do. If no path reaches the summit, the last part is a straight line
-//      (recorded as offPathM); summits more than 1.5 km (3 km in Norway) from any path get no estimate.
+//      (recorded as offPathM); summits more than 1.5 km (3 km in Norway and Sweden) from any path get no estimate.
 //   3. Sample the Copernicus DEM (90 m) along the route for the ascent. The summit uses its surveyed
 //      height. Distance and ascent are for the round trip, out and back by the same route.
 //   4. Record the hardest SAC grade on the route, any via ferrata, the start's name and the nearest
@@ -39,7 +39,7 @@ const RING = 1;
 const PAUSE_MS = 8000; // between Overpass requests, to stay within the public servers' fair use
 // Summits further than this from any path get no estimate. Norway's fells are often climbed over
 // open, pathless ground, so allow a longer off-path finish there.
-const MAX_SNAP_M = iso === "NO" ? 3000 : 1500;
+const MAX_SNAP_M = iso === "NO" || iso === "SE" ? 3000 : 1500;
 // Public Overpass servers, tried in turn when one is busy or throttling.
 const ENDPOINTS = [
   "https://overpass.private.coffee/api/interpreter",
@@ -241,6 +241,38 @@ async function main() {
     }
     console.log(`done (${done} ok, ${failed} without estimate so far)`);
     writeJson(p("data/routes", `${iso}.json`), out);
+  }
+  // Remote summits (Sarek, the Norwegian fells) can have no village in the tiles round them: fall back
+  // to the nearest village or town in any tile downloaded for the country.
+  const orphans = Object.values(out).filter((r) => r && !r.nearestPlace);
+  if (orphans.length) {
+    const all = [];
+    for (const f of fs.readdirSync(CACHE).filter((n) => n.endsWith(".json"))) {
+      for (const el of JSON.parse(fs.readFileSync(path.join(CACHE, f), "utf8")).elements ?? []) {
+        const t = el.tags ?? {};
+        const lat = el.lat ?? el.center?.lat, lon = el.lon ?? el.center?.lon;
+        if (t.name && ["city", "town", "village"].includes(t.place) && lat != null) all.push({ name: t.name, place: t.place, lat, lon });
+      }
+    }
+    // scripts/osm-places.py writes every settlement in the extract, hamlets included, for this case.
+    const placesFile = p("data/cache", `places-${iso}.json`);
+    if (fs.existsSync(placesFile)) all.push(...JSON.parse(fs.readFileSync(placesFile, "utf8")));
+    const coords = new Map(mountains.map((m) => [m.id, m]));
+    for (const [id, r] of Object.entries(out)) {
+      const m = coords.get(id);
+      if (!r || r.nearestPlace || !m || !all.length) continue;
+      let best = null, bd = Infinity;
+      // A village up to 1.5 times further away is preferred to a closer hamlet.
+      for (const q of all) {
+        const d = distM(q.lat, q.lon, m.lat, m.lon) * (q.place === "hamlet" ? 1.5 : 1);
+        if (d < bd) (bd = d), (best = q);
+      }
+      if (best && bd < 60000) {
+        const km = distM(best.lat, best.lon, m.lat, m.lon) / 1000;
+        r.nearestPlace = { name: best.name, place: best.place, km: +km.toFixed(1) };
+      }
+    }
+    console.log(`  nearest village for remote summits: ${orphans.filter((r) => r.nearestPlace).length} of ${orphans.length}`);
   }
   writeJson(p("data/routes", `${iso}.json`), out);
   console.log(`Wrote data/routes/${iso}.json: ${done} estimates, ${failed} without (no path within ${MAX_SNAP_M} m or no start found).`);
