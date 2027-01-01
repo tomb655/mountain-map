@@ -149,10 +149,10 @@ export function refreshList() {
       const est = m.contentSource === "generated" || m.contentSource === "none";
       return (
         `<li><button type="button" data-id="${esc(m.id)}"${m.id === activeId ? ' aria-current="true"' : ""}>` +
-        `<span class="swatch ${d}${est ? " est-swatch" : ""}" title="${m.difficulty ? DIFFICULTY_NAME[m.difficulty] : "Not rated"}"></span>` +
+        `<span class="swatch ${d}${est ? " est-swatch" : ""}" aria-hidden="true"></span>` +
         `<span class="nm"><span class="name">${esc(m.name)}</span><span class="rg">${esc(m.region)}</span></span>` +
         extraRow(m) +
-        `<span class="ht">${height(m.heightM, m.heightFt)}</span></button></li>`
+        `<span class="ht">${height(m.heightM, m.heightFt)}<span class="df">${m.difficulty ? DIFFICULTY_NAME[m.difficulty] : "Not rated"}${est ? " (est.)" : ""}</span></span></button></li>`
       );
     })
     .join("");

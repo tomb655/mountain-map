@@ -216,6 +216,8 @@ function renderMarkers(list: Mountain[]) {
     diffOfMarker.set(marker, diff ?? "none");
     marker.bindTooltip(`${m.name} · ${m.heightM} m${est ? " · estimated" : ""}${isClimbed(m.id) ? " · climbed" : ""}`, { direction: "top", offset: [0, -14] });
     marker.on("click", () => showPeak(m, { focus: true }));
+    // Spoken name: the icon is re-created each time a cluster opens, so label it on every add.
+    marker.on("add", () => marker.getElement()?.setAttribute("aria-label", markerLabel(m)));
     markerById.set(m.id, marker);
     markers.push(marker);
   }
@@ -278,9 +280,9 @@ function updateResults() {
     li.id = `search-opt-${i}`;
     const country = configByIso.get(iso)?.name ?? iso;
     li.innerHTML =
-      `<span class="dot ${m.difficulty ?? "none"}"></span>` +
+      `<span class="dot ${m.difficulty ?? "none"}" aria-hidden="true"></span>` +
       `<span class="name">${esc(m.name)}<span class="where">${esc(m.region ? `${m.region}, ${country}` : country)}</span></span>` +
-      `<span class="meta">${height(m.heightM, m.heightFt)}</span>`;
+      `<span class="meta">${height(m.heightM, m.heightFt)}<span class="df">${m.difficulty ? DIFFICULTY_NAME[m.difficulty] : "Not rated"}</span></span>`;
     li.addEventListener("mousedown", (e) => {
       e.preventDefault();
       void selectMountain(m, iso);
@@ -414,7 +416,10 @@ window.addEventListener("climbedchange", () => {
   if (!currentIso) return;
   for (const m of mountainsByIso.get(currentIso) ?? []) {
     const marker = markerById.get(m.id);
-    if (marker) marker.setIcon(peakIcon(m.difficulty, m.contentSource === "generated", isClimbed(m.id)));
+    if (marker) {
+      marker.setIcon(peakIcon(m.difficulty, m.contentSource === "generated", isClimbed(m.id)));
+      marker.getElement()?.setAttribute("aria-label", markerLabel(m));
+    }
   }
   refreshList();
   renderStatus();
@@ -463,6 +468,16 @@ document.addEventListener("keydown", (e) => {
 function updateTitle() {
   const country = currentIso ? configByIso.get(currentIso)?.name : null;
   document.title = [currentPeak?.name, country, "Mountain Map"].filter(Boolean).join(" – ");
+  document.getElementById("map")!.setAttribute(
+    "aria-label",
+    country ? `Map of ${country}'s peaks. The List button gives the same peaks in order.` : "World map. Countries with mountain data are listed beside it.",
+  );
+}
+
+function markerLabel(m: Mountain) {
+  const d = m.difficulty ? DIFFICULTY_NAME[m.difficulty].toLowerCase() : "not rated";
+  const est = m.contentSource === "generated" || m.contentSource === "none";
+  return `${m.name}, ${height(m.heightM, m.heightFt)}, ${d}${est ? " (estimated)" : ""}${isClimbed(m.id) ? ", climbed" : ""}`;
 }
 
 function currentRoute(): Route {
@@ -602,7 +617,10 @@ function renderStatus() {
     (shown.length === all.length ? `${n(all.length)} peaks` : `${n(shown.length)} of ${n(all.length)} peaks`) +
     `${rule ? ` <span class="rule">(${esc(rule)})</span>` : ""}</span>` +
     `<span class="mix">${counts
-      .map(([d, c]) => `<span title="${d === "none" ? "Not rated" : DIFFICULTY_NAME[d]}"><span class="swatch ${d}"></span>${n(c)}</span>`)
+      .map(([d, c]) => {
+        const name = d === "none" ? "not rated" : DIFFICULTY_NAME[d].toLowerCase();
+        return `<span title="${n(c)} ${name}"><span class="swatch ${d}" aria-hidden="true"></span>${n(c)}<span class="sr-only"> ${name},</span></span>`;
+      })
       .join("")}</span>` +
     (climbedCount(all) ? `<span class="progress" title="Peaks you've climbed in ${esc(cfg.name)}">✓ ${n(climbedCount(all))} of ${n(all.length)} climbed</span>` : "") +
     (shown.length ? `<button type="button" id="zoom-results">Zoom to these</button>` : "");
@@ -612,13 +630,14 @@ statusEl.addEventListener("click", (e) => {
 });
 
 document.getElementById("legend")!.innerHTML =
-  DIFFICULTIES.map((d) => `<span class="item" title="${DIFFICULTY_LABEL[d]}"><span class="swatch ${d}"></span>${DIFFICULTY_NAME[d]}</span>`).join("") +
-  `<span class="item est-item" title="Pale, dashed peaks have no written route: difficulty and route are estimated from map data"><span class="swatch est"></span>Estimated</span>`;
+  DIFFICULTIES.map((d) => `<span class="item" title="${DIFFICULTY_LABEL[d]}"><span class="swatch ${d}" aria-hidden="true"></span>${DIFFICULTY_NAME[d]}</span>`).join("") +
+  `<span class="item est-item" title="Pale, dashed peaks have no written route: difficulty and route are estimated from map data"><span class="swatch est" aria-hidden="true"></span>Estimated</span>`;
 
 
 // Expose a tiny hook for automated checks.
 (window as unknown as { mountainMap: unknown }).mountainMap = { map, enterCountry, backToWorld, markerById };
 
+updateTitle();
 void loadCountries().then(() => {
   if (location.hash) void applyRoute(parseHash());
 });
