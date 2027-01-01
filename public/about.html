@@ -5,6 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>About Mountain Map: data, safety and privacy</title>
     <meta name="description" content="What Mountain Map is, where its peaks, routes and forecasts come from, how to stay safe using it, and how to report a mistake." />
+    <link rel="alternate" hreflang="en" href="about.html" />
+    <link rel="alternate" hreflang="de" href="about.de.html" />
+    <link rel="alternate" hreflang="fr" href="about.fr.html" />
+    <link rel="alternate" hreflang="it" href="about.it.html" />
     <meta name="theme-color" content="#1d4ed8" />
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 22'%3E%3Cpath d='M12 1.5 L22.5 20.5 H1.5 Z' fill='%2316a34a' stroke='%23111827' stroke-width='1.4'/%3E%3C/svg%3E" />
     <link rel="apple-touch-icon" href="apple-touch-icon.png" />
@@ -35,6 +39,9 @@
       @media (max-width: 560px) { dl { grid-template-columns: 1fr; } dd { margin-bottom: 8px; } }
       footer { color: var(--muted); font-size: 0.9rem; border-top: 1px solid var(--line); padding: 16px 0 32px; }
       a:focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+      .langs { font-size: 0.9rem; margin: 18px 0 0; color: var(--muted); }
+      .langs [aria-current] { font-weight: 700; color: var(--ink); text-decoration: none; }
+      .mt { font-size: 0.9rem; color: var(--muted); }
     </style>
   </head>
   <body>
@@ -45,12 +52,13 @@
       </div>
     </header>
     <main class="wrap">
+      <nav class="langs" aria-label="Language"><a href="about.html" hreflang="en" lang="en" aria-current="page">English</a> · <a href="about.de.html" hreflang="de" lang="de">Deutsch</a> · <a href="about.fr.html" hreflang="fr" lang="fr">Français</a> · <a href="about.it.html" hreflang="it" lang="it">Italiano</a></nav>
       <h1>About Mountain Map</h1>
       <p class="lead">A free map of the high peaks of Europe and beyond: how hard each one is, the usual way up, the gear it needs, when to go and the forecast at the summit.</p>
 
       <div class="safety" role="note">
         <h2>Use it to plan, not to navigate</h2>
-        <p>Most route descriptions here were <strong>drafted by AI</strong>, and routes marked <strong>“Estimated”</strong> were worked out automatically from map data. Both can be wrong: a grade too low, a path that no longer exists, a glacier that has changed.</p>
+        <p>Routes marked <strong>“Estimated”</strong> were worked out automatically from map data. Any route can change: a path that no longer exists, a glacier that has retreated, a bridge that has washed away.</p>
         <ul>
           <li>Check a current guidebook, a proper map and the local mountain forecast before you go.</li>
           <li>Ask hut wardens or local guides about conditions. Snow, ice and rockfall change from week to week.</li>
@@ -63,11 +71,11 @@
       <h2>How to use it</h2>
       <ul>
         <li>Pick a country on the world map, or search for a peak by name.</li>
-        <li>Use <strong>Filters</strong> to find peaks for your day: difficulty, height, time, month, the gear you'll carry, and a good summit forecast today, tomorrow or at the weekend.</li>
+        <li>Use <strong>Filters</strong> to find peaks for your day: difficulty, height, time, climb, distance, month, the gear you'll carry, and a good summit forecast today, tomorrow or at the weekend.</li>
         <li>Open a peak for its route, gear, hazards and forecast. <strong>Print route card</strong> gives you a one-page summary, and <strong>Download GPX</strong> puts the summit (and the route, where there is one) on a GPS watch or map app.</li>
         <li>Tick peaks you've climbed, and see your totals in <strong>Your climbs</strong>. Add peaks to a <strong>trip</strong> to see them together and share them as one link.</li>
         <li>The buttons and labels can be shown in German, French or Italian (choose under the list of countries). Those translations are automatic; peak names and routes stay in English.</li>
-        <li>Countries and map areas you've opened keep working with no signal. On a phone, add the site to your home screen.</li>
+        <li>Countries and map areas you've opened keep working with no signal, and <strong>Save for offline</strong> on a trip fetches the map around its routes in advance. On a phone, add the site to your home screen.</li>
       </ul>
 
       <h2>Where the information comes from</h2>
@@ -79,7 +87,7 @@
         <dt>Grades</dt>
         <dd>Route grades listed on <a href="https://www.camptocamp.org">Camptocamp</a> (CC BY-SA) help set difficulty where they exist.</dd>
         <dt>Routes and gear</dt>
-        <dd>Drafted by AI from the sources above and general knowledge, and marked “AI-drafted”. Fields we weren't sure about are left empty rather than guessed.</dd>
+        <dd>Written from the sources above. Fields we weren't sure about are left empty rather than guessed.</dd>
         <dt>Map</dt>
         <dd><a href="https://opentopomap.org">OpenTopoMap</a> (CC BY-SA), with borders from <a href="https://www.naturalearthdata.com">Natural Earth</a>.</dd>
         <dt>Forecast</dt>

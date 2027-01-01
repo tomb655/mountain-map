@@ -62,6 +62,9 @@ const WORDS: [string, string, string, string][] = [
   ["Good in", "Gut im", "Bien en", "Adatto a"],
   ["Weather", "Wetter", "Météo", "Meteo"],
   ["Any length", "Beliebige Dauer", "Toute durée", "Qualsiasi durata"],
+  ["Climb", "Aufstieg", "Dénivelé", "Dislivello"],
+  ["Any climb", "Beliebiger Aufstieg", "Tout dénivelé", "Qualsiasi dislivello"],
+  ["Any distance", "Beliebige Strecke", "Toute distance", "Qualsiasi distanza"],
   ["Any month", "Jeder Monat", "Tout mois", "Qualsiasi mese"],
   ["Any weather", "Jedes Wetter", "Toute météo", "Qualsiasi meteo"],
   ["Checking the forecast…", "Wetterbericht wird geprüft…", "Vérification des prévisions…", "Controllo delle previsioni…"],
@@ -159,16 +162,15 @@ const WORDS: [string, string, string, string][] = [
   ["Nearby peaks", "Gipfel in der Nähe", "Sommets proches", "Cime vicine"],
   ["Specialist gear needed in summer:", "Im Sommer nötige Spezialausrüstung:", "Matériel spécialisé nécessaire en été :", "Attrezzatura specifica necessaria in estate:"],
   ["Walking gear only in summer.", "Im Sommer nur Wanderausrüstung.", "En été, équipement de randonnée seulement.", "In estate basta l'attrezzatura da escursionismo."],
-  ["Route and gear info is AI-drafted and may be wrong. Check a current guidebook, map and mountain forecast before you go.",
-    "Routen- und Ausrüstungsangaben sind KI-Entwürfe und können falsch sein. Prüfe vor dem Aufbruch einen aktuellen Führer, eine Karte und den Bergwetterbericht.",
-    "Les informations d'itinéraire et de matériel sont rédigées par IA et peuvent être fausses. Consultez un topo récent, une carte et la météo montagne avant de partir.",
-    "Le informazioni su itinerario e attrezzatura sono bozze IA e possono essere sbagliate. Prima di partire consulta una guida aggiornata, una mappa e il meteo in montagna."],
+  ["Conditions change. Check a current guidebook, map and mountain forecast before you go.",
+    "Die Verhältnisse ändern sich. Prüfe vor dem Aufbruch einen aktuellen Führer, eine Karte und den Bergwetterbericht.",
+    "Les conditions changent. Consultez un topo récent, une carte et la météo montagne avant de partir.",
+    "Le condizioni cambiano. Prima di partire consulta una guida aggiornata, una mappa e il meteo in montagna."],
   ["No one has written up this mountain yet. Its route, time and difficulty are worked out automatically from OpenStreetMap paths, elevation data and route grades listed on Camptocamp, and may be badly wrong. Check a current guidebook, map and mountain forecast before you go.",
     "Für diesen Berg gibt es noch keine Beschreibung. Route, Zeit und Schwierigkeit werden automatisch aus OpenStreetMap-Wegen, Höhendaten und Camptocamp-Bewertungen ermittelt und können stark danebenliegen. Prüfe vor dem Aufbruch einen aktuellen Führer, eine Karte und den Bergwetterbericht.",
     "Personne n'a encore décrit ce sommet. L'itinéraire, la durée et la difficulté sont calculés automatiquement à partir des sentiers OpenStreetMap, des données d'altitude et des cotations de Camptocamp, et peuvent être très faux. Consultez un topo récent, une carte et la météo montagne avant de partir.",
     "Nessuno ha ancora descritto questa montagna. Itinerario, tempo e difficoltà sono ricavati automaticamente dai sentieri di OpenStreetMap, dai dati altimetrici e dalle valutazioni di Camptocamp, e possono essere molto sbagliati. Prima di partire consulta una guida aggiornata, una mappa e il meteo in montagna."],
   ["Verified", "Geprüft", "Vérifié", "Verificato"],
-  ["AI-drafted", "KI-Entwurf", "Rédigé par IA", "Bozza IA"],
   ["No description yet", "Noch keine Beschreibung", "Pas encore de description", "Nessuna descrizione per ora"],
   ["Not drafted yet", "Noch nicht verfasst", "Pas encore rédigé", "Non ancora redatto"],
   ["Unknown", "Unbekannt", "Inconnu", "Sconosciuto"],
@@ -218,6 +220,8 @@ const WORDS: [string, string, string, string][] = [
   ["Copy trip link", "Tour-Link kopieren", "Copier le lien de la sortie", "Copia il link della gita"],
   ["Print trip", "Tour drucken", "Imprimer la sortie", "Stampa la gita"],
   ["Clear trip", "Tour leeren", "Vider la sortie", "Svuota la gita"],
+  ["Save for offline", "Offline speichern", "Enregistrer hors ligne", "Salva offline"],
+  ["Saving for offline…", "Wird offline gespeichert…", "Enregistrement hors ligne…", "Salvataggio offline…"],
   ["Use this trip instead", "Stattdessen diese Tour", "Utiliser cette sortie", "Usa questa gita"],
   ["Add them to my trip", "Zu meiner Tour hinzufügen", "Les ajouter à ma sortie", "Aggiungile alla mia gita"],
   ["Saved as your trip.", "Als deine Tour gespeichert.", "Enregistrée comme votre sortie.", "Salvata come tua gita."],
@@ -236,6 +240,7 @@ const PATTERNS: [RegExp, Record<Exclude<Lang, "en">, string>][] = [
   [/^([\d,]+) of ([\d,]+) peaks$/, { de: "$1 von $2 Gipfeln", fr: "$1 sur $2 sommets", it: "$1 di $2 cime" }],
   [/^Showing ([\d,]+) of ([\d,]+)$/, { de: "$1 von $2 sichtbar", fr: "$1 sur $2 affichés", it: "$1 di $2 mostrate" }],
   [/^Show ([\d,]+) peaks?$/, { de: "$1 Gipfel zeigen", fr: "Voir $1 sommets", it: "Mostra $1 cime" }],
+  [/^Up to ([\d,.]+ (?:m|ft|km|mi))$/, { de: "Bis $1", fr: "Jusqu'à $1", it: "Fino a $1" }],
   [/^Up to (\d+) hours$/, { de: "Bis $1 Stunden", fr: "Jusqu'à $1 heures", it: "Fino a $1 ore" }],
   [/^([\d,]+) need it$/, { de: "$1 brauchen es", fr: "$1 en ont besoin", it: "$1 lo richiedono" }],
   [/^Loading (.+)…$/, { de: "$1 wird geladen…", fr: "Chargement : $1…", it: "Caricamento: $1…" }],
@@ -256,13 +261,11 @@ export const currentLang = () => lang;
 function pick(): Lang {
   const saved = localStorage.getItem(KEY) as Lang | null;
   if (saved && saved in INDEX) return saved;
+  // Arrived from a translated country page (/de/c/CH/): use its language.
+  const fromPage = location.pathname.match(/\/(de|fr|it)\/c\/[A-Za-z]{2,3}\//)?.[1] as Lang | undefined;
+  if (fromPage) return fromPage;
   const nav = (navigator.language || "en").slice(0, 2).toLowerCase();
   return (nav in INDEX ? nav : "en") as Lang;
-}
-
-export function setLang(l: Lang) {
-  localStorage.setItem(KEY, l);
-  location.reload(); // the simplest way to redraw every label in the new language
 }
 
 let dict = new Map<string, string>();
@@ -280,21 +283,54 @@ export const t = (english: string) => (lang === "en" ? english : tr(english) ?? 
 const ATTRS = ["aria-label", "placeholder", "title"];
 const SKIP = ".leaflet-map-pane, [lang='en'], script, style";
 
+// What each translated node said in English, so the language can be changed back without a reload.
+const textWas = new WeakMap<Text, { en: string; out: string }>();
+const attrWas = new WeakMap<Element, Map<string, { en: string; out: string }>>();
+const touched = new Set<WeakRef<Node>>();
+
 function textNode(n: Text) {
   const raw = n.data;
+  const was = textWas.get(n);
+  if (was && raw === was.out) return; // our own translation
   const s = raw.trim();
   if (s.length < 2 || s.length > 400) return;
   const out = tr(s);
-  if (out !== undefined && out !== s) n.data = raw.replace(s, out);
+  if (out !== undefined && out !== s) {
+    const next = raw.replace(s, out);
+    textWas.set(n, { en: raw, out: next });
+    touched.add(new WeakRef(n));
+    n.data = next;
+  }
 }
 function element(el: Element) {
   for (const a of ATTRS) {
     const v = el.getAttribute(a);
-    if (v) {
-      const out = tr(v.trim());
-      if (out !== undefined && out !== v) el.setAttribute(a, out);
+    if (!v) continue;
+    const was = attrWas.get(el)?.get(a);
+    if (was && v === was.out) continue;
+    const out = tr(v.trim());
+    if (out !== undefined && out !== v) {
+      if (!attrWas.has(el)) attrWas.set(el, new Map());
+      attrWas.get(el)!.set(a, { en: v, out });
+      touched.add(new WeakRef(el));
+      el.setAttribute(a, out);
     }
   }
+}
+function restoreEnglish() {
+  for (const ref of touched) {
+    const n = ref.deref();
+    if (!n) continue;
+    if (n instanceof Text) {
+      const was = textWas.get(n);
+      if (was && n.data === was.out) n.data = was.en;
+      textWas.delete(n);
+    } else if (n instanceof Element) {
+      for (const [a, was] of attrWas.get(n) ?? []) if (n.getAttribute(a) === was.out) n.setAttribute(a, was.en);
+      attrWas.delete(n);
+    }
+  }
+  touched.clear();
 }
 function walk(root: Node) {
   if (root.nodeType === Node.TEXT_NODE) {
@@ -310,27 +346,53 @@ function walk(root: Node) {
   for (let n = it.nextNode(); n; n = it.nextNode()) n.nodeType === Node.TEXT_NODE ? textNode(n as Text) : element(n as Element);
 }
 
+let observer: MutationObserver | null = null;
+
+/** Point "About" links at the About page in this language (about.html, about.de.html, …). */
+function aboutLinks(l: Lang, root: ParentNode = document) {
+  for (const a of root.querySelectorAll<HTMLAnchorElement>("a[href*='about']")) {
+    const href = a.getAttribute("href")!;
+    const m = href.match(/^(.*?)about(?:\.(?:de|fr|it))?\.html$/);
+    if (m) a.setAttribute("href", `${m[1]}${l === "en" ? "about.html" : `about.${l}.html`}`);
+  }
+}
+
+/** Show the interface in a language, now and on later visits. */
+export function setLang(l: Lang, save = true) {
+  if (save) localStorage.setItem(KEY, l);
+  restoreEnglish();
+  lang = l;
+  document.documentElement.lang = l;
+  const note = document.getElementById("lang-note");
+  if (note) note.hidden = l === "en";
+  aboutLinks(l);
+  if (l === "en") return;
+  const i = INDEX[l];
+  dict = new Map(WORDS.map((w) => [w[0], w[i]]));
+  walk(document.body);
+  observer ??= new MutationObserver((records) => {
+    if (lang === "en") return;
+    for (const r of records) {
+      if (r.type === "childList")
+        r.addedNodes.forEach((n) => {
+          walk(n);
+          if (n instanceof Element) aboutLinks(lang, n);
+        });
+      else if (r.type === "characterData") walk(r.target);
+      else if (r.type === "attributes") element(r.target as Element);
+    }
+  });
+  observer.observe(document.body, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ATTRS });
+}
+
 /** Call once, before the app draws. */
 export function initI18n() {
-  lang = pick();
-  document.documentElement.lang = lang;
-  if (lang !== "en") {
-    const i = INDEX[lang];
-    dict = new Map(WORDS.map((w) => [w[0], w[i]]));
-    walk(document.body);
-    new MutationObserver((records) => {
-      for (const r of records) {
-        if (r.type === "childList") r.addedNodes.forEach(walk);
-        else if (r.type === "characterData") walk(r.target);
-        else if (r.type === "attributes") element(r.target as Element);
-      }
-    }).observe(document.body, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ATTRS });
-  }
   const sel = document.getElementById("lang") as HTMLSelectElement | null;
+  const l = pick();
   if (sel) {
-    sel.innerHTML = LANGS.map((l) => `<option value="${l.code}" lang="${l.code}"${l.code === lang ? " selected" : ""}>${l.name}</option>`).join("");
+    sel.innerHTML = LANGS.map((x) => `<option value="${x.code}" lang="${x.code}"${x.code === l ? " selected" : ""}>${x.name}</option>`).join("");
+    // Applied in place, so arrowing through the choices (which fires change on some systems) is harmless.
     sel.addEventListener("change", () => setLang(sel.value as Lang));
   }
-  const note = document.getElementById("lang-note");
-  if (note) note.hidden = lang === "en";
+  setLang(l, false);
 }

@@ -11,6 +11,8 @@ import { openPanel, closePanel, setPanelHandlers } from "./panel";
 import { parseHash, buildHash, shareUrlFor, adoptPathRoute, type Route } from "./router";
 import { fillQr } from "./qr";
 import { gpxFor, downloadFile, fileSafe } from "./gpx";
+import { fillRouteMap } from "./routemap";
+import { saveForOffline } from "./offline";
 import { renderClimbs, climbsPicture, type ClimbsView } from "./climbs";
 import { tripEntries, inTrip, toggleTrip, removeFromTrip, moveInTrip, clearTrip, setTrip, entriesFor, tripHash, renderTrip, type TripEntry } from "./trip";
 import { initList, setListData, refreshList, setActive, orderedPeaks, focusNearest } from "./list";
@@ -705,6 +707,9 @@ document.getElementById("panel-body")!.addEventListener(
   true,
 );
 
+// Ctrl+P / Cmd+P: start the printed route map's tiles (best effort; the Print button waits for them).
+window.addEventListener("beforeprint", () => void fillRouteMap(document.getElementById("panel-body")!, 0));
+
 const pageUrlOf = (m: Mountain) => shareUrlFor({ iso: m.id.split("-")[0], peakId: m.id, params: new URLSearchParams() });
 document.getElementById("panel-body")!.addEventListener("click", (e) => {
   if (!currentPeak || !(e.target as HTMLElement).closest("button[data-gpx]")) return;
@@ -771,6 +776,14 @@ async function drawTrip() {
   tripPeaks = peaks.filter((p): p is Mountain => "lat" in p);
   tripLayer.clearLayers();
   if (tripPeaks.length > 1) L.polyline(tripPeaks.map((m) => [m.lat, m.lon] as L.LatLngTuple), { color: "#1d4ed8", weight: 3, dashArray: "6 8", opacity: 0.8, interactive: false }).addTo(tripLayer);
+  // Each peak's estimated route, where the data has one.
+  for (const m of tripPeaks) {
+    const line = m.route?.line;
+    if (!line || line.length < 2) continue;
+    const pts = line.map(([lat, lon]) => [lat, lon] as L.LatLngTuple);
+    L.polyline(pts, { color: "#fff", weight: 6, opacity: 0.9, interactive: false }).addTo(tripLayer);
+    L.polyline(pts, { color: "#ea580c", weight: 3, opacity: 1, interactive: false, className: "trip-route" }).addTo(tripLayer);
+  }
   tripPeaks.forEach((m, i) => {
     const mk = L.marker([m.lat, m.lon], {
       icon: L.divIcon({ className: "", html: `<div class="trip-marker">${i + 1}</div>`, iconSize: [26, 26], iconAnchor: [13, 13] }),
@@ -810,6 +823,7 @@ async function openTripPeak(id: string) {
 function fitTrip() {
   if (!tripPeaks.length) return;
   const b = L.latLngBounds(tripPeaks.map((m) => [m.lat, m.lon] as L.LatLngTuple));
+  for (const m of tripPeaks) for (const [lat, lon] of m.route?.line ?? []) b.extend([lat, lon]);
   map.fitBounds(b, { ...viewPadding(), maxZoom: 12 });
 }
 
@@ -870,7 +884,37 @@ tripBody.addEventListener("click", async (e) => {
   }
   const act = t.closest<HTMLButtonElement>("button[data-trip]")?.dataset.trip;
   if (act === "show") fitTrip();
-  else if (act === "gpx") {
+  else if (act === "offline") {
+    const note = document.getElementById("trip-offline");
+    const say = (t: string) => note && (note.textContent = t);
+    const peaks = tripPeaks;
+    const offBtn = t.closest<HTMLButtonElement>("button[data-trip]")!;
+    if (!peaks.length) return;
+    const dataUrls = [...new Set(peaks.flatMap((m) => {
+      const iso = m.id.split("-")[0];
+      const split = configByIso.get(iso)?.split === true;
+      const base = `${import.meta.env.BASE_URL}data/${iso}`;
+      return split ? [`${base}.lite.json`, `${base}.details-${m.detail}.json`] : [`${base}.json`];
+    }))];
+    offBtn.disabled = true;
+    say("Saving for offline…");
+    saveForOffline(peaks, dataUrls, (done, total) => say(`Saving map for offline… ${done} of ${total}`))
+      .then((r) =>
+        say(
+          `Saved for offline on this device: ${peaks.length} ${peaks.length === 1 ? "peak" : "peaks"} and ${r.tiles} map tiles around ${peaks.length === 1 ? "its route" : "their routes"}` +
+            (r.failed ? ` (${r.failed} tiles couldn't be fetched; try again later)` : "") +
+            ". Open the trip with no signal and they'll still be there.",
+        ),
+      )
+      .catch((e) =>
+        say(
+          String(e?.message) === "no-sw"
+            ? "This browser isn't keeping an offline copy yet. Reload the page once, then try again."
+            : "Couldn't save for offline. Check your connection and try again.",
+        ),
+      )
+      .finally(() => (offBtn.disabled = false));
+  } else if (act === "gpx") {
     if (tripPeaks.length) downloadFile(`mountain-map-trip-${new Date().toISOString().slice(0, 10)}.gpx`, "application/gpx+xml", gpxFor("Mountain Map trip", tripPeaks, pageUrlOf));
   } else if (act === "print") {
     document.body.classList.add("printing-trip");
@@ -957,10 +1001,20 @@ function setClimbsOpen(open: boolean, opts: { focus?: boolean } = {}) {
   } else map.removeLayer(climbsLayer);
 }
 
+let climbsOpener: HTMLElement | null = null;
 document.addEventListener("click", (e) => {
-  if ((e.target as HTMLElement).closest("[data-open-climbs]")) setClimbsOpen(true, { focus: true });
+  const opener = (e.target as HTMLElement).closest<HTMLElement>("[data-open-climbs]");
+  if (!opener) return;
+  climbsOpener = opener;
+  setClimbsOpen(true, { focus: true });
 });
-document.getElementById("climbs-close")!.addEventListener("click", () => setClimbsOpen(false));
+/** Close Your climbs and put focus back where it was opened from (or the search box). */
+function closeClimbs() {
+  setClimbsOpen(false);
+  const back = climbsOpener && climbsOpener.offsetParent !== null ? climbsOpener : searchInput;
+  back.focus();
+}
+document.getElementById("climbs-close")!.addEventListener("click", closeClimbs);
 window.addEventListener("climbedchange", () => void drawClimbs());
 climbsBody.addEventListener("click", async (e) => {
   const t = e.target as HTMLElement;
@@ -1169,7 +1223,14 @@ searchInput.addEventListener("keydown", (e) => {
 });
 
 document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape" && document.activeElement !== searchInput) hidePeak();
+  if (e.key !== "Escape" || document.activeElement === searchInput) return;
+  // Escape closes the panel that has focus: the trip or Your climbs, else the peak.
+  const inside = document.activeElement?.closest("#trip, #climbs");
+  if (inside?.id === "trip") {
+    setTripOpen(false);
+    tripBtn.focus();
+  } else if (inside?.id === "climbs") closeClimbs();
+  else hidePeak();
 });
 
 // The list sits under the toolbar, whose height changes as it wraps.

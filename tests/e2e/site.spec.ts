@@ -102,7 +102,16 @@ test("offline: a country opened before still opens with no connection", async ({
   await page.evaluate(() => navigator.serviceWorker.ready);
   await page.locator("#countries-list").getByRole("button", { name: /^Slovenia/ }).click();
   await expect(page.locator("#status")).toContainText("Slovenia");
-  await page.waitForFunction(async () => (await (await caches.open("data-v2")).keys()).some((r) => r.url.endsWith("/data/SI.json")));
+  // (waitForFunction doesn't await an async check, so poll it instead.)
+  await expect
+    .poll(() =>
+      page.evaluate(async () => {
+        for (const name of await caches.keys())
+          if (name.startsWith("data-") && (await (await caches.open(name)).keys()).some((r) => r.url.endsWith("/data/SI.json"))) return true;
+        return false;
+      }),
+    )
+    .toBe(true);
   await context.setOffline(true);
   await page.goto("/#/SI");
   await page.reload();
@@ -207,6 +216,15 @@ test("a peak with a route line shows it on the map with an elevation profile", a
   await expect(profile).toBeVisible();
   await expect(page.locator(".profile figcaption")).toContainText("↑ 374 m");
   await expect(page.locator(".leaflet-overlay-pane path[stroke='#ea580c']")).toHaveCount(1);
+  // The printed card gets a small map of the route, whose tiles load only when printing.
+  const mapTiles = page.locator(".route-map img");
+  expect(await mapTiles.count()).toBeGreaterThan(0);
+  await expect(mapTiles.first()).not.toHaveAttribute("src", /./);
+  await page.evaluate(() => (window.print = () => ((window as unknown as { printed: boolean }).printed = true)));
+  await page.getByRole("button", { name: "Print route card" }).click();
+  await page.waitForFunction(() => (window as unknown as { printed: boolean }).printed);
+  await expect(mapTiles.first()).toHaveAttribute("src", /tile\.opentopomap\.org\/\d+\/\d+\/\d+\.png/);
+  await expect(page.locator(".route-map polyline")).toHaveCount(2);
   await page.getByRole("button", { name: "Show route on map" }).click();
   await page.getByRole("button", { name: "Close details" }).click();
   await expect(page.locator(".leaflet-overlay-pane path[stroke='#ea580c']")).toHaveCount(0);
@@ -232,6 +250,11 @@ test("the interface can be switched to German; route text stays English", async 
   await page.goto("/");
   await page.locator("#lang").selectOption("de");
   await expect(page.locator("#back")).toHaveText(/Zurück zur Welt/);
+  // Switching happens in place, and back to English restores every label.
+  await page.locator("#lang").selectOption("en");
+  await expect(page.locator("#back")).toHaveText(/Back to world/);
+  await expect(page.locator("#search")).toHaveAttribute("placeholder", "Search mountains…");
+  await page.locator("#lang").selectOption("de");
   await expect(page.locator("html")).toHaveAttribute("lang", "de");
   await expect(page.locator("#lang-note")).toBeVisible();
   await expect(page.locator("#search")).toHaveAttribute("placeholder", "Berge suchen…");
@@ -264,4 +287,92 @@ test("a peak photo shows with its credit; links are grouped by kind", async ({ p
   await expect(page.getByRole("link", { name: "Photo: A. Climber, CC BY 4.0" })).toHaveAttribute("href", /File:Breithorn\.jpg/);
   await expect(page.getByRole("link", { name: "Mountain forecast", exact: true })).toHaveAttribute("href", /meteoswiss/);
   await expect(page.locator(".link-group")).toHaveText(["Guidebooks and route reports", "Weather"]);
+});
+
+test("climb and distance filters hide long routes and go in the link", async ({ page }) => {
+  await page.goto("/#/SI");
+  await expect(page.locator("#status")).toContainText("71 peaks");
+  await page.locator("#filters-btn").click();
+  await page.locator("#f-climb").selectOption("800");
+  await page.locator("#f-dist").selectOption("10");
+  const shown = Number((await page.locator("#filters-summary").innerText()).match(/Showing ([\d,]+)/)![1].replace(/,/g, ""));
+  expect(shown).toBe(11); // every Slovenian peak has both; 11 are within 800 m and 10 km
+  await expect(page).toHaveURL(/climb=800/);
+  await expect(page).toHaveURL(/dist=10/);
+});
+
+test("climb and distance hide nothing where the country's data has neither", async ({ page }) => {
+  await page.goto("/#/GB?climb=800&dist=10");
+  await expect(page.locator("#status")).toContainText("303 peaks");
+  await page.locator("#filters-btn").click();
+  await expect(page.locator("#filters-summary")).toHaveText("Showing 303 of 303");
+  await expect(page.locator("#f-hours-note")).toContainText("Climb and Distance aren't in this country's data yet");
+});
+
+test("a trip draws each peak's route and totals the walking", async ({ page }) => {
+  await page.addInitScript(() =>
+    localStorage.setItem("mountain-map-trip-v1", JSON.stringify([
+      { id: "GB-519", name: "Braeriach", heightM: 1295.5, iso: "GB" },
+      { id: "GB-278", name: "Ben Nevis [Beinn Nibheis]", heightM: 1344.53, iso: "GB" },
+    ])),
+  );
+  await page.goto("/");
+  await page.locator("#trip-btn").click();
+  await expect(page.locator(".trip-sum")).toContainText("34 km of walking");
+  await expect(page.locator("path.trip-route")).toHaveCount(2);
+});
+
+test("Escape closes the trip and Your climbs panels and returns focus", async ({ page }) => {
+  await page.addInitScript(() => {
+    localStorage.setItem("mountain-map-trip-v1", JSON.stringify([{ id: "SI-1", name: "Triglav", heightM: 2864, iso: "SI" }]));
+    localStorage.setItem("mountain-map-climbed-v1", JSON.stringify([{ id: "SI-1", name: "Triglav", heightM: 2864, iso: "SI" }]));
+  });
+  await page.goto("/");
+  await page.locator("#trip-btn").click();
+  await expect(page.locator("#trip-close")).toBeFocused();
+  await page.keyboard.press("Escape");
+  await expect(page.locator("#trip")).toBeHidden();
+  await expect(page.locator("#trip-btn")).toBeFocused();
+  await page.locator("#climbs-link button").click();
+  await expect(page.locator("#climbs-close")).toBeFocused();
+  await page.keyboard.press("Escape");
+  await expect(page.locator("#climbs")).toBeHidden();
+  await expect(page.locator("#climbs-link button")).toBeFocused();
+});
+
+test("a translated country page opens that country in its language; About follows the language", async ({ page }) => {
+  await page.goto("/fr/c/CH/");
+  await expect(page).toHaveURL(/\/#\/CH$/);
+  await expect(page.locator("#back")).toHaveText(/Retour au monde/);
+  await page.locator("#back").click();
+  await expect(page.locator("a[href$='about.fr.html']")).toHaveCount(1);
+  await page.goto("/about.fr.html");
+  await expect(page.locator("h1")).toHaveText("À propos de Mountain Map");
+  await expect(page.getByRole("navigation", { name: "Langue" }).getByRole("link", { name: "Français" })).toHaveAttribute("aria-current", "page");
+});
+
+test("save a trip for offline: data and map tiles go into the offline cache", async ({ page, context }) => {
+  await context.route(/tile\.opentopomap\.org/, (r) =>
+    r.fulfill({ status: 200, contentType: "image/png", headers: { "access-control-allow-origin": "*" }, body: Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=", "base64") }),
+  );
+  await page.addInitScript(() => localStorage.setItem("mountain-map-trip-v1", JSON.stringify([{ id: "GB-519", name: "Braeriach", heightM: 1295.5, iso: "GB" }])));
+  await page.goto("/");
+  await page.evaluate(() => navigator.serviceWorker.ready);
+  await page.reload();
+  await page.evaluate(() => navigator.serviceWorker.ready);
+  await page.locator("#trip-btn").click();
+  await expect(page.locator(".trip-sum")).toBeVisible();
+  await page.getByRole("button", { name: "Save for offline" }).click();
+  await expect(page.locator("#trip-offline")).toContainText("Saved for offline on this device: 1 peak and", { timeout: 30000 });
+  const counts = await page.evaluate(async () => {
+    const names = await caches.keys();
+    const tiles = names.find((n) => n.startsWith("tiles-"))!;
+    const data = names.find((n) => n.startsWith("data-"))!;
+    const t = (await (await caches.open(tiles)).keys()).length;
+    const d = (await (await caches.open(data)).keys()).map((r) => r.url.split("/").pop());
+    return { t, d };
+  });
+  expect(counts.t).toBeGreaterThan(20);
+  expect(counts.d).toContain("GB.lite.json");
+  expect(counts.d.some((f) => /^GB\.details-\d+\.json$/.test(f!))).toBe(true);
 });

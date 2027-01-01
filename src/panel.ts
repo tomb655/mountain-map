@@ -4,6 +4,7 @@ import { esc, thumbUrl } from "./util";
 import { getUnits, setUnits, heightBoth, distance, climb } from "./units";
 import { makeSheet } from "./sheet";
 import { profileHtml } from "./profile";
+import { routeMapHtml, fillRouteMap } from "./routemap";
 
 const panel = document.getElementById("panel") as HTMLElement;
 const body = document.getElementById("panel-body") as HTMLElement;
@@ -42,7 +43,7 @@ nav.addEventListener("click", (e) => {
 body.addEventListener("click", async (e) => {
   const t = e.target as HTMLElement;
   if (t.closest("button[data-print]")) {
-    window.print();
+    void fillRouteMap(body).then(() => window.print()); // the printed route map's tiles first
     return;
   }
   const copy = t.closest<HTMLButtonElement>("button[data-copy]");
@@ -137,7 +138,7 @@ export function openPanel(m: Mountain, ctx: PanelContext, opts: { focus?: boolea
     m.contentSource === "verified"
       ? `<span class="source verified">Verified</span>`
       : m.contentSource === "ai-drafted"
-        ? `<span class="source drafted">AI-drafted</span>`
+        ? ""
         : m.contentSource === "generated"
           ? `<span class="source generated">Estimated from map data</span>`
           : `<span class="source none">No description yet</span>`;
@@ -146,7 +147,7 @@ export function openPanel(m: Mountain, ctx: PanelContext, opts: { focus?: boolea
   const disclaimer =
     m.contentSource === "generated"
       ? "No one has written up this mountain yet. Its route, time and difficulty are worked out automatically from OpenStreetMap paths, elevation data and route grades listed on Camptocamp, and may be badly wrong. Check a current guidebook, map and mountain forecast before you go."
-      : "Route and gear info is AI-drafted and may be wrong. Check a current guidebook, map and mountain forecast before you go.";
+      : "Conditions change. Check a current guidebook, map and mountain forecast before you go.";
 
   const wiki = findLink(m, "wiki", /wikipedia/i);
   const forecast = findLink(m, "forecast", /forecast|weather/i);
@@ -224,6 +225,7 @@ export function openPanel(m: Mountain, ctx: PanelContext, opts: { focus?: boolea
       </dl>
       ${est.size && m.contentSource !== "generated" ? `<p class="estimate-note">≈ Estimated: ${esc(m.estimateBasis)}, from OpenStreetMap paths and Copernicus elevation data. The written route below may differ.</p>` : ""}
       ${est.size && m.contentSource === "generated" ? `<p class="estimate-note">≈ Estimated: ${esc(m.estimateBasis)}, from OpenStreetMap paths and Copernicus elevation data.</p>` : ""}
+      ${routeMapHtml(m.route?.line)}
       ${profileHtml(m.route?.line)}
       ${para(r.description)}
     </section>

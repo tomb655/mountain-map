@@ -304,6 +304,11 @@ body.in-country #legend { display: flex; flex-wrap: wrap; }
 .link-group { margin: 10px 0 2px; font-size: 12px; color: var(--muted); font-weight: 600; }
 .link-group:first-of-type { margin-top: 0; }
 @media print { .peak-photo { display: none; } }
+.route-map { margin: 10px 0 4px; }
+.rm-box { position: relative; overflow: hidden; max-width: 100%; border: 1px solid #999; background: #f1f5f9; }
+.rm-box img { position: absolute; max-width: none; }
+.rm-box svg { position: absolute; inset: 0; }
+.route-map figcaption { font-size: 8pt; color: #333; margin-top: 3px; }
 .profile { margin: 10px 0 12px; }
 .profile svg { display: block; width: 100%; height: 96px; background: #f8fafc; border-radius: 6px; }
 .profile figcaption { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); margin: 4px 2px 6px; font-variant-numeric: tabular-nums; }
@@ -371,7 +376,7 @@ body.trip-open #list, body.trip-open #countries, body.climbs-open #list, body.cl
 .climbs-progress progress::-moz-progress-bar { background: #16a34a; border-radius: 4px; }
 .climbed-marker { width: 14px; height: 14px; border-radius: 50%; background: #16a34a; border: 2px solid #fff; box-shadow: 0 1px 3px rgba(0,0,0,.4); }
 .lang-row select { margin-left: 6px; font: inherit; }
-.linklike { border: none; background: none; padding: 0; font: inherit; color: #1d4ed8; text-decoration: underline; cursor: pointer; }
+.linklike { border: none; background: none; padding: 4px 0; min-height: 24px; font: inherit; color: #1d4ed8; text-decoration: underline; cursor: pointer; }
 
 /* ---------- Tablet and small laptop ---------- */
 /* Phones and tablets: an open peak hides the list; it comes back when the panel closes. */
@@ -492,6 +497,8 @@ table.forecast td:last-child { white-space: nowrap; text-align: right; padding-r
   #panel section { break-inside: avoid; }
   #panel a { color: #000; text-decoration: none; }
   .print-only { display: block; }
+  .route-map, .rm-box img, .rm-box svg { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .route-map { break-inside: avoid; }
   #panel [data-route-fit] { display: none !important; }
   .print-qr svg { float: right; width: 26mm; height: 26mm; margin: 0 0 4px 8px; }
   .print-link { overflow: hidden; }

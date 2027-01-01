@@ -21,7 +21,7 @@ export function gpxFor(title: string, peaks: Mountain[], linkFor: (m: Mountain) 
       `  <wpt lat="${m.lat.toFixed(6)}" lon="${m.lon.toFixed(6)}">\n` +
       `    <ele>${Math.round(m.heightM)}</ele>\n` +
       `    <name>${x(peaks.length > 1 ? `${i + 1}. ${m.name}` : m.name)}</name>\n` +
-      `    <desc>${x(desc)}. AI-drafted or estimated information: check a guidebook and forecast.</desc>\n` +
+      `    <desc>${x(desc)}. Check a current guidebook and forecast.</desc>\n` +
       `    <link href="${x(linkFor(m))}"><text>Mountain Map</text></link>\n` +
       `    <sym>Summit</sym>\n` +
       `  </wpt>`

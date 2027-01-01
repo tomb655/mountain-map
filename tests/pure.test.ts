@@ -103,3 +103,19 @@ test("thumbUrl: a Commons file becomes a 500px thumbnail; anything else is left 
   assert.equal(thumbUrl({ url: full, thumb: already }), already);
   assert.equal(thumbUrl({ url: "https://upload.wikimedia.org/wikipedia/commons/a/ab/Map.svg" }), "https://upload.wikimedia.org/wikipedia/commons/a/ab/Map.svg");
 });
+
+test("route map zoom: a short route zooms in, a long one out", async () => {
+  const { fitZoom } = await import("../src/routemap.ts");
+  assert.equal(fitZoom([[45.93, 7.72, 3800], [45.941, 7.7477, 4164]]), 14);
+  assert.ok(fitZoom([[57.0, -3.9, 400], [57.08, -3.73, 1296]]) < 13);
+});
+
+test("offline tiles: cover the route at walking zooms, capped", async () => {
+  const { tilesFor } = await import("../src/offline.ts");
+  const peak = { id: "GB-519", lat: 57.078, lon: -3.728, route: { line: [[57.15, -3.67, 433], [57.078, -3.728, 1296]] } };
+  const all = tilesFor([peak] as never);
+  assert.ok(all.length > 20 && all.length <= 400, String(all.length));
+  assert.ok(all.every((u) => /^https:\/\/[abc]\.tile\.opentopomap\.org\/1[0-5]\/\d+\/\d+\.png$/.test(u)));
+  const small = tilesFor([peak] as never, 30);
+  assert.ok(small.length <= 30 && small.some((u) => /\/10\//.test(u)), "drops the highest zooms first");
+});

@@ -48,9 +48,19 @@ const STATIC_CSS =
   "padding:16px 20px;background:#fff;border-radius:10px;line-height:1.5;font-family:system-ui,sans-serif}" +
   ".static-page ul{columns:2}</style>";
 
+/** A preview-sized picture of a peak's Commons photo (Commons serves 960 px; see thumbUrl in src/util.ts). */
+function previewImage(photo) {
+  const src = photo?.url;
+  if (!src || !/^https:\/\//.test(src)) return null;
+  const m = src.match(/^(https:\/\/upload\.wikimedia\.org\/wikipedia\/commons)\/([0-9a-f])\/([0-9a-f]{2})\/([^/?#]+)$/);
+  if (!m || /\.(svg|tiff?)$/i.test(m[4])) return photo.thumb || src;
+  return `${m[1]}/thumb/${m[2]}/${m[3]}/${m[4]}/960px-${m[4]}`;
+}
+
 /** A copy of the app's page with its own head and a plain summary for readers that don't run scripts. */
-function page({ title, description, canonical, body, type = "website" }) {
+function page({ title, description, canonical, body, type = "website", image = null, imageAlt = "", lang = "en", alternates = [] }) {
   const head = [
+    ...alternates.map(([l, href]) => `<link rel="alternate" hreflang="${l}" href="${esc(href)}" />`),
     `<title>${esc(title)}</title>`,
     `<meta name="description" content="${esc(description)}" />`,
     `<link rel="canonical" href="${esc(canonical)}" />`,
@@ -59,15 +69,20 @@ function page({ title, description, canonical, body, type = "website" }) {
     `<meta property="og:title" content="${esc(title)}" />`,
     `<meta property="og:description" content="${esc(description)}" />`,
     `<meta property="og:url" content="${esc(canonical)}" />`,
-    `<meta property="og:image" content="${SITE}og-image.png" />`,
-    `<meta property="og:image:width" content="1200" />`,
-    `<meta property="og:image:height" content="630" />`,
-    `<meta property="og:image:alt" content="Mountain Map: peaks coloured by difficulty on a topographic map" />`,
+    ...(image
+      ? [`<meta property="og:image" content="${esc(image)}" />`, `<meta property="og:image:alt" content="${esc(imageAlt)}" />`]
+      : [
+          `<meta property="og:image" content="${SITE}og-image.png" />`,
+          `<meta property="og:image:width" content="1200" />`,
+          `<meta property="og:image:height" content="630" />`,
+          `<meta property="og:image:alt" content="Mountain Map: peaks coloured by difficulty on a topographic map" />`,
+        ]),
     `<meta name="twitter:card" content="summary_large_image" />`,
     `<script>document.documentElement.classList.add("js")</script>`,
     STATIC_CSS,
   ].join("\n    ");
   return absolute(template)
+    .replace(/<html lang="[^"]*"/, `<html lang="${lang}"`)
     .replace(/<title>[^<]*<\/title>/, head)
     .replace("</body>", `  <article class="static-page">${body}</article>\n  </body>`);
 }
@@ -78,7 +93,55 @@ function write(rel, html) {
   fs.writeFileSync(file, html);
 }
 
-const urls = [SITE, `${SITE}about.html`];
+const urls = [SITE, `${SITE}about.html`, `${SITE}about.de.html`, `${SITE}about.fr.html`, `${SITE}about.it.html`];
+
+// Country pages in four languages (peak pages stay English: three more copies of 12,900 pages would
+// roughly quadruple the site). Country names come from the browser-standard Intl list.
+const COUNTRY_LANGS = ["en", "de", "fr", "it"];
+function countryName(c, l) {
+  if (l === "en") return c.name;
+  const base = new Intl.DisplayNames([l], { type: "region" }).of(c.iso) ?? c.name;
+  const extra = c.name.match(/\s\((.+)\)$/)?.[1];
+  const part = { Caucasus: { de: "Kaukasus", fr: "Caucase", it: "Caucaso" } }[extra]?.[l] ?? extra;
+  return part ? `${base} (${part})` : base;
+}
+const COUNTRY_WORDS = {
+  en: {
+    peaks: "peaks",
+    title: (name, count, peaks) => `Mountains of ${name}: ${count} ${peaks} – Mountain Map`,
+    h1: (name) => `Mountains of ${name}`,
+    description: (count, peaks, name, rule, top) => `${count} ${peaks} in ${name}${rule ? ` over ${rule}` : ""}, from ${top}. Difficulty, normal routes, gear and summit forecasts for each.`,
+    open: (name) => `Open ${name} on the map`,
+    about: "About and safety",
+  },
+  de: {
+    peaks: "Gipfel",
+    title: (name, count, peaks) => `Berge: ${name}, ${count} ${peaks} – Mountain Map`,
+    h1: (name) => `Berge: ${name}`,
+    description: (count, peaks, name, rule, top) => `${count} ${peaks} (${name})${rule ? ` über ${rule}` : ""}, darunter ${top}. Schwierigkeit, Normalweg, Ausrüstung und Gipfelwetter für jeden.`,
+    open: (name) => `${name} auf der Karte öffnen`,
+    about: "Über die Seite und Sicherheit",
+    auto: "Automatisch übersetzt. Gipfelnamen und Routenbeschreibungen sind auf Englisch.",
+  },
+  fr: {
+    peaks: "sommets",
+    title: (name, count, peaks) => `Montagnes : ${name}, ${count} ${peaks} – Mountain Map`,
+    h1: (name) => `Montagnes : ${name}`,
+    description: (count, peaks, name, rule, top) => `${count} ${peaks} (${name})${rule ? ` au-dessus de ${rule}` : ""}, dont ${top}. Difficulté, voie normale, matériel et météo au sommet pour chacun.`,
+    open: (name) => `Ouvrir ${name} sur la carte`,
+    about: "À propos et sécurité",
+    auto: "Traduction automatique. Les noms des sommets et les descriptions d'itinéraires sont en anglais.",
+  },
+  it: {
+    peaks: "cime",
+    title: (name, count, peaks) => `Montagne: ${name}, ${count} ${peaks} – Mountain Map`,
+    h1: (name) => `Montagne: ${name}`,
+    description: (count, peaks, name, rule, top) => `${count} ${peaks} (${name})${rule ? ` sopra i ${rule}` : ""}, tra cui ${top}. Difficoltà, via normale, attrezzatura e meteo in vetta per ciascuna.`,
+    open: (name) => `Apri ${name} sulla mappa`,
+    about: "Informazioni e sicurezza",
+    auto: "Traduzione automatica. I nomi delle cime e le descrizioni degli itinerari sono in inglese.",
+  },
+};
 let peaks = 0;
 
 for (const c of withData) {
@@ -101,27 +164,36 @@ for (const c of withData) {
       `<h1>${esc(m.name)}</h1><p>${esc(heightText(m))} · ${esc(where)}</p>` +
       (grade ? `<p><strong>${esc(grade)}</strong></p>` : "") +
       (m.summary ? `<p>${esc(m.summary)}</p>` : "") +
+      (m.photo?.page
+        ? `<p><a href="${esc(m.photo.page)}">Photo${m.photo.author ? `: ${esc(m.photo.author.replace(/\.\s*$/, ""))}` : ""}${m.photo.license ? `, ${esc(m.photo.license)}` : ""}</a>, via Wikimedia Commons</p>`
+        : "") +
       (m.normalRoute?.description ? `<h2>Normal route</h2><p>${esc(m.normalRoute.description)}</p>` : "") +
       `<p><a href="${BASE}#/${c.iso}/${encodeURIComponent(m.id)}">Open ${esc(m.name)} on the map</a> · ` +
       `<a href="${BASE}c/${c.iso}/">All ${esc(group)} in ${esc(c.name)}</a> · <a href="${BASE}about.html">About and safety</a></p>`;
-    write(`p/${m.id}/index.html`, page({ title, description, canonical, body, type: "article" }));
+    const image = previewImage(m.photo);
+    write(`p/${m.id}/index.html`, page({ title, description, canonical, body, type: "article", image, imageAlt: image ? `${m.name}` : "" }));
     urls.push(canonical);
     peaks++;
   }
 
-  const canonical = `${SITE}c/${c.iso}/`;
-  const title = `Mountains of ${c.name}: ${n(list.length)} ${group} – Mountain Map`;
   const top = list.slice(0, 3).map((m) => `${m.name} (${n(m.heightM)} m)`).join(", ");
-  const description = clip(
-    `${n(list.length)} ${group} in ${c.name}${rule ? ` over ${rule}` : ""}, from ${top}. Difficulty, normal routes, gear and summit forecasts for each.`,
-    220,
-  );
-  const body =
-    `<h1>Mountains of ${esc(c.name)}</h1><p>${esc(description)}</p>` +
-    `<p><a href="${BASE}#/${c.iso}">Open ${esc(c.name)} on the map</a></p>` +
-    `<ul>${list.map((m) => `<li><a href="${BASE}p/${encodeURIComponent(m.id)}/">${esc(m.name)}</a> ${n(m.heightM)} m</li>`).join("")}</ul>`;
-  write(`c/${c.iso}/index.html`, page({ title, description, canonical, body }));
-  urls.push(canonical);
+  const urlOf = (l) => `${SITE}${l === "en" ? "" : `${l}/`}c/${c.iso}/`;
+  const alternates = [...COUNTRY_LANGS.map((l) => [l, urlOf(l)]), ["x-default", urlOf("en")]];
+  for (const l of COUNTRY_LANGS) {
+    const w = COUNTRY_WORDS[l];
+    const name = countryName(c, l);
+    const peaksWord = l === "en" ? group : w.peaks;
+    const count = list.length.toLocaleString(l === "en" ? "en-GB" : l);
+    const title = w.title(name, count, peaksWord);
+    const description = clip(w.description(count, peaksWord, name, rule, top), 220);
+    const body =
+      `<h1>${esc(w.h1(name))}</h1><p>${esc(description)}</p>` +
+      (l === "en" ? "" : `<p><em>${esc(w.auto)}</em></p>`) +
+      `<p><a href="${BASE}#/${c.iso}">${esc(w.open(name))}</a> · <a href="${BASE}${l === "en" ? "about.html" : `about.${l}.html`}">${esc(w.about)}</a></p>` +
+      `<ul>${list.map((m) => `<li><a href="${BASE}p/${encodeURIComponent(m.id)}/">${esc(m.name)}</a> ${n(m.heightM)} m</li>`).join("")}</ul>`;
+    write(`${l === "en" ? "" : `${l}/`}c/${c.iso}/index.html`, page({ title, description, canonical: urlOf(l), body, lang: l, alternates }));
+    urls.push(urlOf(l));
+  }
 }
 
 // The world page gets the same treatment in place, with links to every country for crawlers.
@@ -145,4 +217,4 @@ fs.writeFileSync(
     urls.map((u) => `<url><loc>${esc(u)}</loc></url>`).join("\n") +
     `\n</urlset>\n`,
 );
-console.log(`Wrote ${peaks.toLocaleString("en-GB")} peak pages, ${withData.length} country pages and sitemap.xml (${urls.length} URLs).`);
+console.log(`Wrote ${peaks.toLocaleString("en-GB")} peak pages, ${withData.length} country pages and sitemap.xml (${urls.length} URLs), with country pages in four languages.`);

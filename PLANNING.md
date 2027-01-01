@@ -124,6 +124,18 @@ Still to do:
 - [x] Link kinds and photos (from data PR #13): the forecast and Wikipedia buttons use `kind`, the Links section is grouped by kind, and a peak's photo shows under the buttons with its credit. Commons only serves standard thumbnail widths (500 and 960 work, 640 is refused), so the panel builds a 500 px `/thumb/` address from the full file
 - [x] Route lines checked with the real data: drawn, profiled and exported for the 10,429 peaks that have one
 
+Seventh batch (branch `claude/round-seven`):
+
+- [x] AI-drafted badge and warnings removed (the owner is checking the content); a plain mountain-safety line stays, and computed routes are still marked Estimated
+- [x] Climb and Distance filters (`climb=`, `dist=` in links). They need `normalRoute.ascentM` / `distanceKm` in the light files of split countries (asked of the data build); until then they hide nothing there and say so
+- [x] Printed route card: a small OpenTopoMap map of the route (tiles fetched only when printing), above the elevation profile
+- [x] Peak photo as the link-preview picture on its peak page
+- [x] Trips draw every peak's route and total the walking distance
+- [x] Speed: opening a peak in Italy, Spain or Norway on a slow 4G phone with nothing cached takes 0.7-0.9 s (details file 83-130 KB compressed); no trimming needed
+- [x] Accessibility: Escape closes the trip and Your climbs panels and returns focus; the language picker switches in place (no reload); 24 px target for the Your climbs link
+- [x] About page in German, French and Italian; country pages in four languages (`/de/c/CH/` …) with hreflang. Peak pages stay English (three more copies would about quadruple the site)
+- [x] Save a trip for offline (data files plus up to 400 tiles around the routes)
+
 Sixth batch (branch `claude/round-six`):
 
 - [x] Weather filter: peaks with a good summit forecast today, tomorrow or at the weekend (Open-Meteo, grouped into ~20 km cells, cached for an hour)

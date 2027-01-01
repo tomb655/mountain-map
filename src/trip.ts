@@ -93,11 +93,13 @@ function summary(view: TripView): string {
   const full = peaks.filter(isFull);
   const hours = full.map((m) => maxHoursOf(m.normalRoute?.typicalHours)).filter((h): h is number => h != null && h < 24);
   const ascents = full.map((m) => m.normalRoute?.ascentM).filter((a): a is number => typeof a === "number");
+  const dists = full.map((m) => m.normalRoute?.distanceKm).filter((d): d is number => typeof d === "number");
   const bits = [
     `${peaks.length} ${peaks.length === 1 ? "peak" : "peaks"} in ${countries.join(" and ")}`,
     `highest ${esc(highest.name)} (${height(highest.heightM)})`,
   ];
   if (ascents.length) bits.push(`about ${climb(ascents.reduce((a, b) => a + b, 0))} of climbing${ascents.length < peaks.length ? ` for ${ascents.length} of them` : ""}`);
+  if (dists.length) bits.push(`${distance(dists.reduce((a, b) => a + b, 0))} of walking${dists.length < peaks.length ? ` for ${dists.length} of them` : ""}`);
   if (hours.length) bits.push(`up to ${Math.round(hours.reduce((a, b) => a + b, 0))} hours on the routes${hours.length < peaks.length ? ` (${hours.length} known)` : ""}`);
   return `<p class="trip-sum">${bits.join(", ")}.</p>`;
 }
@@ -143,8 +145,10 @@ export function renderTrip(el: HTMLElement, view: TripView) {
         `<button type="button" data-trip="copy">Copy trip link</button>` +
         `<button type="button" data-trip="print">Print trip</button>` +
         `<button type="button" data-trip="gpx">Download GPX</button>` +
+        `<button type="button" data-trip="offline">Save for offline</button>` +
         (view.shared ? "" : `<button type="button" data-trip="clear">Clear trip</button>`) +
         `</div>` +
+        `<p class="hint" id="trip-offline" aria-live="polite"></p>` +
         `<p class="print-only print-link"><span class="print-qr" data-qr="${esc(location.origin + import.meta.env.BASE_URL + tripHash(peaks.map((p) => p.id)))}" role="img" aria-label="QR code for this trip"></span>Online: ${esc(location.origin + import.meta.env.BASE_URL + tripHash(peaks.map((p) => p.id)))}<br>Printed ${esc(new Date().toLocaleDateString(undefined, { day: "numeric", month: "long", year: "numeric" }))} from Mountain Map. Check each route, conditions and a mountain forecast before you go.</p>`
       : `<p class="trip-empty">No peaks yet. Open a peak and choose <strong>Add to trip</strong> to plan several together, then share them as one link.</p>`);
 }

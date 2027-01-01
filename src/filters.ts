@@ -3,6 +3,7 @@
 import { DIFFICULTIES, GEAR_KEYS, type Difficulty, type GearKey, type Mountain } from "./types";
 import { DIFFICULTY_LABEL, DIFFICULTY_NAME, GEAR_NAME } from "./icons";
 import { maxHoursOf } from "./util";
+import { climb as climbText, distance as distanceText } from "./units";
 import { WEATHER_DAYS, GOOD, dateOf, weatherChoices, weatherGood, loadWeather, type WeatherDay } from "./weather";
 export { maxHoursOf };
 import {
@@ -22,11 +23,15 @@ interface State {
   minM: number; // 0 = no lower limit
   maxM: number; // 0 = no upper limit
   hours: number; // longest typical time there and back, 0 = any
+  climb: number; // most ascent on the normal route, metres; 0 = any
+  dist: number; // longest normal route, km there and back; 0 = any
   month: number; // 1-12: only peaks whose best months include it; 0 = any
   wx: WeatherDay | ""; // only peaks with a good summit forecast that day; "" = any weather
 }
 
 export const HOUR_LIMITS = [3, 5, 7, 9, 12];
+export const CLIMB_LIMITS = [500, 800, 1000, 1500, 2000];
+export const DIST_LIMITS = [5, 10, 15, 20, 30];
 export const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const MONTH_NAMES = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 
@@ -43,6 +48,8 @@ function defaults(): State {
     minM: 0,
     maxM: 0,
     hours: 0,
+    climb: 0,
+    dist: 0,
     month: 0,
     wx: "",
   };
@@ -57,6 +64,8 @@ function load(): State {
     if (typeof saved.written === "boolean") s.written = saved.written;
     if (typeof saved.estimated === "boolean") s.estimated = saved.estimated;
     if (HOUR_LIMITS.includes(saved.hours)) s.hours = saved.hours;
+    if (CLIMB_LIMITS.includes(saved.climb)) s.climb = saved.climb;
+    if (DIST_LIMITS.includes(saved.dist)) s.dist = saved.dist;
     if (Number.isInteger(saved.month) && saved.month >= 1 && saved.month <= 12) s.month = saved.month;
     if (WEATHER_DAYS.includes(saved.wx)) s.wx = saved.wx;
   } catch {
@@ -68,12 +77,17 @@ function load(): State {
 const state = load();
 const save = () => {
   try {
-    const { diff, gear, written, estimated, hours, month, wx } = state;
-    localStorage.setItem(STORE_KEY, JSON.stringify({ diff, gear, written, estimated, hours, month, wx }));
+    const { diff, gear, written, estimated, hours, climb, dist, month, wx } = state;
+    localStorage.setItem(STORE_KEY, JSON.stringify({ diff, gear, written, estimated, hours, climb, dist, month, wx }));
   } catch {
     /* private mode */
   }
 };
+
+// Whether the open country's data has ascents and distances at all. Where it has none (the light files
+// of split countries may not carry them), those limits hide nothing rather than every peak.
+let hasClimb = true;
+let hasDist = true;
 
 export function passes(m: Mountain): boolean {
   if (!state.diff[m.difficulty ?? "none"]) return false;
@@ -82,6 +96,15 @@ export function passes(m: Mountain): boolean {
   if (state.hours) {
     const h = maxHoursOf(m.normalRoute?.typicalHours);
     if (h == null || h > state.hours) return false;
+  }
+  // Peaks whose route has no ascent or distance worked out are hidden under these limits, as for time.
+  if (state.climb && hasClimb) {
+    const a = m.normalRoute?.ascentM;
+    if (a == null || a > state.climb) return false;
+  }
+  if (state.dist && hasDist) {
+    const d = m.normalRoute?.distanceKm;
+    if (d == null || d > state.dist) return false;
   }
   if (state.month && !(m.bestMonths ?? []).some((x) => x.slice(0, 3).toLowerCase() === MONTHS[state.month - 1].toLowerCase())) return false;
   for (const g of m.gearNeeded ?? []) if (!state.gear[g]) return false;
@@ -102,6 +125,8 @@ function activeCount(): number {
     (state.minM ? 1 : 0) +
     (state.maxM ? 1 : 0) +
     (state.hours ? 1 : 0) +
+    (state.climb ? 1 : 0) +
+    (state.dist ? 1 : 0) +
     (state.month ? 1 : 0) +
     (state.wx ? 1 : 0) +
     (getClimbedFilter() === "all" ? 0 : 1)
@@ -119,6 +144,8 @@ const maxSel = document.getElementById("f-max") as HTMLSelectElement;
 const writtenCb = document.getElementById("f-written") as HTMLInputElement;
 const estimatedCb = document.getElementById("f-estimated") as HTMLInputElement;
 const hoursSel = document.getElementById("f-hours") as HTMLSelectElement;
+const climbSel = document.getElementById("f-climb") as HTMLSelectElement;
+const distSel = document.getElementById("f-dist") as HTMLSelectElement;
 const monthSel = document.getElementById("f-month") as HTMLSelectElement;
 const wxSel = document.getElementById("f-wx") as HTMLSelectElement;
 const wxNote = document.getElementById("f-wx-note") as HTMLElement;
@@ -146,6 +173,12 @@ function buildStatic() {
   hoursSel.innerHTML =
     `<option value="0">Any length</option>` +
     HOUR_LIMITS.map((h) => `<option value="${h}"${state.hours === h ? " selected" : ""}>Up to ${h} hours</option>`).join("");
+  climbSel.innerHTML =
+    `<option value="0">Any climb</option>` +
+    CLIMB_LIMITS.map((c) => `<option value="${c}"${state.climb === c ? " selected" : ""}>Up to ${climbText(c)}</option>`).join("");
+  distSel.innerHTML =
+    `<option value="0">Any distance</option>` +
+    DIST_LIMITS.map((d) => `<option value="${d}"${state.dist === d ? " selected" : ""}>Up to ${distanceText(d)}</option>`).join("");
   monthSel.innerHTML =
     `<option value="0">Any month</option>` +
     `<option value="${thisMonth}"${state.month === thisMonth ? " selected" : ""}>This month (${MONTH_NAMES[thisMonth - 1]})</option>` +
@@ -199,9 +232,18 @@ function refresh() {
     if (el) el.textContent = `${fmt(list.filter((m) => m.gearNeeded?.includes(k)).length)} need it`;
   }
   const noTime = list.filter((m) => maxHoursOf(m.normalRoute?.typicalHours) == null).length;
-  document.getElementById("f-hours-note")!.textContent = state.hours && noTime
-    ? `${fmt(noTime)} peaks with no time worked out yet are hidden.`
-    : "";
+  const noClimb = state.climb && hasClimb ? list.filter((m) => m.normalRoute?.ascentM == null).length : 0;
+  const noDist = state.dist && hasDist ? list.filter((m) => m.normalRoute?.distanceKm == null).length : 0;
+  const unavailable = [state.climb && !hasClimb ? "Climb" : "", state.dist && !hasDist ? "Distance" : ""].filter(Boolean);
+  const missing = [
+    state.hours && noTime ? `${fmt(noTime)} with no time` : "",
+    noClimb ? `${fmt(noClimb)} with no climb` : "",
+    noDist ? `${fmt(noDist)} with no distance` : "",
+  ].filter(Boolean);
+  document.getElementById("f-hours-note")!.textContent = [
+    missing.length ? `Peaks ${missing.join(", ")} worked out yet are hidden.` : "",
+    unavailable.length ? `${unavailable.join(" and ")} ${unavailable.length > 1 ? "aren't" : "isn't"} in this country's data yet, so ${unavailable.length > 1 ? "they don't" : "it doesn't"} hide any peaks.` : "",
+  ].filter(Boolean).join(" ");
   wxNote.textContent = !state.wx
     ? `Dry and not too windy at the summit: no rain, snow, fog or storms forecast, at most a ${GOOD.maxRainChance}% chance of any, and gusts under ${GOOD.maxGustKmh} km/h. A computer forecast, not a mountain forecast.`
     : wxStatus === "loading"
@@ -261,6 +303,10 @@ export function initFilters(cb: () => void) {
   onChange = cb;
   buildStatic();
   initClimbedTools();
+  window.addEventListener("unitschange", () => {
+    buildStatic(); // climb and distance choices are labelled in the chosen units
+    refresh();
+  });
   btn.addEventListener("click", () => {
     const open = form.hidden;
     form.hidden = !open;
@@ -290,6 +336,8 @@ export function initFilters(cb: () => void) {
     else if (t instanceof HTMLInputElement && t.name === "climbed") setClimbedFilter(t.value as ClimbedFilter);
     else if (t === writtenCb) state.written = writtenCb.checked;
     else if (t === hoursSel) state.hours = Number(hoursSel.value);
+    else if (t === climbSel) state.climb = Number(climbSel.value);
+    else if (t === distSel) state.dist = Number(distSel.value);
     else if (t === monthSel) state.month = Number(monthSel.value);
     else if (t === wxSel) state.wx = wxSel.value as WeatherDay | "";
     else if (t === estimatedCb) state.estimated = estimatedCb.checked;
@@ -319,6 +367,8 @@ export function initFilters(cb: () => void) {
 /** Called when a country opens: new height range, height band cleared. */
 export function setCountry(mountains: Mountain[]) {
   list = mountains;
+  hasClimb = mountains.some((m) => m.normalRoute?.ascentM != null);
+  hasDist = mountains.some((m) => m.normalRoute?.distanceKm != null);
   state.minM = 0;
   state.maxM = 0;
   buildHeights();
@@ -370,6 +420,8 @@ export function toParams(): URLSearchParams {
   if (state.minM) p.set("min", String(state.minM));
   if (state.maxM) p.set("max", String(state.maxM));
   if (state.hours) p.set("hours", String(state.hours));
+  if (state.climb) p.set("climb", String(state.climb));
+  if (state.dist) p.set("dist", String(state.dist));
   if (state.month) p.set("month", MONTHS[state.month - 1].toLowerCase());
   if (state.wx) p.set("wx", state.wx);
   if (state.written !== state.estimated) p.set("routes", state.written ? "written" : state.estimated ? "estimated" : "none");
@@ -396,6 +448,10 @@ export function fromParams(p: URLSearchParams) {
   if (next.minM && next.maxM && next.maxM <= next.minM) next.maxM = 0;
   const hours = Number(p.get("hours"));
   if (HOUR_LIMITS.includes(hours)) next.hours = hours;
+  const climb = Number(p.get("climb"));
+  if (CLIMB_LIMITS.includes(climb)) next.climb = climb;
+  const dist = Number(p.get("dist"));
+  if (DIST_LIMITS.includes(dist)) next.dist = dist;
   const month = MONTHS.findIndex((x) => x.toLowerCase() === (p.get("month") ?? "").slice(0, 3).toLowerCase());
   if (month >= 0) next.month = month + 1;
   const wx = p.get("wx") as WeatherDay;
