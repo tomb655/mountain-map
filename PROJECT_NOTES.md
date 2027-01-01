@@ -260,6 +260,7 @@ Keep the rule from the original brief: **ask before adding any paid service or A
   - Above 6,000 m, seasons are spring and autumn and hazards are altitude and permits.
   - Above 7,000 m, every peak is Technical.
   - Camptocamp hiking routes are ignored above 6,000 m, because they are treks.
+  - DoBIH `sourceOptions.extra` adds hills by another rule with its own height minimum: the UK uses it for England's Hewitts of 800 m+ (the site's rule label still says 3,000 ft).
   - `sourceOptions.heightFixes` ({"<OSM node ID>": metres}) corrects a wrong OSM `ele` tag, such as Huascarán Norte's.
   - Above 5,000 m an easy or moderate route is raised to challenging, because of the altitude (Andes mining tracks and observatory roads).
 - **Front end:** entering a country now zooms to its peaks, not its whole outline. Russia's data is the Caucasus only.

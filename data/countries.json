@@ -15,11 +15,22 @@
         "S",
         "E",
         "W"
+      ],
+      "extra": [
+        {
+          "classes": [
+            "Hew"
+          ],
+          "countries": [
+            "E"
+          ],
+          "minHeightM": 800
+        }
       ]
     },
-    "notes": "Munros (DoBIH class M, all in Scotland) plus the Furths of England and Wales (DoBIH class F, 3,000 ft summits outside Scotland; Irish Furths excluded as they are not in the UK). Munro Tops (class MT) are left out. Source: Database of British and Irish Hills, CC BY 4.0.",
+    "notes": "Munros (DoBIH class M, all in Scotland), the Furths of Wales (DoBIH class F, 3,000 ft summits outside Scotland), and in England every Hewitt of 800 m or more (DoBIH class Hew: 2,000 ft+ hills with 30 m+ drop; this includes England's four Furths). Munro Tops (class MT) and minor English tops are left out. Source: Database of British and Irish Hills, CC BY 4.0.",
     "attribution": "Database of British and Irish Hills v18.6 (CC BY 4.0)",
-    "peakCount": 303,
+    "peakCount": 339,
     "split": true
   },
   {

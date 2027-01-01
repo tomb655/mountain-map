@@ -91,12 +91,22 @@ export function fetchPoints(cfg) {
   //   Needs the .mdb file, which has county links; the CSV does not.
   const { classes = ["M"], countries = null, excludeCounties = null } = cfg.sourceOptions ?? {};
   if (excludeCounties && !file.endsWith(".mdb")) throw new Error("sourceOptions.excludeCounties needs the DoBIH .mdb file (the CSV has no county links).");
-  const selected = rows.filter((h) => {
+  // extra: more rules, each {classes, countries, minHeightM}, whose hills are added with their own
+  //   height minimum (e.g. England's Hewitts of 800 m+ alongside the 3,000 ft Munros and Furths).
+  const { extra = [] } = cfg.sourceOptions ?? {};
+  const matches = (h, rule) => {
     const cls = String(h.Classification ?? "").split(",").map((c) => c.trim());
-    if (classes && !classes.some((c) => cls.includes(c))) return false;
-    if (countries && !countries.includes(h.Country)) return false;
-    if (excludeCounties && h.counties.length && h.counties.every((c) => excludeCounties.includes(c))) return false;
+    if (rule.classes && !rule.classes.some((c) => cls.includes(c))) return false;
+    if (rule.countries && !rule.countries.includes(h.Country)) return false;
     return true;
+  };
+  const ruleMin = new Map();
+  const selected = rows.filter((h) => {
+    if (excludeCounties && h.counties.length && h.counties.every((c) => excludeCounties.includes(c))) return false;
+    if (matches(h, { classes, countries })) return true;
+    const rule = extra.find((r) => matches(h, r) && h.Metres >= (r.minHeightM ?? 0) - 1e-6);
+    if (rule) ruleMin.set(h.Hillnumber, rule.minHeightM ?? 0);
+    return !!rule;
   });
   const points = selected.map((h) => ({
     sourceId: String(h.Hillnumber),
@@ -111,6 +121,7 @@ export function fetchPoints(cfg) {
     subCountry: h.Country,
     classes: String(h.Classification ?? "").split(","),
     counties: h.counties ?? [],
+    ...(ruleMin.has(h.Hillnumber) ? { ruleMinM: ruleMin.get(h.Hillnumber) } : {}),
   }));
   return { points, sourceDescription: `DoBIH (${path.basename(file)})` };
 }

@@ -6,7 +6,7 @@ Four countries are covered so far:
 
 | Country | Rule | Mountains | Source | Content |
 | --- | --- | --- | --- | --- |
-| United Kingdom | 3,000 ft (914.4 m): the 282 Munros plus the 21 Furths in England and Wales | 303 | DoBIH | All drafted |
+| United Kingdom | Scotland and Wales 3,000 ft (914.4 m): the 282 Munros and the Welsh Furths. England: the 42 Hewitts of 800 m+ | 339 | DoBIH, Camptocamp for 88 | All drafted |
 | Ireland | 3,000 ft (914.4 m): the Irish Furths | 13 | DoBIH | All drafted |
 | Slovenia | Named peaks of 2,000 m+ with 150 m+ prominence | 71 | OpenStreetMap, prominence from the Copernicus DEM | 15 well-known peaks drafted; the rest outlined from map data |
 | Switzerland | Named peaks of 2,000 m+ with 100 m+ prominence (border summits such as Monte Rosa and the Matterhorn included) | 1,793 | OpenStreetMap, prominence from the Copernicus DEM | The 37 peaks of 4,000 m+ and 17 other classics drafted; the rest outlined from map data and Camptocamp grades |
