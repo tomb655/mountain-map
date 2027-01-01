@@ -88,10 +88,29 @@ class Handler(osmium.SimpleHandler):
 border_ways = {}  # way id -> national border segments (lon1, lat1, lon2, lat2); ids dedupe overlapping extracts
 
 
+own_ways = set()  # way ids in this country's own national boundary relation
+
+
+class OwnBorder(osmium.SimpleHandler):
+    """Collects the ways of the country's admin_level=2 relation (by ISO 3166-1 code).
+
+    Counting crossings of only the country's own boundary makes the side test a true inside/outside
+    test; counting every national border fails where a line passes through a third country (Korab,
+    on the Albania-North Macedonia border, looked like Kosovo)."""
+
+    def relation(self, r):
+        t = r.tags
+        if t.get("boundary") == "administrative" and t.get("admin_level") == "2" and iso in (t.get("ISO3166-1"), t.get("ISO3166-1:alpha2")):
+            own_ways.update(m.ref for m in r.members if m.type == "w")
+
+
 class BorderHandler(osmium.SimpleHandler):
     def way(self, w):
         t = w.tags
-        if t.get("boundary") != "administrative" or t.get("admin_level") != "2":
+        if own_ways:
+            if w.id not in own_ways:
+                return
+        elif t.get("boundary") != "administrative" or t.get("admin_level") != "2":
             return
         pts = [(n.lon, n.lat) for n in w.nodes if n.location.valid()]
         border_ways[w.id] = [(a[0], a[1], b[0], b[1]) for a, b in zip(pts, pts[1:])]
@@ -101,6 +120,10 @@ for ex in extracts:
     print(f"  reading {ex} ...", flush=True)
     Handler().apply_file(ex)
     if side_ref:
+        OwnBorder().apply_file(ex)
+if side_ref:
+    print(f"  {len(own_ways)} ways in the {iso} boundary relation" if own_ways else f"  no {iso} boundary relation found: using every national border", flush=True)
+    for ex in extracts:
         BorderHandler().apply_file(ex, locations=True, idx="flex_mem")
 
 

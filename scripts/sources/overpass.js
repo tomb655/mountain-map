@@ -79,7 +79,10 @@ export async function fetchPoints(cfg) {
       const prom = parseEle(el.tags.prominence);
       return {
         sourceId: `osm${el.id}`,
-        name: transliterate(nameTags.map((t) => el.tags[t]).find(Boolean) ?? el.tags.name, opts.transliterate),
+        // Some mappers append the height to the name ("Profitis Ilias 2299m"); the height has its own field.
+        name: transliterate(nameTags.map((t) => el.tags[t]).find(Boolean) ?? el.tags.name, opts.transliterate).replace(/\s*\(?\d{3,4}(?:[.,]\d+)?\s?m?\)?$/, "").replace(/\s*\(B\d+(?:\/[IVXL]+)?\)$/, "")
+          // Bilingual names become "Rudoka / Rudoka" once transliterated: keep one copy.
+          .replace(/^(.+?)(?:\s*\/\s*|\s+)\1$/iu, "$1"),
         heightM: heightM == null ? null : Math.round(heightM * 10) / 10,
         heightFt: heightM == null ? null : Math.round(heightM / 0.3048),
         prominenceM: prom,
@@ -90,7 +93,9 @@ export async function fetchPoints(cfg) {
         wikidata: el.tags.wikidata ?? null,
       };
     })
-    .filter((pt) => pt.heightM != null);
+    .filter((pt) => pt.heightM != null)
+    // Border stones ("B6/XII", "B26") are sometimes tagged as peaks; they are not summits.
+    .filter((pt) => !/^B\d+(\/[IVXL]+)?$/.test(pt.name));
 
   if (opts.prominence === "dem") {
     // Only peaks that pass the height rule need a prominence; this keeps the DEM area small.

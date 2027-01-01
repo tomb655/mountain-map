@@ -43,7 +43,7 @@ export function transliterate(name, lang) {
       return capitalise(out, word);
     });
   }
-  if (lang === "el" && /[\u0370-\u03FF\u1F00-\u1FFF]/.test(name)) {
+  if (lang && /[\u0370-\u03FF\u1F00-\u1FFF]/.test(name)) {
     name = name.replace(/[\u0370-\u03FF\u1F00-\u1FFF]+/g, (word) => {
       let lower = word.normalize("NFC").toLowerCase();
       // μπ and ντ are b and d at the start of a word, mb and nd inside it (Όλυμπος -> Olympos).

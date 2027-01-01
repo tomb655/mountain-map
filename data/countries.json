@@ -1174,7 +1174,7 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 2,000 m with at least 100 m prominence (Durmitor, Prokletije, Komovi), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 3
+    "borderToleranceKm": 5
   },
   {
     "iso": "AL",
@@ -1208,11 +1208,12 @@
           "name": "Central Albania"
         }
       ],
-      "wikiFallback": "sq"
+      "wikiFallback": "sq",
+      "transliterate": "mk"
     },
     "notes": "Named OpenStreetMap peaks of at least 2,000 m with at least 150 m prominence (Albanian Alps, Korab and the southern ranges), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 3
+    "borderToleranceKm": 5
   },
   {
     "iso": "MK",
@@ -1252,7 +1253,7 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 2,000 m with at least 150 m prominence (Korab, Šar, Pelister, Jakupica), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 3
+    "borderToleranceKm": 5
   },
   {
     "iso": "XK",
@@ -1282,13 +1283,13 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 2,000 m with at least 150 m prominence (Bjeshkët e Nemuna and Sharr), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 3
+    "borderToleranceKm": 5
   },
   {
     "iso": "BA",
     "name": "Bosnia and Herzegovina",
     "minHeightFt": null,
-    "minHeightM": 2000,
+    "minHeightM": 1800,
     "minProminenceM": 100,
     "source": "overpass",
     "sourceOptions": {
@@ -1320,15 +1321,15 @@
       "wikiFallback": "bs",
       "transliterate": "sr"
     },
-    "notes": "Named OpenStreetMap peaks of at least 2,000 m with at least 100 m prominence (Maglić, Prenj, Čvrsnica, Vranica), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
+    "notes": "Named OpenStreetMap peaks of at least 1,800 m with at least 100 m prominence (Maglić, Prenj, Čvrsnica, Vranica), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 3
+    "borderToleranceKm": 5
   },
   {
     "iso": "RS",
     "name": "Serbia",
     "minHeightFt": null,
-    "minHeightM": 1800,
+    "minHeightM": 1600,
     "minProminenceM": 100,
     "source": "overpass",
     "sourceOptions": {
@@ -1342,7 +1343,8 @@
       "regions": [
         {
           "name": "Stara Planina",
-          "minLon": 22.3
+          "minLon": 22.3,
+          "minLat": 43.0
         },
         {
           "name": "Kopaonik",
@@ -1352,15 +1354,20 @@
           "maxLon": 21.0
         },
         {
+          "name": "Suva Planina and the south-east",
+          "minLon": 21.7,
+          "maxLat": 43.3
+        },
+        {
           "name": "Serbian mountains"
         }
       ],
       "wikiFallback": "sr",
       "transliterate": "sr"
     },
-    "notes": "Named OpenStreetMap peaks of at least 1,800 m with at least 100 m prominence (Stara Planina, Kopaonik), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
+    "notes": "Named OpenStreetMap peaks of at least 1,600 m with at least 100 m prominence (Stara Planina, Kopaonik, Suva Planina, Šar borderlands), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 3
+    "borderToleranceKm": 5
   },
   {
     "iso": "IS",

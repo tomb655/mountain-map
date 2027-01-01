@@ -24,6 +24,11 @@ Four countries are covered so far:
 | Bulgaria | Named peaks of 2,000 m+ with 150 m+ prominence (Rila, Pirin, Stara Planina) | 75 | OpenStreetMap (names transliterated to Latin script), prominence from the Copernicus DEM | 5 drafted (Musala, Vihren, Malyovitsa, Botev, Cherni Vrah); the rest outlined |
 | Greece | Named peaks of 2,000 m+ with 150 m+ prominence (Olympus, Pindus, Peloponnese, Crete) | 127 | OpenStreetMap (names transliterated to Latin script), prominence from the Copernicus DEM | 6 drafted (Mytikas, Smolikas, Gamila, Psiloritis...); the rest outlined |
 | Romania | Named peaks of 2,000 m+ with 100 m+ prominence (Făgăraș, Retezat, Bucegi, Rodna, Parâng) | 110 | OpenStreetMap, prominence from the Copernicus DEM | 7 drafted (Moldoveanu, Negoiu, Omu, Peleaga...); the rest outlined |
+| Montenegro | Named peaks of 2,000 m+ with 100 m+ prominence (Durmitor, Prokletije, Komovi) | 109 | OpenStreetMap, prominence from the Copernicus DEM | 4 drafted (Bobotov Kuk, Zla Kolata, Kom Kučki, Kom Vasojevićki); the rest outlined |
+| Albania | Named peaks of 2,000 m+ with 150 m+ prominence (Albanian Alps, Korab, the south) | 100 | OpenStreetMap, prominence from the Copernicus DEM | 3 drafted (Korab, Jezerca, Tomorr); the rest outlined |
+| North Macedonia | Named peaks of 2,000 m+ with 150 m+ prominence (Korab, Šar, Pelister, Jakupica) | 64 | OpenStreetMap (names transliterated), prominence from the Copernicus DEM | 4 drafted (Korab, Titov Vrv, Pelister, Solunska Glava); the rest outlined |
+| Kosovo | Named peaks of 2,000 m+ with 150 m+ prominence (Bjeshkët e Nemuna, Sharr) | 35 | OpenStreetMap, prominence from the Copernicus DEM | 1 drafted (Gjeravica); the rest outlined |
+| Bosnia and Herzegovina | Named peaks of 1,800 m+ with 100 m+ prominence (Maglić, Prenj, Čvrsnica, Bjelašnica) | 109 | OpenStreetMap, prominence from the Copernicus DEM | 4 drafted (Maglić, Bjelašnica, Pločno, Zelena Glava); the rest outlined. Landmine warning in the gear notes |
 
 Wherever a drafted entry has no distance, ascent or time, the panel shows an estimate, marked "≈". Mountains with no drafted entry get an outline worked out from map data, with an "Estimated from map data" badge. See "Route estimates" below.
 
