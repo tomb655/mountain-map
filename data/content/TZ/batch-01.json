@@ -1,0 +1,96 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "sections": "Famous Tanzanian peaks: standard routes from general guidebook knowledge"
+  },
+  "TZ-osm318580515": {
+    "difficulty": "challenging",
+    "difficultyReason": "Non-technical trek (T3) to 5,895 m, but the altitude is serious; a licensed guide and park permit are compulsory.",
+    "summary": "Kibo is the highest of Kilimanjaro's three volcanic cones; its summit, Uhuru Peak, is the highest point in Africa.",
+    "normalRoute": {
+      "start": "Machame, Marangu or Londorossi gates (Kilimanjaro National Park)",
+      "parking": "Park gate (transfer from Moshi)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-8 days round trip",
+      "description": "Several routes (Marangu, Machame, Lemosho, Rongai) climb through rainforest, heath and alpine desert to high camps at Barafu or Kibo hut. Summit night climbs to Stella Point or Gilman's Point on the crater rim, then along the rim to Uhuru Peak. Longer routes give better acclimatisation and summit success."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jan",
+      "Feb",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "The dry seasons (January-February and June-October) are best; the long rains fall from March to May.",
+    "hazards": [
+      "Altitude sickness: the main cause of failed summits and of deaths",
+      "Cold on summit night",
+      "Compulsory guide and park fees"
+    ],
+    "nearestTown": "Moshi"
+  },
+  "TZ-osm568971584": {
+    "difficulty": "challenging",
+    "difficultyReason": "Steep trek (T3) on a narrow crater-rim ridge to 4,562 m; an armed ranger escort is compulsory in Arusha National Park.",
+    "summary": "Mount Meru is Tanzania's second-highest mountain, a steep volcano above Arusha, often climbed to acclimatise for Kilimanjaro.",
+    "normalRoute": {
+      "start": "Momella Gate (Arusha National Park)",
+      "parking": "Momella Gate",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "3-4 days round trip",
+      "description": "From Momella Gate climb via Miriakamba and Saddle huts, then make a night ascent along the narrow crater rim to Socialist Peak."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jan",
+      "Feb",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "Dry seasons, as for Kilimanjaro.",
+    "hazards": [
+      "Exposed crater-rim ridge",
+      "Altitude",
+      "Wildlife in the lower forest (ranger escort required)"
+    ],
+    "nearestTown": "Arusha"
+  },
+  "TZ-osm318579794": {
+    "difficulty": "technical",
+    "difficultyReason": "Loose, rotten rock climbing; Kilimanjaro National Park only allows it with special permission.",
+    "summary": "Mawenzi is Kilimanjaro's jagged second summit, a deeply eroded volcanic cone east of Kibo.",
+    "normalRoute": {
+      "start": "Mawenzi Tarn hut (Rongai route)",
+      "parking": "Rongai gate",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "Technical climb from Mawenzi Tarn",
+      "description": "The Rongai route passes Mawenzi Tarn hut below the peak. The summit (Hans Meyer Peak) needs technical climbing on very poor rock and a special permit."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jan",
+      "Feb",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "Dry seasons.",
+    "hazards": [
+      "Very loose rock",
+      "Special permit needed"
+    ],
+    "nearestTown": "Moshi"
+  }
+}
