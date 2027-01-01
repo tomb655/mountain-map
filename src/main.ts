@@ -9,6 +9,7 @@ import { peakIcon, peakSvg, DIFFICULTY_DOTS, DIFFICULTY_LABEL, DIFFICULTY_NAME, 
 import { initFilters, passes, setCountry, resetFilters, closeFilters, toParams, fromParams } from "./filters";
 import { openPanel, closePanel, setPanelHandlers } from "./panel";
 import { parseHash, buildHash, shareUrlFor, adoptPathRoute, type Route } from "./router";
+import { tripEntries, inTrip, toggleTrip, removeFromTrip, moveInTrip, clearTrip, setTrip, entriesFor, tripHash, renderTrip, type TripEntry } from "./trip";
 import { initList, setListData, refreshList, setActive, orderedPeaks, focusNearest } from "./list";
 import { esc, normalise, distanceKm } from "./util";
 import { forecastSection, loadForecast } from "./forecast";
@@ -499,14 +500,16 @@ function viewPadding(): { paddingTopLeft: L.PointTuple; paddingBottomRight: L.Po
   let top = (document.getElementById("toolbar")?.offsetHeight ?? 0) + 24;
   // offsetWidth, not .hidden: on tablets CSS hides the list while a peak is open.
   const listOpen = listEl.offsetWidth > 0 && currentIso !== null;
+  const tripW = document.getElementById("trip")?.offsetWidth ?? 0;
   const panelOpen = panelEl.classList.contains("open");
   if (isPhone()) {
     top += statusEl.offsetHeight + 8;
-    const sheet = Math.max(panelOpen ? panelEl.offsetHeight : 0, listOpen ? listEl.offsetHeight : 0);
+    const tripH = document.getElementById("trip")?.offsetHeight ?? 0;
+    const sheet = Math.max(panelOpen ? panelEl.offsetHeight : 0, listOpen ? listEl.offsetHeight : 0, tripH);
     return { paddingTopLeft: [16, top], paddingBottomRight: [16, (sheet || 40) + 16] };
   }
   return {
-    paddingTopLeft: [(listOpen ? listEl.offsetWidth + 12 : 0) + 24, top],
+    paddingTopLeft: [(listOpen ? listEl.offsetWidth + 12 : tripW ? tripW + 12 : 0) + 24, top],
     paddingBottomRight: [(panelOpen ? panelEl.offsetWidth : 0) + 24, 48],
   };
 }
@@ -593,7 +596,7 @@ function showPeak(m: Mountain, opts: { push?: boolean; focus?: boolean; keepScro
       position: index >= 0 ? { index, total: order.length } : undefined,
       shareUrl: shareUrlFor({ iso: currentIso, peakId: m.id, params: toParams() }),
       reportUrl: reportUrlFor(m),
-      headerExtra: climbedControl(m),
+      headerExtra: `<div class="peak-tools">${climbedControl(m)}${tripControl(m)}</div>`,
       extraSection: forecastSection(m) + nearbySection(m),
     },
     { focus: opts.focus, keepScroll: opts.keepScroll },
@@ -678,6 +681,191 @@ document.getElementById("panel-body")!.addEventListener("click", (e) => {
   showPeak(currentPeak, { push: false, keepScroll: true });
   document.getElementById("climb-toggle")?.focus();
 });
+function tripControl(m: Mountain): string {
+  const on = inTrip(m.id);
+  return `<button type="button" id="trip-toggle" aria-pressed="${on}">${on ? "✓ In your trip" : "+ Add to trip"}</button>`;
+}
+document.getElementById("panel-body")!.addEventListener("click", (e) => {
+  const b = (e.target as HTMLElement).closest<HTMLButtonElement>("#trip-toggle");
+  if (!currentPeak || !b) return;
+  toggleTrip(currentPeak);
+  const on = inTrip(currentPeak.id);
+  announce(on ? `${currentPeak.name} added to your trip: ${tripEntries().length} ${tripEntries().length === 1 ? "peak" : "peaks"}` : `${currentPeak.name} removed from your trip`);
+});
+
+// ---------- Trip ----------
+// The card lists the trip's peaks in order; the map shows them numbered, joined by a dashed line.
+const tripEl = document.getElementById("trip")!;
+const tripBody = document.getElementById("trip-body")!;
+const tripBtn = document.getElementById("trip-btn") as HTMLButtonElement;
+const tripLayer = L.layerGroup();
+/** A trip opened from someone's link, shown instead of the saved one until saved or closed. */
+let sharedTrip: TripEntry[] | null = null;
+let tripNote: string | undefined;
+let tripPeaks: Mountain[] = [];
+
+const tripOpen = () => !tripEl.hidden;
+const shownTrip = (): readonly TripEntry[] => sharedTrip ?? tripEntries();
+
+function updateTripButton() {
+  const count = tripEntries().length;
+  tripBtn.hidden = count === 0 && !tripOpen();
+  document.getElementById("trip-count")!.textContent = count ? String(count) : "";
+  tripBtn.setAttribute("aria-label", `Trip, ${count} ${count === 1 ? "peak" : "peaks"}`);
+}
+
+/** Full records for the trip's peaks, loading their countries (and route details) as needed. */
+async function resolveTrip(list: readonly TripEntry[]): Promise<(Mountain | TripEntry)[]> {
+  const isos = [...new Set(list.map((e) => e.iso))].filter(hasData);
+  await Promise.all(isos.map((iso) => loadMountains(iso).catch(() => [])));
+  const out = list.map((e) => mountainsByIso.get(e.iso)?.find((m) => m.id === e.id) ?? e);
+  await Promise.all(out.map((p) => ("lat" in p ? ensureDetails(p).catch(() => undefined) : undefined)));
+  if (currentIso) renderStatus();
+  else setStatus("Click a highlighted country to explore its mountains.");
+  return out;
+}
+
+let tripRender = 0;
+async function drawTrip() {
+  updateTripButton();
+  if (!tripOpen()) return;
+  const token = ++tripRender;
+  const list = shownTrip();
+  const quick = list.map((e) => mountainsByIso.get(e.iso)?.find((m) => m.id === e.id) ?? e);
+  const view = { shared: !!sharedTrip, countryName: (iso: string) => configByIso.get(iso)?.name ?? iso, note: tripNote };
+  renderTrip(tripBody, { ...view, peaks: quick });
+  const peaks = await resolveTrip(list);
+  if (token !== tripRender) return;
+  renderTrip(tripBody, { ...view, peaks });
+  tripPeaks = peaks.filter((p): p is Mountain => "lat" in p);
+  tripLayer.clearLayers();
+  if (tripPeaks.length > 1) L.polyline(tripPeaks.map((m) => [m.lat, m.lon] as L.LatLngTuple), { color: "#1d4ed8", weight: 3, dashArray: "6 8", opacity: 0.8, interactive: false }).addTo(tripLayer);
+  tripPeaks.forEach((m, i) => {
+    const mk = L.marker([m.lat, m.lon], {
+      icon: L.divIcon({ className: "", html: `<div class="trip-marker">${i + 1}</div>`, iconSize: [26, 26], iconAnchor: [13, 13] }),
+      title: `${i + 1}. ${m.name}`,
+      zIndexOffset: 1000,
+      keyboard: false,
+    });
+    mk.bindTooltip(`${i + 1}. ${m.name} · ${height(m.heightM, m.heightFt)}`, { direction: "top", offset: [0, -12] });
+    mk.on("click", () => void openTripPeak(m.id));
+    mk.addTo(tripLayer);
+  });
+}
+
+function setTripOpen(open: boolean, opts: { focus?: boolean } = {}) {
+  tripEl.hidden = !open;
+  tripBtn.setAttribute("aria-expanded", String(open));
+  document.body.classList.toggle("trip-open", open);
+  if (open) {
+    map.addLayer(tripLayer);
+    void drawTrip();
+    if (opts.focus) document.getElementById("trip-close")?.focus();
+  } else {
+    map.removeLayer(tripLayer);
+    sharedTrip = null;
+    tripNote = undefined;
+    updateTripButton();
+  }
+}
+
+async function openTripPeak(id: string) {
+  const iso = id.split("-")[0];
+  history.pushState(null, "", buildHash({ iso, peakId: id, params: new URLSearchParams() }));
+  await applyRoute(parseHash());
+}
+
+function fitTrip() {
+  if (!tripPeaks.length) return;
+  const b = L.latLngBounds(tripPeaks.map((m) => [m.lat, m.lon] as L.LatLngTuple));
+  map.fitBounds(b, { ...viewPadding(), maxZoom: 12 });
+}
+
+/** "#/trip?p=a,b": open those peaks as a trip. Saved as yours if you have none, else offered. */
+async function openSharedTrip(ids: string[]) {
+  const known = ids.filter((id) => hasData(id.split("-")[0]));
+  const peaks: TripEntry[] = [];
+  for (const iso of new Set(known.map((id) => id.split("-")[0]))) await loadMountains(iso).catch(() => []);
+  for (const id of known) {
+    const m = mountainsByIso.get(id.split("-")[0])?.find((x) => x.id === id);
+    if (m) peaks.push(...entriesFor([m]));
+  }
+  const missing = ids.length - peaks.length;
+  const same = peaks.length === tripEntries().length && peaks.every((p, i) => tripEntries()[i]?.id === p.id);
+  if (!tripEntries().length || same) {
+    if (!same) setTrip(peaks, "replace");
+    sharedTrip = null;
+    tripNote = same ? undefined : "Saved as your trip.";
+  } else sharedTrip = peaks;
+  if (missing) tripNote = `${tripNote ? tripNote + " " : ""}${missing} ${missing === 1 ? "peak" : "peaks"} in the link couldn't be found.`;
+  setTripOpen(true);
+  await drawTrip();
+  fitTrip();
+}
+
+tripBtn.addEventListener("click", () => setTripOpen(!tripOpen(), { focus: true }));
+document.getElementById("trip-close")!.addEventListener("click", () => {
+  setTripOpen(false);
+  tripBtn.focus();
+});
+window.addEventListener("tripchange", () => {
+  void drawTrip();
+  const b = document.getElementById("trip-toggle");
+  if (b && currentPeak) {
+    const on = inTrip(currentPeak.id);
+    b.setAttribute("aria-pressed", String(on));
+    b.textContent = on ? "✓ In your trip" : "+ Add to trip";
+  }
+});
+tripBody.addEventListener("click", async (e) => {
+  const t = e.target as HTMLElement;
+  const open = t.closest<HTMLButtonElement>("button.trip-open");
+  if (open) return void openTripPeak(open.dataset.id!);
+  const move = t.closest<HTMLButtonElement>("button[data-move]");
+  if (move) {
+    moveInTrip(move.dataset.id!, Number(move.dataset.move));
+    // Keep focus on the same control of the moved peak once the card redraws.
+    requestAnimationFrame(() => tripBody.querySelector<HTMLButtonElement>(`button[data-move="${move.dataset.move}"][data-id="${CSS.escape(move.dataset.id!)}"]:not([disabled])`)?.focus());
+    return;
+  }
+  const remove = t.closest<HTMLButtonElement>("button[data-remove]");
+  if (remove) {
+    const name = tripEntries().find((x) => x.id === remove.dataset.remove)?.name;
+    removeFromTrip(remove.dataset.remove!);
+    announce(`${name} removed from your trip`);
+    requestAnimationFrame(() => (tripBody.querySelector<HTMLElement>("button.trip-open, button") ?? document.getElementById("trip-close"))?.focus());
+    return;
+  }
+  const act = t.closest<HTMLButtonElement>("button[data-trip]")?.dataset.trip;
+  if (act === "show") fitTrip();
+  else if (act === "print") {
+    document.body.classList.add("printing-trip");
+    window.addEventListener("afterprint", () => document.body.classList.remove("printing-trip"), { once: true });
+    window.print();
+  } else if (act === "copy") {
+    const b = t.closest<HTMLButtonElement>("button")!;
+    const url = `${location.origin}${import.meta.env.BASE_URL}${tripHash(shownTrip().map((x) => x.id))}`;
+    try {
+      if (typeof navigator.share === "function" && window.matchMedia("(pointer: coarse)").matches) await navigator.share({ title: "Mountain Map trip", url });
+      else {
+        await navigator.clipboard.writeText(url);
+        b.textContent = "Copied";
+      }
+    } catch {
+      b.textContent = "Couldn't copy";
+    }
+    setTimeout(() => (b.textContent = "Copy trip link"), 1500);
+  } else if (act === "clear") {
+    if (confirm("Remove all peaks from your trip?")) clearTrip();
+  } else if (act === "replace" || act === "add") {
+    setTrip([...(sharedTrip ?? [])], act);
+    sharedTrip = null;
+    tripNote = act === "replace" ? "Saved as your trip." : "Added to your trip.";
+    void drawTrip();
+  }
+});
+updateTripButton();
+
 document.getElementById("panel-body")!.addEventListener("change", (e) => {
   const t = e.target as HTMLInputElement;
   if (currentPeak && t.id === "climb-date") setClimbedDate(currentPeak.id, t.value);
@@ -787,6 +975,12 @@ function syncUrl(mode: "push" | "replace") {
 
 /** Show whatever the URL describes (first load, Back/Forward, or an edited hash). */
 async function applyRoute(r: Route) {
+  if (r.iso === "TRIP") {
+    const ids = (r.params.get("p") ?? "").split(",").map((x) => x.trim()).filter(Boolean);
+    history.replaceState(null, "", location.pathname + location.search);
+    await openSharedTrip(ids);
+    return;
+  }
   applyingRoute = true;
   try {
     if (!r.iso || !hasData(r.iso)) {
@@ -1004,8 +1198,9 @@ document.getElementById("legend")!.innerHTML =
 adoptPathRoute(); // opened from a peak or country page (/p/<id>/, /c/<ISO>/)
 updateTitle();
 void loadCountries().then(() => {
-  if (!parseHash().iso) worldView(false);
-  if (location.hash) void applyRoute(parseHash());
+  const first = parseHash();
+  if (!first.iso || first.iso === "TRIP") worldView(false);
+  if (location.hash) void applyRoute(first);
 });
 
 // ---------- Offline ----------

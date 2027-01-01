@@ -20,6 +20,7 @@
         <ul id="search-results" role="listbox" aria-label="Matching mountains" hidden></ul>
       </div>
       <button id="list-btn" type="button" aria-expanded="false" aria-controls="list">List</button>
+      <button id="trip-btn" type="button" aria-expanded="false" aria-controls="trip" hidden>Trip <span id="trip-count" class="count"></span></button>
       <div class="filters-wrap">
         <button id="filters-btn" type="button" aria-expanded="false" aria-controls="filters">Filters<span id="filters-count" class="count" hidden></span></button>
         <form id="filters" hidden aria-label="Filter mountains">
@@ -98,6 +99,14 @@
       <p id="list-keys" class="sr-only">One Tab stop: use the up and down arrow keys, Home and End to move through the peaks, and Enter to open one.</p>
       <ul id="list-items" aria-label="Peaks" aria-describedby="list-keys"></ul>
     </section>
+
+    <aside id="trip" hidden aria-labelledby="trip-title">
+      <div class="trip-head">
+        <h2 id="trip-title">Your trip</h2>
+        <button id="trip-close" type="button" aria-label="Close trip">×</button>
+      </div>
+      <div id="trip-body"></div>
+    </aside>
 
     <nav id="countries" aria-labelledby="countries-title">
       <div class="countries-head">

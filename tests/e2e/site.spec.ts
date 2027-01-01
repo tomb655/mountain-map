@@ -117,3 +117,35 @@ test("a peak's own page opens it on the map, and Copy link shares that page", as
   await expect(page.getByRole("button", { name: "Copy link" })).toHaveAttribute("data-copy", /\/p\/CH-osm365064161\/$/);
   await expect(page.getByRole("link", { name: /Report a problem/ })).toHaveAttribute("href", /template=peak-problem\.yml.*Breithorn/);
 });
+
+test("trip: add peaks, reorder, share the link, and open it elsewhere", async ({ page, context }) => {
+  await page.goto("/#/CH/CH-osm365064161");
+  await page.getByRole("button", { name: "+ Add to trip" }).click();
+  await expect(page.getByRole("button", { name: "✓ In your trip" })).toBeVisible();
+  await page.goto("/#/SI");
+  await page.getByRole("button", { name: "List" }).click();
+  await page.locator("#list-items button").first().click();
+  const second = (await page.locator("#panel-title").textContent())!;
+  await page.getByRole("button", { name: "+ Add to trip" }).click();
+  await page.getByRole("button", { name: /^Trip, 2 peaks/ }).click();
+  const rows = page.locator(".trip-list .trip-open");
+  await expect(rows).toHaveCount(2);
+  await expect(rows.first()).toContainText("Breithorn Westgipfel");
+  await page.getByRole("button", { name: `Move ${second} earlier` }).click();
+  await expect(rows.first()).toContainText(second);
+  await expect(page.locator(".trip-sum")).toContainText("2 peaks in Slovenia and Switzerland");
+  await expect(page.locator(".trip-marker")).toHaveCount(2);
+
+  // The shared link, opened by someone with no trip, becomes theirs.
+  await context.grantPermissions(["clipboard-read", "clipboard-write"]);
+  await page.getByRole("button", { name: "Copy trip link" }).click();
+  const link = await page.evaluate(() => navigator.clipboard.readText());
+  expect(link).toMatch(/#\/trip\?p=SI-.*,CH-osm365064161$/);
+  const other = await context.newPage();
+  await other.addInitScript(() => localStorage.removeItem("mountain-map-trip-v1"));
+  await other.goto(link);
+  await expect(other.locator(".trip-note")).toHaveText("Saved as your trip.");
+  await expect(other.locator(".trip-list .trip-open").first()).toContainText(second);
+  await other.locator(".trip-list .trip-open", { hasText: "Breithorn Westgipfel" }).click();
+  await expect(other.locator("#panel-title")).toHaveText("Breithorn Westgipfel");
+});
