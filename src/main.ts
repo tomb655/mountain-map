@@ -138,8 +138,11 @@ async function enterCountry(iso: string, bounds?: L.LatLngBounds | null, opts: {
   const list = await loadMountains(iso);
   currentIso = iso;
   countriesLayer?.setStyle(baseStyle);
-  const b = bounds ?? boundsFor(iso);
-  if (opts.fit !== false && b) map.fitBounds(b, { padding: [20, 20] });
+  // Fit to the peaks themselves: Russia's data covers only the Caucasus, and most countries' mountains
+  // fill only part of the country. Fall back to the country outline if there are no peaks.
+  const peaks = list.length ? L.latLngBounds(list.map((m) => [m.lat, m.lon] as L.LatLngTuple)) : null;
+  const b = peaks ?? bounds ?? boundsFor(iso);
+  if (opts.fit !== false && b) map.fitBounds(b, { padding: [20, 20], maxZoom: 11 });
   setCountry(list);
   renderMarkers(list);
   if (!map.hasLayer(clusterLayer)) map.addLayer(clusterLayer);
