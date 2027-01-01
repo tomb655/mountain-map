@@ -70,7 +70,13 @@ for (const c of countries.filter((x) => x.split)) {
         continue;
       }
       if (!chunks.has(m.detail)) chunks.set(m.detail, JSON.parse(readFileSync(new URL(`${c.iso}.details-${m.detail}.json`, dir), "utf8")));
-      if (!chunks.get(m.detail)![m.id]) p(`not in ${c.iso}.details-${m.detail}.json`);
+      const full = chunks.get(m.detail)![m.id] as { normalRoute?: Record<string, unknown> } | undefined;
+      if (!full) p(`not in ${c.iso}.details-${m.detail}.json`);
+      // The Climb and Distance filters run on the light rows, so they must match the full record.
+      for (const k of ["typicalHours", "ascentM", "distanceKm"]) {
+        if (!m.normalRoute || !(k in m.normalRoute)) p(`lite row has no normalRoute.${k}`);
+        else if (full && (full.normalRoute?.[k] ?? null) !== (m.normalRoute[k] ?? null) && k !== "typicalHours") p(`lite normalRoute.${k} differs from the full record`);
+      }
     }
     assert.deepEqual(problems, []);
   });

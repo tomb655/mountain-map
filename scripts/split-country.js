@@ -47,7 +47,7 @@ for (const iso of isos) {
     bestMonths: m.bestMonths,
     contentSource: m.contentSource,
     gearNeeded: m.gearNeeded,
-    normalRoute: { typicalHours: m.normalRoute?.typicalHours ?? "" },
+    normalRoute: { typicalHours: m.normalRoute?.typicalHours ?? "", ascentM: m.normalRoute?.ascentM ?? null, distanceKm: m.normalRoute?.distanceKm ?? null },
     detail: chunkOf.get(m.id),
   }));
   // Remove chunks left over from an earlier, larger split.
