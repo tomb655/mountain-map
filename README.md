@@ -13,6 +13,9 @@ Four countries are covered so far:
 | Austria | Named peaks of 2,000 m+ with 100 m+ prominence | 2,278 | OpenStreetMap, prominence from the Copernicus DEM and Wikidata | 22 classics drafted (Großglockner, Wildspitze, Dachstein...); the rest outlined |
 | Spain | Named peaks of 2,500 m+ with 100 m+ prominence (Pyrenees and Sierra Nevada) | 416 | OpenStreetMap, prominence from the Copernicus DEM and Wikidata | 10 drafted (Aneto, Monte Perdido, Mulhacén...); the rest outlined |
 | Andorra | Named peaks of 2,500 m+ with 100 m+ prominence | 47 | OpenStreetMap, prominence from the Copernicus DEM and Wikidata | 4 drafted (Comapedrosa...); the rest outlined |
+| France | Named peaks of 2,500 m+ with 100 m+ prominence (Alps, Pyrenees, Corsica) | 1,338 | OpenStreetMap, prominence from the Copernicus DEM and Wikidata | 20 drafted (Mont Blanc, Barre des Écrins, Pic du Midi d'Ossau...); the rest outlined |
+| Italy | Named peaks of 2,500 m+ with 100 m+ prominence (Alps, Dolomites, Apennines, Etna; border summits within 5 km) | 2,390 | OpenStreetMap, prominence from the Copernicus DEM and Wikidata | 19 drafted (Gran Paradiso, Matterhorn, Marmolada, Etna...); the rest outlined |
+| Norway | Named peaks of 1,500 m+ with 150 m+ prominence | 631 | OpenStreetMap, prominence from the Copernicus DEM and Wikidata | 16 drafted (Galdhøpiggen, Store Skagastølstind...); the rest outlined |
 
 Wherever a drafted entry has no distance, ascent or time, the panel shows an estimate, marked "≈". Mountains with no drafted entry get an outline worked out from map data, with an "Estimated from map data" badge. See "Route estimates" below.
 
@@ -220,7 +223,7 @@ An adapter in `scripts/sources/` exports `fetchPoints(cfg)` and returns an array
 | Map tiles | [OpenTopoMap](https://opentopomap.org/) (OSM data, SRTM elevation) | Map style [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/); data ODbL |
 | Country borders | [Natural Earth](https://www.naturalearthdata.com/) 1:50m Admin 0 | Public domain |
 | Wikipedia links | [Wikidata](https://www.wikidata.org/) (DoBIH number P6515, or name and position). English first, then the local Wikipedia (`sourceOptions.wikiFallback`, e.g. German for Austria and Switzerland) | CC0 |
-| Weather links | [MWIS](https://www.mwis.org.uk/), [Met Office mountain forecasts](https://www.metoffice.gov.uk/weather/specialist-forecasts/mountain), [Met Éireann mountain forecast](https://www.met.ie/forecasts/mountains-forecast), [ARSO mountain forecast](https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/), [MeteoSwiss](https://www.meteoswiss.admin.ch/weather.html), GeoSphere Austria, AEMET, Meteo Andorra (and Météo-France, Meteomont and Yr for countries in progress) | Links only; no data is copied |
+| Weather links | [MWIS](https://www.mwis.org.uk/), [Met Office mountain forecasts](https://www.metoffice.gov.uk/weather/specialist-forecasts/mountain), [Met Éireann mountain forecast](https://www.met.ie/forecasts/mountains-forecast), [ARSO mountain forecast](https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/), [MeteoSwiss](https://www.meteoswiss.admin.ch/weather.html), GeoSphere Austria, AEMET, Meteo Andorra, Météo-France, Meteomont, Yr | Links only; no data is copied |
 | Descriptive content | AI-drafted for this project (`contentSource: "ai-drafted"`), or generated from map data (`"generated"`) | Unverified; check before use |
 
 Attribution for OpenStreetMap, OpenTopoMap, Natural Earth and DoBIH appears in the map's attribution bar.

@@ -213,7 +213,7 @@ Keep the rule from the original brief: **ask before adding any paid service or A
 
 ## Session: Austria, Spain, Andorra, Camptocamp, local OSM (1 Jan 2027)
 
-- **New countries:** Austria (2,278 peaks, 2,000 m+/100 m), Spain (416, 2,500 m+), Andorra (47). Configs for France, Italy and Norway are in `data/countries.json`, and their data is being built.
+- **New countries:** Austria (2,278 peaks, 2,000 m+/100 m), Spain (416, 2,500 m+), Andorra (47), France (1,338, 2,500 m+), Italy (2,390, 2,500 m+, border summits within 5 km) and Norway (631, 1,500 m+/150 m).
 - **No more Overpass for bulk work.** The public servers refused or timed out most queries, so peaks and route tiles now come from local `.osm.pbf` extracts:
   - `scripts/osm-peaks.py` writes `data/cache/overpass-<ISO>.json`.
   - `scripts/osm-tiles.py` writes `data/cache/routes/<ISO>/`.
@@ -225,6 +225,14 @@ Keep the rule from the original brief: **ask before adding any paid service or A
   - Estimates over 20 km each way are dropped.
   - Summit lift stations, military/private lifts, and (in GB/IE) all lifts and tourist railways never count as route starts.
 - **Wikidata:** prominence P2660 fills gaps (`scripts/fetch-wikidata-prominence.js`). Wikipedia links fall back to the local language.
-- **Drafted write-ups:** 22 Austrian, 10 Spanish, 4 Andorran and 17 more Swiss classics.
+- **More rules:**
+  - Pyrenean ski chairlifts (ES, AD, FR south of 43.5°N) are not route starts.
+  - In Norway, summits up to 3 km off a path get an estimate, and hamlets can name the nearest settlement.
+  - A road to the summit gives no estimate.
+  - Every peak gets the nearest village to its summit, even without a route.
+- **Extract tips:**
+  - Italian extracts are per region from openstreetmap.fr. Add `switzerland`, `austria` and `rhone-alpes` with `--border-km 5` so border summits like the Matterhorn are kept.
+  - `osm-peaks.py` also keeps `natural=volcano`, for Etna.
+- **Drafted write-ups:** 22 Austrian, 10 Spanish, 4 Andorran, 20 French, 19 Italian, 16 Norwegian and 17 more Swiss classics.
 - **Site-features agent:** a separate session was set up for front-end features and flow, but it never started (its setup failed). Restart it from the sidebar if wanted.
 - **PR:** tomb655/mountain-map#3 (not merged).
