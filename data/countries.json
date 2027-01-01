@@ -529,13 +529,13 @@
       "demResolution": 90,
       "regions": [
         {
-          "name": "Pyrenees",
-          "maxLat": 43.5
-        },
-        {
           "name": "Corsica",
           "minLon": 8.4,
           "maxLat": 43.1
+        },
+        {
+          "name": "Pyrenees",
+          "maxLat": 43.5
         },
         {
           "name": "Mont Blanc massif",
@@ -691,6 +691,12 @@
           "minLat": 46.1
         },
         {
+          "name": "Ötztal and Stubai Alps (South Tyrol)",
+          "minLon": 10.6,
+          "maxLon": 11.6,
+          "minLat": 46.6
+        },
+        {
           "name": "Ortler and Sesvenna Alps",
           "minLon": 10.2,
           "maxLon": 10.95,
@@ -701,12 +707,6 @@
           "minLon": 10.2,
           "maxLon": 11.1,
           "maxLat": 46.35
-        },
-        {
-          "name": "Ötztal and Stubai Alps (South Tyrol)",
-          "minLon": 10.6,
-          "maxLon": 11.6,
-          "minLat": 46.6
         },
         {
           "name": "Zillertal Alps and Rieserferner",

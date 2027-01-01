@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Extract a country's named natural=peak nodes (with an ele tag) from a local OpenStreetMap
+"""Extract a country's named natural=peak and natural=volcano nodes (with an ele tag) from a local OpenStreetMap
 extract and write them to data/cache/overpass-<ISO>.json, the cache that scripts/sources/overpass.js
 reads. This replaces the Overpass query when the public servers are busy.
 
@@ -72,7 +72,7 @@ peaks = {}
 class Handler(osmium.SimpleHandler):
     def node(self, n):
         t = n.tags
-        if t.get("natural") != "peak" or "ele" not in t or "name" not in t or not n.location.valid():
+        if t.get("natural") not in ("peak", "volcano") or "ele" not in t or "name" not in t or not n.location.valid():
             return
         peaks[n.id] = {"type": "node", "id": n.id, "lat": n.location.lat, "lon": n.location.lon, "tags": dict(t)}
 
