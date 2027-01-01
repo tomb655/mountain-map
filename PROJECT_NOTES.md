@@ -266,10 +266,9 @@ Keep the rule from the original brief: **ask before adding any paid service or A
   1. Download: `fetch-extracts.sh` (Geofabrik) or `fetch-osmfr.sh` (openstreetmap.fr).
   2. Run `osm-peaks.py` with `--side`, then build.
   3-5. Run `OSM_PY=<python with pyosmium> scripts/country-pipeline.sh <ISO> <extract.osm.pbf>`: it runs `osm-places.py`, `osm-tiles.py`, `estimate-routes.js`, the Wikipedia, Wikidata prominence, Camptocamp and Commons photo fetches, then rebuilds and validates.
-  6. Run `node scripts/build-index.js` to refresh `public/data/index.json` (site-wide search) and each country's `peakCount`.
-  7. Run `node scripts/split-country.js` for countries marked `"split": true` (IT, AT, CH, FR): it writes `<ISO>.lite.json` (including `normalRoute.typicalHours`, `ascentM` and `distanceKm`, for the filters) and `<ISO>.details-<n>.json` for faster first loads.
+  6. Run `node scripts/build-index.js` to refresh `public/data/index.json` (site-wide search, with `photo {url, thumb}` where a peak has one) and each country's `peakCount`.
+  7. Run `node scripts/split-country.js` for countries marked `"split": true` (11 countries): it writes `<ISO>.lite.json` (including `normalRoute.typicalHours`, `ascentM` and `distanceKm` for the filters, and `photo {url, thumb}` for list thumbnails) and `<ISO>.details-<n>.json` for faster first loads.
   8. Run `npm test` on the result.
-  - Photos: run `node scripts/fetch-commons-photos.js <ISO>` after a build, then build again.
 - **Still to do:**
   - Tanzania was downloading when this was written.
   - Candidate next countries: Kenya, Iran, Kyrgyzstan, Pakistan, India, the Andes, North America. Each needs a config and presets.
