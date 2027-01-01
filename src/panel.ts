@@ -3,6 +3,7 @@ import { DIFFICULTY_LABEL, DIFFICULTY_NAME, GEAR_NAME } from "./icons";
 import { esc } from "./util";
 import { getUnits, setUnits, heightBoth, distance, climb } from "./units";
 import { makeSheet } from "./sheet";
+import { profileHtml } from "./profile";
 
 const panel = document.getElementById("panel") as HTMLElement;
 const body = document.getElementById("panel-body") as HTMLElement;
@@ -188,6 +189,7 @@ export function openPanel(m: Mountain, ctx: PanelContext, opts: { focus?: boolea
       </dl>
       ${est.size && m.contentSource !== "generated" ? `<p class="estimate-note">≈ Estimated: ${esc(m.estimateBasis)}, from OpenStreetMap paths and Copernicus elevation data. The written route below may differ.</p>` : ""}
       ${est.size && m.contentSource === "generated" ? `<p class="estimate-note">≈ Estimated: ${esc(m.estimateBasis)}, from OpenStreetMap paths and Copernicus elevation data.</p>` : ""}
+      ${profileHtml(m.route?.line)}
       ${para(r.description)}
     </section>
 

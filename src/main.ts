@@ -605,6 +605,7 @@ function showPeak(m: Mountain, opts: { push?: boolean; focus?: boolean; keepScro
   );
   loadForecast(m, m.links?.find((l) => /forecast|weather/i.test(l.label))?.url);
   void fillQr(panelEl);
+  drawRoute(m);
   updateTitle();
   if (opts.push !== false) syncUrl("push");
 }
@@ -917,7 +918,26 @@ function stepPeak(delta: number) {
     )?.focus();
 }
 
+// The open peak's estimated route (Mountain.route.line), when the data has one.
+const routeLayer = L.layerGroup().addTo(map);
+let routeLine: L.Polyline | null = null;
+function drawRoute(m: Mountain | null) {
+  routeLayer.clearLayers();
+  routeLine = null;
+  const line = m?.route?.line;
+  if (!line || line.length < 2) return;
+  const pts = line.map(([lat, lon]) => [lat, lon] as L.LatLngTuple);
+  L.polyline(pts, { color: "#fff", weight: 7, opacity: 0.9, interactive: false }).addTo(routeLayer); // casing, to stand out on any map colour
+  routeLine = L.polyline(pts, { color: "#ea580c", weight: 4, opacity: 1, interactive: false });
+  routeLine.addTo(routeLayer);
+  L.circleMarker(pts[0], { radius: 6, color: "#fff", weight: 2, fillColor: "#ea580c", fillOpacity: 1, interactive: false }).addTo(routeLayer);
+}
+document.getElementById("panel-body")!.addEventListener("click", (e) => {
+  if (routeLine && (e.target as HTMLElement).closest("button[data-route-fit]")) map.fitBounds(routeLine.getBounds(), { ...viewPadding(), maxZoom: 15 });
+});
+
 function hidePeak(opts: { sync?: boolean } = {}) {
+  drawRoute(null);
   if (!currentPeak) return closePanel();
   currentPeak = null;
   setActive(null);

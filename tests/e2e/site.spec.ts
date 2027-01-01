@@ -187,3 +187,27 @@ test("Download GPX saves the peak as a waypoint", async ({ page }) => {
   expect(text).toContain('<wpt lat="45.941013" lon="7.747732">');
   expect(text).toContain("<name>Breithorn Westgipfel</name>");
 });
+
+test("a peak with a route line shows it on the map with an elevation profile", async ({ page }) => {
+  const line = [
+    [45.9384, 7.7302, 3820],
+    [45.9372, 7.7371, 3790],
+    [45.9381, 7.7432, 3860],
+    [45.9398, 7.7466, 4010],
+    [45.941013, 7.747732, 4164],
+  ];
+  await page.route(/\/data\/CH\.details-\d+\.json/, async (r) => {
+    const res = await r.fetch();
+    const json = await res.json();
+    if (json["CH-osm365064161"]) json["CH-osm365064161"].route = { line };
+    await r.fulfill({ response: res, json });
+  });
+  await page.goto("/#/CH/CH-osm365064161");
+  const profile = page.getByRole("img", { name: /Elevation profile of the estimated route: from 3,820 m at the start to 4,164 m at the summit/ });
+  await expect(profile).toBeVisible();
+  await expect(page.locator(".profile figcaption")).toContainText("↑ 374 m");
+  await expect(page.locator(".leaflet-overlay-pane path[stroke='#ea580c']")).toHaveCount(1);
+  await page.getByRole("button", { name: "Show route on map" }).click();
+  await page.getByRole("button", { name: "Close details" }).click();
+  await expect(page.locator(".leaflet-overlay-pane path[stroke='#ea580c']")).toHaveCount(0);
+});
