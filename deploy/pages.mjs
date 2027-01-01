@@ -48,8 +48,17 @@ const STATIC_CSS =
   "padding:16px 20px;background:#fff;border-radius:10px;line-height:1.5;font-family:system-ui,sans-serif}" +
   ".static-page ul{columns:2}</style>";
 
+/** A preview-sized picture of a peak's Commons photo (Commons serves 960 px; see thumbUrl in src/util.ts). */
+function previewImage(photo) {
+  const src = photo?.url;
+  if (!src || !/^https:\/\//.test(src)) return null;
+  const m = src.match(/^(https:\/\/upload\.wikimedia\.org\/wikipedia\/commons)\/([0-9a-f])\/([0-9a-f]{2})\/([^/?#]+)$/);
+  if (!m || /\.(svg|tiff?)$/i.test(m[4])) return photo.thumb || src;
+  return `${m[1]}/thumb/${m[2]}/${m[3]}/${m[4]}/960px-${m[4]}`;
+}
+
 /** A copy of the app's page with its own head and a plain summary for readers that don't run scripts. */
-function page({ title, description, canonical, body, type = "website" }) {
+function page({ title, description, canonical, body, type = "website", image = null, imageAlt = "" }) {
   const head = [
     `<title>${esc(title)}</title>`,
     `<meta name="description" content="${esc(description)}" />`,
@@ -59,10 +68,14 @@ function page({ title, description, canonical, body, type = "website" }) {
     `<meta property="og:title" content="${esc(title)}" />`,
     `<meta property="og:description" content="${esc(description)}" />`,
     `<meta property="og:url" content="${esc(canonical)}" />`,
-    `<meta property="og:image" content="${SITE}og-image.png" />`,
-    `<meta property="og:image:width" content="1200" />`,
-    `<meta property="og:image:height" content="630" />`,
-    `<meta property="og:image:alt" content="Mountain Map: peaks coloured by difficulty on a topographic map" />`,
+    ...(image
+      ? [`<meta property="og:image" content="${esc(image)}" />`, `<meta property="og:image:alt" content="${esc(imageAlt)}" />`]
+      : [
+          `<meta property="og:image" content="${SITE}og-image.png" />`,
+          `<meta property="og:image:width" content="1200" />`,
+          `<meta property="og:image:height" content="630" />`,
+          `<meta property="og:image:alt" content="Mountain Map: peaks coloured by difficulty on a topographic map" />`,
+        ]),
     `<meta name="twitter:card" content="summary_large_image" />`,
     `<script>document.documentElement.classList.add("js")</script>`,
     STATIC_CSS,
@@ -101,10 +114,14 @@ for (const c of withData) {
       `<h1>${esc(m.name)}</h1><p>${esc(heightText(m))} · ${esc(where)}</p>` +
       (grade ? `<p><strong>${esc(grade)}</strong></p>` : "") +
       (m.summary ? `<p>${esc(m.summary)}</p>` : "") +
+      (m.photo?.page
+        ? `<p><a href="${esc(m.photo.page)}">Photo${m.photo.author ? `: ${esc(m.photo.author.replace(/\.\s*$/, ""))}` : ""}${m.photo.license ? `, ${esc(m.photo.license)}` : ""}</a>, via Wikimedia Commons</p>`
+        : "") +
       (m.normalRoute?.description ? `<h2>Normal route</h2><p>${esc(m.normalRoute.description)}</p>` : "") +
       `<p><a href="${BASE}#/${c.iso}/${encodeURIComponent(m.id)}">Open ${esc(m.name)} on the map</a> · ` +
       `<a href="${BASE}c/${c.iso}/">All ${esc(group)} in ${esc(c.name)}</a> · <a href="${BASE}about.html">About and safety</a></p>`;
-    write(`p/${m.id}/index.html`, page({ title, description, canonical, body, type: "article" }));
+    const image = previewImage(m.photo);
+    write(`p/${m.id}/index.html`, page({ title, description, canonical, body, type: "article", image, imageAlt: image ? `${m.name}` : "" }));
     urls.push(canonical);
     peaks++;
   }
