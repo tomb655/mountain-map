@@ -18,7 +18,8 @@
       ]
     },
     "notes": "Munros (DoBIH class M, all in Scotland) plus the Furths of England and Wales (DoBIH class F, 3,000 ft summits outside Scotland; Irish Furths excluded as they are not in the UK). Munro Tops (class MT) are left out. Source: Database of British and Irish Hills, CC BY 4.0.",
-    "attribution": "Database of British and Irish Hills v18.6 (CC BY 4.0)"
+    "attribution": "Database of British and Irish Hills v18.6 (CC BY 4.0)",
+    "peakCount": 303
   },
   {
     "iso": "IE",
@@ -36,7 +37,8 @@
       ]
     },
     "notes": "Irish summits of 3,000 ft (914.4 m) or more: the Irish Furths (DoBIH class F, country I), matching the 3,000 ft rule used for the UK. All lie in the Republic of Ireland. Source: Database of British and Irish Hills, CC BY 4.0.",
-    "attribution": "Database of British and Irish Hills v18.6 (CC BY 4.0)"
+    "attribution": "Database of British and Irish Hills v18.6 (CC BY 4.0)",
+    "peakCount": 13
   },
   {
     "iso": "SI",
@@ -72,7 +74,8 @@
       "wikiFallback": "sl"
     },
     "notes": "Named OpenStreetMap peaks of at least 2,000 m with at least 150 m prominence. Heights and positions are OSM's; prominence is computed from the Copernicus 30 m DEM with OSM summit heights burned in (approximate, typically within a few tens of metres). 150 m rather than 100 m keeps the list to distinct mountains rather than every ridge tower, and duplicate OSM nodes on one summit are merged. Border summits shared with Austria or Italy are included. Regions are assigned by simple longitude/latitude boxes.",
-    "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-30 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)"
+    "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-30 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
+    "peakCount": 71
   },
   {
     "iso": "CH",
@@ -176,7 +179,7 @@
               46.8
             ],
             [
-              7.0,
+              7,
               46.68
             ],
             [
@@ -242,7 +245,7 @@
         {
           "name": "Schwyz Alps",
           "minLon": 8.6,
-          "maxLon": 9.0,
+          "maxLon": 9,
           "minLat": 46.95
         },
         {
@@ -311,7 +314,7 @@
         },
         {
           "name": "Adula Alps",
-          "minLon": 9.0,
+          "minLon": 9,
           "maxLon": 9.45,
           "minLat": 46.4,
           "maxLat": 46.7
@@ -328,7 +331,8 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 2,000 m with at least 100 m prominence, computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Summits on the borders (e.g. Monte Rosa, Matterhorn) are included; duplicate OSM nodes on one summit are merged. Regions are assigned by simple boxes and polygons and are approximate near range boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 5
+    "borderToleranceKm": 5,
+    "peakCount": 1793
   },
   {
     "iso": "AT",
@@ -424,7 +428,8 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 2,000 m with at least 100 m prominence, computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Border summits (e.g. Großglockner's neighbours on the Italian border, the Silvretta crest) are included. Regions follow the main Alpine groups using simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 5
+    "borderToleranceKm": 5,
+    "peakCount": 2278
   },
   {
     "iso": "NO",
@@ -454,7 +459,7 @@
         {
           "name": "Jostedalsbreen and Breheimen",
           "minLat": 61.35,
-          "maxLat": 62.0,
+          "maxLat": 62,
           "minLon": 6.3,
           "maxLon": 7.9
         },
@@ -482,7 +487,7 @@
         {
           "name": "Romsdal and Trollheimen",
           "minLat": 62.2,
-          "maxLat": 63.0,
+          "maxLat": 63,
           "minLon": 7.15,
           "maxLon": 9.9
         },
@@ -515,7 +520,8 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 1,500 m with at least 150 m prominence, computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes around the main mountain areas and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 5
+    "borderToleranceKm": 5,
+    "peakCount": 631
   },
   {
     "iso": "FR",
@@ -546,7 +552,7 @@
         },
         {
           "name": "Chablais and Haut-Giffre",
-          "minLat": 46.0
+          "minLat": 46
         },
         {
           "name": "Aravis and Bornes",
@@ -624,7 +630,8 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 2,500 m with at least 100 m prominence in the French Alps, Pyrenees and Corsica, computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Border summits (Mont Blanc, the Pyrenean crest) are included. Regions are simple boxes around the main massifs.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 5
+    "borderToleranceKm": 5,
+    "peakCount": 1338
   },
   {
     "iso": "IT",
@@ -643,7 +650,7 @@
         },
         {
           "name": "Apennines",
-          "maxLat": 44.0
+          "maxLat": 44
         },
         {
           "name": "Maritime and Ligurian Alps",
@@ -674,9 +681,9 @@
         },
         {
           "name": "Lepontine Alps",
-          "minLon": 8.0,
+          "minLon": 8,
           "maxLon": 9.2,
-          "minLat": 46.0
+          "minLat": 46
         },
         {
           "name": "Bergamo Alps",
@@ -737,7 +744,8 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 2,500 m with at least 100 m prominence, computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Border summits (Mont Blanc, Monte Rosa, the Matterhorn, Ortler) are included. Regions are simple boxes around the main groups.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 5
+    "borderToleranceKm": 5,
+    "peakCount": 2429
   },
   {
     "iso": "ES",
@@ -752,7 +760,7 @@
       "regions": [
         {
           "name": "Sierra Nevada",
-          "maxLat": 38.0
+          "maxLat": 38
         },
         {
           "name": "Catalan Pyrenees",
@@ -770,7 +778,8 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 2,500 m with at least 100 m prominence (the Pyrenees and Sierra Nevada), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Border summits on the Pyrenean crest are included.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 5
+    "borderToleranceKm": 5,
+    "peakCount": 416
   },
   {
     "iso": "AD",
@@ -795,7 +804,8 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 2,500 m with at least 100 m prominence, computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Border summits on the French and Spanish borders are included.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 5
+    "borderToleranceKm": 5,
+    "peakCount": 47
   },
   {
     "iso": "DE",
@@ -832,7 +842,8 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 2,000 m with at least 100 m prominence in the Bavarian Alps, computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Border summits on the Austrian frontier (Zugspitze, Mädelegabel) are included.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 5
+    "borderToleranceKm": 5,
+    "peakCount": 131
   },
   {
     "iso": "LI",
@@ -857,7 +868,8 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 2,000 m with at least 100 m prominence in Liechtenstein's Rätikon, computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Border summits with Switzerland and Austria are included.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 2
+    "borderToleranceKm": 2,
+    "peakCount": 6
   },
   {
     "iso": "SK",
@@ -895,7 +907,8 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 2,000 m with at least 100 m prominence (the High, Western and Low Tatras), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Peaks are split from Poland using OpenStreetMap's national border; summits on the border (Rysy) appear in both.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 3
+    "borderToleranceKm": 3,
+    "peakCount": 64
   },
   {
     "iso": "PL",
@@ -924,7 +937,8 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 1,800 m (to include Giewont and Kasprowy Wierch) with at least 100 m prominence in the Polish Tatras, computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Peaks are split from Slovakia using OpenStreetMap's national border; summits on the border (Rysy) appear in both.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 3
+    "borderToleranceKm": 3,
+    "peakCount": 18
   },
   {
     "iso": "SE",
@@ -957,7 +971,7 @@
         },
         {
           "name": "Abisko and the far north",
-          "minLat": 68.0
+          "minLat": 68
         },
         {
           "name": "Jämtland and Härjedalen",
@@ -971,7 +985,8 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 1,500 m with at least 150 m prominence in the Scandinavian mountains (Kebnekaise, Sarek, Jämtland), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 3
+    "borderToleranceKm": 3,
+    "peakCount": 103
   },
   {
     "iso": "BG",
@@ -1014,7 +1029,7 @@
         },
         {
           "name": "Rhodopes",
-          "maxLat": 42.0
+          "maxLat": 42
         },
         {
           "name": "Bulgarian mountains"
@@ -1025,7 +1040,8 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 2,000 m with at least 150 m prominence (Rila, Pirin, Stara Planina, Rhodopes and Vitosha), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 3
+    "borderToleranceKm": 3,
+    "peakCount": 75
   },
   {
     "iso": "GR",
@@ -1054,7 +1070,7 @@
         },
         {
           "name": "Mount Olympus",
-          "minLat": 40.0,
+          "minLat": 40,
           "maxLat": 40.2,
           "minLon": 22.2,
           "maxLon": 22.5
@@ -1078,7 +1094,8 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 2,000 m with at least 150 m prominence (Olympus, the Pindus, Peloponnese and Crete), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 3
+    "borderToleranceKm": 3,
+    "peakCount": 127
   },
   {
     "iso": "RO",
@@ -1129,7 +1146,8 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 2,000 m with at least 100 m prominence in the Carpathians (Făgăraș, Retezat, Bucegi, Rodna, Parâng), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 3
+    "borderToleranceKm": 3,
+    "peakCount": 110
   },
   {
     "iso": "ME",
@@ -1149,7 +1167,7 @@
       "regions": [
         {
           "name": "Durmitor",
-          "minLat": 43.0,
+          "minLat": 43,
           "maxLat": 43.25,
           "minLon": 18.85,
           "maxLon": 19.3
@@ -1162,7 +1180,7 @@
         {
           "name": "Komovi and Bjelasica",
           "minLat": 42.5,
-          "maxLat": 43.0,
+          "maxLat": 43,
           "minLon": 19.35
         },
         {
@@ -1174,7 +1192,8 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 2,000 m with at least 100 m prominence (Durmitor, Prokletije, Komovi), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 5
+    "borderToleranceKm": 5,
+    "peakCount": 109
   },
   {
     "iso": "AL",
@@ -1213,7 +1232,8 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 2,000 m with at least 150 m prominence (Albanian Alps, Korab and the southern ranges), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 5
+    "borderToleranceKm": 5,
+    "peakCount": 100
   },
   {
     "iso": "MK",
@@ -1253,7 +1273,8 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 2,000 m with at least 150 m prominence (Korab, Šar, Pelister, Jakupica), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 5
+    "borderToleranceKm": 5,
+    "peakCount": 64
   },
   {
     "iso": "XK",
@@ -1283,7 +1304,8 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 2,000 m with at least 150 m prominence (Bjeshkët e Nemuna and Sharr), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 5
+    "borderToleranceKm": 5,
+    "peakCount": 35
   },
   {
     "iso": "BA",
@@ -1323,7 +1345,8 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 1,800 m with at least 100 m prominence (Maglić, Prenj, Čvrsnica, Vranica), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 5
+    "borderToleranceKm": 5,
+    "peakCount": 109
   },
   {
     "iso": "RS",
@@ -1344,14 +1367,14 @@
         {
           "name": "Stara Planina",
           "minLon": 22.3,
-          "minLat": 43.0
+          "minLat": 43
         },
         {
           "name": "Kopaonik",
           "minLat": 43.1,
           "maxLat": 43.45,
           "minLon": 20.6,
-          "maxLon": 21.0
+          "maxLon": 21
         },
         {
           "name": "Suva Planina and the south-east",
@@ -1367,7 +1390,8 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 1,600 m with at least 100 m prominence (Stara Planina, Kopaonik, Suva Planina, Šar borderlands), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 5
+    "borderToleranceKm": 5,
+    "peakCount": 57
   },
   {
     "iso": "IS",
@@ -1389,7 +1413,7 @@
           "minLat": 63.9,
           "maxLat": 64.85,
           "minLon": -17.9,
-          "maxLon": -15.0
+          "maxLon": -15
         },
         {
           "name": "Mýrdalsjökull and Eyjafjallajökull",
@@ -1398,7 +1422,7 @@
         {
           "name": "Tröllaskagi",
           "minLat": 65.35,
-          "maxLon": -18.0
+          "maxLon": -18
         },
         {
           "name": "Icelandic highlands"
@@ -1408,7 +1432,8 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 1,200 m with at least 150 m prominence (Vatnajökull, Tröllaskagi and the highlands), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 3
+    "borderToleranceKm": 3,
+    "peakCount": 84
   },
   {
     "iso": "GE",
@@ -1451,7 +1476,8 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 3,000 m with at least 150 m prominence in the Greater and Lesser Caucasus (Shkhara, Kazbek, Ushba, Tetnuldi), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 5
+    "borderToleranceKm": 5,
+    "peakCount": 310
   },
   {
     "iso": "CZ",
@@ -1472,7 +1498,7 @@
           "name": "Krkonoše",
           "minLat": 50.55,
           "minLon": 15.4,
-          "maxLon": 16.0
+          "maxLon": 16
         },
         {
           "name": "Jizera Mountains",
@@ -1501,7 +1527,8 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 1,200 m with at least 100 m prominence (Krkonoše, Jeseníky, Šumava and the Beskids), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 5
+    "borderToleranceKm": 5,
+    "peakCount": 37
   },
   {
     "iso": "UA",
@@ -1546,7 +1573,8 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 1,700 m with at least 100 m prominence in the Ukrainian Carpathians (Hoverla, Chornohora, Svydovets, Gorgany), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 5
+    "borderToleranceKm": 5,
+    "peakCount": 36
   },
   {
     "iso": "TR",
@@ -1567,7 +1595,7 @@
           "name": "Ararat",
           "minLat": 39.5,
           "maxLat": 39.9,
-          "minLon": 44.0,
+          "minLon": 44,
           "maxLon": 44.6
         },
         {
@@ -1579,7 +1607,7 @@
         {
           "name": "Aladağlar",
           "minLat": 37.6,
-          "maxLat": 38.0,
+          "maxLat": 38,
           "minLon": 34.9,
           "maxLon": 35.5
         },
@@ -1612,7 +1640,8 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 3,000 m with at least 150 m prominence (Ararat, Kaçkar, Aladağlar, Erciyes, the Taurus and eastern Anatolia), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 5
+    "borderToleranceKm": 5,
+    "peakCount": 210
   },
   {
     "iso": "RU",
@@ -1653,7 +1682,8 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 3,000 m with at least 150 m prominence in the Russian Caucasus only (Elbrus, Bezengi, Dombay). Other Russian mountains are not included, computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 5
+    "borderToleranceKm": 5,
+    "peakCount": 636
   },
   {
     "iso": "AM",
@@ -1675,7 +1705,7 @@
           "name": "Aragats",
           "minLat": 40.35,
           "maxLat": 40.65,
-          "minLon": 44.0,
+          "minLon": 44,
           "maxLon": 44.4
         },
         {
@@ -1698,7 +1728,8 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 2,500 m with at least 150 m prominence (Aragats, Zangezur, Geghama), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 5
+    "borderToleranceKm": 5,
+    "peakCount": 119
   },
   {
     "iso": "HR",
@@ -1735,7 +1766,7 @@
         },
         {
           "name": "Gorski Kotar",
-          "minLat": 45.0
+          "minLat": 45
         },
         {
           "name": "Dinaric Alps"
@@ -1745,7 +1776,8 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 1,500 m with at least 100 m prominence (Velebit, Dinara, Biokovo, Gorski Kotar), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 5
+    "borderToleranceKm": 5,
+    "peakCount": 51
   },
   {
     "iso": "PT",
@@ -1764,7 +1796,7 @@
       "regions": [
         {
           "name": "Azores",
-          "maxLon": -20.0
+          "maxLon": -20
         },
         {
           "name": "Madeira",
@@ -1783,7 +1815,8 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 1,500 m with at least 100 m prominence (Pico in the Azores, Madeira, Serra da Estrela, Peneda-Gerês), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 3
+    "borderToleranceKm": 3,
+    "peakCount": 17
   },
   {
     "iso": "AZ",
@@ -1814,7 +1847,8 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 3,000 m with at least 150 m prominence in the Greater and Lesser Caucasus (Bazardüzü, Shahdagh, Tufandag), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 5
+    "borderToleranceKm": 5,
+    "peakCount": 69
   },
   {
     "iso": "MA",
@@ -1845,7 +1879,7 @@
           "minLat": 31.3,
           "maxLat": 31.7,
           "minLon": -6.8,
-          "maxLon": -6.0
+          "maxLon": -6
         },
         {
           "name": "Jbel Siroua and the Anti-Atlas",
@@ -1863,7 +1897,8 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 3,000 m with at least 150 m prominence in the Atlas mountains (Toubkal, M'Goun, Ayachi), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 5
+    "borderToleranceKm": 5,
+    "peakCount": 56
   },
   {
     "iso": "NP",
@@ -1882,7 +1917,7 @@
       "regions": [
         {
           "name": "Far West (Api, Saipal)",
-          "maxLon": 82.0
+          "maxLon": 82
         },
         {
           "name": "Dhaulagiri and Annapurna",
@@ -1890,11 +1925,11 @@
         },
         {
           "name": "Manaslu, Ganesh and Langtang",
-          "maxLon": 86.0
+          "maxLon": 86
         },
         {
           "name": "Rolwaling and Khumbu (Everest)",
-          "maxLon": 87.0
+          "maxLon": 87
         },
         {
           "name": "Makalu and Kangchenjunga"
@@ -1904,7 +1939,8 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 6,000 m with at least 300 m prominence in the Nepal Himalaya (Everest, Kangchenjunga, Lhotse, Makalu, Annapurna...), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 5
+    "borderToleranceKm": 5,
+    "peakCount": 232
   },
   {
     "iso": "TZ",
@@ -1925,7 +1961,7 @@
           "name": "Kilimanjaro",
           "minLat": -3.3,
           "maxLat": -2.8,
-          "minLon": 37.0,
+          "minLon": 37,
           "maxLon": 37.7
         },
         {
@@ -1933,7 +1969,7 @@
           "minLat": -3.4,
           "maxLat": -3.1,
           "minLon": 36.6,
-          "maxLon": 37.0
+          "maxLon": 37
         },
         {
           "name": "Tanzanian highlands"
@@ -1943,7 +1979,8 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 3,000 m with at least 300 m prominence (Kilimanjaro, Meru and the highlands), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 5
+    "borderToleranceKm": 5,
+    "peakCount": 6
   },
   {
     "iso": "KE",
@@ -1963,7 +2000,7 @@
         {
           "name": "Mount Kenya",
           "minLat": -0.4,
-          "maxLat": 0.0,
+          "maxLat": 0,
           "minLon": 37.1,
           "maxLon": 37.5
         },
@@ -1991,7 +2028,8 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 3,000 m with at least 100 m prominence (Mount Kenya, the Aberdares, Mount Elgon), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 5
+    "borderToleranceKm": 5,
+    "peakCount": 9
   },
   {
     "iso": "PK",
@@ -2015,12 +2053,12 @@
         },
         {
           "name": "Karakoram (Hunza, Hispar)",
-          "minLat": 36.0
+          "minLat": 36
         },
         {
           "name": "Nanga Parbat and the western Himalaya",
           "maxLat": 35.5,
-          "minLon": 74.0
+          "minLon": 74
         },
         {
           "name": "Hindu Kush and Hindu Raj"
@@ -2030,7 +2068,8 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 6,000 m with at least 300 m prominence in the Karakoram, Himalaya and Hindu Kush (K2, Nanga Parbat, the Gasherbrums, Broad Peak), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 5
+    "borderToleranceKm": 5,
+    "peakCount": 151
   },
   {
     "iso": "KG",
@@ -2049,11 +2088,11 @@
       "regions": [
         {
           "name": "Central Tian Shan (Khan Tengri, Pobeda)",
-          "minLon": 79.0
+          "minLon": 79
         },
         {
           "name": "Pamir-Alay and Zaalay (Lenin Peak)",
-          "maxLat": 40.0
+          "maxLat": 40
         },
         {
           "name": "Tian Shan"
@@ -2064,7 +2103,8 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 4,500 m with at least 300 m prominence in the Tian Shan and Pamir-Alay (Jengish Chokusu, Khan Tengri, Lenin Peak), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 5
+    "borderToleranceKm": 5,
+    "peakCount": 184
   },
   {
     "iso": "TJ",
@@ -2088,8 +2128,8 @@
         },
         {
           "name": "Fann Mountains",
-          "minLat": 39.0,
-          "maxLon": 69.0
+          "minLat": 39,
+          "maxLon": 69
         },
         {
           "name": "Southern Pamir",
@@ -2104,7 +2144,8 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 5,000 m with at least 300 m prominence in the Pamir (Ismoil Somoni, Lenin Peak, Korzhenevskaya) and the Fann Mountains, computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 5
+    "borderToleranceKm": 5,
+    "peakCount": 227
   },
   {
     "iso": "IR",
@@ -2123,15 +2164,15 @@
       "regions": [
         {
           "name": "Alborz (Alam-Kuh and Takht-e Soleyman)",
-          "minLat": 36.0,
+          "minLat": 36,
           "maxLat": 37.2,
-          "minLon": 50.0,
+          "minLon": 50,
           "maxLon": 51.2
         },
         {
           "name": "Alborz (Damavand)",
           "minLat": 35.5,
-          "maxLat": 37.0,
+          "maxLat": 37,
           "minLon": 51.2,
           "maxLon": 54.5
         },
@@ -2143,12 +2184,12 @@
         {
           "name": "Zagros",
           "maxLat": 35.5,
-          "maxLon": 53.0
+          "maxLon": 53
         },
         {
           "name": "Kerman and the south-east",
-          "maxLat": 32.0,
-          "minLon": 53.0
+          "maxLat": 32,
+          "minLon": 53
         },
         {
           "name": "Iranian highlands"
@@ -2158,6 +2199,7 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 4,000 m with at least 300 m prominence (Damavand, Alam-Kuh and the Zagros), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 5
+    "borderToleranceKm": 5,
+    "peakCount": 39
   }
 ]
