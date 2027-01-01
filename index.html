@@ -73,6 +73,7 @@
               <button type="button" id="climbed-csv">Export CSV</button>
               <button type="button" id="climbed-json">Export JSON</button>
               <button type="button" id="climbed-import">Import…</button>
+              <button type="button" data-open-climbs>Your climbs</button>
               <input type="file" id="climbed-file" aria-label="Climbed list file to import" accept=".csv,.json,text/csv,application/json" hidden />
             </div>
             <p class="hint" id="climbed-msg" aria-live="polite"></p>
@@ -110,6 +111,14 @@
       <div id="trip-body"></div>
     </aside>
 
+    <aside id="climbs" hidden aria-labelledby="climbs-title">
+      <div class="trip-head">
+        <h2 id="climbs-title">Your climbs</h2>
+        <button id="climbs-close" type="button" aria-label="Close your climbs">×</button>
+      </div>
+      <div id="climbs-body"></div>
+    </aside>
+
     <nav id="countries" aria-labelledby="countries-title">
       <div class="countries-head">
         <h2 id="countries-title">Countries with mountain data <span id="countries-n"></span></h2>
@@ -119,6 +128,7 @@
         <input id="countries-q" type="search" placeholder="Find a country" autocomplete="off" aria-label="Find a country in the list" />
         <div id="countries-list"></div>
         <p class="hint">Grey countries on the map have no mountain data yet. More are being added.</p>
+        <p class="hint" id="climbs-link" hidden><button type="button" class="linklike" data-open-climbs>Your climbs</button></p>
         <p class="hint"><a href="about.html">About Mountain Map: the data, safety and privacy</a></p>
       </div>
     </nav>

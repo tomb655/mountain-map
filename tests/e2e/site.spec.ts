@@ -211,3 +211,19 @@ test("a peak with a route line shows it on the map with an elevation profile", a
   await page.getByRole("button", { name: "Close details" }).click();
   await expect(page.locator(".leaflet-overlay-pane path[stroke='#ea580c']")).toHaveCount(0);
 });
+
+test("your climbs: totals, progress by country, recent climbs and a picture", async ({ page }) => {
+  await page.goto("/#/SI");
+  await page.getByRole("button", { name: "List" }).click();
+  for (const i of [0, 1]) {
+    await page.locator("#list-items button").nth(i).click();
+    await page.getByRole("button", { name: "Mark as climbed" }).click();
+  }
+  await page.goto("/#/climbs");
+  await expect(page.locator(".climbs-big")).toContainText("2 peaks climbed in 1 country");
+  await expect(page.getByRole("progressbar", { name: /Slovenia: 2 of 71 peaks/ })).toBeVisible();
+  await expect(page.locator(".climbs-recent .trip-open")).toHaveCount(2);
+  await expect(page.locator(".climbed-marker")).toHaveCount(2);
+  const [download] = await Promise.all([page.waitForEvent("download"), page.getByRole("button", { name: "Share as picture" }).click()]);
+  expect(download.suggestedFilename()).toBe("my-climbs.png");
+});

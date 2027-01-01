@@ -44,9 +44,9 @@ export function gpxFor(title: string, peaks: Mountain[], linkFor: (m: Mountain) 
   );
 }
 
-/** Save text as a file. */
-export function downloadFile(name: string, type: string, text: string) {
-  const url = URL.createObjectURL(new Blob([text], { type }));
+/** Save text or a picture as a file. */
+export function downloadFile(name: string, type: string, data: string | Blob) {
+  const url = URL.createObjectURL(new Blob([data], { type }));
   const a = Object.assign(document.createElement("a"), { href: url, download: name });
   document.body.appendChild(a);
   a.click();

@@ -11,13 +11,14 @@ import { openPanel, closePanel, setPanelHandlers } from "./panel";
 import { parseHash, buildHash, shareUrlFor, adoptPathRoute, type Route } from "./router";
 import { fillQr } from "./qr";
 import { gpxFor, downloadFile, fileSafe } from "./gpx";
+import { renderClimbs, climbsPicture, type ClimbsView } from "./climbs";
 import { tripEntries, inTrip, toggleTrip, removeFromTrip, moveInTrip, clearTrip, setTrip, entriesFor, tripHash, renderTrip, type TripEntry } from "./trip";
 import { initList, setListData, refreshList, setActive, orderedPeaks, focusNearest } from "./list";
 import { esc, normalise, distanceKm } from "./util";
 import { forecastSection, loadForecast } from "./forecast";
 import { areaOf, AREA_ORDER } from "./continents";
 import { height, distance } from "./units";
-import { isClimbed, climbedEntry, setClimbed, setClimbedDate, climbedCount, climbedInCountry } from "./climbed";
+import { isClimbed, climbedEntry, setClimbed, setClimbedDate, climbedCount, climbedInCountry, climbedEntries, totalClimbed } from "./climbed";
 
 const configs = countryConfigs as CountryConfig[];
 const configByIso = new Map(configs.map((c) => [c.iso, c]));
@@ -765,6 +766,7 @@ async function drawTrip() {
 }
 
 function setTripOpen(open: boolean, opts: { focus?: boolean } = {}) {
+  if (open && !climbsEl.hidden) setClimbsOpen(false);
   tripEl.hidden = !open;
   tripBtn.setAttribute("aria-expanded", String(open));
   document.body.classList.toggle("trip-open", open);
@@ -878,6 +880,88 @@ tripBody.addEventListener("click", async (e) => {
   }
 });
 updateTripButton();
+
+// ---------- Your climbs ----------
+const climbsEl = document.getElementById("climbs")!;
+const climbsBody = document.getElementById("climbs-body")!;
+const climbsLayer = L.layerGroup();
+let climbsPeaks: Mountain[] = [];
+const climbsOpen = () => !climbsEl.hidden;
+
+function climbsView(): ClimbsView {
+  const entries = climbedEntries();
+  const byIso = new Map<string, number>();
+  for (const e of entries) byIso.set(e.iso, (byIso.get(e.iso) ?? 0) + 1);
+  const countries = [...byIso]
+    .map(([iso, done]) => {
+      const cfg = configByIso.get(iso);
+      return { iso, name: cfg?.name ?? iso, group: cfg?.groupName ?? "peaks", done, total: mountainsByIso.get(iso)?.length ?? cfg?.peakCount ?? null };
+    })
+    .sort((a, b) => b.done - a.done || a.name.localeCompare(b.name));
+  return { entries, countries };
+}
+
+let climbsRender = 0;
+async function drawClimbs() {
+  document.getElementById("climbs-link")!.hidden = totalClimbed() === 0;
+  if (!climbsOpen()) return;
+  const token = ++climbsRender;
+  renderClimbs(climbsBody, climbsView());
+  // The map shows every climbed peak, loading the countries they're in.
+  const isos = [...new Set(climbedEntries().map((e) => e.iso))].filter(hasData);
+  await Promise.all(isos.map((iso) => loadMountains(iso).catch(() => [])));
+  if (token !== climbsRender) return;
+  if (!currentIso) setStatus("Click a highlighted country to explore its mountains.");
+  else renderStatus();
+  renderClimbs(climbsBody, climbsView()); // totals now from the loaded data
+  climbsPeaks = climbedEntries()
+    .map((e) => mountainsByIso.get(e.iso)?.find((m) => m.id === e.id))
+    .filter((m): m is Mountain => !!m);
+  climbsLayer.clearLayers();
+  for (const m of climbsPeaks) {
+    const mk = L.marker([m.lat, m.lon], { icon: L.divIcon({ className: "", html: `<div class="climbed-marker"></div>`, iconSize: [14, 14], iconAnchor: [7, 7] }), title: m.name, keyboard: false, zIndexOffset: 900 });
+    mk.bindTooltip(`✓ ${m.name} · ${height(m.heightM, m.heightFt)}`, { direction: "top", offset: [0, -8] });
+    mk.on("click", () => void openTripPeak(m.id));
+    mk.addTo(climbsLayer);
+  }
+}
+
+function setClimbsOpen(open: boolean, opts: { focus?: boolean } = {}) {
+  if (open && tripOpen()) setTripOpen(false);
+  climbsEl.hidden = !open;
+  document.body.classList.toggle("climbs-open", open);
+  if (open) {
+    closeFilters();
+    map.addLayer(climbsLayer);
+    void drawClimbs();
+    if (opts.focus) document.getElementById("climbs-close")?.focus();
+  } else map.removeLayer(climbsLayer);
+}
+
+document.addEventListener("click", (e) => {
+  if ((e.target as HTMLElement).closest("[data-open-climbs]")) setClimbsOpen(true, { focus: true });
+});
+document.getElementById("climbs-close")!.addEventListener("click", () => setClimbsOpen(false));
+window.addEventListener("climbedchange", () => void drawClimbs());
+climbsBody.addEventListener("click", async (e) => {
+  const t = e.target as HTMLElement;
+  const open = t.closest<HTMLButtonElement>("button.trip-open");
+  if (open) return void openTripPeak(open.dataset.id!);
+  const act = t.closest<HTMLButtonElement>("button[data-climbs]");
+  if (act?.dataset.climbs === "show" && climbsPeaks.length) {
+    map.fitBounds(L.latLngBounds(climbsPeaks.map((m) => [m.lat, m.lon] as L.LatLngTuple)), { ...viewPadding(), maxZoom: 11 });
+  } else if (act?.dataset.climbs === "picture") {
+    const blob = await climbsPicture(climbsView(), `${location.origin}${import.meta.env.BASE_URL}`);
+    const file = new File([blob], "my-climbs.png", { type: "image/png" });
+    try {
+      if (navigator.canShare?.({ files: [file] }) && window.matchMedia("(pointer: coarse)").matches) await navigator.share({ files: [file], title: "My climbs" });
+      else downloadFile("my-climbs.png", "image/png", blob);
+    } catch {
+      /* share sheet closed */
+    }
+  }
+});
+void drawClimbs();
 
 document.getElementById("panel-body")!.addEventListener("change", (e) => {
   const t = e.target as HTMLInputElement;
@@ -1007,6 +1091,11 @@ function syncUrl(mode: "push" | "replace") {
 
 /** Show whatever the URL describes (first load, Back/Forward, or an edited hash). */
 async function applyRoute(r: Route) {
+  if (r.iso === "CLIMBS") {
+    history.replaceState(null, "", location.pathname + location.search);
+    setClimbsOpen(true);
+    return;
+  }
   if (r.iso === "TRIP") {
     const ids = (r.params.get("p") ?? "").split(",").map((x) => x.trim()).filter(Boolean);
     history.replaceState(null, "", location.pathname + location.search);
@@ -1231,7 +1320,7 @@ adoptPathRoute(); // opened from a peak or country page (/p/<id>/, /c/<ISO>/)
 updateTitle();
 void loadCountries().then(() => {
   const first = parseHash();
-  if (!first.iso || first.iso === "TRIP") worldView(false);
+  if (!first.iso || first.iso === "TRIP" || first.iso === "CLIMBS") worldView(false);
   if (location.hash) void applyRoute(first);
 });
 
