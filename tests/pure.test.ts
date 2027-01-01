@@ -119,3 +119,36 @@ test("offline tiles: cover the route at walking zooms, capped", async () => {
   const small = tilesFor([peak] as never, 30);
   assert.ok(small.length <= 30 && small.some((u) => /\/10\//.test(u)), "drops the highest zooms first");
 });
+
+test("daylight: sunset and start-by times", async () => {
+  const { sunTimes, startByText, zoneFor } = await import("../src/daylight.ts");
+  // Ben Nevis on 21 June: sunset about 22:15 BST (21:15 UTC).
+  const s = sunTimes(56.797, -5.004, new Date("2026-06-21T12:00:00Z"));
+  assert.ok("set" in s);
+  const setUtc = (s as { set: Date }).set;
+  assert.ok(Math.abs(setUtc.getUTCHours() * 60 + setUtc.getUTCMinutes() - (21 * 60 + 15)) < 6, setUtc.toISOString());
+  const m = { id: "GB-278", lat: 56.797, lon: -5.004, normalRoute: { typicalHours: "7-9" } };
+  assert.match(startByText(m as never, new Date("2026-06-21T12:00:00Z"))!, /^12:1\d to be down an hour before sunset \(22:1\d\)$/);
+  // Northern Norway at midsummer: the sun doesn't set.
+  assert.deepEqual(sunTimes(69.6, 19.0, new Date("2026-06-21T12:00:00Z")), { polar: "day" });
+  assert.equal(zoneFor({ id: "ES-1", lon: -16.6 }), "Atlantic/Canary");
+  assert.equal(startByText({ ...m, normalRoute: { typicalHours: "2 days" } } as never), null);
+});
+
+test("photo thumbnails at Commons' standard widths, from originals or thumbnails", async () => {
+  const { thumbUrl } = await import("../src/util.ts");
+  const orig = "https://upload.wikimedia.org/wikipedia/commons/8/89/Braeriach.jpg";
+  assert.equal(thumbUrl({ url: orig }, 120), "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Braeriach.jpg/120px-Braeriach.jpg");
+  const thumb = "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Braeriach.jpg/500px-Braeriach.jpg";
+  assert.equal(thumbUrl({ url: "https://example.org/x.jpg", thumb }, 120), thumb.replace("500px", "120px"));
+});
+
+test("near me: the country you're in, or the nearest with data", async () => {
+  const { countryFor } = await import("../src/nearme.ts");
+  const sq = (iso: string, x0: number, y0: number) => ({ type: "Feature", properties: { iso }, geometry: { type: "Polygon", coordinates: [[[x0, y0], [x0 + 1, y0], [x0 + 1, y0 + 1], [x0, y0 + 1], [x0, y0]]] } });
+  const f = [sq("AA", 0, 0), sq("BB", 5, 0), sq("CC", 10, 0)] as never;
+  const has = (iso: string) => iso !== "CC";
+  assert.deepEqual(countryFor({ lat: 0.5, lon: 5.5 }, f, has), { iso: "BB", inside: true });
+  assert.deepEqual(countryFor({ lat: 0.5, lon: 10.5 }, f, has), { iso: "BB", inside: false });
+  assert.deepEqual(countryFor({ lat: 0.5, lon: 2 }, f, has), { iso: "AA", inside: false });
+});

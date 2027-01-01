@@ -58,7 +58,14 @@ function previewImage(photo) {
 }
 
 /** A copy of the app's page with its own head and a plain summary for readers that don't run scripts. */
-function page({ title, description, canonical, body, type = "website", image = null, imageAlt = "", lang = "en", alternates = [] }) {
+// Structured data for search engines (schema.org JSON-LD); "<" escaped so it can't end the script.
+const ld = (data) => `<script type="application/ld+json">${JSON.stringify(data).replace(/</g, "\\u003c")}</script>`;
+const crumbs = (items) => ({
+  "@type": "BreadcrumbList",
+  itemListElement: items.map(([name, item], i) => ({ "@type": "ListItem", position: i + 1, name, item })),
+});
+
+function page({ title, description, canonical, body, type = "website", image = null, imageAlt = "", lang = "en", alternates = [], jsonld = null }) {
   const head = [
     ...alternates.map(([l, href]) => `<link rel="alternate" hreflang="${l}" href="${esc(href)}" />`),
     `<title>${esc(title)}</title>`,
@@ -78,10 +85,12 @@ function page({ title, description, canonical, body, type = "website", image = n
           `<meta property="og:image:alt" content="Mountain Map: peaks coloured by difficulty on a topographic map" />`,
         ]),
     `<meta name="twitter:card" content="summary_large_image" />`,
+    ...(jsonld ? [ld({ "@context": "https://schema.org", "@graph": jsonld })] : []),
     `<script>document.documentElement.classList.add("js")</script>`,
     STATIC_CSS,
   ].join("\n    ");
   return absolute(template)
+    .replace(/<h1 class="brand">([\s\S]*?)<\/h1>/, '<p class="brand">$1</p>') // the page's own heading is its one h1
     .replace(/<html lang="[^"]*"/, `<html lang="${lang}"`)
     .replace(/<title>[^<]*<\/title>/, head)
     .replace("</body>", `  <article class="static-page">${body}</article>\n  </body>`);
@@ -150,15 +159,18 @@ for (const c of withData) {
   const rule = c.minHeightFt ? `${n(c.minHeightFt)} ft` : c.minHeightM ? `${n(c.minHeightM)} m` : "";
   const group = c.groupName ?? "peaks";
 
+  const sameTitle = new Map();
+  for (const m of list) sameTitle.set(`${m.name}, ${n(m.heightM)} m`, (sameTitle.get(`${m.name}, ${n(m.heightM)} m`) ?? 0) + 1);
   for (const m of list) {
     const canonical = `${SITE}p/${encodeURIComponent(m.id)}/`;
     const where = [m.region, c.name].filter(Boolean).join(", ");
-    const title = `${m.name}, ${n(m.heightM)} m – ${c.name} – Mountain Map`;
+    const base = `${m.name}, ${n(m.heightM)} m`;
+    const title = `${sameTitle.get(base) > 1 && m.region ? `${base}, ${m.region}` : base} – ${c.name} – Mountain Map`;
     const grade = m.difficulty ? `${DIFFICULTY[m.difficulty]}.` : "";
     const time = m.normalRoute?.typicalHours ? ` Normal route ${hoursText(m.normalRoute.typicalHours)}.` : "";
     const description = clip(
       `${m.name} (${heightText(m)}), ${where}. ${grade}${time} ${firstSentence(m.summary)} Route, gear, hazards and summit forecast.`.replace(/\s+/g, " ").trim(),
-      220,
+      160,
     );
     const body =
       `<h1>${esc(m.name)}</h1><p>${esc(heightText(m))} · ${esc(where)}</p>` +
@@ -171,7 +183,20 @@ for (const c of withData) {
       `<p><a href="${BASE}#/${c.iso}/${encodeURIComponent(m.id)}">Open ${esc(m.name)} on the map</a> · ` +
       `<a href="${BASE}c/${c.iso}/">All ${esc(group)} in ${esc(c.name)}</a> · <a href="${BASE}about.html">About and safety</a></p>`;
     const image = previewImage(m.photo);
-    write(`p/${m.id}/index.html`, page({ title, description, canonical, body, type: "article", image, imageAlt: image ? `${m.name}` : "" }));
+    const jsonld = [
+      {
+        "@type": "Mountain",
+        "@id": `${canonical}#peak`,
+        name: m.name,
+        description,
+        url: canonical,
+        geo: { "@type": "GeoCoordinates", latitude: m.lat, longitude: m.lon, elevation: `${Math.round(m.heightM)} m` },
+        containedInPlace: { "@type": "Country", name: c.name },
+        ...(image ? { image } : {}),
+      },
+      crumbs([["Mountain Map", SITE], [c.name, `${SITE}c/${c.iso}/`], [m.name, canonical]]),
+    ];
+    write(`p/${m.id}/index.html`, page({ title, description, canonical, body, type: "article", image, imageAlt: image ? `${m.name}` : "", jsonld }));
     urls.push(canonical);
     peaks++;
   }
@@ -185,13 +210,17 @@ for (const c of withData) {
     const peaksWord = l === "en" ? group : w.peaks;
     const count = list.length.toLocaleString(l === "en" ? "en-GB" : l);
     const title = w.title(name, count, peaksWord);
-    const description = clip(w.description(count, peaksWord, name, rule, top), 220);
+    const description = clip(w.description(count, peaksWord, name, rule, top), 160);
     const body =
       `<h1>${esc(w.h1(name))}</h1><p>${esc(description)}</p>` +
       (l === "en" ? "" : `<p><em>${esc(w.auto)}</em></p>`) +
       `<p><a href="${BASE}#/${c.iso}">${esc(w.open(name))}</a> · <a href="${BASE}${l === "en" ? "about.html" : `about.${l}.html`}">${esc(w.about)}</a></p>` +
       `<ul>${list.map((m) => `<li><a href="${BASE}p/${encodeURIComponent(m.id)}/">${esc(m.name)}</a> ${n(m.heightM)} m</li>`).join("")}</ul>`;
-    write(`${l === "en" ? "" : `${l}/`}c/${c.iso}/index.html`, page({ title, description, canonical: urlOf(l), body, lang: l, alternates }));
+    const jsonld = [
+      { "@type": "CollectionPage", name: title, description, url: urlOf(l), inLanguage: l, about: { "@type": "Country", name } },
+      crumbs([["Mountain Map", SITE], [name, urlOf(l)]]),
+    ];
+    write(`${l === "en" ? "" : `${l}/`}c/${c.iso}/index.html`, page({ title, description, canonical: urlOf(l), body, lang: l, alternates, jsonld }));
     urls.push(urlOf(l));
   }
 }
@@ -208,8 +237,20 @@ write(
       `<h1>Mountain Map</h1><p>Routes, difficulty, gear and summit forecasts for ${n(peaks)} peaks in ${withData.length} countries.</p>` +
       `<ul>${withData.map((c) => `<li><a href="${BASE}c/${c.iso}/">${esc(c.name)}</a></li>`).join("")}</ul>` +
       `<p><a href="${BASE}about.html">About, data sources and safety</a></p>`,
+    jsonld: [{ "@type": "WebSite", name: "Mountain Map", url: SITE, description: "Routes, difficulty, gear and summit forecasts for the world's high peaks." }],
   }),
 );
+
+// The About pages are plain files: give them their canonical address too.
+for (const f of ["about.html", "about.de.html", "about.fr.html", "about.it.html"]) {
+  const file = path.join(DIST, f);
+  if (!fs.existsSync(file)) continue;
+  const html = fs.readFileSync(file, "utf8");
+  if (!html.includes('rel="canonical"')) fs.writeFileSync(file, html.replace("<title>", `<link rel="canonical" href="${SITE}${f}" />\n    <title>`));
+}
+
+// Point search engines at the sitemap.
+fs.writeFileSync(path.join(DIST, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\n`);
 
 fs.writeFileSync(
   path.join(DIST, "sitemap.xml"),

@@ -124,6 +124,16 @@ Still to do:
 - [x] Link kinds and photos (from data PR #13): the forecast and Wikipedia buttons use `kind`, the Links section is grouped by kind, and a peak's photo shows under the buttons with its credit. Commons only serves standard thumbnail widths (500 and 960 work, 640 is refused), so the panel builds a 500 px `/thumb/` address from the full file
 - [x] Route lines checked with the real data: drawn, profiled and exported for the 10,429 peaks that have one
 
+Eighth batch (branch `claude/round-eight`):
+
+- [x] Review mode for checking the content: open the site with `?review`; mark each peak Looks right / Needs fixing with a note; Download notes gives JSON for the data build (`mountain-map-review-v1`, this browser only)
+- [x] "Start by today": sunset at the peak (worked out in the page, in the peak's own time zone) less the longest typical time and an hour to spare; on the printed card too
+- [x] Peak photos in the list and search results (Commons 120 px thumbnails) and on the printed card. Split countries' lite rows and `index.json` need `photo {url, thumb}` for their rows to show one (asked of the data build)
+- [x] Peaks near me: opens the country you're in (or the nearest with data) and lists its peaks by distance
+- [x] Published pages: schema.org structured data (Mountain, breadcrumbs, CollectionPage, WebSite), one h1 per page, descriptions ≤160 characters, canonical on About pages, robots.txt with the sitemap
+- [x] Faster first load: main script 342 → 288 KB (102 → 85 KB compressed); clustering, translations, GPX and offline load on demand and are kept by the offline cache (v5)
+- [x] Satellite view (Sentinel-2 cloudless by EOX, CC BY-NC-SA 4.0, no key), remembered as `mountain-map-base-v1`
+
 Seventh batch (branch `claude/round-seven`):
 
 - [x] AI-drafted badge and warnings removed (the owner is checking the content); a plain mountain-safety line stays, and computed routes are still marked Estimated
@@ -157,6 +167,9 @@ Sixth batch (branch `claude/round-six`):
 - **`gearNeeded`: helmet is listed for every peak in 37 of 42 countries** (e.g. all 2,278 in Austria, all 1,338 in France), which makes the Helmet filter useless. Probably a default that should apply only to scrambles and higher.
 - A `kind` on each link (`wikipedia | forecast | guide | osm`); the panel matches labels for now.
 
+- **Photo in lite rows and `index.json`** (asked 2027-01-01): `photo: {url, thumb}` so list and search rows in split countries show a picture.
+- **Possible duplicate**: Turkey has two "Gudashev" at 3,406 m about 5 km apart (TR-osm7310788073, TR-osm7312123648).
+
 ## Notes for whoever picks this up
 
 - `window.mountainMap` exposes `map`, `enterCountry`, `backToWorld`, `markerById` and `configByIso` for automated checks.
@@ -164,7 +177,7 @@ Sixth batch (branch `claude/round-six`):
 - Peak pages: `deploy/pages.mjs` copies the built `index.html` for each peak (`/p/<id>/`) and country (`/c/<ISO>/`), so chat apps and search engines (which don't run the app or read the `#` part) see that peak. `src/router.ts` `adoptPathRoute` turns such an address back into the usual hash route.
 - Publishing: `npm run deploy` builds with the `/mountain-map/` base and force-pushes `dist/` as the only commit on `gh-pages`. Run it after merging to main; GitHub updates the site a minute or two later.
 - The service worker only registers in the built site. After changing `public/sw.js`, bump its `VERSION` so old caches are cleared.
-- localStorage keys: `mountain-map-filters-v1`, `mountain-map-list-v1`, `mountain-map-units-v1`, `mountain-map-climbed-v1`, `mountain-map-climbed-filter-v1`, `mountain-map-countries-hidden-v1`, `mountain-map-trip-v1`, `mountain-map-lang-v1`. sessionStorage: `mountain-map-weather-v1`.
+- localStorage keys: `mountain-map-filters-v1`, `mountain-map-list-v1`, `mountain-map-units-v1`, `mountain-map-climbed-v1`, `mountain-map-climbed-filter-v1`, `mountain-map-countries-hidden-v1`, `mountain-map-trip-v1`, `mountain-map-lang-v1`, `mountain-map-review-v1`, `mountain-map-base-v1`. sessionStorage: `mountain-map-weather-v1`.
 - The climbed filter is deliberately kept out of the URL: it's personal, so a shared link shouldn't depend on the sharer's list.
 - Translations: add a row to `WORDS` in `src/i18n.ts` when you add interface text (or a regex to `PATTERNS` when it has numbers in it). Text inside `[lang=en]` and the map panes is never touched.
 - A shared link's filters apply without being saved, so opening someone's link doesn't overwrite your own saved filters until you change one.

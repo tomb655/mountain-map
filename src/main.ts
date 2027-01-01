@@ -1,6 +1,6 @@
 import L from "leaflet";
 import "leaflet/dist/leaflet.css";
-import { MarkerClusterGroup } from "leaflet.markercluster";
+import type { MarkerClusterGroup } from "leaflet.markercluster";
 import "leaflet.markercluster/dist/MarkerCluster.Default.css";
 import "./style.css";
 import countryConfigs from "../data/countries.json";
@@ -10,13 +10,12 @@ import { initFilters, passes, setCountry, resetFilters, closeFilters, toParams, 
 import { openPanel, closePanel, setPanelHandlers } from "./panel";
 import { parseHash, buildHash, shareUrlFor, adoptPathRoute, type Route } from "./router";
 import { fillQr } from "./qr";
-import { gpxFor, downloadFile, fileSafe } from "./gpx";
 import { fillRouteMap } from "./routemap";
-import { saveForOffline } from "./offline";
 import { renderClimbs, climbsPicture, type ClimbsView } from "./climbs";
 import { tripEntries, inTrip, toggleTrip, removeFromTrip, moveInTrip, clearTrip, setTrip, entriesFor, tripHash, renderTrip, type TripEntry } from "./trip";
-import { initList, setListData, refreshList, setActive, orderedPeaks, focusNearest } from "./list";
-import { esc, normalise, distanceKm } from "./util";
+import { initList, setListData, refreshList, setActive, orderedPeaks, focusNearest, showNearest } from "./list";
+import { countryFor } from "./nearme";
+import { esc, normalise, distanceKm, miniPhoto, downloadFile } from "./util";
 import { forecastSection, loadForecast } from "./forecast";
 import { areaOf, AREA_ORDER } from "./continents";
 import { height, distance } from "./units";
@@ -43,7 +42,7 @@ const map = L.map("map", {
 });
 L.control.zoom({ position: "bottomleft" }).addTo(map);
 
-L.tileLayer("https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png", {
+const topoLayer = L.tileLayer("https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png", {
   subdomains: "abc",
   crossOrigin: true, // so the offline cache can keep tiles you've viewed (the server allows it)
   maxZoom: 17,
@@ -51,11 +50,51 @@ L.tileLayer("https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png", {
   attribution:
     'Map data: &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, ' +
     '<a href="http://viewfinderpanoramas.org">SRTM</a> | Map style: &copy; <a href="https://opentopomap.org">OpenTopoMap</a> ' +
-    '(<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC-BY-SA</a>) | Borders: <a href="https://www.naturalearthdata.com">Natural Earth</a> | ' +
+    '(<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC-BY-SA</a>)',
+});
+// Satellite: Sentinel-2 cloudless by EOX (free, no key; 10 m per pixel, so sharp to about zoom 14).
+const satLayer = L.tileLayer("https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless-2021_3857/default/g/{z}/{y}/{x}.jpg", {
+  crossOrigin: true,
+  maxNativeZoom: 15,
+  maxZoom: 17,
+  noWrap: true,
+  attribution:
+    'Satellite: <a href="https://s2maps.eu">Sentinel-2 cloudless</a> by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2021, ' +
+    '<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>)',
+});
+map.attributionControl.addAttribution(
+  'Borders: <a href="https://www.naturalearthdata.com">Natural Earth</a> | ' +
     'UK and Irish hills: <a href="https://www.hills-database.co.uk">DoBIH</a> (CC BY 4.0) | ' +
     'Alpine prominence: <a href="https://registry.opendata.aws/copernicus-dem/">Copernicus DEM</a> (&copy; DLR, Airbus; EU/ESA) | ' +
     'Route grades: <a href="https://www.camptocamp.org">Camptocamp</a> (CC BY-SA)',
-}).addTo(map);
+);
+const BASE_KEY = "mountain-map-base-v1";
+let satellite = localStorage.getItem(BASE_KEY) === "satellite";
+(satellite ? satLayer : topoLayer).addTo(map);
+const BaseToggle = L.Control.extend({
+  onAdd() {
+    const b = L.DomUtil.create("button", "base-toggle") as HTMLButtonElement;
+    b.type = "button";
+    b.id = "base-toggle";
+    const label = () => {
+      b.textContent = satellite ? "Map view" : "Satellite view";
+      b.setAttribute("aria-label", satellite ? "Switch to the topographic map" : "Switch to satellite imagery");
+    };
+    label();
+    L.DomEvent.disableClickPropagation(b);
+    b.addEventListener("click", () => {
+      satellite = !satellite;
+      map.removeLayer(satellite ? topoLayer : satLayer);
+      (satellite ? satLayer : topoLayer).addTo(map);
+      document.body.classList.toggle("satellite", satellite);
+      localStorage.setItem(BASE_KEY, satellite ? "satellite" : "map");
+      label();
+    });
+    return b;
+  },
+});
+new BaseToggle({ position: "bottomleft" }).addTo(map);
+document.body.classList.toggle("satellite", satellite);
 
 // ---------- State ----------
 let currentIso: string | null = null;
@@ -95,16 +134,25 @@ function clusterIcon(c: { getChildCount(): number; getAllChildMarkers(): L.Marke
   });
 }
 
-const cluster = new MarkerClusterGroup({
-  showCoverageOnHover: false,
-  maxClusterRadius: 40,
-  disableClusteringAtZoom: 12,
-  spiderfyOnMaxZoom: true,
-  chunkedLoading: true,
-  iconCreateFunction: clusterIcon as never,
-});
+// The clustering plugin is loaded when the first country opens: the world map doesn't need it.
+let cluster: MarkerClusterGroup | null = null;
 // The plugin ships its own Leaflet typings, which don't line up with @types/leaflet; at runtime it is a normal layer.
-const clusterLayer = cluster as unknown as L.Layer;
+let clusterLayer: L.Layer | null = null;
+let clusterReady: Promise<void> | null = null;
+function ensureCluster(): Promise<void> {
+  clusterReady ??= import("leaflet.markercluster").then(({ MarkerClusterGroup }) => {
+    cluster = new MarkerClusterGroup({
+      showCoverageOnHover: false,
+      maxClusterRadius: 40,
+      disableClusteringAtZoom: 12,
+      spiderfyOnMaxZoom: true,
+      chunkedLoading: true,
+      iconCreateFunction: clusterIcon as never,
+    });
+    clusterLayer = cluster as unknown as L.Layer;
+  });
+  return clusterReady;
+}
 
 // ---------- Countries layer ----------
 const hasData = (iso: string) => configByIso.has(iso);
@@ -252,7 +300,7 @@ function boundsFor(iso: string): L.LatLngBounds | null {
 
 async function enterCountry(iso: string, bounds?: L.LatLngBounds | null, opts: { fit?: boolean } = { fit: true }) {
   map.closePopup();
-  const list = await loadMountains(iso);
+  const [list] = await Promise.all([loadMountains(iso), ensureCluster()]);
   if (currentIso !== iso) hidePeak({ sync: false });
   currentIso = iso;
   countriesLayer?.setStyle(baseStyle);
@@ -264,17 +312,18 @@ async function enterCountry(iso: string, bounds?: L.LatLngBounds | null, opts: {
   setCountry(list);
   renderMarkers(list);
   setListData(list);
-  if (!map.hasLayer(clusterLayer)) map.addLayer(clusterLayer);
+  if (clusterLayer && !map.hasLayer(clusterLayer)) map.addLayer(clusterLayer);
   document.body.classList.add("in-country");
   updateTitle();
   renderStatus();
+  changed();
 }
 
 function backToWorld() {
   hidePeak({ sync: false });
   closeFilters();
   currentIso = null;
-  map.removeLayer(clusterLayer);
+  if (clusterLayer) map.removeLayer(clusterLayer);
   countriesLayer?.setStyle(baseStyle);
   document.body.classList.remove("in-country");
   worldView(true);
@@ -282,6 +331,12 @@ function backToWorld() {
   setStatus("Click a highlighted country to explore its mountains.");
   renderCountries();
   syncUrl("push");
+  changed();
+}
+
+/** Tell optional parts (review mode) that the country or open peak changed. */
+function changed() {
+  document.dispatchEvent(new Event("mm:change"));
 }
 
 const isEstimated = (m: Mountain) => m.contentSource === "generated" || m.contentSource === "none";
@@ -312,6 +367,7 @@ function markerFor(m: Mountain): L.Marker {
 
 /** Show the markers that pass the filters: only the difference from what is on the map is added or removed. */
 function renderMarkers(list: Mountain[]) {
+  if (!cluster) return renderStatus();
   if (poolIso !== currentIso) {
     cluster.clearLayers();
     markerById.clear();
@@ -358,6 +414,7 @@ initFilters(() => {
 // every country's full data.
 const searchInput = document.getElementById("search") as HTMLInputElement;
 const results = document.getElementById("search-results") as HTMLUListElement;
+results.addEventListener("error", (e) => (e.target as HTMLElement).closest?.(".mini-photo")?.remove(), true);
 let activeIndex = -1;
 
 interface IndexRow {
@@ -368,6 +425,7 @@ interface IndexRow {
   heightM: number;
   heightFt?: number;
   difficulty?: Mountain["difficulty"];
+  photo?: Mountain["photo"];
 }
 let peakIndex: IndexRow[] | null = null;
 let indexTried = false;
@@ -440,6 +498,7 @@ function updateResults() {
       const country = configByIso.get(m.iso)?.name ?? m.iso;
       li.innerHTML =
         `<span class="dot ${m.difficulty ?? "none"}" aria-hidden="true"></span>` +
+        miniPhoto(m.photo ?? mountainsByIso.get(m.iso)?.find((x) => x.id === m.id)?.photo) +
         `<span class="name">${esc(m.name)}<span class="sr-only">, </span><span class="where">${esc(m.region ? `${m.region}, ${country}` : country)}</span></span>` +
         `<span class="sr-only">, </span><span class="meta">${height(m.heightM, m.heightFt)}<span class="sr-only">, </span><span class="df">${m.difficulty ? DIFFICULTY_NAME[m.difficulty] : "Not rated"}</span></span>`;
     }
@@ -495,7 +554,7 @@ function focusPeak(m: Mountain, opts: { focus?: boolean } = {}) {
   flyToVisible(L.latLng(m.lat, m.lon), Math.max(map.getZoom(), 13));
   const marker = markerById.get(m.id);
   map.once("moveend", () => {
-    if (marker) cluster.zoomToShowLayer(marker, () => undefined);
+    if (marker) cluster?.zoomToShowLayer(marker, () => undefined);
   });
 }
 
@@ -592,6 +651,7 @@ function showPeak(m: Mountain, opts: { push?: boolean; focus?: boolean; keepScro
       () => flashStatus(`Couldn't load the details for ${m.name}. Check your connection and try again.`),
     );
     if (opts.push !== false) syncUrl("push");
+    changed();
     return;
   }
   currentPeak = m;
@@ -615,6 +675,7 @@ function showPeak(m: Mountain, opts: { push?: boolean; focus?: boolean; keepScro
   drawRoute(m);
   updateTitle();
   if (opts.push !== false) syncUrl("push");
+  changed();
 }
 
 /** A GitHub issue form with this peak filled in (.github/ISSUE_TEMPLATE/peak-problem.yml). */
@@ -713,7 +774,8 @@ window.addEventListener("beforeprint", () => void fillRouteMap(document.getEleme
 const pageUrlOf = (m: Mountain) => shareUrlFor({ iso: m.id.split("-")[0], peakId: m.id, params: new URLSearchParams() });
 document.getElementById("panel-body")!.addEventListener("click", (e) => {
   if (!currentPeak || !(e.target as HTMLElement).closest("button[data-gpx]")) return;
-  downloadFile(`${fileSafe(currentPeak.name)}.gpx`, "application/gpx+xml", gpxFor(currentPeak.name, [currentPeak], pageUrlOf));
+  const m = currentPeak;
+  void import("./gpx").then(({ gpxFor, fileSafe }) => downloadFile(`${fileSafe(m.name)}.gpx`, "application/gpx+xml", gpxFor(m.name, [m], pageUrlOf)));
 });
 
 function tripControl(m: Mountain): string {
@@ -898,7 +960,8 @@ tripBody.addEventListener("click", async (e) => {
     }))];
     offBtn.disabled = true;
     say("Saving for offline…");
-    saveForOffline(peaks, dataUrls, (done, total) => say(`Saving map for offline… ${done} of ${total}`))
+    import("./offline")
+      .then(({ saveForOffline }) => saveForOffline(peaks, dataUrls, (done, total) => say(`Saving map for offline… ${done} of ${total}`)))
       .then((r) =>
         say(
           `Saved for offline on this device: ${peaks.length} ${peaks.length === 1 ? "peak" : "peaks"} and ${r.tiles} map tiles around ${peaks.length === 1 ? "its route" : "their routes"}` +
@@ -915,7 +978,11 @@ tripBody.addEventListener("click", async (e) => {
       )
       .finally(() => (offBtn.disabled = false));
   } else if (act === "gpx") {
-    if (tripPeaks.length) downloadFile(`mountain-map-trip-${new Date().toISOString().slice(0, 10)}.gpx`, "application/gpx+xml", gpxFor("Mountain Map trip", tripPeaks, pageUrlOf));
+    const peaks = tripPeaks;
+    if (peaks.length)
+      void import("./gpx").then(({ gpxFor }) =>
+        downloadFile(`mountain-map-trip-${new Date().toISOString().slice(0, 10)}.gpx`, "application/gpx+xml", gpxFor("Mountain Map trip", peaks, pageUrlOf)),
+      );
   } else if (act === "print") {
     document.body.classList.add("printing-trip");
     window.addEventListener("afterprint", () => document.body.classList.remove("printing-trip"), { once: true });
@@ -1101,6 +1168,7 @@ function hidePeak(opts: { sync?: boolean } = {}) {
   closePanel();
   updateTitle();
   if (opts.sync !== false) syncUrl("push");
+  changed();
 }
 setPanelHandlers({ onClose: () => hidePeak(), onStep: stepPeak });
 
@@ -1394,6 +1462,52 @@ document.getElementById("legend")!.innerHTML =
 
 
 // Expose a tiny hook for automated checks.
+// "Peaks near me": find you, open your country (or the nearest with data) and list its peaks by distance.
+let hereMarker: L.CircleMarker | null = null;
+document.getElementById("near-me")!.addEventListener("click", () => {
+  if (!("geolocation" in navigator)) return flashStatus("This browser can't share your location.");
+  setStatus("Finding your location…");
+  navigator.geolocation.getCurrentPosition(
+    async (pos) => {
+      const here = { lat: pos.coords.latitude, lon: pos.coords.longitude };
+      const features = (countriesLayer?.toGeoJSON() as GeoJSON.FeatureCollection | undefined)?.features ?? [];
+      const pick = countryFor(here, features, hasData);
+      if (!pick) return flashStatus("Couldn't work out which country you're in.");
+      await enterCountry(pick.iso, null, { fit: false });
+      syncUrl("push");
+      hereMarker?.remove();
+      hereMarker = L.circleMarker([here.lat, here.lon], { radius: 8, color: "#fff", weight: 3, fillColor: "#2563eb", fillOpacity: 1, interactive: false })
+        .bindTooltip("You are here", { permanent: false })
+        .addTo(map);
+      const nearest = [...orderedPeaks()].sort((a, b) => distanceKm(here, a) - distanceKm(here, b)).slice(0, 8);
+      const b = L.latLngBounds([[here.lat, here.lon], ...nearest.map((m) => [m.lat, m.lon] as L.LatLngTuple)]);
+      map.fitBounds(b, { ...viewPadding(), maxZoom: 11 });
+      showNearest(here);
+      const name = configByIso.get(pick.iso)?.name ?? pick.iso;
+      flashStatus(pick.inside ? `Peaks in ${name}, nearest first.` : `No mountain data where you are yet. The nearest country with data is ${name}; its peaks are listed nearest first.`);
+    },
+    (err) =>
+      flashStatus(
+        err.code === err.PERMISSION_DENIED ? "Location not allowed. Allow location for this site to find peaks near you." : "Couldn't find your location. Try again outdoors or with Wi-Fi on.",
+      ),
+    { enableHighAccuracy: false, timeout: 15000, maximumAge: 300000 },
+  );
+});
+
+// Review mode for checking the content: loaded only when the address has ?review.
+if (new URLSearchParams(location.search).has("review"))
+  void import("./review").then(({ initReview }) =>
+    initReview({
+      iso: () => currentIso,
+      peak: () => currentPeak,
+      peaks: () => (currentIso ? mountainsByIso.get(currentIso) ?? [] : []),
+      open: (m) => {
+        focusPeak(m);
+        syncUrl("push");
+      },
+    }),
+  );
+
 (window as unknown as { mountainMap: unknown }).mountainMap = { map, enterCountry, backToWorld, markerById, configByIso };
 
 adoptPathRoute(); // opened from a peak or country page (/p/<id>/, /c/<ISO>/)

@@ -45,14 +45,7 @@ export function gpxFor(title: string, peaks: Mountain[], linkFor: (m: Mountain) 
 }
 
 /** Save text or a picture as a file. */
-export function downloadFile(name: string, type: string, data: string | Blob) {
-  const url = URL.createObjectURL(new Blob([data], { type }));
-  const a = Object.assign(document.createElement("a"), { href: url, download: name });
-  document.body.appendChild(a);
-  a.click();
-  a.remove();
-  setTimeout(() => URL.revokeObjectURL(url), 1000);
-}
+export { downloadFile } from "./util";
 
 export const fileSafe = (s: string) =>
   s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^A-Za-z0-9]+/g, "-").replace(/^-|-$/g, "").toLowerCase() || "peaks";

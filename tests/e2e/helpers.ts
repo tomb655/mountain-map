@@ -2,7 +2,7 @@ import type { Page } from "@playwright/test";
 
 /** Map tiles and the forecast come from other sites: answer them locally so tests are fast and steady. */
 export async function stubOutside(page: Page) {
-  await page.route(/tile\.opentopomap\.org/, (r) =>
+  await page.route(/tile\.opentopomap\.org|tiles\.maps\.eox\.at/, (r) =>
     r.fulfill({
       status: 200,
       contentType: "image/png",

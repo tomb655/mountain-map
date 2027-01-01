@@ -33,10 +33,31 @@ export function maxHoursOf(v: string | number | null | undefined): number | null
  * A Commons thumbnail when the data's thumb is the full-size file. Commons only serves its standard
  * widths (e.g. 500 and 960; 640 is refused), so stick to those.
  */
-export function thumbUrl(p: Photo, width: 500 | 960 = 500): string {
+export function thumbUrl(p: Photo, width: 120 | 250 | 500 | 960 = 500): string {
+  // Commons serves thumbnails only at its standard widths (120, 250, 500, 960…; 640 fails).
+  // The data's own thumbnail is the 500 px one: use it as given.
+  if (width === 500 && p.thumb && p.thumb !== p.url) return p.thumb;
+  const orig = p.url?.match(/^(https:\/\/upload\.wikimedia\.org\/wikipedia\/commons)\/([0-9a-f])\/([0-9a-f]{2})\/([^/?#]+)$/);
+  if (orig && !/\.(svg|tiff?)$/i.test(orig[4])) return `${orig[1]}/thumb/${orig[2]}/${orig[3]}/${orig[4]}/${width}px-${orig[4]}`;
   const src = p.thumb || p.url;
-  const m = src.match(/^(https:\/\/upload\.wikimedia\.org\/wikipedia\/commons)\/([0-9a-f])\/([0-9a-f]{2})\/([^/?#]+)$/);
-  if (!m || /\.(svg|tiff?)$/i.test(m[4])) return src;
-  return `${m[1]}/thumb/${m[2]}/${m[3]}/${m[4]}/${width}px-${m[4]}`;
+  // Already a thumbnail: ask for the width wanted.
+  if (/^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\/thumb\/.+\/\d+px-[^/]+$/.test(src)) return src.replace(/\/\d+px-([^/]+)$/, `/${width}px-$1`);
+  return src;
 }
 
+/** A small square picture of the peak for lists, or "" when it has no photo. */
+export function miniPhoto(p: Photo | undefined): string {
+  if (!p?.url || !/^https:\/\//.test(p.url)) return "";
+  return `<img class="mini-photo" src="${esc(thumbUrl(p, 120))}" alt="" loading="lazy" decoding="async" width="40" height="40" />`;
+}
+
+
+/** Save a file from the page (GPX, the climbs picture, review notes). */
+export function downloadFile(name: string, type: string, data: string | Blob) {
+  const url = URL.createObjectURL(new Blob([data], { type }));
+  const a = Object.assign(document.createElement("a"), { href: url, download: name });
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}

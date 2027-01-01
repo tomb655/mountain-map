@@ -1,5 +1,6 @@
 import { test, expect } from "@playwright/test";
 import { stubOutside, fresh } from "./helpers";
+import { readFileSync } from "node:fs";
 
 test.beforeEach(async ({ page }) => {
   await fresh(page);
@@ -382,4 +383,78 @@ test("save a trip for offline: data and map tiles go into the offline cache", as
   expect(counts.t).toBeGreaterThan(20);
   expect(counts.d).toContain("GB.lite.json");
   expect(counts.d.some((f) => /^GB\.details-\d+\.json$/.test(f!))).toBe(true);
+});
+
+test("review mode: mark peaks, move on to the next, and download the notes", async ({ page }) => {
+  await page.goto("/?review#/GB");
+  const bar = page.getByRole("region", { name: "Checking peaks" });
+  await expect(bar).toContainText("0 of 303 checked");
+  await bar.getByRole("button", { name: "Start ›" }).click();
+  await expect(page.locator("#panel-title")).toHaveText("Ben Nevis [Beinn Nibheis]");
+  await bar.getByRole("button", { name: "✓ Looks right" }).click();
+  await expect(page.locator("#panel-title")).not.toHaveText("Ben Nevis [Beinn Nibheis]");
+  await bar.getByLabel("Note").fill("Start is at the visitor centre, not the car park");
+  await bar.getByRole("button", { name: "✗ Needs fixing" }).click();
+  await expect(bar).toContainText("2 of 303 checked, 1 need fixing");
+  const download = page.waitForEvent("download");
+  await bar.getByRole("button", { name: "Download notes" }).click();
+  const file = await (await download).path();
+  const notes = JSON.parse(readFileSync(file, "utf8"));
+  expect(notes.needsFixing).toBe(1);
+  expect(notes.peaks[0]).toMatchObject({ verdict: "needs-fixing", note: "Start is at the visitor centre, not the car park" });
+  await bar.getByRole("button", { name: "Stop checking" }).click();
+  await expect(bar).toHaveCount(0);
+  await expect(page).not.toHaveURL(/review/);
+});
+
+test("a peak says when to start today to be down before dark", async ({ page }) => {
+  await page.clock.setFixedTime(new Date("2026-06-21T08:00:00Z"));
+  await page.goto("/#/GB/GB-278");
+  const row = page.locator(".fact").filter({ hasText: "Start by today" });
+  await expect(row).toContainText(/12:1\d to be down an hour before sunset \(22:1\d\)/);
+});
+
+test("peak photos show small in the list and search, and on the printed card", async ({ page }) => {
+  await page.goto("/#/SI");
+  await page.locator("#list-btn").click();
+  await expect(page.locator("#list-items img.mini-photo").first()).toHaveAttribute("src", /\/120px-/);
+  await page.locator("#search").fill("Trig");
+  await expect(page.locator("#search-results img.mini-photo").first()).toBeVisible();
+  await page.goto("/#/GB/GB-519");
+  await page.emulateMedia({ media: "print" });
+  await expect(page.locator(".peak-photo img")).toBeVisible();
+});
+
+test("peaks near me: opens your country and lists its peaks nearest first", async ({ page, context }) => {
+  await context.grantPermissions(["geolocation"]);
+  await context.setGeolocation({ latitude: 46.37, longitude: 13.84 }); // Bohinj, Slovenia
+  await page.goto("/");
+  await page.getByRole("button", { name: "Peaks near me" }).click();
+  await expect(page).toHaveURL(/#\/SI/);
+  await expect(page.locator("#list-sort")).toHaveValue("distance");
+  await expect(page.locator("#list-items .rg").first()).toContainText("km away");
+});
+
+test("the offline cache also keeps the parts loaded later (clustering, translations)", async ({ page }) => {
+  await page.goto("/");
+  await page.evaluate(() => navigator.serviceWorker.ready);
+  await expect
+    .poll(() =>
+      page.evaluate(async () => {
+        const shell = (await caches.keys()).find((n) => n.startsWith("shell-"));
+        return shell ? (await (await caches.open(shell)).keys()).map((r) => r.url.split("/").pop()!) : [];
+      }),
+    )
+    .toEqual(expect.arrayContaining([expect.stringMatching(/^i18n-words-.*\.js$/), expect.stringMatching(/^src-.*\.js$/)]));
+});
+
+test("the map can switch to satellite and back, and remembers it", async ({ page }) => {
+  await page.goto("/#/SI");
+  await page.getByRole("button", { name: "Switch to satellite imagery" }).click();
+  await expect(page.locator("img.leaflet-tile[src*='tiles.maps.eox.at']").first()).toBeAttached();
+  await expect(page.locator(".leaflet-control-attribution")).toContainText("Sentinel-2 cloudless");
+  await page.reload();
+  await expect(page.getByRole("button", { name: "Switch to the topographic map" })).toBeVisible();
+  await page.getByRole("button", { name: "Switch to the topographic map" }).click();
+  await expect(page.locator("img.leaflet-tile[src*='opentopomap']").first()).toBeAttached();
 });

@@ -1,9 +1,9 @@
 // Offline support. Keeps what you've already used so the site works on the hill with no signal:
 // - the page and its scripts: network first, saved copy when offline;
 // - country and peak data: saved copy straight away, refreshed in the background;
-// - map tiles you've looked at: saved copy first (at most MAX_TILES, oldest dropped first).
+// - map and satellite tiles you've looked at: saved copy first (at most MAX_TILES, oldest dropped first).
 // Nothing is downloaded in advance, and the forecast is never cached.
-const VERSION = "v4";
+const VERSION = "v5";
 const SHELL = `shell-${VERSION}`;
 const DATA = `data-${VERSION}`;
 const TILES = `tiles-${VERSION}`;
@@ -21,7 +21,14 @@ self.addEventListener("install", (event) => {
       await shell.put(root, res.clone());
       const html = await res.text();
       const assets = [...html.matchAll(/(?:src|href)="([^"]+\.(?:js|css|webmanifest|png|svg))"/g)].map((m) => new URL(m[1], root).href);
-      await shell.addAll([...new Set(assets)].filter((u) => u.startsWith(self.location.origin)));
+      const own = [...new Set(assets)].filter((u) => u.startsWith(self.location.origin));
+      await shell.addAll(own);
+      // Parts the page loads later (clustering, translations, GPX…) are named inside its scripts: save those too.
+      for (const js of own.filter((u) => u.endsWith(".js"))) {
+        const text = await (await shell.match(js))?.text();
+        const later = [...(text ?? "").matchAll(/["'`]\.\/([\w.-]+\.js)["'`]/g)].map((m) => new URL(m[1], js).href);
+        await shell.addAll([...new Set(later)].filter((u) => !own.includes(u))).catch(() => undefined);
+      }
       const data = await caches.open(DATA);
       await data.add(new URL("geo/countries.web.geojson", root).href).catch(() => undefined);
       await self.skipWaiting();
@@ -44,7 +51,7 @@ self.addEventListener("fetch", (event) => {
   if (req.method !== "GET") return;
   const url = new URL(req.url);
 
-  if (url.hostname.endsWith("tile.opentopomap.org")) {
+  if (url.hostname.endsWith("tile.opentopomap.org") || url.hostname === "tiles.maps.eox.at") {
     event.respondWith(tile(req));
     return;
   }
