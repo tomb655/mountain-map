@@ -38,6 +38,10 @@ nav.addEventListener("click", (e) => {
 // Quick actions: copy buttons and the units toggle.
 body.addEventListener("click", async (e) => {
   const t = e.target as HTMLElement;
+  if (t.closest("button[data-print]")) {
+    window.print();
+    return;
+  }
   const copy = t.closest<HTMLButtonElement>("button[data-copy]");
   if (copy) {
     const text = copy.dataset.copy!;
@@ -138,7 +142,9 @@ export function openPanel(m: Mountain, ctx: PanelContext, opts: { focus?: boolea
       ${a(gmaps, "Google Maps")}
       <button type="button" class="act" data-copy="${esc(coords)}" title="Copy ${esc(coords)}">Copy coordinates</button>
       <button type="button" class="act" data-copy="${esc(ctx.shareUrl)}" data-share="1">Copy link</button>
+      <button type="button" class="act" data-print="1">Print route card</button>
     </div>
+    <p class="print-only print-link">Online: ${esc(ctx.shareUrl)}<br>Printed ${esc(new Date().toLocaleDateString(undefined, { day: "numeric", month: "long", year: "numeric" }))} from Mountain Map. Check conditions and a mountain forecast before you go.</p>
 
     <div class="disclaimer" role="note">
       ${disclaimer}
@@ -207,7 +213,7 @@ export function openPanel(m: Mountain, ctx: PanelContext, opts: { focus?: boolea
 
     ${ctx.extraSection ?? ""}
 
-    <section>
+    <section class="links-section">
       <h3>Links</h3>
       ${
         m.links?.length
