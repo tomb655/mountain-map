@@ -49,6 +49,7 @@ for (const iso of isos) {
     gearNeeded: m.gearNeeded,
     normalRoute: { typicalHours: m.normalRoute?.typicalHours ?? "", ascentM: m.normalRoute?.ascentM ?? null, distanceKm: m.normalRoute?.distanceKm ?? null },
     ...(m.photo ? { photo: { url: m.photo.url, thumb: m.photo.thumb } } : {}), // credit stays in the details record
+    ...(m.checkedOn ? { checkedOn: m.checkedOn } : {}),
     detail: chunkOf.get(m.id),
   }));
   // Remove chunks left over from an earlier, larger split.

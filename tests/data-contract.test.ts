@@ -72,6 +72,7 @@ for (const c of countries.filter((x) => x.split)) {
       if (!chunks.has(m.detail)) chunks.set(m.detail, JSON.parse(readFileSync(new URL(`${c.iso}.details-${m.detail}.json`, dir), "utf8")));
       const full = chunks.get(m.detail)![m.id] as { normalRoute?: Record<string, unknown> } | undefined;
       if (!full) p(`not in ${c.iso}.details-${m.detail}.json`);
+      if (full && ((full as { checkedOn?: string }).checkedOn ?? null) !== (m.checkedOn ?? null)) p("lite checkedOn differs from the full record");
       const fp = (full as { photo?: { url: string; thumb: string } } | undefined)?.photo;
       if (full && (fp?.url ?? null) !== (m.photo?.url ?? null)) p("lite photo.url differs from the full record");
       if (full && (fp?.thumb ?? null) !== (m.photo?.thumb ?? null)) p("lite photo.thumb differs from the full record");
@@ -82,5 +83,16 @@ for (const c of countries.filter((x) => x.split)) {
       }
     }
     assert.deepEqual(problems, []);
+  });
+}
+
+// checkedOn: the date the owner marked a peak "Looks right" in review mode (scripts/import-checks.js).
+const isDay = (s: unknown) => typeof s === "string" && /^\d{4}-\d{2}-\d{2}$/.test(s) && new Date(s + "T00:00:00Z").toISOString().slice(0, 10) === s;
+for (const f of files) {
+  test(`${f}: checkedOn is a valid date`, () => {
+    const bad = (JSON.parse(readFileSync(new URL(f, dir), "utf8")) as { id: string; checkedOn?: unknown }[])
+      .filter((m) => m.checkedOn !== undefined && !isDay(m.checkedOn))
+      .map((m) => `${m.id}: ${JSON.stringify(m.checkedOn)}`);
+    assert.deepEqual(bad.slice(0, 10), []);
   });
 }

@@ -271,6 +271,7 @@ Keep the rule from the original brief: **ask before adding any paid service or A
   6. Run `node scripts/build-index.js` to refresh `public/data/index.json` (site-wide search, with `photo {url, thumb}` where a peak has one) and each country's `peakCount`.
   7. Run `node scripts/split-country.js` for countries marked `"split": true` (11 countries): it writes `<ISO>.lite.json` (including `normalRoute.typicalHours`, `ascentM` and `distanceKm` for the filters, and `photo {url, thumb}` for list thumbnails) and `<ISO>.details-<n>.json` for faster first loads.
   8. Run `npm test` on the result.
+  - **Owner checks:** `node scripts/import-checks.js mountain-map-checks-*.json` imports the review-mode notes file. It keeps each peak's latest verdict in `data/checks.json`, sets `checkedOn` (YYYY-MM-DD) on "looks-right" peaks in the full record, details chunks and lite row (build-country.js re-applies it on rebuilds), and lists "needs-fixing" peaks with their notes as fix requests.
 - **Still to do:**
   - Tanzania was downloading when this was written.
   - Candidate next countries: Kenya, Iran, Kyrgyzstan, Pakistan, India, the Andes, North America. Each needs a config and presets.

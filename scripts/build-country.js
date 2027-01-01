@@ -97,6 +97,8 @@ async function main() {
   const wiki = readJson(p("data/links", `${iso}.wikipedia.json`), {});
   const c2c = readJson(p("data/links", `${iso}.camptocamp.json`), {});
   const photos = readJson(p("data/links", `${iso}.photos.json`), {});
+  // The owner's review verdicts, imported by scripts/import-checks.js.
+  const checks = readJson(p("data", "checks.json"), {});
   const usedContent = new Set();
   const routes = readJson(p("data/routes", `${iso}.json`), {});
   // Route lines live in the git-ignored cache (written by estimate-routes.js): join them back on.
@@ -174,6 +176,7 @@ async function main() {
     for (const l of mountain.links) l.kind ??= linkKind(l);
     // One freely licensed Commons photo (public domain, CC0 or CC BY), from fetch-commons-photos.js.
     if (photos[id]) mountain.photo = photos[id];
+    if (checks[id]?.verdict === "looks-right") mountain.checkedOn = checks[id].checkedOn;
     mountain.gearNeeded = gearNeeded(mountain);
     return mountain;
   });
