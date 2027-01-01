@@ -1,0 +1,2407 @@
+{
+  "_meta": {
+    "generated": "2027-01-01",
+    "method": "Cheapest route on OpenStreetMap paths (weighted for SAC grade) from the summit to the nearest road open to cars, lift station or railway station; out and back. Ascent from Copernicus DEM GLO-90 with the surveyed summit height.",
+    "attribution": "© OpenStreetMap contributors (ODbL); Copernicus DEM GLO-90 (© DLR, Airbus; EU/ESA)"
+  },
+  "PE-osm272369115": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Cajapampa",
+      "place": "village",
+      "km": 9.1
+    }
+  },
+  "PE-osm365119592": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Tumpa",
+      "place": "village",
+      "km": 8.9
+    }
+  },
+  "PE-osm806210817": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Huayllapa",
+      "place": "village",
+      "km": 14.5
+    }
+  },
+  "PE-osm805894312": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Queropalca",
+      "place": "village",
+      "km": 12.7
+    }
+  },
+  "PE-osm1503674404": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Queropalca",
+      "place": "village",
+      "km": 13.4
+    }
+  },
+  "PE-osm1503674397": {
+    "status": "ok",
+    "oneWayKm": 16.82,
+    "distanceKm": 33.6,
+    "ascentM": 2891,
+    "startElevationM": 3542,
+    "start": {
+      "kind": "road",
+      "name": "Circuito de Huayhuash",
+      "parking": "",
+      "lat": -10.35837,
+      "lon": -76.99946
+    },
+    "offPathM": 1235,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Huayllapa",
+      "place": "village",
+      "km": 0.3
+    }
+  },
+  "PE-osm1728615859": {
+    "status": "ok",
+    "oneWayKm": 4.8,
+    "distanceKm": 9.6,
+    "ascentM": 1259,
+    "startElevationM": 5166,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -15.54686,
+      "lon": -72.69928
+    },
+    "offPathM": 16,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Mauca Llacta",
+      "place": "village",
+      "km": 14
+    }
+  },
+  "PE-osm258083730": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Mauca Llacta",
+      "place": "village",
+      "km": 11.1
+    }
+  },
+  "PE-osm778174887": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Huandoy",
+      "place": "village",
+      "km": 8.8
+    }
+  },
+  "PE-osm778174882": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Rayan",
+      "place": "village",
+      "km": 8.7
+    }
+  },
+  "PE-osm778174878": {
+    "status": "ok",
+    "oneWayKm": 4.55,
+    "distanceKm": 9.1,
+    "ascentM": 1529,
+    "startElevationM": 4620,
+    "start": {
+      "kind": "lift",
+      "name": "Andén Salida",
+      "parking": "",
+      "lat": -9.03311,
+      "lon": -77.62593
+    },
+    "offPathM": 1243,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Huaripampa",
+      "place": "village",
+      "km": 11.7
+    }
+  },
+  "PE-osm778174863": {
+    "status": "ok",
+    "oneWayKm": 5.34,
+    "distanceKm": 10.7,
+    "ascentM": 1404,
+    "startElevationM": 4620,
+    "start": {
+      "kind": "lift",
+      "name": "Andén Salida",
+      "parking": "",
+      "lat": -9.03311,
+      "lon": -77.62593
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Huaripampa",
+      "place": "village",
+      "km": 11.7
+    }
+  },
+  "PE-osm818372628": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Jato",
+      "place": "village",
+      "km": 10.9
+    }
+  },
+  "PE-osm6053065583": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Jato",
+      "place": "village",
+      "km": 8.4
+    }
+  },
+  "PE-osm5351138556": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Jato",
+      "place": "village",
+      "km": 13.1
+    }
+  },
+  "PE-osm5351138555": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Jauna",
+      "place": "village",
+      "km": 12.9
+    }
+  },
+  "PE-osm7733028947": {
+    "status": "ok",
+    "oneWayKm": 20.54,
+    "distanceKm": 41.1,
+    "ascentM": 2652,
+    "startElevationM": 3626,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -9.66443,
+      "lon": -77.44599
+    },
+    "offPathM": 1433,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Huaripampa",
+      "place": "village",
+      "km": 2.1
+    }
+  },
+  "PE-osm968360881": {
+    "status": "ok",
+    "oneWayKm": 9.71,
+    "distanceKm": 19.4,
+    "ascentM": 1992,
+    "startElevationM": 4428,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -13.8403,
+      "lon": -71.18726
+    },
+    "offPathM": 1230,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kumuncancha",
+      "place": "village",
+      "km": 22.3
+    }
+  },
+  "PE-osm977762059": {
+    "status": "ok",
+    "oneWayKm": 8.74,
+    "distanceKm": 17.5,
+    "ascentM": 1559,
+    "startElevationM": 4428,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -13.8403,
+      "lon": -71.18726
+    },
+    "offPathM": 1429,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kumuncancha",
+      "place": "village",
+      "km": 22.3
+    }
+  },
+  "PE-osm805875402": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Huaripampa",
+      "place": "village",
+      "km": 11.1
+    }
+  },
+  "PE-osm805891279": {
+    "status": "ok",
+    "oneWayKm": 3.92,
+    "distanceKm": 7.8,
+    "ascentM": 971,
+    "startElevationM": 4575,
+    "start": {
+      "kind": "road",
+      "name": "AN-106",
+      "parking": "",
+      "lat": -9.04332,
+      "lon": -77.59735
+    },
+    "offPathM": 169,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Huaripampa",
+      "place": "village",
+      "km": 9.3
+    }
+  },
+  "PE-osm806208680": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Queropalca",
+      "place": "village",
+      "km": 15.8
+    }
+  },
+  "PE-osm1513558329": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Mallas",
+      "place": "village",
+      "km": 15.5
+    }
+  },
+  "PE-osm786998062": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Honcopampa",
+      "place": "village",
+      "km": 15.9
+    }
+  },
+  "PE-osm775802435": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Honcopampa",
+      "place": "village",
+      "km": 13.1
+    }
+  },
+  "PE-osm1513544185": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Antasco",
+      "place": "village",
+      "km": 12.8
+    }
+  },
+  "PE-osm253906272": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Mocca",
+      "place": "village",
+      "km": 19.5
+    }
+  },
+  "PE-osm690170321": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Manchayhuaycco",
+      "place": "village",
+      "km": 12.5
+    }
+  },
+  "PE-osm993042766": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Manchayhuaycco",
+      "place": "village",
+      "km": 7.4
+    }
+  },
+  "PE-osm2670772903": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Playa Sahuayaco",
+      "place": "village",
+      "km": 9.4
+    }
+  },
+  "PE-osm805889277": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Huancarhuaz",
+      "place": "village",
+      "km": 9.7
+    }
+  },
+  "PE-osm805870881": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Hualcayan",
+      "place": "village",
+      "km": 12.9
+    }
+  },
+  "PE-osm805876667": {
+    "status": "ok",
+    "oneWayKm": 14,
+    "distanceKm": 28,
+    "ascentM": 3140,
+    "startElevationM": 3203,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -9.32236,
+      "lon": -77.54911
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Vicos",
+      "place": "village",
+      "km": 0.8
+    }
+  },
+  "PE-osm818348971": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Cullhuash",
+      "place": "village",
+      "km": 13.1
+    }
+  },
+  "PE-osm786964127": {
+    "status": "ok",
+    "oneWayKm": 16.56,
+    "distanceKm": 33.1,
+    "ascentM": 2447,
+    "startElevationM": 3843,
+    "start": {
+      "kind": "road",
+      "name": "AN-739",
+      "parking": "",
+      "lat": -9.47992,
+      "lon": -77.44829
+    },
+    "offPathM": 1302,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Llupa",
+      "place": "village",
+      "km": 5.1
+    }
+  },
+  "PE-osm786964137": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Honcopampa",
+      "place": "village",
+      "km": 10.2
+    }
+  },
+  "PE-osm818387867": {
+    "status": "ok",
+    "oneWayKm": 5.89,
+    "distanceKm": 11.8,
+    "ascentM": 2097,
+    "startElevationM": 3821,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -9.49798,
+      "lon": -77.45168
+    },
+    "offPathM": 1339,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Llupa",
+      "place": "village",
+      "km": 3.4
+    }
+  },
+  "PE-osm805882984": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Señor de Mayo de Catay",
+      "place": "village",
+      "km": 9.9
+    }
+  },
+  "PE-osm2669784039": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Mallma",
+      "place": "village",
+      "km": 14.9
+    }
+  },
+  "PE-osm2669802383": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Mallma",
+      "place": "village",
+      "km": 17.2
+    }
+  },
+  "PE-osm977789086": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kumuncancha",
+      "place": "village",
+      "km": 17.1
+    }
+  },
+  "PE-osm818414250": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Huaripampa",
+      "place": "village",
+      "km": 10
+    }
+  },
+  "PE-osm818413975": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Huaripampa",
+      "place": "village",
+      "km": 13
+    }
+  },
+  "PE-osm805892013": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Yuco",
+      "place": "village",
+      "km": 10.6
+    }
+  },
+  "PE-osm805892948": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Yuco",
+      "place": "village",
+      "km": 8.3
+    }
+  },
+  "PE-osm9239940073": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Huaripampa",
+      "place": "village",
+      "km": 11
+    }
+  },
+  "PE-osm12887913794": {
+    "status": "ok",
+    "oneWayKm": 18.37,
+    "distanceKm": 36.7,
+    "ascentM": 2735,
+    "startElevationM": 3597,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -8.99185,
+      "lon": -77.54284
+    },
+    "offPathM": 1395,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Huaripampa",
+      "place": "village",
+      "km": 2.2
+    }
+  },
+  "PE-osm2669784033": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Pallquella",
+      "place": "hamlet",
+      "km": 10.7
+    }
+  },
+  "PE-osm2670314664": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Marcapata",
+      "place": "village",
+      "km": 17.8
+    }
+  },
+  "PE-osm2669446976": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Marcapata",
+      "place": "village",
+      "km": 19.6
+    }
+  },
+  "PE-osm9239882563": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Pomabamba",
+      "place": "town",
+      "km": 15.2
+    }
+  },
+  "PE-osm13694951597": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Pomabamba",
+      "place": "town",
+      "km": 16
+    }
+  },
+  "PE-osm4349729782": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Amapampa",
+      "place": "village",
+      "km": 13.6
+    }
+  },
+  "PE-osm353173770": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Koruhuara",
+      "place": "village",
+      "km": 5.6
+    }
+  },
+  "PE-osm1740686863": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Huancarhuaz",
+      "place": "village",
+      "km": 21
+    }
+  },
+  "PE-osm805874312": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Huancarhuaz",
+      "place": "village",
+      "km": 14.5
+    }
+  },
+  "PE-osm806207718": {
+    "status": "ok",
+    "oneWayKm": 25.2,
+    "distanceKm": 50.4,
+    "ascentM": 3799,
+    "startElevationM": 3597,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -8.99185,
+      "lon": -77.54284
+    },
+    "offPathM": 1412,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Pampacocha",
+      "place": "village",
+      "km": 25.4
+    }
+  },
+  "PE-osm1740686864": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Huancarhuaz",
+      "place": "village",
+      "km": 20.9
+    }
+  },
+  "PE-osm805874791": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Chalhua",
+      "place": "village",
+      "km": 9.5
+    }
+  },
+  "PE-osm253904849": {
+    "status": "ok",
+    "oneWayKm": 15.06,
+    "distanceKm": 30.1,
+    "ascentM": 2034,
+    "startElevationM": 4125,
+    "start": {
+      "kind": "road",
+      "name": "AR-116",
+      "parking": "",
+      "lat": -16.17505,
+      "lon": -71.4367
+    },
+    "offPathM": 35,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Horno Chico",
+      "place": "village",
+      "km": 10.2
+    }
+  },
+  "PE-osm1728615861": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Pinchollo",
+      "place": "village",
+      "km": 12.8
+    }
+  },
+  "PE-osm806208511": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Cajatambo",
+      "place": "town",
+      "km": 21.9
+    }
+  },
+  "PE-osm805879385": {
+    "status": "ok",
+    "oneWayKm": 15.18,
+    "distanceKm": 30.4,
+    "ascentM": 2386,
+    "startElevationM": 3969,
+    "start": {
+      "kind": "road",
+      "name": "HU-1144",
+      "parking": "",
+      "lat": -10.30879,
+      "lon": -76.79949
+    },
+    "offPathM": 1276,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Cajatambo",
+      "place": "town",
+      "km": 27.9
+    }
+  },
+  "PE-osm13136411493": {
+    "status": "ok",
+    "oneWayKm": 12.93,
+    "distanceKm": 25.9,
+    "ascentM": 1792,
+    "startElevationM": 3969,
+    "start": {
+      "kind": "road",
+      "name": "HU-1144",
+      "parking": "",
+      "lat": -10.30879,
+      "lon": -76.79949
+    },
+    "offPathM": 929,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Cajatambo",
+      "place": "town",
+      "km": 27.9
+    }
+  },
+  "PE-osm5351187592": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Cajatambo",
+      "place": "town",
+      "km": 17.6
+    }
+  },
+  "PE-osm5351187593": {
+    "status": "ok",
+    "oneWayKm": 16.02,
+    "distanceKm": 32,
+    "ascentM": 2154,
+    "startElevationM": 3542,
+    "start": {
+      "kind": "road",
+      "name": "Circuito de Huayhuash",
+      "parking": "",
+      "lat": -10.35837,
+      "lon": -76.99946
+    },
+    "offPathM": 916,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Cajatambo",
+      "place": "town",
+      "km": 12.7
+    }
+  },
+  "PE-osm5351179462": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Cajatambo",
+      "place": "town",
+      "km": 22.4
+    }
+  },
+  "PE-osm2670772901": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Huancacalle",
+      "place": "village",
+      "km": 19.7
+    }
+  },
+  "PE-osm2670792386": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Huancacalle",
+      "place": "village",
+      "km": 17.6
+    }
+  },
+  "PE-osm352708448": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Miraflores",
+      "place": "village",
+      "km": 11.9
+    }
+  },
+  "PE-osm352707217": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Miraflores",
+      "place": "village",
+      "km": 10.1
+    }
+  },
+  "PE-osm805886767": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Huaypan",
+      "place": "village",
+      "km": 11.8
+    }
+  },
+  "PE-osm805879839": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Huaypan",
+      "place": "village",
+      "km": 7
+    }
+  },
+  "PE-osm353173650": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "La Rinconada",
+      "place": "village",
+      "km": 7.6
+    }
+  },
+  "PE-osm806211157": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Tarica",
+      "place": "village",
+      "km": 9.9
+    }
+  },
+  "PE-osm805877275": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Tarica",
+      "place": "village",
+      "km": 5.9
+    }
+  },
+  "PE-osm4349975360": {
+    "status": "ok",
+    "oneWayKm": 16.94,
+    "distanceKm": 33.9,
+    "ascentM": 2361,
+    "startElevationM": 3835,
+    "start": {
+      "kind": "road",
+      "name": "PE-14A (Huaraz-Huari)",
+      "parking": "",
+      "lat": -9.49759,
+      "lon": -77.41547
+    },
+    "offPathM": 1162,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Llupa",
+      "place": "village",
+      "km": 7
+    }
+  },
+  "PE-osm6053065584": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Jato",
+      "place": "village",
+      "km": 17
+    }
+  },
+  "PE-osm5077579017": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Jato",
+      "place": "village",
+      "km": 14.1
+    }
+  },
+  "PE-osm1501763905": {
+    "status": "ok",
+    "oneWayKm": 8.42,
+    "distanceKm": 16.8,
+    "ascentM": 1946,
+    "startElevationM": 3876,
+    "start": {
+      "kind": "road",
+      "name": "AR-755",
+      "parking": "",
+      "lat": -16.25048,
+      "lon": -71.38067
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Horno Chico",
+      "place": "village",
+      "km": 8
+    }
+  },
+  "PE-osm353172131": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "La Rinconada",
+      "place": "village",
+      "km": 3.4
+    }
+  },
+  "PE-osm2669446959": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Mina Chimboya",
+      "place": "hamlet",
+      "km": 4.8
+    }
+  },
+  "PE-osm2668396693": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Huanutuyo",
+      "place": "village",
+      "km": 10.6
+    }
+  },
+  "PE-osm2670792395": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Manchayhuaycco",
+      "place": "village",
+      "km": 9.8
+    }
+  },
+  "PE-osm352697180": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Huachipampa",
+      "place": "hamlet",
+      "km": 8.7
+    }
+  },
+  "PE-osm2669446958": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Quelcaya",
+      "place": "village",
+      "km": 12.3
+    }
+  },
+  "PE-osm2671304165": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Suitucancha",
+      "place": "village",
+      "km": 12.7
+    }
+  },
+  "PE-osm353174138": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Koruhuara",
+      "place": "village",
+      "km": 9.1
+    }
+  },
+  "PE-osm2671057428": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Huachón",
+      "place": "village",
+      "km": 11.9
+    }
+  },
+  "PE-osm352689773": {
+    "status": "ok",
+    "oneWayKm": 1.2,
+    "distanceKm": 2.4,
+    "ascentM": 616,
+    "startElevationM": 4522,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -10.56629,
+      "lon": -75.93172
+    },
+    "offPathM": 1200,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Huachón",
+      "place": "village",
+      "km": 8.1
+    }
+  },
+  "PE-osm2669784036": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Viluyo Chimboya",
+      "place": "village",
+      "km": 18.1
+    }
+  },
+  "PE-osm5309065291": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Quichas",
+      "place": "village",
+      "km": 11.1
+    }
+  },
+  "PE-osm5351177448": {
+    "status": "ok",
+    "oneWayKm": 1.52,
+    "distanceKm": 3,
+    "ascentM": 958,
+    "startElevationM": 4763,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -10.47275,
+      "lon": -76.76014
+    },
+    "offPathM": 1416,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Quichas",
+      "place": "village",
+      "km": 11.4
+    }
+  },
+  "PE-osm5351177446": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Quichas",
+      "place": "village",
+      "km": 14.7
+    }
+  },
+  "PE-osm5351232648": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Independencia",
+      "place": "village",
+      "km": 12
+    }
+  },
+  "PE-osm352699764": {
+    "status": "ok",
+    "oneWayKm": 3.16,
+    "distanceKm": 6.3,
+    "ascentM": 964,
+    "startElevationM": 4865,
+    "start": {
+      "kind": "road",
+      "name": "JU-782",
+      "parking": "",
+      "lat": -11.92314,
+      "lon": -76.03875
+    },
+    "offPathM": 1477,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Carhuapampa de Pariac",
+      "place": "village",
+      "km": 15.6
+    }
+  },
+  "PE-osm352697320": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Carhuapampa de Pariac",
+      "place": "village",
+      "km": 13.1
+    }
+  },
+  "PE-osm352697571": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Carhuapampa de Pariac",
+      "place": "village",
+      "km": 13.3
+    }
+  },
+  "PE-osm352697634": {
+    "status": "ok",
+    "oneWayKm": 3.63,
+    "distanceKm": 7.3,
+    "ascentM": 984,
+    "startElevationM": 4548,
+    "start": {
+      "kind": "road",
+      "name": "PE-22A",
+      "parking": "",
+      "lat": -11.93608,
+      "lon": -76.10308
+    },
+    "offPathM": 722,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Carhuapampa de Pariac",
+      "place": "village",
+      "km": 11.6
+    }
+  },
+  "PE-osm9238037330": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Pampacorral",
+      "place": "village",
+      "km": 7.5
+    }
+  },
+  "PE-osm5351133357": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "San Pedro de Pichiu",
+      "place": "village",
+      "km": 17.3
+    }
+  },
+  "PE-osm5351133358": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "San Pedro de Pichiu",
+      "place": "village",
+      "km": 17.6
+    }
+  },
+  "PE-osm5351120709": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Racrachaca",
+      "place": "village",
+      "km": 14.8
+    }
+  },
+  "PE-osm5351120710": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Racrachaca",
+      "place": "village",
+      "km": 16.8
+    }
+  },
+  "PE-osm5351120708": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Racrachaca",
+      "place": "village",
+      "km": 16.9
+    }
+  },
+  "PE-osm990513250": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Palomar",
+      "place": "village",
+      "km": 6.3
+    }
+  },
+  "PE-osm990513232": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Piskacucho",
+      "place": "village",
+      "km": 5.7
+    }
+  },
+  "PE-osm5023351743": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Mamujara",
+      "place": "village",
+      "km": 17.3
+    }
+  },
+  "PE-osm5023346096": {
+    "status": "ok",
+    "oneWayKm": 8.85,
+    "distanceKm": 17.7,
+    "ascentM": 1139,
+    "startElevationM": 4573,
+    "start": {
+      "kind": "road",
+      "name": "TA-596",
+      "parking": "",
+      "lat": -17.51784,
+      "lon": -69.77167
+    },
+    "offPathM": 1397,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Tocollanasa",
+      "place": "village",
+      "km": 20
+    }
+  },
+  "PE-osm2669446973": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Viluyo Chimboya",
+      "place": "village",
+      "km": 13.7
+    }
+  },
+  "PE-osm1728615876": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Cocho",
+      "place": "village",
+      "km": 5.8
+    }
+  },
+  "PE-osm253904997": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Progreso",
+      "place": "village",
+      "km": 12.7
+    }
+  },
+  "PE-osm1728615869": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Progreso",
+      "place": "village",
+      "km": 12.1
+    }
+  },
+  "PE-osm5351181580": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Cajatambo",
+      "place": "town",
+      "km": 8.9
+    }
+  },
+  "PE-osm5351135328": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "San Pedro de Pichiu",
+      "place": "village",
+      "km": 14.1
+    }
+  },
+  "PE-osm2668434382": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Huanutuyo",
+      "place": "village",
+      "km": 11.4
+    }
+  },
+  "PE-osm467481063": {
+    "status": "ok",
+    "oneWayKm": 19.5,
+    "distanceKm": 39,
+    "ascentM": 2074,
+    "startElevationM": 3830,
+    "start": {
+      "kind": "road",
+      "name": "AR-683",
+      "parking": "",
+      "lat": -15.5314,
+      "lon": -71.54943
+    },
+    "offPathM": 751,
+    "gapsM": 20,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Tuti",
+      "place": "village",
+      "km": 0.2
+    }
+  },
+  "PE-osm5023361644": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Piapujo",
+      "place": "village",
+      "km": 28.4
+    }
+  },
+  "PE-osm1728615878": {
+    "status": "ok",
+    "oneWayKm": 13.75,
+    "distanceKm": 27.5,
+    "ascentM": 1627,
+    "startElevationM": 4276,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -17.1482,
+      "lon": -70.25194
+    },
+    "offPathM": 1099,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Quesquere",
+      "place": "village",
+      "km": 10.8
+    }
+  },
+  "PE-osm2671072151": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Aychana",
+      "place": "village",
+      "km": 8.9
+    }
+  },
+  "PE-osm2669446964": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Quelcaya",
+      "place": "village",
+      "km": 8.9
+    }
+  },
+  "PE-osm2669446971": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Quelcaya",
+      "place": "village",
+      "km": 8.1
+    }
+  },
+  "PE-osm2670685742": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Patahuasi Hanchipacha",
+      "place": "village",
+      "km": 15.5
+    }
+  },
+  "PE-osm352703157": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Andaychagua",
+      "place": "village",
+      "km": 15.4
+    }
+  },
+  "PE-osm352701434": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Andaychagua",
+      "place": "village",
+      "km": 12.3
+    }
+  },
+  "PE-osm352701928": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Andaychagua",
+      "place": "village",
+      "km": 7.1
+    }
+  },
+  "PE-osm968236357": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Yanaconas",
+      "place": "village",
+      "km": 8.6
+    }
+  },
+  "PE-osm968236337": {
+    "status": "ok",
+    "oneWayKm": 10.54,
+    "distanceKm": 21.1,
+    "ascentM": 1889,
+    "startElevationM": 3292,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -13.2821,
+      "lon": -72.02999
+    },
+    "offPathM": 1141,
+    "gapsM": 312,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Huaran",
+      "place": "village",
+      "km": 3.4
+    }
+  },
+  "PE-osm4275668643": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Acoquipa",
+      "place": "village",
+      "km": 7.5
+    }
+  },
+  "PE-osm786977895": {
+    "status": "ok",
+    "oneWayKm": 15.58,
+    "distanceKm": 31.2,
+    "ascentM": 2641,
+    "startElevationM": 3355,
+    "start": {
+      "kind": "road",
+      "name": "Ishinca Trek",
+      "parking": "",
+      "lat": -9.38211,
+      "lon": -77.52086
+    },
+    "offPathM": 1349,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Atocpampa",
+      "place": "village",
+      "km": 1.7
+    }
+  },
+  "PE-osm827278526": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Machu Huasi",
+      "place": "village",
+      "km": 6.2
+    }
+  },
+  "PE-osm5110778993": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Racrachaca",
+      "place": "village",
+      "km": 15.4
+    }
+  },
+  "PE-osm4020807185": {
+    "status": "ok",
+    "oneWayKm": 4.34,
+    "distanceKm": 8.7,
+    "ascentM": 902,
+    "startElevationM": 4776,
+    "start": {
+      "kind": "road",
+      "name": "PE-3NG",
+      "parking": "",
+      "lat": -11.56178,
+      "lon": -76.27012
+    },
+    "offPathM": 705,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Casapalca",
+      "place": "village",
+      "km": 10.5
+    }
+  },
+  "PE-osm352707050": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Huancaya",
+      "place": "village",
+      "km": 8.9
+    }
+  },
+  "PE-osm977733455": {
+    "status": "ok",
+    "oneWayKm": 5.44,
+    "distanceKm": 10.9,
+    "ascentM": 1175,
+    "startElevationM": 4712,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -13.8689,
+      "lon": -71.28589
+    },
+    "offPathM": 819,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Patahuasi Hanchipacha",
+      "place": "village",
+      "km": 5.1
+    }
+  },
+  "PE-osm977733460": {
+    "status": "ok",
+    "oneWayKm": 4.88,
+    "distanceKm": 9.8,
+    "ascentM": 944,
+    "startElevationM": 4501,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -13.84823,
+      "lon": -71.25224
+    },
+    "offPathM": 1326,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Patahuasi Hanchipacha",
+      "place": "village",
+      "km": 6.9
+    }
+  },
+  "PE-osm1412209551": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Tapay",
+      "place": "village",
+      "km": 6.1
+    }
+  },
+  "PE-osm2670772902": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Manchayhuaycco",
+      "place": "village",
+      "km": 8.5
+    }
+  },
+  "PE-osm258163343": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Huiscacoto",
+      "place": "village",
+      "km": 5
+    }
+  },
+  "PE-osm5023347435": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kovire",
+      "place": "village",
+      "km": 6.9
+    }
+  },
+  "PE-osm990513249": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Machupicchu Pueblo",
+      "place": "town",
+      "km": 15.2
+    }
+  },
+  "PE-osm5110781690": {
+    "status": "ok",
+    "oneWayKm": 1.61,
+    "distanceKm": 3.2,
+    "ascentM": 691,
+    "startElevationM": 4729,
+    "start": {
+      "kind": "road",
+      "name": "AN-1251",
+      "parking": "",
+      "lat": -9.86722,
+      "lon": -77.17774
+    },
+    "offPathM": 112,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Huanzala",
+      "place": "village",
+      "km": 17.8
+    }
+  },
+  "PE-osm5351133360": {
+    "status": "ok",
+    "oneWayKm": 1.05,
+    "distanceKm": 2.1,
+    "ascentM": 484,
+    "startElevationM": 4796,
+    "start": {
+      "kind": "road",
+      "name": "AN-1251",
+      "parking": "",
+      "lat": -9.83633,
+      "lon": -77.16623
+    },
+    "offPathM": 1046,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Huanzala",
+      "place": "village",
+      "km": 17
+    }
+  },
+  "PE-osm2670772899": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Manchayhuaycco",
+      "place": "village",
+      "km": 7
+    }
+  },
+  "PE-osm352706771": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Tanta",
+      "place": "village",
+      "km": 7.1
+    }
+  },
+  "PE-osm352712303": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Campamento Yauricocha",
+      "place": "village",
+      "km": 11.8
+    }
+  },
+  "PE-osm352712387": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Campamento Yauricocha",
+      "place": "village",
+      "km": 12.9
+    }
+  },
+  "PE-osm4289516698": {
+    "status": "ok",
+    "oneWayKm": 1.8,
+    "distanceKm": 3.6,
+    "ascentM": 762,
+    "startElevationM": 4738,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -11.5913,
+      "lon": -76.18103
+    },
+    "offPathM": 1489,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Morococha",
+      "place": "village",
+      "km": 5.5
+    }
+  },
+  "PE-osm5023374902": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Mamujara",
+      "place": "village",
+      "km": 5.7
+    }
+  },
+  "PE-osm2669446967": {
+    "status": "ok",
+    "oneWayKm": 0.55,
+    "distanceKm": 1.1,
+    "ascentM": 304,
+    "startElevationM": 5085,
+    "start": {
+      "kind": "road",
+      "name": "PU-512",
+      "parking": "",
+      "lat": -14.10698,
+      "lon": -70.69193
+    },
+    "offPathM": 547,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Chacacuniza",
+      "place": "village",
+      "km": 10.1
+    }
+  },
+  "PE-osm2670820462": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kelccanca / Qhelqanqo",
+      "place": "village",
+      "km": 6.7
+    }
+  },
+  "PE-osm1670405490": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ruqa",
+      "place": "village",
+      "km": 7
+    }
+  },
+  "PE-osm352698206": {
+    "status": "ok",
+    "oneWayKm": 0.59,
+    "distanceKm": 1.2,
+    "ascentM": 346,
+    "startElevationM": 5109,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -11.93807,
+      "lon": -76.13703
+    },
+    "offPathM": 593,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Carhuapampa de Pariac",
+      "place": "village",
+      "km": 11.4
+    }
+  },
+  "PE-osm2670792397": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Huanipaca",
+      "place": "village",
+      "km": 19.8
+    }
+  },
+  "PE-osm2668561709": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Melosa",
+      "place": "village",
+      "km": 13.1
+    }
+  },
+  "PE-osm2668561726": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Melosa",
+      "place": "village",
+      "km": 18.1
+    }
+  },
+  "PE-osm993030754": {
+    "status": "ok",
+    "oneWayKm": 14.93,
+    "distanceKm": 29.9,
+    "ascentM": 2688,
+    "startElevationM": 3005,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -13.25344,
+      "lon": -72.3265
+    },
+    "offPathM": 1487,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kamicancha",
+      "place": "village",
+      "km": 1.4
+    }
+  },
+  "PE-osm2671365255": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "La Rinconada",
+      "place": "village",
+      "km": 7.2
+    }
+  },
+  "PE-osm5351135508": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Racrachaca",
+      "place": "village",
+      "km": 6.4
+    }
+  },
+  "PE-osm5351159163": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Racrachaca",
+      "place": "village",
+      "km": 3.4
+    }
+  },
+  "PE-osm968236354": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Pampacorral",
+      "place": "village",
+      "km": 6.9
+    }
+  },
+  "PE-osm5318858993": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Cruzane",
+      "place": "village",
+      "km": 10.6
+    }
+  },
+  "PE-osm5318858994": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Juncal",
+      "place": "village",
+      "km": 7
+    }
+  },
+  "PE-osm4350196596": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Machac",
+      "place": "village",
+      "km": 12.4
+    }
+  },
+  "PE-osm990513248": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Piskacucho",
+      "place": "village",
+      "km": 5.5
+    }
+  },
+  "PE-osm968236333": {
+    "status": "ok",
+    "oneWayKm": 11.75,
+    "distanceKm": 23.5,
+    "ascentM": 2222,
+    "startElevationM": 3211,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -13.25678,
+      "lon": -72.17343
+    },
+    "offPathM": 1075,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Yanahuara",
+      "place": "village",
+      "km": 2.6
+    }
+  },
+  "PE-osm2670772900": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Yanatile",
+      "place": "village",
+      "km": 17.7
+    }
+  },
+  "PE-osm2671233674": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Huaychula",
+      "place": "village",
+      "km": 9.4
+    }
+  },
+  "PE-osm2671233624": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Huaychula",
+      "place": "village",
+      "km": 9.8
+    }
+  },
+  "PE-osm2669446948": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Chillihua",
+      "place": "village",
+      "km": 13
+    }
+  },
+  "PE-osm2669446951": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Chillihua",
+      "place": "village",
+      "km": 9.6
+    }
+  },
+  "PE-osm352702653": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Andaychagua",
+      "place": "village",
+      "km": 13.5
+    }
+  },
+  "PE-osm352703411": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Chicla",
+      "place": "village",
+      "km": 16.8
+    }
+  },
+  "PE-osm2670273729": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Viluyo Chimboya",
+      "place": "village",
+      "km": 9.8
+    }
+  },
+  "PE-osm5351156744": {
+    "status": "ok",
+    "oneWayKm": 0.8,
+    "distanceKm": 1.6,
+    "ascentM": 674,
+    "startElevationM": 4626,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -9.92844,
+      "lon": -77.04003
+    },
+    "offPathM": 801,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Huanzala",
+      "place": "village",
+      "km": 7
+    }
+  },
+  "PE-osm2671067042": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Racracalla",
+      "place": "village",
+      "km": 7.3
+    }
+  },
+  "PE-osm2669016558": {
+    "status": "ok",
+    "oneWayKm": 1.1,
+    "distanceKm": 2.2,
+    "ascentM": 462,
+    "startElevationM": 4915,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -14.20687,
+      "lon": -70.3231
+    },
+    "offPathM": 1102,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "San Rafael",
+      "place": "village",
+      "km": 3
+    }
+  },
+  "PE-osm3679314535": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Taypicirca",
+      "place": "village",
+      "km": 12.6
+    }
+  },
+  "PE-osm9240662191": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "San Mateo de Huanchor",
+      "place": "town",
+      "km": 5.6
+    }
+  },
+  "PE-osm352704014": {
+    "status": "ok",
+    "oneWayKm": 0.69,
+    "distanceKm": 1.4,
+    "ascentM": 450,
+    "startElevationM": 4812,
+    "start": {
+      "kind": "road",
+      "name": "LM-761",
+      "parking": "",
+      "lat": -11.89728,
+      "lon": -76.25041
+    },
+    "offPathM": 687,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Cacachaqui",
+      "place": "village",
+      "km": 15.3
+    }
+  },
+  "PE-osm352702296": {
+    "status": "ok",
+    "oneWayKm": 1.37,
+    "distanceKm": 2.7,
+    "ascentM": 622,
+    "startElevationM": 4695,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -11.74129,
+      "lon": -76.05395
+    },
+    "offPathM": 1368,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Andaychagua",
+      "place": "village",
+      "km": 4.8
+    }
+  },
+  "PE-osm7175278237": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Marcapomacocha",
+      "place": "village",
+      "km": 9.8
+    }
+  },
+  "PE-osm4350196610": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Machac",
+      "place": "village",
+      "km": 7.4
+    }
+  },
+  "PE-osm268601248": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Huanipaca",
+      "place": "village",
+      "km": 7.4
+    }
+  },
+  "PE-osm5023335498": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Titijuanani",
+      "place": "village",
+      "km": 3.5
+    }
+  },
+  "PE-osm2667700421": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Huancasayani Centro",
+      "place": "village",
+      "km": 9.9
+    }
+  },
+  "PE-osm2642736653": {
+    "status": "ok",
+    "oneWayKm": 2.56,
+    "distanceKm": 5.1,
+    "ascentM": 521,
+    "startElevationM": 4739,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -13.36806,
+      "lon": -74.65371
+    },
+    "offPathM": 52,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ocho de diciembre",
+      "place": "village",
+      "km": 5.9
+    }
+  },
+  "PE-osm4347517991": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Capaso",
+      "place": "village",
+      "km": 5.1
+    }
+  },
+  "PE-osm4339484453": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Santo Toribio",
+      "place": "village",
+      "km": 10.3
+    }
+  },
+  "PE-osm2025154069": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Calacalani",
+      "place": "hamlet",
+      "km": 6.3
+    }
+  },
+  "PE-osm352689957": {
+    "status": "ok",
+    "oneWayKm": 0.78,
+    "distanceKm": 1.6,
+    "ascentM": 855,
+    "startElevationM": 4297,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -10.48763,
+      "lon": -75.94446
+    },
+    "offPathM": 785,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Corralcancha",
+      "place": "village",
+      "km": 20.6
+    }
+  },
+  "PE-osm2671057422": {
+    "status": "ok",
+    "oneWayKm": 6.14,
+    "distanceKm": 12.3,
+    "ascentM": 1051,
+    "startElevationM": 4038,
+    "start": {
+      "kind": "road",
+      "name": "PA-549",
+      "parking": "",
+      "lat": -10.52173,
+      "lon": -75.98253
+    },
+    "offPathM": 1299,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Corralcancha",
+      "place": "village",
+      "km": 20.2
+    }
+  },
+  "PE-osm2671241657": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Nueva Libertad Punto",
+      "place": "village",
+      "km": 8.8
+    }
+  },
+  "PE-osm2473416226": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Huarirca",
+      "place": "village",
+      "km": 10.5
+    }
+  },
+  "PE-osm993033621": {
+    "status": "ok",
+    "oneWayKm": 25.88,
+    "distanceKm": 51.8,
+    "ascentM": 4415,
+    "startElevationM": 3005,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -13.25344,
+      "lon": -72.3265
+    },
+    "offPathM": 1111,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kamicancha",
+      "place": "village",
+      "km": 1.4
+    }
+  },
+  "PE-osm1728615856": {
+    "status": "ok",
+    "oneWayKm": 1.19,
+    "distanceKm": 2.4,
+    "ascentM": 397,
+    "startElevationM": 4715,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -14.32281,
+      "lon": -73.76925
+    },
+    "offPathM": 1186,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Santa Barbara de Lunco",
+      "place": "village",
+      "km": 5
+    }
+  },
+  "PE-osm7483334022": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Pallca",
+      "place": "village",
+      "km": 17.6
+    }
+  },
+  "PE-osm2669016545": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "San Rafael",
+      "place": "village",
+      "km": 17.4
+    }
+  },
+  "PE-osm2671289992": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Santa Rosa de Toldopampa",
+      "place": "village",
+      "km": 9.7
+    }
+  },
+  "PE-osm9238282971": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Rosario Alto Ancomarca",
+      "place": "village",
+      "km": 6.2
+    }
+  },
+  "PE-osm352689813": {
+    "status": "ok",
+    "oneWayKm": 2.4,
+    "distanceKm": 4.8,
+    "ascentM": 874,
+    "startElevationM": 4218,
+    "start": {
+      "kind": "road",
+      "name": "PA-608",
+      "parking": "",
+      "lat": -10.52226,
+      "lon": -75.87177
+    },
+    "offPathM": 1478,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Quiparacra",
+      "place": "village",
+      "km": 13.6
+    }
+  },
+  "PE-osm6491259575": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ancoracá",
+      "place": "village",
+      "km": 6.4
+    }
+  },
+  "PE-osm2671078180": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "San Francisco de Macon",
+      "place": "village",
+      "km": 10.2
+    }
+  },
+  "PE-osm2671078178": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Racracalla",
+      "place": "village",
+      "km": 4.5
+    }
+  },
+  "PE-osm2671241656": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Uyo",
+      "place": "village",
+      "km": 7.2
+    }
+  },
+  "PE-osm990513243": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Primavera",
+      "place": "village",
+      "km": 4.6
+    }
+  },
+  "PE-osm6491954377": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Santo Toribio",
+      "place": "village",
+      "km": 7.7
+    }
+  },
+  "PE-osm352690122": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "San Francisco de Pucurhuay",
+      "place": "village",
+      "km": 13
+    }
+  },
+  "PE-osm6491954412": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Cajabamba Baja",
+      "place": "village",
+      "km": 6.8
+    }
+  },
+  "PE-osm9205043818": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Corsica",
+      "place": "village",
+      "km": 5.5
+    }
+  }
+}

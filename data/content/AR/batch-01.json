@@ -1,0 +1,140 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-02",
+    "sections": "Famous Argentine peaks: standard routes from general guidebook knowledge"
+  },
+  "AR-osm1504741757": {
+    "difficulty": "serious",
+    "difficultyReason": "Very high non-technical ascent to 6,961 m on the Normal Route, with long scree and snow slopes and the Canaleta at the top. Altitude and cold are the real dangers.",
+    "summary": "Aconcagua is the highest mountain in the Americas and outside Asia, one of the Seven Summits.",
+    "normalRoute": {
+      "start": "Horcones, via Confluencia and Plaza de Mulas (4,300 m)",
+      "parking": "Horcones ranger station",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "14-20 days",
+      "description": "Walk up the Horcones valley to Plaza de Mulas, acclimatise, then move through Canadá, Nido de Cóndores and Colera camps before the summit day via the Independencia refuge, the Traverse and the Canaleta."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Dec",
+      "Jan",
+      "Feb"
+    ],
+    "seasonNotes": "The austral summer, December to February, is the main season.",
+    "hazards": [
+      "Extreme altitude",
+      "Viento blanco storms and cold",
+      "Permit and park fees"
+    ],
+    "nearestTown": "Mendoza"
+  },
+  "AR-osm96183752": {
+    "difficulty": "serious",
+    "difficultyReason": "Very high non-technical ascent to 6,891 m with a short exposed rock scramble (about UIAA II) at the crater rim; a fixed rope is often in place.",
+    "summary": "Ojos del Salado, on the Chile-Argentina border, is the highest volcano in the world.",
+    "normalRoute": {
+      "start": "Fiambalá, via the Argentine base camps",
+      "parking": "Fiambalá, via the Argentine base camps",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "8-12 days with acclimatisation",
+      "description": "Drive to the refuges at 5,200 m and 5,800 m, acclimatise, then climb loose volcanic slopes into the crater and scramble the final rocky step to the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Dec",
+      "Jan",
+      "Feb",
+      "Mar"
+    ],
+    "seasonNotes": "December to March; the Altiplanic winter can bring summer storms.",
+    "hazards": [
+      "Extreme altitude",
+      "Cold and strong winds",
+      "Remote, with no rescue nearby",
+      "Permit needed"
+    ],
+    "nearestTown": "Fiambalá"
+  },
+  "AR-osm252671793": {
+    "difficulty": "technical",
+    "difficultyReason": "Long, high glaciated climb to 6,720 m; the Normal Route has snow and ice slopes.",
+    "summary": "Mercedario is the highest peak of the Cordillera de la Ramada, north of Aconcagua.",
+    "normalRoute": {
+      "start": "Barreal, via the Pirca de Polo base camp",
+      "parking": "Road end near Barreal",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "12-15 days",
+      "description": "Approach from Barreal to base camp, then climb via camps on the north-west slopes and the Pirca de Polo route to the summit."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Dec",
+      "Jan",
+      "Feb"
+    ],
+    "seasonNotes": "The austral summer, December to February, is the main season.",
+    "hazards": [
+      "Extreme altitude",
+      "Crevasses and penitentes",
+      "Remote"
+    ],
+    "nearestTown": "Barreal"
+  },
+  "AR-osm1743462072": {
+    "difficulty": "challenging",
+    "difficultyReason": "Non-technical but high trek (T3-T4) to 5,968 m; the classic Mendoza acclimatisation climb.",
+    "summary": "Cerro El Plata is the highest peak of the Cordón del Plata, near Mendoza, often climbed before Aconcagua.",
+    "normalRoute": {
+      "start": "Vallecitos ski area",
+      "parking": "Vallecitos",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "4-5 days",
+      "description": "From Vallecitos walk up through Salto de Agua, Piedra Grande and El Salto camps, then climb long scree slopes to the summit."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Dec",
+      "Jan",
+      "Feb"
+    ],
+    "seasonNotes": "The austral summer, December to February, is the main season.",
+    "hazards": [
+      "Altitude",
+      "Afternoon storms",
+      "Cold"
+    ],
+    "nearestTown": "Mendoza"
+  },
+  "AR-osm252672585": {
+    "difficulty": "serious",
+    "difficultyReason": "Very high, remote ascent to 6,795 m; mostly non-technical but with glacier travel on some routes.",
+    "summary": "Monte Pissis is the third-highest mountain in the Americas, in the remote Puna de Atacama.",
+    "normalRoute": {
+      "start": "Long 4WD approach from Fiambalá",
+      "parking": "Road end (4WD)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "10-14 days",
+      "description": "After a long drive across the Puna, climb from base camp via high camps on the east side to the summit plateau."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Dec",
+      "Jan",
+      "Feb",
+      "Mar"
+    ],
+    "seasonNotes": "December to March.",
+    "hazards": [
+      "Extreme altitude",
+      "Very remote",
+      "Strong winds"
+    ],
+    "nearestTown": "Fiambalá"
+  }
+}

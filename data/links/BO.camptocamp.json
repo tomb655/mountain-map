@@ -1,0 +1,855 @@
+{
+ "_meta": {
+  "source": "Camptocamp.org (CC BY-SA)",
+  "generated": "2027-01-01"
+ },
+ "BO-osm313766810": {
+  "waypoint": 39658,
+  "url": "https://www.camptocamp.org/waypoints/39658",
+  "matchedBy": "name",
+  "offsetM": 156,
+  "routes": [
+   {
+    "id": 1076317,
+    "title": "Days to Remember",
+    "titlePrefix": "Nevado Sajama",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed",
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "ED",
+    "viaFerrata": null,
+    "gainM": 1750,
+    "days": [
+     "2"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 626606,
+    "title": "Face S",
+    "titlePrefix": "Nevado Sajama",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 2350,
+    "days": [
+     "3"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 54067,
+    "title": "Voie normale côté N",
+    "titlePrefix": "Nevado Sajama",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": 2300,
+    "days": [
+     "3"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "BO-osm2385986775": {
+  "waypoint": 40601,
+  "url": "https://www.camptocamp.org/waypoints/40601",
+  "matchedBy": "name",
+  "offsetM": 225,
+  "routes": [
+   {
+    "id": 54541,
+    "title": "Voie normale",
+    "titlePrefix": "Illimani",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD+",
+    "viaFerrata": null,
+    "gainM": 988,
+    "days": [
+     "4"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "BO-osm659574114": {
+  "waypoint": 40593,
+  "url": "https://www.camptocamp.org/waypoints/40593",
+  "matchedBy": "name",
+  "offsetM": 117,
+  "routes": [
+   {
+    "id": 666318,
+    "title": "Arête NE",
+    "titlePrefix": "Ancohuma",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "AD-",
+    "viaFerrata": null,
+    "gainM": 1620,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 54526,
+    "title": "Face W",
+    "titlePrefix": "Ancohuma",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "AD",
+    "viaFerrata": null,
+    "gainM": 1000,
+    "days": [
+     "4"
+    ],
+    "quality": "great"
+   }
+  ]
+ },
+ "BO-osm659574118": {
+  "waypoint": 281755,
+  "url": "https://www.camptocamp.org/waypoints/281755",
+  "matchedBy": "name",
+  "offsetM": 269,
+  "routes": [
+   {
+    "id": 281758,
+    "title": "Voie normale",
+    "titlePrefix": "Illampu",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": 1782,
+    "days": [
+     "3"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "BO-osm353184772": {
+  "waypoint": 41551,
+  "url": "https://www.camptocamp.org/waypoints/41551",
+  "matchedBy": "position",
+  "offsetM": 221,
+  "routes": [
+   {
+    "id": 195635,
+    "title": "Face W depuis le village de Parinacota",
+    "titlePrefix": "Parinacota",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD-",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 56354,
+    "title": "Face S",
+    "titlePrefix": "Parinacota",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD-",
+    "viaFerrata": null,
+    "gainM": 1642,
+    "days": [
+     "2"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 55114,
+    "title": "Voie normale",
+    "titlePrefix": "Parinacota",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 1140,
+    "days": [
+     "2"
+    ],
+    "quality": "fine"
+   }
+  ]
+ },
+ "BO-osm659574116": {
+  "waypoint": 356483,
+  "url": "https://www.camptocamp.org/waypoints/356483",
+  "matchedBy": "position",
+  "offsetM": 40,
+  "routes": [
+   {
+    "id": 1438222,
+    "title": "Goulotte W",
+    "titlePrefix": "Chearoco",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed",
+     "ice_climbing"
+    ],
+    "hiking": null,
+    "alpine": "D+",
+    "viaFerrata": null,
+    "gainM": 1100,
+    "days": [
+     "4"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 917517,
+    "title": "Face SW",
+    "titlePrefix": "Chearoco",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed",
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": "AD",
+    "viaFerrata": null,
+    "gainM": 1000,
+    "days": [
+     "4"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 356487,
+    "title": "Voie normale S",
+    "titlePrefix": "Chearoco",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD+",
+    "viaFerrata": null,
+    "gainM": 1000,
+    "days": [
+     "4"
+    ],
+    "quality": "fine"
+   }
+  ]
+ },
+ "BO-osm582796952": {
+  "waypoint": 39652,
+  "url": "https://www.camptocamp.org/waypoints/39652",
+  "matchedBy": "name",
+  "offsetM": 33,
+  "routes": [
+   {
+    "id": 1143993,
+    "title": "Face W  - ruta americana",
+    "titlePrefix": "Huayna Potosi",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "D+",
+    "viaFerrata": null,
+    "gainM": 1000,
+    "days": [
+     "2",
+     "3"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 1101005,
+    "title": "Directa",
+    "titlePrefix": "Huayna Potosi",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "D-",
+    "viaFerrata": null,
+    "gainM": 1300,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 173649,
+    "title": "Voie normale avec trek d'approche depuis Tuni",
+    "titlePrefix": "Huayna Potosi",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed",
+     "hiking"
+    ],
+    "hiking": null,
+    "alpine": "PD+",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "5"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 56192,
+    "title": "Via de Los Franceses",
+    "titlePrefix": "Huayna Potosi",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": 800,
+    "days": [
+     "3"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 54064,
+    "title": "Via normale da Paso Zongo",
+    "titlePrefix": "Huayna Potosi",
+    "lang": "it",
+    "activities": [
+     "skitouring",
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD+",
+    "viaFerrata": null,
+    "gainM": 900,
+    "days": [
+     "2"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "BO-osm659574110": {
+  "waypoint": 365545,
+  "url": "https://www.camptocamp.org/waypoints/365545",
+  "matchedBy": "name",
+  "offsetM": 106,
+  "routes": [
+   {
+    "id": 765990,
+    "title": "Back In Black : Jakosiri - Chachacomani traverse by the south ridges",
+    "titlePrefix": "Chachacomani",
+    "lang": "en",
+    "activities": [
+     "mountain_climbing",
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "D+",
+    "viaFerrata": null,
+    "gainM": 1000,
+    "days": [
+     "1"
+    ],
+    "quality": "great"
+   },
+   {
+    "id": 369134,
+    "title": "Face NW",
+    "titlePrefix": "Chachacomani",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": 950,
+    "days": [
+     "4"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "BO-osm96307640": {
+  "waypoint": 447495,
+  "url": "https://www.camptocamp.org/waypoints/447495",
+  "matchedBy": "position",
+  "offsetM": 11,
+  "routes": [
+   {
+    "id": 447509,
+    "title": "Voie normale",
+    "titlePrefix": "Acotango",
+    "lang": "en",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "F+",
+    "viaFerrata": null,
+    "gainM": 850,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 447507,
+    "title": "Voie longue",
+    "titlePrefix": "Acotango",
+    "lang": "en",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 447497,
+    "title": "Voie Chilienne",
+    "titlePrefix": "Acotango",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "BO-osm4774765853": {
+  "waypoint": 325764,
+  "url": "https://www.camptocamp.org/waypoints/325764",
+  "matchedBy": "name",
+  "offsetM": 16,
+  "routes": [
+   {
+    "id": 416086,
+    "title": "Boucle E >> W",
+    "titlePrefix": "Uturuncu",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 410,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "BO-osm96304718": {
+  "waypoint": 42336,
+  "url": "https://www.camptocamp.org/waypoints/42336",
+  "matchedBy": "position",
+  "offsetM": 103,
+  "routes": [
+   {
+    "id": 57284,
+    "title": "Cara norte",
+    "titlePrefix": "Cerro Sairecabur",
+    "lang": "es",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 550,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 55986,
+    "title": "Voie normale (versant S)",
+    "titlePrefix": "Cerro Sairecabur",
+    "lang": "fr",
+    "activities": [
+     "mountain_climbing",
+     "hiking"
+    ],
+    "hiking": null,
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 600,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "BO-osm582796955": {
+  "waypoint": 134011,
+  "url": "https://www.camptocamp.org/waypoints/134011",
+  "matchedBy": "name",
+  "offsetM": 13,
+  "routes": [
+   {
+    "id": 1112249,
+    "title": "Face W  (Voie normale)",
+    "titlePrefix": "Mururata",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": 1700,
+    "days": [
+     "1",
+     "2"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 134015,
+    "title": "Face S - Goulotte Mesili",
+    "titlePrefix": "Mururata",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "TD",
+    "viaFerrata": null,
+    "gainM": 700,
+    "days": [
+     "2"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "BO-osm96305350": {
+  "waypoint": 196117,
+  "url": "https://www.camptocamp.org/waypoints/196117",
+  "matchedBy": "name",
+  "offsetM": 64,
+  "routes": [
+   {
+    "id": 196119,
+    "title": "Versant W par la piste minière (voie normale)",
+    "titlePrefix": "Volcan Ollagüe",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T1",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1600,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "BO-osm659574112": {
+  "waypoint": 1047539,
+  "url": "https://www.camptocamp.org/waypoints/1047539",
+  "matchedBy": "name",
+  "offsetM": 67,
+  "routes": []
+ },
+ "BO-osm2452851750": {
+  "waypoint": 278932,
+  "url": "https://www.camptocamp.org/waypoints/278932",
+  "matchedBy": "position",
+  "offsetM": 67,
+  "routes": [
+   {
+    "id": 295476,
+    "title": "Face NE - depuis le refuge de la Laguna Blanca",
+    "titlePrefix": "Cerro Juriques",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1304,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "BO-osm659574111": {
+  "waypoint": 1047555,
+  "url": "https://www.camptocamp.org/waypoints/1047555",
+  "matchedBy": "name",
+  "offsetM": 358,
+  "routes": []
+ },
+ "BO-osm659574102": {
+  "waypoint": 40611,
+  "url": "https://www.camptocamp.org/waypoints/40611",
+  "matchedBy": "position",
+  "offsetM": 87,
+  "routes": [
+   {
+    "id": 185266,
+    "title": "Voie normale",
+    "titlePrefix": "Condoriri (Kunturiri)",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "AD",
+    "viaFerrata": null,
+    "gainM": 1148,
+    "days": [
+     "2"
+    ],
+    "quality": "great"
+   },
+   {
+    "id": 54559,
+    "title": "Arête directe",
+    "titlePrefix": "Condoriri (Kunturiri)",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "AD+",
+    "viaFerrata": null,
+    "gainM": 1320,
+    "days": [
+     "2"
+    ],
+    "quality": "fine"
+   }
+  ]
+ },
+ "BO-osm796764795": {
+  "waypoint": 867303,
+  "url": "https://www.camptocamp.org/waypoints/867303",
+  "matchedBy": "name",
+  "offsetM": 99,
+  "routes": [
+   {
+    "id": 872955,
+    "title": "Voie Normale face SW depuis le village minier de Santa-Barbara",
+    "titlePrefix": "Cerro Chorolque",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 600,
+    "days": [
+     "1"
+    ],
+    "quality": "great"
+   }
+  ]
+ },
+ "BO-osm659574090": {
+  "waypoint": 975817,
+  "url": "https://www.camptocamp.org/waypoints/975817",
+  "matchedBy": "position",
+  "offsetM": 43,
+  "routes": [
+   {
+    "id": 975825,
+    "title": "Arête NW (voie normale)",
+    "titlePrefix": "Cirki Qullu",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 846,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "BO-osm5141877374": {
+  "waypoint": 116879,
+  "url": "https://www.camptocamp.org/waypoints/116879",
+  "matchedBy": "name",
+  "offsetM": 610,
+  "routes": []
+ },
+ "BO-osm5133441077": {
+  "waypoint": 1204521,
+  "url": "https://www.camptocamp.org/waypoints/1204521",
+  "matchedBy": "name",
+  "offsetM": 3,
+  "routes": []
+ },
+ "BO-osm9256519915": {
+  "waypoint": 1198190,
+  "url": "https://www.camptocamp.org/waypoints/1198190",
+  "matchedBy": "position",
+  "offsetM": 126,
+  "routes": [
+   {
+    "id": 1198191,
+    "title": "arète W",
+    "titlePrefix": "Cerro Chiar Kkota",
+    "lang": "fr",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   }
+  ]
+ },
+ "BO-osm582796953": {
+  "waypoint": 377018,
+  "url": "https://www.camptocamp.org/waypoints/377018",
+  "matchedBy": "name",
+  "offsetM": 275,
+  "routes": [
+   {
+    "id": 377020,
+    "title": "Voie normale",
+    "titlePrefix": "Chacaltaya",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T1",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 195,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "BO-osm9259331379": {
+  "waypoint": 655005,
+  "url": "https://www.camptocamp.org/waypoints/655005",
+  "matchedBy": "position",
+  "offsetM": 17,
+  "routes": [
+   {
+    "id": 655016,
+    "title": "Face W/Arête SE",
+    "titlePrefix": "Hati Khollu",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD+",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "BO-osm1607543990": {
+  "waypoint": 117128,
+  "url": "https://www.camptocamp.org/waypoints/117128",
+  "matchedBy": "position",
+  "offsetM": 58,
+  "routes": [
+   {
+    "id": 117131,
+    "title": "Sommet N par la face NE depuis les geysers",
+    "titlePrefix": "Cerro Apacheta (del Sol de Mañana)",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T5",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 500,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ }
+}

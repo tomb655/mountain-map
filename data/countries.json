@@ -2212,5 +2212,206 @@
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
     "borderToleranceKm": 5,
     "peakCount": 39
+  },
+  {
+    "iso": "PE",
+    "name": "Peru",
+    "minHeightFt": null,
+    "minHeightM": 5000,
+    "minProminenceM": 300,
+    "source": "overpass",
+    "sourceOptions": {
+      "prominence": "dem",
+      "demResolution": 90,
+      "nameTags": [
+        "name",
+        "name:es",
+        "name:en"
+      ],
+      "regions": [
+        {
+          "name": "Cordillera Blanca",
+          "minLat": -10.2,
+          "maxLat": -8.4,
+          "minLon": -78.2,
+          "maxLon": -77
+        },
+        {
+          "name": "Cordillera Huayhuash",
+          "minLat": -10.6,
+          "maxLat": -10.2,
+          "minLon": -77.2,
+          "maxLon": -76.7
+        },
+        {
+          "name": "Arequipa volcanoes and the south",
+          "maxLat": -14.5,
+          "maxLon": -70
+        },
+        {
+          "name": "Cusco: Vilcanota, Vilcabamba and Urubamba",
+          "maxLat": -12.8,
+          "minLon": -73.5,
+          "maxLon": -70
+        },
+        {
+          "name": "Cordillera Central and the north"
+        }
+      ],
+      "wikiFallback": "es",
+      "excludeNodes": [
+        1728615867,
+        14135021553
+      ]
+    },
+    "notes": "Named OpenStreetMap peaks of at least 5,000 m with at least 300 m prominence (Cordillera Blanca, Huayhuash, Vilcanota, Arequipa volcanoes), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
+    "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
+    "borderToleranceKm": 5,
+    "peakCount": 210
+  },
+  {
+    "iso": "BO",
+    "name": "Bolivia",
+    "minHeightFt": null,
+    "minHeightM": 5000,
+    "minProminenceM": 300,
+    "source": "overpass",
+    "sourceOptions": {
+      "prominence": "dem",
+      "demResolution": 90,
+      "nameTags": [
+        "name",
+        "name:es",
+        "name:en"
+      ],
+      "regions": [
+        {
+          "name": "Cordillera Real",
+          "minLat": -16.9,
+          "maxLat": -15.6,
+          "minLon": -68.9,
+          "maxLon": -67.6
+        },
+        {
+          "name": "Cordillera Apolobamba",
+          "minLat": -15.6,
+          "maxLon": -68.5
+        },
+        {
+          "name": "Cordillera Occidental (Sajama and the volcanoes)",
+          "maxLon": -68.3
+        },
+        {
+          "name": "Lípez volcanoes and the south-west",
+          "maxLat": -20
+        },
+        {
+          "name": "Cordillera Quimsa Cruz and the south"
+        }
+      ],
+      "wikiFallback": "es"
+    },
+    "notes": "Named OpenStreetMap peaks of at least 5,000 m with at least 300 m prominence (Cordillera Real, Apolobamba, Sajama and the western volcanoes), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
+    "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
+    "borderToleranceKm": 5,
+    "peakCount": 145
+  },
+  {
+    "iso": "EC",
+    "name": "Ecuador",
+    "minHeightFt": null,
+    "minHeightM": 4000,
+    "minProminenceM": 300,
+    "source": "overpass",
+    "sourceOptions": {
+      "prominence": "dem",
+      "demResolution": 90,
+      "nameTags": [
+        "name",
+        "name:es",
+        "name:en"
+      ],
+      "regions": [
+        {
+          "name": "Northern volcanoes (Cotopaxi, Cayambe, Antisana)",
+          "minLat": -1
+        },
+        {
+          "name": "Central and southern volcanoes (Chimborazo, Tungurahua, Sangay)"
+        }
+      ],
+      "wikiFallback": "es"
+    },
+    "notes": "Named OpenStreetMap peaks of at least 4,000 m with at least 300 m prominence on the Avenue of the Volcanoes (Chimborazo, Cotopaxi, Cayambe), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
+    "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
+    "borderToleranceKm": 5,
+    "peakCount": 46
+  },
+  {
+    "iso": "CL",
+    "name": "Chile",
+    "minHeightFt": null,
+    "minHeightM": 5000,
+    "minProminenceM": 300,
+    "source": "overpass",
+    "sourceOptions": {
+      "prominence": "dem",
+      "demResolution": 90,
+      "nameTags": [
+        "name",
+        "name:es",
+        "name:en"
+      ],
+      "regions": [
+        {
+          "name": "Atacama and the north (Ojos del Salado)",
+          "minLat": -30
+        },
+        {
+          "name": "Central Andes (Santiago)"
+        }
+      ],
+      "wikiFallback": "es"
+    },
+    "notes": "Named OpenStreetMap peaks of at least 5,000 m with at least 300 m prominence in the Andes (Ojos del Salado, Llullaillaco, the central Andes), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
+    "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
+    "borderToleranceKm": 5,
+    "peakCount": 246
+  },
+  {
+    "iso": "AR",
+    "name": "Argentina",
+    "minHeightFt": null,
+    "minHeightM": 5000,
+    "minProminenceM": 300,
+    "source": "overpass",
+    "sourceOptions": {
+      "prominence": "dem",
+      "demResolution": 90,
+      "nameTags": [
+        "name",
+        "name:es",
+        "name:en"
+      ],
+      "regions": [
+        {
+          "name": "Aconcagua and Cuyo",
+          "minLat": -36,
+          "maxLat": -31
+        },
+        {
+          "name": "Puna and the north-west",
+          "minLat": -31
+        },
+        {
+          "name": "Southern Andes"
+        }
+      ],
+      "wikiFallback": "es"
+    },
+    "notes": "Named OpenStreetMap peaks of at least 5,000 m with at least 300 m prominence in the Andes (Aconcagua, Ojos del Salado, Mercedario, the Puna), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
+    "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
+    "borderToleranceKm": 5,
+    "peakCount": 303
   }
 ]

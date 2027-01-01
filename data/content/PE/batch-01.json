@@ -1,0 +1,150 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-02",
+    "sections": "Famous Peruvian peaks: standard routes from general guidebook knowledge"
+  },
+  "PE-osm365119592": {
+    "difficulty": "technical",
+    "difficultyReason": "Long glacier climb (PD+/AD-) through crevasse fields and serac zones to 6,768 m; the Garganta col is exposed to ice fall.",
+    "summary": "Huascarán Sur is the highest mountain in Peru and the highest in the tropics, in the Cordillera Blanca.",
+    "normalRoute": {
+      "start": "Musho village, via the Huascarán refuge (4,700 m)",
+      "parking": "Musho",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-7 days",
+      "description": "From Musho climb to the refuge and Camp 1 on the glacier, then through the icefall to the Garganta col (about 6,000 m) and up the broad south summit slopes."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "The dry season, May to September, is the climbing season.",
+    "hazards": [
+      "Serac and avalanche danger below the Garganta",
+      "Crevasses",
+      "Altitude",
+      "Huascarán National Park fee"
+    ],
+    "nearestTown": "Yungay"
+  },
+  "PE-osm806207718": {
+    "difficulty": "technical",
+    "difficultyReason": "Steep ice climb (the French Direct, about 60°, D) on what is often called the most beautiful mountain in the world.",
+    "summary": "Alpamayo is a fluted ice pyramid in the northern Cordillera Blanca.",
+    "normalRoute": {
+      "start": "Cashapampa, via the Santa Cruz valley to base camp",
+      "parking": "Cashapampa",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "7-9 days",
+      "description": "Trek up the Santa Cruz valley to Alpamayo base camp and the high camp on the col, then climb one of the fluted ice lines on the south-west face."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "The dry season, May to September, is the climbing season.",
+    "hazards": [
+      "Steep ice and cornices",
+      "Avalanches",
+      "Altitude"
+    ],
+    "nearestTown": "Caraz"
+  },
+  "PE-osm778174863": {
+    "difficulty": "technical",
+    "difficultyReason": "Popular acclimatisation peak (PD) with a glacier and a short steeper section below the summit.",
+    "summary": "Pisco is one of the most climbed peaks in the Cordillera Blanca, with views of Huascarán and Chacraraju.",
+    "normalRoute": {
+      "start": "Cebollapampa in the Llanganuco valley, via the Pisco refuge",
+      "parking": "Cebollapampa",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "3 days",
+      "description": "From Cebollapampa walk up to the refuge (4,665 m), cross the moraine to the glacier and climb its broad slopes to the summit ridge."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "The dry season, May to September, is the climbing season.",
+    "hazards": [
+      "Crevasses",
+      "Moraine rockfall",
+      "Altitude"
+    ],
+    "nearestTown": "Yungay"
+  },
+  "PE-osm1501763905": {
+    "difficulty": "challenging",
+    "difficultyReason": "Long, steep trek (T3) on volcanic scree to 5,822 m; non-technical but very high.",
+    "summary": "El Misti is the symmetrical volcano above Arequipa.",
+    "normalRoute": {
+      "start": "Aguada Blanca reservoir or the Apurímac route, via a high camp",
+      "parking": "Road end (4WD from Arequipa)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2 days",
+      "description": "Climb loose volcanic slopes to a camp at about 4,600 m, then in the early hours continue to the crater rim and the summit cross."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct",
+      "Nov"
+    ],
+    "seasonNotes": "April to November is dry.",
+    "hazards": [
+      "Altitude",
+      "No water on the mountain",
+      "Loose scree"
+    ],
+    "nearestTown": "Arequipa"
+  },
+  "PE-osm690170321": {
+    "difficulty": "technical",
+    "difficultyReason": "Rarely climbed glaciated peak; most visitors see it from the Salkantay trek pass (4,600 m).",
+    "summary": "Salkantay is the highest peak of the Cordillera Vilcabamba near Cusco, famous for the Salkantay trek to Machu Picchu.",
+    "normalRoute": {
+      "start": "Soraypampa (Mollepata)",
+      "parking": "Soraypampa",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "Trek 4-5 days; climb 1-2 weeks",
+      "description": "The Salkantay trek crosses the Salkantay pass beneath the peak on the way to Machu Picchu. The summit is a serious glacier climb."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "The dry season, May to September, is the climbing season.",
+    "hazards": [
+      "Avalanches and seracs on the climb",
+      "Altitude on the trek pass"
+    ],
+    "nearestTown": "Mollepata"
+  }
+}

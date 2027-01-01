@@ -1,0 +1,2052 @@
+{
+  "_meta": {
+    "generated": "2027-01-01",
+    "method": "Cheapest route on OpenStreetMap paths (weighted for SAC grade) from the summit to the nearest road open to cars, lift station or railway station; out and back. Ascent from Copernicus DEM GLO-90 with the surveyed summit height.",
+    "attribution": "© OpenStreetMap contributors (ODbL); Copernicus DEM GLO-90 (© DLR, Airbus; EU/ESA)"
+  },
+  "BO-osm313766810": {
+    "status": "ok",
+    "oneWayKm": 9.78,
+    "distanceKm": 19.6,
+    "ascentM": 2226,
+    "startElevationM": 4333,
+    "start": {
+      "kind": "road",
+      "name": "Camino Sajama-Tomarapi",
+      "parking": "",
+      "lat": -18.09141,
+      "lon": -68.9617
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Sajama",
+      "place": "village",
+      "km": 5.2
+    }
+  },
+  "BO-osm2385986775": {
+    "status": "ok",
+    "oneWayKm": 6.19,
+    "distanceKm": 12.4,
+    "ascentM": 2019,
+    "startElevationM": 4479,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -16.64765,
+      "lon": -67.82391
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Pinaya",
+      "place": "village",
+      "km": 3.8
+    }
+  },
+  "BO-osm659574114": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Campamento Minero San Antonio de Canaviri",
+      "place": "village",
+      "km": 6.2
+    }
+  },
+  "BO-osm659574118": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ancoma Sur",
+      "place": "village",
+      "km": 8.3
+    }
+  },
+  "BO-osm353184772": {
+    "status": "ok",
+    "oneWayKm": 10.18,
+    "distanceKm": 20.4,
+    "ascentM": 2018,
+    "startElevationM": 4410,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -18.17098,
+      "lon": -69.06132
+    },
+    "offPathM": 521,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Tambo Quemado",
+      "place": "village",
+      "km": 13.4
+    }
+  },
+  "BO-osm353183650": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Tambo Quemado",
+      "place": "village",
+      "km": 21.4
+    }
+  },
+  "BO-osm659574116": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Chajolpaya",
+      "place": "village",
+      "km": 15.1
+    }
+  },
+  "BO-osm659574111": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Chajolpaya",
+      "place": "village",
+      "km": 12.7
+    }
+  },
+  "BO-osm582796952": {
+    "status": "ok",
+    "oneWayKm": 5,
+    "distanceKm": 10,
+    "ascentM": 1369,
+    "startElevationM": 4784,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -16.28729,
+      "lon": -68.13026
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Alto Milluni",
+      "place": "village",
+      "km": 4.5
+    }
+  },
+  "BO-osm659574096": {
+    "status": "ok",
+    "oneWayKm": 3.97,
+    "distanceKm": 7.9,
+    "ascentM": 1001,
+    "startElevationM": 4650,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -16.2734,
+      "lon": -68.20544
+    },
+    "offPathM": 778,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Alto Milluni",
+      "place": "village",
+      "km": 8.1
+    }
+  },
+  "BO-osm659574095": {
+    "status": "ok",
+    "oneWayKm": 3.69,
+    "distanceKm": 7.4,
+    "ascentM": 977,
+    "startElevationM": 4730,
+    "start": {
+      "kind": "road",
+      "name": "Camino a Represa Zongo",
+      "parking": "",
+      "lat": -16.28134,
+      "lon": -68.12139
+    },
+    "offPathM": 15,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Alto Milluni",
+      "place": "village",
+      "km": 5.6
+    }
+  },
+  "BO-osm659574110": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Amaguaya",
+      "place": "village",
+      "km": 13.6
+    }
+  },
+  "BO-osm5163922038": {
+    "status": "ok",
+    "oneWayKm": 16.97,
+    "distanceKm": 33.9,
+    "ascentM": 1970,
+    "startElevationM": 3647,
+    "start": {
+      "kind": "road",
+      "name": "Camino a Amaguaya",
+      "parking": "",
+      "lat": -15.95088,
+      "lon": -68.25479
+    },
+    "offPathM": 855,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Amaguaya",
+      "place": "village",
+      "km": 0.3
+    }
+  },
+  "BO-osm96307640": {
+    "status": "ok",
+    "oneWayKm": 14.54,
+    "distanceKm": 29.1,
+    "ascentM": 1770,
+    "startElevationM": 4367,
+    "start": {
+      "kind": "road",
+      "name": "Camino de Acceso al Acotango",
+      "parking": "",
+      "lat": -18.35364,
+      "lon": -68.96594
+    },
+    "offPathM": 43,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Chachacomani",
+      "place": "village",
+      "km": 2
+    }
+  },
+  "BO-osm4774765853": {
+    "status": "ok",
+    "oneWayKm": 0.67,
+    "distanceKm": 1.3,
+    "ascentM": 286,
+    "startElevationM": 5747,
+    "start": {
+      "kind": "road",
+      "name": "Upper Turning Area",
+      "parking": "Upper Turning Area",
+      "lat": -22.26226,
+      "lon": -67.18165
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Campamento Minero Uturuncu",
+      "place": "hamlet",
+      "km": 10.8
+    }
+  },
+  "BO-osm353173684": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Puina",
+      "place": "village",
+      "km": 11.1
+    }
+  },
+  "BO-osm96306766": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Chachacomani",
+      "place": "village",
+      "km": 12.5
+    }
+  },
+  "BO-osm96306220": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Sillajhuay",
+      "place": "hamlet",
+      "km": 6.2
+    }
+  },
+  "BO-osm96305579": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Sillajhuay",
+      "place": "hamlet",
+      "km": 4.9
+    }
+  },
+  "BO-osm96304718": {
+    "status": "ok",
+    "oneWayKm": 0.91,
+    "distanceKm": 1.8,
+    "ascentM": 299,
+    "startElevationM": 5672,
+    "start": {
+      "kind": "road",
+      "name": "Acceso a Volcán Sairecabur",
+      "parking": "",
+      "lat": -22.72487,
+      "lon": -67.88782
+    },
+    "offPathM": 203,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Estancia Río Blanco",
+      "place": "hamlet",
+      "km": 12.2
+    }
+  },
+  "BO-osm96305003": {
+    "status": "ok",
+    "oneWayKm": 3.92,
+    "distanceKm": 7.8,
+    "ascentM": 1305,
+    "startElevationM": 4615,
+    "start": {
+      "kind": "road",
+      "name": "Acceso al Volcan Licancabur",
+      "parking": "",
+      "lat": -22.82868,
+      "lon": -67.85459
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Estancia Río Blanco",
+      "place": "hamlet",
+      "km": 23.3
+    }
+  },
+  "BO-osm2452851750": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Mina Horsu",
+      "place": "hamlet",
+      "km": 21.1
+    }
+  },
+  "BO-osm353176215": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Agua Blanca",
+      "place": "village",
+      "km": 7.2
+    }
+  },
+  "BO-osm353175953": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Agua Blanca",
+      "place": "village",
+      "km": 5.5
+    }
+  },
+  "BO-osm8822628345": {
+    "status": "ok",
+    "oneWayKm": 20.66,
+    "distanceKm": 41.3,
+    "ascentM": 1939,
+    "startElevationM": 4570,
+    "start": {
+      "kind": "road",
+      "name": "Camino Relave-Quetena Chico",
+      "parking": "",
+      "lat": -22.05606,
+      "lon": -66.87937
+    },
+    "offPathM": 1360,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Estancia Pabellón",
+      "place": "hamlet",
+      "km": 8.2
+    }
+  },
+  "BO-osm4805227037": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Estancia Pabellón",
+      "place": "hamlet",
+      "km": 6
+    }
+  },
+  "BO-osm1603607713": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Quetena Chico",
+      "place": "village",
+      "km": 24
+    }
+  },
+  "BO-osm535314679": {
+    "status": "ok",
+    "oneWayKm": 18.26,
+    "distanceKm": 36.5,
+    "ascentM": 1750,
+    "startElevationM": 4720,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -22.47231,
+      "lon": -67.85502
+    },
+    "offPathM": 377,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Estancia Río Blanco",
+      "place": "hamlet",
+      "km": 9.2
+    }
+  },
+  "BO-osm353190536": {
+    "status": "ok",
+    "oneWayKm": 18.05,
+    "distanceKm": 36.1,
+    "ascentM": 1368,
+    "startElevationM": 4530,
+    "start": {
+      "kind": "road",
+      "name": "Camino Hito Cajón-Laguna Colorada",
+      "parking": "",
+      "lat": -22.69029,
+      "lon": -67.79119
+    },
+    "offPathM": 1001,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Estancia Río Blanco",
+      "place": "hamlet",
+      "km": 5.9
+    }
+  },
+  "BO-osm8830061244": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Antigua Estancia Khastor",
+      "place": "hamlet",
+      "km": 24.7
+    }
+  },
+  "BO-osm659215024": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Quetena Grande",
+      "place": "village",
+      "km": 33.6
+    }
+  },
+  "BO-osm353187363": {
+    "status": "ok",
+    "oneWayKm": 1.12,
+    "distanceKm": 2.2,
+    "ascentM": 625,
+    "startElevationM": 5242,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -19.13658,
+      "lon": -68.6998
+    },
+    "offPathM": 845,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Todos Santos",
+      "place": "village",
+      "km": 13.8
+    }
+  },
+  "BO-osm4067631528": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Pitacollo",
+      "place": "village",
+      "km": 9
+    }
+  },
+  "BO-osm582796955": {
+    "status": "ok",
+    "oneWayKm": 11.86,
+    "distanceKm": 23.7,
+    "ascentM": 1789,
+    "startElevationM": 4129,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -16.50359,
+      "lon": -67.90652
+    },
+    "offPathM": 1336,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Choquecota",
+      "place": "village",
+      "km": 2.8
+    }
+  },
+  "BO-osm96305350": {
+    "status": "ok",
+    "oneWayKm": 15.83,
+    "distanceKm": 31.7,
+    "ascentM": 2139,
+    "startElevationM": 3941,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -21.27262,
+      "lon": -68.23121
+    },
+    "offPathM": 764,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ollagüe",
+      "place": "village",
+      "km": 5.9
+    }
+  },
+  "BO-osm353189524": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Copacabana",
+      "place": "village",
+      "km": 31.5
+    }
+  },
+  "BO-osm659574112": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Cooco",
+      "place": "village",
+      "km": 12.5
+    }
+  },
+  "BO-osm1607548143": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Estancia Inti Huasi",
+      "place": "hamlet",
+      "km": 34.4
+    }
+  },
+  "BO-osm659306990": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Copacabana",
+      "place": "village",
+      "km": 18.9
+    }
+  },
+  "BO-osm1263568343": {
+    "status": "ok",
+    "oneWayKm": 10.97,
+    "distanceKm": 21.9,
+    "ascentM": 811,
+    "startElevationM": 5013,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -22.43621,
+      "lon": -67.80794
+    },
+    "offPathM": 619,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Huayajara",
+      "place": "hamlet",
+      "km": 20.7
+    }
+  },
+  "BO-osm1263568684": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Estancia Seccicha",
+      "place": "hamlet",
+      "km": 7.6
+    }
+  },
+  "BO-osm9493108890": {
+    "status": "ok",
+    "oneWayKm": 4.2,
+    "distanceKm": 8.4,
+    "ascentM": 492,
+    "startElevationM": 5214,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -20.94207,
+      "lon": -68.46302
+    },
+    "offPathM": 676,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Estancia Seccicha",
+      "place": "hamlet",
+      "km": 9.2
+    }
+  },
+  "BO-osm1607414751": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Villa Mar",
+      "place": "village",
+      "km": 37
+    }
+  },
+  "BO-osm635596541": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Julo",
+      "place": "village",
+      "km": 10.1
+    }
+  },
+  "BO-osm635596526": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Tomarapi",
+      "place": "village",
+      "km": 11.4
+    }
+  },
+  "BO-osm353260375": {
+    "status": "ok",
+    "oneWayKm": 0.62,
+    "distanceKm": 1.2,
+    "ascentM": 680,
+    "startElevationM": 5068,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -16.97589,
+      "lon": -67.37479
+    },
+    "offPathM": 624,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Jachuma",
+      "place": "village",
+      "km": 6.9
+    }
+  },
+  "BO-osm353261702": {
+    "status": "ok",
+    "oneWayKm": 10.49,
+    "distanceKm": 21,
+    "ascentM": 1738,
+    "startElevationM": 4720,
+    "start": {
+      "kind": "road",
+      "name": "Camino a Chojñacota",
+      "parking": "",
+      "lat": -16.99993,
+      "lon": -67.37501
+    },
+    "offPathM": 1341,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Jachuma",
+      "place": "village",
+      "km": 6.2
+    }
+  },
+  "BO-osm1607430682": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ollagüe",
+      "place": "village",
+      "km": 34.4
+    }
+  },
+  "BO-osm12644022601": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Laguna Colorada",
+      "place": "hamlet",
+      "km": 18.9
+    }
+  },
+  "BO-osm1603607720": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Quetena Grande",
+      "place": "village",
+      "km": 6.8
+    }
+  },
+  "BO-osm353174138": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "San Antonio",
+      "place": "village",
+      "km": 9.9
+    }
+  },
+  "BO-osm535314814": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Estancia Río Blanco",
+      "place": "hamlet",
+      "km": 8.4
+    }
+  },
+  "BO-osm353180407": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Hilo Hilo",
+      "place": "village",
+      "km": 8.5
+    }
+  },
+  "BO-osm1607414761": {
+    "status": "ok",
+    "oneWayKm": 15.38,
+    "distanceKm": 30.8,
+    "ascentM": 1691,
+    "startElevationM": 4079,
+    "start": {
+      "kind": "road",
+      "name": "Ruta B-145",
+      "parking": "",
+      "lat": -22.07117,
+      "lon": -68.06689
+    },
+    "offPathM": 1220,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Inacaliri",
+      "place": "hamlet",
+      "km": 10.9
+    }
+  },
+  "BO-osm96304728": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ollagüe",
+      "place": "village",
+      "km": 42.9
+    }
+  },
+  "BO-osm96305028": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ollagüe",
+      "place": "village",
+      "km": 52.4
+    }
+  },
+  "BO-osm2672734135": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Estancia Inti Huasi",
+      "place": "hamlet",
+      "km": 21.1
+    }
+  },
+  "BO-osm659306949": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Estancia Río Blanco",
+      "place": "hamlet",
+      "km": 9.8
+    }
+  },
+  "BO-osm659306961": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Estancia Río Blanco",
+      "place": "hamlet",
+      "km": 7.3
+    }
+  },
+  "BO-osm621503611": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Guadalupe",
+      "place": "village",
+      "km": 11.3
+    }
+  },
+  "BO-osm353174995": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Puina",
+      "place": "village",
+      "km": 11.9
+    }
+  },
+  "BO-osm1603607718": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Quetena Chico",
+      "place": "village",
+      "km": 22.1
+    }
+  },
+  "BO-osm659574102": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Condoriri",
+      "place": "village",
+      "km": 9.7
+    }
+  },
+  "BO-osm5133441077": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Cañaviri",
+      "place": "village",
+      "km": 11.7
+    }
+  },
+  "BO-osm659574106": {
+    "status": "ok",
+    "oneWayKm": 6.45,
+    "distanceKm": 12.9,
+    "ascentM": 1048,
+    "startElevationM": 4413,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -16.16008,
+      "lon": -68.33078
+    },
+    "offPathM": 1136,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Condoriri",
+      "place": "village",
+      "km": 10.2
+    }
+  },
+  "BO-osm5163940959": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Cañaviri",
+      "place": "village",
+      "km": 9.1
+    }
+  },
+  "BO-osm659209297": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Estancia Río Blanco",
+      "place": "hamlet",
+      "km": 6.5
+    }
+  },
+  "BO-osm6169595475": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Inacaliri",
+      "place": "hamlet",
+      "km": 5.1
+    }
+  },
+  "BO-osm96305932": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Mina Horsu",
+      "place": "hamlet",
+      "km": 18.2
+    }
+  },
+  "BO-osm659306941": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Mina Horsu",
+      "place": "hamlet",
+      "km": 15.9
+    }
+  },
+  "BO-osm659306956": {
+    "status": "ok",
+    "oneWayKm": 1.45,
+    "distanceKm": 2.9,
+    "ascentM": 345,
+    "startElevationM": 5270,
+    "start": {
+      "kind": "road",
+      "name": "Camino a Cerro Amargo",
+      "parking": "",
+      "lat": -22.75073,
+      "lon": -67.57894
+    },
+    "offPathM": 695,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Mina Horsu",
+      "place": "hamlet",
+      "km": 8.1
+    }
+  },
+  "BO-osm353273219": {
+    "status": "ok",
+    "oneWayKm": 1.24,
+    "distanceKm": 2.5,
+    "ascentM": 873,
+    "startElevationM": 4727,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -17.06995,
+      "lon": -67.23438
+    },
+    "offPathM": 1237,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Campamento Minero Sayaquira",
+      "place": "village",
+      "km": 2.7
+    }
+  },
+  "BO-osm659232848": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Mina Horsu",
+      "place": "hamlet",
+      "km": 22.1
+    }
+  },
+  "BO-osm737607793": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Inacaliri",
+      "place": "hamlet",
+      "km": 26
+    }
+  },
+  "BO-osm1607414700": {
+    "status": "ok",
+    "oneWayKm": 3.76,
+    "distanceKm": 7.5,
+    "ascentM": 632,
+    "startElevationM": 4980,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -21.67325,
+      "lon": -67.89885
+    },
+    "offPathM": 424,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Villa Mar",
+      "place": "village",
+      "km": 42.9
+    }
+  },
+  "BO-osm659195249": {
+    "status": "ok",
+    "oneWayKm": 2.56,
+    "distanceKm": 5.1,
+    "ascentM": 633,
+    "startElevationM": 4615,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -21.61045,
+      "lon": -67.88254
+    },
+    "offPathM": 869,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Alota",
+      "place": "village",
+      "km": 38.4
+    }
+  },
+  "BO-osm635596561": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Pacocahua",
+      "place": "village",
+      "km": 15.5
+    }
+  },
+  "BO-osm796764795": {
+    "status": "ok",
+    "oneWayKm": 3.5,
+    "distanceKm": 7,
+    "ascentM": 889,
+    "startElevationM": 4741,
+    "start": {
+      "kind": "road",
+      "name": "Camino Santa Barbara-Sagrario",
+      "parking": "",
+      "lat": -20.91409,
+      "lon": -66.04631
+    },
+    "offPathM": 528,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Santa Barbara",
+      "place": "village",
+      "km": 1.1
+    }
+  },
+  "BO-osm659574090": {
+    "status": "ok",
+    "oneWayKm": 9.34,
+    "distanceKm": 18.7,
+    "ascentM": 1259,
+    "startElevationM": 4439,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -16.38524,
+      "lon": -68.0024
+    },
+    "offPathM": 16,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Quiñuma",
+      "place": "village",
+      "km": 7.4
+    }
+  },
+  "BO-osm5133752471": {
+    "status": "ok",
+    "oneWayKm": 0.91,
+    "distanceKm": 1.8,
+    "ascentM": 426,
+    "startElevationM": 4805,
+    "start": {
+      "kind": "road",
+      "name": "Camino sin Salida",
+      "parking": "",
+      "lat": -16.35892,
+      "lon": -67.94462
+    },
+    "offPathM": 911,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Pongo",
+      "place": "village",
+      "km": 3.4
+    }
+  },
+  "BO-osm5141877374": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Amaguaya",
+      "place": "village",
+      "km": 9.9
+    }
+  },
+  "BO-osm4067631526": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Todos Santos",
+      "place": "village",
+      "km": 9.3
+    }
+  },
+  "BO-osm3365827941": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Todos Santos",
+      "place": "village",
+      "km": 6.5
+    }
+  },
+  "BO-osm8726707665": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Estancia Inti Huasi",
+      "place": "hamlet",
+      "km": 8.7
+    }
+  },
+  "BO-osm2676782775": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Rancho Chilena",
+      "place": "hamlet",
+      "km": 5.4
+    }
+  },
+  "BO-osm2652637480": {
+    "status": "ok",
+    "oneWayKm": 3.64,
+    "distanceKm": 7.3,
+    "ascentM": 1536,
+    "startElevationM": 3983,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -16.21461,
+      "lon": -68.07064
+    },
+    "offPathM": 844,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Cañaviri",
+      "place": "village",
+      "km": 8.3
+    }
+  },
+  "BO-osm582796954": {
+    "status": "ok",
+    "oneWayKm": 5.69,
+    "distanceKm": 11.4,
+    "ascentM": 1052,
+    "startElevationM": 4567,
+    "start": {
+      "kind": "road",
+      "name": "Camino a Represa Zongo",
+      "parking": "",
+      "lat": -16.28122,
+      "lon": -68.11659
+    },
+    "offPathM": 1241,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Alto Milluni",
+      "place": "village",
+      "km": 5.9
+    }
+  },
+  "BO-osm2226438224": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Alto Chucura",
+      "place": "village",
+      "km": 6
+    }
+  },
+  "BO-osm659306986": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Chalviri",
+      "place": "hamlet",
+      "km": 9.5
+    }
+  },
+  "BO-osm1607543990": {
+    "status": "ok",
+    "oneWayKm": 1.14,
+    "distanceKm": 2.3,
+    "ascentM": 396,
+    "startElevationM": 5041,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -22.4422,
+      "lon": -67.80279
+    },
+    "offPathM": 1041,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Chalviri",
+      "place": "hamlet",
+      "km": 17.8
+    }
+  },
+  "BO-osm353259130": {
+    "status": "ok",
+    "oneWayKm": 5.68,
+    "distanceKm": 11.4,
+    "ascentM": 1258,
+    "startElevationM": 4862,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -16.92309,
+      "lon": -67.35759
+    },
+    "offPathM": 1097,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Choquetanga",
+      "place": "village",
+      "km": 10.3
+    }
+  },
+  "BO-osm659408736": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Huayajara",
+      "place": "hamlet",
+      "km": 9.5
+    }
+  },
+  "BO-osm659306987": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Chalviri",
+      "place": "hamlet",
+      "km": 17.6
+    }
+  },
+  "BO-osm9256519915": {
+    "status": "ok",
+    "oneWayKm": 6.5,
+    "distanceKm": 13,
+    "ascentM": 786,
+    "startElevationM": 4849,
+    "start": {
+      "kind": "road",
+      "name": "Ruta A-119",
+      "parking": "",
+      "lat": -18.06875,
+      "lon": -69.07871
+    },
+    "offPathM": 131,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Sajama",
+      "place": "village",
+      "km": 13.2
+    }
+  },
+  "BO-osm659306970": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Chalviri",
+      "place": "hamlet",
+      "km": 6.8
+    }
+  },
+  "BO-osm3060360721": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Mina Horsu",
+      "place": "hamlet",
+      "km": 11.3
+    }
+  },
+  "BO-osm2692465331": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ciénega de Paicone",
+      "place": "village",
+      "km": 21.8
+    }
+  },
+  "BO-osm659232855": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Estancia Llulluchayoj",
+      "place": "hamlet",
+      "km": 10.4
+    }
+  },
+  "BO-osm2672747318": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Estancia Inti Huasi",
+      "place": "hamlet",
+      "km": 14.3
+    }
+  },
+  "BO-osm659306966": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Mina Horsu",
+      "place": "hamlet",
+      "km": 9
+    }
+  },
+  "BO-osm2692465321": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Estancia Llulluchayoj",
+      "place": "hamlet",
+      "km": 9.2
+    }
+  },
+  "BO-osm1743486520": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Pelcoya",
+      "place": "hamlet",
+      "km": 5.3
+    }
+  },
+  "BO-osm276605843": {
+    "status": "ok",
+    "oneWayKm": 6.57,
+    "distanceKm": 13.1,
+    "ascentM": 1567,
+    "startElevationM": 3982,
+    "start": {
+      "kind": "road",
+      "name": "Camino Coqueza - Mirador del Crater del Volcán Thunupa",
+      "parking": "",
+      "lat": -19.88288,
+      "lon": -67.63366
+    },
+    "offPathM": 487,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Tahua",
+      "place": "village",
+      "km": 6.6
+    }
+  },
+  "BO-osm5501293490": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Pagador",
+      "place": "village",
+      "km": 8.2
+    }
+  },
+  "BO-osm582796953": {
+    "status": "ok",
+    "oneWayKm": 0.87,
+    "distanceKm": 1.7,
+    "ascentM": 243,
+    "startElevationM": 5194,
+    "start": {
+      "kind": "road",
+      "name": "Camino al Nevado Chacaltaya",
+      "parking": "",
+      "lat": -16.35338,
+      "lon": -68.13176
+    },
+    "offPathM": 1,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Alto Milluni",
+      "place": "village",
+      "km": 3.9
+    }
+  },
+  "BO-osm9259331379": {
+    "status": "ok",
+    "oneWayKm": 6.03,
+    "distanceKm": 12.1,
+    "ascentM": 1085,
+    "startElevationM": 4424,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -16.46195,
+      "lon": -67.97142
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Palcoma",
+      "place": "village",
+      "km": 7.2
+    }
+  },
+  "BO-osm5141877369": {
+    "status": "ok",
+    "oneWayKm": 8.24,
+    "distanceKm": 16.5,
+    "ascentM": 1342,
+    "startElevationM": 3966,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -16.51955,
+      "lon": -67.92648
+    },
+    "offPathM": 15,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Choquecota",
+      "place": "village",
+      "km": 0.1
+    }
+  },
+  "BO-osm659306959": {
+    "status": "ok",
+    "oneWayKm": 1.44,
+    "distanceKm": 2.9,
+    "ascentM": 571,
+    "startElevationM": 4844,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -22.72434,
+      "lon": -67.63224
+    },
+    "offPathM": 1442,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Mina Horsu",
+      "place": "hamlet",
+      "km": 4.3
+    }
+  },
+  "BO-osm659306952": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Mina Horsu",
+      "place": "hamlet",
+      "km": 4.5
+    }
+  },
+  "BO-osm353269143": {
+    "status": "ok",
+    "oneWayKm": 3.73,
+    "distanceKm": 7.5,
+    "ascentM": 1282,
+    "startElevationM": 4144,
+    "start": {
+      "kind": "road",
+      "name": "Camino Caxata-Quime",
+      "parking": "",
+      "lat": -17.02799,
+      "lon": -67.28802
+    },
+    "offPathM": 339,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Pongo B2",
+      "place": "village",
+      "km": 4.9
+    }
+  },
+  "BO-osm353270401": {
+    "status": "ok",
+    "oneWayKm": 6.36,
+    "distanceKm": 12.7,
+    "ascentM": 1023,
+    "startElevationM": 4772,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -17.06325,
+      "lon": -67.30627
+    },
+    "offPathM": 971,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Campamento Minero Sayaquira",
+      "place": "village",
+      "km": 5.5
+    }
+  },
+  "BO-osm659306993": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Rio Chilenas",
+      "place": "hamlet",
+      "km": 5.8
+    }
+  },
+  "BO-osm1603607687": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Buena Vista",
+      "place": "village",
+      "km": 4.1
+    }
+  },
+  "BO-osm11680184373": {
+    "status": "ok",
+    "oneWayKm": 4.18,
+    "distanceKm": 8.4,
+    "ascentM": 977,
+    "startElevationM": 4510,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -18.82792,
+      "lon": -68.83002
+    },
+    "offPathM": 911,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Pacocahua",
+      "place": "village",
+      "km": 4.7
+    }
+  },
+  "BO-osm635596564": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Pacocahua",
+      "place": "village",
+      "km": 11.8
+    }
+  },
+  "BO-osm659215023": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Quetena Grande",
+      "place": "village",
+      "km": 59.5
+    }
+  },
+  "BO-osm8789762184": {
+    "status": "ok",
+    "oneWayKm": 3.43,
+    "distanceKm": 6.9,
+    "ascentM": 625,
+    "startElevationM": 4694,
+    "start": {
+      "kind": "road",
+      "name": "Camino a Mina Candelaria",
+      "parking": "",
+      "lat": -21.63476,
+      "lon": -66.50501
+    },
+    "offPathM": 790,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Polulos",
+      "place": "village",
+      "km": 22.4
+    }
+  },
+  "BO-osm6169634454": {
+    "status": "ok",
+    "oneWayKm": 12.59,
+    "distanceKm": 25.2,
+    "ascentM": 1494,
+    "startElevationM": 3851,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -20.57063,
+      "lon": -68.36997
+    },
+    "offPathM": 1329,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Abra de Napa",
+      "place": "hamlet",
+      "km": 17
+    }
+  },
+  "BO-osm1495367284": {
+    "status": "ok",
+    "oneWayKm": 13.8,
+    "distanceKm": 27.6,
+    "ascentM": 1488,
+    "startElevationM": 3755,
+    "start": {
+      "kind": "road",
+      "name": "Camino a Abra de Napa",
+      "parking": "",
+      "lat": -20.52905,
+      "lon": -68.53615
+    },
+    "offPathM": 830,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Abra de Napa",
+      "place": "hamlet",
+      "km": 12.5
+    }
+  },
+  "BO-osm6169634453": {
+    "status": "ok",
+    "oneWayKm": 12.62,
+    "distanceKm": 25.2,
+    "ascentM": 1356,
+    "startElevationM": 3883,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -20.59179,
+      "lon": -68.35181
+    },
+    "offPathM": 680,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Comunidad Bella Flor",
+      "place": "hamlet",
+      "km": 4.4
+    }
+  },
+  "BO-osm2231855818": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Pablo Amaya",
+      "place": "village",
+      "km": 10.7
+    }
+  },
+  "BO-osm2447175187": {
+    "status": "ok",
+    "oneWayKm": 6.74,
+    "distanceKm": 13.5,
+    "ascentM": 1192,
+    "startElevationM": 4733,
+    "start": {
+      "kind": "road",
+      "name": "Camino a Uma Palca",
+      "parking": "",
+      "lat": -16.05236,
+      "lon": -68.28433
+    },
+    "offPathM": 1305,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Pablo Amaya",
+      "place": "village",
+      "km": 11.4
+    }
+  },
+  "BO-osm9256743396": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Carhuaycollo",
+      "place": "village",
+      "km": 15.4
+    }
+  },
+  "BO-osm353187491": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Todos Santos",
+      "place": "village",
+      "km": 12
+    }
+  },
+  "BO-osm353188093": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Estancia Diaguillo",
+      "place": "hamlet",
+      "km": 22.2
+    }
+  },
+  "BO-osm1495367303": {
+    "status": "ok",
+    "oneWayKm": 7.66,
+    "distanceKm": 15.3,
+    "ascentM": 1029,
+    "startElevationM": 4134,
+    "start": {
+      "kind": "road",
+      "name": "RN5:San Pedro de Quemes-Hito LX La Laguna",
+      "parking": "",
+      "lat": -20.77042,
+      "lon": -68.50645
+    },
+    "offPathM": 1404,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Abra de Napa",
+      "place": "hamlet",
+      "km": 22.4
+    }
+  },
+  "BO-osm1606993966": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Sivingani",
+      "place": "village",
+      "km": 8
+    }
+  },
+  "BO-osm452866158": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Abra de Napa",
+      "place": "hamlet",
+      "km": 9.3
+    }
+  },
+  "BO-osm659232851": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Antigua Estancia Khastor",
+      "place": "hamlet",
+      "km": 3
+    }
+  },
+  "BO-osm2205877669": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Pichu",
+      "place": "village",
+      "km": 7.9
+    }
+  },
+  "BO-osm5137481611": {
+    "status": "ok",
+    "oneWayKm": 1.66,
+    "distanceKm": 3.3,
+    "ascentM": 905,
+    "startElevationM": 4215,
+    "start": {
+      "kind": "road",
+      "name": "RN3: La Paz-Cotapata-Caranavi",
+      "parking": "",
+      "lat": -16.32054,
+      "lon": -68.01859
+    },
+    "offPathM": 1348,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Alto Chucura",
+      "place": "village",
+      "km": 5
+    }
+  },
+  "BO-osm4513030548": {
+    "status": "ok",
+    "oneWayKm": 3.42,
+    "distanceKm": 6.8,
+    "ascentM": 781,
+    "startElevationM": 4489,
+    "start": {
+      "kind": "road",
+      "name": "RN3: La Paz-Cotapata-Caranavi",
+      "parking": "",
+      "lat": -16.39546,
+      "lon": -68.04425
+    },
+    "offPathM": 1492,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Quiñuma",
+      "place": "village",
+      "km": 5.3
+    }
+  },
+  "BO-osm660855101": {
+    "status": "ok",
+    "oneWayKm": 3.07,
+    "distanceKm": 6.1,
+    "ascentM": 855,
+    "startElevationM": 4275,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -19.97324,
+      "lon": -68.35569
+    },
+    "offPathM": 1133,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Huanaque",
+      "place": "village",
+      "km": 5.7
+    }
+  },
+  "BO-osm1495367288": {
+    "status": "ok",
+    "oneWayKm": 14.81,
+    "distanceKm": 29.6,
+    "ascentM": 1312,
+    "startElevationM": 3807,
+    "start": {
+      "kind": "road",
+      "name": "Ruta A-971",
+      "parking": "",
+      "lat": -20.68837,
+      "lon": -68.63552
+    },
+    "offPathM": 1260,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Abra de Napa",
+      "place": "hamlet",
+      "km": 19.1
+    }
+  },
+  "BO-osm11678488486": {
+    "status": "ok",
+    "oneWayKm": 23.07,
+    "distanceKm": 46.1,
+    "ascentM": 1383,
+    "startElevationM": 4137,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -20.13476,
+      "lon": -68.59541
+    },
+    "offPathM": 1073,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Estancia Laqueca",
+      "place": "hamlet",
+      "km": 24.1
+    }
+  },
+  "BO-osm3365786654": {
+    "status": "ok",
+    "oneWayKm": 7.45,
+    "distanceKm": 14.9,
+    "ascentM": 1213,
+    "startElevationM": 3899,
+    "start": {
+      "kind": "road",
+      "name": "RN12: Pisiga-Huachacalla",
+      "parking": "",
+      "lat": -19.07888,
+      "lon": -68.45028
+    },
+    "offPathM": 5,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Cahuana",
+      "place": "village",
+      "km": 5.6
+    }
+  },
+  "BO-osm2325197754": {
+    "status": "ok",
+    "oneWayKm": 7.95,
+    "distanceKm": 15.9,
+    "ascentM": 757,
+    "startElevationM": 4347,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -19.61301,
+      "lon": -65.72195
+    },
+    "offPathM": 744,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Potosí",
+      "place": "city",
+      "km": 4.2
+    }
+  },
+  "BO-osm9259918256": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Toraquiri",
+      "place": "village",
+      "km": 9.4
+    }
+  },
+  "BO-osm12385141997": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Pairumani Grande",
+      "place": "village",
+      "km": 7.1
+    }
+  },
+  "BO-osm5157942906": {
+    "status": "ok",
+    "oneWayKm": 2.06,
+    "distanceKm": 4.1,
+    "ascentM": 699,
+    "startElevationM": 4361,
+    "start": {
+      "kind": "road",
+      "name": "Camino Tawa Cruz a Misicuni",
+      "parking": "",
+      "lat": -17.21814,
+      "lon": -66.38285
+    },
+    "offPathM": 1123,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Sindicato Agrario San Miguel",
+      "place": "village",
+      "km": 5.6
+    }
+  },
+  "BO-osm352734841": {
+    "status": "ok",
+    "oneWayKm": 5.02,
+    "distanceKm": 10,
+    "ascentM": 872,
+    "startElevationM": 4361,
+    "start": {
+      "kind": "road",
+      "name": "Camino Quillacollo-Morochata",
+      "parking": "",
+      "lat": -17.25283,
+      "lon": -66.38997
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Sindicato Agrario San Miguel",
+      "place": "village",
+      "km": 3.8
+    }
+  },
+  "BO-osm96305466": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Playa Verde",
+      "place": "hamlet",
+      "km": 22.1
+    }
+  },
+  "BO-osm659222337": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Siki",
+      "place": "village",
+      "km": 16.7
+    }
+  },
+  "BO-osm660855093": {
+    "status": "ok",
+    "oneWayKm": 0.25,
+    "distanceKm": 0.5,
+    "ascentM": 192,
+    "startElevationM": 4946,
+    "start": {
+      "kind": "road",
+      "name": "Camino a Antena",
+      "parking": "",
+      "lat": -20.06181,
+      "lon": -68.31927
+    },
+    "offPathM": 248,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Huanaque",
+      "place": "village",
+      "km": 4.8
+    }
+  },
+  "BO-osm1607414716": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Alota",
+      "place": "village",
+      "km": 32
+    }
+  }
+}

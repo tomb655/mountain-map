@@ -1,0 +1,2272 @@
+{
+  "_meta": {
+    "generated": "2027-01-01",
+    "method": "Cheapest route on OpenStreetMap paths (weighted for SAC grade) from the summit to the nearest road open to cars, lift station or railway station; out and back. Ascent from Copernicus DEM GLO-90 with the surveyed summit height.",
+    "attribution": "© OpenStreetMap contributors (ODbL); Copernicus DEM GLO-90 (© DLR, Airbus; EU/ESA)"
+  },
+  "AR-osm1504741757": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Las Cuevas",
+      "place": "village",
+      "km": 18.2
+    }
+  },
+  "AR-osm7902122833": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Las Cuevas",
+      "place": "village",
+      "km": 13.6
+    }
+  },
+  "AR-osm7902122835": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Las Cuevas",
+      "place": "village",
+      "km": 14
+    }
+  },
+  "AR-osm96183752": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm1272284604": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm252672585": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm252672949": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm96186036": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm365136307": {
+    "status": "ok",
+    "oneWayKm": 9.7,
+    "distanceKm": 19.4,
+    "ascentM": 2113,
+    "startElevationM": 4626,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -24.77382,
+      "lon": -68.46984
+    },
+    "offPathM": 1203,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Socompa",
+      "place": "hamlet",
+      "km": 38.9
+    }
+  },
+  "AR-osm3505286932": {
+    "status": "ok",
+    "oneWayKm": 11.8,
+    "distanceKm": 23.6,
+    "ascentM": 735,
+    "startElevationM": 4626,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -24.77382,
+      "lon": -68.46984
+    },
+    "offPathM": 1494,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": null
+  },
+  "AR-osm252671793": {
+    "status": "ok",
+    "oneWayKm": 13.22,
+    "distanceKm": 26.4,
+    "ascentM": 3114,
+    "startElevationM": 3606,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -31.92812,
+      "lon": -70.0212
+    },
+    "offPathM": 30,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": null
+  },
+  "AR-osm96186394": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Punta de Agua",
+      "place": "village",
+      "km": 57.4
+    }
+  },
+  "AR-osm14023672851": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "El Manzano Histórico",
+      "place": "village",
+      "km": 45
+    }
+  },
+  "AR-osm1004555938": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm1513392023": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm1513443494": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm1513492715": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm13954980587": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm1513552176": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Antofalla",
+      "place": "hamlet",
+      "km": 26.9
+    }
+  },
+  "AR-osm3445772295": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Antofalla",
+      "place": "hamlet",
+      "km": 19.6
+    }
+  },
+  "AR-osm1513552175": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Antofalla",
+      "place": "hamlet",
+      "km": 29.8
+    }
+  },
+  "AR-osm5348912238": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Palermo Oeste",
+      "place": "village",
+      "km": 22.8
+    }
+  },
+  "AR-osm365136321": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm1513560336": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Bauchaceta",
+      "place": "hamlet",
+      "km": 32.4
+    }
+  },
+  "AR-osm1513443492": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm1272302285": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm4041914238": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm8689260473": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm96188783": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm96185770": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm1362088707": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "El Manzano Histórico",
+      "place": "village",
+      "km": 42.7
+    }
+  },
+  "AR-osm5122673052": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "La Poma",
+      "place": "village",
+      "km": 24.1
+    }
+  },
+  "AR-osm365140141": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "La Poma",
+      "place": "village",
+      "km": 21.9
+    }
+  },
+  "AR-osm550428875": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm2914347401": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm96190149": {
+    "status": "ok",
+    "oneWayKm": 15.29,
+    "distanceKm": 30.6,
+    "ascentM": 2587,
+    "startElevationM": 3685,
+    "start": {
+      "kind": "road",
+      "name": "Camino El Carmen",
+      "parking": "",
+      "lat": -29.93331,
+      "lon": -69.97989
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": null
+  },
+  "AR-osm6797616661": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm6797617771": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm1273018311": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm14023667281": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "El Manzano Histórico",
+      "place": "village",
+      "km": 33.4
+    }
+  },
+  "AR-osm5272052696": {
+    "status": "ok",
+    "oneWayKm": 18.6,
+    "distanceKm": 37.2,
+    "ascentM": 2169,
+    "startElevationM": 3989,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -24.44531,
+      "lon": -66.67666
+    },
+    "offPathM": 314,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Santa Rosa de los Pastos Grandes",
+      "place": "village",
+      "km": 2.4
+    }
+  },
+  "AR-osm5122673073": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Santa Rosa de los Pastos Grandes",
+      "place": "village",
+      "km": 13.1
+    }
+  },
+  "AR-osm6797616662": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Chinguillo",
+      "place": "hamlet",
+      "km": 31.1
+    }
+  },
+  "AR-osm1272284589": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm1272284662": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm1272284581": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm14012900726": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "El Manzano Histórico",
+      "place": "village",
+      "km": 48.1
+    }
+  },
+  "AR-osm14003648262": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "El Manzano Histórico",
+      "place": "village",
+      "km": 51.8
+    }
+  },
+  "AR-osm1513492718": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm4564069278": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Guanchín",
+      "place": "village",
+      "km": 27
+    }
+  },
+  "AR-osm3062218117": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Tolar Grande",
+      "place": "village",
+      "km": 51.4
+    }
+  },
+  "AR-osm3362584081": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Las Cuevas",
+      "place": "village",
+      "km": 32.3
+    }
+  },
+  "AR-osm4877617449": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Las Cuevas",
+      "place": "village",
+      "km": 37.6
+    }
+  },
+  "AR-osm4877617222": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Las Cuevas",
+      "place": "village",
+      "km": 40.5
+    }
+  },
+  "AR-osm96184700": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm506452133": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm365136344": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Socompa",
+      "place": "hamlet",
+      "km": 7.6
+    }
+  },
+  "AR-osm1273663724": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Socompa",
+      "place": "hamlet",
+      "km": 26.3
+    }
+  },
+  "AR-osm3445765582": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Socompa",
+      "place": "hamlet",
+      "km": 25.8
+    }
+  },
+  "AR-osm2517710632": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "El Manzano Histórico",
+      "place": "village",
+      "km": 43
+    }
+  },
+  "AR-osm469614811": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "El Manzano Histórico",
+      "place": "village",
+      "km": 45.8
+    }
+  },
+  "AR-osm14477388326": {
+    "status": "ok",
+    "oneWayKm": 7.49,
+    "distanceKm": 15,
+    "ascentM": 1318,
+    "startElevationM": 4751,
+    "start": {
+      "kind": "road",
+      "name": "Ruta Nacional 60",
+      "parking": "",
+      "lat": -26.87363,
+      "lon": -68.29897
+    },
+    "offPathM": 57,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": null
+  },
+  "AR-osm4076110725": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Laguna Blanca",
+      "place": "hamlet",
+      "km": 13.3
+    }
+  },
+  "AR-osm4121598817": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Villa Los Penitentes",
+      "place": "village",
+      "km": 45.4
+    }
+  },
+  "AR-osm4121345424": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Villa Los Penitentes",
+      "place": "village",
+      "km": 50.2
+    }
+  },
+  "AR-osm8689240504": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm1743462072": {
+    "status": "ok",
+    "oneWayKm": 12.49,
+    "distanceKm": 25,
+    "ascentM": 2979,
+    "startElevationM": 2989,
+    "start": {
+      "kind": "road",
+      "name": "Francisco Guiñazú",
+      "parking": "",
+      "lat": -32.97631,
+      "lon": -69.35961
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Valle del Sol",
+      "place": "village",
+      "km": 15.2
+    }
+  },
+  "AR-osm3362586497": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Las Cuevas",
+      "place": "village",
+      "km": 26
+    }
+  },
+  "AR-osm96184120": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm480539389": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "El Manzano Histórico",
+      "place": "village",
+      "km": 43.2
+    }
+  },
+  "AR-osm1732290438": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm1273018305": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm4071621648": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Antofagasta de la Sierra",
+      "place": "village",
+      "km": 50.4
+    }
+  },
+  "AR-osm1272284580": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm6797617773": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Bauchaceta",
+      "place": "hamlet",
+      "km": 24.4
+    }
+  },
+  "AR-osm1613854966": {
+    "status": "ok",
+    "oneWayKm": 6.55,
+    "distanceKm": 13.1,
+    "ascentM": 1551,
+    "startElevationM": 4345,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -24.02319,
+      "lon": -65.77721
+    },
+    "offPathM": 251,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Chanchayoj",
+      "place": "hamlet",
+      "km": 13.9
+    }
+  },
+  "AR-osm2791920661": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "San José de Chañi",
+      "place": "hamlet",
+      "km": 10.3
+    }
+  },
+  "AR-osm96184721": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm4575268782": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Las Papas",
+      "place": "hamlet",
+      "km": 32.5
+    }
+  },
+  "AR-osm6797617932": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Las Hornillas",
+      "place": "village",
+      "km": 37.2
+    }
+  },
+  "AR-osm6797615961": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Las Hornillas",
+      "place": "village",
+      "km": 37.3
+    }
+  },
+  "AR-osm4532225519": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Las Cuevas",
+      "place": "village",
+      "km": 21.9
+    }
+  },
+  "AR-osm1273018326": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm6797617935": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Tudcum",
+      "place": "village",
+      "km": 55.4
+    }
+  },
+  "AR-osm1272254974": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm1607548143": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Lagunillas del Farallón",
+      "place": "village",
+      "km": 45.1
+    }
+  },
+  "AR-osm6797617931": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Tudcum",
+      "place": "village",
+      "km": 56.8
+    }
+  },
+  "AR-osm4056647148": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Antofalla",
+      "place": "hamlet",
+      "km": 19.2
+    }
+  },
+  "AR-osm4056645524": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Antofalla",
+      "place": "hamlet",
+      "km": 39.5
+    }
+  },
+  "AR-osm3445772294": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm3445772312": {
+    "status": "ok",
+    "oneWayKm": 4.72,
+    "distanceKm": 9.4,
+    "ascentM": 1482,
+    "startElevationM": 4386,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -26.61015,
+      "lon": -68.15349
+    },
+    "offPathM": 126,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": null
+  },
+  "AR-osm4042209913": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm3445772296": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm4051543510": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm8692148425": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Antofalla",
+      "place": "hamlet",
+      "km": 33.2
+    }
+  },
+  "AR-osm96183244": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm1273007113": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm8613784584": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm9051866079": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Antofagasta de la Sierra",
+      "place": "village",
+      "km": 37.6
+    }
+  },
+  "AR-osm2676782887": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Lagunillas del Farallón",
+      "place": "village",
+      "km": 15.4
+    }
+  },
+  "AR-osm3445765583": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Socompa",
+      "place": "hamlet",
+      "km": 30.6
+    }
+  },
+  "AR-osm11551888862": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Valle del Sol",
+      "place": "village",
+      "km": 25.3
+    }
+  },
+  "AR-osm4480483842": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Alumbrera de Abajo",
+      "place": "hamlet",
+      "km": 29.3
+    }
+  },
+  "AR-osm4033996779": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm506452027": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm4066709272": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Los Nacimientos",
+      "place": "hamlet",
+      "km": 19
+    }
+  },
+  "AR-osm5110589271": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Nuevo Pirquitas",
+      "place": "village",
+      "km": 23.6
+    }
+  },
+  "AR-osm6797615900": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Las Hornillas",
+      "place": "village",
+      "km": 39.6
+    }
+  },
+  "AR-osm3258610156": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Paraje La Quesera",
+      "place": "hamlet",
+      "km": 14.2
+    }
+  },
+  "AR-osm3129835329": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Paraje La Quesera",
+      "place": "hamlet",
+      "km": 5.9
+    }
+  },
+  "AR-osm2674468487": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Lagunillas del Farallón",
+      "place": "village",
+      "km": 13.5
+    }
+  },
+  "AR-osm6797618186": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm2390480458": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm2672734135": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Rancho Chilena",
+      "place": "hamlet",
+      "km": 23.9
+    }
+  },
+  "AR-osm1273024766": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm4532259053": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Uspallata",
+      "place": "village",
+      "km": 44.6
+    }
+  },
+  "AR-osm4502437867": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm4502470605": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Las Hornillas",
+      "place": "village",
+      "km": 58.1
+    }
+  },
+  "AR-osm2914344014": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm2831568534": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "El Toro",
+      "place": "village",
+      "km": 21.9
+    }
+  },
+  "AR-osm403872353": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Antofalla",
+      "place": "hamlet",
+      "km": 39.7
+    }
+  },
+  "AR-osm6797618185": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Tudcum",
+      "place": "village",
+      "km": 47.5
+    }
+  },
+  "AR-osm6797618387": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Tudcum",
+      "place": "village",
+      "km": 47.6
+    }
+  },
+  "AR-osm1300337012": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Socompa",
+      "place": "hamlet",
+      "km": 26.5
+    }
+  },
+  "AR-osm1300335806": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Socompa",
+      "place": "hamlet",
+      "km": 15.4
+    }
+  },
+  "AR-osm8689297412": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Las Papas",
+      "place": "hamlet",
+      "km": 34.8
+    }
+  },
+  "AR-osm8562240159": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm8689297619": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Las Papas",
+      "place": "hamlet",
+      "km": 38.1
+    }
+  },
+  "AR-osm8689296740": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm13230089560": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Alumbrera de Abajo",
+      "place": "hamlet",
+      "km": 37.1
+    }
+  },
+  "AR-osm4341818841": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm3445772307": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm96183913": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Catua",
+      "place": "village",
+      "km": 37
+    }
+  },
+  "AR-osm4480483841": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Alumbrera de Abajo",
+      "place": "hamlet",
+      "km": 24.5
+    }
+  },
+  "AR-osm6797615997": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Alumbrera de Abajo",
+      "place": "hamlet",
+      "km": 30.7
+    }
+  },
+  "AR-osm1300335587": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm4602226543": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm5122673057": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "La Puerta",
+      "place": "village",
+      "km": 38.1
+    }
+  },
+  "AR-osm4041937404": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm6797618400": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm1609446640": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "El Rosal",
+      "place": "hamlet",
+      "km": 11.9
+    }
+  },
+  "AR-osm1609446618": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "El Rosal",
+      "place": "hamlet",
+      "km": 12.3
+    }
+  },
+  "AR-osm4601848726": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Los Nacimientos",
+      "place": "hamlet",
+      "km": 20.6
+    }
+  },
+  "AR-osm6797618396": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm4056646278": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm6797618389": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Uspallata",
+      "place": "village",
+      "km": 46.6
+    }
+  },
+  "AR-osm1682381076": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "El Tesoro",
+      "place": "hamlet",
+      "km": 15
+    }
+  },
+  "AR-osm1613854971": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Guerrero",
+      "place": "village",
+      "km": 25.9
+    }
+  },
+  "AR-osm2797427728": {
+    "status": "no-start",
+    "offPathM": 863,
+    "nearestPlace": {
+      "name": "Guerrero",
+      "place": "village",
+      "km": 18.3
+    }
+  },
+  "AR-osm1273007094": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Punta de Agua",
+      "place": "village",
+      "km": 54.2
+    }
+  },
+  "AR-osm3445772293": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm6082802243": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm6797618394": {
+    "status": "ok",
+    "oneWayKm": 14.71,
+    "distanceKm": 29.4,
+    "ascentM": 1171,
+    "startElevationM": 4329,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -28.56393,
+      "lon": -69.59668
+    },
+    "offPathM": 1025,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": null
+  },
+  "AR-osm4532225542": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "El Salto",
+      "place": "village",
+      "km": 14.9
+    }
+  },
+  "AR-osm6797616676": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Tudcum",
+      "place": "village",
+      "km": 42.9
+    }
+  },
+  "AR-osm4573396643": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Alto de Las Juntas",
+      "place": "village",
+      "km": 23.2
+    }
+  },
+  "AR-osm4532225514": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Las Cuevas",
+      "place": "village",
+      "km": 27.9
+    }
+  },
+  "AR-osm4532225513": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Las Cuevas",
+      "place": "village",
+      "km": 31.9
+    }
+  },
+  "AR-osm4532225512": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Las Cuevas",
+      "place": "village",
+      "km": 34.4
+    }
+  },
+  "AR-osm2245229845": {
+    "status": "ok",
+    "oneWayKm": 10.86,
+    "distanceKm": 21.7,
+    "ascentM": 1133,
+    "startElevationM": 4439,
+    "start": {
+      "kind": "road",
+      "name": "Ruta Nacional 40",
+      "parking": "",
+      "lat": -24.09023,
+      "lon": -66.50818
+    },
+    "offPathM": 845,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Puesto Sey",
+      "place": "village",
+      "km": 16.2
+    }
+  },
+  "AR-osm4073247901": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Antofagasta de la Sierra",
+      "place": "village",
+      "km": 23.6
+    }
+  },
+  "AR-osm6797616670": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm3445765590": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Socompa",
+      "place": "hamlet",
+      "km": 26.3
+    }
+  },
+  "AR-osm2692465331": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Paicone",
+      "place": "village",
+      "km": 20.5
+    }
+  },
+  "AR-osm2672747318": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Rancho Chilena",
+      "place": "hamlet",
+      "km": 17
+    }
+  },
+  "AR-osm8908368977": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm307344308": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "El Manzano Histórico",
+      "place": "village",
+      "km": 59.2
+    }
+  },
+  "AR-osm4044966418": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Palo Blanco",
+      "place": "village",
+      "km": 58
+    }
+  },
+  "AR-osm4564115599": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm2692465321": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Cusi Cusi",
+      "place": "village",
+      "km": 24.6
+    }
+  },
+  "AR-osm11506971129": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Villa Los Penitentes",
+      "place": "village",
+      "km": 39.4
+    }
+  },
+  "AR-osm4579448617": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Colomé",
+      "place": "village",
+      "km": 55.4
+    }
+  },
+  "AR-osm4573396644": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Alto de Las Juntas",
+      "place": "village",
+      "km": 26
+    }
+  },
+  "AR-osm4564110597": {
+    "status": "ok",
+    "oneWayKm": 1.26,
+    "distanceKm": 2.5,
+    "ascentM": 523,
+    "startElevationM": 4951,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -30.06262,
+      "lon": -69.93149
+    },
+    "offPathM": 1257,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": null
+  },
+  "AR-osm4564110596": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm4055503522": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm2676782775": {
+    "status": "ok",
+    "oneWayKm": 21.23,
+    "distanceKm": 42.5,
+    "ascentM": 997,
+    "startElevationM": 4498,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -22.57322,
+      "lon": -66.86125
+    },
+    "offPathM": 1389,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Rancho Chilena",
+      "place": "hamlet",
+      "km": 5.4
+    }
+  },
+  "AR-osm8562241687": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm4575268783": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm8562238663": {
+    "status": "ok",
+    "oneWayKm": 1.43,
+    "distanceKm": 2.9,
+    "ascentM": 443,
+    "startElevationM": 4751,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -26.73272,
+      "lon": -68.16252
+    },
+    "offPathM": 1432,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": null
+  },
+  "AR-osm96185202": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm4564115601": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm1273078918": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm4051542812": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Punta de Agua",
+      "place": "village",
+      "km": 20.9
+    }
+  },
+  "AR-osm4602226541": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm96185123": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm4579448600": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Río Grande",
+      "place": "hamlet",
+      "km": 10.7
+    }
+  },
+  "AR-osm4564132716": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm6797616683": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Colangüil",
+      "place": "village",
+      "km": 31.8
+    }
+  },
+  "AR-osm6797616687": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm6797616688": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Alumbrera de Abajo",
+      "place": "hamlet",
+      "km": 25.4
+    }
+  },
+  "AR-osm506452625": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm5122673039": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "San Antonio de los Cobres",
+      "place": "village",
+      "km": 21.4
+    }
+  },
+  "AR-osm4055503507": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm4532225526": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Las Cuevas",
+      "place": "village",
+      "km": 5.2
+    }
+  },
+  "AR-osm4532225525": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Las Cuevas",
+      "place": "village",
+      "km": 7.5
+    }
+  },
+  "AR-osm7902122837": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Las Cuevas",
+      "place": "village",
+      "km": 12
+    }
+  },
+  "AR-osm4581786053": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Paraje La Quesera",
+      "place": "hamlet",
+      "km": 9.2
+    }
+  },
+  "AR-osm2812679053": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Lagunillas del Farallón",
+      "place": "village",
+      "km": 11.8
+    }
+  },
+  "AR-osm5122673091": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Socompa",
+      "place": "hamlet",
+      "km": 36.6
+    }
+  },
+  "AR-osm659215023": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Jama",
+      "place": "village",
+      "km": 58.7
+    }
+  },
+  "AR-osm6175819792": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm6797615964": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Colangüil",
+      "place": "village",
+      "km": 33.6
+    }
+  },
+  "AR-osm4033107032": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm4121345486": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Villa Los Penitentes",
+      "place": "village",
+      "km": 54.2
+    }
+  },
+  "AR-osm8690802597": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm8613784579": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm6182114343": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Socompa",
+      "place": "hamlet",
+      "km": 10.6
+    }
+  },
+  "AR-osm5122673022": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Socompa",
+      "place": "hamlet",
+      "km": 4.7
+    }
+  },
+  "AR-osm4121399818": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Las Cuevas",
+      "place": "village",
+      "km": 50.8
+    }
+  },
+  "AR-osm4121399808": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Puente del Inca",
+      "place": "village",
+      "km": 47
+    }
+  },
+  "AR-osm3445765580": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Tolar Grande",
+      "place": "village",
+      "km": 33.9
+    }
+  },
+  "AR-osm3445765577": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Tolar Grande",
+      "place": "village",
+      "km": 40.1
+    }
+  },
+  "AR-osm3445765576": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Morro Colorado",
+      "place": "hamlet",
+      "km": 14.8
+    }
+  },
+  "AR-osm8689126668": {
+    "status": "ok",
+    "oneWayKm": 18.71,
+    "distanceKm": 37.4,
+    "ascentM": 1603,
+    "startElevationM": 3814,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -26.54016,
+      "lon": -68.093
+    },
+    "offPathM": 850,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": null
+  },
+  "AR-osm5122673088": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Socompa",
+      "place": "hamlet",
+      "km": 32.4
+    }
+  },
+  "AR-osm6797616594": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Uspallata",
+      "place": "village",
+      "km": 46.8
+    }
+  },
+  "AR-osm6797616598": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Uspallata",
+      "place": "village",
+      "km": 48.6
+    }
+  },
+  "AR-osm6797617790": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Uspallata",
+      "place": "village",
+      "km": 45.7
+    }
+  },
+  "AR-osm6797615969": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm6797616603": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm4356781438": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Villa Los Penitentes",
+      "place": "village",
+      "km": 48.1
+    }
+  },
+  "AR-osm3445765585": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Socompa",
+      "place": "hamlet",
+      "km": 15.7
+    }
+  },
+  "AR-osm4564110609": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Colangüil",
+      "place": "village",
+      "km": 34.5
+    }
+  },
+  "AR-osm8562249917": {
+    "status": "ok",
+    "oneWayKm": 10.86,
+    "distanceKm": 21.7,
+    "ascentM": 1245,
+    "startElevationM": 4020,
+    "start": {
+      "kind": "road",
+      "name": "Ruta Nacional 60",
+      "parking": "",
+      "lat": -26.914,
+      "lon": -68.13067
+    },
+    "offPathM": 871,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Punta de Agua",
+      "place": "village",
+      "km": 59.3
+    }
+  },
+  "AR-osm13943880238": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm4065044174": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "La Cienaga Redonda",
+      "place": "hamlet",
+      "km": 10.7
+    }
+  },
+  "AR-osm4532225522": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Las Cuevas",
+      "place": "village",
+      "km": 21.9
+    }
+  },
+  "AR-osm4041937405": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm3557225402": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Puente del Inca",
+      "place": "village",
+      "km": 18.1
+    }
+  },
+  "AR-osm4192266337": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Las Cuevas",
+      "place": "village",
+      "km": 8.6
+    }
+  },
+  "AR-osm8689076392": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Antofagasta de la Sierra",
+      "place": "village",
+      "km": 38.4
+    }
+  },
+  "AR-osm4340223622": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm4192289700": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Las Cuevas",
+      "place": "village",
+      "km": 16
+    }
+  },
+  "AR-osm4051542319": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm4626907270": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "El Manzano Histórico",
+      "place": "village",
+      "km": 15.4
+    }
+  },
+  "AR-osm13411120828": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "El Manzano Histórico",
+      "place": "village",
+      "km": 21
+    }
+  },
+  "AR-osm5122673062": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Puesto Sey",
+      "place": "village",
+      "km": 16.5
+    }
+  },
+  "AR-osm6797616600": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Colangüil",
+      "place": "village",
+      "km": 36.3
+    }
+  },
+  "AR-osm14115080059": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Villa Los Penitentes",
+      "place": "village",
+      "km": 30.4
+    }
+  },
+  "AR-osm6797616591": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Tudcum",
+      "place": "village",
+      "km": 36.5
+    }
+  },
+  "AR-osm9051914224": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Colomé",
+      "place": "village",
+      "km": 32.7
+    }
+  },
+  "AR-osm8689119069": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "La Cienaga Redonda",
+      "place": "hamlet",
+      "km": 24.1
+    }
+  },
+  "AR-osm9051913946": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Colomé",
+      "place": "village",
+      "km": 36.7
+    }
+  },
+  "AR-osm5122673112": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Juella",
+      "place": "village",
+      "km": 15.7
+    }
+  },
+  "AR-osm5122673074": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Salar de Pocitos",
+      "place": "hamlet",
+      "km": 13.9
+    }
+  },
+  "AR-osm1272364357": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm4463760543": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm4066709271": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "La Cienaga Redonda",
+      "place": "hamlet",
+      "km": 34.4
+    }
+  },
+  "AR-osm4575317538": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm6797617789": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Las Cuevas",
+      "place": "village",
+      "km": 27.3
+    }
+  },
+  "AR-osm4207975001": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Las Cuevas",
+      "place": "village",
+      "km": 27.6
+    }
+  },
+  "AR-osm4341818842": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm6797617802": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Bauchaceta",
+      "place": "hamlet",
+      "km": 16.5
+    }
+  },
+  "AR-osm2830361044": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Coranzulí",
+      "place": "village",
+      "km": 7.7
+    }
+  },
+  "AR-osm4056645522": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm10936905239": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "El Salto",
+      "place": "village",
+      "km": 13
+    }
+  },
+  "AR-osm6797617809": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm4564102716": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm5122673042": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "San Antonio de los Cobres",
+      "place": "village",
+      "km": 25
+    }
+  },
+  "AR-osm4556377866": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Catua",
+      "place": "village",
+      "km": 43.7
+    }
+  },
+  "AR-osm6797617800": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Las Hornillas",
+      "place": "village",
+      "km": 37.3
+    }
+  },
+  "AR-osm4532259058": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm9051894864": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Los Nacimientos",
+      "place": "hamlet",
+      "km": 29.5
+    }
+  },
+  "AR-osm5122673113": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "El Aguilar",
+      "place": "village",
+      "km": 6.1
+    }
+  },
+  "AR-osm1272302287": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm5122673055": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "La Poma",
+      "place": "village",
+      "km": 37.3
+    }
+  },
+  "AR-osm4055474954": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm1596273699": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Caspalá",
+      "place": "village",
+      "km": 11
+    }
+  },
+  "AR-osm4532259040": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Uspallata",
+      "place": "village",
+      "km": 37
+    }
+  },
+  "AR-osm4601848725": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm5109968552": {
+    "status": "ok",
+    "oneWayKm": 0.02,
+    "distanceKm": 0,
+    "ascentM": 0,
+    "startElevationM": 5101,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -22.76669,
+      "lon": -66.35838
+    },
+    "offPathM": 24,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Nuevo Pirquitas",
+      "place": "village",
+      "km": 13.4
+    }
+  },
+  "AR-osm6797617795": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Polvaredas",
+      "place": "village",
+      "km": 31.6
+    }
+  },
+  "AR-osm4341818821": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Jagüé",
+      "place": "village",
+      "km": 48.9
+    }
+  },
+  "AR-osm5122673084": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Tolar Grande",
+      "place": "village",
+      "km": 31.1
+    }
+  },
+  "AR-osm480511429": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Los Alamitos",
+      "place": "village",
+      "km": 45.6
+    }
+  },
+  "AR-osm8613784586": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Jagüé",
+      "place": "village",
+      "km": 53.9
+    }
+  },
+  "AR-osm4055503509": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm4573431190": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Andalhualá",
+      "place": "village",
+      "km": 17.6
+    }
+  },
+  "AR-osm2696471726": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Lagunillas del Farallón",
+      "place": "village",
+      "km": 23.9
+    }
+  },
+  "AR-osm13165263410": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Colomé",
+      "place": "village",
+      "km": 36.5
+    }
+  },
+  "AR-osm4068607185": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "La Cienaga Redonda",
+      "place": "hamlet",
+      "km": 11
+    }
+  },
+  "AR-osm1494262812": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "San Marcos",
+      "place": "village",
+      "km": 10.8
+    }
+  },
+  "AR-osm13542072795": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm14138791165": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Nuevo Pirquitas",
+      "place": "village",
+      "km": 14.7
+    }
+  },
+  "AR-osm12479310261": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Antofagasta de la Sierra",
+      "place": "village",
+      "km": 48.5
+    }
+  },
+  "AR-osm1617351377": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "El Moreno",
+      "place": "village",
+      "km": 17.8
+    }
+  },
+  "AR-osm5122673093": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Socompa",
+      "place": "hamlet",
+      "km": 19.4
+    }
+  },
+  "AR-osm480527692": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Estancia Atamisque",
+      "place": "village",
+      "km": 41.8
+    }
+  },
+  "AR-osm4340205058": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Potrero Grande",
+      "place": "hamlet",
+      "km": 29
+    }
+  },
+  "AR-osm2811040018": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "El Toro",
+      "place": "village",
+      "km": 20.2
+    }
+  },
+  "AR-osm1606589532": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "El Rosal",
+      "place": "hamlet",
+      "km": 17.2
+    }
+  },
+  "AR-osm5110589147": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Coranzulí",
+      "place": "village",
+      "km": 9.6
+    }
+  },
+  "AR-osm1596337016": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Acoyte",
+      "place": "village",
+      "km": 23.6
+    }
+  },
+  "AR-osm1272997148": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm5110589155": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Casabindo",
+      "place": "village",
+      "km": 11.2
+    }
+  },
+  "AR-osm6797616019": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm1883597412": {
+    "status": "ok",
+    "oneWayKm": 1.49,
+    "distanceKm": 3,
+    "ascentM": 334,
+    "startElevationM": 4700,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -22.33624,
+      "lon": -65.24984
+    },
+    "offPathM": 1494,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "El Cóndor",
+      "place": "village",
+      "km": 10.7
+    }
+  },
+  "AR-osm4057987781": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "AR-osm9051908003": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "El Peñón",
+      "place": "village",
+      "km": 21.7
+    }
+  },
+  "AR-osm5122673036": {
+    "status": "ok",
+    "oneWayKm": 9.81,
+    "distanceKm": 19.6,
+    "ascentM": 1333,
+    "startElevationM": 3672,
+    "start": {
+      "kind": "road",
+      "name": "Ex RN40",
+      "parking": "",
+      "lat": -24.13486,
+      "lon": -66.29508
+    },
+    "offPathM": 12,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Puesto Sey",
+      "place": "village",
+      "km": 28.8
+    }
+  },
+  "AR-osm1492118611": {
+    "status": "ok",
+    "oneWayKm": 4.15,
+    "distanceKm": 8.3,
+    "ascentM": 1295,
+    "startElevationM": 3704,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -22.89668,
+      "lon": -65.21822
+    },
+    "offPathM": 31,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Colanzulí",
+      "place": "village",
+      "km": 0.7
+    }
+  }
+}
