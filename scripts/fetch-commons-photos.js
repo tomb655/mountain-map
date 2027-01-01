@@ -82,7 +82,7 @@ const strip = (html) => (html ?? "").replace(/<[^>]*>/g, "").replace(/\s+/g, " "
 const info = new Map();
 for (const chunk of chunks([...new Set(fileOf.values())], 50)) {
   const titles = chunk.map((f) => `File:${f}`).join("|");
-  const url = `https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=640&titles=${encodeURIComponent(titles)}`;
+  const url = `https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=500&titles=${encodeURIComponent(titles)}`;
   const data = await getJson(url);
   const norm = new Map((data.query?.normalized ?? []).map((n) => [n.to, n.from]));
   for (const page of Object.values(data.query?.pages ?? {})) {
@@ -91,11 +91,14 @@ for (const chunk of chunks([...new Set(fileOf.values())], 50)) {
     const md = ii.extmetadata ?? {};
     const license = strip(md.LicenseShortName?.value);
     if (!ALLOWED.test(license) || RESTRICTED.test(license)) continue;
-    if (!/^https:\/\/upload\.wikimedia\.org\//.test(ii.url) || !/^https:\/\/upload\.wikimedia\.org\//.test(ii.thumburl ?? "")) continue;
+    // Commons only serves standard thumbnail widths (640 px gives HTTP 400; 500 px works) and now
+    // returns them on thumb.wikimedia.org; the same path works on upload.wikimedia.org.
+    const thumb = (ii.thumburl ?? "").split("?")[0].replace(/^https:\/\/thumb\.wikimedia\.org\//, "https://upload.wikimedia.org/");
+    if (!/^https:\/\/upload\.wikimedia\.org\//.test(ii.url) || !/^https:\/\/upload\.wikimedia\.org\//.test(thumb)) continue;
     const title = (norm.get(page.title) ?? page.title).replace(/^File:/, "");
     info.set(title, {
       url: ii.url.split("?")[0],
-      thumb: ii.thumburl.split("?")[0],
+      thumb,
       author: strip(md.Artist?.value) || "Unknown author",
       license,
       page: ii.descriptionurl,
