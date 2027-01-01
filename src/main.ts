@@ -5,7 +5,7 @@ import "leaflet.markercluster/dist/MarkerCluster.Default.css";
 import "./style.css";
 import countryConfigs from "../data/countries.json";
 import { DIFFICULTIES, type CountryConfig, type Mountain } from "./types";
-import { peakIcon, DIFFICULTY_LABEL, DIFFICULTY_NAME, DIFFICULTY_COLOUR } from "./icons";
+import { peakIcon, peakSvg, DIFFICULTY_DOTS, DIFFICULTY_LABEL, DIFFICULTY_NAME, DIFFICULTY_COLOUR } from "./icons";
 import { initFilters, passes, setCountry, resetFilters, closeFilters, toParams, fromParams } from "./filters";
 import { openPanel, closePanel, setPanelHandlers } from "./panel";
 import { parseHash, buildHash, urlFor, type Route } from "./router";
@@ -893,8 +893,11 @@ statusEl.addEventListener("click", (e) => {
 });
 
 document.getElementById("legend")!.innerHTML =
-  DIFFICULTIES.map((d) => `<span class="item" title="${DIFFICULTY_LABEL[d]}"><span class="swatch ${d}" aria-hidden="true"></span>${DIFFICULTY_NAME[d]}</span>`).join("") +
-  `<span class="item est-item" title="Pale, dashed peaks have no written route: difficulty and route are estimated from map data"><span class="swatch est" aria-hidden="true"></span>Estimated</span>`;
+  DIFFICULTIES.map(
+    (d) =>
+      `<span class="item" title="${DIFFICULTY_LABEL[d]} (${DIFFICULTY_DOTS[d]} dot${DIFFICULTY_DOTS[d] > 1 ? "s" : ""} on the map)">${peakSvg(d, false, false, 20, 18)}${DIFFICULTY_NAME[d]}</span>`,
+  ).join("") +
+  `<span class="item est-item" title="Pale, dashed peaks have no written route: difficulty and route are estimated from map data">${peakSvg(null, true, false, 20, 18)}Estimated</span>`;
 
 
 // Expose a tiny hook for automated checks.
