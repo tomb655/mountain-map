@@ -210,3 +210,21 @@ Keep the rule from the original brief: **ask before adding any paid service or A
 - **Gear needed** (`gearNeeded`: helmet, viaFerrata, crampons, rope) is derived at build time by `scripts/lib/gear.js` from the difficulty and the summer gear list.
 - **Filters panel** (`src/filters.ts`): difficulty, a 250 m height band built from each country's range, "gear you'll take" (hides peaks needing gear you won't carry), and written vs estimated routes. Choices other than height are saved in localStorage.
 - **Route estimator** (`scripts/estimate-routes.js`, `scripts/lib/routing.js`, `scripts/lib/estimates.js`): shortest mapped route from OSM, DEM ascent, Naismith time; it fills empty route fields (marked ≈) and outlines undrafted peaks. Results so far: IE and SI. Swiss and GB runs are blocked because the public Overpass servers mostly refuse requests; the plan is to read Geofabrik extracts locally instead (about 1.8 GB, awaiting the owner's OK).
+
+## Session: Austria, Spain, Andorra, Camptocamp, local OSM (1 Jan 2027)
+
+- **New countries:** Austria (2,278 peaks, 2,000 m+/100 m), Spain (416, 2,500 m+), Andorra (47). Configs for France, Italy and Norway are in `data/countries.json`, and their data is being built.
+- **No more Overpass for bulk work.** The public servers refused or timed out most queries, so peaks and route tiles now come from local `.osm.pbf` extracts:
+  - `scripts/osm-peaks.py` writes `data/cache/overpass-<ISO>.json`.
+  - `scripts/osm-tiles.py` writes `data/cache/routes/<ISO>/`.
+  - Both need pyosmium (`pip install osmium`).
+  - Geofabrik throttled us badly on 1 Jan, so the openstreetmap.fr mirror is used instead. It has no checksums; a full decode is the integrity check.
+- **Camptocamp** (free API, no key): `scripts/fetch-camptocamp.js <ISO>` matches summits by name and distance, and `scripts/lib/camptocamp.js` picks the easiest non-trek, non-traverse route. Its SAC or alpine grade sets the difficulty unless a graded OSM path to the summit is easier. Only facts and links are stored (CC BY-SA).
+- **Rules added:**
+  - Serious routes above 3,300 m in Alpine countries become Technical (glaciers).
+  - Estimates over 20 km each way are dropped.
+  - Summit lift stations, military/private lifts, and (in GB/IE) all lifts and tourist railways never count as route starts.
+- **Wikidata:** prominence P2660 fills gaps (`scripts/fetch-wikidata-prominence.js`). Wikipedia links fall back to the local language.
+- **Drafted write-ups:** 22 Austrian, 10 Spanish, 4 Andorran and 17 more Swiss classics.
+- **Site-features agent:** a separate session was set up for front-end features and flow, but it never started (its setup failed). Restart it from the sidebar if wanted.
+- **PR:** tomb655/mountain-map#3 (not merged).
