@@ -185,7 +185,8 @@ async function loadMountains(iso: string): Promise<Mountain[]> {
   document.body.classList.add("loading");
   let list: Mountain[];
   try {
-    const res = await fetch(`${import.meta.env.BASE_URL}data/${iso}.json`);
+    const split = configByIso.get(iso)?.split === true;
+    const res = await fetch(`${import.meta.env.BASE_URL}data/${iso}${split ? ".lite" : ""}.json`);
     if (!res.ok) throw new Error(`No data file for ${iso}`);
     list = (await readWithProgress(res, (got, total) => {
       const mb = (x: number) => (x / 1e6).toFixed(1);
@@ -535,7 +536,51 @@ map.on("moveend", () => {
 });
 
 // ---------- Peak panel + URL ----------
+// ---------- Split data: full records are fetched in chunks when a peak opens ----------
+const detailChunks = new Map<string, Promise<void>>();
+const hasDetails = (m: Mountain) => typeof m.detail !== "number" || detailsLoaded.has(m);
+const detailsLoaded = new WeakSet<Mountain>();
+
+/** Fetch the chunk holding this peak's full record and merge it into the peaks already loaded. */
+function ensureDetails(m: Mountain): Promise<void> {
+  if (hasDetails(m)) return Promise.resolve();
+  const iso = m.id.split("-")[0];
+  const key = `${iso}-${m.detail}`;
+  let p = detailChunks.get(key);
+  if (!p) {
+    p = (async () => {
+      const res = await fetch(`${import.meta.env.BASE_URL}data/${iso}.details-${m.detail}.json`);
+      if (!res.ok) throw new Error(`No details file ${key}`);
+      const full = (await res.json()) as Record<string, Mountain>;
+      for (const peak of mountainsByIso.get(iso) ?? []) {
+        const f = full[peak.id];
+        if (f) {
+          Object.assign(peak, f);
+          detailsLoaded.add(peak);
+        }
+      }
+    })();
+    p.catch(() => detailChunks.delete(key)); // let a later click retry
+    detailChunks.set(key, p);
+  }
+  return p;
+}
+
 function showPeak(m: Mountain, opts: { push?: boolean; focus?: boolean; keepScroll?: boolean } = {}) {
+  if (!hasDetails(m)) {
+    currentPeak = m;
+    setActive(m.id);
+    setStatus(`Loading ${m.name}…`);
+    ensureDetails(m).then(
+      () => {
+        renderStatus();
+        if (currentPeak === m) showPeak(m, { ...opts, push: false });
+      },
+      () => flashStatus(`Couldn't load the details for ${m.name}. Check your connection and try again.`),
+    );
+    if (opts.push !== false) syncUrl("push");
+    return;
+  }
   currentPeak = m;
   setActive(m.id);
   const order = orderedPeaks();
@@ -942,7 +987,7 @@ document.getElementById("legend")!.innerHTML =
 
 
 // Expose a tiny hook for automated checks.
-(window as unknown as { mountainMap: unknown }).mountainMap = { map, enterCountry, backToWorld, markerById };
+(window as unknown as { mountainMap: unknown }).mountainMap = { map, enterCountry, backToWorld, markerById, configByIso };
 
 updateTitle();
 void loadCountries().then(() => {
