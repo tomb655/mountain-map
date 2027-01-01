@@ -9,6 +9,7 @@ import { peakIcon, peakSvg, DIFFICULTY_DOTS, DIFFICULTY_LABEL, DIFFICULTY_NAME, 
 import { initFilters, passes, setCountry, resetFilters, closeFilters, toParams, fromParams } from "./filters";
 import { openPanel, closePanel, setPanelHandlers } from "./panel";
 import { parseHash, buildHash, shareUrlFor, adoptPathRoute, type Route } from "./router";
+import { fillQr } from "./qr";
 import { tripEntries, inTrip, toggleTrip, removeFromTrip, moveInTrip, clearTrip, setTrip, entriesFor, tripHash, renderTrip, type TripEntry } from "./trip";
 import { initList, setListData, refreshList, setActive, orderedPeaks, focusNearest } from "./list";
 import { esc, normalise, distanceKm } from "./util";
@@ -602,6 +603,7 @@ function showPeak(m: Mountain, opts: { push?: boolean; focus?: boolean; keepScro
     { focus: opts.focus, keepScroll: opts.keepScroll },
   );
   loadForecast(m, m.links?.find((l) => /forecast|weather/i.test(l.label))?.url);
+  void fillQr(panelEl);
   updateTitle();
   if (opts.push !== false) syncUrl("push");
 }
@@ -737,6 +739,7 @@ async function drawTrip() {
   const peaks = await resolveTrip(list);
   if (token !== tripRender) return;
   renderTrip(tripBody, { ...view, peaks });
+  void fillQr(tripBody);
   tripPeaks = peaks.filter((p): p is Mountain => "lat" in p);
   tripLayer.clearLayers();
   if (tripPeaks.length > 1) L.polyline(tripPeaks.map((m) => [m.lat, m.lon] as L.LatLngTuple), { color: "#1d4ed8", weight: 3, dashArray: "6 8", opacity: 0.8, interactive: false }).addTo(tripLayer);

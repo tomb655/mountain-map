@@ -463,6 +463,8 @@ table.forecast td:last-child { white-space: nowrap; text-align: right; padding-r
   #panel section { break-inside: avoid; }
   #panel a { color: #000; text-decoration: none; }
   .print-only { display: block; }
+  .print-qr svg { float: right; width: 26mm; height: 26mm; margin: 0 0 4px 8px; }
+  .print-link { overflow: hidden; }
   .print-link { font-size: 9pt; color: #333; word-break: break-all; border-top: 1px solid #999; padding-top: 6px; }
   .badges span, .swatch { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
 }

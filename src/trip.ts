@@ -144,6 +144,6 @@ export function renderTrip(el: HTMLElement, view: TripView) {
         `<button type="button" data-trip="print">Print trip</button>` +
         (view.shared ? "" : `<button type="button" data-trip="clear">Clear trip</button>`) +
         `</div>` +
-        `<p class="print-only print-link">Online: ${esc(location.origin + import.meta.env.BASE_URL + tripHash(peaks.map((p) => p.id)))}<br>Printed ${esc(new Date().toLocaleDateString(undefined, { day: "numeric", month: "long", year: "numeric" }))} from Mountain Map. Check each route, conditions and a mountain forecast before you go.</p>`
+        `<p class="print-only print-link"><span class="print-qr" data-qr="${esc(location.origin + import.meta.env.BASE_URL + tripHash(peaks.map((p) => p.id)))}" role="img" aria-label="QR code for this trip"></span>Online: ${esc(location.origin + import.meta.env.BASE_URL + tripHash(peaks.map((p) => p.id)))}<br>Printed ${esc(new Date().toLocaleDateString(undefined, { day: "numeric", month: "long", year: "numeric" }))} from Mountain Map. Check each route, conditions and a mountain forecast before you go.</p>`
       : `<p class="trip-empty">No peaks yet. Open a peak and choose <strong>Add to trip</strong> to plan several together, then share them as one link.</p>`);
 }
