@@ -9,7 +9,10 @@ Four countries are covered so far:
 | United Kingdom | 3,000 ft (914.4 m): the 282 Munros plus the 21 Furths in England and Wales | 303 | DoBIH | All drafted |
 | Ireland | 3,000 ft (914.4 m): the Irish Furths | 13 | DoBIH | All drafted |
 | Slovenia | Named peaks of 2,000 m+ with 150 m+ prominence | 71 | OpenStreetMap, prominence from the Copernicus DEM | 15 well-known peaks drafted; the rest outlined from map data |
-| Switzerland | Named peaks of 2,000 m+ with 100 m+ prominence (border summits such as Monte Rosa and the Matterhorn included) | 1,762 | OpenStreetMap, prominence from the Copernicus DEM | The 37 peaks of 4,000 m+ drafted; the rest outlined from map data |
+| Switzerland | Named peaks of 2,000 m+ with 100 m+ prominence (border summits such as Monte Rosa and the Matterhorn included) | 1,793 | OpenStreetMap, prominence from the Copernicus DEM | The 37 peaks of 4,000 m+ and 17 other classics drafted; the rest outlined from map data and Camptocamp grades |
+| Austria | Named peaks of 2,000 m+ with 100 m+ prominence | 2,278 | OpenStreetMap, prominence from the Copernicus DEM and Wikidata | 22 classics drafted (Großglockner, Wildspitze, Dachstein...); the rest outlined |
+| Spain | Named peaks of 2,500 m+ with 100 m+ prominence (Pyrenees and Sierra Nevada) | 416 | OpenStreetMap, prominence from the Copernicus DEM and Wikidata | 10 drafted (Aneto, Monte Perdido, Mulhacén...); the rest outlined |
+| Andorra | Named peaks of 2,500 m+ with 100 m+ prominence | 47 | OpenStreetMap, prominence from the Copernicus DEM and Wikidata | 4 drafted (Comapedrosa...); the rest outlined |
 
 Wherever a drafted entry has no distance, ascent or time, the panel shows an estimate, marked "≈". Mountains with no drafted entry get an outline worked out from map data, with an "Estimated from map data" badge. See "Route estimates" below.
 
@@ -209,14 +212,15 @@ An adapter in `scripts/sources/` exports `fetchPoints(cfg)` and returns an array
 | Data | Source | Licence |
 | --- | --- | --- |
 | UK and Irish hills (names, heights, prominence, coordinates, regions) | [Database of British and Irish Hills](https://www.hills-database.co.uk/) v18.6 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Peaks for other countries | [OpenStreetMap](https://www.openstreetmap.org/), via [Geofabrik](https://download.geofabrik.de/) extracts or the [Overpass API](https://overpass-api.de/) | [ODbL](https://opendatacommons.org/licenses/odbl/) |
+| Peaks for other countries | [OpenStreetMap](https://www.openstreetmap.org/), via [Geofabrik](https://download.geofabrik.de/) or [openstreetmap.fr](https://download.openstreetmap.fr/extracts/) extracts or the [Overpass API](https://overpass-api.de/) | [ODbL](https://opendatacommons.org/licenses/odbl/) |
 | Route estimates (paths, lifts, stations, car parks, villages) | [OpenStreetMap](https://www.openstreetmap.org/), via Geofabrik extracts or the Overpass API | [ODbL](https://opendatacommons.org/licenses/odbl/) |
 | Route grades and height gain for Alpine summits | [Camptocamp.org](https://www.camptocamp.org/) API (facts and links only) | Content [CC BY-SA](https://creativecommons.org/licenses/by-sa/3.0/) |
+| Prominence (fallback) | [Wikidata](https://www.wikidata.org/) property P2660, where the DEM can't separate a summit | CC0 |
 | Prominence and route ascent | [Copernicus DEM GLO-30/GLO-90](https://registry.opendata.aws/copernicus-dem/) © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA | Free, with attribution |
 | Map tiles | [OpenTopoMap](https://opentopomap.org/) (OSM data, SRTM elevation) | Map style [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/); data ODbL |
 | Country borders | [Natural Earth](https://www.naturalearthdata.com/) 1:50m Admin 0 | Public domain |
 | Wikipedia links | [Wikidata](https://www.wikidata.org/) (DoBIH number P6515, or name and position). English first, then the local Wikipedia (`sourceOptions.wikiFallback`, e.g. German for Austria and Switzerland) | CC0 |
-| Weather links | [MWIS](https://www.mwis.org.uk/), [Met Office mountain forecasts](https://www.metoffice.gov.uk/weather/specialist-forecasts/mountain), [Met Éireann mountain forecast](https://www.met.ie/forecasts/mountains-forecast), [ARSO mountain forecast](https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/), [MeteoSwiss](https://www.meteoswiss.admin.ch/weather.html) | Links only; no data is copied |
+| Weather links | [MWIS](https://www.mwis.org.uk/), [Met Office mountain forecasts](https://www.metoffice.gov.uk/weather/specialist-forecasts/mountain), [Met Éireann mountain forecast](https://www.met.ie/forecasts/mountains-forecast), [ARSO mountain forecast](https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/), [MeteoSwiss](https://www.meteoswiss.admin.ch/weather.html), GeoSphere Austria, AEMET, Meteo Andorra (and Météo-France, Meteomont and Yr for countries in progress) | Links only; no data is copied |
 | Descriptive content | AI-drafted for this project (`contentSource: "ai-drafted"`), or generated from map data (`"generated"`) | Unverified; check before use |
 
 Attribution for OpenStreetMap, OpenTopoMap, Natural Earth and DoBIH appears in the map's attribution bar.
