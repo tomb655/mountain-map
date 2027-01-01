@@ -9,7 +9,8 @@
     "geo:download": "curl -L -o data/geo/ne_50m_admin_0_countries.geojson https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson",
     "geo:prepare": "node scripts/prepare-geo.js",
     "build:data": "node scripts/build-country.js",
-    "validate": "node scripts/validate.js"
+    "validate": "node scripts/validate.js",
+    "test": "node --import ./tests/register.mjs --test \"tests/**/*.test.ts\""
   },
   "repository": {
     "type": "git",
