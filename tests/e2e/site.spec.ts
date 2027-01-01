@@ -500,3 +500,20 @@ test.describe(() => {
     await expect(page.locator(".source.verified")).toHaveAttribute("title", /5 January 2027/);
   });
 });
+
+test("browse by range: pick a range to list just its peaks and frame them on the map", async ({ page }) => {
+  await page.goto("/#/GB");
+  await expect(page.locator("#status")).toContainText("United Kingdom");
+  await page.locator("#list-btn").click();
+  await page.waitForTimeout(600); // let the country's own framing finish
+  const sel = page.getByLabel("Range");
+  await expect(sel.locator("option").first()).toHaveText(/^All ranges \(\d+\)$/);
+  const zoomBefore = await page.evaluate(() => (window as never as { mountainMap: { map: { getZoom(): number } } }).mountainMap.map.getZoom());
+  await sel.selectOption("Cairngorms");
+  await expect(page.locator("#list-items .rg").first()).toHaveText("Cairngorms");
+  const regions = await page.locator("#list-items .rg").allTextContents();
+  expect(new Set(regions)).toEqual(new Set(["Cairngorms"]));
+  await expect.poll(() => page.evaluate(() => (window as never as { mountainMap: { map: { getZoom(): number } } }).mountainMap.map.getZoom())).toBeGreaterThan(zoomBefore);
+  await sel.selectOption("");
+  await expect(page.locator("#list-count")).toHaveText(/^[\d,]+ peaks$/);
+});

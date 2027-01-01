@@ -56,6 +56,11 @@ const q = document.getElementById("list-q") as HTMLInputElement;
 const sortSel = document.getElementById("list-sort") as HTMLSelectElement;
 const inViewCb = document.getElementById("list-inview") as HTMLInputElement;
 const countEl = document.getElementById("list-count") as HTMLElement;
+const rangeSel = document.getElementById("list-range") as HTMLSelectElement;
+const rangeRow = document.getElementById("list-range-row") as HTMLElement;
+/** The range (region) chosen in the list, or "" for all. Reset when the country changes. */
+let range = "";
+let onRange: (peaks: Mountain[]) => void = () => undefined;
 const ul = document.getElementById("list-items") as HTMLUListElement;
 
 let all: Mountain[] = [];
@@ -71,7 +76,16 @@ export function initList(opts: {
   getBounds: () => L.LatLngBounds | null;
   /** Extra HTML at the end of each row (e.g. a climbed tick). */
   extraRow?: (m: Mountain) => string;
+  /** A range was chosen: its peaks (to frame on the map). */
+  onRange?: (peaks: Mountain[]) => void;
 }) {
+  if (opts.onRange) onRange = opts.onRange;
+  rangeSel.addEventListener("change", () => {
+    range = rangeSel.value;
+    refreshList();
+    const peaks = orderedPeaks();
+    if (range && peaks.length) onRange(peaks);
+  });
   onSelect = opts.onSelect;
   getBounds = opts.getBounds;
   if (opts.extraRow) extraRow = opts.extraRow;
@@ -198,12 +212,21 @@ export function setListData(list: Mountain[]) {
   all = list;
   byId = new Map(list.map((m) => [m.id, m]));
   q.value = "";
+  range = "";
+  // Ranges (the data's regions), biggest first, for "browse by range".
+  const counts = new Map<string, number>();
+  for (const m of list) if (m.region) counts.set(m.region, (counts.get(m.region) ?? 0) + 1);
+  const ranges = [...counts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  rangeRow.hidden = ranges.length < 2;
+  rangeSel.innerHTML =
+    `<option value="">All ranges (${ranges.length})</option>` +
+    ranges.map(([name, n]) => `<option value="${esc(name)}">${esc(name)} (${n.toLocaleString("en-GB")})</option>`).join("");
   refreshList();
 }
 
 /** The filtered, sorted peaks (ignoring "on the map" and the text box); used for previous/next. */
 export function orderedPeaks(): Mountain[] {
-  return all.filter(passes).sort(SORTS[prefs.sort].cmp);
+  return all.filter((m) => passes(m) && (!range || m.region === range)).sort(SORTS[prefs.sort].cmp);
 }
 
 export function refreshList() {

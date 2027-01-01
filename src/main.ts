@@ -607,6 +607,7 @@ initList({
   },
   getBounds: () => (currentIso ? map.getBounds() : null),
   extraRow: (m) => (isClimbed(m.id) ? `<span class="tick" title="Climbed" aria-hidden="true">✓</span><span class="sr-only">, climbed</span>` : ""),
+  onRange: (peaks) => map.fitBounds(L.latLngBounds(peaks.map((m) => [m.lat, m.lon] as L.LatLngTuple)), { ...viewPadding(), maxZoom: 12 }),
 });
 map.on("moveend", () => {
   if (currentIso) refreshList();

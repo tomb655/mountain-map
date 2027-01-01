@@ -211,6 +211,7 @@ export const WORDS: [string, string, string, string][] = [
   ["Only routes checked by the site owner", "Nur vom Betreiber geprüfte Routen", "Seulement les itinéraires vérifiés par le responsable du site", "Solo itinerari verificati dal gestore del sito"],
   ["No routes in this country have been checked yet.", "In diesem Land wurden noch keine Routen geprüft.", "Aucun itinéraire de ce pays n'a encore été vérifié.", "Nessun itinerario di questo paese è stato ancora verificato."],
   ["✓ Checked", "✓ Geprüft", "✓ Vérifié", "✓ Verificato"],
+  ["Range", "Gebirge", "Massif", "Gruppo"],
   ["Satellite view", "Satellitenbild", "Vue satellite", "Vista satellite"],
   ["Map view", "Kartenansicht", "Vue carte", "Vista mappa"],
   ["Switch to satellite imagery", "Zum Satellitenbild wechseln", "Passer à l'image satellite", "Passa alle immagini satellitari"],
@@ -234,6 +235,7 @@ export const WORDS: [string, string, string, string][] = [
 
 /** Sentences with numbers or names in them. */
 export const PATTERNS: [RegExp, Record<Exclude<Lang, "en">, string>][] = [
+  [/^All ranges \(([\d,]+)\)$/, { de: "Alle Gebirge ($1)", fr: "Tous les massifs ($1)", it: "Tutti i gruppi ($1)" }],
   [/^([\d,]+) routes? in this country checked so far\.$/, { de: "$1 Routen in diesem Land bisher geprüft.", fr: "$1 itinéraire(s) de ce pays vérifié(s) à ce jour.", it: "$1 itinerari di questo paese verificati finora." }],
   [/^([\d,]+) peaks$/, { de: "$1 Gipfel", fr: "$1 sommets", it: "$1 cime" }],
   [/^([\d,]+) of ([\d,]+) peaks$/, { de: "$1 von $2 Gipfeln", fr: "$1 sur $2 sommets", it: "$1 di $2 cime" }],
