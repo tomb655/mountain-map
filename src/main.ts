@@ -11,7 +11,7 @@ import { openPanel, closePanel, setPanelHandlers } from "./panel";
 import { parseHash, buildHash, urlFor, type Route } from "./router";
 import { initList, setListData, refreshList, setActive, orderedPeaks } from "./list";
 import { esc, normalise } from "./util";
-import { isClimbed, climbedEntry, setClimbed, setClimbedDate, climbedCount } from "./climbed";
+import { isClimbed, climbedEntry, setClimbed, setClimbedDate, climbedCount, climbedInCountry } from "./climbed";
 
 const configs = countryConfigs as CountryConfig[];
 const configByIso = new Map(configs.map((c) => [c.iso, c]));
@@ -181,6 +181,7 @@ async function enterCountry(iso: string, bounds?: L.LatLngBounds | null, opts: {
   setListData(list);
   if (!map.hasLayer(clusterLayer)) map.addLayer(clusterLayer);
   document.body.classList.add("in-country");
+  updateTitle();
   renderStatus();
 }
 
@@ -192,7 +193,9 @@ function backToWorld() {
   countriesLayer?.setStyle(baseStyle);
   map.flyTo(WORLD_CENTER, WORLD_ZOOM, { duration: 0.8 });
   document.body.classList.remove("in-country");
+  updateTitle();
   setStatus("Click a highlighted country to explore its mountains.");
+  renderCountries();
   syncUrl("push");
 }
 
@@ -524,19 +527,51 @@ function flashStatus(text: string) {
   setTimeout(renderStatus, 6100);
 }
 
+const n = (x: number) => x.toLocaleString("en-GB");
+
+/** "3,000 ft+" or "2,000 m+, 100 m prominence". */
+function ruleText(cfg: CountryConfig) {
+  return [
+    cfg.minHeightFt ? `${n(cfg.minHeightFt)} ft+` : cfg.minHeightM ? `${n(cfg.minHeightM)} m+` : "",
+    cfg.minProminenceM ? `${cfg.minProminenceM} m prominence` : "",
+  ]
+    .filter(Boolean)
+    .join(", ");
+}
+
+// ---------- World view: countries with data ----------
+const countriesList = document.getElementById("countries-list")!;
+function renderCountries() {
+  countriesList.innerHTML = [...configs]
+    .sort((a, b) => a.name.localeCompare(b.name))
+    .map((c) => {
+      const count = mountainsByIso.get(c.iso)?.length ?? c.peakCount;
+      const done = climbedInCountry(c.iso);
+      const bits = [count != null ? `${n(count)} ${c.groupName ?? "peaks"}` : "", ruleText(c)].filter(Boolean).join(", ");
+      return (
+        `<li><button type="button" data-iso="${esc(c.iso)}">` +
+        `<span class="cn">${esc(c.name)}</span>` +
+        `<span class="cr">${esc(bits)}</span>` +
+        (done ? `<span class="cd">✓ ${n(done)} climbed</span>` : "") +
+        `</button></li>`
+      );
+    })
+    .join("");
+}
+countriesList.addEventListener("click", (e) => {
+  const b = (e.target as HTMLElement).closest<HTMLButtonElement>("button[data-iso]");
+  if (b) void enterCountry(b.dataset.iso!).then(() => syncUrl("push"));
+});
+window.addEventListener("climbedchange", renderCountries);
+renderCountries();
+
 /** In a country: the rule, how many peaks pass the filters, a count per difficulty and "Zoom to these". */
 function renderStatus() {
   if (!currentIso) return;
   const cfg = configByIso.get(currentIso)!;
   const all = mountainsByIso.get(currentIso) ?? [];
   const shown = all.filter(passes);
-  const rule = [
-    cfg.minHeightFt ? `${cfg.minHeightFt.toLocaleString("en-GB")} ft+` : cfg.minHeightM ? `${cfg.minHeightM.toLocaleString("en-GB")} m+` : "",
-    cfg.minProminenceM ? `${cfg.minProminenceM} m prominence` : "",
-  ]
-    .filter(Boolean)
-    .join(", ");
-  const n = (x: number) => x.toLocaleString("en-GB");
+  const rule = ruleText(cfg);
   const counts = DIFF_KEYS.map((d) => [d, shown.filter((m) => (m.difficulty ?? "none") === d).length] as const).filter(([, c]) => c);
   const note = flash && flash.until > Date.now() ? `<span class="note">${esc(flash.text)}</span> ` : "";
   statusEl.innerHTML =

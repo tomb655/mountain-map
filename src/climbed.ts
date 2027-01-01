@@ -36,6 +36,7 @@ export const isClimbed = (id: string) => entries.has(id);
 export const climbedEntry = (id: string) => entries.get(id);
 export const climbedCount = (list: Mountain[]) => list.reduce((n, m) => n + (entries.has(m.id) ? 1 : 0), 0);
 export const totalClimbed = () => entries.size;
+export const climbedInCountry = (iso: string) => [...entries.values()].filter((e) => e.iso === iso).length;
 
 export function setClimbed(m: Mountain, on: boolean) {
   if (on) entries.set(m.id, { id: m.id, name: m.name, heightM: m.heightM, iso: isoOf(m.id), date: entries.get(m.id)?.date });
