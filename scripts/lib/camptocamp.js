@@ -21,6 +21,10 @@ export function pickNormalRoute(entry, heightM = 9000) {
   const hikes = routes
     .filter((r) => r.activities.includes("hiking") && hikeNum(r))
     .sort((a, b) => hikeNum(a) - hikeNum(b) || (a.gainM == null) - (b.gainM == null) || (a.gainM ?? 0) - (b.gainM ?? 0));
+  // Prefer a plain ascent to a multi-summit traverse of the same or harder grade.
+  const TRAVERSE = /travers|überschreitung|uberschreitung|traversata|>>|→/i;
+  const plain = hikes.filter((r) => !TRAVERSE.test(r.title));
+  if (plain.length) return { route: plain[0], kind: "hiking", n: routes.length };
   if (hikes.length) return { route: hikes[0], kind: "hiking", n: routes.length };
   const climbs = routes
     .filter((r) => r.activities.some((a) => ["mountain_climbing", "snow_ice_mixed"].includes(a)) && alpineNum(r) != null)

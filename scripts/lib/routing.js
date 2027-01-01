@@ -60,7 +60,7 @@ export function buildGraph(elements) {
         }
         prev = i;
       });
-    } else if (el.type === "way" && /^(cable_car|gondola|mixed_lift|chair_lift)$/.test(t.aerialway ?? "") && el.geometry?.length) {
+    } else if (el.type === "way" && /^(cable_car|gondola|mixed_lift|chair_lift)$/.test(t.aerialway ?? "") && el.geometry?.length && !/^(private|no|military|permit)$/.test(t.access ?? "") && !/military|bundesheer|armee|materialseilbahn|goods/i.test(`${t.name ?? ""} ${t.usage ?? ""} ${t.operator ?? ""}`)) {
       // Passenger lifts only: both ends are possible start points (goods ropeways to huts are not).
       const g = el.geometry.filter(Boolean);
       for (const end of [g[0], g[g.length - 1]]) liftEnds.push({ kind: "lift", name: t.name ?? "", lat: end.lat, lon: end.lon });

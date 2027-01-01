@@ -81,7 +81,8 @@ export function applyEstimate(m, est, presets, c2c) {
     const osmOnPath = est.offPathM < 100 && est.maxSac > 0;
     const pickLevel = pick ? (pick.kind === "hiking" ? hikeNum(pick.route) : 7) : null;
     const useC2c = pick && !(osmOnPath && est.maxSac < pickLevel);
-    const [difficulty, reason] = useC2c ? gradeOf(pick) : difficultyFor(m, est);
+    let [difficulty, reason] = useC2c ? gradeOf(pick) : difficultyFor(m, est);
+    [difficulty, reason] = glacierCheck(m, difficulty, reason);
     const climb = Math.max(0, round(m.heightM - est.startElevationM, 10));
     const place = est.nearestPlace?.name;
     m.difficulty = difficulty;
@@ -127,7 +128,7 @@ function c2cSentence(pick) {
 
 // For peaks with no mapped route to the summit but a graded route on Camptocamp.
 function outlineFromCamptocamp(m, pick, presets) {
-  const [difficulty, reason] = gradeOf(pick);
+  const [difficulty, reason] = glacierCheck(m, ...gradeOf(pick));
   const r = pick.route;
   m.difficulty = difficulty;
   m.difficultyReason = reason;
@@ -165,4 +166,14 @@ function basicsOnly(m, presets) {
   m.difficultyReason = "";
   m.contentSource = "generated";
   m.lastUpdated = new Date().toISOString().slice(0, 10);
+}
+
+// Above about 3,300 m in the Alps a route graded "serious" (T4-T5) usually crosses glaciers or
+// permanent snow, which needs rope, crampons and crevasse skills: treat it as technical.
+const ALPS = new Set(["CH", "AT", "IT", "FR", "SI", "DE", "LI"]);
+function glacierCheck(m, difficulty, reason) {
+  if (difficulty === "serious" && m.heightM >= 3300 && ALPS.has(m.id.split("-")[0])) {
+    return ["technical", `${reason} Above 3,300 m, routes usually cross glaciers or permanent snow: expect to need rope, crampons and crevasse-rescue skills.`];
+  }
+  return [difficulty, reason];
 }

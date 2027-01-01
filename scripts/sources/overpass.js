@@ -108,6 +108,13 @@ export async function fetchPoints(cfg) {
       // unknown but certainly large. The builder lets it pass a prominence rule.
       if (r?.unbounded) pt.prominenceUnknownButHigh = true;
     }
+    // Unbounded or unreliable DEM values: use Wikidata's prominence (P2660) where it has one.
+    // data/links/<ISO>.wikidata-prominence.json is made by scripts/fetch-wikidata-prominence.js.
+    const wdFile = p("data/links", `${cfg.iso}.wikidata-prominence.json`);
+    if (fs.existsSync(wdFile)) {
+      const wd = JSON.parse(fs.readFileSync(wdFile, "utf8"));
+      for (const pt of points) if (pt.prominenceM == null && pt.wikidata && wd[pt.wikidata] > 0) pt.prominenceM = wd[pt.wikidata];
+    }
     // Several OSM nodes can mark one summit (e.g. "X" and "X (west top)"). Keep one per DEM summit:
     // the highest, then the one with the shortest name.
     const bySummit = new Map();

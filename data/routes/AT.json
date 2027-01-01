@@ -1154,6 +1154,29 @@
       "km": 0.3
     }
   },
+  "AT-osm515120670": {
+    "status": "ok",
+    "oneWayKm": 8.06,
+    "distanceKm": 16.1,
+    "ascentM": 1803,
+    "startElevationM": 1897,
+    "start": {
+      "kind": "road",
+      "name": "P Hotel Post",
+      "parking": "P Hotel Post",
+      "lat": 46.85832,
+      "lon": 10.91439
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Vent",
+      "place": "village",
+      "km": 0.2
+    }
+  },
   "AT-osm256041685": {
     "status": "ok",
     "oneWayKm": 9.26,
@@ -4619,6 +4642,29 @@
       "km": 2
     }
   },
+  "AT-osm321178779": {
+    "status": "ok",
+    "oneWayKm": 6.21,
+    "distanceKm": 12.4,
+    "ascentM": 1680,
+    "startElevationM": 1341,
+    "start": {
+      "kind": "road",
+      "name": "Ronach",
+      "parking": "Ronach",
+      "lat": 47.06969,
+      "lon": 10.84309
+    },
+    "offPathM": 239,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Sankt Leonhard im Pitztal",
+      "place": "village",
+      "km": 0.5
+    }
+  },
   "AT-osm321178783": {
     "status": "ok",
     "oneWayKm": 5.95,
@@ -6920,6 +6966,29 @@
       "km": 5.2
     }
   },
+  "AT-osm328329549": {
+    "status": "ok",
+    "oneWayKm": 7.67,
+    "distanceKm": 15.3,
+    "ascentM": 1457,
+    "startElevationM": 2644,
+    "start": {
+      "kind": "lift",
+      "name": "Tscheyeckbahn",
+      "parking": "",
+      "lat": 46.88863,
+      "lon": 10.57087
+    },
+    "offPathM": 309,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Nauders",
+      "place": "village",
+      "km": 5.2
+    }
+  },
   "AT-osm328329658": {
     "status": "ok",
     "oneWayKm": 7.94,
@@ -8105,6 +8174,29 @@
       "km": 0.9
     }
   },
+  "AT-osm9483454674": {
+    "status": "ok",
+    "oneWayKm": 7.32,
+    "distanceKm": 14.6,
+    "ascentM": 1655,
+    "startElevationM": 1633,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 47.13035,
+      "lon": 11.13783
+    },
+    "offPathM": 659,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Praxmar",
+      "place": "village",
+      "km": 2.3
+    }
+  },
   "AT-osm256042870": {
     "status": "ok",
     "oneWayKm": 7.19,
@@ -9023,6 +9115,29 @@
       "name": "Prappernitze",
       "place": "village",
       "km": 6.9
+    }
+  },
+  "AT-osm2363268533": {
+    "status": "ok",
+    "oneWayKm": 8.64,
+    "distanceKm": 17.3,
+    "ascentM": 1957,
+    "startElevationM": 1469,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.90578,
+      "lon": 12.65337
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Sankt Johann im Walde",
+      "place": "village",
+      "km": 2
     }
   },
   "AT-osm3009200666": {
@@ -10348,6 +10463,29 @@
       "lon": 10.10021
     },
     "offPathM": 311,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Partenen",
+      "place": "village",
+      "km": 7.1
+    }
+  },
+  "AT-osm1874581720": {
+    "status": "ok",
+    "oneWayKm": 10.51,
+    "distanceKm": 21,
+    "ascentM": 1566,
+    "startElevationM": 2025,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.91134,
+      "lon": 10.10021
+    },
+    "offPathM": 392,
     "gapsM": 0,
     "maxSac": 5,
     "viaFerrata": false,
@@ -13137,6 +13275,29 @@
       "km": 1.8
     }
   },
+  "AT-osm4806160104": {
+    "status": "ok",
+    "oneWayKm": 7.56,
+    "distanceKm": 15.1,
+    "ascentM": 2034,
+    "startElevationM": 1430,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 47.02071,
+      "lon": 11.31481
+    },
+    "offPathM": 443,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Gschnitz",
+      "place": "village",
+      "km": 3.9
+    }
+  },
   "AT-osm26865080": {
     "status": "ok",
     "oneWayKm": 2.79,
@@ -15028,25 +15189,25 @@
   },
   "AT-osm1828069457": {
     "status": "ok",
-    "oneWayKm": 13.12,
-    "distanceKm": 26.2,
-    "ascentM": 2254,
-    "startElevationM": 1231,
+    "oneWayKm": 15.19,
+    "distanceKm": 30.4,
+    "ascentM": 2304,
+    "startElevationM": 1044,
     "start": {
-      "kind": "lift",
+      "kind": "road",
       "name": "",
       "parking": "",
-      "lat": 47.20898,
-      "lon": 12.41549
+      "lat": 47.23899,
+      "lon": 12.41423
     },
     "offPathM": 764,
-    "gapsM": 0,
+    "gapsM": 180,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
       "name": "Reitlehen",
       "place": "village",
-      "km": 6.9
+      "km": 3.6
     }
   },
   "AT-osm256042852": {
@@ -15238,48 +15399,48 @@
   },
   "AT-osm2940762505": {
     "status": "ok",
-    "oneWayKm": 9.73,
-    "distanceKm": 19.5,
-    "ascentM": 1748,
-    "startElevationM": 1231,
+    "oneWayKm": 11.8,
+    "distanceKm": 23.6,
+    "ascentM": 1798,
+    "startElevationM": 1044,
     "start": {
-      "kind": "lift",
+      "kind": "road",
       "name": "",
       "parking": "",
-      "lat": 47.20898,
-      "lon": 12.41549
+      "lat": 47.23899,
+      "lon": 12.41423
     },
     "offPathM": 995,
-    "gapsM": 123,
+    "gapsM": 303,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
       "name": "Reitlehen",
       "place": "village",
-      "km": 6.9
+      "km": 3.6
     }
   },
   "AT-osm2932859936": {
     "status": "ok",
-    "oneWayKm": 9.86,
-    "distanceKm": 19.7,
-    "ascentM": 1816,
-    "startElevationM": 1231,
+    "oneWayKm": 11.93,
+    "distanceKm": 23.9,
+    "ascentM": 1866,
+    "startElevationM": 1044,
     "start": {
-      "kind": "lift",
+      "kind": "road",
       "name": "",
       "parking": "",
-      "lat": 47.20898,
-      "lon": 12.41549
+      "lat": 47.23899,
+      "lon": 12.41423
     },
     "offPathM": 1126,
-    "gapsM": 123,
+    "gapsM": 303,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
       "name": "Reitlehen",
       "place": "village",
-      "km": 6.9
+      "km": 3.6
     }
   },
   "AT-osm2670129389": {
@@ -17107,16 +17268,16 @@
   },
   "AT-osm26862760": {
     "status": "ok",
-    "oneWayKm": 2.32,
-    "distanceKm": 4.6,
-    "ascentM": 566,
-    "startElevationM": 2639,
+    "oneWayKm": 2.38,
+    "distanceKm": 4.8,
+    "ascentM": 618,
+    "startElevationM": 2587,
     "start": {
       "kind": "lift",
-      "name": "Bundesheer-Seilbahn",
+      "name": "Dachstein Südwandbahn",
       "parking": "",
-      "lat": 47.46799,
-      "lon": 13.6264
+      "lat": 47.46749,
+      "lon": 13.62625
     },
     "offPathM": 2,
     "gapsM": 0,
@@ -22619,6 +22780,29 @@
       "lon": 9.8447
     },
     "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 6,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Vandans",
+      "place": "village",
+      "km": 3.7
+    }
+  },
+  "AT-osm1649286067": {
+    "status": "ok",
+    "oneWayKm": 8.59,
+    "distanceKm": 17.2,
+    "ascentM": 1540,
+    "startElevationM": 1886,
+    "start": {
+      "kind": "road",
+      "name": "Golmerweg",
+      "parking": "",
+      "lat": 47.06485,
+      "lon": 9.8447
+    },
+    "offPathM": 169,
     "gapsM": 0,
     "maxSac": 6,
     "viaFerrata": false,
@@ -29620,6 +29804,29 @@
       "km": 4.7
     }
   },
+  "AT-osm524663458": {
+    "status": "ok",
+    "oneWayKm": 4.1,
+    "distanceKm": 8.2,
+    "ascentM": 855,
+    "startElevationM": 1902,
+    "start": {
+      "kind": "lift",
+      "name": "Seegrube",
+      "parking": "",
+      "lat": 47.30657,
+      "lon": 11.38
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Innsbruck",
+      "place": "city",
+      "km": 4.7
+    }
+  },
   "AT-osm524663446": {
     "status": "ok",
     "oneWayKm": 3.01,
@@ -34321,6 +34528,144 @@
       "km": 2.4
     }
   },
+  "AT-osm530747888": {
+    "status": "ok",
+    "oneWayKm": 11.68,
+    "distanceKm": 23.4,
+    "ascentM": 3009,
+    "startElevationM": 1261,
+    "start": {
+      "kind": "road",
+      "name": "Lechtalstraße",
+      "parking": "",
+      "lat": 47.246,
+      "lon": 10.24694
+    },
+    "offPathM": 322,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": true,
+    "nearestPlace": {
+      "name": "Steeg",
+      "place": "village",
+      "km": 3.5
+    }
+  },
+  "AT-osm285972359": {
+    "status": "ok",
+    "oneWayKm": 6.81,
+    "distanceKm": 13.6,
+    "ascentM": 1451,
+    "startElevationM": 1715,
+    "start": {
+      "kind": "lift",
+      "name": "Zwerenalpbahn",
+      "parking": "",
+      "lat": 47.33402,
+      "lon": 10.19709
+    },
+    "offPathM": 1,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": true,
+    "nearestPlace": {
+      "name": "Hirschegg",
+      "place": "village",
+      "km": 2.4
+    }
+  },
+  "AT-osm285972360": {
+    "status": "ok",
+    "oneWayKm": 6.63,
+    "distanceKm": 13.3,
+    "ascentM": 1410,
+    "startElevationM": 1205,
+    "start": {
+      "kind": "road",
+      "name": "Schwendlestraße",
+      "parking": "",
+      "lat": 47.32199,
+      "lon": 10.1701
+    },
+    "offPathM": 13,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": true,
+    "nearestPlace": {
+      "name": "Mittelberg",
+      "place": "village",
+      "km": 1.2
+    }
+  },
+  "AT-osm259966061": {
+    "status": "ok",
+    "oneWayKm": 2.89,
+    "distanceKm": 5.8,
+    "ascentM": 736,
+    "startElevationM": 1715,
+    "start": {
+      "kind": "lift",
+      "name": "Zwerenalpbahn",
+      "parking": "",
+      "lat": 47.33402,
+      "lon": 10.19709
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Hirschegg",
+      "place": "village",
+      "km": 2.4
+    }
+  },
+  "AT-osm480760326": {
+    "status": "ok",
+    "oneWayKm": 2.63,
+    "distanceKm": 5.3,
+    "ascentM": 401,
+    "startElevationM": 1733,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 47.34331,
+      "lon": 10.21959
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Riezlern",
+      "place": "village",
+      "km": 3
+    }
+  },
+  "AT-osm1136559130": {
+    "status": "ok",
+    "oneWayKm": 2.33,
+    "distanceKm": 4.7,
+    "ascentM": 515,
+    "startElevationM": 1744,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 47.34387,
+      "lon": 10.21984
+    },
+    "offPathM": 5,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Riezlern",
+      "place": "village",
+      "km": 2.9
+    }
+  },
   "AT-osm387467327": {
     "status": "ok",
     "oneWayKm": 12.54,
@@ -35747,6 +36092,29 @@
       "km": 1.1
     }
   },
+  "AT-osm536437629": {
+    "status": "ok",
+    "oneWayKm": 5.02,
+    "distanceKm": 10,
+    "ascentM": 1243,
+    "startElevationM": 1227,
+    "start": {
+      "kind": "road",
+      "name": "Brunnenweg",
+      "parking": "",
+      "lat": 47.30914,
+      "lon": 10.12111
+    },
+    "offPathM": 223,
+    "gapsM": 228,
+    "maxSac": 6,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Baad",
+      "place": "village",
+      "km": 0.1
+    }
+  },
   "AT-osm441557888": {
     "status": "ok",
     "oneWayKm": 5.72,
@@ -35952,6 +36320,29 @@
       "name": "Vomp",
       "place": "village",
       "km": 1.5
+    }
+  },
+  "AT-osm1617863922": {
+    "status": "ok",
+    "oneWayKm": 5.86,
+    "distanceKm": 11.7,
+    "ascentM": 1279,
+    "startElevationM": 1257,
+    "start": {
+      "kind": "road",
+      "name": "Gramaialm",
+      "parking": "Gramaialm",
+      "lat": 47.40307,
+      "lon": 11.61671
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 6,
+    "viaFerrata": true,
+    "nearestPlace": {
+      "name": "Pertisau",
+      "place": "village",
+      "km": 7.4
     }
   },
   "AT-osm526813243": {
@@ -44859,121 +45250,6 @@
       "name": "Scheffau am Wilden Kaiser",
       "place": "village",
       "km": 2.1
-    }
-  },
-  "AT-osm285972359": {
-    "status": "ok",
-    "oneWayKm": 6.81,
-    "distanceKm": 13.6,
-    "ascentM": 1451,
-    "startElevationM": 1715,
-    "start": {
-      "kind": "lift",
-      "name": "Zwerenalpbahn",
-      "parking": "",
-      "lat": 47.33402,
-      "lon": 10.19709
-    },
-    "offPathM": 1,
-    "gapsM": 0,
-    "maxSac": 5,
-    "viaFerrata": true,
-    "nearestPlace": {
-      "name": "Hirschegg",
-      "place": "village",
-      "km": 2.4
-    }
-  },
-  "AT-osm285972360": {
-    "status": "ok",
-    "oneWayKm": 6.63,
-    "distanceKm": 13.3,
-    "ascentM": 1410,
-    "startElevationM": 1205,
-    "start": {
-      "kind": "road",
-      "name": "Schwendlestraße",
-      "parking": "",
-      "lat": 47.32199,
-      "lon": 10.1701
-    },
-    "offPathM": 13,
-    "gapsM": 0,
-    "maxSac": 5,
-    "viaFerrata": true,
-    "nearestPlace": {
-      "name": "Mittelberg",
-      "place": "village",
-      "km": 1.2
-    }
-  },
-  "AT-osm259966061": {
-    "status": "ok",
-    "oneWayKm": 2.89,
-    "distanceKm": 5.8,
-    "ascentM": 736,
-    "startElevationM": 1715,
-    "start": {
-      "kind": "lift",
-      "name": "Zwerenalpbahn",
-      "parking": "",
-      "lat": 47.33402,
-      "lon": 10.19709
-    },
-    "offPathM": 2,
-    "gapsM": 0,
-    "maxSac": 5,
-    "viaFerrata": false,
-    "nearestPlace": {
-      "name": "Hirschegg",
-      "place": "village",
-      "km": 2.4
-    }
-  },
-  "AT-osm480760326": {
-    "status": "ok",
-    "oneWayKm": 2.63,
-    "distanceKm": 5.3,
-    "ascentM": 401,
-    "startElevationM": 1733,
-    "start": {
-      "kind": "road",
-      "name": "",
-      "parking": "",
-      "lat": 47.34331,
-      "lon": 10.21959
-    },
-    "offPathM": 0,
-    "gapsM": 0,
-    "maxSac": 2,
-    "viaFerrata": false,
-    "nearestPlace": {
-      "name": "Riezlern",
-      "place": "village",
-      "km": 3
-    }
-  },
-  "AT-osm1136559130": {
-    "status": "ok",
-    "oneWayKm": 2.33,
-    "distanceKm": 4.7,
-    "ascentM": 515,
-    "startElevationM": 1744,
-    "start": {
-      "kind": "road",
-      "name": "",
-      "parking": "",
-      "lat": 47.34387,
-      "lon": 10.21984
-    },
-    "offPathM": 5,
-    "gapsM": 0,
-    "maxSac": 2,
-    "viaFerrata": false,
-    "nearestPlace": {
-      "name": "Riezlern",
-      "place": "village",
-      "km": 2.9
     }
   },
   "AT-osm2134680305": {

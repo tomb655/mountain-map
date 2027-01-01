@@ -32633,25 +32633,25 @@
   },
   "CH-osm12040710774": {
     "status": "ok",
-    "oneWayKm": 1.53,
-    "distanceKm": 3.1,
-    "ascentM": 377,
-    "startElevationM": 1771,
+    "oneWayKm": 4.07,
+    "distanceKm": 8.1,
+    "ascentM": 819,
+    "startElevationM": 1362,
     "start": {
-      "kind": "lift",
-      "name": "",
+      "kind": "road",
+      "name": "Route de la Torneresse",
       "parking": "",
-      "lat": 46.411,
-      "lon": 7.17546
+      "lat": 46.41165,
+      "lon": 7.18788
     },
     "offPathM": 11,
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
-      "name": "Les Diablerets",
+      "name": "Feutersoey",
       "place": "village",
-      "km": 6.8
+      "km": 6.3
     }
   },
   "CH-osm459849965": {
