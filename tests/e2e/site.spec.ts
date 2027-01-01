@@ -241,6 +241,11 @@ test("the interface can be switched to German; route text stays English", async 
   await page.goto("/");
   await page.locator("#lang").selectOption("de");
   await expect(page.locator("#back")).toHaveText(/Zurück zur Welt/);
+  // Switching happens in place, and back to English restores every label.
+  await page.locator("#lang").selectOption("en");
+  await expect(page.locator("#back")).toHaveText(/Back to world/);
+  await expect(page.locator("#search")).toHaveAttribute("placeholder", "Search mountains…");
+  await page.locator("#lang").selectOption("de");
   await expect(page.locator("html")).toHaveAttribute("lang", "de");
   await expect(page.locator("#lang-note")).toBeVisible();
   await expect(page.locator("#search")).toHaveAttribute("placeholder", "Berge suchen…");
@@ -306,4 +311,22 @@ test("a trip draws each peak's route and totals the walking", async ({ page }) =
   await page.locator("#trip-btn").click();
   await expect(page.locator(".trip-sum")).toContainText("34 km of walking");
   await expect(page.locator("path.trip-route")).toHaveCount(2);
+});
+
+test("Escape closes the trip and Your climbs panels and returns focus", async ({ page }) => {
+  await page.addInitScript(() => {
+    localStorage.setItem("mountain-map-trip-v1", JSON.stringify([{ id: "SI-1", name: "Triglav", heightM: 2864, iso: "SI" }]));
+    localStorage.setItem("mountain-map-climbed-v1", JSON.stringify([{ id: "SI-1", name: "Triglav", heightM: 2864, iso: "SI" }]));
+  });
+  await page.goto("/");
+  await page.locator("#trip-btn").click();
+  await expect(page.locator("#trip-close")).toBeFocused();
+  await page.keyboard.press("Escape");
+  await expect(page.locator("#trip")).toBeHidden();
+  await expect(page.locator("#trip-btn")).toBeFocused();
+  await page.locator("#climbs-link button").click();
+  await expect(page.locator("#climbs-close")).toBeFocused();
+  await page.keyboard.press("Escape");
+  await expect(page.locator("#climbs")).toBeHidden();
+  await expect(page.locator("#climbs-link button")).toBeFocused();
 });

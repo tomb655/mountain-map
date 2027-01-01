@@ -376,7 +376,7 @@ body.trip-open #list, body.trip-open #countries, body.climbs-open #list, body.cl
 .climbs-progress progress::-moz-progress-bar { background: #16a34a; border-radius: 4px; }
 .climbed-marker { width: 14px; height: 14px; border-radius: 50%; background: #16a34a; border: 2px solid #fff; box-shadow: 0 1px 3px rgba(0,0,0,.4); }
 .lang-row select { margin-left: 6px; font: inherit; }
-.linklike { border: none; background: none; padding: 0; font: inherit; color: #1d4ed8; text-decoration: underline; cursor: pointer; }
+.linklike { border: none; background: none; padding: 4px 0; min-height: 24px; font: inherit; color: #1d4ed8; text-decoration: underline; cursor: pointer; }
 
 /* ---------- Tablet and small laptop ---------- */
 /* Phones and tablets: an open peak hides the list; it comes back when the panel closes. */

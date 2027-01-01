@@ -970,10 +970,20 @@ function setClimbsOpen(open: boolean, opts: { focus?: boolean } = {}) {
   } else map.removeLayer(climbsLayer);
 }
 
+let climbsOpener: HTMLElement | null = null;
 document.addEventListener("click", (e) => {
-  if ((e.target as HTMLElement).closest("[data-open-climbs]")) setClimbsOpen(true, { focus: true });
+  const opener = (e.target as HTMLElement).closest<HTMLElement>("[data-open-climbs]");
+  if (!opener) return;
+  climbsOpener = opener;
+  setClimbsOpen(true, { focus: true });
 });
-document.getElementById("climbs-close")!.addEventListener("click", () => setClimbsOpen(false));
+/** Close Your climbs and put focus back where it was opened from (or the search box). */
+function closeClimbs() {
+  setClimbsOpen(false);
+  const back = climbsOpener && climbsOpener.offsetParent !== null ? climbsOpener : searchInput;
+  back.focus();
+}
+document.getElementById("climbs-close")!.addEventListener("click", closeClimbs);
 window.addEventListener("climbedchange", () => void drawClimbs());
 climbsBody.addEventListener("click", async (e) => {
   const t = e.target as HTMLElement;
@@ -1182,7 +1192,14 @@ searchInput.addEventListener("keydown", (e) => {
 });
 
 document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape" && document.activeElement !== searchInput) hidePeak();
+  if (e.key !== "Escape" || document.activeElement === searchInput) return;
+  // Escape closes the panel that has focus: the trip or Your climbs, else the peak.
+  const inside = document.activeElement?.closest("#trip, #climbs");
+  if (inside?.id === "trip") {
+    setTripOpen(false);
+    tripBtn.focus();
+  } else if (inside?.id === "climbs") closeClimbs();
+  else hidePeak();
 });
 
 // The list sits under the toolbar, whose height changes as it wraps.
