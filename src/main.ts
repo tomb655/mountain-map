@@ -36,7 +36,8 @@ L.tileLayer("https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png", {
     '<a href="http://viewfinderpanoramas.org">SRTM</a> | Map style: &copy; <a href="https://opentopomap.org">OpenTopoMap</a> ' +
     '(<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC-BY-SA</a>) | Borders: <a href="https://www.naturalearthdata.com">Natural Earth</a> | ' +
     'UK and Irish hills: <a href="https://www.hills-database.co.uk">DoBIH</a> (CC BY 4.0) | ' +
-    'Alpine prominence: <a href="https://registry.opendata.aws/copernicus-dem/">Copernicus DEM</a> (&copy; DLR, Airbus; EU/ESA)',
+    'Alpine prominence: <a href="https://registry.opendata.aws/copernicus-dem/">Copernicus DEM</a> (&copy; DLR, Airbus; EU/ESA) | ' +
+    'Route grades: <a href="https://www.camptocamp.org">Camptocamp</a> (CC BY-SA)',
 }).addTo(map);
 
 // ---------- State ----------
