@@ -15,7 +15,8 @@ import { fillRouteMap } from "./routemap";
 import { saveForOffline } from "./offline";
 import { renderClimbs, climbsPicture, type ClimbsView } from "./climbs";
 import { tripEntries, inTrip, toggleTrip, removeFromTrip, moveInTrip, clearTrip, setTrip, entriesFor, tripHash, renderTrip, type TripEntry } from "./trip";
-import { initList, setListData, refreshList, setActive, orderedPeaks, focusNearest } from "./list";
+import { initList, setListData, refreshList, setActive, orderedPeaks, focusNearest, showNearest } from "./list";
+import { countryFor } from "./nearme";
 import { esc, normalise, distanceKm, miniPhoto } from "./util";
 import { forecastSection, loadForecast } from "./forecast";
 import { areaOf, AREA_ORDER } from "./continents";
@@ -1407,6 +1408,38 @@ document.getElementById("legend")!.innerHTML =
 
 
 // Expose a tiny hook for automated checks.
+// "Peaks near me": find you, open your country (or the nearest with data) and list its peaks by distance.
+let hereMarker: L.CircleMarker | null = null;
+document.getElementById("near-me")!.addEventListener("click", () => {
+  if (!("geolocation" in navigator)) return flashStatus("This browser can't share your location.");
+  setStatus("Finding your location…");
+  navigator.geolocation.getCurrentPosition(
+    async (pos) => {
+      const here = { lat: pos.coords.latitude, lon: pos.coords.longitude };
+      const features = (countriesLayer?.toGeoJSON() as GeoJSON.FeatureCollection | undefined)?.features ?? [];
+      const pick = countryFor(here, features, hasData);
+      if (!pick) return flashStatus("Couldn't work out which country you're in.");
+      await enterCountry(pick.iso, null, { fit: false });
+      syncUrl("push");
+      hereMarker?.remove();
+      hereMarker = L.circleMarker([here.lat, here.lon], { radius: 8, color: "#fff", weight: 3, fillColor: "#2563eb", fillOpacity: 1, interactive: false })
+        .bindTooltip("You are here", { permanent: false })
+        .addTo(map);
+      const nearest = [...orderedPeaks()].sort((a, b) => distanceKm(here, a) - distanceKm(here, b)).slice(0, 8);
+      const b = L.latLngBounds([[here.lat, here.lon], ...nearest.map((m) => [m.lat, m.lon] as L.LatLngTuple)]);
+      map.fitBounds(b, { ...viewPadding(), maxZoom: 11 });
+      showNearest(here);
+      const name = configByIso.get(pick.iso)?.name ?? pick.iso;
+      flashStatus(pick.inside ? `Peaks in ${name}, nearest first.` : `No mountain data where you are yet. The nearest country with data is ${name}; its peaks are listed nearest first.`);
+    },
+    (err) =>
+      flashStatus(
+        err.code === err.PERMISSION_DENIED ? "Location not allowed. Allow location for this site to find peaks near you." : "Couldn't find your location. Try again outdoors or with Wi-Fi on.",
+      ),
+    { enableHighAccuracy: false, timeout: 15000, maximumAge: 300000 },
+  );
+});
+
 // Review mode for checking the content: loaded only when the address has ?review.
 if (new URLSearchParams(location.search).has("review"))
   void import("./review").then(({ initReview }) =>

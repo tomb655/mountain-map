@@ -221,6 +221,8 @@ const WORDS: [string, string, string, string][] = [
   ["Print trip", "Tour drucken", "Imprimer la sortie", "Stampa la gita"],
   ["Start by today", "Aufbruch heute bis", "Départ aujourd'hui avant", "Partenza oggi entro"],
   ["Any time: the sun doesn't set today", "Jederzeit: die Sonne geht heute nicht unter", "À toute heure : le soleil ne se couche pas aujourd'hui", "A qualsiasi ora: oggi il sole non tramonta"],
+  ["Peaks near me", "Gipfel in meiner Nähe", "Sommets près de moi", "Cime vicino a me"],
+  ["Finding your location…", "Standort wird ermittelt…", "Recherche de votre position…", "Ricerca della posizione…"],
   ["Clear trip", "Tour leeren", "Vider la sortie", "Svuota la gita"],
   ["Save for offline", "Offline speichern", "Enregistrer hors ligne", "Salva offline"],
   ["Saving for offline…", "Wird offline gespeichert…", "Enregistrement hors ligne…", "Salvataggio offline…"],

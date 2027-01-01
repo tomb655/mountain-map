@@ -424,3 +424,13 @@ test("peak photos show small in the list and search, and on the printed card", a
   await page.emulateMedia({ media: "print" });
   await expect(page.locator(".peak-photo img")).toBeVisible();
 });
+
+test("peaks near me: opens your country and lists its peaks nearest first", async ({ page, context }) => {
+  await context.grantPermissions(["geolocation"]);
+  await context.setGeolocation({ latitude: 46.37, longitude: 13.84 }); // Bohinj, Slovenia
+  await page.goto("/");
+  await page.getByRole("button", { name: "Peaks near me" }).click();
+  await expect(page).toHaveURL(/#\/SI/);
+  await expect(page.locator("#list-sort")).toHaveValue("distance");
+  await expect(page.locator("#list-items .rg").first()).toContainText("km away");
+});

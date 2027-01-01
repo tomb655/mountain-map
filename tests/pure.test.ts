@@ -142,3 +142,13 @@ test("photo thumbnails at Commons' standard widths, from originals or thumbnails
   const thumb = "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Braeriach.jpg/500px-Braeriach.jpg";
   assert.equal(thumbUrl({ url: "https://example.org/x.jpg", thumb }, 120), thumb.replace("500px", "120px"));
 });
+
+test("near me: the country you're in, or the nearest with data", async () => {
+  const { countryFor } = await import("../src/nearme.ts");
+  const sq = (iso: string, x0: number, y0: number) => ({ type: "Feature", properties: { iso }, geometry: { type: "Polygon", coordinates: [[[x0, y0], [x0 + 1, y0], [x0 + 1, y0 + 1], [x0, y0 + 1], [x0, y0]]] } });
+  const f = [sq("AA", 0, 0), sq("BB", 5, 0), sq("CC", 10, 0)] as never;
+  const has = (iso: string) => iso !== "CC";
+  assert.deepEqual(countryFor({ lat: 0.5, lon: 5.5 }, f, has), { iso: "BB", inside: true });
+  assert.deepEqual(countryFor({ lat: 0.5, lon: 10.5 }, f, has), { iso: "BB", inside: false });
+  assert.deepEqual(countryFor({ lat: 0.5, lon: 2 }, f, has), { iso: "AA", inside: false });
+});

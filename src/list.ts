@@ -147,6 +147,16 @@ function locate() {
   );
 }
 
+/** Open the list sorted by distance from a position already found ("Peaks near me"). */
+export function showNearest(pos: { lat: number; lon: number }) {
+  here = pos;
+  locateError = "";
+  prefs.sort = "distance";
+  sortSel.value = "distance";
+  setOpen(true, true);
+  refreshList();
+}
+
 function fallBack() {
   prefs.sort = "height";
   sortSel.value = "height";
