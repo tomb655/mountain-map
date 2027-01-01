@@ -559,3 +559,7 @@ table.forecast td:last-child { white-space: nowrap; text-align: right; padding-r
   .base-toggle::before { content: "🛰"; font-size: 20px; line-height: 40px; }
   body.satellite .base-toggle::before { content: "🗺"; }
 }
+/* Phone only: a full-size touch target. */
+@media (max-width: 720px) {
+  #near-me { min-height: 44px; }
+}

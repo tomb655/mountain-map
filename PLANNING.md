@@ -156,6 +156,15 @@ Sixth batch (branch `claude/round-six`):
 - [x] Interface in German, French and Italian (`src/i18n.ts`; machine-drafted, peak names and routes stay English)
 - [x] A weekly scheduled task (Mondays, on the owner's computer) drafts proposed fixes for new "peak data" issues into the shared notes folder, `peak-reports/`. It posts and changes nothing
 
+### Ninth batch
+
+- [x] Peaks with no start, parking, distance, climb, time or route line show the route note in one highlighted line instead of five rows of "Unknown"
+- [x] "✓ Checked" label (with the date) for peaks the owner marked "Looks right" in review mode (`checkedOn`), and a filter "Only routes checked by the site owner" (`checked=1` in links). Review mode counts and skips checked peaks. Waits on the data build carrying `checkedOn`
+- [x] Search reads `data/index.v2.json` (compact: columns and rows, region lookup, photo thumbnail column) when present, else `index.json`
+- [x] Browse by range: a Range choice in the list (the country's regions, biggest first, with counts) lists just that range and frames it on the map
+- [x] Phone only: the satellite switch is a round button at the top right of the visible map (it was hidden behind the cards), the checking bar moves into the peak sheet, and "Peaks near me" is a full 44 px touch target. Desktop is unchanged
+- [ ] Tests on every PR (`.github/workflows/test.yml`, on branch `claude/ci`): needs the GitHub login to have the `workflow` permission before it can be pushed
+
 ## Requests for the data build
 
 - **Route line** (asked 2027-01-01): `route.line: [[lat, lon, eleM], …]` in the full record (not the lite file), simplified to about 10 m, for a line on the map and an elevation profile.
@@ -168,6 +177,8 @@ Sixth batch (branch `claude/round-six`):
 - A `kind` on each link (`wikipedia | forecast | guide | osm`); the panel matches labels for now.
 
 - **Photo in lite rows and `index.json`** (asked 2027-01-01): `photo: {url, thumb}` so list and search rows in split countries show a picture.
+- **`checkedOn: "YYYY-MM-DD"`** (asked 2027-01-01) on the full/details record and the lite row, from the owner's review notes file (`mountain-map-checks-*.json`, rows with `verdict: "looks-right"`, date from `checkedAt`).
+- **Compact search index** (asked 2027-01-01): `data/index.v2.json` as `{"v":2,"cols":["id","name","region","iso","heightM","heightFt","difficulty","thumb"],"regions":[...],"rows":[[...]]}`, region as an index into `regions`. Keep `index.json` until the new one is live.
 - **Possible duplicate**: Turkey has two "Gudashev" at 3,406 m about 5 km apart (TR-osm7310788073, TR-osm7312123648).
 
 ## Notes for whoever picks this up
