@@ -223,6 +223,13 @@ export function initFilters(cb: () => void) {
     changed();
   });
   form.addEventListener("submit", (e) => e.preventDefault());
+  // Escape closes the filters and puts focus back on their button.
+  form.addEventListener("keydown", (e) => {
+    if (e.key !== "Escape") return;
+    e.stopPropagation();
+    closeFilters();
+    btn.focus();
+  });
   document.getElementById("filters-reset")!.addEventListener("click", () => resetFilters());
 }
 

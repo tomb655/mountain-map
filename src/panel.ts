@@ -219,6 +219,7 @@ export function openPanel(m: Mountain, ctx: PanelContext, opts: { focus?: boolea
   panel.classList.add("open");
   document.body.classList.add("panel-open");
   panel.setAttribute("aria-hidden", "false");
+  panel.inert = false;
   if (!opts.keepScroll) body.scrollTop = 0;
   if (opts.focus) {
     if (!wasOpen && !panel.contains(document.activeElement)) lastFocus = document.activeElement as HTMLElement | null;
@@ -231,6 +232,7 @@ export function closePanel() {
   panel.classList.remove("open");
   document.body.classList.remove("panel-open");
   panel.setAttribute("aria-hidden", "true");
+  panel.inert = true;
   // Give focus back to where it was (e.g. the list row) rather than losing it with the panel.
   if (hadFocus) {
     // A list row may have been re-rendered since; find its replacement by peak id.

@@ -11,6 +11,7 @@ import { openPanel, closePanel, setPanelHandlers } from "./panel";
 import { parseHash, buildHash, urlFor, type Route } from "./router";
 import { initList, setListData, refreshList, setActive, orderedPeaks } from "./list";
 import { esc, normalise } from "./util";
+import { height } from "./units";
 import { isClimbed, climbedEntry, setClimbed, setClimbedDate, climbedCount, climbedInCountry } from "./climbed";
 
 const configs = countryConfigs as CountryConfig[];
@@ -251,8 +252,9 @@ function updateResults() {
   const q = normalise(searchInput.value);
   results.innerHTML = "";
   activeIndex = -1;
+  searchInput.removeAttribute("aria-activedescendant");
   if (q.length < 2) {
-    results.hidden = true;
+    showResults(false);
     return;
   }
   const hits = allMountains
@@ -266,21 +268,32 @@ function updateResults() {
   if (!hits.length) {
     results.innerHTML = `<li class="empty">No mountains match “${esc(searchInput.value)}”</li>`;
   }
-  for (const { m, iso } of hits) {
+  hits.forEach(({ m, iso }, i) => {
     const li = document.createElement("li");
     li.setAttribute("role", "option");
-    li.innerHTML = `<span class="dot ${m.difficulty ?? "none"}"></span><span class="name">${esc(m.name)}</span><span class="meta">${m.heightM} m</span>`;
+    li.id = `search-opt-${i}`;
+    const country = configByIso.get(iso)?.name ?? iso;
+    li.innerHTML =
+      `<span class="dot ${m.difficulty ?? "none"}"></span>` +
+      `<span class="name">${esc(m.name)}<span class="where">${esc(m.region ? `${m.region}, ${country}` : country)}</span></span>` +
+      `<span class="meta">${height(m.heightM, m.heightFt)}</span>`;
     li.addEventListener("mousedown", (e) => {
       e.preventDefault();
       void selectMountain(m, iso);
     });
     results.appendChild(li);
-  }
-  results.hidden = false;
+  });
+  showResults(true);
+}
+
+function showResults(on: boolean) {
+  results.hidden = !on;
+  searchInput.setAttribute("aria-expanded", String(on));
+  if (!on) searchInput.removeAttribute("aria-activedescendant");
 }
 
 async function selectMountain(m: Mountain, iso: string) {
-  results.hidden = true;
+  showResults(false);
   searchInput.value = m.name;
   searchInput.blur();
   if (currentIso !== iso) await enterCountry(iso, null, { fit: false });
@@ -490,19 +503,24 @@ window.addEventListener("popstate", () => void applyRoute(parseHash()));
 
 searchInput.addEventListener("focus", () => void ensureSearchIndex().then(updateResults));
 searchInput.addEventListener("input", updateResults);
-searchInput.addEventListener("blur", () => setTimeout(() => (results.hidden = true), 100));
+searchInput.addEventListener("blur", () => setTimeout(() => showResults(false), 100));
 searchInput.addEventListener("keydown", (e) => {
   const items = [...results.querySelectorAll<HTMLLIElement>("li[role=option]")];
   if (e.key === "ArrowDown" || e.key === "ArrowUp") {
     e.preventDefault();
     if (!items.length) return;
     activeIndex = (activeIndex + (e.key === "ArrowDown" ? 1 : -1) + items.length) % items.length;
-    items.forEach((li, i) => li.classList.toggle("active", i === activeIndex));
+    items.forEach((li, i) => {
+      li.classList.toggle("active", i === activeIndex);
+      li.setAttribute("aria-selected", String(i === activeIndex));
+    });
+    searchInput.setAttribute("aria-activedescendant", items[activeIndex].id);
+    items[activeIndex].scrollIntoView({ block: "nearest" });
   } else if (e.key === "Enter") {
     const target = items[activeIndex >= 0 ? activeIndex : 0];
     target?.dispatchEvent(new MouseEvent("mousedown"));
   } else if (e.key === "Escape") {
-    results.hidden = true;
+    showResults(false);
   }
 });
 

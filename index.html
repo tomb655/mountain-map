@@ -13,8 +13,8 @@
       <div class="brand">⛰ Mountain Map</div>
       <button id="back" type="button">← Back to world</button>
       <div class="search-wrap">
-        <input id="search" type="search" placeholder="Search mountains…" autocomplete="off" aria-label="Search mountain names" aria-controls="search-results" />
-        <ul id="search-results" role="listbox" hidden></ul>
+        <input id="search" type="search" placeholder="Search mountains…" autocomplete="off" aria-label="Search mountain names" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results" />
+        <ul id="search-results" role="listbox" aria-label="Matching mountains" hidden></ul>
       </div>
       <button id="list-btn" type="button" aria-expanded="false" aria-controls="list">List</button>
       <div class="filters-wrap">
@@ -89,7 +89,7 @@
 
     <div id="status" aria-live="polite">Click a highlighted country to explore its mountains.</div>
 
-    <aside id="panel" aria-hidden="true" aria-labelledby="panel-title">
+    <aside id="panel" aria-hidden="true" inert aria-labelledby="panel-title">
       <div class="panel-bar">
         <div id="panel-nav"></div>
         <button id="panel-close" type="button" aria-label="Close details" title="Close (Esc)">×</button>
