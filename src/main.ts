@@ -10,6 +10,7 @@ import { initFilters, passes, setCountry, resetFilters, closeFilters, toParams, 
 import { openPanel, closePanel, setPanelHandlers } from "./panel";
 import { parseHash, buildHash, shareUrlFor, adoptPathRoute, type Route } from "./router";
 import { fillQr } from "./qr";
+import { gpxFor, downloadFile, fileSafe } from "./gpx";
 import { tripEntries, inTrip, toggleTrip, removeFromTrip, moveInTrip, clearTrip, setTrip, entriesFor, tripHash, renderTrip, type TripEntry } from "./trip";
 import { initList, setListData, refreshList, setActive, orderedPeaks, focusNearest } from "./list";
 import { esc, normalise, distanceKm } from "./util";
@@ -683,6 +684,12 @@ document.getElementById("panel-body")!.addEventListener("click", (e) => {
   showPeak(currentPeak, { push: false, keepScroll: true });
   document.getElementById("climb-toggle")?.focus();
 });
+const pageUrlOf = (m: Mountain) => shareUrlFor({ iso: m.id.split("-")[0], peakId: m.id, params: new URLSearchParams() });
+document.getElementById("panel-body")!.addEventListener("click", (e) => {
+  if (!currentPeak || !(e.target as HTMLElement).closest("button[data-gpx]")) return;
+  downloadFile(`${fileSafe(currentPeak.name)}.gpx`, "application/gpx+xml", gpxFor(currentPeak.name, [currentPeak], pageUrlOf));
+});
+
 function tripControl(m: Mountain): string {
   const on = inTrip(m.id);
   return `<button type="button" id="trip-toggle" aria-pressed="${on}">${on ? "✓ In your trip" : "+ Add to trip"}</button>`;
@@ -841,7 +848,9 @@ tripBody.addEventListener("click", async (e) => {
   }
   const act = t.closest<HTMLButtonElement>("button[data-trip]")?.dataset.trip;
   if (act === "show") fitTrip();
-  else if (act === "print") {
+  else if (act === "gpx") {
+    if (tripPeaks.length) downloadFile(`mountain-map-trip-${new Date().toISOString().slice(0, 10)}.gpx`, "application/gpx+xml", gpxFor("Mountain Map trip", tripPeaks, pageUrlOf));
+  } else if (act === "print") {
     document.body.classList.add("printing-trip");
     window.addEventListener("afterprint", () => document.body.classList.remove("printing-trip"), { once: true });
     window.print();

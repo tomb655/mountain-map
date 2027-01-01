@@ -80,3 +80,17 @@ test("router: peak and country pages become routes", () => {
   assert.equal(routeFromPath("/"), null);
   assert.equal(routeFromPath("/about.html"), null);
 });
+
+test("gpx: a waypoint per summit, a track where there's a route line, text escaped", async () => {
+  const { gpxFor } = await import("../src/gpx.ts");
+  const base = { heightM: 4164.2, heightFt: 13661, difficulty: "technical", normalRoute: { typicalHours: "4-5" } };
+  const a = { ...base, id: "CH-1", name: "Breithorn & <West>", lat: 45.941013, lon: 7.747732, route: { line: [[45.93, 7.72, 3820], [45.941013, 7.747732, 4164]] } };
+  const b = { ...base, id: "CH-2", name: "Pollux", lat: 45.92, lon: 7.77 };
+  const xml = gpxFor("Trip", [a, b] as never, (m) => `https://example.org/p/${m.id}/`);
+  assert.equal((xml.match(/<wpt /g) ?? []).length, 2);
+  assert.match(xml, /<name>1\. Breithorn &amp; &lt;West&gt;<\/name>/);
+  assert.match(xml, /<ele>4164<\/ele>/);
+  assert.match(xml, /Technical, Normal route 4-5 hours/);
+  assert.equal((xml.match(/<trk>/g) ?? []).length, 1);
+  assert.match(xml, /<trkpt lat="45.93" lon="7.72"><ele>3820<\/ele><\/trkpt>/);
+});

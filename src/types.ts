@@ -46,6 +46,11 @@ export interface Mountain {
   estimated?: ("distanceKm" | "ascentM" | "typicalHours")[];
   /** What the estimate is, e.g. "Shortest mapped route from Lisleibane, out and back". */
   estimateBasis?: string;
+  /**
+   * Optional, full records only: the estimated route as [lat, lon, eleM] points, summit last, simplified
+   * to about 10 m. Drawn on the map with an elevation profile, and exported as a GPX track.
+   */
+  route?: { line?: [number, number, number][] };
   /** Specialist gear needed in summer (empty: walking gear only). */
   gearNeeded: GearKey[];
   lastUpdated: string;

@@ -145,6 +145,7 @@ export function openPanel(m: Mountain, ctx: PanelContext, opts: { focus?: boolea
       <button type="button" class="act" data-copy="${esc(coords)}" title="Copy ${esc(coords)}">Copy coordinates</button>
       <button type="button" class="act" data-copy="${esc(ctx.shareUrl)}" data-share="1">Copy link</button>
       <button type="button" class="act" data-print="1">Print route card</button>
+      <button type="button" class="act" data-gpx="1" title="For GPS watches and map apps">Download GPX</button>
     </div>
     <p class="print-only print-link"><span class="print-qr" data-qr="${esc(ctx.shareUrl)}" role="img" aria-label="QR code for this page"></span>Online: ${esc(ctx.shareUrl)}<br>Printed ${esc(new Date().toLocaleDateString(undefined, { day: "numeric", month: "long", year: "numeric" }))} from Mountain Map. Check conditions and a mountain forecast before you go.</p>
 

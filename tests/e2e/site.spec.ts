@@ -178,3 +178,12 @@ test("weather filter: hides peaks with a bad summit forecast that day", async ({
   expect(n).toBeLessThan(1793);
   await expect(page.locator("#f-wx")).toHaveValue("tomorrow");
 });
+
+test("Download GPX saves the peak as a waypoint", async ({ page }) => {
+  await page.goto("/#/CH/CH-osm365064161");
+  const [download] = await Promise.all([page.waitForEvent("download"), page.getByRole("button", { name: "Download GPX" }).click()]);
+  expect(download.suggestedFilename()).toBe("breithorn-westgipfel.gpx");
+  const text = await (await download.createReadStream())!.toArray().then((c) => Buffer.concat(c).toString());
+  expect(text).toContain('<wpt lat="45.941013" lon="7.747732">');
+  expect(text).toContain("<name>Breithorn Westgipfel</name>");
+});
