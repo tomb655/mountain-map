@@ -294,3 +294,16 @@ test("climb and distance hide nothing where the country's data has neither", asy
   await expect(page.locator("#filters-summary")).toHaveText("Showing 303 of 303");
   await expect(page.locator("#f-hours-note")).toContainText("Climb and Distance aren't in this country's data yet");
 });
+
+test("a trip draws each peak's route and totals the walking", async ({ page }) => {
+  await page.addInitScript(() =>
+    localStorage.setItem("mountain-map-trip-v1", JSON.stringify([
+      { id: "GB-519", name: "Braeriach", heightM: 1295.5, iso: "GB" },
+      { id: "GB-278", name: "Ben Nevis [Beinn Nibheis]", heightM: 1344.53, iso: "GB" },
+    ])),
+  );
+  await page.goto("/");
+  await page.locator("#trip-btn").click();
+  await expect(page.locator(".trip-sum")).toContainText("34 km of walking");
+  await expect(page.locator("path.trip-route")).toHaveCount(2);
+});

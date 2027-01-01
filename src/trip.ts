@@ -93,11 +93,13 @@ function summary(view: TripView): string {
   const full = peaks.filter(isFull);
   const hours = full.map((m) => maxHoursOf(m.normalRoute?.typicalHours)).filter((h): h is number => h != null && h < 24);
   const ascents = full.map((m) => m.normalRoute?.ascentM).filter((a): a is number => typeof a === "number");
+  const dists = full.map((m) => m.normalRoute?.distanceKm).filter((d): d is number => typeof d === "number");
   const bits = [
     `${peaks.length} ${peaks.length === 1 ? "peak" : "peaks"} in ${countries.join(" and ")}`,
     `highest ${esc(highest.name)} (${height(highest.heightM)})`,
   ];
   if (ascents.length) bits.push(`about ${climb(ascents.reduce((a, b) => a + b, 0))} of climbing${ascents.length < peaks.length ? ` for ${ascents.length} of them` : ""}`);
+  if (dists.length) bits.push(`${distance(dists.reduce((a, b) => a + b, 0))} of walking${dists.length < peaks.length ? ` for ${dists.length} of them` : ""}`);
   if (hours.length) bits.push(`up to ${Math.round(hours.reduce((a, b) => a + b, 0))} hours on the routes${hours.length < peaks.length ? ` (${hours.length} known)` : ""}`);
   return `<p class="trip-sum">${bits.join(", ")}.</p>`;
 }

@@ -775,6 +775,14 @@ async function drawTrip() {
   tripPeaks = peaks.filter((p): p is Mountain => "lat" in p);
   tripLayer.clearLayers();
   if (tripPeaks.length > 1) L.polyline(tripPeaks.map((m) => [m.lat, m.lon] as L.LatLngTuple), { color: "#1d4ed8", weight: 3, dashArray: "6 8", opacity: 0.8, interactive: false }).addTo(tripLayer);
+  // Each peak's estimated route, where the data has one.
+  for (const m of tripPeaks) {
+    const line = m.route?.line;
+    if (!line || line.length < 2) continue;
+    const pts = line.map(([lat, lon]) => [lat, lon] as L.LatLngTuple);
+    L.polyline(pts, { color: "#fff", weight: 6, opacity: 0.9, interactive: false }).addTo(tripLayer);
+    L.polyline(pts, { color: "#ea580c", weight: 3, opacity: 1, interactive: false, className: "trip-route" }).addTo(tripLayer);
+  }
   tripPeaks.forEach((m, i) => {
     const mk = L.marker([m.lat, m.lon], {
       icon: L.divIcon({ className: "", html: `<div class="trip-marker">${i + 1}</div>`, iconSize: [26, 26], iconAnchor: [13, 13] }),
@@ -814,6 +822,7 @@ async function openTripPeak(id: string) {
 function fitTrip() {
   if (!tripPeaks.length) return;
   const b = L.latLngBounds(tripPeaks.map((m) => [m.lat, m.lon] as L.LatLngTuple));
+  for (const m of tripPeaks) for (const [lat, lon] of m.route?.line ?? []) b.extend([lat, lon]);
   map.fitBounds(b, { ...viewPadding(), maxZoom: 12 });
 }
 
