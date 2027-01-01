@@ -51,3 +51,13 @@ export function miniPhoto(p: Photo | undefined): string {
   return `<img class="mini-photo" src="${esc(thumbUrl(p, 120))}" alt="" loading="lazy" decoding="async" width="40" height="40" />`;
 }
 
+
+/** Save a file from the page (GPX, the climbs picture, review notes). */
+export function downloadFile(name: string, type: string, data: string | Blob) {
+  const url = URL.createObjectURL(new Blob([data], { type }));
+  const a = Object.assign(document.createElement("a"), { href: url, download: name });
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}

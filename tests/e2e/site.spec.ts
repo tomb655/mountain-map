@@ -434,3 +434,16 @@ test("peaks near me: opens your country and lists its peaks nearest first", asyn
   await expect(page.locator("#list-sort")).toHaveValue("distance");
   await expect(page.locator("#list-items .rg").first()).toContainText("km away");
 });
+
+test("the offline cache also keeps the parts loaded later (clustering, translations)", async ({ page }) => {
+  await page.goto("/");
+  await page.evaluate(() => navigator.serviceWorker.ready);
+  await expect
+    .poll(() =>
+      page.evaluate(async () => {
+        const shell = (await caches.keys()).find((n) => n.startsWith("shell-"));
+        return shell ? (await (await caches.open(shell)).keys()).map((r) => r.url.split("/").pop()!) : [];
+      }),
+    )
+    .toEqual(expect.arrayContaining([expect.stringMatching(/^i18n-words-.*\.js$/), expect.stringMatching(/^src-.*\.js$/)]));
+});

@@ -1,6 +1,6 @@
 import L from "leaflet";
 import "leaflet/dist/leaflet.css";
-import { MarkerClusterGroup } from "leaflet.markercluster";
+import type { MarkerClusterGroup } from "leaflet.markercluster";
 import "leaflet.markercluster/dist/MarkerCluster.Default.css";
 import "./style.css";
 import countryConfigs from "../data/countries.json";
@@ -10,14 +10,12 @@ import { initFilters, passes, setCountry, resetFilters, closeFilters, toParams, 
 import { openPanel, closePanel, setPanelHandlers } from "./panel";
 import { parseHash, buildHash, shareUrlFor, adoptPathRoute, type Route } from "./router";
 import { fillQr } from "./qr";
-import { gpxFor, downloadFile, fileSafe } from "./gpx";
 import { fillRouteMap } from "./routemap";
-import { saveForOffline } from "./offline";
 import { renderClimbs, climbsPicture, type ClimbsView } from "./climbs";
 import { tripEntries, inTrip, toggleTrip, removeFromTrip, moveInTrip, clearTrip, setTrip, entriesFor, tripHash, renderTrip, type TripEntry } from "./trip";
 import { initList, setListData, refreshList, setActive, orderedPeaks, focusNearest, showNearest } from "./list";
 import { countryFor } from "./nearme";
-import { esc, normalise, distanceKm, miniPhoto } from "./util";
+import { esc, normalise, distanceKm, miniPhoto, downloadFile } from "./util";
 import { forecastSection, loadForecast } from "./forecast";
 import { areaOf, AREA_ORDER } from "./continents";
 import { height, distance } from "./units";
@@ -96,16 +94,25 @@ function clusterIcon(c: { getChildCount(): number; getAllChildMarkers(): L.Marke
   });
 }
 
-const cluster = new MarkerClusterGroup({
-  showCoverageOnHover: false,
-  maxClusterRadius: 40,
-  disableClusteringAtZoom: 12,
-  spiderfyOnMaxZoom: true,
-  chunkedLoading: true,
-  iconCreateFunction: clusterIcon as never,
-});
+// The clustering plugin is loaded when the first country opens: the world map doesn't need it.
+let cluster: MarkerClusterGroup | null = null;
 // The plugin ships its own Leaflet typings, which don't line up with @types/leaflet; at runtime it is a normal layer.
-const clusterLayer = cluster as unknown as L.Layer;
+let clusterLayer: L.Layer | null = null;
+let clusterReady: Promise<void> | null = null;
+function ensureCluster(): Promise<void> {
+  clusterReady ??= import("leaflet.markercluster").then(({ MarkerClusterGroup }) => {
+    cluster = new MarkerClusterGroup({
+      showCoverageOnHover: false,
+      maxClusterRadius: 40,
+      disableClusteringAtZoom: 12,
+      spiderfyOnMaxZoom: true,
+      chunkedLoading: true,
+      iconCreateFunction: clusterIcon as never,
+    });
+    clusterLayer = cluster as unknown as L.Layer;
+  });
+  return clusterReady;
+}
 
 // ---------- Countries layer ----------
 const hasData = (iso: string) => configByIso.has(iso);
@@ -253,7 +260,7 @@ function boundsFor(iso: string): L.LatLngBounds | null {
 
 async function enterCountry(iso: string, bounds?: L.LatLngBounds | null, opts: { fit?: boolean } = { fit: true }) {
   map.closePopup();
-  const list = await loadMountains(iso);
+  const [list] = await Promise.all([loadMountains(iso), ensureCluster()]);
   if (currentIso !== iso) hidePeak({ sync: false });
   currentIso = iso;
   countriesLayer?.setStyle(baseStyle);
@@ -265,7 +272,7 @@ async function enterCountry(iso: string, bounds?: L.LatLngBounds | null, opts: {
   setCountry(list);
   renderMarkers(list);
   setListData(list);
-  if (!map.hasLayer(clusterLayer)) map.addLayer(clusterLayer);
+  if (clusterLayer && !map.hasLayer(clusterLayer)) map.addLayer(clusterLayer);
   document.body.classList.add("in-country");
   updateTitle();
   renderStatus();
@@ -276,7 +283,7 @@ function backToWorld() {
   hidePeak({ sync: false });
   closeFilters();
   currentIso = null;
-  map.removeLayer(clusterLayer);
+  if (clusterLayer) map.removeLayer(clusterLayer);
   countriesLayer?.setStyle(baseStyle);
   document.body.classList.remove("in-country");
   worldView(true);
@@ -320,6 +327,7 @@ function markerFor(m: Mountain): L.Marker {
 
 /** Show the markers that pass the filters: only the difference from what is on the map is added or removed. */
 function renderMarkers(list: Mountain[]) {
+  if (!cluster) return renderStatus();
   if (poolIso !== currentIso) {
     cluster.clearLayers();
     markerById.clear();
@@ -506,7 +514,7 @@ function focusPeak(m: Mountain, opts: { focus?: boolean } = {}) {
   flyToVisible(L.latLng(m.lat, m.lon), Math.max(map.getZoom(), 13));
   const marker = markerById.get(m.id);
   map.once("moveend", () => {
-    if (marker) cluster.zoomToShowLayer(marker, () => undefined);
+    if (marker) cluster?.zoomToShowLayer(marker, () => undefined);
   });
 }
 
@@ -726,7 +734,8 @@ window.addEventListener("beforeprint", () => void fillRouteMap(document.getEleme
 const pageUrlOf = (m: Mountain) => shareUrlFor({ iso: m.id.split("-")[0], peakId: m.id, params: new URLSearchParams() });
 document.getElementById("panel-body")!.addEventListener("click", (e) => {
   if (!currentPeak || !(e.target as HTMLElement).closest("button[data-gpx]")) return;
-  downloadFile(`${fileSafe(currentPeak.name)}.gpx`, "application/gpx+xml", gpxFor(currentPeak.name, [currentPeak], pageUrlOf));
+  const m = currentPeak;
+  void import("./gpx").then(({ gpxFor, fileSafe }) => downloadFile(`${fileSafe(m.name)}.gpx`, "application/gpx+xml", gpxFor(m.name, [m], pageUrlOf)));
 });
 
 function tripControl(m: Mountain): string {
@@ -911,7 +920,8 @@ tripBody.addEventListener("click", async (e) => {
     }))];
     offBtn.disabled = true;
     say("Saving for offline…");
-    saveForOffline(peaks, dataUrls, (done, total) => say(`Saving map for offline… ${done} of ${total}`))
+    import("./offline")
+      .then(({ saveForOffline }) => saveForOffline(peaks, dataUrls, (done, total) => say(`Saving map for offline… ${done} of ${total}`)))
       .then((r) =>
         say(
           `Saved for offline on this device: ${peaks.length} ${peaks.length === 1 ? "peak" : "peaks"} and ${r.tiles} map tiles around ${peaks.length === 1 ? "its route" : "their routes"}` +
@@ -928,7 +938,11 @@ tripBody.addEventListener("click", async (e) => {
       )
       .finally(() => (offBtn.disabled = false));
   } else if (act === "gpx") {
-    if (tripPeaks.length) downloadFile(`mountain-map-trip-${new Date().toISOString().slice(0, 10)}.gpx`, "application/gpx+xml", gpxFor("Mountain Map trip", tripPeaks, pageUrlOf));
+    const peaks = tripPeaks;
+    if (peaks.length)
+      void import("./gpx").then(({ gpxFor }) =>
+        downloadFile(`mountain-map-trip-${new Date().toISOString().slice(0, 10)}.gpx`, "application/gpx+xml", gpxFor("Mountain Map trip", peaks, pageUrlOf)),
+      );
   } else if (act === "print") {
     document.body.classList.add("printing-trip");
     window.addEventListener("afterprint", () => document.body.classList.remove("printing-trip"), { once: true });
