@@ -31,6 +31,7 @@ Four countries are covered so far:
 | Bosnia and Herzegovina | Named peaks of 1,800 m+ with 100 m+ prominence (Maglić, Prenj, Čvrsnica, Bjelašnica) | 109 | OpenStreetMap, prominence from the Copernicus DEM | 4 drafted (Maglić, Bjelašnica, Pločno, Zelena Glava); the rest outlined. Landmine warning in the gear notes |
 | Serbia | Named peaks of 1,600 m+ with 100 m+ prominence (Stara Planina, Kopaonik, Suva Planina) | 57 | OpenStreetMap (names transliterated), prominence from the Copernicus DEM | 2 drafted (Midžor, Pančićev vrh); the rest outlined |
 | Iceland | Named peaks of 1,200 m+ with 150 m+ prominence (Vatnajökull, Tröllaskagi, the highlands) | 84 | OpenStreetMap, prominence from the Copernicus DEM | 3 drafted (Hvannadalshnúkur, Herðubreið, Snæfell); the rest outlined. Many peaks are glaciated or trackless, so few have route estimates |
+| Georgia | Named peaks of 3,000 m+ with 150 m+ prominence (Greater and Lesser Caucasus) | 310 | OpenStreetMap (names transliterated from Georgian), prominence from the Copernicus DEM, Camptocamp grades for 71 | 7 drafted (Kazbek, Shkhara, Tetnuldi, Ushba, Laila, Chaukhi, Didi Abuli); the rest outlined. Most big peaks have no mapped path, so stay unrated unless Camptocamp grades them |
 
 Wherever a drafted entry has no distance, ascent or time, the panel shows an estimate, marked "≈". Mountains with no drafted entry get an outline worked out from map data, with an "Estimated from map data" badge. See "Route estimates" below.
 
