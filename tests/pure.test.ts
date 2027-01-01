@@ -167,3 +167,23 @@ test("country rule: a ruleLabel from the data replaces the single height", async
   assert.equal(ruleText({ minHeightFt: null, minHeightM: 2000, minProminenceM: 100 }), "2,000 m+, 100 m prominence");
   assert.equal(ruleText({ minHeightFt: 3000, minHeightM: null, minProminenceM: null, ruleLabel: "3,000 ft+ (England 800 m+)" }), "3,000 ft+ (England 800 m+)");
 });
+
+test("search index: reads the compact format and the original one", async () => {
+  const { readIndex } = await import("../src/util.ts");
+  const v2 = {
+    v: 2,
+    cols: ["id", "name", "region", "iso", "heightM", "heightFt", "difficulty", "thumb"],
+    regions: ["Cairngorms"],
+    rows: [
+      ["GB-519", "Braeriach", 0, "GB", 1296, 4250, "challenging", "https://upload.wikimedia.org/x/500px-B.jpg"],
+      ["GB-9", "Nameless", null, "GB", 900, null, null, null],
+      [null, "broken", 0, "GB", 1, 1, null, null],
+    ],
+  };
+  const rows = readIndex(v2);
+  assert.equal(rows.length, 2);
+  assert.deepEqual(rows[0], { id: "GB-519", name: "Braeriach", iso: "GB", heightM: 1296, region: "Cairngorms", heightFt: 4250, difficulty: "challenging", photo: { url: "https://upload.wikimedia.org/x/500px-B.jpg", thumb: "https://upload.wikimedia.org/x/500px-B.jpg" } });
+  assert.equal(rows[1].region, undefined);
+  assert.equal(readIndex([{ id: "A-1", name: "A", iso: "A", heightM: 1 }, { name: "no id" }]).length, 1);
+  assert.deepEqual(readIndex({ v: 3 }), []);
+});

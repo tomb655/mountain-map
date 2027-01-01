@@ -469,3 +469,68 @@ test("the map can switch to satellite and back, and remembers it", async ({ page
   await page.getByRole("button", { name: "Switch to the topographic map" }).click();
   await expect(page.locator("img.leaflet-tile[src*='opentopomap']").first()).toBeAttached();
 });
+
+test("a peak with no mapped route says so in one line instead of a column of Unknown", async ({ page }) => {
+  await page.goto("/#/PE/PE-osm806210817");
+  await expect(page.locator("#panel-title")).toHaveText("Yerupajá");
+  await expect(page.locator(".no-route")).toContainText("No known route");
+  await expect(page.locator(".facts.route")).toHaveCount(0);
+  await page.goto("/#/GB/GB-278");
+  await expect(page.locator(".facts.route")).toBeVisible();
+  await expect(page.locator(".no-route")).toHaveCount(0);
+});
+
+test.describe(() => {
+  test.use({ serviceWorkers: "block" }); // the data file is changed as it loads
+  test("peaks checked by the site owner show a Checked label and can be filtered to", async ({ page }) => {
+    await page.route(/\/data\/SI\.json$/, async (r) => {
+      const res = await r.fetch();
+      const json = await res.json();
+      for (const m of json) if (m.name === "Triglav") m.checkedOn = "2027-01-05";
+      await r.fulfill({ response: res, json });
+    });
+    await page.goto("/#/SI?checked=1");
+    await page.locator("#filters-btn").click();
+    await expect(page.locator("#filters-summary")).toHaveText(/^Showing 1 of /);
+    await expect(page.locator("#f-checked-note")).toHaveText("1 route in this country checked so far.");
+    await page.locator("#list-btn").click();
+    await page.locator("#list-items button").first().click();
+    await expect(page.locator("#panel-title")).toHaveText("Triglav");
+    await expect(page.locator(".source.verified")).toHaveText("✓ Checked");
+    await expect(page.locator(".source.verified")).toHaveAttribute("title", /5 January 2027/);
+  });
+});
+
+test("browse by range: pick a range to list just its peaks and frame them on the map", async ({ page }) => {
+  await page.goto("/#/GB");
+  await expect(page.locator("#status")).toContainText("United Kingdom");
+  await page.locator("#list-btn").click();
+  await page.waitForTimeout(600); // let the country's own framing finish
+  const sel = page.getByLabel("Range");
+  await expect(sel.locator("option").first()).toHaveText(/^All ranges \(\d+\)$/);
+  const zoomBefore = await page.evaluate(() => (window as never as { mountainMap: { map: { getZoom(): number } } }).mountainMap.map.getZoom());
+  await sel.selectOption("Cairngorms");
+  await expect(page.locator("#list-items .rg").first()).toHaveText("Cairngorms");
+  const regions = await page.locator("#list-items .rg").allTextContents();
+  expect(new Set(regions)).toEqual(new Set(["Cairngorms"]));
+  await expect.poll(() => page.evaluate(() => (window as never as { mountainMap: { map: { getZoom(): number } } }).mountainMap.map.getZoom())).toBeGreaterThan(zoomBefore);
+  await sel.selectOption("");
+  await expect(page.locator("#list-count")).toHaveText(/^[\d,]+ peaks$/);
+});
+
+test("@phone the satellite switch sits where the map shows, and the checking bar moves into the peak sheet", async ({ page }) => {
+  await page.goto("/");
+  const toggle = page.locator("#base-toggle");
+  await expect(toggle).toBeVisible();
+  const world = await toggle.boundingBox();
+  expect(world!.y).toBeLessThan(200); // top right, not behind the bottom card
+  await toggle.click();
+  await expect(page.locator("body")).toHaveClass(/satellite/);
+  await expect(toggle).toHaveAttribute("aria-label", "Switch to the topographic map");
+
+  await page.goto("/?review#/GB/GB-278");
+  await expect(page.locator("#panel-title")).toHaveText(/Ben Nevis/);
+  await expect(page.locator("#panel > #review")).toBeVisible();
+  await page.locator("#panel-close").click();
+  await expect(page.locator("body > #review")).toBeVisible();
+});

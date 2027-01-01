@@ -15,7 +15,7 @@ import { renderClimbs, climbsPicture, type ClimbsView } from "./climbs";
 import { tripEntries, inTrip, toggleTrip, removeFromTrip, moveInTrip, clearTrip, setTrip, entriesFor, tripHash, renderTrip, type TripEntry } from "./trip";
 import { initList, setListData, refreshList, setActive, orderedPeaks, focusNearest, showNearest } from "./list";
 import { countryFor } from "./nearme";
-import { esc, normalise, distanceKm, miniPhoto, downloadFile, ruleText } from "./util";
+import { esc, normalise, distanceKm, miniPhoto, downloadFile, ruleText, readIndex } from "./util";
 import { forecastSection, loadForecast } from "./forecast";
 import { areaOf, AREA_ORDER } from "./continents";
 import { height, distance } from "./units";
@@ -439,15 +439,20 @@ const norm = (s: string) => {
 async function ensureSearchIndex() {
   if (indexTried) return;
   indexTried = true;
-  try {
-    const res = await fetch(`${import.meta.env.BASE_URL}data/index.json`);
-    const type = res.headers.get("content-type") ?? "";
-    if (res.ok && type.includes("json")) {
-      const rows = (await res.json()) as IndexRow[];
-      if (Array.isArray(rows) && rows.length) peakIndex = rows.filter((r) => r && r.id && r.name && r.iso);
+  // The compact index (index.v2.json: columns and rows) if the data has it, else the original list of objects.
+  for (const file of ["index.v2.json", "index.json"]) {
+    try {
+      const res = await fetch(`${import.meta.env.BASE_URL}data/${file}`);
+      const type = res.headers.get("content-type") ?? "";
+      if (!res.ok || !type.includes("json")) continue;
+      const rows = readIndex(await res.json());
+      if (rows.length) {
+        peakIndex = rows;
+        return;
+      }
+    } catch {
+      /* try the next, or fall back to loaded countries */
     }
-  } catch {
-    /* no index: fall back to loaded countries */
   }
 }
 
@@ -563,6 +568,54 @@ const isPhone = () => window.matchMedia("(max-width: 720px)").matches;
 const panelEl = document.getElementById("panel")!;
 const listEl = document.getElementById("list")!;
 
+// Phone only: the map/satellite switch floats at the top right of the part of the map that shows, just
+// below the toolbar (and the country card when it is at the top), and hides when a sheet leaves no room.
+// Desktop keeps it at the bottom left, placed by Leaflet.
+function placeBaseToggle() {
+  const b = document.getElementById("base-toggle");
+  if (!b) return;
+  if (!isPhone()) {
+    b.style.top = "";
+    b.style.visibility = "";
+    return;
+  }
+  const bottomOf = (el: Element | null) => (el && (el as HTMLElement).offsetWidth ? el.getBoundingClientRect().bottom : 0);
+  const status = document.getElementById("status");
+  const statusBox = status?.getBoundingClientRect();
+  const statusOnTop = statusBox && statusBox.height && statusBox.top < window.innerHeight / 2;
+  const top = Math.max(bottomOf(document.getElementById("toolbar")), statusOnTop ? statusBox.bottom : 0) + 10;
+  // The highest top edge of anything covering the lower part of the screen (sheets, the bottom card).
+  let floor = window.innerHeight;
+  for (const el of [panelEl, listEl, document.getElementById("trip"), statusOnTop ? null : status]) {
+    if (!el || !(el as HTMLElement).offsetWidth) continue;
+    const r = el.getBoundingClientRect();
+    if (r.top < window.innerHeight && r.bottom > 0) floor = Math.min(floor, r.top);
+  }
+  b.style.top = `${Math.round(top)}px`;
+  b.style.visibility = floor - top >= 52 ? "" : "hidden";
+}
+{
+  let queued = false;
+  const queue = () => {
+    if (queued) return;
+    queued = true;
+    requestAnimationFrame(() => {
+      queued = false;
+      placeBaseToggle();
+    });
+  };
+  const watched = ["toolbar", "status", "panel", "list", "trip"].map((id) => document.getElementById(id)).filter(Boolean) as HTMLElement[];
+  const ro = new ResizeObserver(queue);
+  const mo = new MutationObserver(queue);
+  for (const el of watched) {
+    ro.observe(el);
+    mo.observe(el, { attributes: true, attributeFilter: ["class", "hidden", "style"] });
+  }
+  document.addEventListener("transitionend", queue);
+  window.addEventListener("resize", queue);
+  queue();
+}
+
 /** Space taken by the toolbar, list and panel, so fits and flights land in the part of the map you can see. */
 function viewPadding(): { paddingTopLeft: L.PointTuple; paddingBottomRight: L.PointTuple } {
   let top = (document.getElementById("toolbar")?.offsetHeight ?? 0) + 24;
@@ -602,6 +655,7 @@ initList({
   },
   getBounds: () => (currentIso ? map.getBounds() : null),
   extraRow: (m) => (isClimbed(m.id) ? `<span class="tick" title="Climbed" aria-hidden="true">✓</span><span class="sr-only">, climbed</span>` : ""),
+  onRange: (peaks) => map.fitBounds(L.latLngBounds(peaks.map((m) => [m.lat, m.lon] as L.LatLngTuple)), { ...viewPadding(), maxZoom: 12 }),
 });
 map.on("moveend", () => {
   if (currentIso) refreshList();

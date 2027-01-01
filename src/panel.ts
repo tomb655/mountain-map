@@ -1,7 +1,7 @@
 import { startByText } from "./daylight";
 import type { Mountain, Link } from "./types";
 import { DIFFICULTY_LABEL, DIFFICULTY_NAME, GEAR_NAME } from "./icons";
-import { esc, thumbUrl } from "./util";
+import { esc, thumbUrl, isChecked } from "./util";
 import { getUnits, setUnits, heightBoth, distance, climb } from "./units";
 import { makeSheet } from "./sheet";
 import { profileHtml } from "./profile";
@@ -109,6 +109,10 @@ function photoHtml(m: Mountain) {
 }
 
 
+function noRouteHtml(r: Mountain["normalRoute"]) {
+  return `<p class="no-route" lang="en">${esc(r.description || "No mapped path reaches this summit, so there's no route to show yet. Check a local guidebook or hut warden.")}</p>`;
+}
+
 const NOT_DRAFTED = `<span class="missing">Not drafted yet</span>`;
 const UNKNOWN = `<span class="missing">Unknown</span>`;
 
@@ -136,16 +140,32 @@ export function openPanel(m: Mountain, ctx: PanelContext, opts: { focus?: boolea
     ? `<span class="badge ${diff}" title="${esc(DIFFICULTY_LABEL[diff])}">${DIFFICULTY_NAME[diff]}</span>`
     : `<span class="badge none">not rated</span>`;
   const source =
-    m.contentSource === "verified"
-      ? `<span class="source verified">Verified</span>`
+    isChecked(m)
+      ? `<span class="source verified" title="${esc(m.checkedOn ? `Route checked by the site owner on ${new Date(m.checkedOn).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}` : "Route checked by the site owner")}">✓ Checked</span>`
       : m.contentSource === "ai-drafted"
         ? ""
         : m.contentSource === "generated"
           ? `<span class="source generated">Estimated from map data</span>`
           : `<span class="source none">No description yet</span>`;
   const est = new Set<string>(m.estimated ?? []);
+  // Nothing at all to say about the route (remote peaks with no mapped path): one clear line, not a column of "Unknown".
+  const noRoute = !r.start && !r.parking && r.distanceKm == null && r.ascentM == null && !r.typicalHours && !m.route?.line?.length;
   const startBy = startByText(m);
   const approx = (key: string, text: string | null) => (text != null && est.has(key) ? `≈ ${text}` : text);
+  const routeFacts = `
+            <dl class="facts route">
+        ${fact("Start", r.start)}
+        ${fact("Parking", r.parking)}
+        ${fact("Distance", approx("distanceKm", r.distanceKm != null ? distance(r.distanceKm) : null))}
+        ${fact("Ascent", approx("ascentM", r.ascentM != null ? climb(r.ascentM) : null))}
+        ${fact("Typical time", approx("typicalHours", formatHours(r.typicalHours)))}
+        ${startBy ? fact("Start by today", startBy) : ""}
+      </dl>
+      ${est.size && m.contentSource !== "generated" ? `<p class="estimate-note">≈ Estimated: ${esc(m.estimateBasis)}, from OpenStreetMap paths and Copernicus elevation data. The written route below may differ.</p>` : ""}
+      ${est.size && m.contentSource === "generated" ? `<p class="estimate-note">≈ Estimated: ${esc(m.estimateBasis)}, from OpenStreetMap paths and Copernicus elevation data.</p>` : ""}
+      ${routeMapHtml(m.route?.line)}
+      ${profileHtml(m.route?.line)}
+      ${para(r.description)}`;
   const disclaimer =
     m.contentSource === "generated"
       ? "No one has written up this mountain yet. Its route, time and difficulty are worked out automatically from OpenStreetMap paths, elevation data and route grades listed on Camptocamp, and may be badly wrong. Check a current guidebook, map and mountain forecast before you go."
@@ -218,19 +238,7 @@ export function openPanel(m: Mountain, ctx: PanelContext, opts: { focus?: boolea
 
     <section>
       <h3>Normal route</h3>
-      <dl class="facts route">
-        ${fact("Start", r.start)}
-        ${fact("Parking", r.parking)}
-        ${fact("Distance", approx("distanceKm", r.distanceKm != null ? distance(r.distanceKm) : null))}
-        ${fact("Ascent", approx("ascentM", r.ascentM != null ? climb(r.ascentM) : null))}
-        ${fact("Typical time", approx("typicalHours", formatHours(r.typicalHours)))}
-        ${startBy ? fact("Start by today", startBy) : ""}
-      </dl>
-      ${est.size && m.contentSource !== "generated" ? `<p class="estimate-note">≈ Estimated: ${esc(m.estimateBasis)}, from OpenStreetMap paths and Copernicus elevation data. The written route below may differ.</p>` : ""}
-      ${est.size && m.contentSource === "generated" ? `<p class="estimate-note">≈ Estimated: ${esc(m.estimateBasis)}, from OpenStreetMap paths and Copernicus elevation data.</p>` : ""}
-      ${routeMapHtml(m.route?.line)}
-      ${profileHtml(m.route?.line)}
-      ${para(r.description)}
+      ${noRoute ? noRouteHtml(r) : routeFacts}
     </section>
 
     <section>

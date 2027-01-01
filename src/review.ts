@@ -50,7 +50,7 @@ export function initReview(api: ReviewApi) {
   const list = () => queue(api.peaks(), scope);
   const nextUnchecked = (from: number, dir: 1 | -1) => {
     const q = list();
-    for (let i = from + dir; i >= 0 && i < q.length; i += dir) if (!verdicts[q[i].id]) return q[i];
+    for (let i = from + dir; i >= 0 && i < q.length; i += dir) if (!verdicts[q[i].id] && !q[i].checkedOn) return q[i];
     return null;
   };
 
@@ -58,7 +58,8 @@ export function initReview(api: ReviewApi) {
     const iso = api.iso();
     const q = list();
     const m = api.peak();
-    const done = q.filter((p) => verdicts[p.id]).length;
+    // Peaks already recorded as checked in the data count as done.
+    const done = q.filter((p) => verdicts[p.id] || p.checkedOn).length;
     const fixes = q.filter((p) => verdicts[p.id] && !verdicts[p.id].ok).length;
     const idx = m ? q.findIndex((p) => p.id === m.id) : -1;
     const v = m ? verdicts[m.id] : undefined;
@@ -148,6 +149,22 @@ export function initReview(api: ReviewApi) {
       render();
     }
   });
-  document.addEventListener("mm:change", render);
+  // On a phone the floating bar would cover the toolbar and the peak's sheet, so while a peak is open it
+  // sits inside the sheet, above the peak's details. Desktop keeps the floating bar.
+  const phone = matchMedia("(max-width: 720px)");
+  const place = () => {
+    if (!bar.isConnected && !document.body.classList.contains("reviewing")) return; // stopped
+    const panel = document.getElementById("panel");
+    const body = document.getElementById("panel-body");
+    if (phone.matches && api.peak() && panel && body) {
+      if (bar.nextElementSibling !== body) panel.insertBefore(bar, body);
+    } else if (bar.parentElement !== document.body) document.body.append(bar);
+  };
+  phone.addEventListener("change", place);
+  document.addEventListener("mm:change", () => {
+    place();
+    render();
+  });
+  place();
   render();
 }

@@ -2,7 +2,7 @@
 // Difficulty, gear and route choices are remembered between visits; the height band is per country.
 import { DIFFICULTIES, GEAR_KEYS, type Difficulty, type GearKey, type Mountain } from "./types";
 import { DIFFICULTY_LABEL, DIFFICULTY_NAME, GEAR_NAME } from "./icons";
-import { maxHoursOf } from "./util";
+import { maxHoursOf, isChecked } from "./util";
 import { climb as climbText, distance as distanceText } from "./units";
 import { WEATHER_DAYS, GOOD, dateOf, weatherChoices, weatherGood, loadWeather, type WeatherDay } from "./weather";
 export { maxHoursOf };
@@ -20,6 +20,7 @@ interface State {
   gear: Record<GearKey, boolean>;
   written: boolean;
   estimated: boolean;
+  checked: boolean;
   minM: number; // 0 = no lower limit
   maxM: number; // 0 = no upper limit
   hours: number; // longest typical time there and back, 0 = any
@@ -45,6 +46,7 @@ function defaults(): State {
     gear: Object.fromEntries(GEAR_KEYS.map((k) => [k, true])) as Record<GearKey, boolean>,
     written: true,
     estimated: true,
+    checked: false,
     minM: 0,
     maxM: 0,
     hours: 0,
@@ -63,6 +65,7 @@ function load(): State {
     for (const k of GEAR_KEYS) if (typeof saved.gear?.[k] === "boolean") s.gear[k] = saved.gear[k];
     if (typeof saved.written === "boolean") s.written = saved.written;
     if (typeof saved.estimated === "boolean") s.estimated = saved.estimated;
+    if (typeof saved.checked === "boolean") s.checked = saved.checked;
     if (HOUR_LIMITS.includes(saved.hours)) s.hours = saved.hours;
     if (CLIMB_LIMITS.includes(saved.climb)) s.climb = saved.climb;
     if (DIST_LIMITS.includes(saved.dist)) s.dist = saved.dist;
@@ -77,8 +80,8 @@ function load(): State {
 const state = load();
 const save = () => {
   try {
-    const { diff, gear, written, estimated, hours, climb, dist, month, wx } = state;
-    localStorage.setItem(STORE_KEY, JSON.stringify({ diff, gear, written, estimated, hours, climb, dist, month, wx }));
+    const { diff, gear, written, estimated, checked, hours, climb, dist, month, wx } = state;
+    localStorage.setItem(STORE_KEY, JSON.stringify({ diff, gear, written, estimated, checked, hours, climb, dist, month, wx }));
   } catch {
     /* private mode */
   }
@@ -112,6 +115,7 @@ export function passes(m: Mountain): boolean {
   if (state.wx && weatherGood(m, dateOf(state.wx)) === false) return false;
   const estimated = m.contentSource === "generated" || m.contentSource === "none";
   if (estimated ? !state.estimated : !state.written) return false;
+  if (state.checked && !isChecked(m)) return false;
   return passesClimbed(m);
 }
 
@@ -122,6 +126,7 @@ function activeCount(): number {
     GEAR_KEYS.filter((k) => !state.gear[k]).length +
     (state.written ? 0 : 1) +
     (state.estimated ? 0 : 1) +
+    (state.checked ? 1 : 0) +
     (state.minM ? 1 : 0) +
     (state.maxM ? 1 : 0) +
     (state.hours ? 1 : 0) +
@@ -143,6 +148,7 @@ const minSel = document.getElementById("f-min") as HTMLSelectElement;
 const maxSel = document.getElementById("f-max") as HTMLSelectElement;
 const writtenCb = document.getElementById("f-written") as HTMLInputElement;
 const estimatedCb = document.getElementById("f-estimated") as HTMLInputElement;
+const checkedCb = document.getElementById("f-checked") as HTMLInputElement;
 const hoursSel = document.getElementById("f-hours") as HTMLSelectElement;
 const climbSel = document.getElementById("f-climb") as HTMLSelectElement;
 const distSel = document.getElementById("f-dist") as HTMLSelectElement;
@@ -169,6 +175,7 @@ function buildStatic() {
   ).join("");
   writtenCb.checked = state.written;
   estimatedCb.checked = state.estimated;
+  checkedCb.checked = state.checked;
   const thisMonth = new Date().getMonth() + 1;
   hoursSel.innerHTML =
     `<option value="0">Any length</option>` +
@@ -240,6 +247,12 @@ function refresh() {
     noClimb ? `${fmt(noClimb)} with no climb` : "",
     noDist ? `${fmt(noDist)} with no distance` : "",
   ].filter(Boolean);
+  const checkedHere = list.filter(isChecked).length;
+  document.getElementById("f-checked-note")!.textContent = !list.length
+    ? ""
+    : checkedHere
+      ? `${fmt(checkedHere)} ${checkedHere === 1 ? "route" : "routes"} in this country checked so far.`
+      : "No routes in this country have been checked yet.";
   document.getElementById("f-hours-note")!.textContent = [
     missing.length ? `Peaks ${missing.join(", ")} worked out yet are hidden.` : "",
     unavailable.length ? `${unavailable.join(" and ")} ${unavailable.length > 1 ? "aren't" : "isn't"} in this country's data yet, so ${unavailable.length > 1 ? "they don't" : "it doesn't"} hide any peaks.` : "",
@@ -341,6 +354,7 @@ export function initFilters(cb: () => void) {
     else if (t === monthSel) state.month = Number(monthSel.value);
     else if (t === wxSel) state.wx = wxSel.value as WeatherDay | "";
     else if (t === estimatedCb) state.estimated = estimatedCb.checked;
+    else if (t === checkedCb) state.checked = checkedCb.checked;
     else if (t === minSel || t === maxSel) {
       state.minM = Number(minSel.value);
       state.maxM = Number(maxSel.value);
@@ -410,6 +424,7 @@ export function resetFilters() {
  *   nogear=rope,crampons gear not carried
  *   min=2500&max=3500    height band in metres
  *   routes=written|estimated  only one kind of route information
+ *   checked=1                 only routes checked by the site owner
  */
 export function toParams(): URLSearchParams {
   const p = new URLSearchParams();
@@ -426,6 +441,7 @@ export function toParams(): URLSearchParams {
   if (state.wx) p.set("wx", state.wx);
   if (state.written !== state.estimated) p.set("routes", state.written ? "written" : state.estimated ? "estimated" : "none");
   else if (!state.written) p.set("routes", "none");
+  if (state.checked) p.set("checked", "1");
   return p;
 }
 
@@ -460,6 +476,7 @@ export function fromParams(p: URLSearchParams) {
   if (routes === "written") next.estimated = false;
   else if (routes === "estimated") next.written = false;
   else if (routes === "none") next.written = next.estimated = false;
+  next.checked = p.get("checked") === "1";
   Object.assign(state, next);
   if (JSON.stringify(state) === before) return;
   buildStatic();

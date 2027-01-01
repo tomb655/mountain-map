@@ -527,7 +527,10 @@ table.forecast td:last-child { white-space: nowrap; text-align: right; padding-r
 #review .rv-tag.ok { background: #dcfce7; color: #14532d; }
 #review .rv-tag.fix { background: #fee2e2; color: #7f1d1d; }
 @media (max-width: 720px) {
-  #review { left: 8px; right: 8px; bottom: auto; top: 60px; width: auto; }
+  /* No peak open: below the toolbar and status. A peak open: inside the sheet (see review.ts). */
+  #review { left: 8px; right: 60px; bottom: auto; top: 200px; width: auto; }
+  #panel #review { position: static; width: auto; margin: 0 12px 6px; box-shadow: none; border-width: 2px; flex: none; }
+  #panel #review textarea { min-height: 2.2em; }
 }
 @media print { #review { display: none; } }
 
@@ -542,3 +545,21 @@ table.forecast td:last-child { white-space: nowrap; text-align: right; padding-r
 .base-toggle { min-height: 34px; padding: 6px 10px; border: 2px solid rgba(0,0,0,.2); border-radius: 6px; background: #fff; background-clip: padding-box; color: var(--ink); font: 600 13px system-ui, sans-serif; cursor: pointer; }
 .base-toggle:hover { background: #f1f5f9; }
 @media print { .base-toggle { display: none; } }
+
+.no-route { margin: 6px 0 10px; padding: 8px 12px; background: #f1f5f9; border-left: 3px solid #94a3b8; border-radius: 6px; color: #334155; }
+.opt-line { display: flex; align-items: center; gap: 6px; margin-top: 6px; }
+.list-tools { flex-wrap: wrap; }
+#list-range-row { flex: 1 0 100%; min-width: 0; max-width: 100%; box-sizing: border-box; display: flex; align-items: center; gap: 6px; }
+#list-range-row[hidden] { display: none; }
+#list-range { flex: 1; min-width: 0; }
+
+/* Phone only: the map/satellite switch is a small round button on the right, clear of the bottom card. */
+@media (max-width: 720px) {
+  .base-toggle { position: fixed; right: 8px; top: 130px; width: 44px; height: 44px; min-height: 0; padding: 0; border-radius: 50%; font-size: 0; box-shadow: 0 1px 4px rgba(0,0,0,.3); }
+  .base-toggle::before { content: "🛰"; font-size: 20px; line-height: 40px; }
+  body.satellite .base-toggle::before { content: "🗺"; }
+}
+/* Phone only: a full-size touch target. */
+@media (max-width: 720px) {
+  #near-me { min-height: 44px; }
+}

@@ -69,6 +69,8 @@
               <label><input type="checkbox" id="f-written" checked /> Written route</label>
               <label><input type="checkbox" id="f-estimated" checked /> Estimated from map data <span class="swatch est"></span></label>
             </div>
+            <label class="opt-line"><input type="checkbox" id="f-checked" aria-describedby="f-checked-note" /> Only routes checked by the site owner</label>
+            <p class="hint" id="f-checked-note" aria-live="polite"></p>
           </fieldset>
           <fieldset>
             <legend>Climbed</legend>
@@ -106,6 +108,7 @@
       <div class="list-tools">
         <label>Sort by <select id="list-sort"></select></label>
         <label><input type="checkbox" id="list-inview" /> On the map only</label>
+        <label id="list-range-row" hidden>Range <select id="list-range"></select></label>
       </div>
       <p id="list-count" aria-live="polite"></p>
       <p id="list-keys" class="sr-only">One Tab stop: use the up and down arrow keys, Home and End to move through the peaks, and Enter to open one.</p>
