@@ -232,6 +232,10 @@ backBtn.addEventListener("click", backToWorld);
 
 initFilters(() => {
   if (currentIso) renderMarkers(mountainsByIso.get(currentIso) ?? []);
+  if (currentIso && !applyingRoute) {
+    const all = mountainsByIso.get(currentIso) ?? [];
+    announce(`${n(all.filter(passes).length)} of ${n(all.length)} peaks shown`);
+  }
   refreshList();
   syncUrl("replace");
 });
@@ -296,7 +300,7 @@ function updateResults() {
   }
   const rank = (name: string) => (norm(name).startsWith(q) ? 0 : 1);
   const countries: Hit[] = configs
-    .filter((c) => norm(c.name).includes(q))
+    .filter((c) => ` ${norm(c.name)}`.includes(` ${q}`))
     .sort((a, b) => rank(a.name) - rank(b.name))
     .slice(0, 3)
     .map((c) => ({ kind: "country", iso: c.iso, name: c.name }));
@@ -465,6 +469,7 @@ function climbedControl(m: Mountain): string {
 document.getElementById("panel-body")!.addEventListener("click", (e) => {
   if (!currentPeak || (e.target as HTMLElement).id !== "climb-toggle") return;
   setClimbed(currentPeak, !isClimbed(currentPeak.id));
+  announce(isClimbed(currentPeak.id) ? `${currentPeak.name} marked as climbed` : `${currentPeak.name} removed from your climbed list`);
   showPeak(currentPeak, { push: false, keepScroll: true });
   document.getElementById("climb-toggle")?.focus();
 });
@@ -620,7 +625,19 @@ function setStatus(text: string) {
 }
 
 let flash: { text: string; until: number } | null = null;
+/** Screen-reader announcement, spoken once things settle (the visual status line is not a live region). */
+let announceTimer = 0;
+function announce(text: string) {
+  clearTimeout(announceTimer);
+  announceTimer = window.setTimeout(() => {
+    const el = document.getElementById("announcer")!;
+    el.textContent = "";
+    requestAnimationFrame(() => (el.textContent = text));
+  }, 700);
+}
+
 function flashStatus(text: string) {
+  announce(text);
   flash = { text, until: Date.now() + 6000 };
   renderStatus();
   setTimeout(renderStatus, 6100);
