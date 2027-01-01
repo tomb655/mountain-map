@@ -18,7 +18,10 @@ import { esc, normalise, distanceKm } from "./util";
 import { forecastSection, loadForecast } from "./forecast";
 import { areaOf, AREA_ORDER } from "./continents";
 import { height, distance } from "./units";
+import { initI18n } from "./i18n";
 import { isClimbed, climbedEntry, setClimbed, setClimbedDate, climbedCount, climbedInCountry, climbedEntries, totalClimbed } from "./climbed";
+
+initI18n(); // before anything draws: swaps interface text when German, French or Italian is chosen
 
 const configs = countryConfigs as CountryConfig[];
 const configByIso = new Map(configs.map((c) => [c.iso, c]));

@@ -82,7 +82,7 @@ function list(items: string[] | undefined) {
 }
 
 function para(text: string | undefined) {
-  return text ? `<p>${esc(text)}</p>` : `<p>${NOT_DRAFTED}</p>`;
+  return text ? `<p lang="en">${esc(text)}</p>` : `<p>${NOT_DRAFTED}</p>`;
 }
 
 function fact(label: string, value: string | number | null | undefined, suffix = "") {

@@ -227,3 +227,19 @@ test("your climbs: totals, progress by country, recent climbs and a picture", as
   const [download] = await Promise.all([page.waitForEvent("download"), page.getByRole("button", { name: "Share as picture" }).click()]);
   expect(download.suggestedFilename()).toBe("my-climbs.png");
 });
+
+test("the interface can be switched to German; route text stays English", async ({ page }) => {
+  await page.goto("/");
+  await page.locator("#lang").selectOption("de");
+  await expect(page.locator("#back")).toHaveText(/Zurück zur Welt/);
+  await expect(page.locator("html")).toHaveAttribute("lang", "de");
+  await expect(page.locator("#lang-note")).toBeVisible();
+  await expect(page.locator("#search")).toHaveAttribute("placeholder", "Berge suchen…");
+  await page.goto("/#/CH/CH-osm365064161");
+  await expect(page.getByRole("heading", { name: "Normalweg" })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Link kopieren" })).toBeVisible();
+  await expect(page.locator("#panel p[lang=en]").first()).toContainText(/the/);
+  await page.locator("#filters-btn").click();
+  await expect(page.locator("#filters legend").first()).toHaveText("Schwierigkeit (Sommer)");
+  await expect(page.locator("#filters-done")).toHaveText(/Gipfel zeigen/);
+});

@@ -32,7 +32,7 @@ test("country view: back button, list rows and filter options have clear names",
 
 test("search results and the peak panel are named", async ({ page }) => {
   await page.goto("/");
-  await page.getByRole("combobox").fill("matterhorn");
+  await page.getByRole("combobox", { name: "Search mountains and countries" }).fill("matterhorn");
   await expect(page.getByRole("option", { name: spoken("Matterhorn, Pennine Alps, Switzerland, 4,478 m, Technical") })).toBeVisible();
   await page.goto("/#/CH/CH-osm365064161");
   await expect(page.getByRole("complementary", { name: "Breithorn Westgipfel" })).toBeVisible();
