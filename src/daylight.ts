@@ -36,7 +36,8 @@ const ZONES: Record<string, string> = {
   PL: "Europe/Warsaw", NO: "Europe/Oslo", SE: "Europe/Stockholm", BG: "Europe/Sofia", GR: "Europe/Athens", RO: "Europe/Bucharest",
   UA: "Europe/Kyiv", TR: "Europe/Istanbul", RU: "Europe/Moscow", GE: "Asia/Tbilisi", AM: "Asia/Yerevan", AZ: "Asia/Baku",
   IR: "Asia/Tehran", PK: "Asia/Karachi", NP: "Asia/Kathmandu", KG: "Asia/Bishkek", TJ: "Asia/Dushanbe", KE: "Africa/Nairobi",
-  TZ: "Africa/Dar_es_Salaam",
+  TZ: "Africa/Dar_es_Salaam", PE: "America/Lima", BO: "America/La_Paz", EC: "America/Guayaquil", CL: "America/Santiago",
+  AR: "America/Argentina/Mendoza",
 };
 export function zoneFor(m: Pick<Mountain, "id" | "lon">): string | undefined {
   const iso = m.id.split("-")[0];
