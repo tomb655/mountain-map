@@ -86,13 +86,22 @@ Second batch, after an accessibility (WCAG 2.1 AA) and responsive audit with 42 
 - [x] Nearby peaks in the panel; list sort by distance from you (browser location, asked on demand, never stored)
 - [x] Phone bottom sheets drag between heights, or down to close (`src/sheet.ts`)
 
+Third batch (branch `claude/next-round`):
+
+- [x] Filter changes only add and remove the difference in markers (Italy: 20-60 ms); loading progress for big countries
+- [x] Phones: full-screen filters with a live "Show N peaks" button
+- [x] Markers carry 1-5 dots for difficulty, not colour alone; the key uses the same drawing
+- [x] Summit forecast in the panel (Open-Meteo, free, no key; `src/forecast.ts`)
+- [x] `npm test`: Node's built-in runner, no new packages (`tests/`); includes a data-contract check of `public/data`
+- [x] The peak list is one Tab stop with arrow-key movement (it was one stop per peak)
+- [x] World view fits the countries with data, beside the card
+
 Still to do:
 
-- [ ] Full-screen filters on phones with a sticky "Show N peaks" button
-- [ ] Difficulty shown by more than colour on the map itself (e.g. a small mark per level), for colour-blind users; today the key, tooltips, list and panel carry the words
+- [ ] Listen through with a real screen reader (VoiceOver/NVDA). Names, roles and focus order are checked by script, not by ear
+- [ ] Browser tests (open a country, filter, open a peak, share a link): needs Playwright, a large dev dependency, so ask first
+- [ ] Markers in a sensible keyboard order (Leaflet tabs through them in DOM order); the list is the keyboard route for now
 - [ ] Split large country files into a light map file plus per-peak details (Italy is 7.2 MB, Austria 6.4 MB); needs the data build
-- [ ] Only rebuild markers when the filtered set actually changes
-- [ ] World view: fit the initial view to the countries with data, beside the card
 - [ ] Offline use for the open country; elevation profiles (needs route geometry); photos
 
 ## Requests for the data build
