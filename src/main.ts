@@ -329,7 +329,8 @@ const listEl = document.getElementById("list")!;
 /** Space taken by the toolbar, list and panel, so fits and flights land in the part of the map you can see. */
 function viewPadding(): { paddingTopLeft: L.PointTuple; paddingBottomRight: L.PointTuple } {
   let top = (document.getElementById("toolbar")?.offsetHeight ?? 0) + 24;
-  const listOpen = !listEl.hidden && currentIso !== null;
+  // offsetWidth, not .hidden: on tablets CSS hides the list while a peak is open.
+  const listOpen = listEl.offsetWidth > 0 && currentIso !== null;
   const panelOpen = panelEl.classList.contains("open");
   if (isPhone()) {
     top += statusEl.offsetHeight + 8;

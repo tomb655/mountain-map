@@ -254,6 +254,18 @@ body.in-country #legend { display: flex; flex-wrap: wrap; }
 .links a { color: #1d4ed8; }
 .panel-foot { margin-top: 20px; font-size: 12px; color: var(--muted); }
 
+/* ---------- Tablet and small laptop ---------- */
+/* Not enough room for the list and the panel side by side: the open peak wins, and the list comes
+   back when the panel closes. */
+@media (min-width: 721px) and (max-width: 1100px) {
+  :root { --panel-w: 380px; }
+  body.panel-open.list-open #list { display: none; }
+  body.panel-open.list-open .leaflet-bottom.leaflet-left, body.panel-open.list-open #status { margin-left: 0; }
+  body.panel-open.list-open #status { max-width: calc(100vw - var(--panel-w) - 80px); }
+  body.panel-open .brand { display: none; }
+  body.panel-open .search-wrap input { width: 180px; }
+}
+
 /* ---------- Mobile ---------- */
 @media (max-width: 720px) {
   #toolbar { top: 8px; left: 8px; right: 8px; gap: 6px; }
