@@ -1784,5 +1784,165 @@
     "notes": "Named OpenStreetMap peaks of at least 1,500 m with at least 100 m prominence (Pico in the Azores, Madeira, Serra da Estrela, Peneda-Gerês), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
     "borderToleranceKm": 3
+  },
+  {
+    "iso": "AZ",
+    "name": "Azerbaijan",
+    "minHeightFt": null,
+    "minHeightM": 3000,
+    "minProminenceM": 150,
+    "source": "overpass",
+    "sourceOptions": {
+      "prominence": "dem",
+      "demResolution": 90,
+      "nameTags": [
+        "name:en",
+        "name:az",
+        "name"
+      ],
+      "regions": [
+        {
+          "name": "Greater Caucasus",
+          "minLat": 40.8
+        },
+        {
+          "name": "Lesser Caucasus and Nakhchivan"
+        }
+      ],
+      "wikiFallback": "az",
+      "transliterate": "ru"
+    },
+    "notes": "Named OpenStreetMap peaks of at least 3,000 m with at least 150 m prominence in the Greater and Lesser Caucasus (Bazardüzü, Shahdagh, Tufandag), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
+    "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
+    "borderToleranceKm": 5
+  },
+  {
+    "iso": "MA",
+    "name": "Morocco",
+    "minHeightFt": null,
+    "minHeightM": 3000,
+    "minProminenceM": 150,
+    "source": "overpass",
+    "sourceOptions": {
+      "prominence": "dem",
+      "demResolution": 90,
+      "nameTags": [
+        "name:en",
+        "name:fr",
+        "name:ber-Latn",
+        "name"
+      ],
+      "regions": [
+        {
+          "name": "Toubkal massif",
+          "minLat": 30.9,
+          "maxLat": 31.2,
+          "minLon": -8.1,
+          "maxLon": -7.7
+        },
+        {
+          "name": "M'Goun massif",
+          "minLat": 31.3,
+          "maxLat": 31.7,
+          "minLon": -6.8,
+          "maxLon": -6.0
+        },
+        {
+          "name": "Jbel Siroua and the Anti-Atlas",
+          "maxLat": 30.9
+        },
+        {
+          "name": "Middle Atlas",
+          "minLat": 32.5
+        },
+        {
+          "name": "High Atlas"
+        }
+      ],
+      "wikiFallback": "fr"
+    },
+    "notes": "Named OpenStreetMap peaks of at least 3,000 m with at least 150 m prominence in the Atlas mountains (Toubkal, M'Goun, Ayachi), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
+    "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
+    "borderToleranceKm": 5
+  },
+  {
+    "iso": "NP",
+    "name": "Nepal",
+    "minHeightFt": null,
+    "minHeightM": 6000,
+    "minProminenceM": 300,
+    "source": "overpass",
+    "sourceOptions": {
+      "prominence": "dem",
+      "demResolution": 90,
+      "nameTags": [
+        "name:en",
+        "name"
+      ],
+      "regions": [
+        {
+          "name": "Far West (Api, Saipal)",
+          "maxLon": 82.0
+        },
+        {
+          "name": "Dhaulagiri and Annapurna",
+          "maxLon": 84.5
+        },
+        {
+          "name": "Manaslu, Ganesh and Langtang",
+          "maxLon": 86.0
+        },
+        {
+          "name": "Rolwaling and Khumbu (Everest)",
+          "maxLon": 87.0
+        },
+        {
+          "name": "Makalu and Kangchenjunga"
+        }
+      ],
+      "wikiFallback": "ne"
+    },
+    "notes": "Named OpenStreetMap peaks of at least 6,000 m with at least 300 m prominence in the Nepal Himalaya (Everest, Kangchenjunga, Lhotse, Makalu, Annapurna...), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
+    "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
+    "borderToleranceKm": 5
+  },
+  {
+    "iso": "TZ",
+    "name": "Tanzania",
+    "minHeightFt": null,
+    "minHeightM": 3000,
+    "minProminenceM": 300,
+    "source": "overpass",
+    "sourceOptions": {
+      "prominence": "dem",
+      "demResolution": 90,
+      "nameTags": [
+        "name:en",
+        "name"
+      ],
+      "regions": [
+        {
+          "name": "Kilimanjaro",
+          "minLat": -3.3,
+          "maxLat": -2.8,
+          "minLon": 37.0,
+          "maxLon": 37.7
+        },
+        {
+          "name": "Meru (Arusha National Park)",
+          "minLat": -3.4,
+          "maxLat": -3.1,
+          "minLon": 36.6,
+          "maxLon": 37.0
+        },
+        {
+          "name": "Tanzanian highlands"
+        }
+      ],
+      "wikiFallback": "sw"
+    },
+    "notes": "Named OpenStreetMap peaks of at least 3,000 m with at least 300 m prominence (Kilimanjaro, Meru and the highlands), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
+    "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
+    "borderToleranceKm": 5
   }
 ]

@@ -39,6 +39,7 @@ Four countries are covered so far:
 | Russia (Caucasus only) | Named peaks of 3,000 m+ with 150 m+ prominence (Elbrus, Bezengi, Dombay, Dagestan) | 636 | OpenStreetMap, prominence from the Copernicus DEM, Camptocamp grades for 215 | 5 drafted (Elbrus west and east, Dykhtau, Koshtantau, Bazardüzü); the rest outlined. Other Russian mountains are not included |
 | Croatia | Named peaks of 1,500 m+ with 100 m+ prominence (Velebit, Dinara, Biokovo, Gorski Kotar) | 51 | OpenStreetMap, prominence from the Copernicus DEM | 3 drafted (Dinara, Sveti Jure, Vaganski vrh); the rest outlined |
 | Portugal | Named peaks of 1,500 m+ with 100 m+ prominence (Pico in the Azores, Madeira, Serra da Estrela, Peneda-Gerês) | 17 | OpenStreetMap, prominence from the Copernicus DEM | 3 drafted (Pico, Torre, Pico Ruivo); the rest outlined |
+| Azerbaijan | Named peaks of 3,000 m+ with 150 m+ prominence (Greater and Lesser Caucasus) | 69 | OpenStreetMap, prominence from the Copernicus DEM | 3 drafted (Bazardüzü, Şahdağ, Tufandağ); the rest outlined |
 
 Wherever a drafted entry has no distance, ascent or time, the panel shows an estimate, marked "≈". Mountains with no drafted entry get an outline worked out from map data, with an "Estimated from map data" badge. See "Route estimates" below.
 
