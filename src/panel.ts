@@ -1,12 +1,66 @@
 import type { Mountain } from "./types";
 import { DIFFICULTY_LABEL, DIFFICULTY_NAME, GEAR_NAME } from "./icons";
+import { esc } from "./util";
+import { getUnits, setUnits, heightBoth, distance, climb } from "./units";
 
 const panel = document.getElementById("panel") as HTMLElement;
 const body = document.getElementById("panel-body") as HTMLElement;
-document.getElementById("panel-close")!.addEventListener("click", () => closePanel());
+const nav = document.getElementById("panel-nav") as HTMLElement;
 
-const esc = (s: unknown) =>
-  String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
+export interface PanelContext {
+  attribution?: string;
+  /** Position in the list order, for previous/next. */
+  position?: { index: number; total: number };
+  /** Shareable link to this peak. */
+  shareUrl: string;
+  /** Extra HTML for the header (e.g. the climbed toggle). */
+  headerExtra?: string;
+}
+
+let handlers: { onClose: () => void; onStep: (delta: number) => void } = {
+  onClose: () => closePanel(),
+  onStep: () => undefined,
+};
+/** What the close and previous/next buttons do (main.ts also updates the URL). */
+export function setPanelHandlers(h: typeof handlers) {
+  handlers = h;
+}
+document.getElementById("panel-close")!.addEventListener("click", () => handlers.onClose());
+nav.addEventListener("click", (e) => {
+  const b = (e.target as HTMLElement).closest<HTMLButtonElement>("button[data-step]");
+  if (b && !b.disabled) handlers.onStep(Number(b.dataset.step));
+});
+
+// Quick actions: copy buttons and the units toggle.
+body.addEventListener("click", async (e) => {
+  const t = e.target as HTMLElement;
+  const copy = t.closest<HTMLButtonElement>("button[data-copy]");
+  if (copy) {
+    const text = copy.dataset.copy!;
+    const label = copy.textContent;
+    const share = copy.dataset.share === "1" && typeof navigator.share === "function" && window.matchMedia("(pointer: coarse)").matches;
+    try {
+      if (share) {
+        await navigator.share({ title: document.title, url: text });
+        return;
+      }
+      await navigator.clipboard.writeText(text);
+      copy.textContent = "Copied";
+    } catch {
+      copy.textContent = "Couldn't copy";
+    }
+    setTimeout(() => (copy.textContent = label), 1500);
+    return;
+  }
+  const u = t.closest<HTMLButtonElement>("button[data-units]");
+  if (u) setUnits(u.dataset.units as "metric" | "imperial");
+});
+
+/** The first link whose label matches, e.g. "Wikipedia" or the mountain forecast. */
+function findLink(m: Mountain, re: RegExp) {
+  return m.links?.find((l) => re.test(l.label));
+}
+
 
 const NOT_DRAFTED = `<span class="missing">Not drafted yet</span>`;
 const UNKNOWN = `<span class="missing">Unknown</span>`;
@@ -25,7 +79,10 @@ function fact(label: string, value: string | number | null | undefined, suffix =
   return `<div class="fact"><dt>${label}</dt><dd>${v}</dd></div>`;
 }
 
-export function openPanel(m: Mountain, attribution = "") {
+let lastFocus: HTMLElement | null = null;
+
+export function openPanel(m: Mountain, ctx: PanelContext, opts: { focus?: boolean; keepScroll?: boolean } = {}) {
+  const attribution = ctx.attribution ?? "";
   const r = m.normalRoute ?? ({} as Mountain["normalRoute"]);
   const diff = m.difficulty;
   const diffBadge = diff
@@ -46,21 +103,51 @@ export function openPanel(m: Mountain, attribution = "") {
       ? "No one has written up this mountain yet. Its route, time and difficulty are worked out automatically from OpenStreetMap paths, elevation data and route grades listed on Camptocamp, and may be badly wrong. Check a current guidebook, map and mountain forecast before you go."
       : "Route and gear info is AI-drafted and may be wrong. Check a current guidebook, map and mountain forecast before you go.";
 
+  const wiki = findLink(m, /^wikipedia$/i) ?? findLink(m, /wikipedia/i);
+  const forecast = findLink(m, /forecast|weather/i);
+  const coords = `${m.lat.toFixed(5)}, ${m.lon.toFixed(5)}`;
+  const osm = `https://www.openstreetmap.org/?mlat=${m.lat}&mlon=${m.lon}#map=15/${m.lat}/${m.lon}`;
+  const gmaps = `https://www.google.com/maps/search/?api=1&query=${m.lat},${m.lon}`;
+  const a = (href: string, label: string, cls = "") =>
+    `<a class="act${cls}" href="${esc(href)}" target="_blank" rel="noopener noreferrer">${label}</a>`;
+  const units = getUnits();
+
+  const pos = ctx.position;
+  nav.innerHTML = pos
+    ? `<button type="button" data-step="-1" ${pos.index <= 0 ? "disabled" : ""} aria-label="Previous peak" title="Previous peak (←)">‹</button>` +
+      `<span>${(pos.index + 1).toLocaleString("en-GB")} of ${pos.total.toLocaleString("en-GB")}</span>` +
+      `<button type="button" data-step="1" ${pos.index >= pos.total - 1 ? "disabled" : ""} aria-label="Next peak" title="Next peak (→)">›</button>`
+    : "";
+
   body.innerHTML = `
     <header class="panel-head">
-      <h2 id="panel-title">${esc(m.name)}</h2>
+      <h2 id="panel-title" tabindex="-1">${esc(m.name)}</h2>
       <p class="sub">${esc(m.region)}</p>
       <div class="badges">${diffBadge}${source}</div>
+      ${ctx.headerExtra ?? ""}
     </header>
+
+    <div class="actions" role="group" aria-label="Links and tools">
+      ${forecast ? a(forecast.url, "Mountain forecast", " primary") : ""}
+      ${wiki ? a(wiki.url, /search/i.test(wiki.label) ? "Search Wikipedia" : "Wikipedia") : ""}
+      ${a(osm, "OpenStreetMap")}
+      ${a(gmaps, "Google Maps")}
+      <button type="button" class="act" data-copy="${esc(coords)}" title="Copy ${esc(coords)}">Copy coordinates</button>
+      <button type="button" class="act" data-copy="${esc(ctx.shareUrl)}" data-share="1">Copy link</button>
+    </div>
 
     <div class="disclaimer" role="note">
       ${disclaimer}
     </div>
 
+    <div class="units" role="group" aria-label="Units">
+      <button type="button" data-units="metric" aria-pressed="${units === "metric"}">m / km</button>
+      <button type="button" data-units="imperial" aria-pressed="${units === "imperial"}">ft / mi</button>
+    </div>
     <dl class="facts">
-      ${fact("Height", `${m.heightM} m / ${m.heightFt.toLocaleString()} ft`)}
-      ${fact("Prominence", m.prominenceM, m.prominenceM != null ? " m" : "")}
-      ${fact("Summit", `${m.lat.toFixed(5)}, ${m.lon.toFixed(5)}`)}
+      ${fact("Height", heightBoth(m.heightM, m.heightFt))}
+      ${fact("Prominence", m.prominenceM != null ? climb(m.prominenceM) : null)}
+      ${fact("Summit", coords)}
       ${fact("Nearest town", m.nearestTown)}
     </dl>
 
@@ -79,8 +166,8 @@ export function openPanel(m: Mountain, attribution = "") {
       <dl class="facts route">
         ${fact("Start", r.start)}
         ${fact("Parking", r.parking)}
-        ${fact("Distance", approx("distanceKm", r.distanceKm != null ? `${r.distanceKm} km` : null))}
-        ${fact("Ascent", approx("ascentM", r.ascentM != null ? `${r.ascentM.toLocaleString("en-GB")} m` : null))}
+        ${fact("Distance", approx("distanceKm", r.distanceKm != null ? distance(r.distanceKm) : null))}
+        ${fact("Ascent", approx("ascentM", r.ascentM != null ? climb(r.ascentM) : null))}
         ${fact("Typical time", approx("typicalHours", formatHours(r.typicalHours)))}
       </dl>
       ${est.size && m.contentSource !== "generated" ? `<p class="estimate-note">≈ Estimated: ${esc(m.estimateBasis)}, from OpenStreetMap paths and Copernicus elevation data. The written route below may differ.</p>` : ""}
@@ -128,14 +215,37 @@ export function openPanel(m: Mountain, attribution = "") {
       ${m.lastUpdated ? `Content last updated ${esc(m.lastUpdated)}.` : ""}
     </footer>
   `;
+  const wasOpen = panel.classList.contains("open");
   panel.classList.add("open");
+  document.body.classList.add("panel-open");
   panel.setAttribute("aria-hidden", "false");
-  body.scrollTop = 0;
+  panel.inert = false;
+  if (!opts.keepScroll) body.scrollTop = 0;
+  if (opts.focus) {
+    if (!wasOpen && !panel.contains(document.activeElement)) lastFocus = document.activeElement as HTMLElement | null;
+    (body.querySelector("#panel-title") as HTMLElement).focus({ preventScroll: true });
+  }
 }
 
 export function closePanel() {
+  const hadFocus = panel.contains(document.activeElement);
   panel.classList.remove("open");
+  document.body.classList.remove("panel-open");
   panel.setAttribute("aria-hidden", "true");
+  panel.inert = true;
+  // Give focus back to where it was (e.g. the list row) rather than losing it with the panel.
+  if (hadFocus) {
+    // A list row may have been re-rendered since; find its replacement by peak id.
+    const id = lastFocus?.dataset.id;
+    const target = lastFocus?.isConnected
+      ? lastFocus
+      : id
+        ? document.querySelector<HTMLElement>(`#list-items button[data-id="${CSS.escape(id)}"]`)
+        : null;
+    if (target) target.focus({ preventScroll: true });
+    else (document.activeElement as HTMLElement | null)?.blur();
+  }
+  lastFocus = null;
 }
 
 // "6-8" -> "6-8 hours"; "6-8 (with Ben More)" -> "6-8 hours (with Ben More)". Values that already

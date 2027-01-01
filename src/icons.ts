@@ -40,8 +40,8 @@ const cache = new Map<string, L.DivIcon>();
  * Inline SVG peak (triangle with a snow cap), coloured by difficulty. Estimated peaks (outlined from
  * map data, not written up) are drawn paler with a dashed outline.
  */
-export function peakIcon(difficulty: Difficulty | null, estimated = false): L.DivIcon {
-  const key = `${difficulty ?? "none"}${estimated ? "-est" : ""}`;
+export function peakIcon(difficulty: Difficulty | null, estimated = false, climbed = false): L.DivIcon {
+  const key = `${difficulty ?? "none"}${estimated ? "-est" : ""}${climbed ? "-done" : ""}`;
   const hit = cache.get(key);
   if (hit) return hit;
   const fill = DIFFICULTY_COLOUR[difficulty ?? "none"];
@@ -49,10 +49,14 @@ export function peakIcon(difficulty: Difficulty | null, estimated = false): L.Di
     `<svg viewBox="0 0 24 22" width="22" height="20" aria-hidden="true">` +
     `<path d="M12 1.5 L22.5 20.5 H1.5 Z" fill="${fill}" fill-opacity="${estimated ? 0.55 : 1}" stroke="#111827" stroke-width="1.4" stroke-linejoin="round"${estimated ? ' stroke-dasharray="2.5 1.8"' : ""}/>` +
     `<path d="M12 1.5 L15.6 8 L13.6 7 L12 8.6 L10.2 7 L8.4 8 Z" fill="#fff" opacity="0.9"/>` +
+    // Climbed: a white disc with a green tick, top right.
+    (climbed
+      ? `<circle cx="19.5" cy="5.5" r="5" fill="#fff" stroke="#15803d" stroke-width="1.4"/><path d="M17.2 5.6 L19 7.4 L21.9 3.9" fill="none" stroke="#15803d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>`
+      : "") +
     `</svg>`;
   const icon = L.divIcon({
     html: svg,
-    className: `peak-icon peak-${difficulty ?? "none"}${estimated ? " peak-estimated" : ""}`,
+    className: `peak-icon peak-${difficulty ?? "none"}${estimated ? " peak-estimated" : ""}${climbed ? " peak-climbed" : ""}`,
     iconSize: [22, 20],
     iconAnchor: [11, 19],
     tooltipAnchor: [0, -6],

@@ -58,4 +58,8 @@ export interface CountryConfig {
   source: string;
   notes: string;
   attribution?: string;
+  /** Optional, from the data build: lets the world view show counts without loading each country. */
+  peakCount?: number;
+  /** Optional name for the set of peaks, e.g. "Munros and Furths", used in progress wording. */
+  groupName?: string;
 }
