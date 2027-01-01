@@ -68,7 +68,8 @@
         {
           "name": "Kamnik–Savinja Alps"
         }
-      ]
+      ],
+      "wikiFallback": "sl"
     },
     "notes": "Named OpenStreetMap peaks of at least 2,000 m with at least 150 m prominence. Heights and positions are OSM's; prominence is computed from the Copernicus 30 m DEM with OSM summit heights burned in (approximate, typically within a few tens of metres). 150 m rather than 100 m keeps the list to distinct mountains rather than every ridge tower, and duplicate OSM nodes on one summit are merged. Border summits shared with Austria or Italy are included. Regions are assigned by simple longitude/latitude boxes.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-30 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)"
@@ -322,9 +323,106 @@
       "nameTags": [
         "name:de",
         "name"
-      ]
+      ],
+      "wikiFallback": "de"
     },
     "notes": "Named OpenStreetMap peaks of at least 2,000 m with at least 100 m prominence, computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Summits on the borders (e.g. Monte Rosa, Matterhorn) are included; duplicate OSM nodes on one summit are merged. Regions are assigned by simple boxes and polygons and are approximate near range boundaries.",
+    "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
+    "borderToleranceKm": 5
+  },
+  {
+    "iso": "AT",
+    "name": "Austria",
+    "minHeightFt": null,
+    "minHeightM": 2000,
+    "minProminenceM": 100,
+    "source": "overpass",
+    "sourceOptions": {
+      "prominence": "dem",
+      "demResolution": 90,
+      "nameTags": [
+        "name:de",
+        "name"
+      ],
+      "regions": [
+        {
+          "name": "Rätikon, Silvretta and Verwall",
+          "maxLon": 10.45,
+          "maxLat": 47.18
+        },
+        {
+          "name": "Lechtal and Allgäu Alps",
+          "maxLon": 10.95,
+          "minLat": 47.15
+        },
+        {
+          "name": "Ötztal and Stubai Alps",
+          "minLon": 10.45,
+          "maxLon": 11.52,
+          "maxLat": 47.2
+        },
+        {
+          "name": "Karwendel, Wetterstein and Mieming",
+          "minLon": 10.95,
+          "maxLon": 11.95,
+          "minLat": 47.25
+        },
+        {
+          "name": "Zillertal Alps",
+          "minLon": 11.52,
+          "maxLon": 12.2,
+          "maxLat": 47.13
+        },
+        {
+          "name": "Tux and Kitzbühel Alps",
+          "minLon": 11.4,
+          "maxLon": 12.6,
+          "minLat": 47.13,
+          "maxLat": 47.38
+        },
+        {
+          "name": "Carnic Alps and Karawanks",
+          "maxLat": 46.72
+        },
+        {
+          "name": "Hohe Tauern",
+          "minLon": 12.1,
+          "maxLon": 13.6,
+          "minLat": 46.85,
+          "maxLat": 47.22
+        },
+        {
+          "name": "Lienz Dolomites and Gailtal Alps",
+          "minLon": 12.3,
+          "maxLon": 13.9,
+          "maxLat": 46.85
+        },
+        {
+          "name": "Northern Limestone Alps",
+          "minLon": 11.95,
+          "minLat": 47.38
+        },
+        {
+          "name": "Niedere Tauern",
+          "minLon": 13.4,
+          "maxLon": 15.2,
+          "minLat": 47.1,
+          "maxLat": 47.45
+        },
+        {
+          "name": "Gurktal Alps",
+          "minLon": 13.5,
+          "maxLon": 14.8,
+          "minLat": 46.72,
+          "maxLat": 47.1
+        },
+        {
+          "name": "Eastern Alps"
+        }
+      ],
+      "wikiFallback": "de"
+    },
+    "notes": "Named OpenStreetMap peaks of at least 2,000 m with at least 100 m prominence, computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Border summits (e.g. Großglockner's neighbours on the Italian border, the Silvretta crest) are included. Regions follow the main Alpine groups using simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
     "borderToleranceKm": 5
   }

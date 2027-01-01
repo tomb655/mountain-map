@@ -1,3 +1,4 @@
+import { pickNormalRoute, gradeOf } from "./camptocamp.js";
 // Applies route estimates from data/routes/<ISO>.json (made by scripts/estimate-routes.js) to built
 // mountains:
 //   - Drafted mountains: empty distance, ascent and typical-time fields are filled from the estimate,
@@ -56,8 +57,13 @@ function gearPreset(presets, diff, m) {
   return presets.alpinehike ?? presets.alps ?? Object.values(presets).find((v) => v && v.summer) ?? { summer: [], winter: [] };
 }
 
-export function applyEstimate(m, est, presets) {
-  if (!est || est.status !== "ok") return m;
+export function applyEstimate(m, est, presets, c2c) {
+  const pick = pickNormalRoute(c2c);
+  if (c2c?.url) m.links = [...(m.links ?? []), { label: pick ? `Routes on Camptocamp (${pick.n})` : "Camptocamp", url: c2c.url }];
+  if (!est || est.status !== "ok") {
+    if (pick && m.contentSource === "none") outlineFromCamptocamp(m, pick, presets);
+    return m;
+  }
   const r = m.normalRoute;
   const estimated = [];
   const distanceKm = est.distanceKm < 10 ? +est.distanceKm.toFixed(1) : Math.round(est.distanceKm);
@@ -67,7 +73,7 @@ export function applyEstimate(m, est, presets) {
   if (!r.typicalHours) (r.typicalHours = naismithHours(est.distanceKm, est.ascentM)), estimated.push("typicalHours");
 
   if (m.contentSource === "none") {
-    const [difficulty, reason] = difficultyFor(m, est);
+    const [difficulty, reason] = pick ? gradeOf(pick) : difficultyFor(m, est);
     const climb = Math.max(0, round(m.heightM - est.startElevationM, 10));
     const place = est.nearestPlace?.name;
     m.difficulty = difficulty;
@@ -82,15 +88,17 @@ export function applyEstimate(m, est, presets) {
     r.description =
       `Outline estimated from map data, not a described route. The shortest mapped route climbs about ${fmtNum(climb)} m over ${fmtNum(+est.oneWayKm.toFixed(1))} km from ${st} to the summit` +
       (est.offPathM > 100 ? `; the last ${fmtNum(round(est.offPathM, 50))} m are off any mapped path` : "") +
-      `. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go.`;
+      `. Return the same way.` +
+      (pick ? ` ${c2cSentence(pick)}` : "") +
+      ` Check a guidebook or local advice for the usual route and its current conditions before you go.`;
     const preset = gearPreset(presets, difficulty, m);
     m.gear = { summer: [...preset.summer], winter: [...preset.winter] };
-    if (est.viaFerrata) m.gear.summer.unshift("Via ferrata set (harness, lanyard with energy absorbers) and helmet");
+    if (est.viaFerrata || pick?.route.activities.includes("via_ferrata")) m.gear.summer.unshift("Via ferrata set (harness, lanyard with energy absorbers) and helmet");
     m.bestMonths = m.heightM >= 3000 ? ["Jul", "Aug", "Sep"] : m.heightM >= 2500 ? ["Jul", "Aug", "Sep"] : ["Jun", "Jul", "Aug", "Sep"];
     m.seasonNotes = "Snow can lie on high paths into July and return from October; check current conditions locally.";
     m.hazards = ["Afternoon thunderstorms in summer: start early", "Steep ground, and old snow patches into early summer"];
     if (m.heightM >= 3000 || difficulty === "technical") m.hazards.push("Glaciers and crevasses on some approaches above about 3,000 m");
-    if (est.maxSac >= 4) m.hazards.push("Exposed sections where a slip could be serious");
+    if (est.maxSac >= 4 || difficulty === "serious") m.hazards.push("Exposed sections where a slip could be serious");
     if (est.viaFerrata) m.hazards.push("Via ferrata: needs a via ferrata set and helmet");
     m.nearestTown = place ?? "";
     m.contentSource = "generated";
@@ -101,4 +109,34 @@ export function applyEstimate(m, est, presets) {
     m.estimateBasis = `Shortest mapped route from ${startText(est)}, out and back`;
   }
   return m;
+}
+
+function c2cSentence(pick) {
+  const r = pick.route;
+  const grade = r.hiking ?? r.alpine ?? r.viaFerrata;
+  return `Camptocamp lists ${pick.n} route${pick.n === 1 ? "" : "s"} on this summit; the easiest is "${r.title}"${grade ? ` (${grade}` : ""}${r.gainM ? `${grade ? ", " : " ("}${fmtNum(r.gainM)} m of ascent)` : grade ? ")" : ""}.`;
+}
+
+// For peaks with no mapped route to the summit but a graded route on Camptocamp.
+function outlineFromCamptocamp(m, pick, presets) {
+  const [difficulty, reason] = gradeOf(pick);
+  const r = pick.route;
+  m.difficulty = difficulty;
+  m.difficultyReason = reason;
+  m.summary = `${m.name} is a ${fmtNum(Math.round(m.heightM))} m peak in the ${m.region || "mountains"}` + (m.prominenceM != null ? `, with about ${fmtNum(m.prominenceM)} m of prominence.` : ".");
+  m.normalRoute.start = r.title ? `Start of the "${r.title}" route (see Camptocamp)` : "See Camptocamp";
+  if (r.gainM) {
+    m.normalRoute.ascentM = r.gainM;
+  }
+  m.normalRoute.description = `Outline from route data, not a described route. ${c2cSentence(pick)} See Camptocamp for the route's start, description and recent conditions reports.`;
+  const preset = gearPreset(presets, difficulty, m);
+  m.gear = { summer: [...preset.summer], winter: [...preset.winter] };
+  if (r.activities.includes("via_ferrata")) m.gear.summer.unshift("Via ferrata set (harness, lanyard with energy absorbers) and helmet");
+  m.bestMonths = m.heightM >= 2500 ? ["Jul", "Aug", "Sep"] : ["Jun", "Jul", "Aug", "Sep"];
+  m.seasonNotes = "Snow can lie on high paths into July and return from October; check current conditions locally.";
+  m.hazards = ["Afternoon thunderstorms in summer: start early", "Steep ground, and old snow patches into early summer"];
+  if (m.heightM >= 3000 || difficulty === "technical") m.hazards.push("Glaciers and crevasses on some approaches above about 3,000 m");
+  if (difficulty === "serious") m.hazards.push("Exposed sections where a slip could be serious");
+  m.contentSource = "generated";
+  m.lastUpdated = new Date().toISOString().slice(0, 10);
 }

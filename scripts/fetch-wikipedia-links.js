@@ -71,5 +71,20 @@ if (wanted.length && !process.argv.includes("--no-nearby")) {
   }
   console.log(`Nearby name+position matching added ${added} of ${wanted.length} unmatched summits.`);
 }
+// Local-language fallback (sourceOptions.wikiFallback, e.g. "de"): many Alpine peaks only have an
+// article in the local Wikipedia. Stored in the same file; the build labels them by language.
+const fb = cfg.sourceOptions?.wikiFallback;
+if (fb && cfg.source !== "dobih") {
+  const missing = points.filter((pt) => pt.wikidata && !out[pt.sourceId]);
+  let added = 0;
+  for (const chunk of chunks(missing, 150)) {
+    const values = chunk.map((pt) => `wd:${pt.wikidata}`).join(" ");
+    const rows = await sparql(`SELECT ?item ?article WHERE { VALUES ?item { ${values} }
+      ?article schema:about ?item ; schema:isPartOf <https://${fb}.wikipedia.org/> . }`);
+    const byQ = Object.fromEntries(rows.map((r) => [r.item.value.split("/").pop(), r.article.value]));
+    for (const pt of chunk) if (byQ[pt.wikidata]) (out[pt.sourceId] = byQ[pt.wikidata]), added++;
+  }
+  console.log(`Added ${added} ${fb}.wikipedia.org articles for summits without an English one.`);
+}
 writeJson(p("data/links", `${iso}.wikipedia.json`), out);
 console.log(`Found Wikipedia articles for ${Object.keys(out).length} of ${points.length} mountains.`);

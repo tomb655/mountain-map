@@ -1,0 +1,14 @@
+{
+  "_comment": "OSM peaks have no curated hill page, so the source page is the OSM node. GeoSphere Austria publishes the national mountain forecast; lawinen.report covers Tyrol, South Tyrol and Trentino avalanche bulletins.",
+  "sourcePage": {
+    "label": "OpenStreetMap peak",
+    "urlTemplate": "https://www.openstreetmap.org/node/{osmNodeId}"
+  },
+  "weatherAreas": {
+    "geosphere": {
+      "label": "GeoSphere Austria mountain weather",
+      "url": "https://www.geosphere.at/de/wetter/bergwetter"
+    }
+  },
+  "weatherDefault": ["geosphere"]
+}

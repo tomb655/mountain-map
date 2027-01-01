@@ -137,7 +137,21 @@ async function main() {
         failed++;
         continue;
       }
-      const route = cheapestRoute(g, snap.node);
+      // Lifts and railways that end near the summit (Snowdon, Säntis, the Cairngorm funicular) make
+      // the "route" a stroll from the top station, so ignore stations less than 350 m below the summit.
+      const skip = new Set();
+      for (const [node, st] of g.startInfo) {
+        if (st.kind === "road") continue;
+        // British and Irish hillwalks start from roads or mainline stations (Corrour, Rannoch); ski
+        // lifts and tourist railways (Snowdon, the Cairngorm funicular) aren't used as starts.
+        if (SPARSE && (st.kind === "lift" || st.tourist)) {
+          skip.add(node);
+          continue;
+        }
+        if (distM(g.lat[node], g.lon[node], m.lat, m.lon) > 15000) continue;
+        if (m.heightM - (await sample(g.lat[node], g.lon[node])) < 350) skip.add(node);
+      }
+      const route = cheapestRoute(g, snap.node, skip) ?? cheapestRoute(g, snap.node);
       if (!route) {
         out[m.id] = { status: "no-start", offPathM: Math.round(snap.d) };
         failed++;

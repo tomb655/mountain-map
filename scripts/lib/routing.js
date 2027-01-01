@@ -65,7 +65,7 @@ export function buildGraph(elements) {
       const g = el.geometry.filter(Boolean);
       for (const end of [g[0], g[g.length - 1]]) liftEnds.push({ kind: "lift", name: t.name ?? "", lat: end.lat, lon: end.lon });
     } else if (el.type === "node" && t.aerialway === "station") liftStationNames.push({ name: t.name ?? "", lat: el.lat, lon: el.lon });
-    else if (el.type === "node" && /^(station|halt)$/.test(t.railway ?? "")) stations.push({ kind: "rail", name: t.name ?? "", lat: el.lat, lon: el.lon });
+    else if (el.type === "node" && /^(station|halt)$/.test(t.railway ?? "")) stations.push({ kind: "rail", name: t.name ?? "", lat: el.lat, lon: el.lon, tourist: t.usage === "tourism" || t.station === "funicular" });
     else if (t.amenity === "parking" && t.name) parkings.push({ name: t.name, lat: el.lat ?? el.center?.lat, lon: el.lon ?? el.center?.lon });
     else if (t.place && t.name) places.push({ name: t.name, place: t.place, lat: el.lat, lon: el.lon });
   }
@@ -130,7 +130,8 @@ export function buildGraph(elements) {
 }
 
 // Dijkstra from the summit's nearest node to the first start point.
-export function cheapestRoute(g, from) {
+// skip: start nodes to ignore (e.g. summit stations of lifts and railways).
+export function cheapestRoute(g, from, skip) {
   const n = g.lat.length;
   const cost = new Float64Array(n).fill(Infinity);
   const len = new Float64Array(n).fill(Infinity);
@@ -170,7 +171,7 @@ export function cheapestRoute(g, from) {
     const [c, u] = pop();
     if (c > cost[u]) continue;
     if (len[u] > MAX_ROUTE_M) return null;
-    if (g.drivable.has(u) || g.startInfo.has(u)) {
+    if ((g.drivable.has(u) || g.startInfo.has(u)) && !skip?.has(u)) {
       const nodes = [];
       for (let v = u; v !== -1; v = prev[v]) nodes.push(v);
       return { end: u, nodes }; // start first, summit's nearest node last

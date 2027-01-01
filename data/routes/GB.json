@@ -1,29 +1,30 @@
 {
   "_meta": {
-    "generated": "2026-12-31",
+    "generated": "2027-01-01",
     "method": "Cheapest route on OpenStreetMap paths (weighted for SAC grade) from the summit to the nearest road open to cars, lift station or railway station; out and back. Ascent from Copernicus DEM GLO-90 with the surveyed summit height.",
     "attribution": "© OpenStreetMap contributors (ODbL); Copernicus DEM GLO-90 (© DLR, Airbus; EU/ESA)"
   },
   "GB-278": {
     "status": "ok",
-    "oneWayKm": 5.74,
-    "distanceKm": 11.5,
-    "ascentM": 1342,
-    "startElevationM": 1185,
+    "oneWayKm": 7.07,
+    "distanceKm": 14.1,
+    "ascentM": 1417,
+    "startElevationM": 22,
     "start": {
-      "kind": "lift",
-      "name": "a lift station",
+      "kind": "road",
+      "name": "Glen Nevis Road",
       "parking": "",
-      "lat": 56.82186,
-      "lon": -4.96425
+      "lat": 56.79989,
+      "lon": -5.06734
     },
     "offPathM": 6,
-    "maxSac": 4,
+    "gapsM": 0,
+    "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
       "name": "Glen Nevis",
       "place": "village",
-      "km": 7.2
+      "km": 1.3
     }
   },
   "GB-191": {
@@ -40,6 +41,7 @@
       "lon": -5.04076
     },
     "offPathM": 2,
+    "gapsM": 0,
     "maxSac": 4,
     "viaFerrata": false,
     "nearestPlace": {
@@ -62,6 +64,7 @@
       "lon": -5.03666
     },
     "offPathM": 3,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -84,6 +87,7 @@
       "lon": -4.98239
     },
     "offPathM": 6,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -106,6 +110,7 @@
       "lon": -5.13425
     },
     "offPathM": 1,
+    "gapsM": 0,
     "maxSac": 4,
     "viaFerrata": false,
     "nearestPlace": {
@@ -128,6 +133,7 @@
       "lon": -5.18979
     },
     "offPathM": 15,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -150,6 +156,7 @@
       "lon": -5.03964
     },
     "offPathM": 1,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -172,6 +179,7 @@
       "lon": -5.02654
     },
     "offPathM": 4,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -194,6 +202,7 @@
       "lon": -5.08365
     },
     "offPathM": 1,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -216,6 +225,7 @@
       "lon": -5.02654
     },
     "offPathM": 10,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -238,6 +248,7 @@
       "lon": -4.98245
     },
     "offPathM": 3,
+    "gapsM": 0,
     "maxSac": 5,
     "viaFerrata": false,
     "nearestPlace": {
@@ -260,6 +271,7 @@
       "lon": -5.04099
     },
     "offPathM": 2,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -270,24 +282,25 @@
   },
   "GB-518": {
     "status": "ok",
-    "oneWayKm": 7.13,
-    "distanceKm": 14.3,
-    "ascentM": 623,
-    "startElevationM": 1140,
+    "oneWayKm": 7.96,
+    "distanceKm": 15.9,
+    "ascentM": 736,
+    "startElevationM": 624,
     "start": {
-      "kind": "lift",
-      "name": "a lift station",
-      "parking": "",
-      "lat": 57.12138,
-      "lon": -3.63982
+      "kind": "road",
+      "name": "Coire Cas Car Park",
+      "parking": "Coire Cas Car Park",
+      "lat": 57.13366,
+      "lon": -3.67066
     },
     "offPathM": 3,
-    "maxSac": 3,
+    "gapsM": 0,
+    "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
       "name": "Aviemore",
       "place": "town",
-      "km": 14
+      "km": 11.6
     }
   },
   "GB-519": {
@@ -304,6 +317,7 @@
       "lon": -3.73343
     },
     "offPathM": 5,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -326,6 +340,7 @@
       "lon": -3.73343
     },
     "offPathM": 11,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -348,6 +363,7 @@
       "lon": -3.73343
     },
     "offPathM": 11,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -358,77 +374,118 @@
   },
   "GB-525": {
     "status": "ok",
-    "oneWayKm": 0.77,
-    "distanceKm": 1.5,
-    "ascentM": 105,
-    "startElevationM": 1140,
+    "oneWayKm": 3.39,
+    "distanceKm": 6.8,
+    "ascentM": 610,
+    "startElevationM": 635,
     "start": {
-      "kind": "lift",
-      "name": "a lift station",
-      "parking": "",
-      "lat": 57.12138,
-      "lon": -3.63982
+      "kind": "road",
+      "name": "Coire Cas Car Park",
+      "parking": "Coire Cas Car Park",
+      "lat": 57.13331,
+      "lon": -3.66969
     },
     "offPathM": 4,
-    "maxSac": 0,
+    "gapsM": 0,
+    "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
       "name": "Aviemore",
       "place": "town",
-      "km": 14
+      "km": 11.7
     }
   },
   "GB-531": {
     "status": "ok",
-    "oneWayKm": 7.75,
-    "distanceKm": 15.5,
-    "ascentM": 1099,
-    "startElevationM": 1140,
+    "oneWayKm": 9.36,
+    "distanceKm": 18.7,
+    "ascentM": 1400,
+    "startElevationM": 635,
     "start": {
-      "kind": "lift",
-      "name": "a lift station",
-      "parking": "",
-      "lat": 57.12138,
-      "lon": -3.63982
+      "kind": "road",
+      "name": "Coire Cas Car Park",
+      "parking": "Coire Cas Car Park",
+      "lat": 57.13331,
+      "lon": -3.66969
     },
     "offPathM": 9,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
       "name": "Aviemore",
       "place": "town",
-      "km": 14
+      "km": 11.7
     }
   },
   "GB-538": {
-    "status": "no-start",
-    "offPathM": 6
+    "status": "ok",
+    "oneWayKm": 12.8,
+    "distanceKm": 25.6,
+    "ascentM": 910,
+    "startElevationM": 382,
+    "start": {
+      "kind": "road",
+      "name": "Linn of Dee",
+      "parking": "Linn of Dee",
+      "lat": 56.98904,
+      "lon": -3.54654
+    },
+    "offPathM": 6,
+    "gapsM": 382,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Spittal of Glenshee",
+      "place": "village",
+      "km": 20.3
+    }
   },
   "GB-539": {
     "status": "ok",
-    "oneWayKm": 8.51,
-    "distanceKm": 17,
-    "ascentM": 1126,
-    "startElevationM": 1140,
+    "oneWayKm": 10.58,
+    "distanceKm": 21.2,
+    "ascentM": 805,
+    "startElevationM": 388,
     "start": {
-      "kind": "lift",
-      "name": "a lift station",
-      "parking": "",
-      "lat": 57.12138,
-      "lon": -3.63982
+      "kind": "road",
+      "name": "Linn of Dee",
+      "parking": "Linn of Dee",
+      "lat": 56.99003,
+      "lon": -3.54351
     },
     "offPathM": 10,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
-      "name": "Aviemore",
-      "place": "town",
-      "km": 14
+      "name": "Spittal of Glenshee",
+      "place": "village",
+      "km": 20.3
     }
   },
   "GB-549": {
-    "status": "no-start",
-    "offPathM": 7
+    "status": "ok",
+    "oneWayKm": 15.48,
+    "distanceKm": 31,
+    "ascentM": 1230,
+    "startElevationM": 382,
+    "start": {
+      "kind": "road",
+      "name": "Linn of Dee",
+      "parking": "Linn of Dee",
+      "lat": 56.98904,
+      "lon": -3.54654
+    },
+    "offPathM": 7,
+    "gapsM": 382,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Spittal of Glenshee",
+      "place": "village",
+      "km": 20.3
+    }
   },
   "GB-567": {
     "status": "ok",
@@ -444,6 +501,7 @@
       "lon": -3.54351
     },
     "offPathM": 0,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -466,6 +524,7 @@
       "lon": -3.54351
     },
     "offPathM": 4,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -476,24 +535,25 @@
   },
   "GB-279": {
     "status": "ok",
-    "oneWayKm": 2.83,
-    "distanceKm": 5.7,
-    "ascentM": 315,
-    "startElevationM": 1185,
+    "oneWayKm": 7.77,
+    "distanceKm": 15.5,
+    "ascentM": 1418,
+    "startElevationM": 100,
     "start": {
-      "kind": "lift",
-      "name": "a lift station",
-      "parking": "",
-      "lat": 56.82186,
-      "lon": -4.96425
+      "kind": "road",
+      "name": "Nevis Range Car Park",
+      "parking": "Nevis Range Car Park",
+      "lat": 56.85169,
+      "lon": -4.99934
     },
     "offPathM": 6,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
-      "name": "Glen Nevis",
+      "name": "Lochyside",
       "place": "village",
-      "km": 7.2
+      "km": 5.8
     }
   },
   "GB-287": {
@@ -510,6 +570,7 @@
       "lon": -4.96555
     },
     "offPathM": 6,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -520,46 +581,48 @@
   },
   "GB-233": {
     "status": "ok",
-    "oneWayKm": 2.26,
-    "distanceKm": 4.5,
-    "ascentM": 430,
-    "startElevationM": 678,
+    "oneWayKm": 3.08,
+    "distanceKm": 6.2,
+    "ascentM": 731,
+    "startElevationM": 377,
     "start": {
-      "kind": "lift",
-      "name": "a lift station",
+      "kind": "road",
+      "name": "",
       "parking": "",
-      "lat": 56.62357,
-      "lon": -4.83625
+      "lat": 56.63071,
+      "lon": -4.82942
     },
     "offPathM": 6,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
-      "name": "Bridge of Orchy",
+      "name": "Kinlochleven",
       "place": "village",
-      "km": 12.5
+      "km": 12.4
     }
   },
   "GB-235": {
     "status": "ok",
-    "oneWayKm": 4.23,
-    "distanceKm": 8.5,
-    "ascentM": 775,
-    "startElevationM": 678,
+    "oneWayKm": 5.05,
+    "distanceKm": 10.1,
+    "ascentM": 1076,
+    "startElevationM": 377,
     "start": {
-      "kind": "lift",
-      "name": "a lift station",
+      "kind": "road",
+      "name": "",
       "parking": "",
-      "lat": 56.62357,
-      "lon": -4.83625
+      "lat": 56.63071,
+      "lon": -4.82942
     },
     "offPathM": 4,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
-      "name": "Bridge of Orchy",
+      "name": "Kinlochleven",
       "place": "village",
-      "km": 12.5
+      "km": 12.4
     }
   },
   "GB-301": {
@@ -576,6 +639,7 @@
       "lon": -4.96555
     },
     "offPathM": 5,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -598,6 +662,7 @@
       "lon": -4.97793
     },
     "offPathM": 2,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -620,6 +685,7 @@
       "lon": -4.9049
     },
     "offPathM": 13,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -642,6 +708,7 @@
       "lon": -4.96555
     },
     "offPathM": 4,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -664,6 +731,7 @@
       "lon": -5.00028
     },
     "offPathM": 0,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -686,6 +754,7 @@
       "lon": -4.96555
     },
     "offPathM": 7,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -708,6 +777,7 @@
       "lon": -4.95856
     },
     "offPathM": 13,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -730,6 +800,7 @@
       "lon": -4.9174
     },
     "offPathM": 6,
+    "gapsM": 0,
     "maxSac": 4,
     "viaFerrata": false,
     "nearestPlace": {
@@ -752,6 +823,7 @@
       "lon": -4.96555
     },
     "offPathM": 5,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -774,6 +846,7 @@
       "lon": -4.95856
     },
     "offPathM": 4,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -784,46 +857,48 @@
   },
   "GB-282": {
     "status": "ok",
-    "oneWayKm": 3.62,
-    "distanceKm": 7.2,
-    "ascentM": 786,
-    "startElevationM": 1185,
+    "oneWayKm": 6.42,
+    "distanceKm": 12.8,
+    "ascentM": 1183,
+    "startElevationM": 55,
     "start": {
-      "kind": "lift",
-      "name": "a lift station",
-      "parking": "",
-      "lat": 56.82186,
-      "lon": -4.96425
+      "kind": "road",
+      "name": "North Face Car Park",
+      "parking": "North Face Car Park",
+      "lat": 56.84176,
+      "lon": -5.04297
     },
     "offPathM": 3,
-    "maxSac": 0,
+    "gapsM": 0,
+    "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
-      "name": "Glen Nevis",
+      "name": "Lochyside",
       "place": "village",
-      "km": 7.2
+      "km": 3
     }
   },
   "GB-281": {
     "status": "ok",
-    "oneWayKm": 1.06,
-    "distanceKm": 2.1,
-    "ascentM": 36,
-    "startElevationM": 1185,
+    "oneWayKm": 6,
+    "distanceKm": 12,
+    "ascentM": 1139,
+    "startElevationM": 100,
     "start": {
-      "kind": "lift",
-      "name": "a lift station",
-      "parking": "",
-      "lat": 56.82186,
-      "lon": -4.96425
+      "kind": "road",
+      "name": "Nevis Range Car Park",
+      "parking": "Nevis Range Car Park",
+      "lat": 56.85169,
+      "lon": -4.99934
     },
     "offPathM": 6,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
-      "name": "Glen Nevis",
+      "name": "Lochyside",
       "place": "village",
-      "km": 7.2
+      "km": 5.8
     }
   },
   "GB-285": {
@@ -840,6 +915,7 @@
       "lon": -4.87043
     },
     "offPathM": 6,
+    "gapsM": 0,
     "maxSac": 1,
     "viaFerrata": false,
     "nearestPlace": {
@@ -862,6 +938,7 @@
       "lon": -4.87043
     },
     "offPathM": 2,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -884,6 +961,7 @@
       "lon": -4.87043
     },
     "offPathM": 2,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -906,6 +984,7 @@
       "lon": -4.87043
     },
     "offPathM": 2,
+    "gapsM": 0,
     "maxSac": 1,
     "viaFerrata": false,
     "nearestPlace": {
@@ -928,6 +1007,7 @@
       "lon": -4.83971
     },
     "offPathM": 1,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -950,6 +1030,7 @@
       "lon": -4.26259
     },
     "offPathM": 7,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -972,6 +1053,7 @@
       "lon": -4.14756
     },
     "offPathM": 6,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -994,6 +1076,7 @@
       "lon": -4.14756
     },
     "offPathM": 8,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1016,6 +1099,7 @@
       "lon": -4.26259
     },
     "offPathM": 3,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1038,6 +1122,7 @@
       "lon": -4.28794
     },
     "offPathM": 17,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1060,6 +1145,7 @@
       "lon": -4.26871
     },
     "offPathM": 3,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1082,6 +1168,7 @@
       "lon": -4.28794
     },
     "offPathM": 25,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1104,6 +1191,7 @@
       "lon": -3.48693
     },
     "offPathM": 3,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1126,6 +1214,7 @@
       "lon": -3.45447
     },
     "offPathM": 1,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1148,6 +1237,7 @@
       "lon": -3.67464
     },
     "offPathM": 21,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1157,12 +1247,50 @@
     }
   },
   "GB-559": {
-    "status": "no-start",
-    "offPathM": 6
+    "status": "ok",
+    "oneWayKm": 13.84,
+    "distanceKm": 27.7,
+    "ascentM": 1440,
+    "startElevationM": 635,
+    "start": {
+      "kind": "road",
+      "name": "Coire Cas Car Park",
+      "parking": "Coire Cas Car Park",
+      "lat": 57.13331,
+      "lon": -3.66969
+    },
+    "offPathM": 6,
+    "gapsM": 881,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Boat of Garten",
+      "place": "village",
+      "km": 13.8
+    }
   },
   "GB-587": {
-    "status": "no-start",
-    "offPathM": 24
+    "status": "ok",
+    "oneWayKm": 9.87,
+    "distanceKm": 19.7,
+    "ascentM": 562,
+    "startElevationM": 388,
+    "start": {
+      "kind": "road",
+      "name": "Linn of Dee",
+      "parking": "Linn of Dee",
+      "lat": 56.99003,
+      "lon": -3.54351
+    },
+    "offPathM": 24,
+    "gapsM": 293,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Braemar",
+      "place": "village",
+      "km": 8.9
+    }
   },
   "GB-803": {
     "status": "ok",
@@ -1178,6 +1306,7 @@
       "lon": -5.01151
     },
     "offPathM": 5,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1200,6 +1329,7 @@
       "lon": -5.01151
     },
     "offPathM": 8,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1222,6 +1352,7 @@
       "lon": -5.37164
     },
     "offPathM": 18,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1244,6 +1375,7 @@
       "lon": -5.37164
     },
     "offPathM": 2,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1266,6 +1398,7 @@
       "lon": -4.96189
     },
     "offPathM": 4,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1288,6 +1421,7 @@
       "lon": -5.1567
     },
     "offPathM": 8,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1310,6 +1444,7 @@
       "lon": -5.37164
     },
     "offPathM": 8,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1332,6 +1467,7 @@
       "lon": -5.01151
     },
     "offPathM": 4,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1354,6 +1490,7 @@
       "lon": -5.37164
     },
     "offPathM": 19,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1376,6 +1513,7 @@
       "lon": -5.1567
     },
     "offPathM": 1,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1398,6 +1536,7 @@
       "lon": -5.01151
     },
     "offPathM": 5,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1420,6 +1559,7 @@
       "lon": -4.57069
     },
     "offPathM": 7,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1442,6 +1582,7 @@
       "lon": -4.51445
     },
     "offPathM": 1,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1464,6 +1605,7 @@
       "lon": -4.5284
     },
     "offPathM": 13,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1486,6 +1628,7 @@
       "lon": -4.5284
     },
     "offPathM": 9,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1508,6 +1651,7 @@
       "lon": -3.14004
     },
     "offPathM": 5,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1530,6 +1674,7 @@
       "lon": -3.32269
     },
     "offPathM": 3,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1552,6 +1697,7 @@
       "lon": -3.4107
     },
     "offPathM": 3,
+    "gapsM": 0,
     "maxSac": 1,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1574,6 +1720,7 @@
       "lon": -3.40094
     },
     "offPathM": 1,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1596,6 +1743,7 @@
       "lon": -3.32269
     },
     "offPathM": 13,
+    "gapsM": 0,
     "maxSac": 1,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1618,6 +1766,7 @@
       "lon": -3.40094
     },
     "offPathM": 19,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1640,6 +1789,7 @@
       "lon": -3.32269
     },
     "offPathM": 3,
+    "gapsM": 0,
     "maxSac": 1,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1662,6 +1812,7 @@
       "lon": -3.14004
     },
     "offPathM": 21,
+    "gapsM": 0,
     "maxSac": 1,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1684,6 +1835,7 @@
       "lon": -3.41365
     },
     "offPathM": 4,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1693,8 +1845,27 @@
     }
   },
   "GB-479": {
-    "status": "no-start",
-    "offPathM": 8
+    "status": "ok",
+    "oneWayKm": 9.19,
+    "distanceKm": 18.4,
+    "ascentM": 734,
+    "startElevationM": 298,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 56.87169,
+      "lon": -3.18841
+    },
+    "offPathM": 8,
+    "gapsM": 20,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Clova",
+      "place": "village",
+      "km": 6
+    }
   },
   "GB-480": {
     "status": "ok",
@@ -1710,6 +1881,7 @@
       "lon": -3.40094
     },
     "offPathM": 3,
+    "gapsM": 0,
     "maxSac": 1,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1732,6 +1904,7 @@
       "lon": -3.18841
     },
     "offPathM": 6,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1754,6 +1927,7 @@
       "lon": -5.1567
     },
     "offPathM": 2,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1776,6 +1950,7 @@
       "lon": -5.36804
     },
     "offPathM": 976,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1798,6 +1973,7 @@
       "lon": -5.36804
     },
     "offPathM": 6,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1807,20 +1983,96 @@
     }
   },
   "GB-345": {
-    "status": "no-start",
-    "offPathM": 3
+    "status": "ok",
+    "oneWayKm": 18.02,
+    "distanceKm": 36,
+    "ascentM": 1197,
+    "startElevationM": 225,
+    "start": {
+      "kind": "road",
+      "name": "B846",
+      "parking": "",
+      "lat": 56.68662,
+      "lon": -4.43985
+    },
+    "offPathM": 3,
+    "gapsM": 113,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Dalwhinnie",
+      "place": "village",
+      "km": 30.1
+    }
   },
   "GB-346": {
-    "status": "no-start",
-    "offPathM": 2
+    "status": "ok",
+    "oneWayKm": 21.36,
+    "distanceKm": 42.7,
+    "ascentM": 1760,
+    "startElevationM": 401,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 56.79243,
+      "lon": -4.60459
+    },
+    "offPathM": 2,
+    "gapsM": 243,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Dalwhinnie",
+      "place": "village",
+      "km": 27.1
+    }
   },
   "GB-347": {
-    "status": "no-start",
-    "offPathM": 2
+    "status": "ok",
+    "oneWayKm": 22.7,
+    "distanceKm": 45.4,
+    "ascentM": 1949,
+    "startElevationM": 401,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 56.79243,
+      "lon": -4.60459
+    },
+    "offPathM": 2,
+    "gapsM": 243,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Dalwhinnie",
+      "place": "village",
+      "km": 27.1
+    }
   },
   "GB-348": {
-    "status": "no-start",
-    "offPathM": 1
+    "status": "ok",
+    "oneWayKm": 24.07,
+    "distanceKm": 48.1,
+    "ascentM": 2207,
+    "startElevationM": 401,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 56.79243,
+      "lon": -4.60459
+    },
+    "offPathM": 1,
+    "gapsM": 243,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Dalwhinnie",
+      "place": "village",
+      "km": 27.1
+    }
   },
   "GB-349": {
     "status": "ok",
@@ -1836,6 +2088,7 @@
       "lon": -4.57353
     },
     "offPathM": 10,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1858,6 +2111,7 @@
       "lon": -4.50202
     },
     "offPathM": 10,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1880,6 +2134,7 @@
       "lon": -4.57353
     },
     "offPathM": 6,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1889,8 +2144,27 @@
     }
   },
   "GB-352": {
-    "status": "no-start",
-    "offPathM": 17
+    "status": "ok",
+    "oneWayKm": 17.31,
+    "distanceKm": 34.6,
+    "ascentM": 1263,
+    "startElevationM": 401,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 56.79243,
+      "lon": -4.60459
+    },
+    "offPathM": 17,
+    "gapsM": 243,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Dalwhinnie",
+      "place": "village",
+      "km": 27.1
+    }
   },
   "GB-354": {
     "status": "ok",
@@ -1906,6 +2180,7 @@
       "lon": -4.43985
     },
     "offPathM": 15,
+    "gapsM": 0,
     "maxSac": 1,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1928,6 +2203,7 @@
       "lon": -4.50202
     },
     "offPathM": 10,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1950,6 +2226,7 @@
       "lon": -4.57353
     },
     "offPathM": 2,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1972,6 +2249,7 @@
       "lon": -4.85507
     },
     "offPathM": 5,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -1994,6 +2272,7 @@
       "lon": -4.75128
     },
     "offPathM": 10,
+    "gapsM": 0,
     "maxSac": 1,
     "viaFerrata": false,
     "nearestPlace": {
@@ -2016,6 +2295,7 @@
       "lon": -4.86546
     },
     "offPathM": 4,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -2038,6 +2318,7 @@
       "lon": -4.85507
     },
     "offPathM": 2,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -2060,6 +2341,7 @@
       "lon": -4.50202
     },
     "offPathM": 3,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -2082,6 +2364,7 @@
       "lon": -4.70828
     },
     "offPathM": 2,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -2104,6 +2387,7 @@
       "lon": -4.70828
     },
     "offPathM": 4,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -2126,6 +2410,7 @@
       "lon": -4.62809
     },
     "offPathM": 1075,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -2148,6 +2433,7 @@
       "lon": -4.69486
     },
     "offPathM": 3,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -2170,6 +2456,7 @@
       "lon": -4.69593
     },
     "offPathM": 3,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -2179,8 +2466,7 @@
     }
   },
   "GB-675": {
-    "status": "no-start",
-    "offPathM": 1227
+    "status": "no-path"
   },
   "GB-232": {
     "status": "ok",
@@ -2196,6 +2482,7 @@
       "lon": -5.11559
     },
     "offPathM": 8,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -2218,6 +2505,7 @@
       "lon": -5.03516
     },
     "offPathM": 2,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -2240,6 +2528,7 @@
       "lon": -5.11559
     },
     "offPathM": 10,
+    "gapsM": 0,
     "maxSac": 4,
     "viaFerrata": false,
     "nearestPlace": {
@@ -2262,6 +2551,7 @@
       "lon": -5.03516
     },
     "offPathM": 2,
+    "gapsM": 0,
     "maxSac": 1,
     "viaFerrata": false,
     "nearestPlace": {
@@ -2284,6 +2574,7 @@
       "lon": -5.02052
     },
     "offPathM": 28,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -2306,6 +2597,7 @@
       "lon": -5.02052
     },
     "offPathM": 10,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -2328,6 +2620,7 @@
       "lon": -5.03516
     },
     "offPathM": 16,
+    "gapsM": 0,
     "maxSac": 1,
     "viaFerrata": false,
     "nearestPlace": {
@@ -2350,6 +2643,7 @@
       "lon": -5.24189
     },
     "offPathM": 2,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -2372,6 +2666,7 @@
       "lon": -3.79066
     },
     "offPathM": 44,
+    "gapsM": 0,
     "maxSac": 1,
     "viaFerrata": false,
     "nearestPlace": {
@@ -2394,6 +2689,7 @@
       "lon": -3.79066
     },
     "offPathM": 16,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -2403,8 +2699,27 @@
     }
   },
   "GB-407": {
-    "status": "no-start",
-    "offPathM": 23
+    "status": "ok",
+    "oneWayKm": 18.34,
+    "distanceKm": 36.7,
+    "ascentM": 671,
+    "startElevationM": 382,
+    "start": {
+      "kind": "road",
+      "name": "Linn of Dee",
+      "parking": "Linn of Dee",
+      "lat": 56.98904,
+      "lon": -3.54654
+    },
+    "offPathM": 23,
+    "gapsM": 242,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Spittal of Glenshee",
+      "place": "village",
+      "km": 20.3
+    }
   },
   "GB-429": {
     "status": "ok",
@@ -2420,6 +2735,7 @@
       "lon": -3.79066
     },
     "offPathM": 1,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -2442,6 +2758,7 @@
       "lon": -3.83046
     },
     "offPathM": 2,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -2464,6 +2781,7 @@
       "lon": -5.1567
     },
     "offPathM": 6,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -2486,6 +2804,7 @@
       "lon": -5.09936
     },
     "offPathM": 3,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -2508,6 +2827,7 @@
       "lon": -5.09936
     },
     "offPathM": 19,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -2530,6 +2850,7 @@
       "lon": -5.23931
     },
     "offPathM": 3,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -2552,6 +2873,7 @@
       "lon": -5.1597
     },
     "offPathM": 2,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -2574,6 +2896,7 @@
       "lon": -5.06916
     },
     "offPathM": 4,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -2596,6 +2919,7 @@
       "lon": -5.1597
     },
     "offPathM": 1,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -2618,6 +2942,7 @@
       "lon": -3.8958
     },
     "offPathM": 6,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -2640,6 +2965,7 @@
       "lon": -3.90347
     },
     "offPathM": 4,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -2649,8 +2975,27 @@
     }
   },
   "GB-1040": {
-    "status": "no-start",
-    "offPathM": 7
+    "status": "ok",
+    "oneWayKm": 14.06,
+    "distanceKm": 28.1,
+    "ascentM": 1006,
+    "startElevationM": 258,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 57.64886,
+      "lon": -4.9077
+    },
+    "offPathM": 1336,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Achnasheen",
+      "place": "village",
+      "km": 12.4
+    }
   },
   "GB-1041": {
     "status": "ok",
@@ -2666,6 +3011,7 @@
       "lon": -5.08809
     },
     "offPathM": 3,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -2688,6 +3034,7 @@
       "lon": -5.08809
     },
     "offPathM": 28,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -2710,6 +3057,7 @@
       "lon": -5.08809
     },
     "offPathM": 11,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -2719,8 +3067,27 @@
     }
   },
   "GB-1049": {
-    "status": "no-start",
-    "offPathM": 148
+    "status": "ok",
+    "oneWayKm": 7.94,
+    "distanceKm": 15.9,
+    "ascentM": 722,
+    "startElevationM": 265,
+    "start": {
+      "kind": "road",
+      "name": "A835",
+      "parking": "",
+      "lat": 57.73805,
+      "lon": -4.96264
+    },
+    "offPathM": 148,
+    "gapsM": 175,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Dundonnell",
+      "place": "village",
+      "km": 18.6
+    }
   },
   "GB-1050": {
     "status": "ok",
@@ -2736,6 +3103,7 @@
       "lon": -5.07676
     },
     "offPathM": 2,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -2758,6 +3126,7 @@
       "lon": -5.08809
     },
     "offPathM": 5,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -2780,6 +3149,7 @@
       "lon": -4.79856
     },
     "offPathM": 4,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -2802,6 +3172,7 @@
       "lon": -5.03516
     },
     "offPathM": 1,
+    "gapsM": 0,
     "maxSac": 1,
     "viaFerrata": false,
     "nearestPlace": {
@@ -2824,6 +3195,7 @@
       "lon": -4.79856
     },
     "offPathM": 2,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -2846,6 +3218,7 @@
       "lon": -5.03516
     },
     "offPathM": 5,
+    "gapsM": 0,
     "maxSac": 1,
     "viaFerrata": false,
     "nearestPlace": {
@@ -2856,46 +3229,48 @@
   },
   "GB-1963": {
     "status": "ok",
-    "oneWayKm": 0.09,
-    "distanceKm": 0.2,
-    "ascentM": 41,
-    "startElevationM": 1044,
+    "oneWayKm": 5.35,
+    "distanceKm": 10.7,
+    "ascentM": 816,
+    "startElevationM": 362,
     "start": {
-      "kind": "rail",
-      "name": "Y Copa",
-      "parking": "",
-      "lat": 53.06849,
-      "lon": -4.07674
+      "kind": "road",
+      "name": "Pen y Pass",
+      "parking": "Pen y Pass",
+      "lat": 53.08043,
+      "lon": -4.02146
     },
     "offPathM": 0,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
       "name": "Nant Peris",
       "place": "village",
-      "km": 4
+      "km": 4.8
     }
   },
   "GB-1964": {
     "status": "ok",
-    "oneWayKm": 1,
-    "distanceKm": 2,
-    "ascentM": 163,
-    "startElevationM": 1044,
+    "oneWayKm": 3.98,
+    "distanceKm": 8,
+    "ascentM": 1004,
+    "startElevationM": 174,
     "start": {
-      "kind": "rail",
-      "name": "Y Copa",
+      "kind": "road",
+      "name": "A4086",
       "parking": "",
-      "lat": 53.06849,
-      "lon": -4.07674
+      "lat": 53.09235,
+      "lon": -4.0581
     },
     "offPathM": 4,
-    "maxSac": 2,
+    "gapsM": 0,
+    "maxSac": 4,
     "viaFerrata": false,
     "nearestPlace": {
       "name": "Nant Peris",
       "place": "village",
-      "km": 4
+      "km": 2
     }
   },
   "GB-1966": {
@@ -2912,6 +3287,7 @@
       "lon": -4.02056
     },
     "offPathM": 4,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -2934,6 +3310,7 @@
       "lon": -4.02133
     },
     "offPathM": 3,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -2956,6 +3333,7 @@
       "lon": -4.0053
     },
     "offPathM": 30,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -2978,6 +3356,7 @@
       "lon": -4.02056
     },
     "offPathM": 2,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3000,6 +3379,7 @@
       "lon": -4.01964
     },
     "offPathM": 5,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3022,6 +3402,7 @@
       "lon": -4.07396
     },
     "offPathM": 10,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3044,6 +3425,7 @@
       "lon": -4.02146
     },
     "offPathM": 2,
+    "gapsM": 0,
     "maxSac": 4,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3066,6 +3448,7 @@
       "lon": -5.05399
     },
     "offPathM": 12,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3088,6 +3471,7 @@
       "lon": -5.05399
     },
     "offPathM": 3,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3110,6 +3494,7 @@
       "lon": -5.05399
     },
     "offPathM": 5,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3119,12 +3504,50 @@
     }
   },
   "GB-1046": {
-    "status": "no-start",
-    "offPathM": 75
+    "status": "ok",
+    "oneWayKm": 8.21,
+    "distanceKm": 16.4,
+    "ascentM": 819,
+    "startElevationM": 261,
+    "start": {
+      "kind": "road",
+      "name": "A835",
+      "parking": "",
+      "lat": 57.72355,
+      "lon": -4.89042
+    },
+    "offPathM": 848,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Garve",
+      "place": "village",
+      "km": 16.9
+    }
   },
   "GB-1066": {
-    "status": "no-start",
-    "offPathM": 682
+    "status": "ok",
+    "oneWayKm": 8.99,
+    "distanceKm": 18,
+    "ascentM": 812,
+    "startElevationM": 260,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 57.72724,
+      "lon": -4.77495
+    },
+    "offPathM": 682,
+    "gapsM": 78,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Garve",
+      "place": "village",
+      "km": 13.4
+    }
   },
   "GB-1047": {
     "status": "ok",
@@ -3140,6 +3563,7 @@
       "lon": -4.9077
     },
     "offPathM": 23,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3149,8 +3573,27 @@
     }
   },
   "GB-1052": {
-    "status": "no-start",
-    "offPathM": 204
+    "status": "ok",
+    "oneWayKm": 8.17,
+    "distanceKm": 16.3,
+    "ascentM": 791,
+    "startElevationM": 261,
+    "start": {
+      "kind": "road",
+      "name": "A835",
+      "parking": "",
+      "lat": 57.72355,
+      "lon": -4.89042
+    },
+    "offPathM": 809,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Garve",
+      "place": "village",
+      "km": 16.9
+    }
   },
   "GB-884": {
     "status": "ok",
@@ -3166,6 +3609,7 @@
       "lon": -4.95679
     },
     "offPathM": 9,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3188,6 +3632,7 @@
       "lon": -4.95679
     },
     "offPathM": 3,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3210,6 +3655,7 @@
       "lon": -4.84422
     },
     "offPathM": 4,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3232,6 +3678,7 @@
       "lon": -4.84422
     },
     "offPathM": 2,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3254,6 +3701,7 @@
       "lon": -4.03575
     },
     "offPathM": 8,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3276,6 +3724,7 @@
       "lon": -4.17491
     },
     "offPathM": 3,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3298,6 +3747,7 @@
       "lon": -4.17491
     },
     "offPathM": 5,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3320,6 +3770,7 @@
       "lon": -4.73189
     },
     "offPathM": 6,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3342,6 +3793,7 @@
       "lon": -4.76438
     },
     "offPathM": 5,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3364,6 +3816,7 @@
       "lon": -4.50094
     },
     "offPathM": 2,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3386,6 +3839,7 @@
       "lon": -4.73193
     },
     "offPathM": 7,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3408,6 +3862,7 @@
       "lon": -4.66089
     },
     "offPathM": 7,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3430,6 +3885,7 @@
       "lon": -4.76438
     },
     "offPathM": 2,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3452,6 +3908,7 @@
       "lon": -4.65861
     },
     "offPathM": 5,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3474,6 +3931,7 @@
       "lon": -4.50094
     },
     "offPathM": 3,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3496,6 +3954,7 @@
       "lon": -4.39458
     },
     "offPathM": 3,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3518,6 +3977,7 @@
       "lon": -4.42774
     },
     "offPathM": 5,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3540,6 +4000,7 @@
       "lon": -4.51728
     },
     "offPathM": 3,
+    "gapsM": 0,
     "maxSac": 1,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3562,6 +4023,7 @@
       "lon": -4.51728
     },
     "offPathM": 8,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3584,6 +4046,7 @@
       "lon": -5.40487
     },
     "offPathM": 3,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3606,6 +4069,7 @@
       "lon": -5.29612
     },
     "offPathM": 4,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3628,6 +4092,7 @@
       "lon": -5.25322
     },
     "offPathM": 3,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3650,6 +4115,7 @@
       "lon": -5.29612
     },
     "offPathM": 1,
+    "gapsM": 0,
     "maxSac": 4,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3672,6 +4138,7 @@
       "lon": -5.28481
     },
     "offPathM": 13,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3694,6 +4161,7 @@
       "lon": -5.23545
     },
     "offPathM": 8,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3716,6 +4184,7 @@
       "lon": -5.23545
     },
     "offPathM": 1,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3738,6 +4207,7 @@
       "lon": -5.35633
     },
     "offPathM": 10,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3760,6 +4230,7 @@
       "lon": -5.18556
     },
     "offPathM": 4,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3782,6 +4253,7 @@
       "lon": -5.29612
     },
     "offPathM": 5,
+    "gapsM": 0,
     "maxSac": 4,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3804,6 +4276,7 @@
       "lon": -5.18276
     },
     "offPathM": 3,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3826,6 +4299,7 @@
       "lon": -5.17061
     },
     "offPathM": 4,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3848,6 +4322,7 @@
       "lon": -5.23545
     },
     "offPathM": 1,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3870,6 +4345,7 @@
       "lon": -5.29612
     },
     "offPathM": 3,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3892,6 +4368,7 @@
       "lon": -5.35633
     },
     "offPathM": 2,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3914,6 +4391,7 @@
       "lon": -5.18556
     },
     "offPathM": 10,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3936,6 +4414,7 @@
       "lon": -5.35633
     },
     "offPathM": 5,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3958,6 +4437,7 @@
       "lon": -5.18145
     },
     "offPathM": 9,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -3980,6 +4460,7 @@
       "lon": -5.18145
     },
     "offPathM": 3,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -4002,6 +4483,7 @@
       "lon": -3.98331
     },
     "offPathM": 9,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -4024,6 +4506,7 @@
       "lon": -3.89892
     },
     "offPathM": 6,
+    "gapsM": 0,
     "maxSac": 1,
     "viaFerrata": false,
     "nearestPlace": {
@@ -4046,6 +4529,7 @@
       "lon": -3.98331
     },
     "offPathM": 4,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -4068,6 +4552,7 @@
       "lon": -3.91801
     },
     "offPathM": 21,
+    "gapsM": 0,
     "maxSac": 1,
     "viaFerrata": false,
     "nearestPlace": {
@@ -4090,6 +4575,7 @@
       "lon": -4.04096
     },
     "offPathM": 12,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -4112,6 +4598,7 @@
       "lon": -4.0053
     },
     "offPathM": 4,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -4134,6 +4621,7 @@
       "lon": -5.45141
     },
     "offPathM": 2,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -4156,6 +4644,7 @@
       "lon": -5.48736
     },
     "offPathM": 2,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -4178,6 +4667,7 @@
       "lon": -5.38319
     },
     "offPathM": 1,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -4200,6 +4690,7 @@
       "lon": -5.38319
     },
     "offPathM": 8,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -4222,6 +4713,7 @@
       "lon": -5.56386
     },
     "offPathM": 3,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -4244,6 +4736,7 @@
       "lon": -5.41536
     },
     "offPathM": 6,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -4266,6 +4759,7 @@
       "lon": -5.40926
     },
     "offPathM": 6,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -4288,6 +4782,7 @@
       "lon": -5.33352
     },
     "offPathM": 29,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -4310,6 +4805,7 @@
       "lon": -5.56386
     },
     "offPathM": 6,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -4332,6 +4828,7 @@
       "lon": -4.96189
     },
     "offPathM": 8,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -4354,6 +4851,7 @@
       "lon": -5.27163
     },
     "offPathM": 2,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -4363,8 +4861,27 @@
     }
   },
   "GB-890": {
-    "status": "no-start",
-    "offPathM": 11
+    "status": "ok",
+    "oneWayKm": 13.37,
+    "distanceKm": 26.7,
+    "ascentM": 1310,
+    "startElevationM": 96,
+    "start": {
+      "kind": "road",
+      "name": "Achnashellach forest",
+      "parking": "Achnashellach forest",
+      "lat": 57.49081,
+      "lon": -5.27163
+    },
+    "offPathM": 1371,
+    "gapsM": 62,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kinlochewe",
+      "place": "village",
+      "km": 12.7
+    }
   },
   "GB-899": {
     "status": "ok",
@@ -4380,6 +4897,7 @@
       "lon": -5.2073
     },
     "offPathM": 1,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -4402,6 +4920,7 @@
       "lon": -3.4971
     },
     "offPathM": 4,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -4424,6 +4943,7 @@
       "lon": -3.62891
     },
     "offPathM": 4,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -4446,6 +4966,7 @@
       "lon": -3.62891
     },
     "offPathM": 3,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -4456,24 +4977,25 @@
   },
   "GB-428": {
     "status": "ok",
-    "oneWayKm": 3.72,
-    "distanceKm": 7.4,
-    "ascentM": 260,
-    "startElevationM": 885,
+    "oneWayKm": 4.4,
+    "distanceKm": 8.8,
+    "ascentM": 419,
+    "startElevationM": 652,
     "start": {
-      "kind": "lift",
-      "name": "Cairnwell Upper",
-      "parking": "",
-      "lat": 56.88117,
-      "lon": -3.42123
+      "kind": "road",
+      "name": "Glenshee Ski Centre Small Car Park",
+      "parking": "Glenshee Ski Centre Small Car Park",
+      "lat": 56.8866,
+      "lon": -3.41484
     },
     "offPathM": 4,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
       "name": "Spittal of Glenshee",
       "place": "village",
-      "km": 8
+      "km": 8.7
     }
   },
   "GB-432": {
@@ -4490,6 +5012,7 @@
       "lon": -3.62774
     },
     "offPathM": 17,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -4512,6 +5035,7 @@
       "lon": -3.41675
     },
     "offPathM": 1,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -4522,40 +5046,42 @@
   },
   "GB-435": {
     "status": "ok",
-    "oneWayKm": 0.21,
-    "distanceKm": 0.4,
-    "ascentM": 48,
-    "startElevationM": 885,
+    "oneWayKm": 1.44,
+    "distanceKm": 2.9,
+    "ascentM": 281,
+    "startElevationM": 652,
     "start": {
-      "kind": "lift",
-      "name": "Cairnwell Upper",
-      "parking": "",
-      "lat": 56.88117,
-      "lon": -3.42123
+      "kind": "road",
+      "name": "Glenshee Ski Centre Small Car Park",
+      "parking": "Glenshee Ski Centre Small Car Park",
+      "lat": 56.8866,
+      "lon": -3.41484
     },
     "offPathM": 4,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
       "name": "Spittal of Glenshee",
       "place": "village",
-      "km": 8
+      "km": 8.7
     }
   },
   "GB-438": {
     "status": "ok",
-    "oneWayKm": 1.16,
-    "distanceKm": 2.3,
-    "ascentM": 215,
-    "startElevationM": 700,
+    "oneWayKm": 1.49,
+    "distanceKm": 3,
+    "ascentM": 267,
+    "startElevationM": 648,
     "start": {
-      "kind": "lift",
-      "name": "Baddoch Upper",
-      "parking": "",
-      "lat": 56.888,
-      "lon": -3.41994
+      "kind": "road",
+      "name": "Glenshee Ski Centre Small Car Park",
+      "parking": "Glenshee Ski Centre Small Car Park",
+      "lat": 56.88733,
+      "lon": -3.41525
     },
     "offPathM": 6,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -4578,6 +5104,7 @@
       "lon": -4.65531
     },
     "offPathM": 1,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -4600,6 +5127,7 @@
       "lon": -5.3724
     },
     "offPathM": 3,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -4622,6 +5150,7 @@
       "lon": -5.6848
     },
     "offPathM": 12,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -4644,6 +5173,7 @@
       "lon": -5.3724
     },
     "offPathM": 8,
+    "gapsM": 0,
     "maxSac": 4,
     "viaFerrata": false,
     "nearestPlace": {
@@ -4666,6 +5196,7 @@
       "lon": -5.35633
     },
     "offPathM": 6,
+    "gapsM": 0,
     "maxSac": 5,
     "viaFerrata": false,
     "nearestPlace": {
@@ -4688,6 +5219,7 @@
       "lon": -5.60802
     },
     "offPathM": 5,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -4710,6 +5242,7 @@
       "lon": -5.3724
     },
     "offPathM": 6,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -4732,6 +5265,7 @@
       "lon": -5.66383
     },
     "offPathM": 2,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
@@ -4754,12 +5288,1649 @@
       "lon": -5.66383
     },
     "offPathM": 29,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
       "name": "Inverie",
       "place": "village",
       "km": 1.5
+    }
+  },
+  "GB-67": {
+    "status": "ok",
+    "oneWayKm": 7.96,
+    "distanceKm": 15.9,
+    "ascentM": 1138,
+    "startElevationM": 176,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 56.42275,
+      "lon": -4.68418
+    },
+    "offPathM": 10,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Tyndrum",
+      "place": "village",
+      "km": 2.3
+    }
+  },
+  "GB-31": {
+    "status": "ok",
+    "oneWayKm": 5.4,
+    "distanceKm": 10.8,
+    "ascentM": 831,
+    "startElevationM": 182,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 56.37921,
+      "lon": -4.64278
+    },
+    "offPathM": 8,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Crianlarich",
+      "place": "village",
+      "km": 2.2
+    }
+  },
+  "GB-69": {
+    "status": "ok",
+    "oneWayKm": 6.18,
+    "distanceKm": 12.4,
+    "ascentM": 803,
+    "startElevationM": 176,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 56.42275,
+      "lon": -4.68418
+    },
+    "offPathM": 14,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Tyndrum",
+      "place": "village",
+      "km": 2.3
+    }
+  },
+  "GB-71": {
+    "status": "ok",
+    "oneWayKm": 3.65,
+    "distanceKm": 7.3,
+    "ascentM": 797,
+    "startElevationM": 255,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 56.26104,
+      "lon": -4.76001
+    },
+    "offPathM": 20,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Succoth",
+      "place": "village",
+      "km": 5.7
+    }
+  },
+  "GB-2925": {
+    "status": "ok",
+    "oneWayKm": 6.93,
+    "distanceKm": 13.9,
+    "ascentM": 779,
+    "startElevationM": 182,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 56.37921,
+      "lon": -4.64278
+    },
+    "offPathM": 19,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Crianlarich",
+      "place": "village",
+      "km": 2.2
+    }
+  },
+  "GB-38": {
+    "status": "ok",
+    "oneWayKm": 6.13,
+    "distanceKm": 12.3,
+    "ascentM": 977,
+    "startElevationM": 9,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 56.33083,
+      "lon": -4.7169
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Crianlarich",
+      "place": "village",
+      "km": 9.3
+    }
+  },
+  "GB-74": {
+    "status": "ok",
+    "oneWayKm": 3.64,
+    "distanceKm": 7.3,
+    "ascentM": 944,
+    "startElevationM": 21,
+    "start": {
+      "kind": "road",
+      "name": "Succoth Car Park",
+      "parking": "Succoth Car Park",
+      "lat": 56.20582,
+      "lon": -4.75128
+    },
+    "offPathM": 16,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Succoth",
+      "place": "village",
+      "km": 0.5
+    }
+  },
+  "GB-76": {
+    "status": "ok",
+    "oneWayKm": 3.95,
+    "distanceKm": 7.9,
+    "ascentM": 779,
+    "startElevationM": 137,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 56.2459,
+      "lon": -4.7297
+    },
+    "offPathM": 8,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Succoth",
+      "place": "village",
+      "km": 4.2
+    }
+  },
+  "GB-109": {
+    "status": "ok",
+    "oneWayKm": 4.48,
+    "distanceKm": 9,
+    "ascentM": 816,
+    "startElevationM": 214,
+    "start": {
+      "kind": "road",
+      "name": "C448",
+      "parking": "",
+      "lat": 56.60701,
+      "lon": -4.17491
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Feàrnan",
+      "place": "village",
+      "km": 6.9
+    }
+  },
+  "GB-118": {
+    "status": "ok",
+    "oneWayKm": 6.81,
+    "distanceKm": 13.6,
+    "ascentM": 1135,
+    "startElevationM": 214,
+    "start": {
+      "kind": "road",
+      "name": "C448",
+      "parking": "",
+      "lat": 56.60701,
+      "lon": -4.17491
+    },
+    "offPathM": 9,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Feàrnan",
+      "place": "village",
+      "km": 6.9
+    }
+  },
+  "GB-1007": {
+    "status": "ok",
+    "oneWayKm": 11.32,
+    "distanceKm": 22.6,
+    "ascentM": 1109,
+    "startElevationM": 92,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 57.62502,
+      "lon": -5.23218
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kinlochewe",
+      "place": "village",
+      "km": 4.8
+    }
+  },
+  "GB-1009": {
+    "status": "ok",
+    "oneWayKm": 12.66,
+    "distanceKm": 25.3,
+    "ascentM": 1377,
+    "startElevationM": 92,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 57.62502,
+      "lon": -5.23218
+    },
+    "offPathM": 205,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kinlochewe",
+      "place": "village",
+      "km": 4.8
+    }
+  },
+  "GB-1010": {
+    "status": "ok",
+    "oneWayKm": 9.21,
+    "distanceKm": 18.4,
+    "ascentM": 1095,
+    "startElevationM": 24,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 57.60879,
+      "lon": -5.29406
+    },
+    "offPathM": 9,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kinlochewe",
+      "place": "village",
+      "km": 0.8
+    }
+  },
+  "GB-1014": {
+    "status": "ok",
+    "oneWayKm": 20.45,
+    "distanceKm": 40.9,
+    "ascentM": 1718,
+    "startElevationM": 60,
+    "start": {
+      "kind": "road",
+      "name": "A832",
+      "parking": "",
+      "lat": 57.81476,
+      "lon": -5.17597
+    },
+    "offPathM": 0,
+    "gapsM": 141,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Dundonnell",
+      "place": "village",
+      "km": 3.5
+    }
+  },
+  "GB-1019": {
+    "status": "ok",
+    "oneWayKm": 10.8,
+    "distanceKm": 21.6,
+    "ascentM": 989,
+    "startElevationM": 92,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 57.62502,
+      "lon": -5.23218
+    },
+    "offPathM": 11,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kinlochewe",
+      "place": "village",
+      "km": 4.8
+    }
+  },
+  "GB-1023": {
+    "status": "ok",
+    "oneWayKm": 19.62,
+    "distanceKm": 39.2,
+    "ascentM": 1628,
+    "startElevationM": 60,
+    "start": {
+      "kind": "road",
+      "name": "A832",
+      "parking": "",
+      "lat": 57.81476,
+      "lon": -5.17597
+    },
+    "offPathM": 6,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Dundonnell",
+      "place": "village",
+      "km": 3.5
+    }
+  },
+  "GB-383": {
+    "status": "ok",
+    "oneWayKm": 7.86,
+    "distanceKm": 15.7,
+    "ascentM": 782,
+    "startElevationM": 421,
+    "start": {
+      "kind": "road",
+      "name": "Layby 84",
+      "parking": "Layby 84",
+      "lat": 56.88358,
+      "lon": -4.25325
+    },
+    "offPathM": 4,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Dalwhinnie",
+      "place": "village",
+      "km": 5.7
+    }
+  },
+  "GB-384": {
+    "status": "ok",
+    "oneWayKm": 5.33,
+    "distanceKm": 10.7,
+    "ascentM": 618,
+    "startElevationM": 446,
+    "start": {
+      "kind": "road",
+      "name": "Layby 79",
+      "parking": "Layby 79",
+      "lat": 56.84891,
+      "lon": -4.24396
+    },
+    "offPathM": 11,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Dalwhinnie",
+      "place": "village",
+      "km": 9.5
+    }
+  },
+  "GB-386": {
+    "status": "ok",
+    "oneWayKm": 4.23,
+    "distanceKm": 8.5,
+    "ascentM": 552,
+    "startElevationM": 421,
+    "start": {
+      "kind": "road",
+      "name": "Layby 84",
+      "parking": "Layby 84",
+      "lat": 56.88358,
+      "lon": -4.25325
+    },
+    "offPathM": 5,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Dalwhinnie",
+      "place": "village",
+      "km": 5.7
+    }
+  },
+  "GB-392": {
+    "status": "ok",
+    "oneWayKm": 3.63,
+    "distanceKm": 7.3,
+    "ascentM": 496,
+    "startElevationM": 421,
+    "start": {
+      "kind": "road",
+      "name": "Layby 84",
+      "parking": "Layby 84",
+      "lat": 56.88358,
+      "lon": -4.25325
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Dalwhinnie",
+      "place": "village",
+      "km": 5.7
+    }
+  },
+  "GB-406": {
+    "status": "ok",
+    "oneWayKm": 8.26,
+    "distanceKm": 16.5,
+    "ascentM": 640,
+    "startElevationM": 452,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 56.86152,
+      "lon": -3.91673
+    },
+    "offPathM": 19,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Blair Atholl",
+      "place": "village",
+      "km": 11.5
+    }
+  },
+  "GB-408": {
+    "status": "ok",
+    "oneWayKm": 25.99,
+    "distanceKm": 52,
+    "ascentM": 1567,
+    "startElevationM": 556,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 56.89998,
+      "lon": -3.62887
+    },
+    "offPathM": 6,
+    "gapsM": 462,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Bridge of Tilt",
+      "place": "village",
+      "km": 19.5
+    }
+  },
+  "GB-154": {
+    "status": "ok",
+    "oneWayKm": 4.39,
+    "distanceKm": 8.8,
+    "ascentM": 814,
+    "startElevationM": 187,
+    "start": {
+      "kind": "road",
+      "name": "Walkers Car Park",
+      "parking": "Walkers Car Park",
+      "lat": 56.53312,
+      "lon": -4.14756
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ardeonaig",
+      "place": "village",
+      "km": 4.3
+    }
+  },
+  "GB-892": {
+    "status": "ok",
+    "oneWayKm": 10.67,
+    "distanceKm": 21.3,
+    "ascentM": 1158,
+    "startElevationM": 96,
+    "start": {
+      "kind": "road",
+      "name": "Achnashellach forest",
+      "parking": "Achnashellach forest",
+      "lat": 57.49081,
+      "lon": -5.27163
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Strathcarron",
+      "place": "village",
+      "km": 12.1
+    }
+  },
+  "GB-896": {
+    "status": "ok",
+    "oneWayKm": 16.34,
+    "distanceKm": 32.7,
+    "ascentM": 1526,
+    "startElevationM": 20,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 57.41905,
+      "lon": -5.42848
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Strathcarron",
+      "place": "village",
+      "km": 0.5
+    }
+  },
+  "GB-898": {
+    "status": "ok",
+    "oneWayKm": 14.47,
+    "distanceKm": 28.9,
+    "ascentM": 1388,
+    "startElevationM": 20,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 57.41905,
+      "lon": -5.42848
+    },
+    "offPathM": 48,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Strathcarron",
+      "place": "village",
+      "km": 0.5
+    }
+  },
+  "GB-1183": {
+    "status": "ok",
+    "oneWayKm": 7.82,
+    "distanceKm": 15.6,
+    "ascentM": 1093,
+    "startElevationM": 111,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 58.15221,
+      "lon": -4.96155
+    },
+    "offPathM": 7,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Achfary",
+      "place": "village",
+      "km": 17.9
+    }
+  },
+  "GB-1184": {
+    "status": "ok",
+    "oneWayKm": 6.21,
+    "distanceKm": 12.4,
+    "ascentM": 877,
+    "startElevationM": 111,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 58.15221,
+      "lon": -4.96155
+    },
+    "offPathM": 8,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Achfary",
+      "place": "village",
+      "km": 17.9
+    }
+  },
+  "GB-1239": {
+    "status": "ok",
+    "oneWayKm": 4.49,
+    "distanceKm": 9,
+    "ascentM": 1025,
+    "startElevationM": 4,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 57.20283,
+      "lon": -6.29116
+    },
+    "offPathM": 42,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Carbost",
+      "place": "village",
+      "km": 11.6
+    }
+  },
+  "GB-1240": {
+    "status": "ok",
+    "oneWayKm": 3.82,
+    "distanceKm": 7.6,
+    "ascentM": 1003,
+    "startElevationM": 10,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 57.21138,
+      "lon": -6.28839
+    },
+    "offPathM": 7,
+    "gapsM": 0,
+    "maxSac": 6,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Carbost",
+      "place": "village",
+      "km": 10.8
+    }
+  },
+  "GB-1243": {
+    "status": "ok",
+    "oneWayKm": 4.69,
+    "distanceKm": 9.4,
+    "ascentM": 957,
+    "startElevationM": 16,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 57.21981,
+      "lon": -6.29298
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Carbost",
+      "place": "village",
+      "km": 9.8
+    }
+  },
+  "GB-1245": {
+    "status": "ok",
+    "oneWayKm": 3.71,
+    "distanceKm": 7.4,
+    "ascentM": 950,
+    "startElevationM": 16,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 57.21981,
+      "lon": -6.29298
+    },
+    "offPathM": 5,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Carbost",
+      "place": "village",
+      "km": 9.8
+    }
+  },
+  "GB-1247": {
+    "status": "ok",
+    "oneWayKm": 5.59,
+    "distanceKm": 11.2,
+    "ascentM": 894,
+    "startElevationM": 118,
+    "start": {
+      "kind": "road",
+      "name": "Fairy Pools Parking",
+      "parking": "Fairy Pools Parking",
+      "lat": 57.25064,
+      "lon": -6.27209
+    },
+    "offPathM": 5,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Carbost",
+      "place": "village",
+      "km": 7.5
+    }
+  },
+  "GB-1248": {
+    "status": "ok",
+    "oneWayKm": 4.5,
+    "distanceKm": 9,
+    "ascentM": 964,
+    "startElevationM": 4,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 57.20283,
+      "lon": -6.29116
+    },
+    "offPathM": 7,
+    "gapsM": 155,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Carbost",
+      "place": "village",
+      "km": 11.6
+    }
+  },
+  "GB-1250": {
+    "status": "ok",
+    "oneWayKm": 6.24,
+    "distanceKm": 12.5,
+    "ascentM": 1040,
+    "startElevationM": 4,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 57.20283,
+      "lon": -6.29116
+    },
+    "offPathM": 548,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Carbost",
+      "place": "village",
+      "km": 11.6
+    }
+  },
+  "GB-1254": {
+    "status": "ok",
+    "oneWayKm": 6.15,
+    "distanceKm": 12.3,
+    "ascentM": 1025,
+    "startElevationM": 118,
+    "start": {
+      "kind": "road",
+      "name": "Fairy Pools Parking",
+      "parking": "Fairy Pools Parking",
+      "lat": 57.25064,
+      "lon": -6.27209
+    },
+    "offPathM": 9,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Carbost",
+      "place": "village",
+      "km": 7.5
+    }
+  },
+  "GB-1259": {
+    "status": "ok",
+    "oneWayKm": 4.45,
+    "distanceKm": 8.9,
+    "ascentM": 902,
+    "startElevationM": 16,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 57.21981,
+      "lon": -6.29298
+    },
+    "offPathM": 6,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Carbost",
+      "place": "village",
+      "km": 9.8
+    }
+  },
+  "GB-17": {
+    "status": "ok",
+    "oneWayKm": 4.53,
+    "distanceKm": 9.1,
+    "ascentM": 878,
+    "startElevationM": 107,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 56.3791,
+      "lon": -4.21684
+    },
+    "offPathM": 1,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Lochearnhead",
+      "place": "village",
+      "km": 4.3
+    }
+  },
+  "GB-18": {
+    "status": "ok",
+    "oneWayKm": 6.19,
+    "distanceKm": 12.4,
+    "ascentM": 897,
+    "startElevationM": 132,
+    "start": {
+      "kind": "road",
+      "name": "A84",
+      "parking": "",
+      "lat": 56.29419,
+      "lon": -4.29098
+    },
+    "offPathM": 8,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Strathyre",
+      "place": "village",
+      "km": 4.1
+    }
+  },
+  "GB-773": {
+    "status": "ok",
+    "oneWayKm": 10.63,
+    "distanceKm": 21.3,
+    "ascentM": 1277,
+    "startElevationM": 16,
+    "start": {
+      "kind": "road",
+      "name": "Druim na Saille Road",
+      "parking": "",
+      "lat": 56.86135,
+      "lon": -5.34688
+    },
+    "offPathM": 11,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Glenfinnan",
+      "place": "village",
+      "km": 6.1
+    }
+  },
+  "GB-774": {
+    "status": "ok",
+    "oneWayKm": 9.1,
+    "distanceKm": 18.2,
+    "ascentM": 1018,
+    "startElevationM": 19,
+    "start": {
+      "kind": "road",
+      "name": "Glenfinnan",
+      "parking": "Glenfinnan",
+      "lat": 56.87174,
+      "lon": -5.43733
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Glenfinnan",
+      "place": "village",
+      "km": 0.6
+    }
+  },
+  "GB-2359": {
+    "status": "ok",
+    "oneWayKm": 3.81,
+    "distanceKm": 7.6,
+    "ascentM": 925,
+    "startElevationM": 70,
+    "start": {
+      "kind": "road",
+      "name": "Lake Head Car Park",
+      "parking": "Lake Head Car Park",
+      "lat": 54.45616,
+      "lon": -3.26111
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Boot",
+      "place": "village",
+      "km": 6.4
+    }
+  },
+  "GB-2360": {
+    "status": "ok",
+    "oneWayKm": 3.18,
+    "distanceKm": 6.4,
+    "ascentM": 895,
+    "startElevationM": 69,
+    "start": {
+      "kind": "road",
+      "name": "Lake Head Car Park",
+      "parking": "Lake Head Car Park",
+      "lat": 54.45579,
+      "lon": -3.26232
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Boot",
+      "place": "village",
+      "km": 6.4
+    }
+  },
+  "GB-2363": {
+    "status": "ok",
+    "oneWayKm": 4.38,
+    "distanceKm": 8.8,
+    "ascentM": 965,
+    "startElevationM": 70,
+    "start": {
+      "kind": "road",
+      "name": "Lake Head Car Park",
+      "parking": "Lake Head Car Park",
+      "lat": 54.45616,
+      "lon": -3.26111
+    },
+    "offPathM": 6,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Boot",
+      "place": "village",
+      "km": 6.4
+    }
+  },
+  "GB-32": {
+    "status": "ok",
+    "oneWayKm": 5.7,
+    "distanceKm": 11.4,
+    "ascentM": 997,
+    "startElevationM": 9,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 56.15247,
+      "lon": -4.64287
+    },
+    "offPathM": 18,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Luss",
+      "place": "village",
+      "km": 5.7
+    }
+  },
+  "GB-1246": {
+    "status": "ok",
+    "oneWayKm": 5.98,
+    "distanceKm": 12,
+    "ascentM": 978,
+    "startElevationM": 23,
+    "start": {
+      "kind": "road",
+      "name": "A863",
+      "parking": "",
+      "lat": 57.28885,
+      "lon": -6.17726
+    },
+    "offPathM": 8,
+    "gapsM": 0,
+    "maxSac": 6,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Sconser",
+      "place": "village",
+      "km": 4.7
+    }
+  },
+  "GB-1255": {
+    "status": "ok",
+    "oneWayKm": 3.86,
+    "distanceKm": 7.7,
+    "ascentM": 919,
+    "startElevationM": 10,
+    "start": {
+      "kind": "road",
+      "name": "B8083",
+      "parking": "",
+      "lat": 57.22083,
+      "lon": -6.0415
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Torrin",
+      "place": "village",
+      "km": 2
+    }
+  },
+  "GB-1301": {
+    "status": "ok",
+    "oneWayKm": 4.39,
+    "distanceKm": 8.8,
+    "ascentM": 948,
+    "startElevationM": 35,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 56.44682,
+      "lon": -6.06437
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Pennyghael",
+      "place": "village",
+      "km": 9.6
+    }
+  },
+  "GB-1165": {
+    "status": "no-path"
+  },
+  "GB-776": {
+    "status": "ok",
+    "oneWayKm": 9.18,
+    "distanceKm": 18.4,
+    "ascentM": 1068,
+    "startElevationM": 19,
+    "start": {
+      "kind": "road",
+      "name": "Glenfinnan",
+      "parking": "Glenfinnan",
+      "lat": 56.87174,
+      "lon": -5.43733
+    },
+    "offPathM": 10,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Glenfinnan",
+      "place": "village",
+      "km": 0.6
+    }
+  },
+  "GB-361": {
+    "status": "ok",
+    "oneWayKm": 10.15,
+    "distanceKm": 20.3,
+    "ascentM": 988,
+    "startElevationM": 407,
+    "start": {
+      "kind": "road",
+      "name": "The Road to the Isles",
+      "parking": "",
+      "lat": 56.76052,
+      "lon": -4.69057
+    },
+    "offPathM": 8,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Bridge of Orchy",
+      "place": "village",
+      "km": 27.4
+    }
+  },
+  "GB-363": {
+    "status": "ok",
+    "oneWayKm": 7.06,
+    "distanceKm": 14.1,
+    "ascentM": 566,
+    "startElevationM": 407,
+    "start": {
+      "kind": "road",
+      "name": "The Road to the Isles",
+      "parking": "",
+      "lat": 56.76052,
+      "lon": -4.69057
+    },
+    "offPathM": 6,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Bridge of Orchy",
+      "place": "village",
+      "km": 27.4
+    }
+  },
+  "GB-123": {
+    "status": "ok",
+    "oneWayKm": 4.27,
+    "distanceKm": 8.5,
+    "ascentM": 529,
+    "startElevationM": 420,
+    "start": {
+      "kind": "road",
+      "name": "Giorra Dam Car Park",
+      "parking": "Giorra Dam Car Park",
+      "lat": 56.58569,
+      "lon": -4.42478
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Killin",
+      "place": "village",
+      "km": 14.7
+    }
+  },
+  "GB-388": {
+    "status": "ok",
+    "oneWayKm": 7.18,
+    "distanceKm": 14.4,
+    "ascentM": 608,
+    "startElevationM": 342,
+    "start": {
+      "kind": "road",
+      "name": "Layby 94",
+      "parking": "Layby 94",
+      "lat": 56.95232,
+      "lon": -4.21325
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Dalwhinnie",
+      "place": "village",
+      "km": 2.6
+    }
+  },
+  "GB-389": {
+    "status": "ok",
+    "oneWayKm": 6.29,
+    "distanceKm": 12.6,
+    "ascentM": 581,
+    "startElevationM": 388,
+    "start": {
+      "kind": "road",
+      "name": "Layby 87",
+      "parking": "Layby 87",
+      "lat": 56.91055,
+      "lon": -4.23592
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Dalwhinnie",
+      "place": "village",
+      "km": 2.7
+    }
+  },
+  "GB-390": {
+    "status": "ok",
+    "oneWayKm": 6.52,
+    "distanceKm": 13,
+    "ascentM": 677,
+    "startElevationM": 388,
+    "start": {
+      "kind": "road",
+      "name": "Layby 87",
+      "parking": "Layby 87",
+      "lat": 56.91055,
+      "lon": -4.23592
+    },
+    "offPathM": 14,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Dalwhinnie",
+      "place": "village",
+      "km": 2.7
+    }
+  },
+  "GB-2515": {
+    "status": "ok",
+    "oneWayKm": 3.53,
+    "distanceKm": 7.1,
+    "ascentM": 751,
+    "startElevationM": 218,
+    "start": {
+      "kind": "road",
+      "name": "Swirls Car Park",
+      "parking": "Swirls Car Park",
+      "lat": 54.54242,
+      "lon": -3.05714
+    },
+    "offPathM": 16,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Legburthwaite",
+      "place": "village",
+      "km": 2.5
+    }
+  },
+  "GB-2362": {
+    "status": "ok",
+    "oneWayKm": 5.01,
+    "distanceKm": 10,
+    "ascentM": 1048,
+    "startElevationM": 70,
+    "start": {
+      "kind": "road",
+      "name": "Lake Head Car Park",
+      "parking": "Lake Head Car Park",
+      "lat": 54.45616,
+      "lon": -3.26111
+    },
+    "offPathM": 114,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Boot",
+      "place": "village",
+      "km": 6.4
+    }
+  },
+  "GB-483": {
+    "status": "ok",
+    "oneWayKm": 4.89,
+    "distanceKm": 9.8,
+    "ascentM": 773,
+    "startElevationM": 298,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 56.87169,
+      "lon": -3.18841
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Clova",
+      "place": "village",
+      "km": 6
+    }
+  },
+  "GB-621": {
+    "status": "ok",
+    "oneWayKm": 9.25,
+    "distanceKm": 18.5,
+    "ascentM": 656,
+    "startElevationM": 306,
+    "start": {
+      "kind": "road",
+      "name": "Glenbanchor Road",
+      "parking": "",
+      "lat": 57.07031,
+      "lon": -4.15766
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Newtonmore",
+      "place": "village",
+      "km": 2.4
+    }
+  },
+  "GB-624": {
+    "status": "ok",
+    "oneWayKm": 6.28,
+    "distanceKm": 12.6,
+    "ascentM": 626,
+    "startElevationM": 300,
+    "start": {
+      "kind": "road",
+      "name": "General Wade's Military Road",
+      "parking": "",
+      "lat": 57.02055,
+      "lon": -4.43775
+    },
+    "offPathM": 6,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Laggan",
+      "place": "village",
+      "km": 9.4
+    }
+  },
+  "GB-485": {
+    "status": "ok",
+    "oneWayKm": 8.57,
+    "distanceKm": 17.1,
+    "ascentM": 678,
+    "startElevationM": 262,
+    "start": {
+      "kind": "road",
+      "name": "Invermark",
+      "parking": "Invermark",
+      "lat": 56.91158,
+      "lon": -2.91614
+    },
+    "offPathM": 4,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Tarfside",
+      "place": "village",
+      "km": 5
+    }
+  },
+  "GB-758": {
+    "status": "ok",
+    "oneWayKm": 7.85,
+    "distanceKm": 15.7,
+    "ascentM": 967,
+    "startElevationM": 62,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 57.02083,
+      "lon": -4.83971
+    },
+    "offPathM": 8,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Invergarry",
+      "place": "village",
+      "km": 5.8
+    }
+  },
+  "GB-364": {
+    "status": "ok",
+    "oneWayKm": 4.68,
+    "distanceKm": 9.4,
+    "ascentM": 543,
+    "startElevationM": 409,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 56.77516,
+      "lon": -4.6508
+    },
+    "offPathM": 1,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Roybridge",
+      "place": "village",
+      "km": 17.4
+    }
+  },
+  "GB-1": {
+    "status": "ok",
+    "oneWayKm": 5.67,
+    "distanceKm": 11.3,
+    "ascentM": 689,
+    "startElevationM": 242,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 56.42584,
+      "lon": -4.04208
+    },
+    "offPathM": 4,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "St Fillans",
+      "place": "village",
+      "km": 6
+    }
+  },
+  "GB-2319": {
+    "status": "ok",
+    "oneWayKm": 3.52,
+    "distanceKm": 7,
+    "ascentM": 835,
+    "startElevationM": 136,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 54.62561,
+      "lon": -3.15454
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Applethwaite",
+      "place": "village",
+      "km": 1.1
+    }
+  },
+  "GB-623": {
+    "status": "ok",
+    "oneWayKm": 5.09,
+    "distanceKm": 10.2,
+    "ascentM": 623,
+    "startElevationM": 306,
+    "start": {
+      "kind": "road",
+      "name": "Glenbanchor Road",
+      "parking": "",
+      "lat": 57.07031,
+      "lon": -4.15766
+    },
+    "offPathM": 4,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Newtonmore",
+      "place": "village",
+      "km": 2.4
+    }
+  },
+  "GB-626": {
+    "status": "ok",
+    "oneWayKm": 7.27,
+    "distanceKm": 14.5,
+    "ascentM": 796,
+    "startElevationM": 306,
+    "start": {
+      "kind": "road",
+      "name": "Glenbanchor Road",
+      "parking": "",
+      "lat": 57.07031,
+      "lon": -4.15766
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Newtonmore",
+      "place": "village",
+      "km": 2.4
+    }
+  },
+  "GB-1123": {
+    "status": "ok",
+    "oneWayKm": 3.68,
+    "distanceKm": 7.4,
+    "ascentM": 916,
+    "startElevationM": 11,
+    "start": {
+      "kind": "road",
+      "name": "Ben Hope Trail",
+      "parking": "Ben Hope Trail",
+      "lat": 58.39041,
+      "lon": -4.63298
+    },
+    "offPathM": 5,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Tongue",
+      "place": "village",
+      "km": 16
+    }
+  },
+  "GB-1068": {
+    "status": "ok",
+    "oneWayKm": 9.99,
+    "distanceKm": 20,
+    "ascentM": 954,
+    "startElevationM": 29,
+    "start": {
+      "kind": "road",
+      "name": "Inverlael",
+      "parking": "Inverlael",
+      "lat": 57.82079,
+      "lon": -5.05399
+    },
+    "offPathM": 12,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ullapool",
+      "place": "town",
+      "km": 10.4
+    }
+  },
+  "GB-1069": {
+    "status": "ok",
+    "oneWayKm": 14,
+    "distanceKm": 28,
+    "ascentM": 1158,
+    "startElevationM": 115,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 57.89757,
+      "lon": -4.9765
+    },
+    "offPathM": 1248,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ullapool",
+      "place": "town",
+      "km": 10.9
+    }
+  },
+  "GB-1258": {
+    "status": "ok",
+    "oneWayKm": 6.37,
+    "distanceKm": 12.7,
+    "ascentM": 1022,
+    "startElevationM": 4,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 57.20283,
+      "lon": -6.29116
+    },
+    "offPathM": 170,
+    "gapsM": 176,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Carbost",
+      "place": "village",
+      "km": 11.6
     }
   }
 }

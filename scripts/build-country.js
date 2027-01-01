@@ -3,7 +3,7 @@
 //   2. Loads raw summit points from the country's source adapter (scripts/sources/).
 //   3. Filters by minimum height and, if set, prominence.
 //   4. Merges the drafted descriptive content from data/content/<ISO>/*.json.
-//   5. Adds links from data/links/<ISO>.json and data/links/<ISO>.wikipedia.json.
+//   5. Adds links from data/links/<ISO>.json, <ISO>.wikipedia.json and <ISO>.camptocamp.json.
 //   6. Fills empty route fields from data/routes/<ISO>.json (scripts/estimate-routes.js) and outlines
 //      undrafted mountains from it (see scripts/lib/estimates.js).
 // Heights and coordinates always come from the source; content files cannot override them.
@@ -92,6 +92,7 @@ async function main() {
   const content = loadContent(iso);
   const links = readJson(p("data/links", `${iso}.json`), {});
   const wiki = readJson(p("data/links", `${iso}.wikipedia.json`), {});
+  const c2c = readJson(p("data/links", `${iso}.camptocamp.json`), {});
   const usedContent = new Set();
   const routes = readJson(p("data/routes", `${iso}.json`), {});
   const presets = readJson(p("data/content", iso, "_presets.json"), {});
@@ -106,7 +107,7 @@ async function main() {
     const plainName = pt.name.replace(/\s*\[.*?\]\s*/g, " ").trim();
     mountainLinks.push(
       wiki[pt.sourceId]
-        ? { label: "Wikipedia", url: wiki[pt.sourceId] }
+        ? { label: wikiLabel(wiki[pt.sourceId]), url: wiki[pt.sourceId] }
         : { label: "Search Wikipedia", url: `https://en.wikipedia.org/w/index.php?search=${encodeURIComponent(plainName + " mountain")}` },
     );
     if (links.sourcePage) {
@@ -152,7 +153,7 @@ async function main() {
       contentSource: merged.contentSource,
       lastUpdated: merged.lastUpdated,
     };
-    applyEstimate(mountain, routes[id], presets);
+    applyEstimate(mountain, routes[id], presets, c2c[id]);
     mountain.gearNeeded = gearNeeded(mountain);
     return mountain;
   });
@@ -173,3 +174,9 @@ main().catch((e) => {
   console.error(`\nERROR: ${e.message}`);
   process.exit(1);
 });
+
+function wikiLabel(url) {
+  const lang = (url.match(/^https:\/\/([a-z-]+)\.wikipedia\.org/) ?? [])[1] ?? "en";
+  const names = { en: "", de: "German", fr: "French", it: "Italian", sl: "Slovenian", es: "Spanish", no: "Norwegian", nb: "Norwegian", pl: "Polish", sk: "Slovak" };
+  return lang === "en" ? "Wikipedia" : `Wikipedia (${names[lang] ?? lang})`;
+}
