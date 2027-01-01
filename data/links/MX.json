@@ -1,0 +1,26 @@
+{
+  "_comment": "OSM peaks have no curated hill page, so the source page is the OSM node. The Servicio Meteorológico Nacional publishes Mexican forecasts, and CENAPRED reports the Popocatépetl alert level.",
+  "sourcePage": {
+    "label": "OpenStreetMap peak",
+    "urlTemplate": "https://www.openstreetmap.org/node/{osmNodeId}"
+  },
+  "weatherAreas": {
+    "smn": {
+      "label": "Servicio Meteorológico Nacional forecast",
+      "url": "https://smn.conagua.gob.mx/"
+    },
+    "cenapred": {
+      "label": "CENAPRED volcano alert (Popocatépetl)",
+      "url": "https://www.gob.mx/cenapred"
+    },
+    "yr": {
+      "label": "Yr point forecast",
+      "url": "https://www.yr.no/"
+    }
+  },
+  "weatherDefault": [
+    "smn",
+    "cenapred",
+    "yr"
+  ]
+}

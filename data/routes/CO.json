@@ -1,0 +1,999 @@
+{
+  "_meta": {
+    "generated": "2027-01-01",
+    "method": "Cheapest route on OpenStreetMap paths (weighted for SAC grade) from the summit to the nearest road open to cars, lift station or railway station; out and back. Ascent from Copernicus DEM GLO-90 with the surveyed summit height.",
+    "attribution": "© OpenStreetMap contributors (ODbL); Copernicus DEM GLO-90 (© DLR, Airbus; EU/ESA)"
+  },
+  "CO-osm671480146": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Asentamiento Kogui",
+      "place": "hamlet",
+      "km": 7
+    }
+  },
+  "CO-osm762808352": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Asentamiento Kogui",
+      "place": "hamlet",
+      "km": 8.9
+    }
+  },
+  "CO-osm762808335": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Asentamiento Kogui",
+      "place": "hamlet",
+      "km": 6.7
+    }
+  },
+  "CO-osm685235348": {
+    "status": "ok",
+    "oneWayKm": 11.19,
+    "distanceKm": 22.4,
+    "ascentM": 1817,
+    "startElevationM": 3747,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 6.46106,
+      "lon": -72.35836
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Güicán",
+      "place": "town",
+      "km": 13.3
+    }
+  },
+  "CO-osm2764638887": {
+    "status": "ok",
+    "oneWayKm": 12.55,
+    "distanceKm": 25.1,
+    "ascentM": 1940,
+    "startElevationM": 3747,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 6.46106,
+      "lon": -72.35836
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Güicán",
+      "place": "town",
+      "km": 14.7
+    }
+  },
+  "CO-osm592159364": {
+    "status": "ok",
+    "oneWayKm": 27.14,
+    "distanceKm": 54.3,
+    "ascentM": 3894,
+    "startElevationM": 3525,
+    "start": {
+      "kind": "road",
+      "name": "vía a la Capilla",
+      "parking": "",
+      "lat": 6.4212,
+      "lon": -72.37022
+    },
+    "offPathM": 263,
+    "gapsM": 0,
+    "maxSac": 6,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Güicán",
+      "place": "town",
+      "km": 17.1
+    }
+  },
+  "CO-osm752077962": {
+    "status": "ok",
+    "oneWayKm": 20.88,
+    "distanceKm": 41.8,
+    "ascentM": 3176,
+    "startElevationM": 3525,
+    "start": {
+      "kind": "road",
+      "name": "vía a la Capilla",
+      "parking": "",
+      "lat": 6.4212,
+      "lon": -72.37022
+    },
+    "offPathM": 878,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "La Capilla",
+      "place": "hamlet",
+      "km": 9.9
+    }
+  },
+  "CO-osm761746868": {
+    "status": "ok",
+    "oneWayKm": 10.27,
+    "distanceKm": 20.5,
+    "ascentM": 3179,
+    "startElevationM": 3122,
+    "start": {
+      "kind": "road",
+      "name": "37",
+      "parking": "",
+      "lat": 2.94345,
+      "lon": -76.08819
+    },
+    "offPathM": 774,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Mesa de Caloto",
+      "place": "village",
+      "km": 15.8
+    }
+  },
+  "CO-osm1366302165": {
+    "status": "ok",
+    "oneWayKm": 7.98,
+    "distanceKm": 16,
+    "ascentM": 1387,
+    "startElevationM": 4039,
+    "start": {
+      "kind": "road",
+      "name": "El Sifón",
+      "parking": "El Sifón",
+      "lat": 4.93163,
+      "lon": -75.29062
+    },
+    "offPathM": 1343,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "La Cabaña",
+      "place": "hamlet",
+      "km": 6.1
+    }
+  },
+  "CO-osm566695305": {
+    "status": "ok",
+    "oneWayKm": 22.6,
+    "distanceKm": 45.2,
+    "ascentM": 2222,
+    "startElevationM": 3034,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 4.88807,
+      "lon": -75.46846
+    },
+    "offPathM": 609,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Las Trillizas",
+      "place": "hamlet",
+      "km": 4.9
+    }
+  },
+  "CO-osm592157003": {
+    "status": "ok",
+    "oneWayKm": 13.4,
+    "distanceKm": 26.8,
+    "ascentM": 1826,
+    "startElevationM": 3848,
+    "start": {
+      "kind": "road",
+      "name": "vía a la Capilla",
+      "parking": "",
+      "lat": 6.40579,
+      "lon": -72.37486
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "La Capilla",
+      "place": "hamlet",
+      "km": 10.2
+    }
+  },
+  "CO-osm752088240": {
+    "status": "ok",
+    "oneWayKm": 18.45,
+    "distanceKm": 36.9,
+    "ascentM": 2497,
+    "startElevationM": 3525,
+    "start": {
+      "kind": "road",
+      "name": "vía a la Capilla",
+      "parking": "",
+      "lat": 6.4212,
+      "lon": -72.37022
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 6,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Güicán",
+      "place": "town",
+      "km": 20
+    }
+  },
+  "CO-osm5253356875": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Vereda Llano Tablon Grande",
+      "place": "hamlet",
+      "km": 12
+    }
+  },
+  "CO-osm5904785115": {
+    "status": "ok",
+    "oneWayKm": 8.84,
+    "distanceKm": 17.7,
+    "ascentM": 3272,
+    "startElevationM": 2578,
+    "start": {
+      "kind": "road",
+      "name": "Juntas - El Silencio",
+      "parking": "",
+      "lat": 4.60065,
+      "lon": -75.33065
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Juntas",
+      "place": "village",
+      "km": 5.1
+    }
+  },
+  "CO-osm762808366": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Valle de Mamancanaca",
+      "place": "hamlet",
+      "km": 8
+    }
+  },
+  "CO-osm5382079319": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Valle de Mamancanaca",
+      "place": "hamlet",
+      "km": 7.7
+    }
+  },
+  "CO-osm592151840": {
+    "status": "ok",
+    "oneWayKm": 20.65,
+    "distanceKm": 41.3,
+    "ascentM": 3190,
+    "startElevationM": 3747,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 6.46106,
+      "lon": -72.35836
+    },
+    "offPathM": 789,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Güicán",
+      "place": "town",
+      "km": 15.6
+    }
+  },
+  "CO-osm2405635051": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Mamarongo",
+      "place": "village",
+      "km": 20.5
+    }
+  },
+  "CO-osm5382079320": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Donachui",
+      "place": "village",
+      "km": 14.7
+    }
+  },
+  "CO-osm361404725": {
+    "status": "ok",
+    "oneWayKm": 10.8,
+    "distanceKm": 21.6,
+    "ascentM": 1524,
+    "startElevationM": 3240,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 0.91198,
+      "lon": -77.81876
+    },
+    "offPathM": 156,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Cumbal",
+      "place": "town",
+      "km": 3.3
+    }
+  },
+  "CO-osm271128377": {
+    "status": "ok",
+    "oneWayKm": 2.18,
+    "distanceKm": 4.4,
+    "ascentM": 619,
+    "startElevationM": 4137,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 0.80454,
+      "lon": -77.94221
+    },
+    "offPathM": 347,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "El Tambillo",
+      "place": "village",
+      "km": 9.3
+    }
+  },
+  "CO-osm8322712657": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Las Mercedes",
+      "place": "village",
+      "km": 11.2
+    }
+  },
+  "CO-osm4654406145": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Puracé",
+      "place": "village",
+      "km": 16.2
+    }
+  },
+  "CO-osm703234971": {
+    "status": "ok",
+    "oneWayKm": 2.65,
+    "distanceKm": 5.3,
+    "ascentM": 748,
+    "startElevationM": 4029,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 2.3337,
+      "lon": -76.3941
+    },
+    "offPathM": 166,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Puracé",
+      "place": "village",
+      "km": 8.6
+    }
+  },
+  "CO-osm9837559303": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Güicán",
+      "place": "town",
+      "km": 32.3
+    }
+  },
+  "CO-osm703231695": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Güicán",
+      "place": "town",
+      "km": 26.7
+    }
+  },
+  "CO-osm1495875818": {
+    "status": "ok",
+    "oneWayKm": 12.3,
+    "distanceKm": 24.6,
+    "ascentM": 2027,
+    "startElevationM": 2859,
+    "start": {
+      "kind": "road",
+      "name": "Al Porvenir",
+      "parking": "",
+      "lat": 4.85591,
+      "lon": -75.51492
+    },
+    "offPathM": 143,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Cocora",
+      "place": "village",
+      "km": 24.5
+    }
+  },
+  "CO-osm703219297": {
+    "status": "ok",
+    "oneWayKm": 29.66,
+    "distanceKm": 59.3,
+    "ascentM": 5302,
+    "startElevationM": 1838,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 3.59756,
+      "lon": -76.07691
+    },
+    "offPathM": 1,
+    "gapsM": 0,
+    "maxSac": 6,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Toche",
+      "place": "village",
+      "km": 3.1
+    }
+  },
+  "CO-osm4810330610": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Toche",
+      "place": "village",
+      "km": 14.7
+    }
+  },
+  "CO-osm4810330609": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Toche",
+      "place": "village",
+      "km": 21.1
+    }
+  },
+  "CO-osm703234399": {
+    "status": "ok",
+    "oneWayKm": 10.79,
+    "distanceKm": 21.6,
+    "ascentM": 2543,
+    "startElevationM": 2822,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 2.08912,
+      "lon": -76.65665
+    },
+    "offPathM": 233,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ríoblanco Sotará",
+      "place": "village",
+      "km": 1.4
+    }
+  },
+  "CO-osm12790412553": {
+    "status": "ok",
+    "oneWayKm": 6.41,
+    "distanceKm": 12.8,
+    "ascentM": 944,
+    "startElevationM": 3679,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 6.94722,
+      "lon": -72.71259
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Presidente",
+      "place": "village",
+      "km": 8.7
+    }
+  },
+  "CO-osm5744421380": {
+    "status": "ok",
+    "oneWayKm": 18.36,
+    "distanceKm": 36.7,
+    "ascentM": 4010,
+    "startElevationM": 1253,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 10.82491,
+      "lon": -73.98753
+    },
+    "offPathM": 1241,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Mamarongo",
+      "place": "village",
+      "km": 12.5
+    }
+  },
+  "CO-osm2405636736": {
+    "status": "ok",
+    "oneWayKm": 29.89,
+    "distanceKm": 59.8,
+    "ascentM": 5949,
+    "startElevationM": 1247,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 10.72987,
+      "lon": -73.39277
+    },
+    "offPathM": 1112,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Guatapurí",
+      "place": "village",
+      "km": 0.2
+    }
+  },
+  "CO-osm1158131694": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Vetas",
+      "place": "town",
+      "km": 8.1
+    }
+  },
+  "CO-osm972612430": {
+    "status": "ok",
+    "oneWayKm": 29.72,
+    "distanceKm": 59.4,
+    "ascentM": 2869,
+    "startElevationM": 3718,
+    "start": {
+      "kind": "road",
+      "name": "Vía Usme-Sumapaz",
+      "parking": "",
+      "lat": 4.08443,
+      "lon": -74.26001
+    },
+    "offPathM": 13,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "San Juan de Sumapaz",
+      "place": "village",
+      "km": 24.9
+    }
+  },
+  "CO-osm972671963": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "San Juan de Sumapaz",
+      "place": "village",
+      "km": 25
+    }
+  },
+  "CO-osm4821512179": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Tacueyó",
+      "place": "village",
+      "km": 17.6
+    }
+  },
+  "CO-osm4821462707": {
+    "status": "ok",
+    "oneWayKm": 11.06,
+    "distanceKm": 22.1,
+    "ascentM": 2047,
+    "startElevationM": 3214,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 3.30978,
+      "lon": -75.9892
+    },
+    "offPathM": 860,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Los Caleños",
+      "place": "hamlet",
+      "km": 5.4
+    }
+  },
+  "CO-osm336937600": {
+    "status": "ok",
+    "oneWayKm": 3.48,
+    "distanceKm": 7,
+    "ascentM": 1195,
+    "startElevationM": 3353,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 1.21307,
+      "lon": -77.33153
+    },
+    "offPathM": 626,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Anganoy",
+      "place": "village",
+      "km": 3.2
+    }
+  },
+  "CO-osm11201147390": {
+    "status": "ok",
+    "oneWayKm": 8.18,
+    "distanceKm": 16.4,
+    "ascentM": 1378,
+    "startElevationM": 3450,
+    "start": {
+      "kind": "road",
+      "name": "Vía a Arrayanes",
+      "parking": "",
+      "lat": 6.04985,
+      "lon": -72.91967
+    },
+    "offPathM": 1045,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Belén",
+      "place": "town",
+      "km": 6.8
+    }
+  },
+  "CO-osm9021425671": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Carcasí",
+      "place": "town",
+      "km": 16.7
+    }
+  },
+  "CO-osm4810330608": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "La Sonora",
+      "place": "hamlet",
+      "km": 2.6
+    }
+  },
+  "CO-osm4799815389": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Toche",
+      "place": "village",
+      "km": 10.8
+    }
+  },
+  "CO-osm4821511992": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Las Brisas",
+      "place": "hamlet",
+      "km": 7.2
+    }
+  },
+  "CO-osm9308178192": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "La Cruz",
+      "place": "town",
+      "km": 13.2
+    }
+  },
+  "CO-osm703524202": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Tutazá",
+      "place": "village",
+      "km": 18.1
+    }
+  },
+  "CO-osm1166111417": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Vereda La Cima",
+      "place": "village",
+      "km": 18.3
+    }
+  },
+  "CO-osm703234125": {
+    "status": "ok",
+    "oneWayKm": 12.95,
+    "distanceKm": 25.9,
+    "ascentM": 2412,
+    "startElevationM": 2338,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 1.4752,
+      "lon": -76.99887
+    },
+    "offPathM": 8,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "San Bernardo",
+      "place": "town",
+      "km": 6.9
+    }
+  },
+  "CO-osm4255226018": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "San José",
+      "place": "hamlet",
+      "km": 9.1
+    }
+  },
+  "CO-osm4810330624": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Aurora Hermosas",
+      "place": "hamlet",
+      "km": 10.5
+    }
+  },
+  "CO-osm972672020": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "San Juan de Sumapaz",
+      "place": "village",
+      "km": 25.4
+    }
+  },
+  "CO-osm4821511991": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Comunidad indígena de Las Mercedes",
+      "place": "village",
+      "km": 7.5
+    }
+  },
+  "CO-osm618029402": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Guachicono",
+      "place": "village",
+      "km": 11.1
+    }
+  },
+  "CO-osm703173887": {
+    "status": "ok",
+    "oneWayKm": 13.05,
+    "distanceKm": 26.1,
+    "ascentM": 1917,
+    "startElevationM": 2464,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 6.39279,
+      "lon": -76.07774
+    },
+    "offPathM": 7,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Urrao",
+      "place": "town",
+      "km": 10.5
+    }
+  },
+  "CO-osm361305801": {
+    "status": "ok",
+    "oneWayKm": 6.15,
+    "distanceKm": 12.3,
+    "ascentM": 820,
+    "startElevationM": 3660,
+    "start": {
+      "kind": "road",
+      "name": "Camino a la Laguna Verde",
+      "parking": "",
+      "lat": 1.09483,
+      "lon": -77.68569
+    },
+    "offPathM": 498,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Santander de Valencia",
+      "place": "village",
+      "km": 4.4
+    }
+  },
+  "CO-osm2675873934": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Pueblo Rico",
+      "place": "town",
+      "km": 9.5
+    }
+  },
+  "CO-osm762675165": {
+    "status": "ok",
+    "oneWayKm": 6.18,
+    "distanceKm": 12.4,
+    "ascentM": 933,
+    "startElevationM": 3178,
+    "start": {
+      "kind": "road",
+      "name": "Vía a Chingaza",
+      "parking": "",
+      "lat": 4.48078,
+      "lon": -73.78268
+    },
+    "offPathM": 1,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "San Francisco",
+      "place": "village",
+      "km": 11.7
+    }
+  },
+  "CO-osm2675910195": {
+    "status": "ok",
+    "oneWayKm": 6.29,
+    "distanceKm": 12.6,
+    "ascentM": 2549,
+    "startElevationM": 1790,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 5.79055,
+      "lon": -76.05196
+    },
+    "offPathM": 20,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Farallones",
+      "place": "village",
+      "km": 2.7
+    }
+  },
+  "CO-osm2675910194": {
+    "status": "ok",
+    "oneWayKm": 8.93,
+    "distanceKm": 17.9,
+    "ascentM": 2691,
+    "startElevationM": 1620,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 3.32865,
+      "lon": -76.63978
+    },
+    "offPathM": 1,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Pance",
+      "place": "village",
+      "km": 0.5
+    }
+  },
+  "CO-osm4796727508": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Taminaca",
+      "place": "village",
+      "km": 10.3
+    }
+  },
+  "CO-osm9021425666": {
+    "status": "ok",
+    "oneWayKm": 6.91,
+    "distanceKm": 13.8,
+    "ascentM": 1278,
+    "startElevationM": 3308,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 6.86763,
+      "lon": -72.53026
+    },
+    "offPathM": 1222,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Aldea",
+      "place": "hamlet",
+      "km": 9.7
+    }
+  },
+  "CO-osm703218305": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Comunidad indígena de Las Mercedes",
+      "place": "village",
+      "km": 7.3
+    }
+  },
+  "CO-osm332333144": {
+    "status": "ok",
+    "oneWayKm": 2.98,
+    "distanceKm": 6,
+    "ascentM": 680,
+    "startElevationM": 3529,
+    "start": {
+      "kind": "road",
+      "name": "Padua - Alto de Letras",
+      "parking": "",
+      "lat": 5.07011,
+      "lon": -75.28994
+    },
+    "offPathM": 167,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Brasil",
+      "place": "village",
+      "km": 7.7
+    }
+  }
+}

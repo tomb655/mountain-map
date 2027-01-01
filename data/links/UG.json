@@ -1,0 +1,26 @@
+{
+  "_comment": "OSM peaks have no curated hill page, so the source page is the OSM node. The Uganda National Meteorological Authority publishes weather forecasts, and the Uganda Wildlife Authority runs the mountain parks and licenses the guides.",
+  "sourcePage": {
+    "label": "OpenStreetMap peak",
+    "urlTemplate": "https://www.openstreetmap.org/node/{osmNodeId}"
+  },
+  "weatherAreas": {
+    "unma": {
+      "label": "Uganda National Meteorological Authority weather",
+      "url": "https://www.unma.go.ug/"
+    },
+    "uwa": {
+      "label": "Uganda Wildlife Authority",
+      "url": "https://ugandawildlife.org/"
+    },
+    "yr": {
+      "label": "Yr point forecast",
+      "url": "https://www.yr.no/"
+    }
+  },
+  "weatherDefault": [
+    "unma",
+    "uwa",
+    "yr"
+  ]
+}

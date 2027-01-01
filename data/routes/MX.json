@@ -1,0 +1,268 @@
+{
+  "_meta": {
+    "generated": "2027-01-01",
+    "method": "Cheapest route on OpenStreetMap paths (weighted for SAC grade) from the summit to the nearest road open to cars, lift station or railway station; out and back. Ascent from Copernicus DEM GLO-90 with the surveyed summit height.",
+    "attribution": "© OpenStreetMap contributors (ODbL); Copernicus DEM GLO-90 (© DLR, Airbus; EU/ESA)"
+  },
+  "MX-osm2441934796": {
+    "status": "ok",
+    "oneWayKm": 5.55,
+    "distanceKm": 11.1,
+    "ascentM": 1611,
+    "startElevationM": 4059,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 18.99642,
+      "lon": -97.30007
+    },
+    "offPathM": 4,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Santa Cruz Texmalaquilla",
+      "place": "village",
+      "km": 6.1
+    }
+  },
+  "MX-osm58989127": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "San Pedro Benito Juárez",
+      "place": "village",
+      "km": 11.4
+    }
+  },
+  "MX-osm4087970498": {
+    "status": "ok",
+    "oneWayKm": 5.89,
+    "distanceKm": 11.8,
+    "ascentM": 1369,
+    "startElevationM": 3952,
+    "start": {
+      "kind": "road",
+      "name": "Parking de la Joyita",
+      "parking": "Parking de la Joyita",
+      "lat": 19.13363,
+      "lon": -98.6519
+    },
+    "offPathM": 7,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "IVN1",
+      "place": "village",
+      "km": 8.5
+    }
+  },
+  "MX-osm11462153993": {
+    "status": "ok",
+    "oneWayKm": 2.54,
+    "distanceKm": 5.1,
+    "ascentM": 721,
+    "startElevationM": 4146,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 19.119,
+      "lon": -99.74806
+    },
+    "offPathM": 196,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Raíces",
+      "place": "village",
+      "km": 7.6
+    }
+  },
+  "MX-osm8895922655": {
+    "status": "ok",
+    "oneWayKm": 3.52,
+    "distanceKm": 7,
+    "ascentM": 727,
+    "startElevationM": 4146,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 19.119,
+      "lon": -99.74806
+    },
+    "offPathM": 13,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Raíces",
+      "place": "village",
+      "km": 7.6
+    }
+  },
+  "MX-osm4001080127": {
+    "status": "ok",
+    "oneWayKm": 0.2,
+    "distanceKm": 0.4,
+    "ascentM": 117,
+    "startElevationM": 4561,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 18.98625,
+      "lon": -97.31357
+    },
+    "offPathM": 21,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Santa Cruz Texmalaquilla",
+      "place": "village",
+      "km": 5.5
+    }
+  },
+  "MX-osm268380929": {
+    "status": "ok",
+    "oneWayKm": 5.95,
+    "distanceKm": 11.9,
+    "ascentM": 1329,
+    "startElevationM": 3091,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 19.28028,
+      "lon": -98.04246
+    },
+    "offPathM": 10,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Colonia Altamira Guadalupe",
+      "place": "village",
+      "km": 6.2
+    }
+  },
+  "MX-osm290908298": {
+    "status": "ok",
+    "oneWayKm": 1.33,
+    "distanceKm": 2.7,
+    "ascentM": 427,
+    "startElevationM": 3961,
+    "start": {
+      "kind": "road",
+      "name": "Camino al Nevado de Colima",
+      "parking": "",
+      "lat": 19.56507,
+      "lon": -103.6171
+    },
+    "offPathM": 34,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "El Fresnito",
+      "place": "village",
+      "km": 12.5
+    }
+  },
+  "MX-osm740496428": {
+    "status": "ok",
+    "oneWayKm": 0.18,
+    "distanceKm": 0.4,
+    "ascentM": 141,
+    "startElevationM": 4141,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 19.49435,
+      "lon": -97.14846
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Tembladeras",
+      "place": "village",
+      "km": 4
+    }
+  },
+  "MX-osm4393654135": {
+    "status": "ok",
+    "oneWayKm": 6.87,
+    "distanceKm": 13.7,
+    "ascentM": 863,
+    "startElevationM": 3294,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 19.36992,
+      "lon": -98.68227
+    },
+    "offPathM": 11,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Río Frío de Juárez",
+      "place": "village",
+      "km": 2.1
+    }
+  },
+  "MX-osm4393654144": {
+    "status": "ok",
+    "oneWayKm": 4.7,
+    "distanceKm": 9.4,
+    "ascentM": 863,
+    "startElevationM": 3200,
+    "start": {
+      "kind": "road",
+      "name": "Carretera México - Puebla (Libre)",
+      "parking": "",
+      "lat": 19.33275,
+      "lon": -98.71882
+    },
+    "offPathM": 251,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Rancho Viejo",
+      "place": "village",
+      "km": 0.2
+    }
+  },
+  "MX-osm3915510260": {
+    "status": "ok",
+    "oneWayKm": 6.18,
+    "distanceKm": 12.4,
+    "ascentM": 1837,
+    "startElevationM": 2320,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 15.10126,
+      "lon": -92.10256
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Talquián",
+      "place": "village",
+      "km": 2.6
+    }
+  }
+}

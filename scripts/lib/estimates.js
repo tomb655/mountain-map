@@ -176,6 +176,10 @@ const COUNTRY_SEASON = {
   EC: { months: ["Dec", "Jan", "Jun", "Jul", "Aug"], notes: "Climbable all year, but December-January and June-August are usually the most settled; check volcanic activity first." },
   CL: { months: ["Dec", "Jan", "Feb", "Mar"], notes: "Climbing season is the southern summer, December to March; winter (June-September) brings deep snow and severe cold." },
   AR: { months: ["Dec", "Jan", "Feb", "Mar"], notes: "Climbing season is the southern summer, December to March; winter (June-September) brings deep snow and severe cold." },
+  NZ: { months: ["Dec", "Jan", "Feb", "Mar"], notes: "The main alpine season is the southern summer, December to March; the weather changes fast, so watch the MetService mountain forecast. Winter (June-September) brings deep snow and avalanche danger." },
+  CO: { months: ["Dec", "Jan", "Feb"], notes: "December to February is the main dry season; June to August is a second, less reliable window. Check access and volcanic activity before going." },
+  UG: { months: ["Jun", "Jul", "Aug", "Dec", "Jan", "Feb"], notes: "The drier months, June to August and December to February, are best; the rains (March-May and September-November) make the Rwenzori bogs very deep." },
+  MX: { months: ["Nov", "Dec", "Jan", "Feb", "Mar"], notes: "The dry season, November to March, is the climbing season; summer afternoons bring storms and lightning. Check volcanic activity (Popocatépetl is closed)." },
 };
 function highAltitude(m) {
   const local = COUNTRY_SEASON[m.id.slice(0, 2)];
@@ -219,7 +223,7 @@ function basicsOnly(m, presets) {
 // Above about 3,300 m in the Alps a route graded "serious" (T4-T5) usually crosses glaciers or
 // permanent snow, which needs rope, crampons and crevasse skills: treat it as technical. The line is
 // higher in the Caucasus (about 3,600 m) and on Ararat's ice cap (about 4,500 m).
-const GLACIER_M = { CH: 3300, AT: 3300, IT: 3300, FR: 3300, SI: 3300, DE: 3300, LI: 3300, GE: 3600, RU: 3600, AZ: 3600, TR: 4500, NP: 5500, PK: 5500, KG: 4500, TJ: 4800, IR: 5000, KE: 4800, PE: 5000, BO: 5000, EC: 4800, CL: 5200, AR: 5200 };
+const GLACIER_M = { CH: 3300, AT: 3300, IT: 3300, FR: 3300, SI: 3300, DE: 3300, LI: 3300, GE: 3600, RU: 3600, AZ: 3600, TR: 4500, NP: 5500, PK: 5500, KG: 4500, TJ: 4800, IR: 5000, KE: 4800, PE: 5000, BO: 5000, EC: 4800, CL: 5200, AR: 5200, NZ: 2200, CO: 4800, UG: 4600, MX: 5000 };
 function glacierCheck(m, difficulty, reason) {
   const line = GLACIER_M[m.id.split("-")[0]];
   if (difficulty === "serious" && line && m.heightM >= line) {

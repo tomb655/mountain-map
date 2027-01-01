@@ -1,0 +1,97 @@
+{
+ "_meta": {
+  "source": "Camptocamp.org (CC BY-SA)",
+  "generated": "2027-01-01"
+ },
+ "UG-osm633856924": {
+  "waypoint": 1025178,
+  "url": "https://www.camptocamp.org/waypoints/1025178",
+  "matchedBy": "position",
+  "offsetM": 2,
+  "routes": [
+   {
+    "id": 1661040,
+    "title": "Olhukuka Route ",
+    "titlePrefix": "Ngaliema / Mount Stanley (Ruwenzori) - Margherita Peak",
+    "lang": "en",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": 300,
+    "days": [],
+    "quality": "medium"
+   },
+   {
+    "id": 983651,
+    "title": "desde kilembe",
+    "titlePrefix": "Ngaliema / Mont Stanley (Ruwenzori) - Pic Marguerite",
+    "lang": "es",
+    "activities": [
+     "snow_ice_mixed",
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": 6300,
+    "days": [
+     "8"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 54825,
+    "title": "Circuito classico lato ugandese: Bujuku Valley - Punta Margherita - Mujuku Valley",
+    "titlePrefix": "Ngaliema / Mont Stanley (Ruwenzori) - Pic Marguerite",
+    "lang": "it",
+    "activities": [
+     "snow_ice_mixed",
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": 3500,
+    "days": [
+     "8"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "UG-osm6255441232": {
+  "waypoint": 162880,
+  "url": "https://www.camptocamp.org/waypoints/162880",
+  "matchedBy": "position",
+  "offsetM": 49,
+  "routes": []
+ },
+ "UG-osm309205852": {
+  "waypoint": 795159,
+  "url": "https://www.camptocamp.org/waypoints/795159",
+  "matchedBy": "position",
+  "offsetM": 28,
+  "routes": [
+   {
+    "id": 795172,
+    "title": "Versant NE depuis Kidaho",
+    "titlePrefix": "Muhabura",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1837,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ }
+}

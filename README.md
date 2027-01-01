@@ -53,6 +53,10 @@ Four countries are covered so far:
 | Ecuador | Named peaks of 4,000 m+ with 300 m+ prominence (the volcanoes of the Avenue of Volcanoes) | 46 | OpenStreetMap, prominence from the Copernicus DEM, Camptocamp for 15 | 3 drafted (Chimborazo, Cotopaxi, Illiniza Norte); the rest outlined |
 | Chile | Named peaks of 5,000 m+ with 300 m+ prominence (Atacama volcanoes, Central Andes) | 246 | OpenStreetMap, prominence from the Copernicus DEM, Camptocamp for 45 | 5 drafted (Ojos del Salado, Llullaillaco, Parinacota, Licancabur, El Plomo); the rest outlined |
 | Argentina | Named peaks of 5,000 m+ with 300 m+ prominence (Aconcagua and Cuyo, the Puna) | 303 | OpenStreetMap, prominence from the Copernicus DEM, Camptocamp for 57 | 5 drafted (Aconcagua, Ojos del Salado, Pissis, Mercedario, El Plata); the rest outlined |
+| New Zealand | Named peaks of 2,500 m+ with 150 m+ prominence (Southern Alps, North Island volcanoes) | 103 | OpenStreetMap, prominence from the Copernicus DEM, Camptocamp for 15 | 5 drafted (Aoraki / Mount Cook, Tasman, Aspiring, Ruapehu, Taranaki); the rest outlined |
+| Colombia | Named peaks of 4,000 m+ with 300 m+ prominence (Santa Marta, Cocuy, Los Nevados, Huila) | 65 | OpenStreetMap, prominence from the Copernicus DEM, Camptocamp for 6 | 5 drafted (Cristóbal Colón, Ritacuba Blanco, Ruiz, Tolima, Santa Isabel); the rest outlined |
+| Uganda | Named peaks of 3,000 m+ with 100 m+ prominence (Rwenzori, Mount Elgon, Virunga) | 24 | OpenStreetMap, prominence from the Copernicus DEM, Camptocamp for 3 | 4 drafted (Margherita Peak, Vittorio Emanuele, Wagagai, Muhabura); the rest outlined |
+| Mexico | Named peaks of 4,000 m+ with 300 m+ prominence (Trans-Mexican Volcanic Belt) | 13 | OpenStreetMap, prominence from the Copernicus DEM, Camptocamp for 3 | 5 drafted (Orizaba, Popocatépetl, Iztaccíhuatl, Nevado de Toluca, Malinche); the rest outlined |
 
 Wherever a drafted entry has no distance, ascent or time, the panel shows an estimate, marked "≈". Mountains with no drafted entry get an outline worked out from map data, with an "Estimated from map data" badge. See "Route estimates" below.
 

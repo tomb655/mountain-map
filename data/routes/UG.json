@@ -1,0 +1,477 @@
+{
+  "_meta": {
+    "generated": "2027-01-01",
+    "method": "Cheapest route on OpenStreetMap paths (weighted for SAC grade) from the summit to the nearest road open to cars, lift station or railway station; out and back. Ascent from Copernicus DEM GLO-90 with the surveyed summit height.",
+    "attribution": "© OpenStreetMap contributors (ODbL); Copernicus DEM GLO-90 (© DLR, Airbus; EU/ESA)"
+  },
+  "UG-osm633856924": {
+    "status": "ok",
+    "oneWayKm": 30.72,
+    "distanceKm": 61.4,
+    "ascentM": 5527,
+    "startElevationM": 1705,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 0.22491,
+      "lon": 29.98632
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kyambogho",
+      "place": "village",
+      "km": 0.7
+    }
+  },
+  "UG-osm1521078404": {
+    "status": "ok",
+    "oneWayKm": 29.17,
+    "distanceKm": 58.3,
+    "ascentM": 5244,
+    "startElevationM": 1705,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 0.22491,
+      "lon": 29.98632
+    },
+    "offPathM": 383,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kyambogho",
+      "place": "village",
+      "km": 0.7
+    }
+  },
+  "UG-osm1523162362": {
+    "status": "ok",
+    "oneWayKm": 29.08,
+    "distanceKm": 58.2,
+    "ascentM": 5270,
+    "startElevationM": 1705,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 0.22491,
+      "lon": 29.98632
+    },
+    "offPathM": 764,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kyambogho",
+      "place": "village",
+      "km": 0.7
+    }
+  },
+  "UG-osm1523162376": {
+    "status": "ok",
+    "oneWayKm": 27.21,
+    "distanceKm": 54.4,
+    "ascentM": 5171,
+    "startElevationM": 1705,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 0.22491,
+      "lon": 29.98632
+    },
+    "offPathM": 834,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kyambogho",
+      "place": "village",
+      "km": 0.7
+    }
+  },
+  "UG-osm633955802": {
+    "status": "ok",
+    "oneWayKm": 31.03,
+    "distanceKm": 62.1,
+    "ascentM": 5947,
+    "startElevationM": 1705,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 0.22491,
+      "lon": 29.98632
+    },
+    "offPathM": 69,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kyambogho",
+      "place": "village",
+      "km": 0.7
+    }
+  },
+  "UG-osm633953797": {
+    "status": "ok",
+    "oneWayKm": 26.12,
+    "distanceKm": 52.2,
+    "ascentM": 4534,
+    "startElevationM": 1705,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 0.22491,
+      "lon": 29.98632
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kyambogho",
+      "place": "village",
+      "km": 0.7
+    }
+  },
+  "UG-osm1521094714": {
+    "status": "ok",
+    "oneWayKm": 21.44,
+    "distanceKm": 42.9,
+    "ascentM": 3480,
+    "startElevationM": 1705,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 0.22491,
+      "lon": 29.98632
+    },
+    "offPathM": 494,
+    "gapsM": 221,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kyambogho",
+      "place": "village",
+      "km": 0.7
+    }
+  },
+  "UG-osm1523162343": {
+    "status": "ok",
+    "oneWayKm": 28.9,
+    "distanceKm": 57.8,
+    "ascentM": 5293,
+    "startElevationM": 1705,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 0.22491,
+      "lon": 29.98632
+    },
+    "offPathM": 577,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kyambogho",
+      "place": "village",
+      "km": 0.7
+    }
+  },
+  "UG-osm3338197113": {
+    "status": "ok",
+    "oneWayKm": 20.86,
+    "distanceKm": 41.7,
+    "ascentM": 3548,
+    "startElevationM": 1705,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 0.22491,
+      "lon": 29.98632
+    },
+    "offPathM": 294,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kyambogho",
+      "place": "village",
+      "km": 0.7
+    }
+  },
+  "UG-osm3338197105": {
+    "status": "ok",
+    "oneWayKm": 20.5,
+    "distanceKm": 41,
+    "ascentM": 3216,
+    "startElevationM": 1705,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 0.22491,
+      "lon": 29.98632
+    },
+    "offPathM": 431,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kyambogho",
+      "place": "village",
+      "km": 0.7
+    }
+  },
+  "UG-osm1521062884": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ntuma",
+      "place": "village",
+      "km": 13.8
+    }
+  },
+  "UG-osm633953781": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ntuma",
+      "place": "village",
+      "km": 9.6
+    }
+  },
+  "UG-osm1521082040": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ntuma",
+      "place": "village",
+      "km": 10.5
+    }
+  },
+  "UG-osm1521094613": {
+    "status": "ok",
+    "oneWayKm": 14.74,
+    "distanceKm": 29.5,
+    "ascentM": 2924,
+    "startElevationM": 1764,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 0.35698,
+      "lon": 30.02547
+    },
+    "offPathM": 1255,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ruboni",
+      "place": "village",
+      "km": 2.2
+    }
+  },
+  "UG-osm1521094666": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ruboni",
+      "place": "village",
+      "km": 12.6
+    }
+  },
+  "UG-osm3338197112": {
+    "status": "ok",
+    "oneWayKm": 17.28,
+    "distanceKm": 34.6,
+    "ascentM": 3293,
+    "startElevationM": 1705,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 0.22491,
+      "lon": 29.98632
+    },
+    "offPathM": 438,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kyambogho",
+      "place": "village",
+      "km": 0.7
+    }
+  },
+  "UG-osm4107823107": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Masule B",
+      "place": "village",
+      "km": 11.5
+    }
+  },
+  "UG-osm6255441232": {
+    "status": "ok",
+    "oneWayKm": 21.32,
+    "distanceKm": 42.6,
+    "ascentM": 2780,
+    "startElevationM": 1701,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 1.16961,
+      "lon": 34.38949
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kibaya(bumagabula)",
+      "place": "village",
+      "km": 1.3
+    }
+  },
+  "UG-osm3911610776": {
+    "status": "ok",
+    "oneWayKm": 26.6,
+    "distanceKm": 53.2,
+    "ascentM": 3221,
+    "startElevationM": 1701,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 1.16961,
+      "lon": 34.38949
+    },
+    "offPathM": 742,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kibaya(bumagabula)",
+      "place": "village",
+      "km": 1.3
+    }
+  },
+  "UG-osm309205852": {
+    "status": "ok",
+    "oneWayKm": 5.5,
+    "distanceKm": 11,
+    "ascentM": 1852,
+    "startElevationM": 2296,
+    "start": {
+      "kind": "road",
+      "name": "Muhabura Road",
+      "parking": "",
+      "lat": -1.35238,
+      "lon": 29.66177
+    },
+    "offPathM": 35,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Buzeyi",
+      "place": "village",
+      "km": 0.2
+    }
+  },
+  "UG-osm3338197107": {
+    "status": "ok",
+    "oneWayKm": 13.46,
+    "distanceKm": 26.9,
+    "ascentM": 2508,
+    "startElevationM": 1705,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 0.22491,
+      "lon": 29.98632
+    },
+    "offPathM": 177,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kyambogho",
+      "place": "village",
+      "km": 0.7
+    }
+  },
+  "UG-osm3720014520": {
+    "status": "ok",
+    "oneWayKm": 6.19,
+    "distanceKm": 12.4,
+    "ascentM": 1334,
+    "startElevationM": 2335,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -1.35387,
+      "lon": 29.61919
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Gishondori",
+      "place": "village",
+      "km": 0.9
+    }
+  },
+  "UG-osm1815398295": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Narchuch",
+      "place": "village",
+      "km": 1.8
+    }
+  },
+  "UG-osm1833414039": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Lomototo",
+      "place": "village",
+      "km": 6.9
+    }
+  },
+  "UG-osm3342284410": {
+    "status": "ok",
+    "oneWayKm": 5.55,
+    "distanceKm": 11.1,
+    "ascentM": 1355,
+    "startElevationM": 1731,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 0.62836,
+      "lon": 30.15855
+    },
+    "offPathM": 161,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Burungu",
+      "place": "village",
+      "km": 0.6
+    }
+  }
+}

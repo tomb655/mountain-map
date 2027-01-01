@@ -1,0 +1,31 @@
+{
+  "_comment": "OSM peaks have no curated hill page, so the source page is the OSM node. IDEAM publishes Colombian weather forecasts, Parques Nacionales runs the park access rules, and the Servicio Geológico Colombiano reports volcanic activity.",
+  "sourcePage": {
+    "label": "OpenStreetMap peak",
+    "urlTemplate": "https://www.openstreetmap.org/node/{osmNodeId}"
+  },
+  "weatherAreas": {
+    "ideam": {
+      "label": "IDEAM weather forecast",
+      "url": "https://www.ideam.gov.co/"
+    },
+    "pnn": {
+      "label": "Parques Nacionales Naturales de Colombia",
+      "url": "https://www.parquesnacionales.gov.co/"
+    },
+    "sgc": {
+      "label": "Servicio Geológico Colombiano (volcano alerts)",
+      "url": "https://www.sgc.gov.co/"
+    },
+    "yr": {
+      "label": "Yr point forecast",
+      "url": "https://www.yr.no/"
+    }
+  },
+  "weatherDefault": [
+    "ideam",
+    "pnn",
+    "sgc",
+    "yr"
+  ]
+}
