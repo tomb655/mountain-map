@@ -152,3 +152,11 @@ test("near me: the country you're in, or the nearest with data", async () => {
   assert.deepEqual(countryFor({ lat: 0.5, lon: 10.5 }, f, has), { iso: "BB", inside: false });
   assert.deepEqual(countryFor({ lat: 0.5, lon: 2 }, f, has), { iso: "AA", inside: false });
 });
+
+test("daylight: every country with peaks has a time zone", async () => {
+  const { zoneFor } = await import("../src/daylight.ts");
+  const { readFileSync } = await import("node:fs");
+  const c = JSON.parse(readFileSync(new URL("../data/countries.json", import.meta.url), "utf8"));
+  const missing = (Array.isArray(c) ? c : c.countries).filter((x: { iso: string; peakCount?: number }) => x.peakCount && !zoneFor({ id: `${x.iso}-1`, lon: 0 })).map((x: { iso: string }) => x.iso);
+  assert.deepEqual(missing, []);
+});
