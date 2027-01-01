@@ -324,7 +324,7 @@
     "lon": 13.8298161,
     "region": "Julian Alps",
     "difficulty": "serious",
-    "difficultyReason": "The easiest route listed on Camptocamp, \"from Za Ak\", is graded T5 on the SAC hiking scale: a demanding alpine route.",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
     "summary": "Veliki Oltar is a 2,628 m peak in the Julian Alps, with about 187 m of prominence. The nearest village to the start of its shortest mapped route is Belca.",
     "normalRoute": {
       "start": "Triglavska cesta, near Belca",
@@ -854,7 +854,7 @@
     "lon": 13.8422141,
     "region": "Julian Alps",
     "difficulty": "serious",
-    "difficultyReason": "The easiest route listed on Camptocamp, \"običajni pristop mimo bivaka II\", is graded T5 on the SAC hiking scale: a demanding alpine route.",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
     "summary": "Dovški križ is a 2,542 m peak in the Julian Alps, with about 191 m of prominence. The nearest village to the start of its shortest mapped route is Belca.",
     "normalRoute": {
       "start": "Triglavska cesta, near Belca",
@@ -2225,8 +2225,8 @@
     "lat": 46.4289677,
     "lon": 13.7129738,
     "region": "Julian Alps",
-    "difficulty": "technical",
-    "difficultyReason": "Camptocamp lists no hiking route: the easiest, \"Gully between Travnik and Šite\", is a mountaineering route graded D, needing rope and alpine skills.",
+    "difficulty": "serious",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
     "summary": "Travnik is a 2,378 m peak in the Julian Alps, with about 349 m of prominence. The nearest village to the start of its shortest mapped route is Kranjska Gora.",
     "normalRoute": {
       "start": "Prelaz Vršič parkirišče",
@@ -2261,7 +2261,6 @@
     "hazards": [
       "Afternoon thunderstorms in summer: start early",
       "Steep ground, and old snow patches into early summer",
-      "Glaciers and crevasses on some approaches above about 3,000 m",
       "Exposed sections where a slip could be serious"
     ],
     "nearestTown": "Kranjska Gora",
@@ -2529,8 +2528,8 @@
     "lat": 46.3950132,
     "lon": 13.6318875,
     "region": "Julian Alps",
-    "difficulty": "serious",
-    "difficultyReason": "The easiest route listed on Camptocamp, \"Per via normale\", is graded T4 on the SAC hiking scale: an alpine route with scrambling.",
+    "difficulty": "challenging",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
     "summary": "Briceljk is a 2,346 m peak in the Julian Alps, with about 366 m of prominence. The nearest village to the start of its shortest mapped route is Soča.",
     "normalRoute": {
       "start": "The road end near Soča",
@@ -2564,8 +2563,7 @@
     "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
       "Afternoon thunderstorms in summer: start early",
-      "Steep ground, and old snow patches into early summer",
-      "Exposed sections where a slip could be serious"
+      "Steep ground, and old snow patches into early summer"
     ],
     "nearestTown": "Soča",
     "links": [
@@ -2594,9 +2592,7 @@
       "typicalHours"
     ],
     "estimateBasis": "Shortest mapped route from the road end near Soča, out and back",
-    "gearNeeded": [
-      "helmet"
-    ]
+    "gearNeeded": []
   },
   {
     "id": "SI-osm2510809383",
@@ -2753,8 +2749,8 @@
     "lat": 46.423074,
     "lon": 13.6916189,
     "region": "Julian Alps",
-    "difficulty": "technical",
-    "difficultyReason": "Camptocamp lists no hiking route: the easiest, \"Herlec - Kočevar\", is a mountaineering route graded D, needing rope and alpine skills.",
+    "difficulty": "challenging",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
     "summary": "Šite is a 2,308 m peak in the Julian Alps, with about 184 m of prominence. The nearest village to the start of its shortest mapped route is Soča.",
     "normalRoute": {
       "start": "Trenta, near Soča",
@@ -2788,8 +2784,7 @@
     "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
       "Afternoon thunderstorms in summer: start early",
-      "Steep ground, and old snow patches into early summer",
-      "Glaciers and crevasses on some approaches above about 3,000 m"
+      "Steep ground, and old snow patches into early summer"
     ],
     "nearestTown": "Soča",
     "links": [
@@ -2818,9 +2813,7 @@
       "typicalHours"
     ],
     "estimateBasis": "Shortest mapped route from Trenta, near Soča, out and back",
-    "gearNeeded": [
-      "helmet"
-    ]
+    "gearNeeded": []
   },
   {
     "id": "SI-osm2914618221",
@@ -3272,8 +3265,8 @@
     "lat": 46.332239,
     "lon": 14.5385633,
     "region": "Kamnik–Savinja Alps",
-    "difficulty": "serious",
-    "difficultyReason": "The easiest route listed on Camptocamp, \"Severni greben\", is graded T4 on the SAC hiking scale: an alpine route with scrambling.",
+    "difficulty": "challenging",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
     "summary": "Kalški greben is a 2,225 m peak in the Kamnik–Savinja Alps, with about 433 m of prominence. The nearest village to the start of its shortest mapped route is Ambrož pod Krvavcem.",
     "normalRoute": {
       "start": "Njivice 2 lift station",
@@ -3307,8 +3300,7 @@
     "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
       "Afternoon thunderstorms in summer: start early",
-      "Steep ground, and old snow patches into early summer",
-      "Exposed sections where a slip could be serious"
+      "Steep ground, and old snow patches into early summer"
     ],
     "nearestTown": "Ambrož pod Krvavcem",
     "links": [
@@ -3337,9 +3329,7 @@
       "typicalHours"
     ],
     "estimateBasis": "Shortest mapped route from Njivice 2 lift station, out and back",
-    "gearNeeded": [
-      "helmet"
-    ]
+    "gearNeeded": []
   },
   {
     "id": "SI-osm2914618315",
@@ -3741,8 +3731,8 @@
     "lat": 46.3629699,
     "lon": 13.8915731,
     "region": "Julian Alps",
-    "difficulty": "serious",
-    "difficultyReason": "The easiest route listed on Camptocamp, \"iz Srenjskega prevala\", is graded T4 on the SAC hiking scale: an alpine route with scrambling.",
+    "difficulty": "challenging",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
     "summary": "Mali Draški vrh is a 2,132 m peak in the Julian Alps, with about 197 m of prominence. The nearest village to the start of its shortest mapped route is Podjelje.",
     "normalRoute": {
       "start": "The road end near Podjelje",
@@ -3776,8 +3766,7 @@
     "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
       "Afternoon thunderstorms in summer: start early",
-      "Steep ground, and old snow patches into early summer",
-      "Exposed sections where a slip could be serious"
+      "Steep ground, and old snow patches into early summer"
     ],
     "nearestTown": "Podjelje",
     "links": [
@@ -3806,9 +3795,7 @@
       "typicalHours"
     ],
     "estimateBasis": "Shortest mapped route from the road end near Podjelje, out and back",
-    "gearNeeded": [
-      "helmet"
-    ]
+    "gearNeeded": []
   },
   {
     "id": "SI-osm26864845",
@@ -4192,8 +4179,8 @@
     "lat": 46.437301,
     "lon": 14.3439771,
     "region": "Karawanks",
-    "difficulty": "challenging",
-    "difficultyReason": "The easiest route listed on Camptocamp, \"from Kofce\", is graded T3 on the SAC hiking scale: a demanding mountain path.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
     "summary": "Kladivo is a 2,094 m peak in the Karawanks, with about 220 m of prominence. The nearest village to the start of its shortest mapped route is Podljubelj.",
     "normalRoute": {
       "start": "The road end near Podljubelj",

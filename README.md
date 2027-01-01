@@ -178,11 +178,27 @@ node scripts/estimate-routes.js CH
 node scripts/build-country.js CH
 ```
 
-- **Map data:** OpenStreetMap paths, roads, passenger lifts, railway stations, named car parks and villages, downloaded from the Overpass API in 0.1° tiles and cached in `data/cache/routes/<ISO>/`. Switzerland is about 300 tiles and takes a few hours the first time, as the public Overpass servers throttle heavy use.
-- **Route:** the cheapest path from the summit to the nearest road open to cars, passenger lift station or railway station. Harder SAC grades (`sac_scale`) and via ferratas cost more, so the route prefers the easier way up, as normal routes usually do. Path fragments within 300 m of each other are joined, because hill paths are often mapped in pieces. A summit more than 1.5 km from any connected path gets no estimate.
+- **Map data:** OpenStreetMap paths, roads, passenger lifts, railway stations, named car parks and villages, in 0.1° tiles (0.2° for GB and IE) cached in `data/cache/routes/<ISO>/`. The best way to fill the cache is from a free [Geofabrik](https://download.geofabrik.de/) extract, read locally with [pyosmium](https://osmcode.org/pyosmium/) (`pip install osmium`). Switzerland takes about 3 minutes this way:
+
+  ```bash
+  curl -L -o data/raw/osm/switzerland-latest.osm.pbf https://download.geofabrik.de/europe/switzerland-latest.osm.pbf
+  python3 scripts/osm-tiles.py CH data/raw/osm/switzerland-latest.osm.pbf
+  ```
+
+  Without the cache, the estimator asks the public Overpass servers for each tile, which is slow and often refused under heavy use. `scripts/osm-peaks.py <ISO> <extract>` likewise fills the peak-list cache (`data/cache/overpass-<ISO>.json`) from an extract. Tiles on a border only contain the extract's country, so routes that start across the border are missed.
+- **Route:** the cheapest path from the summit to the nearest road open to cars, passenger lift station or railway station. Stations less than 350 m below the summit are ignored (otherwise Säntis would be a stroll from its cable car), and in GB and IE ski lifts and tourist railways are never starts (Snowdon starts at Pen y Pass, Ben Macdui at Coire Cas). Routes over 20 km each way are not used. Harder SAC grades (`sac_scale`) and via ferratas cost more, so the route prefers the easier way up, as normal routes usually do. Path fragments within 300 m of each other are joined, because hill paths are often mapped in pieces. A summit more than 1.5 km from any connected path gets no estimate.
 - **Figures:** distance and ascent are for the round trip, out and back by the same route. Ascent is summed along the route from the Copernicus DEM (90 m), with the surveyed summit height. Time uses Naismith's rule (5 km/h plus 1 hour per 600 m), given as a range up to 30% longer.
 - **Drafted mountains:** only empty fields are filled. The panel marks them "≈" and says the written route may differ: the estimate is the shortest mapped route, which may not be the route described.
 - **Undrafted mountains** (`contentSource: "generated"`): the difficulty comes from the hardest SAC grade on the route. T1 is Easy, T2 Moderate and T3 Challenging. T4–T5 or a via ferrata is Serious, and T6 Technical. More than 300 m off-path is Challenging, or Technical above 3,000 m. Ungraded paths above 2,000 m are Challenging. The start, parking, nearest village, time, months and generic hazards are filled in, and so is a gear list from the country's `_presets.json` (`alpinehike`, `highalpine` or `alps`). These outlines are clearly labelled and are no substitute for a guidebook.
+
+### Camptocamp route grades
+
+[Camptocamp.org](https://www.camptocamp.org/) is a collaborative Alpine route database. `node scripts/fetch-camptocamp.js <ISO>` matches each mountain to a Camptocamp summit (same name within 1.5 km, or within 300 m and 40 m of height). It stores the routes that summit lists in `data/links/<ISO>.camptocamp.json`: name, activities, SAC hiking grade, alpine grade and height gain. Requests are paced at one per second and cached in `data/cache/c2c/`.
+
+- Every matched mountain gets a "Routes on Camptocamp" link.
+- For outlined peaks the **normal route** is the easiest graded summer route Camptocamp lists. T1–T6 map to the five levels as above, and a mountaineering route with no hiking alternative (F, PD, AD…) is Technical. If a graded OSM path reaches the summit and is easier, the OSM grade wins, because Camptocamp often lists only harder variants.
+- Peaks with no usable mapped route but a graded Camptocamp route get an outline from that route alone.
+- Only facts and links are used: no Camptocamp text is copied (its content is CC BY-SA).
 
 ### Writing a source adapter
 
@@ -193,12 +209,13 @@ An adapter in `scripts/sources/` exports `fetchPoints(cfg)` and returns an array
 | Data | Source | Licence |
 | --- | --- | --- |
 | UK and Irish hills (names, heights, prominence, coordinates, regions) | [Database of British and Irish Hills](https://www.hills-database.co.uk/) v18.6 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Peaks for other countries (Slovenia, Switzerland) | [OpenStreetMap](https://www.openstreetmap.org/) via the [Overpass API](https://overpass-api.de/) | [ODbL](https://opendatacommons.org/licenses/odbl/) |
-| Route estimates (paths, lifts, stations, car parks, villages) | [OpenStreetMap](https://www.openstreetmap.org/) via the [Overpass API](https://overpass-api.de/) | [ODbL](https://opendatacommons.org/licenses/odbl/) |
+| Peaks for other countries | [OpenStreetMap](https://www.openstreetmap.org/), via [Geofabrik](https://download.geofabrik.de/) extracts or the [Overpass API](https://overpass-api.de/) | [ODbL](https://opendatacommons.org/licenses/odbl/) |
+| Route estimates (paths, lifts, stations, car parks, villages) | [OpenStreetMap](https://www.openstreetmap.org/), via Geofabrik extracts or the Overpass API | [ODbL](https://opendatacommons.org/licenses/odbl/) |
+| Route grades and height gain for Alpine summits | [Camptocamp.org](https://www.camptocamp.org/) API (facts and links only) | Content [CC BY-SA](https://creativecommons.org/licenses/by-sa/3.0/) |
 | Prominence and route ascent | [Copernicus DEM GLO-30/GLO-90](https://registry.opendata.aws/copernicus-dem/) © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA | Free, with attribution |
 | Map tiles | [OpenTopoMap](https://opentopomap.org/) (OSM data, SRTM elevation) | Map style [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/); data ODbL |
 | Country borders | [Natural Earth](https://www.naturalearthdata.com/) 1:50m Admin 0 | Public domain |
-| Wikipedia links | [Wikidata](https://www.wikidata.org/) (DoBIH number P6515, or name and position) | CC0 |
+| Wikipedia links | [Wikidata](https://www.wikidata.org/) (DoBIH number P6515, or name and position). English first, then the local Wikipedia (`sourceOptions.wikiFallback`, e.g. German for Austria and Switzerland) | CC0 |
 | Weather links | [MWIS](https://www.mwis.org.uk/), [Met Office mountain forecasts](https://www.metoffice.gov.uk/weather/specialist-forecasts/mountain), [Met Éireann mountain forecast](https://www.met.ie/forecasts/mountains-forecast), [ARSO mountain forecast](https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/), [MeteoSwiss](https://www.meteoswiss.admin.ch/weather.html) | Links only; no data is copied |
 | Descriptive content | AI-drafted for this project (`contentSource: "ai-drafted"`), or generated from map data (`"generated"`) | Unverified; check before use |
 

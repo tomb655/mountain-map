@@ -19297,25 +19297,25 @@
   },
   "CH-osm4062487416": {
     "status": "ok",
-    "oneWayKm": 7.39,
-    "distanceKm": 14.8,
-    "ascentM": 1562,
-    "startElevationM": 2429,
+    "oneWayKm": 8.89,
+    "distanceKm": 17.8,
+    "ascentM": 1803,
+    "startElevationM": 989,
     "start": {
-      "kind": "lift",
-      "name": "Oberalp Platten",
+      "kind": "road",
+      "name": "",
       "parking": "",
-      "lat": 46.6664,
-      "lon": 8.66113
+      "lat": 46.73759,
+      "lon": 8.64355
     },
     "offPathM": 598,
     "gapsM": 0,
-    "maxSac": 3,
+    "maxSac": 4,
     "viaFerrata": false,
     "nearestPlace": {
-      "name": "Göschenen",
+      "name": "Gurtnellen",
       "place": "village",
-      "km": 5.5
+      "km": 1.8
     }
   },
   "CH-osm4993295352": {

@@ -82,9 +82,11 @@ function check(iso) {
     if (m.estimated && typeof m.estimateBasis !== "string") err(id, '"estimateBasis" should explain the estimate');
     if (m.contentSource === "none") warn(id, "no descriptive content drafted yet");
     const LEVELS = ["easy", "moderate", "challenging", "serious", "technical"];
-    need("difficulty", (v) => (drafted ? LEVELS.includes(v) : v === null || LEVELS.includes(v)), `one of ${LEVELS.join(", ")}${drafted ? "" : " or null"}`);
+    // Generated outlines may leave the difficulty unrated when there is no route to grade.
+    const mustRate = drafted && m.contentSource !== "generated";
+    need("difficulty", (v) => (mustRate ? LEVELS.includes(v) : v === null || LEVELS.includes(v)), `one of ${LEVELS.join(", ")}${mustRate ? "" : " or null"}`);
     need("gearNeeded", (v) => Array.isArray(v) && v.every((k) => ["helmet", "viaFerrata", "crampons", "rope"].includes(k)), "a list of helmet, viaFerrata, crampons, rope");
-    if (need("difficultyReason", isStr, "a string") && drafted) {
+    if (need("difficultyReason", isStr, "a string") && drafted && m.difficulty) {
       if (!m.difficultyReason.trim()) err(id, "difficultyReason is required when a difficulty is set");
       else if (m.difficultyReason.length > 220) warn(id, "difficultyReason should be one line");
     }

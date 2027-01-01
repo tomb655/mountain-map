@@ -1,4 +1,4 @@
-import { pickNormalRoute, gradeOf } from "./camptocamp.js";
+import { pickNormalRoute, gradeOf, hikeNum } from "./camptocamp.js";
 // Applies route estimates from data/routes/<ISO>.json (made by scripts/estimate-routes.js) to built
 // mountains:
 //   - Drafted mountains: empty distance, ascent and typical-time fields are filled from the estimate,
@@ -58,10 +58,13 @@ function gearPreset(presets, diff, m) {
 }
 
 export function applyEstimate(m, est, presets, c2c) {
-  const pick = pickNormalRoute(c2c);
+  const pick = pickNormalRoute(c2c, m.heightM);
+  // More than 20 km each way is a multi-day expedition, not a usable normal-route estimate.
+  if (est?.status === "ok" && est.oneWayKm > 20) est = null;
   if (c2c?.url) m.links = [...(m.links ?? []), { label: pick ? `Routes on Camptocamp (${pick.n})` : "Camptocamp", url: c2c.url }];
   if (!est || est.status !== "ok") {
     if (pick && m.contentSource === "none") outlineFromCamptocamp(m, pick, presets);
+    else if (m.contentSource === "none" && presets && Object.keys(presets).length) basicsOnly(m, presets);
     return m;
   }
   const r = m.normalRoute;
@@ -73,7 +76,12 @@ export function applyEstimate(m, est, presets, c2c) {
   if (!r.typicalHours) (r.typicalHours = naismithHours(est.distanceKm, est.ascentM)), estimated.push("typicalHours");
 
   if (m.contentSource === "none") {
-    const [difficulty, reason] = pick ? gradeOf(pick) : difficultyFor(m, est);
+    // The normal route is the easiest: if a graded OSM path reaches the summit and is easier than
+    // anything Camptocamp lists (it often lists only harder variants), the OSM grade wins.
+    const osmOnPath = est.offPathM < 100 && est.maxSac > 0;
+    const pickLevel = pick ? (pick.kind === "hiking" ? hikeNum(pick.route) : 7) : null;
+    const useC2c = pick && !(osmOnPath && est.maxSac < pickLevel);
+    const [difficulty, reason] = useC2c ? gradeOf(pick) : difficultyFor(m, est);
     const climb = Math.max(0, round(m.heightM - est.startElevationM, 10));
     const place = est.nearestPlace?.name;
     m.difficulty = difficulty;
@@ -137,6 +145,24 @@ function outlineFromCamptocamp(m, pick, presets) {
   m.hazards = ["Afternoon thunderstorms in summer: start early", "Steep ground, and old snow patches into early summer"];
   if (m.heightM >= 3000 || difficulty === "technical") m.hazards.push("Glaciers and crevasses on some approaches above about 3,000 m");
   if (difficulty === "serious") m.hazards.push("Exposed sections where a slip could be serious");
+  m.contentSource = "generated";
+  m.lastUpdated = new Date().toISOString().slice(0, 10);
+}
+
+// No usable mapped route and no graded Camptocamp route: fill the general fields, but leave the
+// difficulty unrated rather than guess it.
+function basicsOnly(m, presets) {
+  const high = m.heightM >= 3000;
+  m.summary = `${m.name} is a ${fmtNum(Math.round(m.heightM))} m peak in the ${m.region || "mountains"}` + (m.prominenceM != null ? `, with about ${fmtNum(m.prominenceM)} m of prominence.` : ".");
+  m.normalRoute.description = "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it.";
+  const preset = (high && presets.highalpine) || presets.alpinehike || presets.alps || Object.values(presets).find((v) => v && v.summer);
+  if (preset) m.gear = { summer: [...preset.summer], winter: [...preset.winter] };
+  m.bestMonths = m.heightM >= 2500 ? ["Jul", "Aug", "Sep"] : ["Jun", "Jul", "Aug", "Sep"];
+  m.seasonNotes = "Snow can lie on high ground into July and return from October; check current conditions locally.";
+  m.hazards = ["Pathless, possibly loose or exposed ground", "Afternoon thunderstorms in summer: start early"];
+  if (high) m.hazards.push("Glaciers and crevasses on some approaches above about 3,000 m");
+  m.difficulty = null;
+  m.difficultyReason = "";
   m.contentSource = "generated";
   m.lastUpdated = new Date().toISOString().slice(0, 10);
 }

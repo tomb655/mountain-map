@@ -425,5 +425,376 @@
     "notes": "Named OpenStreetMap peaks of at least 2,000 m with at least 100 m prominence, computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Border summits (e.g. Großglockner's neighbours on the Italian border, the Silvretta crest) are included. Regions follow the main Alpine groups using simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
     "borderToleranceKm": 5
+  },
+  {
+    "iso": "NO",
+    "name": "Norway",
+    "minHeightFt": null,
+    "minHeightM": 1500,
+    "minProminenceM": 150,
+    "source": "overpass",
+    "sourceOptions": {
+      "prominence": "dem",
+      "demResolution": 90,
+      "regions": [
+        {
+          "name": "Hurrungane",
+          "minLat": 61.38,
+          "maxLat": 61.5,
+          "minLon": 7.65,
+          "maxLon": 7.95
+        },
+        {
+          "name": "Jotunheimen",
+          "minLat": 61.3,
+          "maxLat": 61.75,
+          "minLon": 7.6,
+          "maxLon": 9.1
+        },
+        {
+          "name": "Jostedalsbreen and Breheimen",
+          "minLat": 61.35,
+          "maxLat": 62.0,
+          "minLon": 6.3,
+          "maxLon": 7.9
+        },
+        {
+          "name": "Rondane",
+          "minLat": 61.75,
+          "maxLat": 62.1,
+          "minLon": 9.4,
+          "maxLon": 10.3
+        },
+        {
+          "name": "Dovrefjell",
+          "minLat": 62.1,
+          "maxLat": 62.5,
+          "minLon": 8.8,
+          "maxLon": 9.9
+        },
+        {
+          "name": "Sunnmøre Alps",
+          "minLat": 61.9,
+          "maxLat": 62.5,
+          "minLon": 5.8,
+          "maxLon": 7.15
+        },
+        {
+          "name": "Romsdal and Trollheimen",
+          "minLat": 62.2,
+          "maxLat": 63.0,
+          "minLon": 7.15,
+          "maxLon": 9.9
+        },
+        {
+          "name": "Southern Norway",
+          "maxLat": 61.35
+        },
+        {
+          "name": "Lyngen Alps and Troms",
+          "minLat": 68.9
+        },
+        {
+          "name": "Lofoten and Vesterålen",
+          "minLat": 67.7,
+          "maxLon": 15.6
+        },
+        {
+          "name": "Northern Norway",
+          "minLat": 64.5
+        },
+        {
+          "name": "Central Norway"
+        }
+      ],
+      "nameTags": [
+        "name:en",
+        "name"
+      ],
+      "wikiFallback": "no"
+    },
+    "notes": "Named OpenStreetMap peaks of at least 1,500 m with at least 150 m prominence, computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes around the main mountain areas and are approximate near boundaries.",
+    "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
+    "borderToleranceKm": 5
+  },
+  {
+    "iso": "FR",
+    "name": "France",
+    "minHeightFt": null,
+    "minHeightM": 2500,
+    "minProminenceM": 100,
+    "source": "overpass",
+    "sourceOptions": {
+      "prominence": "dem",
+      "demResolution": 90,
+      "regions": [
+        {
+          "name": "Pyrenees",
+          "maxLat": 43.5
+        },
+        {
+          "name": "Corsica",
+          "minLon": 8.4,
+          "maxLat": 43.1
+        },
+        {
+          "name": "Mont Blanc massif",
+          "minLat": 45.78,
+          "maxLat": 46.05,
+          "minLon": 6.75,
+          "maxLon": 7.1
+        },
+        {
+          "name": "Chablais and Haut-Giffre",
+          "minLat": 46.0
+        },
+        {
+          "name": "Aravis and Bornes",
+          "minLat": 45.75,
+          "maxLon": 6.75
+        },
+        {
+          "name": "Beaufortain",
+          "minLat": 45.55,
+          "maxLat": 45.78,
+          "minLon": 6.4,
+          "maxLon": 6.8
+        },
+        {
+          "name": "Vanoise",
+          "minLat": 45.2,
+          "maxLat": 45.6,
+          "minLon": 6.55,
+          "maxLon": 7.2
+        },
+        {
+          "name": "Graians (Tarentaise and Haute-Maurienne)",
+          "minLat": 45.2,
+          "minLon": 6.8
+        },
+        {
+          "name": "Belledonne and Grandes Rousses",
+          "minLat": 45.05,
+          "maxLat": 45.55,
+          "maxLon": 6.35
+        },
+        {
+          "name": "Arves and Cerces",
+          "minLat": 45.05,
+          "maxLat": 45.3,
+          "minLon": 6.2
+        },
+        {
+          "name": "Écrins",
+          "minLat": 44.65,
+          "maxLat": 45.1,
+          "minLon": 6.05,
+          "maxLon": 6.55
+        },
+        {
+          "name": "Queyras and Cottian Alps",
+          "minLat": 44.55,
+          "maxLat": 45.05,
+          "minLon": 6.55
+        },
+        {
+          "name": "Dévoluy",
+          "minLat": 44.55,
+          "maxLat": 44.8,
+          "maxLon": 6.05
+        },
+        {
+          "name": "Ubaye and Parpaillon",
+          "minLat": 44.3,
+          "maxLat": 44.6
+        },
+        {
+          "name": "Mercantour",
+          "maxLat": 44.3
+        },
+        {
+          "name": "French Alps"
+        }
+      ],
+      "nameTags": [
+        "name:fr",
+        "name"
+      ],
+      "wikiFallback": "fr"
+    },
+    "notes": "Named OpenStreetMap peaks of at least 2,500 m with at least 100 m prominence in the French Alps, Pyrenees and Corsica, computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Border summits (Mont Blanc, the Pyrenean crest) are included. Regions are simple boxes around the main massifs.",
+    "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
+    "borderToleranceKm": 5
+  },
+  {
+    "iso": "IT",
+    "name": "Italy",
+    "minHeightFt": null,
+    "minHeightM": 2500,
+    "minProminenceM": 100,
+    "source": "overpass",
+    "sourceOptions": {
+      "prominence": "dem",
+      "demResolution": 90,
+      "regions": [
+        {
+          "name": "Etna",
+          "maxLat": 38.5
+        },
+        {
+          "name": "Apennines",
+          "maxLat": 44.0
+        },
+        {
+          "name": "Maritime and Ligurian Alps",
+          "maxLat": 44.45
+        },
+        {
+          "name": "Cottian Alps",
+          "minLat": 44.45,
+          "maxLat": 45.2,
+          "maxLon": 7.5
+        },
+        {
+          "name": "Gran Paradiso and Graian Alps",
+          "minLat": 45.2,
+          "maxLat": 45.7,
+          "maxLon": 7.6
+        },
+        {
+          "name": "Mont Blanc massif",
+          "minLat": 45.7,
+          "maxLat": 45.95,
+          "maxLon": 7.15
+        },
+        {
+          "name": "Pennine Alps (Monte Rosa, Matterhorn)",
+          "minLat": 45.7,
+          "maxLon": 8.1
+        },
+        {
+          "name": "Lepontine Alps",
+          "minLon": 8.0,
+          "maxLon": 9.2,
+          "minLat": 46.0
+        },
+        {
+          "name": "Bergamo Alps",
+          "minLon": 9.3,
+          "maxLon": 10.2,
+          "maxLat": 46.1
+        },
+        {
+          "name": "Bernina and Rhaetian Alps",
+          "minLon": 9.2,
+          "maxLon": 10.4,
+          "minLat": 46.1
+        },
+        {
+          "name": "Ortler and Sesvenna Alps",
+          "minLon": 10.2,
+          "maxLon": 10.95,
+          "minLat": 46.35
+        },
+        {
+          "name": "Adamello, Presanella and Brenta",
+          "minLon": 10.2,
+          "maxLon": 11.1,
+          "maxLat": 46.35
+        },
+        {
+          "name": "Ötztal and Stubai Alps (South Tyrol)",
+          "minLon": 10.6,
+          "maxLon": 11.6,
+          "minLat": 46.6
+        },
+        {
+          "name": "Zillertal Alps and Rieserferner",
+          "minLon": 11.6,
+          "maxLon": 12.4,
+          "minLat": 46.8
+        },
+        {
+          "name": "Dolomites",
+          "minLon": 11.3,
+          "maxLon": 12.6,
+          "minLat": 46.15,
+          "maxLat": 46.8
+        },
+        {
+          "name": "Carnic and Julian Alps",
+          "minLon": 12.6
+        },
+        {
+          "name": "Italian Alps"
+        }
+      ],
+      "nameTags": [
+        "name:it",
+        "name"
+      ],
+      "wikiFallback": "it"
+    },
+    "notes": "Named OpenStreetMap peaks of at least 2,500 m with at least 100 m prominence, computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Border summits (Mont Blanc, Monte Rosa, the Matterhorn, Ortler) are included. Regions are simple boxes around the main groups.",
+    "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
+    "borderToleranceKm": 5
+  },
+  {
+    "iso": "ES",
+    "name": "Spain",
+    "minHeightFt": null,
+    "minHeightM": 2500,
+    "minProminenceM": 100,
+    "source": "overpass",
+    "sourceOptions": {
+      "prominence": "dem",
+      "demResolution": 90,
+      "regions": [
+        {
+          "name": "Sierra Nevada",
+          "maxLat": 38.0
+        },
+        {
+          "name": "Catalan Pyrenees",
+          "minLon": 0.75
+        },
+        {
+          "name": "Aragonese Pyrenees"
+        }
+      ],
+      "nameTags": [
+        "name:es",
+        "name"
+      ],
+      "wikiFallback": "es"
+    },
+    "notes": "Named OpenStreetMap peaks of at least 2,500 m with at least 100 m prominence (the Pyrenees and Sierra Nevada), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Border summits on the Pyrenean crest are included.",
+    "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
+    "borderToleranceKm": 5
+  },
+  {
+    "iso": "AD",
+    "name": "Andorra",
+    "minHeightFt": null,
+    "minHeightM": 2500,
+    "minProminenceM": 100,
+    "source": "overpass",
+    "sourceOptions": {
+      "prominence": "dem",
+      "demResolution": 90,
+      "regions": [
+        {
+          "name": "Andorran Pyrenees"
+        }
+      ],
+      "nameTags": [
+        "name:ca",
+        "name"
+      ],
+      "wikiFallback": "ca"
+    },
+    "notes": "Named OpenStreetMap peaks of at least 2,500 m with at least 100 m prominence, computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Border summits on the French and Spanish borders are included.",
+    "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
+    "borderToleranceKm": 5
   }
 ]

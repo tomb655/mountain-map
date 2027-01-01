@@ -6,15 +6,18 @@ const ALPINE = ["F", "F+", "PD-", "PD", "PD+", "AD-", "AD", "AD+", "D-", "D", "D
 // Long-distance trails list every summit they pass, with no grade or gain for the summit itself.
 const TREK = /transversal|trail|traverse of|haute route|via alpina|tour du|rundweg|höhenweg|slovenian mountain|slovene/i;
 
-const hikeNum = (r) => HIKE[(r.hiking ?? "").slice(0, 2)] ?? null;
+export const hikeNum = (r) => HIKE[(r.hiking ?? "").slice(0, 2)] ?? null;
 const alpineNum = (r) => {
   const i = ALPINE.indexOf((r.alpine ?? "").trim());
   return i < 0 ? null : i;
 };
 
 /** Returns { route, level, kind } for the easiest graded summer route, or null. */
-export function pickNormalRoute(entry) {
-  const routes = (entry?.routes ?? []).filter((r) => !TREK.test(r.title));
+export function pickNormalRoute(entry, heightM = 9000) {
+  // Multi-day traverses report the whole trip's gain; drop figures no single ascent could have.
+  const routes = (entry?.routes ?? [])
+    .filter((r) => !TREK.test(r.title))
+    .map((r) => (r.gainM != null && r.gainM > Math.min(heightM, 3500) ? { ...r, gainM: null } : r));
   const hikes = routes
     .filter((r) => r.activities.includes("hiking") && hikeNum(r))
     .sort((a, b) => hikeNum(a) - hikeNum(b) || (a.gainM == null) - (b.gainM == null) || (a.gainM ?? 0) - (b.gainM ?? 0));

@@ -1,0 +1,16 @@
+{
+  "_comment": "OSM peaks have no curated hill page, so the source page is the OSM node. Météo-France publishes mountain forecasts and the BERA avalanche bulletins.",
+  "sourcePage": {
+    "label": "OpenStreetMap peak",
+    "urlTemplate": "https://www.openstreetmap.org/node/{osmNodeId}"
+  },
+  "weatherAreas": {
+    "mf": {
+      "label": "Météo-France mountain forecast",
+      "url": "https://meteofrance.com/meteo-montagne"
+    }
+  },
+  "weatherDefault": [
+    "mf"
+  ]
+}

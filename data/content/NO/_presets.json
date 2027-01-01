@@ -1,0 +1,29 @@
+{
+  "_comment": "Shared gear lists for Norwegian mountains (fjellet). highalpine is for glacier and roped routes.",
+  "alpinehike": {
+    "summer": [
+      "Sturdy walking boots with a good grip (expect boulder fields, wet ground and snow patches)",
+      "Waterproof jacket and trousers, warm layer, hat and gloves: weather changes fast and summits are often near freezing",
+      "Map at 1:50,000 or 1:25,000 and compass (Norgeskart or a map app with offline maps); many summits have only cairned routes",
+      "Food and water, sun protection, and a head torch outside the midsummer months"
+    ],
+    "winter": [
+      "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+      "Check varsom.no for the avalanche forecast; days are very short in midwinter"
+    ]
+  },
+  "highalpine": {
+    "summer": [
+      "Mountaineering boots, crampons and an ice axe",
+      "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a guided group, which is required on some glaciers)",
+      "Helmet",
+      "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
+      "Glacier glasses and high-factor sun cream",
+      "Map, compass and GPS"
+    ],
+    "winter": [
+      "Winter mountaineering or ski mountaineering only: full avalanche kit and training",
+      "Check varsom.no for the avalanche forecast"
+    ]
+  }
+}
