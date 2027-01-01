@@ -3359,15 +3359,15 @@
     "lon": 8.0054694,
     "region": "Bernese Alps",
     "difficulty": "technical",
-    "difficultyReason": "Camptocamp lists no hiking route: the easiest, \"Arista S\", is a mountaineering route graded AD, needing rope and alpine skills.",
-    "summary": "Eiger is a 3,970 m peak in the Bernese Alps, with about 322 m of prominence. The nearest village to the start of its shortest mapped route is Grindelwald.",
+    "difficultyReason": "The west flank normal route is an exposed, loose rock and snow scramble (AD-) with serious stonefall; the north face is a famous extreme climb.",
+    "summary": "The Eiger is the most famous mountain of the Bernese Oberland, with its notorious 1,800 m north face above Grindelwald and Kleine Scheidegg.",
     "normalRoute": {
-      "start": "Eigerwand railway station",
-      "parking": "Not needed: the route starts at a railway station",
+      "start": "Eigergletscher station (Jungfrau railway), or the Mittellegi hut for the north-east ridge",
+      "parking": "Grindelwald or Lauterbrunnen (railway to Eigergletscher)",
       "distanceKm": 0.8,
       "ascentM": 930,
-      "typicalHours": "1.5-2",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 930 m over 0.4 km from Eigerwand railway station to the summit; the last 400 m are off any mapped path. Return the same way. Camptocamp lists 12 routes on this summit; the easiest is \"Arista S\" (AD). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "typicalHours": "10-12 from Eigergletscher",
+      "description": "The west flank climbs from Eigergletscher up broken rock bands, scree and snow to the summit, descending the same way; route-finding is hard and stonefall common. The Mittellegi ridge (AD) from the Mittellegi hut is the classic guided route."
     },
     "gear": {
       "summer": [
@@ -3388,11 +3388,11 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "seasonNotes": "July to September, when the huts are staffed. Conditions vary a lot from year to year.",
     "hazards": [
-      "Afternoon thunderstorms in summer: start early",
-      "Steep ground, and old snow patches into early summer",
-      "Glaciers and crevasses on some approaches above about 3,000 m"
+      "Stonefall and loose rock on the west flank",
+      "Route-finding, especially in descent",
+      "Fast weather changes"
     ],
     "nearestTown": "Grindelwald",
     "links": [
@@ -3413,12 +3413,11 @@
         "url": "https://www.camptocamp.org/waypoints/40671"
       }
     ],
-    "contentSource": "generated",
+    "contentSource": "ai-drafted",
     "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
-      "ascentM",
-      "typicalHours"
+      "ascentM"
     ],
     "estimateBasis": "Shortest mapped route from Eigerwand railway station, out and back",
     "gearNeeded": [
@@ -7559,15 +7558,15 @@
     "lon": 7.6935866,
     "region": "Bernese Alps",
     "difficulty": "technical",
-    "difficultyReason": "The easiest route listed on Camptocamp, \"De la Balmhornhütte, par la crête NW\", is graded T4 on the SAC hiking scale: an alpine route with scrambling. Above 3,300 m, routes usually cross glaciers or permanent snow: expect to need rope, crampons and crevasse-rescue skills.",
-    "summary": "Balmhorn is a 3,697 m peak in the Bernese Alps, with about 1,022 m of prominence. The nearest village to the start of its shortest mapped route is Kandersteg.",
+    "difficultyReason": "Glacier and a snow ridge (PD) from the Schwarenbach hut on the Gemmi route.",
+    "summary": "Balmhorn is the highest peak between the Gemmi and Lötschen passes, a glaciated summit above Kandersteg and Leukerbad.",
     "normalRoute": {
-      "start": "The road end near Kandersteg",
-      "parking": "No named car park is mapped at the start: check local signs",
+      "start": "Kandersteg (Sunnbüel cable car), via the Berghotel Schwarenbach",
+      "parking": "Kandersteg (Sunnbüel valley station)",
       "distanceKm": 16,
       "ascentM": 1830,
-      "typicalHours": "6-8",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,810 m over 8 km from the road end near Kandersteg to the summit. Return the same way. Camptocamp lists 9 routes on this summit; the easiest is \"De la Balmhornhütte, par la crête NW\" (T4, 865 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "typicalHours": "2 days (hut night)",
+      "description": "From Schwarenbach climb to the Schwarzgletscher and up the Zackengrat or the glacier to the summit."
     },
     "gear": {
       "summer": [
@@ -7588,12 +7587,10 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "seasonNotes": "July to September, when the huts are staffed. Conditions vary a lot from year to year.",
     "hazards": [
-      "Afternoon thunderstorms in summer: start early",
-      "Steep ground, and old snow patches into early summer",
-      "Glaciers and crevasses on some approaches above about 3,000 m",
-      "Exposed sections where a slip could be serious"
+      "Crevasses: rope up on all glacier ground",
+      "Afternoon thunderstorms: start very early"
     ],
     "nearestTown": "Kandersteg",
     "links": [
@@ -7614,12 +7611,11 @@
         "url": "https://www.camptocamp.org/waypoints/37913"
       }
     ],
-    "contentSource": "generated",
+    "contentSource": "ai-drafted",
     "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
-      "ascentM",
-      "typicalHours"
+      "ascentM"
     ],
     "estimateBasis": "Shortest mapped route from the road end near Kandersteg, out and back",
     "gearNeeded": [
@@ -8238,15 +8234,15 @@
     "lon": 7.7725113,
     "region": "Bernese Alps",
     "difficulty": "technical",
-    "difficultyReason": "Camptocamp lists no hiking route: the easiest, \"Arête NW par le Rothornsattel (voie normale)\", is a mountaineering route graded PD, needing rope and alpine skills.",
-    "summary": "Blüemlisalphorn is a 3,663 m peak in the Bernese Alps, with about 885 m of prominence.",
+    "difficultyReason": "Glacier and a steep snow and rock ridge (PD+/AD-) from the Blüemlisalphütte.",
+    "summary": "Blüemlisalphorn is the highest summit of the Blüemlisalp massif above the Oeschinensee near Kandersteg.",
     "normalRoute": {
-      "start": "Start of the \"Arête NW par le Rothornsattel (voie normale)\" route (see Camptocamp)",
-      "parking": "",
+      "start": "Kandersteg (Oeschinensee gondola), via the Blüemlisalphütte",
+      "parking": "Kandersteg",
       "distanceKm": null,
-      "ascentM": 1050,
-      "typicalHours": "",
-      "description": "Outline from route data, not a described route. Camptocamp lists 4 routes on this summit; the easiest is \"Arête NW par le Rothornsattel (voie normale)\" (PD, 1,050 m of ascent). See Camptocamp for the route's start, description and recent conditions reports."
+      "ascentM": null,
+      "typicalHours": "2 days (hut night)",
+      "description": "From the Blüemlisalphütte climb the Blüemlisalpgletscher and the steep north-west ridge of snow and rock to the summit."
     },
     "gear": {
       "summer": [
@@ -8267,13 +8263,13 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "seasonNotes": "July to September, when the huts are staffed. Conditions vary a lot from year to year.",
     "hazards": [
-      "Afternoon thunderstorms in summer: start early",
-      "Steep ground, and old snow patches into early summer",
-      "Glaciers and crevasses on some approaches above about 3,000 m"
+      "Steep, often icy ridge",
+      "Crevasses: rope up on all glacier ground",
+      "Afternoon thunderstorms: start very early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Kandersteg",
     "links": [
       {
         "label": "Wikipedia",
@@ -8292,7 +8288,7 @@
         "url": "https://www.camptocamp.org/waypoints/43092"
       }
     ],
-    "contentSource": "generated",
+    "contentSource": "ai-drafted",
     "lastUpdated": "2027-01-01",
     "gearNeeded": [
       "helmet",
@@ -9527,15 +9523,15 @@
     "lon": 8.9148592,
     "region": "Glarus Alps",
     "difficulty": "technical",
-    "difficultyReason": "Camptocamp lists no hiking route: the easiest, \"depuis la Fridolinshutte\", is a mountaineering route graded PD, needing rope and alpine skills.",
-    "summary": "Tödi is a 3,614 m peak in the Glarus Alps, with about 1,568 m of prominence.",
+    "difficultyReason": "Long glacier climb (PD) from the Fridolinshütte or Planurahütte, with a big height gain; the highest peak of the Glarus Alps.",
+    "summary": "Tödi is the highest peak of the Glarus Alps, a massive glaciated mountain at the head of the Linthal.",
     "normalRoute": {
-      "start": "Start of the \"depuis la Fridolinshutte\" route (see Camptocamp)",
-      "parking": "",
+      "start": "Tierfed (Linthal), via the Fridolinshütte and Grünhornhütte",
+      "parking": "Tierfed, above Linthal",
       "distanceKm": null,
-      "ascentM": 1600,
-      "typicalHours": "",
-      "description": "Outline from route data, not a described route. Camptocamp lists 10 routes on this summit; the easiest is \"depuis la Fridolinshutte\" (PD, 1,600 m of ascent). See Camptocamp for the route's start, description and recent conditions reports."
+      "ascentM": null,
+      "typicalHours": "2 days (hut night)",
+      "description": "From the Fridolinshütte climb the Bifertenfirn glacier, passing the steep, crevassed 'Gelbe Wand' section, to the summit plateau of Piz Russein."
     },
     "gear": {
       "summer": [
@@ -9556,13 +9552,13 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "seasonNotes": "July to September, when the huts are staffed. Conditions vary a lot from year to year.",
     "hazards": [
-      "Afternoon thunderstorms in summer: start early",
-      "Steep ground, and old snow patches into early summer",
-      "Glaciers and crevasses on some approaches above about 3,000 m"
+      "Steep, crevassed glacier section",
+      "Crevasses: rope up on all glacier ground",
+      "Afternoon thunderstorms: start very early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Linthal",
     "links": [
       {
         "label": "Wikipedia",
@@ -9581,7 +9577,7 @@
         "url": "https://www.camptocamp.org/waypoints/37937"
       }
     ],
-    "contentSource": "generated",
+    "contentSource": "ai-drafted",
     "lastUpdated": "2027-01-01",
     "gearNeeded": [
       "helmet",
@@ -13112,29 +13108,28 @@
     "lat": 46.4084924,
     "lon": 9.8161413,
     "region": "Bernina Range",
-    "difficulty": "technical",
-    "difficultyReason": "Camptocamp lists no hiking route: the easiest, \"Voie normale\", is a mountaineering route graded F, needing rope and alpine skills.",
-    "summary": "Piz Corvatsch is a 3,451 m peak in the Bernina Range, with about 385 m of prominence. The nearest village to the start of its shortest mapped route is Surlej.",
+    "difficulty": "moderate",
+    "difficultyReason": "The cable car reaches a station just below the summit; the short final path is rough but easy (T2). On foot it is a long T3 hike.",
+    "summary": "Piz Corvatsch is the Upper Engadine peak above Silvaplana and St. Moritz, with a cable car to the highest station in eastern Switzerland.",
     "normalRoute": {
-      "start": "Corvatsch lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
+      "start": "Corvatsch top station (from Surlej)",
+      "parking": "Surlej (Corvatsch cable car)",
       "distanceKm": 2.4,
       "ascentM": 370,
-      "typicalHours": "1-1.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 230 m over 1.2 km from Corvatsch lift station to the summit; the last 1,100 m are off any mapped path. Return the same way. Camptocamp lists 4 routes on this summit; the easiest is \"Voie normale\" (F). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "typicalHours": "1 from the top station; 6-7 on foot from Surlej",
+      "description": "From the top station follow the rough path along the ridge to the summit. Walkers from the valley climb via the Fuorcla Surlej path."
     },
     "gear": {
       "summer": [
-        "Mountaineering boots that take crampons, crampons and an ice axe",
-        "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a certified mountain guide)",
-        "Helmet",
-        "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
-        "Glacier glasses and high-factor sun cream",
-        "Map, altimeter or GPS, head torch; hut reservation"
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:25,000 (e.g. swisstopo) or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky T4+ routes"
       ],
       "winter": [
-        "Ski-mountaineering or winter alpinism only: full avalanche kit (transceiver, shovel, probe) and training",
-        "Check the SLF avalanche bulletin; most huts are unguarded outside spring and summer"
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Check the SLF avalanche bulletin; many summer paths are not marked or safe in winter"
       ]
     },
     "bestMonths": [
@@ -13142,13 +13137,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "seasonNotes": "July to September.",
     "hazards": [
-      "Afternoon thunderstorms in summer: start early",
-      "Steep ground, and old snow patches into early summer",
-      "Glaciers and crevasses on some approaches above about 3,000 m"
+      "Altitude: 3,300 m+",
+      "Rocky ridge"
     ],
-    "nearestTown": "Surlej",
+    "nearestTown": "Silvaplana",
     "links": [
       {
         "label": "Wikipedia",
@@ -13167,19 +13161,14 @@
         "url": "https://www.camptocamp.org/waypoints/296308"
       }
     ],
-    "contentSource": "generated",
+    "contentSource": "ai-drafted",
     "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
-      "ascentM",
-      "typicalHours"
+      "ascentM"
     ],
     "estimateBasis": "Shortest mapped route from Corvatsch lift station, out and back",
-    "gearNeeded": [
-      "helmet",
-      "crampons",
-      "rope"
-    ]
+    "gearNeeded": []
   },
   {
     "id": "CH-osm449555955",
@@ -14117,15 +14106,15 @@
     "lon": 9.8727883,
     "region": "Albula Alps",
     "difficulty": "technical",
-    "difficultyReason": "Camptocamp lists no hiking route: the easiest, \"dall'Albulapass per la Porta d'Es-cha - via normale da Cap. d'Es-cha\", is a mountaineering route graded PD, needing rope and alpine skills.",
-    "summary": "Piz Kesch is a 3,418 m peak in the Albula Alps, with about 1,501 m of prominence. The nearest village to the start of its shortest mapped route is Bever.",
+    "difficultyReason": "Glacier (Porchabella) and a rocky summit ridge with easy climbing (PD-, II) from the Keschhütte.",
+    "summary": "Piz Kesch is the highest peak of the Albula Alps, a striking rock and glacier summit above the Engadine and the Keschhütte.",
     "normalRoute": {
-      "start": "Via d'Alvra, near Bever",
-      "parking": "No named car park is mapped at the start: check local signs",
+      "start": "Chants (Val Tuors, Bergün), via the Keschhütte",
+      "parking": "Chants (Val Tuors)",
       "distanceKm": 16,
       "ascentM": 1360,
-      "typicalHours": "5.5-7",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,160 m over 8.1 km from Via d'Alvra, near Bever to the summit; the last 1,100 m are off any mapped path. Return the same way. Camptocamp lists 6 routes on this summit; the easiest is \"dall'Albulapass per la Porta d'Es-cha - via normale da Cap. d'Es-cha\" (PD, 1,160 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "typicalHours": "2 days (hut night)",
+      "description": "From the Keschhütte cross the Porchabella glacier to the Keschnadel col, then scramble the rocky summit ridge (II)."
     },
     "gear": {
       "summer": [
@@ -14146,14 +14135,13 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "seasonNotes": "July to September, when the huts are staffed. Conditions vary a lot from year to year.",
     "hazards": [
-      "Afternoon thunderstorms in summer: start early",
-      "Steep ground, and old snow patches into early summer",
-      "Glaciers and crevasses on some approaches above about 3,000 m",
-      "Exposed sections where a slip could be serious"
+      "Easy but exposed rock on the summit ridge",
+      "Crevasses: rope up on all glacier ground",
+      "Afternoon thunderstorms: start very early"
     ],
-    "nearestTown": "Bever",
+    "nearestTown": "Bergün",
     "links": [
       {
         "label": "Wikipedia",
@@ -14172,12 +14160,11 @@
         "url": "https://www.camptocamp.org/waypoints/37998"
       }
     ],
-    "contentSource": "generated",
+    "contentSource": "ai-drafted",
     "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
-      "ascentM",
-      "typicalHours"
+      "ascentM"
     ],
     "estimateBasis": "Shortest mapped route from Via d'Alvra, near Bever, out and back",
     "gearNeeded": [
@@ -14565,29 +14552,29 @@
     "lat": 46.7989742,
     "lon": 10.0714382,
     "region": "Silvretta",
-    "difficulty": "technical",
-    "difficultyReason": "Camptocamp lists no hiking route: the easiest, \"corredor SE\", is a mountaineering route graded PD+, needing rope and alpine skills.",
-    "summary": "Piz Linard is a 3,410 m peak in the Silvretta, with about 1,023 m of prominence. The nearest village to the start of its shortest mapped route is Lavin.",
+    "difficulty": "serious",
+    "difficultyReason": "Steep, loose route on the south flank (T5, I-II) from the Chamanna dal Linard; the highest peak of the Silvretta.",
+    "summary": "Piz Linard is the highest peak of the Silvretta, a steep rock pyramid above Lavin in the Lower Engadine.",
     "normalRoute": {
-      "start": "Sur Sasslatsch, near Lavin",
-      "parking": "No named car park is mapped at the start: check local signs",
+      "start": "Lavin, via the Chamanna dal Linard",
+      "parking": "Lavin",
       "distanceKm": 14,
       "ascentM": 1860,
-      "typicalHours": "6-7.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,840 m over 6.8 km from Sur Sasslatsch, near Lavin to the summit; the last 550 m are off any mapped path. Return the same way. Camptocamp lists 2 routes on this summit; the easiest is \"corredor SE\" (PD+, 1,100 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "typicalHours": "8-10",
+      "description": "From the Linard hut climb scree and a loose gully on the south flank, then easy rock to the summit. Stonefall is a real hazard."
     },
     "gear": {
       "summer": [
-        "Mountaineering boots that take crampons, crampons and an ice axe",
-        "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a certified mountain guide)",
         "Helmet",
-        "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
-        "Glacier glasses and high-factor sun cream",
-        "Map, altimeter or GPS, head torch; hut reservation"
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:25,000 (e.g. swisstopo) or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky T4+ routes"
       ],
       "winter": [
-        "Ski-mountaineering or winter alpinism only: full avalanche kit (transceiver, shovel, probe) and training",
-        "Check the SLF avalanche bulletin; most huts are unguarded outside spring and summer"
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Check the SLF avalanche bulletin; many summer paths are not marked or safe in winter"
       ]
     },
     "bestMonths": [
@@ -14595,11 +14582,10 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "seasonNotes": "July to September.",
     "hazards": [
-      "Afternoon thunderstorms in summer: start early",
-      "Steep ground, and old snow patches into early summer",
-      "Glaciers and crevasses on some approaches above about 3,000 m"
+      "Loose rock and stonefall",
+      "Old snow in the gully"
     ],
     "nearestTown": "Lavin",
     "links": [
@@ -14620,18 +14606,15 @@
         "url": "https://www.camptocamp.org/waypoints/43716"
       }
     ],
-    "contentSource": "generated",
+    "contentSource": "ai-drafted",
     "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
-      "ascentM",
-      "typicalHours"
+      "ascentM"
     ],
     "estimateBasis": "Shortest mapped route from Sur Sasslatsch, near Lavin, out and back",
     "gearNeeded": [
-      "helmet",
-      "crampons",
-      "rope"
+      "helmet"
     ]
   },
   {
@@ -20748,15 +20731,15 @@
     "lon": 9.9565297,
     "region": "Albula Alps",
     "difficulty": "challenging",
-    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
-    "summary": "Piz Languard is a 3,261 m peak in the Albula Alps, with about 943 m of prominence. The nearest village to the start of its shortest mapped route is Pontresina.",
+    "difficultyReason": "Marked mountain path (T2-T3) from Pontresina or the Alp Languard chairlift, rocky near the top; a summit hut (Chamanna Georgy).",
+    "summary": "Piz Languard is a celebrated viewpoint above Pontresina in the Upper Engadine, facing the Bernina group across the valley.",
     "normalRoute": {
-      "start": "Languard lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
+      "start": "Pontresina (Alp Languard chairlift top station)",
+      "parking": "Pontresina",
       "distanceKm": 7.8,
       "ascentM": 1070,
-      "typicalHours": "3.5-4.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 950 m over 3.9 km from Languard lift station to the summit. Return the same way. Camptocamp lists 1 route on this summit; the easiest is \"Da Pontresina per il Val Languard\" (T5, 1,500 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "typicalHours": "4-5 from the chairlift",
+      "description": "From Alp Languard follow the marked path up the slopes past the Paradis viewpoint to the Georgy hut, then up the rocky final section to the summit."
     },
     "gear": {
       "summer": [
@@ -20776,11 +20759,10 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "seasonNotes": "July to September.",
     "hazards": [
-      "Afternoon thunderstorms in summer: start early",
-      "Steep ground, and old snow patches into early summer",
-      "Glaciers and crevasses on some approaches above about 3,000 m"
+      "Rocky, exposed final section",
+      "Thunderstorms"
     ],
     "nearestTown": "Pontresina",
     "links": [
@@ -20801,12 +20783,11 @@
         "url": "https://www.camptocamp.org/waypoints/218504"
       }
     ],
-    "contentSource": "generated",
+    "contentSource": "ai-drafted",
     "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
-      "ascentM",
-      "typicalHours"
+      "ascentM"
     ],
     "estimateBasis": "Shortest mapped route from Languard lift station, out and back",
     "gearNeeded": []
@@ -21806,28 +21787,29 @@
     "lat": 46.3547531,
     "lon": 7.3608174,
     "region": "Bernese Alps",
-    "difficulty": "serious",
-    "difficultyReason": "The easiest route listed on Camptocamp, \"Wildhorn depuis le barrage de Tseuzier\", is graded T4 on the SAC hiking scale: an alpine route with scrambling.",
-    "summary": "Wildhorn is a 3,250 m peak in the Bernese Alps, with about 970 m of prominence. The nearest village to the start of its shortest mapped route is Plans-Mayens.",
+    "difficulty": "technical",
+    "difficultyReason": "Glacier (Glacier du Wildhorn) from the Wildhornhütte, an easy glacier ascent (F).",
+    "summary": "Wildhorn is a glaciated peak on the Bernese-Valais border above the Lenk and Iffigenalp valleys.",
     "normalRoute": {
-      "start": "Tseuzier",
-      "parking": "Tseuzier",
+      "start": "Iffigenalp (Lenk), via the Wildhornhütte",
+      "parking": "Iffigenalp (toll road from Lenk)",
       "distanceKm": 17,
       "ascentM": 1670,
-      "typicalHours": "6-8",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,470 m over 8.6 km from Tseuzier to the summit; the last 150 m are off any mapped path. Return the same way. Camptocamp lists 23 routes on this summit; the easiest is \"Wildhorn depuis le barrage de Tseuzier\" (T4, 1,500 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "typicalHours": "2 days (hut night), or a long day",
+      "description": "From the Wildhornhütte climb to the Wildhorn glacier and up its gentle slopes to the summit ridge."
     },
     "gear": {
       "summer": [
-        "Sturdy mountain boots with a good grip",
-        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
-        "Hiking map at 1:25,000 (e.g. swisstopo) or a map app with offline maps",
-        "Food, plenty of water, sun cream and sunglasses",
-        "Helmet on rocky T4+ routes"
+        "Mountaineering boots that take crampons, crampons and an ice axe",
+        "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a certified mountain guide)",
+        "Helmet",
+        "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
+        "Glacier glasses and high-factor sun cream",
+        "Map, altimeter or GPS, head torch; hut reservation"
       ],
       "winter": [
-        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
-        "Check the SLF avalanche bulletin; many summer paths are not marked or safe in winter"
+        "Ski-mountaineering or winter alpinism only: full avalanche kit (transceiver, shovel, probe) and training",
+        "Check the SLF avalanche bulletin; most huts are unguarded outside spring and summer"
       ]
     },
     "bestMonths": [
@@ -21835,14 +21817,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "seasonNotes": "July to September, when the huts are staffed. Conditions vary a lot from year to year.",
     "hazards": [
-      "Afternoon thunderstorms in summer: start early",
-      "Steep ground, and old snow patches into early summer",
-      "Glaciers and crevasses on some approaches above about 3,000 m",
-      "Exposed sections where a slip could be serious"
+      "Crevasses: rope up on all glacier ground",
+      "Afternoon thunderstorms: start very early"
     ],
-    "nearestTown": "Plans-Mayens",
+    "nearestTown": "Lenk",
     "links": [
       {
         "label": "Wikipedia",
@@ -21861,16 +21841,17 @@
         "url": "https://www.camptocamp.org/waypoints/38296"
       }
     ],
-    "contentSource": "generated",
+    "contentSource": "ai-drafted",
     "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
-      "ascentM",
-      "typicalHours"
+      "ascentM"
     ],
     "estimateBasis": "Shortest mapped route from Tseuzier, out and back",
     "gearNeeded": [
-      "helmet"
+      "helmet",
+      "crampons",
+      "rope"
     ]
   },
   {
@@ -22777,28 +22758,29 @@
     "lat": 46.4005085,
     "lon": 7.5284329,
     "region": "Bernese Alps",
-    "difficulty": "challenging",
-    "difficultyReason": "The easiest route listed on Camptocamp, \"Par le Flueseeli\", is graded T3 on the SAC hiking scale: a demanding mountain path.",
-    "summary": "Wildstrubel is a 3,244 m peak in the Bernese Alps, with about 821 m of prominence. The nearest village to the start of its shortest mapped route is Lenk.",
+    "difficulty": "technical",
+    "difficultyReason": "Glacier walk (Glacier de la Plaine Morte or Wildstrubelgletscher, F) from the Lämmerenhütte.",
+    "summary": "Wildstrubel is a broad glaciated massif on the Bernese-Valais border between the Gemmi pass and Crans-Montana.",
     "normalRoute": {
-      "start": "Hasenweide, near Lenk",
-      "parking": "No named car park is mapped at the start: check local signs",
+      "start": "Gemmi pass (cable car from Leukerbad), via the Lämmerenhütte",
+      "parking": "Leukerbad (Gemmibahn)",
       "distanceKm": 17,
       "ascentM": 2330,
-      "typicalHours": "7.5-9.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 2,130 m over 8.4 km from Hasenweide, near Lenk to the summit. Return the same way. Camptocamp lists 27 routes on this summit; the easiest is \"Par le Flueseeli\" (T3, 2,139 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "typicalHours": "2 days (hut night), or a long day",
+      "description": "From the Lämmerenhütte climb the Lämmerengletscher glacier to the summit ridge and the west summit."
     },
     "gear": {
       "summer": [
-        "Sturdy mountain boots with a good grip",
-        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
-        "Hiking map at 1:25,000 (e.g. swisstopo) or a map app with offline maps",
-        "Food, plenty of water, sun cream and sunglasses",
-        "Helmet on rocky T4+ routes"
+        "Mountaineering boots that take crampons, crampons and an ice axe",
+        "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a certified mountain guide)",
+        "Helmet",
+        "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
+        "Glacier glasses and high-factor sun cream",
+        "Map, altimeter or GPS, head torch; hut reservation"
       ],
       "winter": [
-        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
-        "Check the SLF avalanche bulletin; many summer paths are not marked or safe in winter"
+        "Ski-mountaineering or winter alpinism only: full avalanche kit (transceiver, shovel, probe) and training",
+        "Check the SLF avalanche bulletin; most huts are unguarded outside spring and summer"
       ]
     },
     "bestMonths": [
@@ -22806,13 +22788,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "seasonNotes": "July to September, when the huts are staffed. Conditions vary a lot from year to year.",
     "hazards": [
-      "Afternoon thunderstorms in summer: start early",
-      "Steep ground, and old snow patches into early summer",
-      "Glaciers and crevasses on some approaches above about 3,000 m"
+      "Crevasses: rope up on all glacier ground",
+      "Afternoon thunderstorms: start very early"
     ],
-    "nearestTown": "Lenk",
+    "nearestTown": "Leukerbad",
     "links": [
       {
         "label": "Wikipedia",
@@ -22831,15 +22812,18 @@
         "url": "https://www.camptocamp.org/waypoints/37252"
       }
     ],
-    "contentSource": "generated",
+    "contentSource": "ai-drafted",
     "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
-      "ascentM",
-      "typicalHours"
+      "ascentM"
     ],
     "estimateBasis": "Shortest mapped route from Hasenweide, near Lenk, out and back",
-    "gearNeeded": []
+    "gearNeeded": [
+      "helmet",
+      "crampons",
+      "rope"
+    ]
   },
   {
     "id": "CH-osm808141925",
@@ -23235,19 +23219,20 @@
     "lat": 46.772034,
     "lon": 8.437814,
     "region": "Uri Alps",
-    "difficulty": "challenging",
-    "difficultyReason": "The paths on this route have no SAC grade in OpenStreetMap, so the difficulty is uncertain: treat it as demanding.",
-    "summary": "Titlis is a 3,238 m peak in the Uri Alps, with about 979 m of prominence. The nearest village to the start of its shortest mapped route is Engelberg.",
+    "difficulty": "serious",
+    "difficultyReason": "Cable cars reach Klein Titlis; the summit is a short glacier walk (F) from there, or a long T4 route on foot from Engelberg.",
+    "summary": "Titlis is the highest peak of central Switzerland reachable by cable car, above Engelberg, with a glacier, an ice cave and the Ice Flyer lift.",
     "normalRoute": {
-      "start": "Titlis lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
+      "start": "Klein Titlis (Titlis Rotair top station) from Engelberg",
+      "parking": "Engelberg (Titlis Xpress valley station)",
       "distanceKm": 2.4,
       "ascentM": 480,
-      "typicalHours": "1.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 310 m over 1.2 km from Titlis lift station to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "typicalHours": "1-2 from Klein Titlis",
+      "description": "From the Klein Titlis top station cross the glacier slope along a tracked route to the summit ridge. This is glacier ground: crevasses and ice are possible, and it is not a casual walk."
     },
     "gear": {
       "summer": [
+        "Microspikes or crampons; a rope for the glacier if in doubt",
         "Sturdy mountain boots with a good grip",
         "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
         "Hiking map at 1:25,000 (e.g. swisstopo) or a map app with offline maps",
@@ -23264,11 +23249,10 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "seasonNotes": "July to September; the glacier section is easiest when tracked in summer.",
     "hazards": [
-      "Afternoon thunderstorms in summer: start early",
-      "Steep ground, and old snow patches into early summer",
-      "Glaciers and crevasses on some approaches above about 3,000 m"
+      "Glacier ground: crevasses and ice",
+      "Altitude and cold wind at the summit"
     ],
     "nearestTown": "Engelberg",
     "links": [
@@ -23289,15 +23273,16 @@
         "url": "https://www.camptocamp.org/waypoints/338620"
       }
     ],
-    "contentSource": "generated",
+    "contentSource": "ai-drafted",
     "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
-      "ascentM",
-      "typicalHours"
+      "ascentM"
     ],
     "estimateBasis": "Shortest mapped route from Titlis lift station, out and back",
-    "gearNeeded": []
+    "gearNeeded": [
+      "helmet"
+    ]
   },
   {
     "id": "CH-osm2379541578",
@@ -54273,15 +54258,15 @@
     "lon": 7.8351745,
     "region": "Bernese Alps",
     "difficulty": "moderate",
-    "difficultyReason": "The easiest route listed on Camptocamp, \"Face S\", is graded T2 on the SAC hiking scale: a mountain path.",
-    "summary": "Schilthorn is a 2,973 m peak in the Bernese Alps, with about 385 m of prominence. The nearest village to the start of its shortest mapped route is Mürren.",
+    "difficultyReason": "Marked mountain path (T2-T3) from Mürren, or the cable car to the summit's revolving restaurant.",
+    "summary": "Schilthorn is the peak above Mürren famous for its revolving Piz Gloria restaurant and the James Bond film 'On Her Majesty's Secret Service'.",
     "normalRoute": {
-      "start": "Riggli lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
+      "start": "Mürren (Schilthornbahn)",
+      "parking": "Stechelberg (cable car to Mürren; Mürren is car-free)",
       "distanceKm": 7.1,
       "ascentM": 580,
-      "typicalHours": "2.5-3",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 580 m over 3.5 km from Riggli lift station to the summit. Return the same way. Camptocamp lists 6 routes on this summit; the easiest is \"Face S\" (T2, 2,100 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "typicalHours": "5-6 from Mürren",
+      "description": "From Mürren walk up through Blumental and the Schiltalp to the Rote Nollen and the summit ridge. Many walk up and take the cable car down."
     },
     "gear": {
       "summer": [
@@ -54301,10 +54286,10 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "seasonNotes": "July to September; old snow lingers on the upper slopes.",
     "hazards": [
-      "Afternoon thunderstorms in summer: start early",
-      "Steep ground, and old snow patches into early summer"
+      "Old snow on the upper path",
+      "Crowded summit"
     ],
     "nearestTown": "Mürren",
     "links": [
@@ -54325,12 +54310,11 @@
         "url": "https://www.camptocamp.org/waypoints/154246"
       }
     ],
-    "contentSource": "generated",
+    "contentSource": "ai-drafted",
     "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
-      "ascentM",
-      "typicalHours"
+      "ascentM"
     ],
     "estimateBasis": "Shortest mapped route from Riggli lift station, out and back",
     "gearNeeded": []
@@ -72533,15 +72517,15 @@
     "lon": 9.3867223,
     "region": "Glarus Alps",
     "difficulty": "challenging",
-    "difficultyReason": "The easiest route listed on Camptocamp, \"De Laufböden\", is graded T3 on the SAC hiking scale: a demanding mountain path.",
-    "summary": "Pizol is a 2,844 m peak in the Glarus Alps, with about 472 m of prominence. The nearest village to the start of its shortest mapped route is Weisstannen.",
+    "difficultyReason": "Marked mountain route (T3) with a short scramble from the Pizolhütte; the classic Five Lakes hike passes below.",
+    "summary": "Pizol is a peak in the Sardona area above Bad Ragaz, known for the Five Lakes Walk (5-Seen-Wanderung) on its flanks.",
     "normalRoute": {
-      "start": "Pizolhütte lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
+      "start": "Pizolhütte (Pizolbahnen from Bad Ragaz or Wangs)",
+      "parking": "Bad Ragaz or Wangs (Pizolbahnen valley stations)",
       "distanceKm": 9,
       "ascentM": 940,
-      "typicalHours": "3.5-4.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 630 m over 4.5 km from Pizolhütte lift station to the summit. Return the same way. Camptocamp lists 5 routes on this summit; the easiest is \"De Laufböden\" (T3, 750 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "typicalHours": "4-5 from the Pizolhütte",
+      "description": "From the Pizolhütte climb past the Wildsee and the Pizol glacier remnant to the summit ridge with a short scramble."
     },
     "gear": {
       "summer": [
@@ -72561,13 +72545,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "seasonNotes": "July to September.",
     "hazards": [
-      "Afternoon thunderstorms in summer: start early",
-      "Steep ground, and old snow patches into early summer",
-      "Exposed sections where a slip could be serious"
+      "Glacier remnant: stay on the route",
+      "Scrambling near the top"
     ],
-    "nearestTown": "Weisstannen",
+    "nearestTown": "Bad Ragaz",
     "links": [
       {
         "label": "Wikipedia",
@@ -72586,12 +72569,11 @@
         "url": "https://www.camptocamp.org/waypoints/41931"
       }
     ],
-    "contentSource": "generated",
+    "contentSource": "ai-drafted",
     "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
-      "ascentM",
-      "typicalHours"
+      "ascentM"
     ],
     "estimateBasis": "Shortest mapped route from Pizolhütte lift station, out and back",
     "gearNeeded": []
@@ -88809,15 +88791,15 @@
     "lon": 7.9993238,
     "region": "Bernese Alps",
     "difficulty": "moderate",
-    "difficultyReason": "The easiest route listed on Camptocamp, \"Par le flanc NW du Loucherhorn, depuis Interlaken\", is graded T2 on the SAC hiking scale: a mountain path.",
-    "summary": "Faulhorn is a 2,680 m peak in the Bernese Alps, with about 134 m of prominence. The nearest village to the start of its shortest mapped route is Lütschental.",
+    "difficultyReason": "Marked mountain path (T2) from First or Schynige Platte; the summit has one of the oldest mountain hotels in Switzerland.",
+    "summary": "Faulhorn is a classic Bernese Oberland viewpoint between Grindelwald and Lake Brienz, with a historic summit hotel.",
     "normalRoute": {
-      "start": "The road end near Lütschental",
-      "parking": "No named car park is mapped at the start: check local signs",
+      "start": "Grindelwald First (gondola top station), via the Bachalpsee",
+      "parking": "Grindelwald (First gondola)",
       "distanceKm": 6.3,
       "ascentM": 710,
-      "typicalHours": "2.5-3",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 640 m over 3.1 km from the road end near Lütschental to the summit. Return the same way. Camptocamp lists 7 routes on this summit; the easiest is \"Par le flanc NW du Loucherhorn, depuis Interlaken\" (T2). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "typicalHours": "2.5-3 from First; 6 from Schynige Platte",
+      "description": "From First follow the busy path to the Bachalpsee and on up to the summit hotel. The traverse to Schynige Platte is a classic day."
     },
     "gear": {
       "summer": [
@@ -88833,16 +88815,18 @@
       ]
     },
     "bestMonths": [
+      "Jun",
       "Jul",
       "Aug",
-      "Sep"
+      "Sep",
+      "Oct"
     ],
-    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "seasonNotes": "Late June to October.",
     "hazards": [
-      "Afternoon thunderstorms in summer: start early",
-      "Steep ground, and old snow patches into early summer"
+      "Busy path in summer",
+      "Old snow early in the season"
     ],
-    "nearestTown": "Lütschental",
+    "nearestTown": "Grindelwald",
     "links": [
       {
         "label": "Wikipedia",
@@ -88861,12 +88845,11 @@
         "url": "https://www.camptocamp.org/waypoints/39187"
       }
     ],
-    "contentSource": "generated",
+    "contentSource": "ai-drafted",
     "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
-      "ascentM",
-      "typicalHours"
+      "ascentM"
     ],
     "estimateBasis": "Shortest mapped route from the road end near Lütschental, out and back",
     "gearNeeded": []
@@ -100914,15 +100897,15 @@
     "lon": 9.343241,
     "region": "Appenzell Alps",
     "difficulty": "challenging",
-    "difficultyReason": "The easiest route listed on Camptocamp, \"Depuis Schwägalp\", is graded T3 on the SAC hiking scale: a demanding mountain path.",
-    "summary": "Säntis is a 2,502 m peak in the Appenzell Alps, with about 2,013 m of prominence. The nearest village to the start of its shortest mapped route is Wildhaus.",
+    "difficultyReason": "Marked mountain path (T3) from Schwägalp with steps and cables near the top; a cable car also reaches the summit.",
+    "summary": "Säntis is the highest peak of the Alpstein in north-eastern Switzerland, with a summit weather station, restaurant and cable car, and views across six countries.",
     "normalRoute": {
-      "start": "Schwägalp, near Wildhaus",
-      "parking": "No named car park is mapped at the start: check local signs",
+      "start": "Schwägalp (Säntis-Schwebebahn valley station)",
+      "parking": "Schwägalp",
       "distanceKm": 9.4,
       "ascentM": 1370,
-      "typicalHours": "4-5.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,160 m over 4.7 km from Schwägalp, near Wildhaus to the summit. Return the same way. Camptocamp lists 5 routes on this summit; the easiest is \"Depuis Schwägalp\" (T3, 1,180 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "typicalHours": "4-5 up; the cable car is an easy way down",
+      "description": "From Schwägalp follow the marked path up the Tierwis route, past the Tierwis hut, with rock steps and fixed cables near the summit. The Lisengrat ridge from the Rotsteinpass is a popular, exposed alternative (T3-T4)."
     },
     "gear": {
       "summer": [
@@ -100938,16 +100921,18 @@
       ]
     },
     "bestMonths": [
+      "Jun",
       "Jul",
       "Aug",
-      "Sep"
+      "Sep",
+      "Oct"
     ],
-    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "seasonNotes": "June to October; snow lingers on the north side into June.",
     "hazards": [
-      "Afternoon thunderstorms in summer: start early",
-      "Steep ground, and old snow patches into early summer"
+      "Slippery limestone and cables near the summit",
+      "Thunderstorms"
     ],
-    "nearestTown": "Wildhaus",
+    "nearestTown": "Urnäsch",
     "links": [
       {
         "label": "Wikipedia",
@@ -100966,12 +100951,11 @@
         "url": "https://www.camptocamp.org/waypoints/37391"
       }
     ],
-    "contentSource": "generated",
+    "contentSource": "ai-drafted",
     "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
-      "ascentM",
-      "typicalHours"
+      "ascentM"
     ],
     "estimateBasis": "Shortest mapped route from Schwägalp, near Wildhaus, out and back",
     "gearNeeded": []
@@ -110714,15 +110698,15 @@
     "lon": 7.6523674,
     "region": "Bernese Alps",
     "difficulty": "moderate",
-    "difficultyReason": "The easiest route listed on Camptocamp, \"par Ahorni\", is graded T2 on the SAC hiking scale: a mountain path.",
-    "summary": "Niesen is a 2,362 m peak in the Bernese Alps, with about 439 m of prominence. The nearest village to the start of its shortest mapped route is Mülenen.",
+    "difficultyReason": "Long, steep mountain path (T2) from Wimmis or Mülenen; a funicular also reaches the summit.",
+    "summary": "Niesen is a pyramid-shaped peak above Lake Thun, reached by a funicular with one of the world's longest stairways beside it.",
     "normalRoute": {
-      "start": "Schwandegg railway station",
-      "parking": "Not needed: the route starts at a railway station",
+      "start": "Mülenen (Niesenbahn valley station), or Wimmis",
+      "parking": "Mülenen",
       "distanceKm": 3,
       "ascentM": 720,
-      "typicalHours": "2-2.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 680 m over 1.5 km from Schwandegg railway station to the summit. Return the same way. Camptocamp lists 2 routes on this summit; the easiest is \"par Ahorni\" (T2, 1,733 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "typicalHours": "5-6 up; the funicular is an easy way down",
+      "description": "From Mülenen or Wimmis follow the steep marked path through forest and alpine meadows to the summit hotel."
     },
     "gear": {
       "summer": [
@@ -110741,14 +110725,14 @@
       "Jun",
       "Jul",
       "Aug",
-      "Sep"
+      "Sep",
+      "Oct"
     ],
-    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "seasonNotes": "June to October.",
     "hazards": [
-      "Afternoon thunderstorms in summer: start early",
-      "Steep ground, and old snow patches into early summer"
+      "Steep, sustained path"
     ],
-    "nearestTown": "Mülenen",
+    "nearestTown": "Frutigen",
     "links": [
       {
         "label": "Wikipedia",
@@ -110767,12 +110751,11 @@
         "url": "https://www.camptocamp.org/waypoints/37647"
       }
     ],
-    "contentSource": "generated",
+    "contentSource": "ai-drafted",
     "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
-      "ascentM",
-      "typicalHours"
+      "ascentM"
     ],
     "estimateBasis": "Shortest mapped route from Schwandegg railway station, out and back",
     "gearNeeded": []
@@ -111586,15 +111569,15 @@
     "lon": 8.0468683,
     "region": "Bernese Prealps",
     "difficulty": "moderate",
-    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
-    "summary": "Brienzer Rothorn is a 2,348 m peak in the Bernese Prealps, with about 1,323 m of prominence. The nearest village to the start of its shortest mapped route is Schwanden.",
+    "difficultyReason": "Marked mountain path (T2) from Brienz or Sörenberg; a steam rack railway reaches the summit.",
+    "summary": "Brienzer Rothorn is the peak above Lake Brienz served by a steam cog railway, with views over the Bernese Alps.",
     "normalRoute": {
-      "start": "The road end near Schwanden",
-      "parking": "No named car park is mapped at the start: check local signs",
+      "start": "Brienz (Brienz-Rothorn-Bahn), or the Eisee cable car from Sörenberg",
+      "parking": "Brienz",
       "distanceKm": 0.6,
       "ascentM": 100,
-      "typicalHours": "0.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 100 m over 0.3 km from the road end near Schwanden to the summit. Return the same way. Camptocamp lists 3 routes on this summit; the easiest is \"Brienzer Rothorn - Harderkulm\" (T5, 1,200 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "typicalHours": "4-5 up from Brienz",
+      "description": "From Brienz follow the marked path up through Planalp alongside the railway to the summit."
     },
     "gear": {
       "summer": [
@@ -111613,14 +111596,14 @@
       "Jun",
       "Jul",
       "Aug",
-      "Sep"
+      "Sep",
+      "Oct"
     ],
-    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "seasonNotes": "June to October.",
     "hazards": [
-      "Afternoon thunderstorms in summer: start early",
-      "Steep ground, and old snow patches into early summer"
+      "Steep sections"
     ],
-    "nearestTown": "Schwanden",
+    "nearestTown": "Brienz",
     "links": [
       {
         "label": "Wikipedia",
@@ -111639,12 +111622,11 @@
         "url": "https://www.camptocamp.org/waypoints/381848"
       }
     ],
-    "contentSource": "generated",
+    "contentSource": "ai-drafted",
     "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
-      "ascentM",
-      "typicalHours"
+      "ascentM"
     ],
     "estimateBasis": "Shortest mapped route from the road end near Schwanden, out and back",
     "gearNeeded": []
