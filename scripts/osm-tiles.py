@@ -49,6 +49,8 @@ tiles = {t: {} for t in need}  # tile -> {(type, id): element}
 
 LIFTS = {"cable_car", "gondola", "mixed_lift", "chair_lift"}
 PLACES = {"city", "town", "village"}
+if iso == "NO":
+    PLACES.add("hamlet")  # rural Norway: most settlements near the fells are mapped as hamlets
 
 
 def tile_of(lat, lon):

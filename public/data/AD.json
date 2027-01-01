@@ -15,7 +15,7 @@
       "start": "Aparcament de Comapedrosa, above Arinsal",
       "parking": "Aparcament de Comapedrosa (Arinsal)",
       "distanceKm": 10,
-      "ascentM": 920,
+      "ascentM": 940,
       "typicalHours": "6-7",
       "description": "From the car park climb past the Comapedrosa refuge and the Estany Negre to the summit ridge and the summit."
     },
@@ -69,7 +69,7 @@
       "distanceKm",
       "ascentM"
     ],
-    "estimateBasis": "Shortest mapped route from Port Negre lift station, out and back",
+    "estimateBasis": "Shortest mapped route from Arinsal-Pal lift station, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -598,16 +598,16 @@
     "lat": 42.6057977,
     "lon": 1.4355193,
     "region": "Andorran Pyrenees",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Pic de Lavans is a 2,896 m peak in the Andorran Pyrenees, with about 146 m of prominence.",
+    "difficulty": "serious",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T5 (demanding alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Pic de Lavans is a 2,896 m peak in the Andorran Pyrenees, with about 146 m of prominence. The nearest village to the start of its shortest mapped route is Arinsal.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Carretera de Prat Sobirans, near Arinsal",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 13,
+      "ascentM": 1800,
+      "typicalHours": "5.5-7",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,320 m over 6.3 km from Carretera de Prat Sobirans, near Arinsal to the summit; the last 600 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -627,12 +627,13 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Arinsal",
     "links": [
       {
         "label": "Wikipedia (ca)",
@@ -649,6 +650,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Carretera de Prat Sobirans, near Arinsal, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -666,12 +673,12 @@
     "difficultyReason": "The easiest route listed on Camptocamp, \"carena S pel barranc de Port Negre\", is graded T2 on the SAC hiking scale: a mountain path.",
     "summary": "Pic de Sanfons is a 2,889 m peak in the Andorran Pyrenees, with about 145 m of prominence. The nearest village to the start of its shortest mapped route is Arinsal.",
     "normalRoute": {
-      "start": "Port Negre lift station",
+      "start": "Arinsal-Pal lift station",
       "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 6.4,
-      "ascentM": 560,
-      "typicalHours": "2-3",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 390 m over 3.2 km from Port Negre lift station to the summit. Return the same way. Camptocamp lists 6 routes on this summit; the easiest is \"carena S pel barranc de Port Negre\" (T2, 900 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "distanceKm": 6.6,
+      "ascentM": 590,
+      "typicalHours": "2.5-3",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 370 m over 3.3 km from Arinsal-Pal lift station to the summit. Return the same way. Camptocamp lists 6 routes on this summit; the easiest is \"carena S pel barranc de Port Negre\" (T2, 900 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -722,7 +729,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from Port Negre lift station, out and back",
+    "estimateBasis": "Shortest mapped route from Arinsal-Pal lift station, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -889,12 +896,12 @@
     "difficultyReason": "The easiest route listed on Camptocamp, \" Depuis Grau Roig\", is graded T2 on the SAC hiking scale: a mountain path.",
     "summary": "Pessons is a 2,864 m peak in the Andorran Pyrenees, with about 139 m of prominence. The nearest village to the start of its shortest mapped route is Grau Roig.",
     "normalRoute": {
-      "start": "TSD Coma Blanca lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
+      "start": "The road end near Grau Roig",
+      "parking": "No named car park is mapped at the start: check local signs",
       "distanceKm": 11,
-      "ascentM": 1170,
+      "ascentM": 1180,
       "typicalHours": "4-5.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 760 m over 5.4 km from TSD Coma Blanca lift station to the summit. Return the same way. Camptocamp lists 4 routes on this summit; the easiest is \" Depuis Grau Roig\" (T2, 762 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 760 m over 5.7 km from the road end near Grau Roig to the summit. Return the same way. Camptocamp lists 4 routes on this summit; the easiest is \" Depuis Grau Roig\" (T2, 762 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -945,7 +952,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from TSD Coma Blanca lift station, out and back",
+    "estimateBasis": "Shortest mapped route from the road end near Grau Roig, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -1405,14 +1412,14 @@
     "region": "Andorran Pyrenees",
     "difficulty": "serious",
     "difficultyReason": "The easiest route listed on Camptocamp, \"Par le Vall d'Emportona\", is graded T4 on the SAC hiking scale: an alpine route with scrambling.",
-    "summary": "Pic Alt del Cubil is a 2,833 m peak in the Andorran Pyrenees, with about 188 m of prominence. The nearest village to the start of its shortest mapped route is les Bordes d'Envalira.",
+    "summary": "Pic Alt del Cubil is a 2,833 m peak in the Andorran Pyrenees, with about 188 m of prominence. The nearest village to the start of its shortest mapped route is Meritxell.",
     "normalRoute": {
-      "start": "TSF4 Enradort lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 3.2,
-      "ascentM": 430,
-      "typicalHours": "1.5-2",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 400 m over 1.6 km from TSF4 Enradort lift station to the summit. Return the same way. Camptocamp lists 7 routes on this summit; the easiest is \"Par le Vall d'Emportona\" (T4, 900 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "start": "Carretera dels Cortals d'Encamp, near Meritxell",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 8.4,
+      "ascentM": 810,
+      "typicalHours": "3-4",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 740 m over 4.2 km from Carretera dels Cortals d'Encamp, near Meritxell to the summit. Return the same way. Camptocamp lists 7 routes on this summit; the easiest is \"Par le Vall d'Emportona\" (T4, 900 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1438,7 +1445,7 @@
       "Steep ground, and old snow patches into early summer",
       "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "les Bordes d'Envalira",
+    "nearestTown": "Meritxell",
     "links": [
       {
         "label": "Wikipedia (ca)",
@@ -1464,7 +1471,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from TSF4 Enradort lift station, out and back",
+    "estimateBasis": "Shortest mapped route from Carretera dels Cortals d'Encamp, near Meritxell, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -1480,14 +1487,14 @@
     "region": "Andorran Pyrenees",
     "difficulty": "moderate",
     "difficultyReason": "The easiest route listed on Camptocamp, \"Depuis le Pas de la Case\", is graded T2 on the SAC hiking scale: a mountain path.",
-    "summary": "Pic d'Envalira is a 2,823 m peak in the Andorran Pyrenees, with about 178 m of prominence. The nearest village to the start of its shortest mapped route is Grau Roig.",
+    "summary": "Pic d'Envalira is a 2,823 m peak in the Andorran Pyrenees, with about 178 m of prominence. The nearest village to the start of its shortest mapped route is Pas de la Casa.",
     "normalRoute": {
-      "start": "TSD Coma Blanca lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 4.3,
-      "ascentM": 520,
-      "typicalHours": "1.5-2.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 450 m over 2.2 km from TSD Coma Blanca lift station to the summit. Return the same way. Camptocamp lists 14 routes on this summit; the easiest is \"Depuis le Pas de la Case\" (T2, 600 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "start": "The road end near Pas de la Casa",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 7,
+      "ascentM": 840,
+      "typicalHours": "3-3.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 680 m over 3.5 km from the road end near Pas de la Casa to the summit. Return the same way. Camptocamp lists 14 routes on this summit; the easiest is \"Depuis le Pas de la Case\" (T2, 600 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1512,7 +1519,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "Grau Roig",
+    "nearestTown": "Pas de la Casa",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -1538,7 +1545,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from TSD Coma Blanca lift station, out and back",
+    "estimateBasis": "Shortest mapped route from the road end near Pas de la Casa, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -1775,12 +1782,12 @@
     "difficultyReason": "The easiest route listed on Camptocamp, \"Depuis Grau Roig\", is graded T2 on the SAC hiking scale: a mountain path.",
     "summary": "Montmalús is a 2,791 m peak in the Andorran Pyrenees, with about 110 m of prominence. The nearest village to the start of its shortest mapped route is Grau Roig.",
     "normalRoute": {
-      "start": "TSD Coma Blanca lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 6.5,
+      "start": "The road end near Grau Roig",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 7,
       "ascentM": 730,
       "typicalHours": "2.5-3.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 680 m over 3.2 km from TSD Coma Blanca lift station to the summit. Return the same way. Camptocamp lists 5 routes on this summit; the easiest is \"Depuis Grau Roig\" (T2, 681 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 690 m over 3.5 km from the road end near Grau Roig to the summit. Return the same way. Camptocamp lists 5 routes on this summit; the easiest is \"Depuis Grau Roig\" (T2, 681 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1831,7 +1838,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from TSD Coma Blanca lift station, out and back",
+    "estimateBasis": "Shortest mapped route from the road end near Grau Roig, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -2075,12 +2082,12 @@
     "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
     "summary": "Pic de Serra-seca is a 2,776 m peak in the Andorran Pyrenees, with about 115 m of prominence. The nearest village to the start of its shortest mapped route is Grau Roig.",
     "normalRoute": {
-      "start": "TSD Coma Blanca lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 5.8,
-      "ascentM": 590,
-      "typicalHours": "2-3",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 400 m over 2.9 km from TSD Coma Blanca lift station to the summit. Return the same way. Camptocamp lists 2 routes on this summit; the easiest is \"Crêtes Andorranes\" (T3, 1,250 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "start": "The road end near Grau Roig",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 7.9,
+      "ascentM": 710,
+      "typicalHours": "3-3.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 670 m over 4 km from the road end near Grau Roig to the summit. Return the same way. Camptocamp lists 2 routes on this summit; the easiest is \"Crêtes Andorranes\" (T3, 1,250 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -2131,7 +2138,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from TSD Coma Blanca lift station, out and back",
+    "estimateBasis": "Shortest mapped route from the road end near Grau Roig, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -2808,12 +2815,12 @@
     "difficultyReason": "The easiest route listed on Camptocamp, \"Par l'arête NE\", is graded T3 on the SAC hiking scale: a demanding mountain path.",
     "summary": "Pic Baix del Cubil is a 2,705 m peak in the Andorran Pyrenees, with about 103 m of prominence. The nearest village to the start of its shortest mapped route is Grau Roig.",
     "normalRoute": {
-      "start": "TSF4 Llac del Cubil lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 5.5,
-      "ascentM": 450,
-      "typicalHours": "2-2.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 430 m over 2.8 km from TSF4 Llac del Cubil lift station to the summit. Return the same way. Camptocamp lists 1 route on this summit; the easiest is \"Par l'arête NE\" (T3, 600 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "start": "The road end near Grau Roig",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 6.2,
+      "ascentM": 590,
+      "typicalHours": "2-3",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 590 m over 3.1 km from the road end near Grau Roig to the summit. Return the same way. Camptocamp lists 1 route on this summit; the easiest is \"Par l'arête NE\" (T3, 600 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -2864,7 +2871,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from TSF4 Llac del Cubil lift station, out and back",
+    "estimateBasis": "Shortest mapped route from the road end near Grau Roig, out and back",
     "gearNeeded": [
       "helmet"
     ]

@@ -63,7 +63,7 @@ export function buildGraph(elements) {
     } else if (el.type === "way" && /^(cable_car|gondola|mixed_lift|chair_lift)$/.test(t.aerialway ?? "") && el.geometry?.length && !/^(private|no|military|permit)$/.test(t.access ?? "") && !/military|bundesheer|armee|materialseilbahn|goods/i.test(`${t.name ?? ""} ${t.usage ?? ""} ${t.operator ?? ""}`)) {
       // Passenger lifts only: both ends are possible start points (goods ropeways to huts are not).
       const g = el.geometry.filter(Boolean);
-      for (const end of [g[0], g[g.length - 1]]) liftEnds.push({ kind: "lift", name: t.name ?? "", lat: end.lat, lon: end.lon });
+      for (const end of [g[0], g[g.length - 1]]) liftEnds.push({ kind: "lift", chair: t.aerialway === "chair_lift", name: t.name ?? "", lat: end.lat, lon: end.lon });
     } else if (el.type === "node" && t.aerialway === "station") liftStationNames.push({ name: t.name ?? "", lat: el.lat, lon: el.lon });
     else if (el.type === "node" && /^(station|halt)$/.test(t.railway ?? "")) stations.push({ kind: "rail", name: t.name ?? "", lat: el.lat, lon: el.lon, tourist: t.usage === "tourism" || t.station === "funicular" });
     else if (t.amenity === "parking" && t.name) parkings.push({ name: t.name, lat: el.lat ?? el.center?.lat, lon: el.lon ?? el.center?.lon });

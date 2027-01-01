@@ -6,85 +6,85 @@
   },
   "ES-osm26864261": {
     "status": "ok",
-    "oneWayKm": 8.31,
-    "distanceKm": 16.6,
-    "ascentM": 1259,
-    "startElevationM": 3015,
+    "oneWayKm": 9.98,
+    "distanceKm": 20,
+    "ascentM": 1519,
+    "startElevationM": 2837,
     "start": {
-      "kind": "lift",
-      "name": "Telesilla Veleta",
+      "kind": "road",
+      "name": "Camino del Radiotelescopio",
       "parking": "",
-      "lat": 37.06239,
-      "lon": -3.37356
+      "lat": 37.06598,
+      "lon": -3.39327
     },
     "offPathM": 3,
     "gapsM": 0,
     "maxSac": 4,
     "viaFerrata": false,
     "nearestPlace": {
-      "name": "Capileira",
+      "name": "Güéjar Sierra",
       "place": "village",
-      "km": 11.3
+      "km": 11.2
     }
   },
   "ES-osm132963272": {
     "status": "ok",
-    "oneWayKm": 1.32,
-    "distanceKm": 2.6,
-    "ascentM": 398,
-    "startElevationM": 3015,
+    "oneWayKm": 3.72,
+    "distanceKm": 7.4,
+    "ascentM": 759,
+    "startElevationM": 2655,
     "start": {
-      "kind": "lift",
-      "name": "Telesilla Veleta",
+      "kind": "road",
+      "name": "Camino de Borreguiles",
       "parking": "",
-      "lat": 37.06239,
-      "lon": -3.37356
+      "lat": 37.08191,
+      "lon": -3.38346
     },
     "offPathM": 1,
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
-      "name": "Capileira",
+      "name": "Güéjar Sierra",
       "place": "village",
-      "km": 11.3
+      "km": 10
     }
   },
   "ES-osm937910053": {
     "status": "ok",
-    "oneWayKm": 10.04,
-    "distanceKm": 20.1,
-    "ascentM": 1631,
-    "startElevationM": 3015,
+    "oneWayKm": 10.74,
+    "distanceKm": 21.5,
+    "ascentM": 1831,
+    "startElevationM": 1573,
     "start": {
-      "kind": "lift",
-      "name": "Telesilla Veleta",
+      "kind": "road",
+      "name": "Calle Horno",
       "parking": "",
-      "lat": 37.06239,
-      "lon": -3.37356
+      "lat": 37.00295,
+      "lon": -3.2663
     },
     "offPathM": 2,
     "gapsM": 0,
     "maxSac": 6,
     "viaFerrata": false,
     "nearestPlace": {
-      "name": "Capileira",
+      "name": "Trevélez",
       "place": "village",
-      "km": 11.3
+      "km": 0.1
     }
   },
   "ES-osm1249951017": {
     "status": "ok",
-    "oneWayKm": 8.12,
-    "distanceKm": 16.2,
-    "ascentM": 1222,
-    "startElevationM": 2780,
+    "oneWayKm": 8.71,
+    "distanceKm": 17.4,
+    "ascentM": 1235,
+    "startElevationM": 2837,
     "start": {
-      "kind": "lift",
-      "name": "Telesilla Emile Allais",
+      "kind": "road",
+      "name": "Camino del Radiotelescopio",
       "parking": "",
-      "lat": 37.06526,
-      "lon": -3.38557
+      "lat": 37.06598,
+      "lon": -3.39327
     },
     "offPathM": 8,
     "gapsM": 0,
@@ -93,7 +93,7 @@
     "nearestPlace": {
       "name": "Güéjar Sierra",
       "place": "village",
-      "km": 11.5
+      "km": 11.2
     }
   },
   "ES-osm4252339778": {
@@ -1711,25 +1711,25 @@
   },
   "ES-osm1249956607": {
     "status": "ok",
-    "oneWayKm": 12.83,
-    "distanceKm": 25.7,
-    "ascentM": 2041,
-    "startElevationM": 2780,
+    "oneWayKm": 14.27,
+    "distanceKm": 28.5,
+    "ascentM": 2475,
+    "startElevationM": 1192,
     "start": {
-      "kind": "lift",
-      "name": "Telesilla Emile Allais",
-      "parking": "",
-      "lat": 37.06526,
-      "lon": -3.38557
+      "kind": "road",
+      "name": "Barranco de San Juan",
+      "parking": "Barranco de San Juan",
+      "lat": 37.13408,
+      "lon": -3.39022
     },
     "offPathM": 14,
     "gapsM": 0,
     "maxSac": 4,
     "viaFerrata": false,
     "nearestPlace": {
-      "name": "Capileira",
+      "name": "Trevélez",
       "place": "village",
-      "km": 11.8
+      "km": 18.3
     }
   },
   "ES-osm494395635": {
@@ -3098,16 +3098,16 @@
   },
   "ES-osm623866309": {
     "status": "ok",
-    "oneWayKm": 3.59,
-    "distanceKm": 7.2,
-    "ascentM": 740,
-    "startElevationM": 2357,
+    "oneWayKm": 5.06,
+    "distanceKm": 10.1,
+    "ascentM": 1039,
+    "startElevationM": 1915,
     "start": {
-      "kind": "lift",
-      "name": "Basibé",
+      "kind": "road",
+      "name": "",
       "parking": "",
-      "lat": 42.55013,
-      "lon": 0.59014
+      "lat": 42.57818,
+      "lon": 0.56874
     },
     "offPathM": 12,
     "gapsM": 0,
@@ -3116,7 +3116,7 @@
     "nearestPlace": {
       "name": "Benasque",
       "place": "village",
-      "km": 8.2
+      "km": 4.8
     }
   },
   "ES-osm623866328": {
@@ -3814,25 +3814,25 @@
   },
   "ES-osm577180916": {
     "status": "ok",
-    "oneWayKm": 4.57,
-    "distanceKm": 9.1,
-    "ascentM": 1282,
-    "startElevationM": 1795,
+    "oneWayKm": 6.07,
+    "distanceKm": 12.1,
+    "ascentM": 1445,
+    "startElevationM": 1104,
     "start": {
-      "kind": "lift",
-      "name": "TSF2 Cumada",
+      "kind": "road",
+      "name": "Carrèr Poladeres",
       "parking": "",
-      "lat": 42.68036,
-      "lon": 0.81061
+      "lat": 42.69896,
+      "lon": 0.84576
     },
     "offPathM": 819,
     "gapsM": 0,
-    "maxSac": 0,
+    "maxSac": 1,
     "viaFerrata": false,
     "nearestPlace": {
       "name": "Vielha",
       "place": "town",
-      "km": 2.7
+      "km": 4.1
     }
   },
   "ES-osm577086031": {
@@ -4021,16 +4021,16 @@
   },
   "ES-osm577086302": {
     "status": "ok",
-    "oneWayKm": 4.4,
-    "distanceKm": 8.8,
-    "ascentM": 823,
-    "startElevationM": 2141,
+    "oneWayKm": 7.43,
+    "distanceKm": 14.9,
+    "ascentM": 1504,
+    "startElevationM": 1493,
     "start": {
-      "kind": "lift",
-      "name": "Telecadira la Bassa",
+      "kind": "road",
+      "name": "",
       "parking": "",
-      "lat": 42.53813,
-      "lon": 1.07523
+      "lat": 42.56359,
+      "lon": 1.09328
     },
     "offPathM": 2,
     "gapsM": 0,
@@ -4039,7 +4039,7 @@
     "nearestPlace": {
       "name": "Espot",
       "place": "village",
-      "km": 4.4
+      "km": 1.5
     }
   },
   "ES-osm3307884569": {
@@ -4056,6 +4056,29 @@
       "lon": 1.04705
     },
     "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Espot",
+      "place": "village",
+      "km": 3.5
+    }
+  },
+  "ES-osm3307884570": {
+    "status": "ok",
+    "oneWayKm": 6.67,
+    "distanceKm": 13.3,
+    "ascentM": 1205,
+    "startElevationM": 1651,
+    "start": {
+      "kind": "road",
+      "name": "Aparcament Prat de Pierró",
+      "parking": "Aparcament Prat de Pierró",
+      "lat": 42.58469,
+      "lon": 1.04705
+    },
+    "offPathM": 208,
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
@@ -4090,16 +4113,16 @@
   },
   "ES-osm3018407684": {
     "status": "ok",
-    "oneWayKm": 6.96,
-    "distanceKm": 13.9,
-    "ascentM": 1516,
-    "startElevationM": 2141,
+    "oneWayKm": 7.94,
+    "distanceKm": 15.9,
+    "ascentM": 1259,
+    "startElevationM": 1861,
     "start": {
-      "kind": "lift",
-      "name": "Telecadira la Bassa",
+      "kind": "road",
+      "name": "",
       "parking": "",
-      "lat": 42.53813,
-      "lon": 1.07523
+      "lat": 42.57473,
+      "lon": 1.07113
     },
     "offPathM": 25,
     "gapsM": 0,
@@ -4108,21 +4131,21 @@
     "nearestPlace": {
       "name": "Espot",
       "place": "village",
-      "km": 4.4
+      "km": 1.4
     }
   },
   "ES-osm3470893611": {
     "status": "ok",
-    "oneWayKm": 2.05,
-    "distanceKm": 4.1,
-    "ascentM": 466,
-    "startElevationM": 2285,
+    "oneWayKm": 7.05,
+    "distanceKm": 14.1,
+    "ascentM": 1277,
+    "startElevationM": 1493,
     "start": {
-      "kind": "lift",
-      "name": "Telecadira Bosc",
+      "kind": "road",
+      "name": "",
       "parking": "",
-      "lat": 42.54301,
-      "lon": 1.06972
+      "lat": 42.56359,
+      "lon": 1.09328
     },
     "offPathM": 7,
     "gapsM": 0,
@@ -4131,7 +4154,7 @@
     "nearestPlace": {
       "name": "Espot",
       "place": "village",
-      "km": 4
+      "km": 1.5
     }
   },
   "ES-osm26864384": {
@@ -4987,16 +5010,16 @@
   },
   "ES-osm901125108": {
     "status": "ok",
-    "oneWayKm": 4.98,
-    "distanceKm": 10,
-    "ascentM": 920,
-    "startElevationM": 2500,
+    "oneWayKm": 5.05,
+    "distanceKm": 10.1,
+    "ascentM": 943,
+    "startElevationM": 2514,
     "start": {
       "kind": "lift",
-      "name": "Port Negre",
+      "name": "Arinsal-Pal",
       "parking": "",
-      "lat": 42.56617,
-      "lon": 1.44566
+      "lat": 42.56609,
+      "lon": 1.4445
     },
     "offPathM": 1,
     "gapsM": 0,
@@ -5005,21 +5028,21 @@
     "nearestPlace": {
       "name": "Alins",
       "place": "village",
-      "km": 10.6
+      "km": 10.5
     }
   },
   "ES-osm1409255458": {
     "status": "ok",
-    "oneWayKm": 7.53,
-    "distanceKm": 15.1,
-    "ascentM": 1674,
-    "startElevationM": 2500,
+    "oneWayKm": 7.6,
+    "distanceKm": 15.2,
+    "ascentM": 1697,
+    "startElevationM": 2514,
     "start": {
       "kind": "lift",
-      "name": "Port Negre",
+      "name": "Arinsal-Pal",
       "parking": "",
-      "lat": 42.56617,
-      "lon": 1.44566
+      "lat": 42.56609,
+      "lon": 1.4445
     },
     "offPathM": 3,
     "gapsM": 0,
@@ -5028,21 +5051,21 @@
     "nearestPlace": {
       "name": "Alins",
       "place": "village",
-      "km": 10.6
+      "km": 10.5
     }
   },
   "ES-osm11098901148": {
     "status": "ok",
-    "oneWayKm": 3.21,
-    "distanceKm": 6.4,
-    "ascentM": 562,
-    "startElevationM": 2500,
+    "oneWayKm": 3.28,
+    "distanceKm": 6.6,
+    "ascentM": 585,
+    "startElevationM": 2514,
     "start": {
       "kind": "lift",
-      "name": "Port Negre",
+      "name": "Arinsal-Pal",
       "parking": "",
-      "lat": 42.56617,
-      "lon": 1.44566
+      "lat": 42.56609,
+      "lon": 1.4445
     },
     "offPathM": 2,
     "gapsM": 0,
@@ -5051,7 +5074,7 @@
     "nearestPlace": {
       "name": "Alins",
       "place": "village",
-      "km": 10.6
+      "km": 10.5
     }
   },
   "ES-osm5029336347": {
@@ -5194,16 +5217,16 @@
   },
   "ES-osm45160958": {
     "status": "ok",
-    "oneWayKm": 6.46,
-    "distanceKm": 12.9,
-    "ascentM": 1412,
-    "startElevationM": 2500,
+    "oneWayKm": 6.53,
+    "distanceKm": 13.1,
+    "ascentM": 1435,
+    "startElevationM": 2514,
     "start": {
       "kind": "lift",
-      "name": "Port Negre",
+      "name": "Arinsal-Pal",
       "parking": "",
-      "lat": 42.56617,
-      "lon": 1.44566
+      "lat": 42.56609,
+      "lon": 1.4445
     },
     "offPathM": 0,
     "gapsM": 0,
@@ -5212,21 +5235,21 @@
     "nearestPlace": {
       "name": "Alins",
       "place": "village",
-      "km": 10.6
+      "km": 10.5
     }
   },
   "ES-osm11983786756": {
     "status": "ok",
-    "oneWayKm": 6.13,
-    "distanceKm": 12.3,
-    "ascentM": 1350,
-    "startElevationM": 2500,
+    "oneWayKm": 6.2,
+    "distanceKm": 12.4,
+    "ascentM": 1373,
+    "startElevationM": 2514,
     "start": {
       "kind": "lift",
-      "name": "Port Negre",
+      "name": "Arinsal-Pal",
       "parking": "",
-      "lat": 42.56617,
-      "lon": 1.44566
+      "lat": 42.56609,
+      "lon": 1.4445
     },
     "offPathM": 249,
     "gapsM": 0,
@@ -5235,7 +5258,7 @@
     "nearestPlace": {
       "name": "Alins",
       "place": "village",
-      "km": 10.6
+      "km": 10.5
     }
   },
   "ES-osm1103938431": {
@@ -5259,6 +5282,29 @@
       "name": "Alins",
       "place": "village",
       "km": 5.4
+    }
+  },
+  "ES-osm1304152130": {
+    "status": "ok",
+    "oneWayKm": 7.11,
+    "distanceKm": 14.2,
+    "ascentM": 1842,
+    "startElevationM": 2514,
+    "start": {
+      "kind": "lift",
+      "name": "Arinsal-Pal",
+      "parking": "",
+      "lat": 42.56609,
+      "lon": 1.4445
+    },
+    "offPathM": 578,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Alins",
+      "place": "village",
+      "km": 10.5
     }
   },
   "ES-osm666793954": {
@@ -5815,16 +5861,16 @@
   },
   "ES-osm2185499000": {
     "status": "ok",
-    "oneWayKm": 2.98,
-    "distanceKm": 6,
-    "ascentM": 701,
-    "startElevationM": 2067,
+    "oneWayKm": 3.08,
+    "distanceKm": 6.2,
+    "ascentM": 731,
+    "startElevationM": 2075,
     "start": {
-      "kind": "lift",
-      "name": "TS Argulls",
-      "parking": "",
-      "lat": 42.68357,
-      "lon": 0.96631
+      "kind": "road",
+      "name": "Aparcament Bonaigua",
+      "parking": "Aparcament Bonaigua",
+      "lat": 42.6641,
+      "lon": 0.98065
     },
     "offPathM": 3,
     "gapsM": 0,
@@ -5833,7 +5879,7 @@
     "nearestPlace": {
       "name": "Salardú",
       "place": "village",
-      "km": 5.7
+      "km": 7.9
     }
   },
   "ES-osm3708102407": {
@@ -6436,16 +6482,16 @@
   },
   "ES-osm590706393": {
     "status": "ok",
-    "oneWayKm": 4.33,
-    "distanceKm": 8.7,
-    "ascentM": 629,
-    "startElevationM": 2022,
+    "oneWayKm": 5.13,
+    "distanceKm": 10.3,
+    "ascentM": 897,
+    "startElevationM": 1737,
     "start": {
-      "kind": "lift",
-      "name": "Garmet",
+      "kind": "road",
+      "name": "",
       "parking": "",
-      "lat": 42.78561,
-      "lon": -0.42238
+      "lat": 42.77951,
+      "lon": -0.41304
     },
     "offPathM": 3,
     "gapsM": 0,
@@ -6454,21 +6500,21 @@
     "nearestPlace": {
       "name": "Sallent de Gállego",
       "place": "village",
-      "km": 7.4
+      "km": 6.5
     }
   },
   "ES-osm652132530": {
     "status": "ok",
-    "oneWayKm": 6.63,
-    "distanceKm": 13.3,
-    "ascentM": 903,
-    "startElevationM": 2022,
+    "oneWayKm": 7.43,
+    "distanceKm": 14.9,
+    "ascentM": 1171,
+    "startElevationM": 1737,
     "start": {
-      "kind": "lift",
-      "name": "Garmet",
+      "kind": "road",
+      "name": "",
       "parking": "",
-      "lat": 42.78561,
-      "lon": -0.42238
+      "lat": 42.77951,
+      "lon": -0.41304
     },
     "offPathM": 0,
     "gapsM": 0,
@@ -6477,21 +6523,21 @@
     "nearestPlace": {
       "name": "Sallent de Gállego",
       "place": "village",
-      "km": 7.4
+      "km": 6.5
     }
   },
   "ES-osm590706342": {
     "status": "ok",
-    "oneWayKm": 4.37,
-    "distanceKm": 8.7,
-    "ascentM": 550,
-    "startElevationM": 2022,
+    "oneWayKm": 5.16,
+    "distanceKm": 10.3,
+    "ascentM": 818,
+    "startElevationM": 1737,
     "start": {
-      "kind": "lift",
-      "name": "Garmet",
+      "kind": "road",
+      "name": "",
       "parking": "",
-      "lat": 42.78561,
-      "lon": -0.42238
+      "lat": 42.77951,
+      "lon": -0.41304
     },
     "offPathM": 1,
     "gapsM": 0,
@@ -6500,30 +6546,30 @@
     "nearestPlace": {
       "name": "Sallent de Gállego",
       "place": "village",
-      "km": 7.4
+      "km": 6.5
     }
   },
   "ES-osm652132536": {
     "status": "ok",
-    "oneWayKm": 3.69,
-    "distanceKm": 7.4,
-    "ascentM": 888,
-    "startElevationM": 2091,
+    "oneWayKm": 4.04,
+    "distanceKm": 8.1,
+    "ascentM": 920,
+    "startElevationM": 1737,
     "start": {
-      "kind": "lift",
-      "name": "Collado",
+      "kind": "road",
+      "name": "",
       "parking": "",
-      "lat": 42.76586,
-      "lon": -0.40551
+      "lat": 42.77951,
+      "lon": -0.41304
     },
     "offPathM": 616,
     "gapsM": 0,
-    "maxSac": 0,
+    "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
       "name": "Sallent de Gállego",
       "place": "village",
-      "km": 5.9
+      "km": 6.5
     }
   },
   "ES-osm45196117": {
@@ -6574,16 +6620,16 @@
   },
   "ES-osm1091885617": {
     "status": "ok",
-    "oneWayKm": 7.42,
-    "distanceKm": 14.8,
-    "ascentM": 1088,
-    "startElevationM": 2215,
+    "oneWayKm": 8.75,
+    "distanceKm": 17.5,
+    "ascentM": 1037,
+    "startElevationM": 1844,
     "start": {
-      "kind": "lift",
-      "name": "TSD Blanhiblar",
-      "parking": "",
-      "lat": 42.72117,
-      "lon": 0.94234
+      "kind": "road",
+      "name": "8.1 Aparcament d'Audeth… Parking Beret",
+      "parking": "8.1 Aparcament d'Audeth… Parking Beret",
+      "lat": 42.7288,
+      "lon": 0.96282
     },
     "offPathM": 1,
     "gapsM": 0,
@@ -6592,7 +6638,7 @@
     "nearestPlace": {
       "name": "Salardú",
       "place": "village",
-      "km": 3.4
+      "km": 5.2
     }
   },
   "ES-osm6695660104": {
@@ -6620,16 +6666,16 @@
   },
   "ES-osm2549298996": {
     "status": "ok",
-    "oneWayKm": 1.66,
-    "distanceKm": 3.3,
-    "ascentM": 664,
-    "startElevationM": 2159,
+    "oneWayKm": 3.95,
+    "distanceKm": 7.9,
+    "ascentM": 955,
+    "startElevationM": 1867,
     "start": {
-      "kind": "lift",
-      "name": "TSD Jesús Serra",
-      "parking": "",
-      "lat": 42.715,
-      "lon": 0.97656
+      "kind": "road",
+      "name": "Aparcament de l'Orri",
+      "parking": "Aparcament de l'Orri",
+      "lat": 42.70735,
+      "lon": 0.95333
     },
     "offPathM": 461,
     "gapsM": 0,
@@ -6638,7 +6684,7 @@
     "nearestPlace": {
       "name": "Salardú",
       "place": "village",
-      "km": 5.9
+      "km": 4
     }
   },
   "ES-osm1304136235": {
@@ -6712,16 +6758,16 @@
   },
   "ES-osm4545273148": {
     "status": "ok",
-    "oneWayKm": 2.7,
-    "distanceKm": 5.4,
-    "ascentM": 667,
-    "startElevationM": 1872,
+    "oneWayKm": 3.16,
+    "distanceKm": 6.3,
+    "ascentM": 705,
+    "startElevationM": 1835,
     "start": {
-      "kind": "lift",
-      "name": "TSD Dossau",
-      "parking": "",
-      "lat": 42.72899,
-      "lon": 0.97146
+      "kind": "road",
+      "name": "8.1 Aparcament d'Audeth… Parking Beret",
+      "parking": "8.1 Aparcament d'Audeth… Parking Beret",
+      "lat": 42.72864,
+      "lon": 0.96629
     },
     "offPathM": 38,
     "gapsM": 0,
@@ -6730,21 +6776,21 @@
     "nearestPlace": {
       "name": "Salardú",
       "place": "village",
-      "km": 5.9
+      "km": 5.5
     }
   },
   "ES-osm11648611960": {
     "status": "ok",
-    "oneWayKm": 1.29,
-    "distanceKm": 2.6,
-    "ascentM": 378,
-    "startElevationM": 2503,
+    "oneWayKm": 3.28,
+    "distanceKm": 6.6,
+    "ascentM": 852,
+    "startElevationM": 2163,
     "start": {
-      "kind": "lift",
-      "name": "TS Jordi Pujol Planella",
+      "kind": "road",
+      "name": "",
       "parking": "",
-      "lat": 42.42577,
-      "lon": 2.24449
+      "lat": 42.42675,
+      "lon": 2.26485
     },
     "offPathM": 0,
     "gapsM": 0,
@@ -6753,21 +6799,21 @@
     "nearestPlace": {
       "name": "Setcases",
       "place": "village",
-      "km": 7.3
+      "km": 6.5
     }
   },
   "ES-osm1774479483": {
     "status": "ok",
-    "oneWayKm": 3.09,
-    "distanceKm": 6.2,
-    "ascentM": 788,
-    "startElevationM": 2503,
+    "oneWayKm": 5.26,
+    "distanceKm": 10.5,
+    "ascentM": 887,
+    "startElevationM": 2108,
     "start": {
-      "kind": "lift",
-      "name": "TS Jordi Pujol Planella",
+      "kind": "road",
+      "name": "Carretera de Vallter2000",
       "parking": "",
-      "lat": 42.42577,
-      "lon": 2.24449
+      "lat": 42.42157,
+      "lon": 2.2638
     },
     "offPathM": 7,
     "gapsM": 0,
@@ -6776,30 +6822,30 @@
     "nearestPlace": {
       "name": "Setcases",
       "place": "village",
-      "km": 7.3
+      "km": 6
     }
   },
   "ES-osm46471006": {
     "status": "ok",
-    "oneWayKm": 5.56,
-    "distanceKm": 11.1,
-    "ascentM": 1053,
-    "startElevationM": 1968,
+    "oneWayKm": 6.62,
+    "distanceKm": 13.2,
+    "ascentM": 1022,
+    "startElevationM": 2108,
     "start": {
-      "kind": "lift",
-      "name": "Telacadira de la Pala",
+      "kind": "road",
+      "name": "Carretera de Vallter2000",
       "parking": "",
-      "lat": 42.39755,
-      "lon": 2.15497
+      "lat": 42.42157,
+      "lon": 2.2638
     },
     "offPathM": 35,
     "gapsM": 0,
-    "maxSac": 3,
+    "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
-      "name": "Queralbs",
+      "name": "Setcases",
       "place": "village",
-      "km": 5.4
+      "km": 6
     }
   },
   "ES-osm3689773991": {
@@ -6841,6 +6887,29 @@
     "offPathM": 0,
     "gapsM": 0,
     "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Esterri d'Àneu",
+      "place": "village",
+      "km": 5.8
+    }
+  },
+  "ES-osm9954135713": {
+    "status": "ok",
+    "oneWayKm": 7.69,
+    "distanceKm": 15.4,
+    "ascentM": 1379,
+    "startElevationM": 1842,
+    "start": {
+      "kind": "road",
+      "name": "Aparcament de Sartari",
+      "parking": "Aparcament de Sartari",
+      "lat": 42.66914,
+      "lon": 1.16605
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
       "name": "Esterri d'Àneu",
@@ -7034,15 +7103,15 @@
   },
   "ES-osm488467098": {
     "status": "ok",
-    "oneWayKm": 4.65,
-    "distanceKm": 9.3,
-    "ascentM": 917,
-    "startElevationM": 1968,
+    "oneWayKm": 4.77,
+    "distanceKm": 9.5,
+    "ascentM": 919,
+    "startElevationM": 1966,
     "start": {
-      "kind": "lift",
-      "name": "Telacadira de la Pala",
+      "kind": "rail",
+      "name": "Núria",
       "parking": "",
-      "lat": 42.39755,
+      "lat": 42.39712,
       "lon": 2.15497
     },
     "offPathM": 0,
@@ -7052,7 +7121,7 @@
     "nearestPlace": {
       "name": "Queralbs",
       "place": "village",
-      "km": 5.4
+      "km": 5.3
     }
   },
   "ES-osm640369781": {
@@ -7080,25 +7149,25 @@
   },
   "ES-osm3686735589": {
     "status": "ok",
-    "oneWayKm": 9.82,
-    "distanceKm": 19.6,
-    "ascentM": 1994,
-    "startElevationM": 2500,
+    "oneWayKm": 13.57,
+    "distanceKm": 27.1,
+    "ascentM": 1862,
+    "startElevationM": 1319,
     "start": {
-      "kind": "lift",
-      "name": "Port Negre",
+      "kind": "road",
+      "name": "Pista de la Vall Ferrera",
       "parking": "",
-      "lat": 42.56617,
-      "lon": 1.44566
+      "lat": 42.59779,
+      "lon": 1.32313
     },
     "offPathM": 4,
     "gapsM": 0,
-    "maxSac": 3,
+    "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
-      "name": "Alins",
+      "name": "Esterri de Cardós",
       "place": "village",
-      "km": 10.6
+      "km": 5
     }
   },
   "ES-osm3421804427": {
@@ -7747,16 +7816,16 @@
   },
   "ES-osm592395956": {
     "status": "ok",
-    "oneWayKm": 2.23,
-    "distanceKm": 4.5,
-    "ascentM": 673,
-    "startElevationM": 2082,
+    "oneWayKm": 3.48,
+    "distanceKm": 7,
+    "ascentM": 861,
+    "startElevationM": 1930,
     "start": {
-      "kind": "lift",
-      "name": "Corona de Aragón",
+      "kind": "road",
+      "name": "",
       "parking": "",
-      "lat": 42.69017,
-      "lon": -0.26493
+      "lat": 42.69582,
+      "lon": -0.26325
     },
     "offPathM": 1,
     "gapsM": 0,
@@ -7765,21 +7834,21 @@
     "nearestPlace": {
       "name": "Hoz de Jaca",
       "place": "village",
-      "km": 3.4
+      "km": 3.5
     }
   },
   "ES-osm652132553": {
     "status": "ok",
-    "oneWayKm": 4.72,
-    "distanceKm": 9.4,
-    "ascentM": 1386,
-    "startElevationM": 1935,
+    "oneWayKm": 4.76,
+    "distanceKm": 9.5,
+    "ascentM": 1401,
+    "startElevationM": 1930,
     "start": {
-      "kind": "lift",
-      "name": "Corona de Aragón",
+      "kind": "road",
+      "name": "",
       "parking": "",
-      "lat": 42.69548,
-      "lon": -0.26323
+      "lat": 42.69582,
+      "lon": -0.26325
     },
     "offPathM": 973,
     "gapsM": 0,
@@ -7793,16 +7862,16 @@
   },
   "ES-osm1241888382": {
     "status": "ok",
-    "oneWayKm": 3.45,
-    "distanceKm": 6.9,
-    "ascentM": 1311,
-    "startElevationM": 2082,
+    "oneWayKm": 4.69,
+    "distanceKm": 9.4,
+    "ascentM": 1499,
+    "startElevationM": 1930,
     "start": {
-      "kind": "lift",
-      "name": "Corona de Aragón",
+      "kind": "road",
+      "name": "",
       "parking": "",
-      "lat": 42.69017,
-      "lon": -0.26493
+      "lat": 42.69582,
+      "lon": -0.26325
     },
     "offPathM": 1169,
     "gapsM": 0,
@@ -7811,7 +7880,7 @@
     "nearestPlace": {
       "name": "Hoz de Jaca",
       "place": "village",
-      "km": 3.4
+      "km": 3.5
     }
   },
   "ES-osm7837461243": {
@@ -8391,16 +8460,16 @@
   },
   "ES-osm575755635": {
     "status": "ok",
-    "oneWayKm": 3.62,
-    "distanceKm": 7.2,
-    "ascentM": 619,
-    "startElevationM": 2173,
+    "oneWayKm": 5.06,
+    "distanceKm": 10.1,
+    "ascentM": 757,
+    "startElevationM": 2035,
     "start": {
-      "kind": "lift",
-      "name": "Telecadira Roies",
+      "kind": "road",
+      "name": "",
       "parking": "",
-      "lat": 42.47188,
-      "lon": 0.87382
+      "lat": 42.47806,
+      "lon": 0.87
     },
     "offPathM": 16,
     "gapsM": 0,
@@ -8409,7 +8478,7 @@
     "nearestPlace": {
       "name": "Barruera",
       "place": "village",
-      "km": 7
+      "km": 6.4
     }
   },
   "ES-osm12046210450": {
@@ -8437,16 +8506,16 @@
   },
   "ES-osm7728089195": {
     "status": "ok",
-    "oneWayKm": 1.63,
-    "distanceKm": 3.3,
-    "ascentM": 402,
-    "startElevationM": 2306,
+    "oneWayKm": 8.7,
+    "distanceKm": 17.4,
+    "ascentM": 1137,
+    "startElevationM": 1975,
     "start": {
-      "kind": "lift",
-      "name": "Telecadira Vaques",
+      "kind": "road",
+      "name": "Camí de les Pistes",
       "parking": "",
-      "lat": 42.4729,
-      "lon": 0.86046
+      "lat": 42.48547,
+      "lon": 0.86211
     },
     "offPathM": 0,
     "gapsM": 0,
@@ -8455,7 +8524,7 @@
     "nearestPlace": {
       "name": "Barruera",
       "place": "village",
-      "km": 6.1
+      "km": 5.5
     }
   },
   "ES-osm3994796986": {
@@ -8621,16 +8690,16 @@
   },
   "ES-osm623866292": {
     "status": "ok",
-    "oneWayKm": 2.16,
-    "distanceKm": 4.3,
-    "ascentM": 476,
-    "startElevationM": 2252,
+    "oneWayKm": 3.83,
+    "distanceKm": 7.7,
+    "ascentM": 846,
+    "startElevationM": 1903,
     "start": {
-      "kind": "lift",
-      "name": "Colladeta",
-      "parking": "",
-      "lat": 42.555,
-      "lon": 0.55335
+      "kind": "road",
+      "name": "Parking Ampriu",
+      "parking": "Parking Ampriu",
+      "lat": 42.56001,
+      "lon": 0.56901
     },
     "offPathM": 3,
     "gapsM": 0,
@@ -8639,21 +8708,21 @@
     "nearestPlace": {
       "name": "Benasque",
       "place": "village",
-      "km": 6.1
+      "km": 6.2
     }
   },
   "ES-osm623866255": {
     "status": "ok",
-    "oneWayKm": 2.39,
-    "distanceKm": 4.8,
-    "ascentM": 674,
-    "startElevationM": 2357,
+    "oneWayKm": 4.21,
+    "distanceKm": 8.4,
+    "ascentM": 933,
+    "startElevationM": 1903,
     "start": {
-      "kind": "lift",
-      "name": "Basibé",
-      "parking": "",
-      "lat": 42.55013,
-      "lon": 0.59014
+      "kind": "road",
+      "name": "Parking Ampriu",
+      "parking": "Parking Ampriu",
+      "lat": 42.56001,
+      "lon": 0.56901
     },
     "offPathM": 726,
     "gapsM": 0,
@@ -8662,7 +8731,7 @@
     "nearestPlace": {
       "name": "Benasque",
       "place": "village",
-      "km": 8.2
+      "km": 6.2
     }
   },
   "ES-osm623866329": {
@@ -8895,6 +8964,29 @@
       "km": 1.8
     }
   },
+  "ES-osm576594073": {
+    "status": "ok",
+    "oneWayKm": 6.87,
+    "distanceKm": 13.7,
+    "ascentM": 1045,
+    "startElevationM": 1536,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.34543,
+      "lon": 2.28351
+    },
+    "offPathM": 1,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Vilallonga de Ter",
+      "place": "village",
+      "km": 2.8
+    }
+  },
   "ES-osm592426256": {
     "status": "ok",
     "oneWayKm": 4.66,
@@ -9081,16 +9173,16 @@
   },
   "ES-osm571121503": {
     "status": "ok",
-    "oneWayKm": 2.88,
-    "distanceKm": 5.8,
-    "ascentM": 716,
-    "startElevationM": 1973,
+    "oneWayKm": 5.01,
+    "distanceKm": 10,
+    "ascentM": 1097,
+    "startElevationM": 1592,
     "start": {
-      "kind": "lift",
-      "name": "Tortiellas",
-      "parking": "",
-      "lat": 42.77274,
-      "lon": -0.54529
+      "kind": "road",
+      "name": "Candanchú",
+      "parking": "Candanchú",
+      "lat": 42.78688,
+      "lon": -0.53777
     },
     "offPathM": 2,
     "gapsM": 0,
@@ -9099,7 +9191,7 @@
     "nearestPlace": {
       "name": "Canfranc-Estación",
       "place": "village",
-      "km": 3.5
+      "km": 4.5
     }
   },
   "ES-osm1250018859": {
@@ -9265,25 +9357,25 @@
   },
   "ES-osm576650666": {
     "status": "ok",
-    "oneWayKm": 2.12,
-    "distanceKm": 4.2,
-    "ascentM": 421,
-    "startElevationM": 2132,
+    "oneWayKm": 2.55,
+    "distanceKm": 5.1,
+    "ascentM": 625,
+    "startElevationM": 1928,
     "start": {
-      "kind": "lift",
-      "name": "TSC Coma Oriola",
-      "parking": "",
-      "lat": 42.33498,
-      "lon": 1.89665
+      "kind": "road",
+      "name": "Aparcament Coms de Das",
+      "parking": "Aparcament Coms de Das",
+      "lat": 42.33505,
+      "lon": 1.88772
     },
     "offPathM": 43,
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
-      "name": "Das",
+      "name": "Urús",
       "place": "village",
-      "km": 3.8
+      "km": 3.4
     }
   },
   "ES-osm1091885439": {

@@ -14,8 +14,8 @@
     "normalRoute": {
       "start": "Alto del Chorrillo (national park shuttle bus from Capileira) or Hoya del Portillo",
       "parking": "Capileira (shuttle bus) or Hoya del Portillo",
-      "distanceKm": 17,
-      "ascentM": 1260,
+      "distanceKm": 20,
+      "ascentM": 1520,
       "typicalHours": "5-7 from the shuttle stop",
       "description": "From the Alto del Chorrillo follow the broad path up the south ridge to the summit, with its small chapel ruins and huge views over Andalusia and, on clear days, Morocco. The north face drops steeply: stay well back from the edge."
     },
@@ -70,7 +70,7 @@
       "distanceKm",
       "ascentM"
     ],
-    "estimateBasis": "Shortest mapped route from Telesilla Veleta lift station, out and back",
+    "estimateBasis": "Shortest mapped route from Camino del Radiotelescopio, near Güéjar Sierra, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -168,8 +168,8 @@
     "normalRoute": {
       "start": "Hoya de la Mora (Sierra Nevada ski station), or the national park shuttle",
       "parking": "Hoya de la Mora",
-      "distanceKm": 2.6,
-      "ascentM": 400,
+      "distanceKm": 7.4,
+      "ascentM": 760,
       "typicalHours": "4-6",
       "description": "From Hoya de la Mora follow the old road and path past the Virgen de las Nieves to the summit ridge. The old road over the Veleta is closed to traffic."
     },
@@ -224,7 +224,7 @@
       "distanceKm",
       "ascentM"
     ],
-    "estimateBasis": "Shortest mapped route from Telesilla Veleta lift station, out and back",
+    "estimateBasis": "Shortest mapped route from Camino de Borreguiles, near Güéjar Sierra, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -244,8 +244,8 @@
     "normalRoute": {
       "start": "Hoya del Portillo or the Alto del Chorrillo (shuttle from Capileira)",
       "parking": "Capileira (shuttle bus) or Hoya del Portillo",
-      "distanceKm": 20,
-      "ascentM": 1630,
+      "distanceKm": 22,
+      "ascentM": 1830,
       "typicalHours": "7-9",
       "description": "From the Mulhacén path traverse below the Mulhacén to the Cañada de Siete Lagunas, then climb the rough south-west slopes to the summit."
     },
@@ -299,7 +299,7 @@
       "distanceKm",
       "ascentM"
     ],
-    "estimateBasis": "Shortest mapped route from Telesilla Veleta lift station, out and back",
+    "estimateBasis": "Shortest mapped route from Calle Horno, near Trevélez, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -1086,12 +1086,12 @@
     "difficultyReason": "The hardest path on the shortest mapped route is graded T5 (demanding alpine hiking) on the SAC scale: exposed, with hands needed.",
     "summary": "Puntal de la Caldera is a 3,222 m peak in the Sierra Nevada, with about 111 m of prominence. The nearest village to the start of its shortest mapped route is Güéjar Sierra.",
     "normalRoute": {
-      "start": "Telesilla Emile Allais lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 16,
-      "ascentM": 1220,
+      "start": "Camino del Radiotelescopio, near Güéjar Sierra",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 17,
+      "ascentM": 1240,
       "typicalHours": "5.5-7",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 440 m over 8.1 km from Telesilla Emile Allais lift station to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 390 m over 8.7 km from Camino del Radiotelescopio, near Güéjar Sierra to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1140,7 +1140,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from Telesilla Emile Allais lift station, out and back",
+    "estimateBasis": "Shortest mapped route from Camino del Radiotelescopio, near Güéjar Sierra, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -1456,14 +1456,14 @@
     "region": "Sierra Nevada",
     "difficulty": "serious",
     "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
-    "summary": "Puntal de Vacares is a 3,144 m peak in the Sierra Nevada, with about 106 m of prominence. The nearest village to the start of its shortest mapped route is Capileira.",
+    "summary": "Puntal de Vacares is a 3,144 m peak in the Sierra Nevada, with about 106 m of prominence. The nearest village to the start of its shortest mapped route is Trevélez.",
     "normalRoute": {
-      "start": "Telesilla Emile Allais lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 26,
-      "ascentM": 2040,
-      "typicalHours": "8.5-11",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 360 m over 12.8 km from Telesilla Emile Allais lift station to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "start": "Barranco de San Juan",
+      "parking": "Barranco de San Juan",
+      "distanceKm": 29,
+      "ascentM": 2480,
+      "typicalHours": "10-13",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,950 m over 14.3 km from Barranco de San Juan to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1490,7 +1490,7 @@
       "Glaciers and crevasses on some approaches above about 3,000 m",
       "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "Capileira",
+    "nearestTown": "Trevélez",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -1512,7 +1512,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from Telesilla Emile Allais lift station, out and back",
+    "estimateBasis": "Shortest mapped route from Barranco de San Juan, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -5496,12 +5496,12 @@
     "difficultyReason": "The easiest route listed on Camptocamp, \"des del pla de Boet\", is graded T3 on the SAC hiking scale: a demanding mountain path.",
     "summary": "Pic de Comapedrosa is a 2,943 m peak in the Catalan Pyrenees, with about 434 m of prominence. The nearest village to the start of its shortest mapped route is Alins.",
     "normalRoute": {
-      "start": "Port Negre lift station",
+      "start": "Arinsal-Pal lift station",
       "parking": "At the lift's valley station (check the lift's timetable)",
       "distanceKm": 10,
-      "ascentM": 920,
+      "ascentM": 940,
       "typicalHours": "3.5-4.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 440 m over 5 km from Port Negre lift station to the summit. Return the same way. Camptocamp lists 7 routes on this summit; the easiest is \"des del pla de Boet\" (T3, 1,300 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 430 m over 5 km from Arinsal-Pal lift station to the summit. Return the same way. Camptocamp lists 7 routes on this summit; the easiest is \"des del pla de Boet\" (T3, 1,300 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -5553,7 +5553,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from Port Negre lift station, out and back",
+    "estimateBasis": "Shortest mapped route from Arinsal-Pal lift station, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -6015,12 +6015,12 @@
     "difficultyReason": "The easiest route listed on Camptocamp, \"pels estanys Forcats\", is graded T3 on the SAC hiking scale: a demanding mountain path.",
     "summary": "Roca Entravessada is a 2,929 m peak in the Catalan Pyrenees, with about 123 m of prominence. The nearest village to the start of its shortest mapped route is Alins.",
     "normalRoute": {
-      "start": "Port Negre lift station",
+      "start": "Arinsal-Pal lift station",
       "parking": "At the lift's valley station (check the lift's timetable)",
       "distanceKm": 15,
-      "ascentM": 1670,
+      "ascentM": 1700,
       "typicalHours": "6-7.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 430 m over 7.5 km from Port Negre lift station to the summit. Return the same way. Camptocamp lists 2 routes on this summit; the easiest is \"pels estanys Forcats\" (T3, 1,340 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 410 m over 7.6 km from Arinsal-Pal lift station to the summit. Return the same way. Camptocamp lists 2 routes on this summit; the easiest is \"pels estanys Forcats\" (T3, 1,340 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -6071,7 +6071,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from Port Negre lift station, out and back",
+    "estimateBasis": "Shortest mapped route from Arinsal-Pal lift station, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -6163,12 +6163,12 @@
     "difficultyReason": "The easiest route listed on Camptocamp, \"pels estanys Forcats\", is graded T4 on the SAC hiking scale: an alpine route with scrambling.",
     "summary": "Pic de Medacorba / Pic de Médécourbe is a 2,914 m peak in the Catalan Pyrenees, with about 172 m of prominence. The nearest village to the start of its shortest mapped route is Alins.",
     "normalRoute": {
-      "start": "Port Negre lift station",
+      "start": "Arinsal-Pal lift station",
       "parking": "At the lift's valley station (check the lift's timetable)",
       "distanceKm": 13,
-      "ascentM": 1410,
+      "ascentM": 1440,
       "typicalHours": "5-6.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 410 m over 6.5 km from Port Negre lift station to the summit. Return the same way. Camptocamp lists 5 routes on this summit; the easiest is \"pels estanys Forcats\" (T4, 1,350 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 400 m over 6.5 km from Arinsal-Pal lift station to the summit. Return the same way. Camptocamp lists 5 routes on this summit; the easiest is \"pels estanys Forcats\" (T4, 1,350 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -6220,7 +6220,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from Port Negre lift station, out and back",
+    "estimateBasis": "Shortest mapped route from Arinsal-Pal lift station, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -6838,12 +6838,12 @@
     "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
     "summary": "Pic occidental de Medacorba is a 2,905 m peak in the Catalan Pyrenees, with about 146 m of prominence. The nearest village to the start of its shortest mapped route is Alins.",
     "normalRoute": {
-      "start": "Port Negre lift station",
+      "start": "Arinsal-Pal lift station",
       "parking": "At the lift's valley station (check the lift's timetable)",
       "distanceKm": 12,
-      "ascentM": 1350,
-      "typicalHours": "4.5-6",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 410 m over 6.1 km from Port Negre lift station to the summit; the last 250 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "ascentM": 1370,
+      "typicalHours": "5-6",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 390 m over 6.2 km from Arinsal-Pal lift station to the summit; the last 250 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -6890,7 +6890,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from Port Negre lift station, out and back",
+    "estimateBasis": "Shortest mapped route from Arinsal-Pal lift station, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -7496,16 +7496,16 @@
     "lat": 42.6057977,
     "lon": 1.4355193,
     "region": "Catalan Pyrenees",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Pic de Lavans is a 2,896 m peak in the Catalan Pyrenees, with about 146 m of prominence.",
+    "difficulty": "serious",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T5 (demanding alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Pic de Lavans is a 2,896 m peak in the Catalan Pyrenees, with about 146 m of prominence. The nearest village to the start of its shortest mapped route is Alins.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Arinsal-Pal lift station",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 14,
+      "ascentM": 1840,
+      "typicalHours": "6-7.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 380 m over 7.1 km from Arinsal-Pal lift station to the summit; the last 600 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -7525,12 +7525,13 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Alins",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -7547,6 +7548,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Arinsal-Pal lift station, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -7932,12 +7939,12 @@
     "difficultyReason": "The easiest route listed on Camptocamp, \"carena S pel barranc de Port Negre\", is graded T2 on the SAC hiking scale: a mountain path.",
     "summary": "Pic de Sanfons is a 2,889 m peak in the Catalan Pyrenees, with about 145 m of prominence. The nearest village to the start of its shortest mapped route is Alins.",
     "normalRoute": {
-      "start": "Port Negre lift station",
+      "start": "Arinsal-Pal lift station",
       "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 6.4,
-      "ascentM": 560,
-      "typicalHours": "2-3",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 390 m over 3.2 km from Port Negre lift station to the summit. Return the same way. Camptocamp lists 6 routes on this summit; the easiest is \"carena S pel barranc de Port Negre\" (T2, 900 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "distanceKm": 6.6,
+      "ascentM": 590,
+      "typicalHours": "2.5-3",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 370 m over 3.3 km from Arinsal-Pal lift station to the summit. Return the same way. Camptocamp lists 6 routes on this summit; the easiest is \"carena S pel barranc de Port Negre\" (T2, 900 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -7988,7 +7995,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from Port Negre lift station, out and back",
+    "estimateBasis": "Shortest mapped route from Arinsal-Pal lift station, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -8963,12 +8970,12 @@
     "difficultyReason": "The easiest route listed on Camptocamp, \"desde mantet\", is graded T2 on the SAC hiking scale: a mountain path.",
     "summary": "Bastiments is a 2,881 m peak in the Catalan Pyrenees, with about 282 m of prominence. The nearest village to the start of its shortest mapped route is Setcases.",
     "normalRoute": {
-      "start": "TS Jordi Pujol Planella lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 2.6,
-      "ascentM": 380,
-      "typicalHours": "1-1.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 380 m over 1.3 km from TS Jordi Pujol Planella lift station to the summit. Return the same way. Camptocamp lists 8 routes on this summit; the easiest is \"desde mantet\" (T2, 1,700 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "start": "The road end near Setcases",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 6.6,
+      "ascentM": 850,
+      "typicalHours": "2.5-3.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 720 m over 3.3 km from the road end near Setcases to the summit. Return the same way. Camptocamp lists 8 routes on this summit; the easiest is \"desde mantet\" (T2, 1,700 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -9019,7 +9026,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from TS Jordi Pujol Planella lift station, out and back",
+    "estimateBasis": "Shortest mapped route from the road end near Setcases, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -9551,12 +9558,12 @@
     "difficultyReason": "The easiest route listed on Camptocamp, \"Par la Carança depuis Mantet\", is graded T2 on the SAC hiking scale: a mountain path.",
     "summary": "Pic de l'Infern is a 2,870 m peak in the Catalan Pyrenees, with about 169 m of prominence. The nearest village to the start of its shortest mapped route is Setcases.",
     "normalRoute": {
-      "start": "TS Jordi Pujol Planella lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 6.2,
-      "ascentM": 790,
-      "typicalHours": "2.5-3.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 370 m over 3.1 km from TS Jordi Pujol Planella lift station to the summit. Return the same way. Camptocamp lists 13 routes on this summit; the easiest is \"Par la Carança depuis Mantet\" (T2, 2,600 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "start": "Carretera de Vallter2000, near Setcases",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 11,
+      "ascentM": 890,
+      "typicalHours": "3.5-4.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 760 m over 5.3 km from Carretera de Vallter2000, near Setcases to the summit. Return the same way. Camptocamp lists 13 routes on this summit; the easiest is \"Par la Carança depuis Mantet\" (T2, 2,600 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -9608,7 +9615,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from TS Jordi Pujol Planella lift station, out and back",
+    "estimateBasis": "Shortest mapped route from Carretera de Vallter2000, near Setcases, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -9923,16 +9930,16 @@
     "lat": 42.7106853,
     "lon": 1.1768345,
     "region": "Catalan Pyrenees",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Mont-roig is a 2,864 m peak in the Catalan Pyrenees, with about 648 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "summary": "Mont-roig is a 2,864 m peak in the Catalan Pyrenees, with about 648 m of prominence. The nearest village to the start of its shortest mapped route is Esterri d'Àneu.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Aparcament de Sartari",
+      "parking": "Aparcament de Sartari",
+      "distanceKm": 15,
+      "ascentM": 1380,
+      "typicalHours": "5.5-7",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,020 m over 7.7 km from Aparcament de Sartari to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -9952,12 +9959,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Esterri d'Àneu",
     "links": [
       {
         "label": "Wikipedia",
@@ -9974,6 +9981,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Aparcament de Sartari, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -10365,12 +10378,12 @@
     "difficultyReason": "The easiest route listed on Camptocamp, \"Depuis Eyne\", is graded T2 on the SAC hiking scale: a mountain path.",
     "summary": "Pic de les Nou Fonts is a 2,861 m peak in the Catalan Pyrenees, with about 221 m of prominence. The nearest village to the start of its shortest mapped route is Queralbs.",
     "normalRoute": {
-      "start": "Telacadira de la Pala lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 9.3,
+      "start": "Núria railway station",
+      "parking": "Not needed: the route starts at a railway station",
+      "distanceKm": 9.5,
       "ascentM": 920,
       "typicalHours": "3.5-4.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 890 m over 4.7 km from Telacadira de la Pala lift station to the summit. Return the same way. Camptocamp lists 5 routes on this summit; the easiest is \"Depuis Eyne\" (T2, 1,300 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 900 m over 4.8 km from Núria railway station to the summit. Return the same way. Camptocamp lists 5 routes on this summit; the easiest is \"Depuis Eyne\" (T2, 1,300 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -10421,7 +10434,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from Telacadira de la Pala lift station, out and back",
+    "estimateBasis": "Shortest mapped route from Núria railway station, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -10584,16 +10597,16 @@
     "lat": 42.597527,
     "lon": 1.3942471,
     "region": "Catalan Pyrenees",
-    "difficulty": "challenging",
-    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
-    "summary": "Pic de Gerri is a 2,860 m peak in the Catalan Pyrenees, with about 191 m of prominence. The nearest village to the start of its shortest mapped route is Alins.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Pic de Gerri is a 2,860 m peak in the Catalan Pyrenees, with about 191 m of prominence. The nearest village to the start of its shortest mapped route is Esterri de Cardós.",
     "normalRoute": {
-      "start": "Port Negre lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 20,
-      "ascentM": 1990,
-      "typicalHours": "7-9.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 360 m over 9.8 km from Port Negre lift station to the summit. Return the same way. Camptocamp lists 5 routes on this summit; the easiest is \"Par le pic de Gerri depuis Vall Ferrera\" (T4, 1,300 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "start": "Pista de la Vall Ferrera, near Esterri de Cardós",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 27,
+      "ascentM": 1860,
+      "typicalHours": "8.5-11",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,540 m over 13.6 km from Pista de la Vall Ferrera, near Esterri de Cardós to the summit. Return the same way. Camptocamp lists 5 routes on this summit; the easiest is \"Par le pic de Gerri depuis Vall Ferrera\" (T4, 1,300 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -10618,7 +10631,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "Alins",
+    "nearestTown": "Esterri de Cardós",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -10644,7 +10657,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from Port Negre lift station, out and back",
+    "estimateBasis": "Shortest mapped route from Pista de la Vall Ferrera, near Esterri de Cardós, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -10662,12 +10675,12 @@
     "difficultyReason": "The easiest route listed on Camptocamp, \"Versant SW depuis El Ampriu\", is graded T3 on the SAC hiking scale: a demanding mountain path.",
     "summary": "Pico de Castanesa is a 2,858 m peak in the Aragonese Pyrenees, with about 280 m of prominence. The nearest village to the start of its shortest mapped route is Benasque.",
     "normalRoute": {
-      "start": "Basibé lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 7.2,
-      "ascentM": 740,
-      "typicalHours": "2.5-3.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 500 m over 3.6 km from Basibé lift station to the summit. Return the same way. Camptocamp lists 2 routes on this summit; the easiest is \"Versant SW depuis El Ampriu\" (T3, 1,000 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "start": "The road end near Benasque",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 10,
+      "ascentM": 1040,
+      "typicalHours": "4-5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 940 m over 5.1 km from the road end near Benasque to the summit. Return the same way. Camptocamp lists 2 routes on this summit; the easiest is \"Versant SW depuis El Ampriu\" (T3, 1,000 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -10718,7 +10731,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from Basibé lift station, out and back",
+    "estimateBasis": "Shortest mapped route from the road end near Benasque, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -12460,16 +12473,16 @@
     "lat": 42.4165786,
     "lon": 2.2015791,
     "region": "Catalan Pyrenees",
-    "difficulty": "challenging",
-    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
-    "summary": "Pic Inferior de la Vaca is a 2,826 m peak in the Catalan Pyrenees, with about 105 m of prominence. The nearest village to the start of its shortest mapped route is Queralbs.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Pic Inferior de la Vaca is a 2,826 m peak in the Catalan Pyrenees, with about 105 m of prominence. The nearest village to the start of its shortest mapped route is Setcases.",
     "normalRoute": {
-      "start": "Telacadira de la Pala lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 11,
-      "ascentM": 1050,
-      "typicalHours": "4-5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 860 m over 5.6 km from Telacadira de la Pala lift station to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "start": "Carretera de Vallter2000, near Setcases",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 13,
+      "ascentM": 1020,
+      "typicalHours": "4.5-5.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 720 m over 6.6 km from Carretera de Vallter2000, near Setcases to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -12494,7 +12507,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "Queralbs",
+    "nearestTown": "Setcases",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -12516,7 +12529,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from Telacadira de la Pala lift station, out and back",
+    "estimateBasis": "Shortest mapped route from Carretera de Vallter2000, near Setcases, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -13270,12 +13283,12 @@
     "difficultyReason": "The paths on this route have no SAC grade in OpenStreetMap, so the difficulty is uncertain: treat it as demanding.",
     "summary": "les Picardes is a 2,802 m peak in the Catalan Pyrenees, with about 127 m of prominence. The nearest village to the start of its shortest mapped route is Espot.",
     "normalRoute": {
-      "start": "Telecadira la Bassa lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 8.8,
-      "ascentM": 820,
-      "typicalHours": "3-4",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 660 m over 4.4 km from Telecadira la Bassa lift station to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "start": "The road end near Espot",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 15,
+      "ascentM": 1500,
+      "typicalHours": "5.5-7",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,310 m over 7.4 km from the road end near Espot to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -13326,7 +13339,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from Telecadira la Bassa lift station, out and back",
+    "estimateBasis": "Shortest mapped route from the road end near Espot, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -15991,12 +16004,12 @@
     "difficultyReason": "The paths on this route have no SAC grade in OpenStreetMap, so the difficulty is uncertain: treat it as demanding.",
     "summary": "Cap de les Raspes Roies is a 2,759 m peak in the Catalan Pyrenees, with about 152 m of prominence. The nearest village to the start of its shortest mapped route is Barruera.",
     "normalRoute": {
-      "start": "Telecadira Roies lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 7.2,
-      "ascentM": 620,
-      "typicalHours": "2.5-3",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 590 m over 3.6 km from Telecadira Roies lift station to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "start": "The road end near Barruera",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 10,
+      "ascentM": 760,
+      "typicalHours": "3.5-4.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 720 m over 5.1 km from the road end near Barruera to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -16043,7 +16056,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from Telecadira Roies lift station, out and back",
+    "estimateBasis": "Shortest mapped route from the road end near Barruera, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -16273,12 +16286,12 @@
     "difficultyReason": "The easiest route listed on Camptocamp, \"La diagonal depuis Panticosa\", is graded T4 on the SAC hiking scale: an alpine route with scrambling.",
     "summary": "Peña Sabocos is a 2,755 m peak in the Aragonese Pyrenees, with about 256 m of prominence. The nearest village to the start of its shortest mapped route is Hoz de Jaca.",
     "normalRoute": {
-      "start": "Corona de Aragón lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 4.5,
-      "ascentM": 670,
-      "typicalHours": "2-2.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 670 m over 2.2 km from Corona de Aragón lift station to the summit. Return the same way. Camptocamp lists 5 routes on this summit; the easiest is \"La diagonal depuis Panticosa\" (T4, 950 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "start": "The road end near Hoz de Jaca",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 7,
+      "ascentM": 860,
+      "typicalHours": "3-3.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 830 m over 3.5 km from the road end near Hoz de Jaca to the summit. Return the same way. Camptocamp lists 5 routes on this summit; the easiest is \"La diagonal depuis Panticosa\" (T4, 950 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -16330,7 +16343,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from Corona de Aragón lift station, out and back",
+    "estimateBasis": "Shortest mapped route from the road end near Hoz de Jaca, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -17738,16 +17751,16 @@
     "lat": 42.5698648,
     "lon": 1.0164145,
     "region": "Catalan Pyrenees",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Petit Encantat is a 2,734 m peak in the Catalan Pyrenees, with about 164 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Petit Encantat is a 2,734 m peak in the Catalan Pyrenees, with about 164 m of prominence. The nearest village to the start of its shortest mapped route is Espot.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Aparcament Prat de Pierró",
+      "parking": "Aparcament Prat de Pierró",
+      "distanceKm": 13,
+      "ascentM": 1210,
+      "typicalHours": "4.5-6",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,080 m over 6.7 km from Aparcament Prat de Pierró to the summit; the last 200 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -17767,12 +17780,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Espot",
     "links": [
       {
         "label": "Wikipedia",
@@ -17789,6 +17802,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Aparcament Prat de Pierró, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -18176,12 +18195,12 @@
     "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
     "summary": "Tuc de Parros is a 2,731 m peak in the Catalan Pyrenees, with about 246 m of prominence. The nearest village to the start of its shortest mapped route is Salardú.",
     "normalRoute": {
-      "start": "TSD Blanhiblar lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 15,
-      "ascentM": 1090,
-      "typicalHours": "5-6",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 520 m over 7.4 km from TSD Blanhiblar lift station to the summit. Return the same way. Camptocamp lists 4 routes on this summit; the easiest is \"des de Montgarri per la vall de Vernatar\" (T3, 1,100 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "start": "8.1 Aparcament d'Audeth… Parking Beret",
+      "parking": "8.1 Aparcament d'Audeth… Parking Beret",
+      "distanceKm": 18,
+      "ascentM": 1040,
+      "typicalHours": "5-7",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 890 m over 8.8 km from 8.1 Aparcament d'Audeth… Parking Beret to the summit. Return the same way. Camptocamp lists 4 routes on this summit; the easiest is \"des de Montgarri per la vall de Vernatar\" (T3, 1,100 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -18232,7 +18251,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from TSD Blanhiblar lift station, out and back",
+    "estimateBasis": "Shortest mapped route from 8.1 Aparcament d'Audeth… Parking Beret, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -18396,12 +18415,12 @@
     "difficultyReason": "The easiest route listed on Camptocamp, \"Depuis la Station de ski de Cerler\", is graded T3 on the SAC hiking scale: a demanding mountain path.",
     "summary": "Punta Gallinero is a 2,728 m peak in the Aragonese Pyrenees, with about 169 m of prominence. The nearest village to the start of its shortest mapped route is Benasque.",
     "normalRoute": {
-      "start": "Colladeta lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 4.3,
-      "ascentM": 480,
-      "typicalHours": "1.5-2",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 480 m over 2.2 km from Colladeta lift station to the summit. Return the same way. Camptocamp lists 1 route on this summit; the easiest is \"Depuis la Station de ski de Cerler\" (T3, 830 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "start": "Parking Ampriu",
+      "parking": "Parking Ampriu",
+      "distanceKm": 7.7,
+      "ascentM": 850,
+      "typicalHours": "3-4",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 830 m over 3.8 km from Parking Ampriu to the summit. Return the same way. Camptocamp lists 1 route on this summit; the easiest is \"Depuis la Station de ski de Cerler\" (T3, 830 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -18452,7 +18471,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from Colladeta lift station, out and back",
+    "estimateBasis": "Shortest mapped route from Parking Ampriu, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -18544,12 +18563,12 @@
     "difficultyReason": "The easiest route listed on Camptocamp, \"Depuis Ampriu\", is graded T3 on the SAC hiking scale: a demanding mountain path.",
     "summary": "Tuca de Baciver is a 2,726 m peak in the Aragonese Pyrenees, with about 178 m of prominence. The nearest village to the start of its shortest mapped route is Benasque.",
     "normalRoute": {
-      "start": "Basibé lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 4.8,
-      "ascentM": 670,
-      "typicalHours": "2-2.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 370 m over 2.4 km from Basibé lift station to the summit; the last 750 m are off any mapped path. Return the same way. Camptocamp lists 1 route on this summit; the easiest is \"Depuis Ampriu\" (T3, 850 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "start": "Parking Ampriu",
+      "parking": "Parking Ampriu",
+      "distanceKm": 8.4,
+      "ascentM": 930,
+      "typicalHours": "3-4",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 820 m over 4.2 km from Parking Ampriu to the summit; the last 750 m are off any mapped path. Return the same way. Camptocamp lists 1 route on this summit; the easiest is \"Depuis Ampriu\" (T3, 850 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -18600,7 +18619,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from Basibé lift station, out and back",
+    "estimateBasis": "Shortest mapped route from Parking Ampriu, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -19559,12 +19578,12 @@
     "difficultyReason": "The paths on this route have no SAC grade in OpenStreetMap, so the difficulty is uncertain: treat it as demanding.",
     "summary": "Pic de Sudorn is a 2,711 m peak in the Catalan Pyrenees, with about 104 m of prominence. The nearest village to the start of its shortest mapped route is Espot.",
     "normalRoute": {
-      "start": "Telecadira la Bassa lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 14,
-      "ascentM": 1520,
+      "start": "The road end near Espot",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 16,
+      "ascentM": 1260,
       "typicalHours": "5.5-7",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 570 m over 7 km from Telecadira la Bassa lift station to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 850 m over 7.9 km from the road end near Espot to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -19615,7 +19634,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from Telecadira la Bassa lift station, out and back",
+    "estimateBasis": "Shortest mapped route from the road end near Espot, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -19633,12 +19652,12 @@
     "difficultyReason": "Camptocamp lists no hiking route: the easiest, \"Arista Ripera - Forato\", is a mountaineering route graded PD+, needing rope and alpine skills.",
     "summary": "Peña Forato is a 2,710 m peak in the Aragonese Pyrenees, with about 174 m of prominence. The nearest village to the start of its shortest mapped route is Hoz de Jaca.",
     "normalRoute": {
-      "start": "Corona de Aragón lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 9.4,
-      "ascentM": 1390,
+      "start": "The road end near Hoz de Jaca",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 9.5,
+      "ascentM": 1400,
       "typicalHours": "4-5.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 780 m over 4.7 km from Corona de Aragón lift station to the summit; the last 950 m are off any mapped path. Return the same way. Camptocamp lists 1 route on this summit; the easiest is \"Arista Ripera - Forato\" (PD+). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 780 m over 4.8 km from the road end near Hoz de Jaca to the summit; the last 950 m are off any mapped path. Return the same way. Camptocamp lists 1 route on this summit; the easiest is \"Arista Ripera - Forato\" (PD+). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -19691,7 +19710,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from Corona de Aragón lift station, out and back",
+    "estimateBasis": "Shortest mapped route from the road end near Hoz de Jaca, out and back",
     "gearNeeded": [
       "helmet",
       "crampons",
@@ -22580,12 +22599,12 @@
     "difficultyReason": "The easiest route listed on Camptocamp, \"Cresta SE\", is graded T2 on the SAC hiking scale: a mountain path.",
     "summary": "Tuc de la Llança is a 2,659 m peak in the Catalan Pyrenees, with about 253 m of prominence. The nearest village to the start of its shortest mapped route is Salardú.",
     "normalRoute": {
-      "start": "TS Argulls lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 6,
-      "ascentM": 700,
+      "start": "Aparcament Bonaigua",
+      "parking": "Aparcament Bonaigua",
+      "distanceKm": 6.2,
+      "ascentM": 730,
       "typicalHours": "2.5-3",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 590 m over 3 km from TS Argulls lift station to the summit. Return the same way. Camptocamp lists 1 route on this summit; the easiest is \"Cresta SE\" (T2, 680 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 580 m over 3.1 km from Aparcament Bonaigua to the summit. Return the same way. Camptocamp lists 1 route on this summit; the easiest is \"Cresta SE\" (T2, 680 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -22637,7 +22656,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from TS Argulls lift station, out and back",
+    "estimateBasis": "Shortest mapped route from Aparcament Bonaigua, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -22655,12 +22674,12 @@
     "difficultyReason": "The easiest route listed on Camptocamp, \"carena E\", is graded T3 on the SAC hiking scale: a demanding mountain path.",
     "summary": "Pala d'Eixe is a 2,657 m peak in the Catalan Pyrenees, with about 100 m of prominence. The nearest village to the start of its shortest mapped route is Espot.",
     "normalRoute": {
-      "start": "Telecadira Bosc lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 4.1,
-      "ascentM": 470,
-      "typicalHours": "1.5-2",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 370 m over 2 km from Telecadira Bosc lift station to the summit. Return the same way. Camptocamp lists 3 routes on this summit; the easiest is \"carena E\" (T3, 1,200 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "start": "The road end near Espot",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 14,
+      "ascentM": 1280,
+      "typicalHours": "5-6.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,160 m over 7 km from the road end near Espot to the summit. Return the same way. Camptocamp lists 3 routes on this summit; the easiest is \"carena E\" (T3, 1,200 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -22711,7 +22730,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from Telecadira Bosc lift station, out and back",
+    "estimateBasis": "Shortest mapped route from the road end near Espot, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -22803,12 +22822,12 @@
     "difficultyReason": "The paths on this route have no SAC grade in OpenStreetMap, so the difficulty is uncertain: treat it as demanding.",
     "summary": "Pica Cerví de Durro is a 2,656 m peak in the Catalan Pyrenees, with about 211 m of prominence. The nearest village to the start of its shortest mapped route is Barruera.",
     "normalRoute": {
-      "start": "Telecadira Vaques lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 3.3,
-      "ascentM": 400,
-      "typicalHours": "1.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 350 m over 1.6 km from Telecadira Vaques lift station to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "start": "Camí de les Pistes, near Barruera",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 17,
+      "ascentM": 1140,
+      "typicalHours": "5.5-7",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 680 m over 8.7 km from Camí de les Pistes, near Barruera to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -22855,7 +22874,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from Telecadira Vaques lift station, out and back",
+    "estimateBasis": "Shortest mapped route from Camí de les Pistes, near Barruera, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -23476,12 +23495,12 @@
     "difficultyReason": "Camptocamp lists no hiking route: the easiest, \"Arête NE\", is a mountaineering route graded PD+, needing rope and alpine skills.",
     "summary": "Tuc de Vacivèr is a 2,645 m peak in the Catalan Pyrenees, with about 149 m of prominence. The nearest village to the start of its shortest mapped route is Salardú.",
     "normalRoute": {
-      "start": "TSD Jesús Serra lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 3.3,
-      "ascentM": 660,
-      "typicalHours": "2-2.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 490 m over 1.7 km from TSD Jesús Serra lift station to the summit; the last 450 m are off any mapped path. Return the same way. Camptocamp lists 3 routes on this summit; the easiest is \"Arête NE\" (PD+, 850 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "start": "Aparcament de l'Orri",
+      "parking": "Aparcament de l'Orri",
+      "distanceKm": 7.9,
+      "ascentM": 960,
+      "typicalHours": "3-4",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 780 m over 4 km from Aparcament de l'Orri to the summit; the last 450 m are off any mapped path. Return the same way. Camptocamp lists 3 routes on this summit; the easiest is \"Arête NE\" (PD+, 850 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -23534,7 +23553,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from TSD Jesús Serra lift station, out and back",
+    "estimateBasis": "Shortest mapped route from Aparcament de l'Orri, out and back",
     "gearNeeded": [
       "helmet",
       "crampons",
@@ -23629,12 +23648,12 @@
     "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
     "summary": "Mallo de las Peñas is a 2,643 m peak in the Aragonese Pyrenees, with about 110 m of prominence. The nearest village to the start of its shortest mapped route is Hoz de Jaca.",
     "normalRoute": {
-      "start": "Corona de Aragón lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 6.9,
-      "ascentM": 1310,
-      "typicalHours": "3.5-4.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 560 m over 3.5 km from Corona de Aragón lift station to the summit; the last 1,150 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "start": "The road end near Hoz de Jaca",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 9.4,
+      "ascentM": 1500,
+      "typicalHours": "4.5-5.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 710 m over 4.7 km from the road end near Hoz de Jaca to the summit; the last 1,150 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -23686,7 +23705,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from Corona de Aragón lift station, out and back",
+    "estimateBasis": "Shortest mapped route from the road end near Hoz de Jaca, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -23844,12 +23863,12 @@
     "difficultyReason": "The easiest route listed on Camptocamp, \"Traversée Aspe Guarguante Lena d'o Bozo\", is graded T5 on the SAC hiking scale: a demanding alpine route.",
     "summary": "Pico de Aspe is a 2,640 m peak in the Aragonese Pyrenees, with about 526 m of prominence. The nearest village to the start of its shortest mapped route is Canfranc-Estación.",
     "normalRoute": {
-      "start": "Tortiellas lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 5.8,
-      "ascentM": 720,
-      "typicalHours": "2.5-3",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 670 m over 2.9 km from Tortiellas lift station to the summit. Return the same way. Camptocamp lists 10 routes on this summit; the easiest is \"Traversée Aspe Guarguante Lena d'o Bozo\" (T5). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "start": "Candanchú",
+      "parking": "Candanchú",
+      "distanceKm": 10,
+      "ascentM": 1100,
+      "typicalHours": "4-5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,050 m over 5 km from Candanchú to the summit. Return the same way. Camptocamp lists 10 routes on this summit; the easiest is \"Traversée Aspe Guarguante Lena d'o Bozo\" (T5). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -23901,7 +23920,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from Tortiellas lift station, out and back",
+    "estimateBasis": "Shortest mapped route from Candanchú, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -26846,16 +26865,16 @@
     "lat": 42.3768002,
     "lon": 2.2357313,
     "region": "Catalan Pyrenees",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Puig de Fontlletera is a 2,581 m peak in the Catalan Pyrenees, with about 184 m of prominence.",
+    "difficulty": "easy",
+    "difficultyReason": "Mapped paths graded T1 (hiking) lead to the summit.",
+    "summary": "Puig de Fontlletera is a 2,581 m peak in the Catalan Pyrenees, with about 184 m of prominence. The nearest village to the start of its shortest mapped route is Vilallonga de Ter.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Vilallonga de Ter",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 14,
+      "ascentM": 1050,
+      "typicalHours": "4.5-6",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,050 m over 6.9 km from the road end near Vilallonga de Ter to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -26875,12 +26894,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Vilallonga de Ter",
     "links": [
       {
         "label": "Wikipedia",
@@ -26897,6 +26916,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Vilallonga de Ter, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -26984,12 +27009,12 @@
     "difficultyReason": "The easiest route listed on Camptocamp, \"Couloir cheminée SE par le Lac d'Anayet\", is graded T4 on the SAC hiking scale: an alpine route with scrambling.",
     "summary": "Pico de Anayet is a 2,574 m peak in the Aragonese Pyrenees, with about 357 m of prominence. The nearest village to the start of its shortest mapped route is Sallent de Gállego.",
     "normalRoute": {
-      "start": "Garmet lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 8.7,
-      "ascentM": 630,
-      "typicalHours": "3-3.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 550 m over 4.3 km from Garmet lift station to the summit. Return the same way. Camptocamp lists 4 routes on this summit; the easiest is \"Couloir cheminée SE par le Lac d'Anayet\" (T4, 1,050 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "start": "The road end near Sallent de Gállego",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 10,
+      "ascentM": 900,
+      "typicalHours": "3.5-4.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 840 m over 5.1 km from the road end near Sallent de Gállego to the summit. Return the same way. Camptocamp lists 4 routes on this summit; the easiest is \"Couloir cheminée SE par le Lac d'Anayet\" (T4, 1,050 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -27041,7 +27066,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from Garmet lift station, out and back",
+    "estimateBasis": "Shortest mapped route from the road end near Sallent de Gállego, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -28002,12 +28027,12 @@
     "difficultyReason": "The easiest route listed on Camptocamp, \"Depuis Formigal zona Anayet\", is graded T2 on the SAC hiking scale: a mountain path.",
     "summary": "Pico Arroyetas is a 2,556 m peak in the Aragonese Pyrenees, with about 164 m of prominence. The nearest village to the start of its shortest mapped route is Sallent de Gállego.",
     "normalRoute": {
-      "start": "Garmet lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 13,
-      "ascentM": 900,
-      "typicalHours": "4-5.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 530 m over 6.6 km from Garmet lift station to the summit. Return the same way. Camptocamp lists 4 routes on this summit; the easiest is \"Depuis Formigal zona Anayet\" (T2, 850 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "start": "The road end near Sallent de Gállego",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 15,
+      "ascentM": 1170,
+      "typicalHours": "5-6.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 820 m over 7.4 km from the road end near Sallent de Gállego to the summit. Return the same way. Camptocamp lists 4 routes on this summit; the easiest is \"Depuis Formigal zona Anayet\" (T2, 850 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -28058,7 +28083,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from Garmet lift station, out and back",
+    "estimateBasis": "Shortest mapped route from the road end near Sallent de Gállego, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -28146,12 +28171,12 @@
     "difficultyReason": "The easiest route listed on Camptocamp, \"Par l'arête N\", is graded T2 on the SAC hiking scale: a mountain path.",
     "summary": "Vertice de Anayet is a 2,555 m peak in the Aragonese Pyrenees, with about 155 m of prominence. The nearest village to the start of its shortest mapped route is Sallent de Gállego.",
     "normalRoute": {
-      "start": "Garmet lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 8.7,
-      "ascentM": 550,
-      "typicalHours": "2.5-3.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 530 m over 4.4 km from Garmet lift station to the summit. Return the same way. Camptocamp lists 2 routes on this summit; the easiest is \"Par l'arête N\" (T2, 860 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "start": "The road end near Sallent de Gállego",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 10,
+      "ascentM": 820,
+      "typicalHours": "3.5-4.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 820 m over 5.2 km from the road end near Sallent de Gállego to the summit. Return the same way. Camptocamp lists 2 routes on this summit; the easiest is \"Par l'arête N\" (T2, 860 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -28202,7 +28227,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from Garmet lift station, out and back",
+    "estimateBasis": "Shortest mapped route from the road end near Sallent de Gállego, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -28875,14 +28900,14 @@
     "region": "Catalan Pyrenees",
     "difficulty": "easy",
     "difficultyReason": "The easiest route listed on Camptocamp, \"Depuis Masella par la Coma d'Oriola\", is graded T1 on the SAC hiking scale: a hiking path.",
-    "summary": "la Tosa is a 2,536 m peak in the Catalan Pyrenees, with about 746 m of prominence. The nearest village to the start of its shortest mapped route is Das.",
+    "summary": "la Tosa is a 2,536 m peak in the Catalan Pyrenees, with about 746 m of prominence. The nearest village to the start of its shortest mapped route is Urús.",
     "normalRoute": {
-      "start": "TSC Coma Oriola lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 4.2,
-      "ascentM": 420,
-      "typicalHours": "1.5-2",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 400 m over 2.1 km from TSC Coma Oriola lift station to the summit. Return the same way. Camptocamp lists 3 routes on this summit; the easiest is \"Depuis Masella par la Coma d'Oriola\" (T1, 600 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "start": "Aparcament Coms de Das",
+      "parking": "Aparcament Coms de Das",
+      "distanceKm": 5.1,
+      "ascentM": 630,
+      "typicalHours": "2-2.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 610 m over 2.5 km from Aparcament Coms de Das to the summit. Return the same way. Camptocamp lists 3 routes on this summit; the easiest is \"Depuis Masella par la Coma d'Oriola\" (T1, 600 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -28907,7 +28932,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "Das",
+    "nearestTown": "Urús",
     "links": [
       {
         "label": "Wikipedia",
@@ -28933,7 +28958,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from TSC Coma Oriola lift station, out and back",
+    "estimateBasis": "Shortest mapped route from Aparcament Coms de Das, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -29679,12 +29704,12 @@
     "difficultyReason": "The paths on this route have no SAC grade in OpenStreetMap, so the difficulty is uncertain: treat it as demanding.",
     "summary": "Tuc deth Dossau is a 2,521 m peak in the Catalan Pyrenees, with about 124 m of prominence. The nearest village to the start of its shortest mapped route is Salardú.",
     "normalRoute": {
-      "start": "TSD Dossau lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 5.4,
-      "ascentM": 670,
-      "typicalHours": "2-3",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 650 m over 2.7 km from TSD Dossau lift station to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "start": "8.1 Aparcament d'Audeth… Parking Beret",
+      "parking": "8.1 Aparcament d'Audeth… Parking Beret",
+      "distanceKm": 6.3,
+      "ascentM": 710,
+      "typicalHours": "2.5-3",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 690 m over 3.2 km from 8.1 Aparcament d'Audeth… Parking Beret to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -29735,7 +29760,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from TSD Dossau lift station, out and back",
+    "estimateBasis": "Shortest mapped route from 8.1 Aparcament d'Audeth… Parking Beret, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -30265,12 +30290,12 @@
     "difficultyReason": "The easiest route listed on Camptocamp, \"Voie normale depuis le Corral de Las Mulas\", is graded T3 on the SAC hiking scale: a demanding mountain path.",
     "summary": "Pico Culivillas is a 2,509 m peak in the Aragonese Pyrenees, with about 155 m of prominence. The nearest village to the start of its shortest mapped route is Sallent de Gállego.",
     "normalRoute": {
-      "start": "Collado lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 7.4,
-      "ascentM": 890,
+      "start": "The road end near Sallent de Gállego",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 8.1,
+      "ascentM": 920,
       "typicalHours": "3-4",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 420 m over 3.7 km from Collado lift station to the summit; the last 600 m are off any mapped path. Return the same way. Camptocamp lists 4 routes on this summit; the easiest is \"Voie normale depuis le Corral de Las Mulas\" (T3, 970 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 770 m over 4 km from the road end near Sallent de Gállego to the summit; the last 600 m are off any mapped path. Return the same way. Camptocamp lists 4 routes on this summit; the easiest is \"Voie normale depuis le Corral de Las Mulas\" (T3, 970 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -30321,7 +30346,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from Collado lift station, out and back",
+    "estimateBasis": "Shortest mapped route from the road end near Sallent de Gállego, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -30702,12 +30727,12 @@
     "difficultyReason": "No mapped path reaches the summit: the last 800 m are pathless, rough ground.",
     "summary": "Pujoalbo is a 2,503 m peak in the Catalan Pyrenees, with about 135 m of prominence. The nearest village to the start of its shortest mapped route is Vielha.",
     "normalRoute": {
-      "start": "TSF2 Cumada lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 9.1,
-      "ascentM": 1280,
-      "typicalHours": "4-5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 710 m over 4.6 km from TSF2 Cumada lift station to the summit; the last 800 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "start": "Carrèr Poladeres, near Vielha",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 12,
+      "ascentM": 1450,
+      "typicalHours": "5-6.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,400 m over 6.1 km from Carrèr Poladeres, near Vielha to the summit; the last 800 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -30754,7 +30779,7 @@
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from TSF2 Cumada lift station, out and back",
+    "estimateBasis": "Shortest mapped route from Carrèr Poladeres, near Vielha, out and back",
     "gearNeeded": [
       "helmet"
     ]

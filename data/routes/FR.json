@@ -165,6 +165,29 @@
       "km": 2.9
     }
   },
+  "FR-osm857445639": {
+    "status": "ok",
+    "oneWayKm": 10.82,
+    "distanceKm": 21.6,
+    "ascentM": 2909,
+    "startElevationM": 1135,
+    "start": {
+      "kind": "road",
+      "name": "Parking de la Gruvaz",
+      "parking": "Parking de la Gruvaz",
+      "lat": 45.8459,
+      "lon": 6.73924
+    },
+    "offPathM": 23,
+    "gapsM": 0,
+    "maxSac": 6,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Les Contamines-Montjoie",
+      "place": "village",
+      "km": 2.9
+    }
+  },
   "FR-osm26862462": {
     "status": "no-path"
   },
@@ -190,6 +213,29 @@
     "offPathM": 966,
     "gapsM": 0,
     "maxSac": 6,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Chamonix-Mont-Blanc",
+      "place": "town",
+      "km": 4
+    }
+  },
+  "FR-osm1241260299": {
+    "status": "ok",
+    "oneWayKm": 5.55,
+    "distanceKm": 11.1,
+    "ascentM": 1734,
+    "startElevationM": 1764,
+    "start": {
+      "kind": "lift",
+      "name": "Mer de Glace",
+      "parking": "",
+      "lat": 45.92694,
+      "lon": 6.92155
+    },
+    "offPathM": 701,
+    "gapsM": 0,
+    "maxSac": 5,
     "viaFerrata": false,
     "nearestPlace": {
       "name": "Chamonix-Mont-Blanc",
@@ -939,6 +985,29 @@
   },
   "FR-osm367945277": {
     "status": "no-path"
+  },
+  "FR-osm367945276": {
+    "status": "ok",
+    "oneWayKm": 7.02,
+    "distanceKm": 14,
+    "ascentM": 1694,
+    "startElevationM": 1764,
+    "start": {
+      "kind": "lift",
+      "name": "Mer de Glace",
+      "parking": "",
+      "lat": 45.92694,
+      "lon": 6.92155
+    },
+    "offPathM": 893,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Chamonix-Mont-Blanc",
+      "place": "town",
+      "km": 4
+    }
   },
   "FR-osm26863479": {
     "status": "ok",
@@ -3107,6 +3176,29 @@
     "offPathM": 10,
     "gapsM": 0,
     "maxSac": 6,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Bonneval-sur-Arc",
+      "place": "village",
+      "km": 7.7
+    }
+  },
+  "FR-osm11646993733": {
+    "status": "ok",
+    "oneWayKm": 8.72,
+    "distanceKm": 17.4,
+    "ascentM": 1764,
+    "startElevationM": 1990,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.30367,
+      "lon": 7.06506
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 5,
     "viaFerrata": false,
     "nearestPlace": {
       "name": "Bonneval-sur-Arc",
@@ -7597,16 +7689,16 @@
   },
   "FR-osm1250015830": {
     "status": "ok",
-    "oneWayKm": 12.89,
-    "distanceKm": 25.8,
-    "ascentM": 2110,
-    "startElevationM": 1756,
+    "oneWayKm": 14.16,
+    "distanceKm": 28.3,
+    "ascentM": 2310,
+    "startElevationM": 1468,
     "start": {
       "kind": "lift",
-      "name": "Gaube",
+      "name": "Puntas",
       "parking": "",
-      "lat": 42.84548,
-      "lon": -0.14536
+      "lat": 42.85162,
+      "lon": -0.13702
     },
     "offPathM": 440,
     "gapsM": 0,
@@ -7615,21 +7707,21 @@
     "nearestPlace": {
       "name": "Cauterets",
       "place": "village",
-      "km": 5.5
+      "km": 4.6
     }
   },
   "FR-osm1299322328": {
     "status": "ok",
-    "oneWayKm": 11.07,
-    "distanceKm": 22.1,
-    "ascentM": 1619,
-    "startElevationM": 1756,
+    "oneWayKm": 12.03,
+    "distanceKm": 24.1,
+    "ascentM": 1477,
+    "startElevationM": 1528,
     "start": {
-      "kind": "lift",
-      "name": "Gaube",
+      "kind": "road",
+      "name": "",
       "parking": "",
-      "lat": 42.84548,
-      "lon": -0.14536
+      "lat": 42.85171,
+      "lon": -0.14713
     },
     "offPathM": 574,
     "gapsM": 0,
@@ -7638,21 +7730,21 @@
     "nearestPlace": {
       "name": "Cauterets",
       "place": "village",
-      "km": 5.5
+      "km": 5
     }
   },
   "FR-osm734787878": {
     "status": "ok",
-    "oneWayKm": 8.88,
-    "distanceKm": 17.8,
-    "ascentM": 1229,
-    "startElevationM": 1756,
+    "oneWayKm": 10.14,
+    "distanceKm": 20.3,
+    "ascentM": 1429,
+    "startElevationM": 1468,
     "start": {
       "kind": "lift",
-      "name": "Gaube",
+      "name": "Puntas",
       "parking": "",
-      "lat": 42.84548,
-      "lon": -0.14536
+      "lat": 42.85162,
+      "lon": -0.13702
     },
     "offPathM": 219,
     "gapsM": 0,
@@ -7661,44 +7753,44 @@
     "nearestPlace": {
       "name": "Cauterets",
       "place": "village",
-      "km": 5.5
+      "km": 4.6
     }
   },
   "FR-osm2413695148": {
     "status": "ok",
-    "oneWayKm": 9.45,
-    "distanceKm": 18.9,
-    "ascentM": 1225,
-    "startElevationM": 1756,
+    "oneWayKm": 8.91,
+    "distanceKm": 17.8,
+    "ascentM": 1717,
+    "startElevationM": 1840,
     "start": {
-      "kind": "lift",
-      "name": "Gaube",
+      "kind": "road",
+      "name": "",
       "parking": "",
-      "lat": 42.84548,
-      "lon": -0.14536
+      "lat": 42.75692,
+      "lon": -0.09392
     },
     "offPathM": 183,
     "gapsM": 0,
-    "maxSac": 2,
+    "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
-      "name": "Cauterets",
+      "name": "Gavarnie",
       "place": "village",
-      "km": 5.5
+      "km": 7.4
     }
   },
   "FR-osm734787944": {
     "status": "ok",
-    "oneWayKm": 10.94,
-    "distanceKm": 21.9,
-    "ascentM": 1467,
-    "startElevationM": 1756,
+    "oneWayKm": 11.44,
+    "distanceKm": 22.9,
+    "ascentM": 1290,
+    "startElevationM": 1528,
     "start": {
-      "kind": "lift",
-      "name": "Gaube",
+      "kind": "road",
+      "name": "",
       "parking": "",
-      "lat": 42.84548,
-      "lon": -0.14536
+      "lat": 42.85171,
+      "lon": -0.14713
     },
     "offPathM": 215,
     "gapsM": 0,
@@ -7707,7 +7799,7 @@
     "nearestPlace": {
       "name": "Cauterets",
       "place": "village",
-      "km": 5.5
+      "km": 5
     }
   },
   "FR-osm7001227226": {
@@ -8915,6 +9007,29 @@
       "km": 5.7
     }
   },
+  "FR-osm3617032753": {
+    "status": "ok",
+    "oneWayKm": 7.3,
+    "distanceKm": 14.6,
+    "ascentM": 1043,
+    "startElevationM": 2343,
+    "start": {
+      "kind": "lift",
+      "name": "Envers du Col",
+      "parking": "",
+      "lat": 45.1402,
+      "lon": 6.65581
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Fourneaux",
+      "place": "village",
+      "km": 5.7
+    }
+  },
   "FR-osm11646993722": {
     "status": "ok",
     "oneWayKm": 5.55,
@@ -9925,16 +10040,16 @@
   },
   "FR-osm1664640509": {
     "status": "ok",
-    "oneWayKm": 1.29,
-    "distanceKm": 2.6,
-    "ascentM": 539,
-    "startElevationM": 2185,
+    "oneWayKm": 3.29,
+    "distanceKm": 6.6,
+    "ascentM": 840,
+    "startElevationM": 1945,
     "start": {
-      "kind": "lift",
-      "name": "Quatre Termes",
+      "kind": "road",
+      "name": "D 918",
       "parking": "",
-      "lat": 42.89287,
-      "lon": 0.16399
+      "lat": 42.90656,
+      "lon": 0.15534
     },
     "offPathM": 784,
     "gapsM": 0,
@@ -9943,7 +10058,7 @@
     "nearestPlace": {
       "name": "Barèges",
       "place": "village",
-      "km": 8.3
+      "km": 7.7
     }
   },
   "FR-osm734042479": {
@@ -9994,16 +10109,16 @@
   },
   "FR-osm3808306622": {
     "status": "ok",
-    "oneWayKm": 0.9,
-    "distanceKm": 1.8,
-    "ascentM": 518,
-    "startElevationM": 2185,
+    "oneWayKm": 2.51,
+    "distanceKm": 5,
+    "ascentM": 757,
+    "startElevationM": 1945,
     "start": {
-      "kind": "lift",
-      "name": "Quatre Termes",
+      "kind": "road",
+      "name": "D 918",
       "parking": "",
-      "lat": 42.89287,
-      "lon": 0.16399
+      "lat": 42.90656,
+      "lon": 0.15534
     },
     "offPathM": 641,
     "gapsM": 0,
@@ -10012,7 +10127,7 @@
     "nearestPlace": {
       "name": "Barèges",
       "place": "village",
-      "km": 8.3
+      "km": 7.7
     }
   },
   "FR-osm3661358326": {
@@ -10040,25 +10155,25 @@
   },
   "FR-osm1469181689": {
     "status": "ok",
-    "oneWayKm": 3.75,
-    "distanceKm": 7.5,
-    "ascentM": 871,
-    "startElevationM": 2185,
+    "oneWayKm": 5.14,
+    "distanceKm": 10.3,
+    "ascentM": 660,
+    "startElevationM": 2199,
     "start": {
-      "kind": "lift",
-      "name": "Quatre Termes",
+      "kind": "road",
+      "name": "",
       "parking": "",
-      "lat": 42.89287,
-      "lon": 0.16399
+      "lat": 42.8382,
+      "lon": 0.15631
     },
     "offPathM": 3,
     "gapsM": 0,
-    "maxSac": 4,
+    "maxSac": 5,
     "viaFerrata": false,
     "nearestPlace": {
-      "name": "Barèges",
+      "name": "Aragnouet",
       "place": "village",
-      "km": 8.3
+      "km": 7.3
     }
   },
   "FR-osm12376685043": {
@@ -10247,16 +10362,16 @@
   },
   "FR-osm247102455": {
     "status": "ok",
-    "oneWayKm": 6.25,
-    "distanceKm": 12.5,
-    "ascentM": 1274,
-    "startElevationM": 1811,
+    "oneWayKm": 6.47,
+    "distanceKm": 12.9,
+    "ascentM": 1299,
+    "startElevationM": 1836,
     "start": {
-      "kind": "lift",
-      "name": "Mouscades",
-      "parking": "",
+      "kind": "road",
+      "name": "P1",
+      "parking": "P1",
       "lat": 42.78628,
-      "lon": 0.15049
+      "lon": 0.15306
     },
     "offPathM": 0,
     "gapsM": 0,
@@ -10265,7 +10380,7 @@
     "nearestPlace": {
       "name": "Aragnouet",
       "place": "village",
-      "km": 4.8
+      "km": 4.6
     }
   },
   "FR-osm9138428718": {
@@ -10293,16 +10408,16 @@
   },
   "FR-osm1092109806": {
     "status": "ok",
-    "oneWayKm": 6.68,
-    "distanceKm": 13.4,
-    "ascentM": 1046,
-    "startElevationM": 1938,
+    "oneWayKm": 7.14,
+    "distanceKm": 14.3,
+    "ascentM": 1121,
+    "startElevationM": 1863,
     "start": {
-      "kind": "lift",
-      "name": "Mouscades",
-      "parking": "",
-      "lat": 42.78121,
-      "lon": 0.1554
+      "kind": "road",
+      "name": "P4",
+      "parking": "P4",
+      "lat": 42.78325,
+      "lon": 0.15909
     },
     "offPathM": 3,
     "gapsM": 0,
@@ -10311,7 +10426,7 @@
     "nearestPlace": {
       "name": "Aragnouet",
       "place": "village",
-      "km": 4.4
+      "km": 4.1
     }
   },
   "FR-osm1250026352": {
@@ -10339,16 +10454,16 @@
   },
   "FR-osm825982566": {
     "status": "ok",
-    "oneWayKm": 2.52,
-    "distanceKm": 5,
-    "ascentM": 610,
-    "startElevationM": 2103,
+    "oneWayKm": 3.71,
+    "distanceKm": 7.4,
+    "ascentM": 850,
+    "startElevationM": 1863,
     "start": {
-      "kind": "lift",
-      "name": "Engaly",
-      "parking": "",
-      "lat": 42.77353,
-      "lon": 0.16128
+      "kind": "road",
+      "name": "P4",
+      "parking": "P4",
+      "lat": 42.78325,
+      "lon": 0.15909
     },
     "offPathM": 409,
     "gapsM": 0,
@@ -11834,25 +11949,25 @@
   },
   "FR-osm9811382366": {
     "status": "ok",
-    "oneWayKm": 4.29,
-    "distanceKm": 8.6,
-    "ascentM": 1224,
-    "startElevationM": 2312,
+    "oneWayKm": 5.59,
+    "distanceKm": 11.2,
+    "ascentM": 1547,
+    "startElevationM": 1161,
     "start": {
-      "kind": "lift",
-      "name": "Crêtes",
+      "kind": "road",
+      "name": "D 103",
       "parking": "",
-      "lat": 42.88119,
-      "lon": -0.17436
+      "lat": 42.9064,
+      "lon": -0.20456
     },
     "offPathM": 1011,
     "gapsM": 0,
     "maxSac": 1,
     "viaFerrata": false,
     "nearestPlace": {
-      "name": "Cauterets",
+      "name": "Estaing",
       "place": "village",
-      "km": 5
+      "km": 4.4
     }
   },
   "FR-osm2267170996": {
@@ -12216,6 +12331,29 @@
     "offPathM": 0,
     "gapsM": 0,
     "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Saint-Martin-Vésubie",
+      "place": "village",
+      "km": 8.4
+    }
+  },
+  "FR-osm919613049": {
+    "status": "ok",
+    "oneWayKm": 6.81,
+    "distanceKm": 13.6,
+    "ascentM": 1853,
+    "startElevationM": 1926,
+    "start": {
+      "kind": "road",
+      "name": "M 94",
+      "parking": "",
+      "lat": 44.09537,
+      "lon": 7.35552
+    },
+    "offPathM": 183,
+    "gapsM": 0,
+    "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
       "name": "Saint-Martin-Vésubie",
@@ -12800,25 +12938,25 @@
   },
   "FR-osm988137855": {
     "status": "ok",
-    "oneWayKm": 7.16,
-    "distanceKm": 14.3,
-    "ascentM": 1343,
-    "startElevationM": 1821,
+    "oneWayKm": 7.72,
+    "distanceKm": 15.4,
+    "ascentM": 1982,
+    "startElevationM": 1122,
     "start": {
-      "kind": "lift",
-      "name": "Cimes",
+      "kind": "road",
+      "name": "Route d'Astau",
       "parking": "",
-      "lat": 42.77931,
-      "lon": 0.44239
+      "lat": 42.7669,
+      "lon": 0.50128
     },
     "offPathM": 0,
     "gapsM": 0,
     "maxSac": 4,
     "viaFerrata": false,
     "nearestPlace": {
-      "name": "Germ",
+      "name": "Gouaux-de-Larboust",
       "place": "village",
-      "km": 2
+      "km": 3.2
     }
   },
   "FR-osm5705570258": {
@@ -12869,25 +13007,25 @@
   },
   "FR-osm4975018907": {
     "status": "ok",
-    "oneWayKm": 6.49,
-    "distanceKm": 13,
-    "ascentM": 1199,
-    "startElevationM": 1821,
+    "oneWayKm": 7.04,
+    "distanceKm": 14.1,
+    "ascentM": 1838,
+    "startElevationM": 1122,
     "start": {
-      "kind": "lift",
-      "name": "Cimes",
+      "kind": "road",
+      "name": "Route d'Astau",
       "parking": "",
-      "lat": 42.77931,
-      "lon": 0.44239
+      "lat": 42.7669,
+      "lon": 0.50128
     },
     "offPathM": 389,
     "gapsM": 0,
     "maxSac": 4,
     "viaFerrata": false,
     "nearestPlace": {
-      "name": "Germ",
+      "name": "Gouaux-de-Larboust",
       "place": "village",
-      "km": 2
+      "km": 3.2
     }
   },
   "FR-osm12376576680": {
@@ -13512,6 +13650,29 @@
       "name": "Vallorcine",
       "place": "village",
       "km": 2.2
+    }
+  },
+  "FR-osm3044339143": {
+    "status": "ok",
+    "oneWayKm": 5.31,
+    "distanceKm": 10.6,
+    "ascentM": 976,
+    "startElevationM": 2179,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.0622,
+      "lon": 6.90066
+    },
+    "offPathM": 100,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Vallorcine",
+      "place": "village",
+      "km": 4
     }
   },
   "FR-osm2400259043": {
@@ -14736,6 +14897,29 @@
       "km": 8.3
     }
   },
+  "FR-osm3754139619": {
+    "status": "ok",
+    "oneWayKm": 7.65,
+    "distanceKm": 15.3,
+    "ascentM": 1456,
+    "startElevationM": 1709,
+    "start": {
+      "kind": "road",
+      "name": "Parking du Countet",
+      "parking": "Parking du Countet",
+      "lat": 44.07394,
+      "lon": 7.40005
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Belvédère",
+      "place": "village",
+      "km": 9.1
+    }
+  },
   "FR-osm2360880983": {
     "status": "ok",
     "oneWayKm": 6.76,
@@ -14968,16 +15152,16 @@
   },
   "FR-osm1867528828": {
     "status": "ok",
-    "oneWayKm": 5.18,
-    "distanceKm": 10.4,
-    "ascentM": 1213,
-    "startElevationM": 1908,
+    "oneWayKm": 7.02,
+    "distanceKm": 14,
+    "ascentM": 1541,
+    "startElevationM": 1598,
     "start": {
-      "kind": "lift",
-      "name": "Myrtilles",
+      "kind": "road",
+      "name": "",
       "parking": "",
-      "lat": 42.78124,
-      "lon": 0.37901
+      "lat": 42.78985,
+      "lon": 0.37996
     },
     "offPathM": 799,
     "gapsM": 0,
@@ -14986,21 +15170,21 @@
     "nearestPlace": {
       "name": "Loudenvielle",
       "place": "village",
-      "km": 3.1
+      "km": 2.6
     }
   },
   "FR-osm1091885476": {
     "status": "ok",
-    "oneWayKm": 4.95,
-    "distanceKm": 9.9,
-    "ascentM": 1082,
-    "startElevationM": 1908,
+    "oneWayKm": 6.79,
+    "distanceKm": 13.6,
+    "ascentM": 1410,
+    "startElevationM": 1598,
     "start": {
-      "kind": "lift",
-      "name": "Myrtilles",
+      "kind": "road",
+      "name": "",
       "parking": "",
-      "lat": 42.78124,
-      "lon": 0.37901
+      "lat": 42.78985,
+      "lon": 0.37996
     },
     "offPathM": 830,
     "gapsM": 0,
@@ -15009,7 +15193,7 @@
     "nearestPlace": {
       "name": "Loudenvielle",
       "place": "village",
-      "km": 3.1
+      "km": 2.6
     }
   },
   "FR-osm1091885579": {
@@ -15060,16 +15244,16 @@
   },
   "FR-osm4275533922": {
     "status": "ok",
-    "oneWayKm": 3.91,
-    "distanceKm": 7.8,
-    "ascentM": 955,
-    "startElevationM": 1908,
+    "oneWayKm": 5.76,
+    "distanceKm": 11.5,
+    "ascentM": 1283,
+    "startElevationM": 1598,
     "start": {
-      "kind": "lift",
-      "name": "Myrtilles",
+      "kind": "road",
+      "name": "",
       "parking": "",
-      "lat": 42.78124,
-      "lon": 0.37901
+      "lat": 42.78985,
+      "lon": 0.37996
     },
     "offPathM": 821,
     "gapsM": 0,
@@ -15078,7 +15262,7 @@
     "nearestPlace": {
       "name": "Loudenvielle",
       "place": "village",
-      "km": 3.1
+      "km": 2.6
     }
   },
   "FR-osm11646994233": {
@@ -18424,16 +18608,16 @@
   },
   "FR-osm901125108": {
     "status": "ok",
-    "oneWayKm": 9.9,
-    "distanceKm": 19.8,
-    "ascentM": 2588,
-    "startElevationM": 2532,
+    "oneWayKm": 10.07,
+    "distanceKm": 20.1,
+    "ascentM": 2645,
+    "startElevationM": 2246,
     "start": {
-      "kind": "lift",
-      "name": "la Coma",
+      "kind": "road",
+      "name": "Carretera General 3",
       "parking": "",
-      "lat": 42.61803,
-      "lon": 1.48588
+      "lat": 42.63167,
+      "lon": 1.4816
     },
     "offPathM": 1,
     "gapsM": 0,
@@ -18443,16 +18627,16 @@
   },
   "FR-osm1409255458": {
     "status": "ok",
-    "oneWayKm": 9.19,
-    "distanceKm": 18.4,
-    "ascentM": 2415,
-    "startElevationM": 2532,
+    "oneWayKm": 9.36,
+    "distanceKm": 18.7,
+    "ascentM": 2472,
+    "startElevationM": 2246,
     "start": {
-      "kind": "lift",
-      "name": "la Coma",
+      "kind": "road",
+      "name": "Carretera General 3",
       "parking": "",
-      "lat": 42.61803,
-      "lon": 1.48588
+      "lat": 42.63167,
+      "lon": 1.4816
     },
     "offPathM": 3,
     "gapsM": 0,
@@ -18922,16 +19106,16 @@
   },
   "FR-osm45160958": {
     "status": "ok",
-    "oneWayKm": 9.46,
-    "distanceKm": 18.9,
-    "ascentM": 2398,
-    "startElevationM": 2532,
+    "oneWayKm": 9.63,
+    "distanceKm": 19.3,
+    "ascentM": 2455,
+    "startElevationM": 2246,
     "start": {
-      "kind": "lift",
-      "name": "la Coma",
+      "kind": "road",
+      "name": "Carretera General 3",
       "parking": "",
-      "lat": 42.61803,
-      "lon": 1.48588
+      "lat": 42.63167,
+      "lon": 1.4816
     },
     "offPathM": 0,
     "gapsM": 0,
@@ -18940,21 +19124,21 @@
     "nearestPlace": {
       "name": "Auzat",
       "place": "village",
-      "km": 16.4
+      "km": 14.9
     }
   },
   "FR-osm11983786756": {
     "status": "ok",
-    "oneWayKm": 9.61,
-    "distanceKm": 19.2,
-    "ascentM": 2401,
-    "startElevationM": 2532,
+    "oneWayKm": 9.79,
+    "distanceKm": 19.6,
+    "ascentM": 2458,
+    "startElevationM": 2246,
     "start": {
-      "kind": "lift",
-      "name": "la Coma",
+      "kind": "road",
+      "name": "Carretera General 3",
       "parking": "",
-      "lat": 42.61803,
-      "lon": 1.48588
+      "lat": 42.63167,
+      "lon": 1.4816
     },
     "offPathM": 249,
     "gapsM": 0,
@@ -18963,7 +19147,7 @@
     "nearestPlace": {
       "name": "Auzat",
       "place": "village",
-      "km": 16.4
+      "km": 14.9
     }
   },
   "FR-osm1103938431": {
@@ -18987,6 +19171,29 @@
       "name": "Auzat",
       "place": "village",
       "km": 12.4
+    }
+  },
+  "FR-osm1304152130": {
+    "status": "ok",
+    "oneWayKm": 10.2,
+    "distanceKm": 20.4,
+    "ascentM": 2862,
+    "startElevationM": 2246,
+    "start": {
+      "kind": "road",
+      "name": "Carretera General 3",
+      "parking": "",
+      "lat": 42.63167,
+      "lon": 1.4816
+    },
+    "offPathM": 578,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Auzat",
+      "place": "village",
+      "km": 14.9
     }
   },
   "FR-osm5204943971": {
@@ -20259,25 +20466,25 @@
   },
   "FR-osm733939399": {
     "status": "ok",
-    "oneWayKm": 5.35,
-    "distanceKm": 10.7,
-    "ascentM": 1396,
-    "startElevationM": 2312,
+    "oneWayKm": 6.65,
+    "distanceKm": 13.3,
+    "ascentM": 1700,
+    "startElevationM": 1161,
     "start": {
-      "kind": "lift",
-      "name": "Crêtes",
+      "kind": "road",
+      "name": "D 103",
       "parking": "",
-      "lat": 42.88119,
-      "lon": -0.17436
+      "lat": 42.9064,
+      "lon": -0.20456
     },
     "offPathM": 5,
     "gapsM": 0,
     "maxSac": 4,
     "viaFerrata": false,
     "nearestPlace": {
-      "name": "Cauterets",
+      "name": "Estaing",
       "place": "village",
-      "km": 5
+      "km": 4.4
     }
   },
   "FR-osm733904691": {
@@ -20331,48 +20538,48 @@
   },
   "FR-osm9811382368": {
     "status": "ok",
-    "oneWayKm": 1.85,
-    "distanceKm": 3.7,
-    "ascentM": 516,
-    "startElevationM": 2312,
+    "oneWayKm": 5.73,
+    "distanceKm": 11.5,
+    "ascentM": 1520,
+    "startElevationM": 1161,
     "start": {
-      "kind": "lift",
-      "name": "Crêtes",
+      "kind": "road",
+      "name": "D 103",
       "parking": "",
-      "lat": 42.88119,
-      "lon": -0.17436
+      "lat": 42.9064,
+      "lon": -0.20456
     },
     "offPathM": 766,
     "gapsM": 0,
     "maxSac": 1,
     "viaFerrata": false,
     "nearestPlace": {
-      "name": "Cauterets",
+      "name": "Estaing",
       "place": "village",
-      "km": 5
+      "km": 4.4
     }
   },
   "FR-osm569840253": {
     "status": "ok",
-    "oneWayKm": 1.92,
-    "distanceKm": 3.8,
-    "ascentM": 561,
-    "startElevationM": 2297,
+    "oneWayKm": 8.08,
+    "distanceKm": 16.2,
+    "ascentM": 1748,
+    "startElevationM": 1161,
     "start": {
-      "kind": "lift",
-      "name": "Grand Barbat",
+      "kind": "road",
+      "name": "D 103",
       "parking": "",
-      "lat": 42.88108,
-      "lon": -0.1731
+      "lat": 42.9064,
+      "lon": -0.20456
     },
     "offPathM": 489,
     "gapsM": 533,
     "maxSac": 1,
     "viaFerrata": false,
     "nearestPlace": {
-      "name": "Cauterets",
+      "name": "Estaing",
       "place": "village",
-      "km": 4.9
+      "km": 4.4
     }
   },
   "FR-osm3682781910": {
@@ -21228,62 +21435,62 @@
   },
   "FR-osm14208994802": {
     "status": "ok",
-    "oneWayKm": 9.21,
-    "distanceKm": 18.4,
-    "ascentM": 1657,
-    "startElevationM": 2377,
+    "oneWayKm": 9.23,
+    "distanceKm": 18.5,
+    "ascentM": 1435,
+    "startElevationM": 1506,
     "start": {
-      "kind": "lift",
-      "name": "TSD Coma Blanca",
-      "parking": "",
-      "lat": 42.52578,
-      "lon": 1.71279
+      "kind": "road",
+      "name": "Parking du Campcardós",
+      "parking": "Parking du Campcardós",
+      "lat": 42.52373,
+      "lon": 1.82026
     },
     "offPathM": 0,
     "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
-      "name": "Pas de la Casa",
+      "name": "Porta",
       "place": "village",
-      "km": 2.7
+      "km": 0.5
     }
   },
   "FR-osm2388436654": {
     "status": "ok",
-    "oneWayKm": 10.53,
-    "distanceKm": 21.1,
-    "ascentM": 1723,
-    "startElevationM": 2377,
+    "oneWayKm": 10.42,
+    "distanceKm": 20.8,
+    "ascentM": 1536,
+    "startElevationM": 1506,
     "start": {
-      "kind": "lift",
-      "name": "TSD Coma Blanca",
-      "parking": "",
-      "lat": 42.52578,
-      "lon": 1.71279
+      "kind": "road",
+      "name": "Parking du Campcardós",
+      "parking": "Parking du Campcardós",
+      "lat": 42.52373,
+      "lon": 1.82026
     },
     "offPathM": 0,
     "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
-      "name": "Pas de la Casa",
+      "name": "Porta",
       "place": "village",
-      "km": 2.7
+      "km": 0.5
     }
   },
   "FR-osm3940779554": {
     "status": "ok",
-    "oneWayKm": 9.66,
-    "distanceKm": 19.3,
-    "ascentM": 1624,
-    "startElevationM": 2377,
+    "oneWayKm": 11.49,
+    "distanceKm": 23,
+    "ascentM": 1823,
+    "startElevationM": 2141,
     "start": {
-      "kind": "lift",
-      "name": "TSD Coma Blanca",
+      "kind": "road",
+      "name": "",
       "parking": "",
-      "lat": 42.52578,
-      "lon": 1.71279
+      "lat": 42.53691,
+      "lon": 1.73362
     },
     "offPathM": 11,
     "gapsM": 0,
@@ -21292,7 +21499,7 @@
     "nearestPlace": {
       "name": "Pas de la Casa",
       "place": "village",
-      "km": 2.7
+      "km": 0.9
     }
   },
   "FR-osm366540873": {
@@ -22192,6 +22399,29 @@
       "km": 14.9
     }
   },
+  "FR-osm1203762958": {
+    "status": "ok",
+    "oneWayKm": 15.69,
+    "distanceKm": 31.4,
+    "ascentM": 2652,
+    "startElevationM": 979,
+    "start": {
+      "kind": "road",
+      "name": "Chemin de Gamel",
+      "parking": "",
+      "lat": 42.76676,
+      "lon": 1.57404
+    },
+    "offPathM": 621,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Gestiès",
+      "place": "village",
+      "km": 0.1
+    }
+  },
   "FR-osm1419556137": {
     "status": "ok",
     "oneWayKm": 5.86,
@@ -22953,16 +23183,16 @@
   },
   "FR-osm11648611960": {
     "status": "ok",
-    "oneWayKm": 1.29,
-    "distanceKm": 2.6,
-    "ascentM": 378,
-    "startElevationM": 2503,
+    "oneWayKm": 3.28,
+    "distanceKm": 6.6,
+    "ascentM": 852,
+    "startElevationM": 2163,
     "start": {
-      "kind": "lift",
-      "name": "TS Jordi Pujol Planella",
+      "kind": "road",
+      "name": "",
       "parking": "",
-      "lat": 42.42577,
-      "lon": 2.24449
+      "lat": 42.42675,
+      "lon": 2.26485
     },
     "offPathM": 0,
     "gapsM": 0,
@@ -22971,21 +23201,21 @@
     "nearestPlace": {
       "name": "Mantet",
       "place": "village",
-      "km": 7.7
+      "km": 6.6
     }
   },
   "FR-osm1774479483": {
     "status": "ok",
-    "oneWayKm": 3.09,
-    "distanceKm": 6.2,
-    "ascentM": 788,
-    "startElevationM": 2503,
+    "oneWayKm": 5.26,
+    "distanceKm": 10.5,
+    "ascentM": 887,
+    "startElevationM": 2108,
     "start": {
-      "kind": "lift",
-      "name": "TS Jordi Pujol Planella",
+      "kind": "road",
+      "name": "Carretera de Vallter2000",
       "parking": "",
-      "lat": 42.42577,
-      "lon": 2.24449
+      "lat": 42.42157,
+      "lon": 2.2638
     },
     "offPathM": 7,
     "gapsM": 0,
@@ -22994,7 +23224,7 @@
     "nearestPlace": {
       "name": "Mantet",
       "place": "village",
-      "km": 7.7
+      "km": 7.1
     }
   },
   "FR-osm46471006": {
@@ -23068,16 +23298,16 @@
   },
   "FR-osm579950717": {
     "status": "ok",
-    "oneWayKm": 2.44,
+    "oneWayKm": 2.45,
     "distanceKm": 4.9,
-    "ascentM": 553,
-    "startElevationM": 2166,
+    "ascentM": 555,
+    "startElevationM": 2163,
     "start": {
-      "kind": "lift",
-      "name": "TS Enric Panella",
+      "kind": "road",
+      "name": "",
       "parking": "",
-      "lat": 42.42636,
-      "lon": 2.26384
+      "lat": 42.42675,
+      "lon": 2.26485
     },
     "offPathM": 5,
     "gapsM": 0,
@@ -23086,7 +23316,7 @@
     "nearestPlace": {
       "name": "Mantet",
       "place": "village",
-      "km": 6.7
+      "km": 6.6
     }
   },
   "FR-osm1890379568": {
@@ -23206,25 +23436,25 @@
   },
   "FR-osm11646993808": {
     "status": "ok",
-    "oneWayKm": 5.16,
-    "distanceKm": 10.3,
-    "ascentM": 872,
-    "startElevationM": 2091,
+    "oneWayKm": 5.21,
+    "distanceKm": 10.4,
+    "ascentM": 1013,
+    "startElevationM": 2141,
     "start": {
-      "kind": "lift",
-      "name": "Dôme de la Mine",
+      "kind": "road",
+      "name": "",
       "parking": "",
-      "lat": 42.55134,
-      "lon": 1.78844
+      "lat": 42.53691,
+      "lon": 1.73362
     },
     "offPathM": 1,
     "gapsM": 0,
-    "maxSac": 0,
+    "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
-      "name": "Porté-Puymorens",
+      "name": "Pas de la Casa",
       "place": "village",
-      "km": 3.7
+      "km": 0.9
     }
   },
   "FR-osm2204964547": {
@@ -23252,16 +23482,16 @@
   },
   "FR-osm3687844342": {
     "status": "ok",
-    "oneWayKm": 2.17,
-    "distanceKm": 4.3,
-    "ascentM": 523,
-    "startElevationM": 2377,
+    "oneWayKm": 3.49,
+    "distanceKm": 7,
+    "ascentM": 837,
+    "startElevationM": 2141,
     "start": {
-      "kind": "lift",
-      "name": "TSD Coma Blanca",
+      "kind": "road",
+      "name": "",
       "parking": "",
-      "lat": 42.52578,
-      "lon": 1.71279
+      "lat": 42.53691,
+      "lon": 1.73362
     },
     "offPathM": 0,
     "gapsM": 0,
@@ -23270,21 +23500,21 @@
     "nearestPlace": {
       "name": "Pas de la Casa",
       "place": "village",
-      "km": 2.7
+      "km": 0.9
     }
   },
   "FR-osm639632022": {
     "status": "ok",
-    "oneWayKm": 3.82,
-    "distanceKm": 7.6,
-    "ascentM": 723,
-    "startElevationM": 2091,
+    "oneWayKm": 5.35,
+    "distanceKm": 10.7,
+    "ascentM": 951,
+    "startElevationM": 1863,
     "start": {
-      "kind": "lift",
-      "name": "Dôme de la Mine",
+      "kind": "road",
+      "name": "",
       "parking": "",
-      "lat": 42.55134,
-      "lon": 1.78844
+      "lat": 42.55604,
+      "lon": 1.80548
     },
     "offPathM": 369,
     "gapsM": 0,
@@ -23293,21 +23523,21 @@
     "nearestPlace": {
       "name": "Porté-Puymorens",
       "place": "village",
-      "km": 3.7
+      "km": 2.4
     }
   },
   "FR-osm2204991894": {
     "status": "ok",
-    "oneWayKm": 2.88,
-    "distanceKm": 5.8,
-    "ascentM": 590,
-    "startElevationM": 2377,
+    "oneWayKm": 5.18,
+    "distanceKm": 10.4,
+    "ascentM": 738,
+    "startElevationM": 2397,
     "start": {
-      "kind": "lift",
-      "name": "TSD Coma Blanca",
+      "kind": "road",
+      "name": "Port d'Envalira",
       "parking": "",
-      "lat": 42.52578,
-      "lon": 1.71279
+      "lat": 42.5416,
+      "lon": 1.71807
     },
     "offPathM": 0,
     "gapsM": 0,
@@ -23316,7 +23546,7 @@
     "nearestPlace": {
       "name": "Pas de la Casa",
       "place": "village",
-      "km": 2.7
+      "km": 1.3
     }
   },
   "FR-osm12980858142": {
@@ -23367,16 +23597,16 @@
   },
   "FR-osm26864245": {
     "status": "ok",
-    "oneWayKm": 5.25,
-    "distanceKm": 10.5,
-    "ascentM": 1110,
-    "startElevationM": 2347,
+    "oneWayKm": 6.22,
+    "distanceKm": 12.4,
+    "ascentM": 1248,
+    "startElevationM": 1944,
     "start": {
-      "kind": "lift",
-      "name": "Panoramic",
+      "kind": "road",
+      "name": "D 918",
       "parking": "",
-      "lat": 42.91692,
-      "lon": 0.14765
+      "lat": 42.91339,
+      "lon": 0.13702
     },
     "offPathM": 32,
     "gapsM": 0,
@@ -23385,7 +23615,7 @@
     "nearestPlace": {
       "name": "Barèges",
       "place": "village",
-      "km": 7.3
+      "km": 6.4
     }
   },
   "FR-osm3781785223": {
@@ -23485,6 +23715,29 @@
     "oneWayKm": 5.28,
     "distanceKm": 10.6,
     "ascentM": 1865,
+    "startElevationM": 1115,
+    "start": {
+      "kind": "road",
+      "name": "Chemin du Port de Salau",
+      "parking": "",
+      "lat": 42.73763,
+      "lon": 1.16826
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Couflens",
+      "place": "village",
+      "km": 5.7
+    }
+  },
+  "FR-osm9954135713": {
+    "status": "ok",
+    "oneWayKm": 5.3,
+    "distanceKm": 10.6,
+    "ascentM": 1861,
     "startElevationM": 1115,
     "start": {
       "kind": "road",
@@ -23666,25 +23919,25 @@
   },
   "FR-osm11646993838": {
     "status": "ok",
-    "oneWayKm": 6.17,
-    "distanceKm": 12.3,
-    "ascentM": 1182,
-    "startElevationM": 1936,
+    "oneWayKm": 6.61,
+    "distanceKm": 13.2,
+    "ascentM": 1269,
+    "startElevationM": 1788,
     "start": {
-      "kind": "lift",
-      "name": "Mouli",
-      "parking": "",
-      "lat": 42.4727,
-      "lon": 2.11855
+      "kind": "road",
+      "name": "Parking Bus",
+      "parking": "Parking Bus",
+      "lat": 42.47649,
+      "lon": 2.10405
     },
     "offPathM": 1,
     "gapsM": 0,
     "maxSac": 5,
     "viaFerrata": false,
     "nearestPlace": {
-      "name": "Saint-Pierre-dels-Forcats",
+      "name": "Eyne",
       "place": "village",
-      "km": 2.5
+      "km": 1.9
     }
   },
   "FR-osm640369781": {
@@ -23781,25 +24034,25 @@
   },
   "FR-osm7040808985": {
     "status": "ok",
-    "oneWayKm": 3.52,
-    "distanceKm": 7,
-    "ascentM": 858,
-    "startElevationM": 1936,
+    "oneWayKm": 4.32,
+    "distanceKm": 8.6,
+    "ascentM": 1002,
+    "startElevationM": 1788,
     "start": {
-      "kind": "lift",
-      "name": "Mouli",
-      "parking": "",
-      "lat": 42.4727,
-      "lon": 2.11855
+      "kind": "road",
+      "name": "Parking Bus",
+      "parking": "Parking Bus",
+      "lat": 42.47649,
+      "lon": 2.10405
     },
     "offPathM": 9,
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
-      "name": "Saint-Pierre-dels-Forcats",
+      "name": "Eyne",
       "place": "village",
-      "km": 2.5
+      "km": 1.9
     }
   },
   "FR-osm6633177484": {
@@ -24609,16 +24862,16 @@
   },
   "FR-osm6203277509": {
     "status": "ok",
-    "oneWayKm": 5.31,
-    "distanceKm": 10.6,
-    "ascentM": 1287,
-    "startElevationM": 2331,
+    "oneWayKm": 6.01,
+    "distanceKm": 12,
+    "ascentM": 1343,
+    "startElevationM": 1419,
     "start": {
-      "kind": "lift",
-      "name": "Soumaye",
+      "kind": "road",
+      "name": "",
       "parking": "",
-      "lat": 42.83979,
-      "lon": 0.23588
+      "lat": 42.85126,
+      "lon": 0.27646
     },
     "offPathM": 337,
     "gapsM": 0,
@@ -24627,21 +24880,21 @@
     "nearestPlace": {
       "name": "Aulon",
       "place": "village",
-      "km": 5.1
+      "km": 1.6
     }
   },
   "FR-osm2776949611": {
     "status": "ok",
-    "oneWayKm": 6.35,
-    "distanceKm": 12.7,
-    "ascentM": 1257,
-    "startElevationM": 2331,
+    "oneWayKm": 7.79,
+    "distanceKm": 15.6,
+    "ascentM": 1347,
+    "startElevationM": 2216,
     "start": {
-      "kind": "lift",
-      "name": "Soumaye",
+      "kind": "road",
+      "name": "Route du Col de Portet",
       "parking": "",
-      "lat": 42.83979,
-      "lon": 0.23588
+      "lat": 42.83311,
+      "lon": 0.2365
     },
     "offPathM": 1,
     "gapsM": 0,
@@ -24650,7 +24903,7 @@
     "nearestPlace": {
       "name": "Aulon",
       "place": "village",
-      "km": 5.1
+      "km": 5.3
     }
   },
   "FR-osm2459532954": {
@@ -24678,25 +24931,25 @@
   },
   "FR-osm3808963870": {
     "status": "ok",
-    "oneWayKm": 3.61,
-    "distanceKm": 7.2,
-    "ascentM": 582,
-    "startElevationM": 2044,
+    "oneWayKm": 3.79,
+    "distanceKm": 7.6,
+    "ascentM": 528,
+    "startElevationM": 2216,
     "start": {
-      "kind": "lift",
-      "name": "Saboures",
+      "kind": "road",
+      "name": "Route du Col de Portet",
       "parking": "",
-      "lat": 42.82833,
-      "lon": 0.22256
+      "lat": 42.83311,
+      "lon": 0.2365
     },
     "offPathM": 2,
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
-      "name": "Aragnouet",
+      "name": "Aulon",
       "place": "village",
-      "km": 5
+      "km": 5.3
     }
   },
   "FR-osm734648015": {
@@ -25322,16 +25575,16 @@
   },
   "FR-osm11649674789": {
     "status": "ok",
-    "oneWayKm": 5.29,
-    "distanceKm": 10.6,
-    "ascentM": 932,
-    "startElevationM": 2307,
+    "oneWayKm": 6.91,
+    "distanceKm": 13.8,
+    "ascentM": 1134,
+    "startElevationM": 2089,
     "start": {
       "kind": "lift",
-      "name": "Serre de Maury",
+      "name": "Calmazeille",
       "parking": "",
-      "lat": 42.62805,
-      "lon": 2.03223
+      "lat": 42.62481,
+      "lon": 2.05171
     },
     "offPathM": 3,
     "gapsM": 0,
@@ -25340,53 +25593,53 @@
     "nearestPlace": {
       "name": "Fontrabiouse",
       "place": "village",
-      "km": 5.4
+      "km": 4
     }
   },
   "FR-osm8895595506": {
     "status": "ok",
-    "oneWayKm": 8.42,
-    "distanceKm": 16.8,
-    "ascentM": 1603,
-    "startElevationM": 2307,
+    "oneWayKm": 9.69,
+    "distanceKm": 19.4,
+    "ascentM": 1015,
+    "startElevationM": 2025,
     "start": {
-      "kind": "lift",
-      "name": "Serre de Maury",
+      "kind": "road",
+      "name": "",
       "parking": "",
-      "lat": 42.62805,
-      "lon": 2.03223
+      "lat": 42.56037,
+      "lon": 1.99791
     },
     "offPathM": 0,
     "gapsM": 0,
-    "maxSac": 4,
+    "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
-      "name": "Fontrabiouse",
+      "name": "Les Angles",
       "place": "village",
-      "km": 5.4
+      "km": 6.4
     }
   },
   "FR-osm7775691906": {
     "status": "ok",
-    "oneWayKm": 7.7,
-    "distanceKm": 15.4,
-    "ascentM": 1494,
-    "startElevationM": 2307,
+    "oneWayKm": 8.97,
+    "distanceKm": 17.9,
+    "ascentM": 906,
+    "startElevationM": 2025,
     "start": {
-      "kind": "lift",
-      "name": "Serre de Maury",
+      "kind": "road",
+      "name": "",
       "parking": "",
-      "lat": 42.62805,
-      "lon": 2.03223
+      "lat": 42.56037,
+      "lon": 1.99791
     },
     "offPathM": 0,
     "gapsM": 0,
-    "maxSac": 4,
+    "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
-      "name": "Fontrabiouse",
+      "name": "Les Angles",
       "place": "village",
-      "km": 5.4
+      "km": 6.4
     }
   },
   "FR-osm8734634634": {
@@ -27984,6 +28237,29 @@
       "km": 1
     }
   },
+  "FR-osm1645536218": {
+    "status": "ok",
+    "oneWayKm": 7.48,
+    "distanceKm": 15,
+    "ascentM": 1539,
+    "startElevationM": 1192,
+    "start": {
+      "kind": "road",
+      "name": "D 322",
+      "parking": "",
+      "lat": 42.65333,
+      "lon": 1.84733
+    },
+    "offPathM": 365,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Mérens-les-Vals",
+      "place": "village",
+      "km": 1
+    }
+  },
   "FR-osm5200475188": {
     "status": "ok",
     "oneWayKm": 6.52,
@@ -28423,39 +28699,39 @@
   },
   "FR-osm1681866046": {
     "status": "ok",
-    "oneWayKm": 2.59,
-    "distanceKm": 5.2,
-    "ascentM": 548,
-    "startElevationM": 2071,
+    "oneWayKm": 5.43,
+    "distanceKm": 10.9,
+    "ascentM": 1029,
+    "startElevationM": 1590,
     "start": {
       "kind": "lift",
-      "name": "Anglas",
+      "name": "Bézou",
       "parking": "",
-      "lat": 42.93657,
-      "lon": -0.34298
+      "lat": 42.95093,
+      "lon": -0.33858
     },
     "offPathM": 11,
-    "gapsM": 0,
+    "gapsM": 17,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
       "name": "Gourette",
       "place": "village",
-      "km": 2.5
+      "km": 0.9
     }
   },
   "FR-osm252229931": {
     "status": "ok",
-    "oneWayKm": 4.25,
-    "distanceKm": 8.5,
-    "ascentM": 876,
-    "startElevationM": 2071,
+    "oneWayKm": 6.04,
+    "distanceKm": 12.1,
+    "ascentM": 1116,
+    "startElevationM": 1599,
     "start": {
       "kind": "lift",
-      "name": "Anglas",
+      "name": "Cotch",
       "parking": "",
-      "lat": 42.93657,
-      "lon": -0.34298
+      "lat": 42.95006,
+      "lon": -0.32917
     },
     "offPathM": 440,
     "gapsM": 0,
@@ -28464,53 +28740,53 @@
     "nearestPlace": {
       "name": "Gourette",
       "place": "village",
-      "km": 2.5
+      "km": 0.9
     }
   },
   "FR-osm732266081": {
     "status": "ok",
-    "oneWayKm": 2.63,
-    "distanceKm": 5.3,
-    "ascentM": 636,
-    "startElevationM": 2071,
+    "oneWayKm": 5.47,
+    "distanceKm": 10.9,
+    "ascentM": 1117,
+    "startElevationM": 1590,
     "start": {
       "kind": "lift",
-      "name": "Anglas",
+      "name": "Bézou",
       "parking": "",
-      "lat": 42.93657,
-      "lon": -0.34298
+      "lat": 42.95093,
+      "lon": -0.33858
     },
     "offPathM": 8,
-    "gapsM": 0,
+    "gapsM": 17,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
       "name": "Gourette",
       "place": "village",
-      "km": 2.5
+      "km": 0.9
     }
   },
   "FR-osm1680423224": {
     "status": "ok",
-    "oneWayKm": 5.04,
-    "distanceKm": 10.1,
-    "ascentM": 1477,
-    "startElevationM": 2071,
+    "oneWayKm": 7.88,
+    "distanceKm": 15.8,
+    "ascentM": 1957,
+    "startElevationM": 1590,
     "start": {
       "kind": "lift",
-      "name": "Anglas",
+      "name": "Bézou",
       "parking": "",
-      "lat": 42.93657,
-      "lon": -0.34298
+      "lat": 42.95093,
+      "lon": -0.33858
     },
     "offPathM": 894,
-    "gapsM": 0,
+    "gapsM": 17,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
       "name": "Gourette",
       "place": "village",
-      "km": 2.5
+      "km": 0.9
     }
   },
   "FR-osm7684574470": {
@@ -29159,16 +29435,16 @@
   },
   "FR-osm26864230": {
     "status": "ok",
-    "oneWayKm": 5.04,
-    "distanceKm": 10.1,
-    "ascentM": 867,
-    "startElevationM": 1946,
+    "oneWayKm": 6.09,
+    "distanceKm": 12.2,
+    "ascentM": 929,
+    "startElevationM": 1764,
     "start": {
-      "kind": "lift",
-      "name": "Arlas",
+      "kind": "road",
+      "name": "Route d’Espagne",
       "parking": "",
-      "lat": 42.96826,
-      "lon": -0.75115
+      "lat": 42.97001,
+      "lon": -0.76631
     },
     "offPathM": 4,
     "gapsM": 0,
@@ -29177,7 +29453,7 @@
     "nearestPlace": {
       "name": "Sainte-Engrâce",
       "place": "village",
-      "km": 5.7
+      "km": 4.6
     }
   },
   "FR-osm6796132257": {

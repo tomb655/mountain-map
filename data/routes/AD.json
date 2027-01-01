@@ -6,16 +6,16 @@
   },
   "AD-osm901125108": {
     "status": "ok",
-    "oneWayKm": 4.98,
-    "distanceKm": 10,
-    "ascentM": 920,
-    "startElevationM": 2500,
+    "oneWayKm": 5.05,
+    "distanceKm": 10.1,
+    "ascentM": 943,
+    "startElevationM": 2514,
     "start": {
       "kind": "lift",
-      "name": "Port Negre",
+      "name": "Arinsal-Pal",
       "parking": "",
-      "lat": 42.56617,
-      "lon": 1.44566
+      "lat": 42.56609,
+      "lon": 1.4445
     },
     "offPathM": 1,
     "gapsM": 0,
@@ -24,7 +24,7 @@
     "nearestPlace": {
       "name": "Arinsal",
       "place": "village",
-      "km": 3.2
+      "km": 3.3
     }
   },
   "AD-osm1409255458": {
@@ -52,16 +52,16 @@
   },
   "AD-osm11098901148": {
     "status": "ok",
-    "oneWayKm": 3.21,
-    "distanceKm": 6.4,
-    "ascentM": 562,
-    "startElevationM": 2500,
+    "oneWayKm": 3.28,
+    "distanceKm": 6.6,
+    "ascentM": 585,
+    "startElevationM": 2514,
     "start": {
       "kind": "lift",
-      "name": "Port Negre",
+      "name": "Arinsal-Pal",
       "parking": "",
-      "lat": 42.56617,
-      "lon": 1.44566
+      "lat": 42.56609,
+      "lon": 1.4445
     },
     "offPathM": 2,
     "gapsM": 0,
@@ -70,7 +70,7 @@
     "nearestPlace": {
       "name": "Arinsal",
       "place": "village",
-      "km": 3.2
+      "km": 3.3
     }
   },
   "AD-osm2423117252": {
@@ -273,6 +273,29 @@
     "offPathM": 249,
     "gapsM": 0,
     "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Arinsal",
+      "place": "village",
+      "km": 1
+    }
+  },
+  "AD-osm1304152130": {
+    "status": "ok",
+    "oneWayKm": 6.35,
+    "distanceKm": 12.7,
+    "ascentM": 1798,
+    "startElevationM": 1579,
+    "start": {
+      "kind": "road",
+      "name": "Carretera de Prat Sobirans",
+      "parking": "",
+      "lat": 42.57947,
+      "lon": 1.47845
+    },
+    "offPathM": 578,
+    "gapsM": 0,
+    "maxSac": 5,
     "viaFerrata": false,
     "nearestPlace": {
       "name": "Arinsal",
@@ -673,16 +696,16 @@
   },
   "AD-osm2189429137": {
     "status": "ok",
-    "oneWayKm": 5.43,
-    "distanceKm": 10.9,
-    "ascentM": 1173,
-    "startElevationM": 2108,
+    "oneWayKm": 5.7,
+    "distanceKm": 11.4,
+    "ascentM": 1180,
+    "startElevationM": 2101,
     "start": {
-      "kind": "lift",
-      "name": "TSD Coma Blanca",
+      "kind": "road",
+      "name": "",
       "parking": "",
-      "lat": 42.52974,
-      "lon": 1.69719
+      "lat": 42.53193,
+      "lon": 1.69759
     },
     "offPathM": 3,
     "gapsM": 0,
@@ -691,7 +714,7 @@
     "nearestPlace": {
       "name": "Grau Roig",
       "place": "village",
-      "km": 0.9
+      "km": 0.7
     }
   },
   "AD-osm3732195307": {
@@ -719,39 +742,39 @@
   },
   "AD-osm3887551586": {
     "status": "ok",
-    "oneWayKm": 1.6,
-    "distanceKm": 3.2,
-    "ascentM": 432,
-    "startElevationM": 2435,
+    "oneWayKm": 4.21,
+    "distanceKm": 8.4,
+    "ascentM": 807,
+    "startElevationM": 2096,
     "start": {
-      "kind": "lift",
-      "name": "TSF4 Enradort",
+      "kind": "road",
+      "name": "Carretera dels Cortals d'Encamp",
       "parking": "",
-      "lat": 42.539,
-      "lon": 1.6614
+      "lat": 42.53905,
+      "lon": 1.63417
     },
     "offPathM": 4,
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
-      "name": "les Bordes d'Envalira",
+      "name": "Meritxell",
       "place": "village",
-      "km": 3
+      "km": 3.9
     }
   },
   "AD-osm1894423590": {
     "status": "ok",
-    "oneWayKm": 3.24,
-    "distanceKm": 6.5,
-    "ascentM": 725,
-    "startElevationM": 2108,
+    "oneWayKm": 3.52,
+    "distanceKm": 7,
+    "ascentM": 733,
+    "startElevationM": 2101,
     "start": {
-      "kind": "lift",
-      "name": "TSD Coma Blanca",
+      "kind": "road",
+      "name": "",
       "parking": "",
-      "lat": 42.52974,
-      "lon": 1.69719
+      "lat": 42.53193,
+      "lon": 1.69759
     },
     "offPathM": 4,
     "gapsM": 0,
@@ -760,21 +783,21 @@
     "nearestPlace": {
       "name": "Grau Roig",
       "place": "village",
-      "km": 0.9
+      "km": 0.7
     }
   },
   "AD-osm3887551587": {
     "status": "ok",
-    "oneWayKm": 2.75,
-    "distanceKm": 5.5,
-    "ascentM": 451,
-    "startElevationM": 2271,
+    "oneWayKm": 3.08,
+    "distanceKm": 6.2,
+    "ascentM": 588,
+    "startElevationM": 2117,
     "start": {
-      "kind": "lift",
-      "name": "TSF4 Llac del Cubil",
+      "kind": "road",
+      "name": "",
       "parking": "",
-      "lat": 42.53823,
-      "lon": 1.67558
+      "lat": 42.53186,
+      "lon": 1.69621
     },
     "offPathM": 4,
     "gapsM": 0,
@@ -783,7 +806,7 @@
     "nearestPlace": {
       "name": "Grau Roig",
       "place": "village",
-      "km": 2.2
+      "km": 0.7
     }
   },
   "AD-osm621473074": {
@@ -834,39 +857,39 @@
   },
   "AD-osm3687844342": {
     "status": "ok",
-    "oneWayKm": 2.17,
-    "distanceKm": 4.3,
-    "ascentM": 523,
-    "startElevationM": 2377,
+    "oneWayKm": 3.49,
+    "distanceKm": 7,
+    "ascentM": 837,
+    "startElevationM": 2141,
     "start": {
-      "kind": "lift",
-      "name": "TSD Coma Blanca",
+      "kind": "road",
+      "name": "",
       "parking": "",
-      "lat": 42.52578,
-      "lon": 1.71279
+      "lat": 42.53691,
+      "lon": 1.73362
     },
     "offPathM": 0,
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
-      "name": "Grau Roig",
+      "name": "Pas de la Casa",
       "place": "village",
-      "km": 1.5
+      "km": 0.9
     }
   },
   "AD-osm2204991894": {
     "status": "ok",
-    "oneWayKm": 2.88,
-    "distanceKm": 5.8,
-    "ascentM": 590,
-    "startElevationM": 2377,
+    "oneWayKm": 3.96,
+    "distanceKm": 7.9,
+    "ascentM": 712,
+    "startElevationM": 2101,
     "start": {
-      "kind": "lift",
-      "name": "TSD Coma Blanca",
+      "kind": "road",
+      "name": "",
       "parking": "",
-      "lat": 42.52578,
-      "lon": 1.71279
+      "lat": 42.53193,
+      "lon": 1.69759
     },
     "offPathM": 0,
     "gapsM": 0,
@@ -875,7 +898,7 @@
     "nearestPlace": {
       "name": "Grau Roig",
       "place": "village",
-      "km": 1.5
+      "km": 0.7
     }
   },
   "AD-osm4059394625": {
