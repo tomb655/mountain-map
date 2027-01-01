@@ -1,0 +1,1124 @@
+{
+ "_meta": {
+  "source": "Camptocamp.org (CC BY-SA)",
+  "generated": "2027-01-01"
+ },
+ "CL-osm96186036": {
+  "waypoint": 155723,
+  "url": "https://www.camptocamp.org/waypoints/155723",
+  "matchedBy": "position",
+  "offsetM": 62,
+  "routes": [
+   {
+    "id": 173080,
+    "title": "Cara S",
+    "titlePrefix": "Nevado Tres Cruces - Cumbre Sur",
+    "lang": "es",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "AD",
+    "viaFerrata": null,
+    "gainM": 2570,
+    "days": [
+     "7"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "CL-osm365136307": {
+  "waypoint": 43291,
+  "url": "https://www.camptocamp.org/waypoints/43291",
+  "matchedBy": "position",
+  "offsetM": 72,
+  "routes": [
+   {
+    "id": 57291,
+    "title": "Face NW",
+    "titlePrefix": "Llullaillaco",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": 2140,
+    "days": [
+     "4"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "CL-osm96186394": {
+  "waypoint": 135565,
+  "url": "https://www.camptocamp.org/waypoints/135565",
+  "matchedBy": "name",
+  "offsetM": 6,
+  "routes": [
+   {
+    "id": 1975080,
+    "title": "Voie des jumeaux entre Filo N & Voie archéologique",
+    "titlePrefix": "Volcan Incahuasi",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1473,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 970319,
+    "title": "voie archeologique",
+    "titlePrefix": "Volcan Incahuasi",
+    "lang": "fr",
+    "activities": [
+     "hiking",
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "medium"
+   },
+   {
+    "id": 143911,
+    "title": "Cara E (normal argentina)",
+    "titlePrefix": "Nevado de Incahuasi",
+    "lang": "es",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T5",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 2621,
+    "days": [
+     "3"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 143334,
+    "title": "Filo N",
+    "titlePrefix": "Nevado de Incahuasi",
+    "lang": "es",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T5",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 2621,
+    "days": [
+     "3"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "CL-osm1272284666": {
+  "waypoint": 155724,
+  "url": "https://www.camptocamp.org/waypoints/155724",
+  "matchedBy": "position",
+  "offsetM": 145,
+  "routes": []
+ },
+ "CL-osm14023672851": {
+  "waypoint": 135390,
+  "url": "https://www.camptocamp.org/waypoints/135390",
+  "matchedBy": "position",
+  "offsetM": 1,
+  "routes": [
+   {
+    "id": 844209,
+    "title": "Arête N depuis le Chili (voie normale)",
+    "titlePrefix": "Tupungato",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "10"
+    ],
+    "quality": "great"
+   },
+   {
+    "id": 143169,
+    "title": "Filo N por el alto valle del Tupungato (normal argentina)",
+    "titlePrefix": "Volcán Tupungato",
+    "lang": "es",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": 3050,
+    "days": [
+     "10+"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "CL-osm1004555938": {
+  "waypoint": 135550,
+  "url": "https://www.camptocamp.org/waypoints/135550",
+  "matchedBy": "name",
+  "offsetM": 22,
+  "routes": [
+   {
+    "id": 135552,
+    "title": "Glaciar S desde El Arenal",
+    "titlePrefix": "Volcán El Muerto",
+    "lang": "es",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD+",
+    "viaFerrata": null,
+    "gainM": 988,
+    "days": [
+     "7"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "CL-osm353184772": {
+  "waypoint": 41551,
+  "url": "https://www.camptocamp.org/waypoints/41551",
+  "matchedBy": "position",
+  "offsetM": 221,
+  "routes": [
+   {
+    "id": 195635,
+    "title": "Face W depuis le village de Parinacota",
+    "titlePrefix": "Parinacota",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD-",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 56354,
+    "title": "Face S",
+    "titlePrefix": "Parinacota",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD-",
+    "viaFerrata": null,
+    "gainM": 1642,
+    "days": [
+     "2"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 55114,
+    "title": "Voie normale",
+    "titlePrefix": "Parinacota",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 1140,
+    "days": [
+     "2"
+    ],
+    "quality": "fine"
+   }
+  ]
+ },
+ "CL-osm96188783": {
+  "waypoint": 142655,
+  "url": "https://www.camptocamp.org/waypoints/142655",
+  "matchedBy": "position",
+  "offsetM": 127,
+  "routes": [
+   {
+    "id": 142666,
+    "title": "Filo N por la quebrada San Lorenzo (normal)",
+    "titlePrefix": "Cerro Los Olivares",
+    "lang": "es",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 2116,
+    "days": [
+     "3"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "CL-osm1263568645": {
+  "waypoint": 564177,
+  "url": "https://www.camptocamp.org/waypoints/564177",
+  "matchedBy": "position",
+  "offsetM": 12,
+  "routes": [
+   {
+    "id": 564185,
+    "title": "des del campament Aucanquilcha",
+    "titlePrefix": "Aucanquilcha",
+    "lang": "ca",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 900,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "CL-osm1272284584": {
+  "waypoint": 311022,
+  "url": "https://www.camptocamp.org/waypoints/311022",
+  "matchedBy": "position",
+  "offsetM": 16,
+  "routes": [
+   {
+    "id": 311029,
+    "title": "Traversée E>>W",
+    "titlePrefix": "Cerros de Barrancas Blancas",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1800,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "CL-osm14012900726": {
+  "waypoint": 135482,
+  "url": "https://www.camptocamp.org/waypoints/135482",
+  "matchedBy": "name",
+  "offsetM": 19,
+  "routes": [
+   {
+    "id": 171821,
+    "title": "W ridge (normal)",
+    "titlePrefix": "Cerro Marmolejo",
+    "lang": "en",
+    "activities": [
+     "skitouring",
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 4308,
+    "days": [
+     "5"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "CL-osm1272284605": {
+  "waypoint": 311021,
+  "url": "https://www.camptocamp.org/waypoints/311021",
+  "matchedBy": "position",
+  "offsetM": 76,
+  "routes": [
+   {
+    "id": 311028,
+    "title": "Arête NE (voie normale)",
+    "titlePrefix": "Cerro Vicuñas (Volcano Baker)",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T5",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1537,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "CL-osm96307640": {
+  "waypoint": 447495,
+  "url": "https://www.camptocamp.org/waypoints/447495",
+  "matchedBy": "position",
+  "offsetM": 11,
+  "routes": [
+   {
+    "id": 447509,
+    "title": "Voie normale",
+    "titlePrefix": "Acotango",
+    "lang": "en",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "F+",
+    "viaFerrata": null,
+    "gainM": 850,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 447507,
+    "title": "Voie longue",
+    "titlePrefix": "Acotango",
+    "lang": "en",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 447497,
+    "title": "Voie Chilienne",
+    "titlePrefix": "Acotango",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "CL-osm365136344": {
+  "waypoint": 951810,
+  "url": "https://www.camptocamp.org/waypoints/951810",
+  "matchedBy": "position",
+  "offsetM": 28,
+  "routes": []
+ },
+ "CL-osm1005539035": {
+  "waypoint": 117113,
+  "url": "https://www.camptocamp.org/waypoints/117113",
+  "matchedBy": "position",
+  "offsetM": 9,
+  "routes": [
+   {
+    "id": 372102,
+    "title": "Face N (Voie Normale)",
+    "titlePrefix": "Cerro Pili (ou Acamarachi)",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 1200,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "CL-osm1272284656": {
+  "waypoint": 155725,
+  "url": "https://www.camptocamp.org/waypoints/155725",
+  "matchedBy": "position",
+  "offsetM": 81,
+  "routes": []
+ },
+ "CL-osm1273663724": {
+  "waypoint": 951809,
+  "url": "https://www.camptocamp.org/waypoints/951809",
+  "matchedBy": "position",
+  "offsetM": 41,
+  "routes": []
+ },
+ "CL-osm1263568671": {
+  "waypoint": 1251723,
+  "url": "https://www.camptocamp.org/waypoints/1251723",
+  "matchedBy": "name",
+  "offsetM": 1,
+  "routes": [
+   {
+    "id": 1251724,
+    "title": "Face S",
+    "titlePrefix": "Volcán Palpana",
+    "lang": "fr",
+    "activities": [
+     "mountain_climbing",
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "2"
+    ],
+    "quality": "empty"
+   }
+  ]
+ },
+ "CL-osm2517710632": {
+  "waypoint": 135485,
+  "url": "https://www.camptocamp.org/waypoints/135485",
+  "matchedBy": "name",
+  "offsetM": 82,
+  "routes": [
+   {
+    "id": 835249,
+    "title": "Par l'arête SE (ou arête de la tour des Guanacos)",
+    "titlePrefix": "Nevado de los Piuquenes",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD-",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "7"
+    ],
+    "quality": "great"
+   }
+  ]
+ },
+ "CL-osm4121598817": {
+  "waypoint": 172194,
+  "url": "https://www.camptocamp.org/waypoints/172194",
+  "matchedBy": "name",
+  "offsetM": 416,
+  "routes": []
+ },
+ "CL-osm503606785": {
+  "waypoint": 819018,
+  "url": "https://www.camptocamp.org/waypoints/819018",
+  "matchedBy": "name",
+  "offsetM": 45,
+  "routes": []
+ },
+ "CL-osm96304718": {
+  "waypoint": 42336,
+  "url": "https://www.camptocamp.org/waypoints/42336",
+  "matchedBy": "position",
+  "offsetM": 103,
+  "routes": [
+   {
+    "id": 57284,
+    "title": "Cara norte",
+    "titlePrefix": "Cerro Sairecabur",
+    "lang": "es",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 550,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 55986,
+    "title": "Voie normale (versant S)",
+    "titlePrefix": "Cerro Sairecabur",
+    "lang": "fr",
+    "activities": [
+     "mountain_climbing",
+     "hiking"
+    ],
+    "hiking": null,
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 600,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "CL-osm96184120": {
+  "waypoint": 281650,
+  "url": "https://www.camptocamp.org/waypoints/281650",
+  "matchedBy": "position",
+  "offsetM": 36,
+  "routes": []
+ },
+ "CL-osm1272284618": {
+  "waypoint": 311215,
+  "url": "https://www.camptocamp.org/waypoints/311215",
+  "matchedBy": "name",
+  "offsetM": 57,
+  "routes": [
+   {
+    "id": 311216,
+    "title": "Arête N depuis Laguna Verde",
+    "titlePrefix": "Cerro Mulas Muertas",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1547,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "CL-osm96305350": {
+  "waypoint": 196117,
+  "url": "https://www.camptocamp.org/waypoints/196117",
+  "matchedBy": "name",
+  "offsetM": 64,
+  "routes": [
+   {
+    "id": 196119,
+    "title": "Versant W par la piste minière (voie normale)",
+    "titlePrefix": "Volcan Ollagüe",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T1",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1600,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "CL-osm3039971814": {
+  "waypoint": 818440,
+  "url": "https://www.camptocamp.org/waypoints/818440",
+  "matchedBy": "name",
+  "offsetM": 52,
+  "routes": [
+   {
+    "id": 951406,
+    "title": "Taapaca et Ancuma en boucle",
+    "titlePrefix": "Volcan Taapacá",
+    "lang": "fr",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "PD-",
+    "viaFerrata": null,
+    "gainM": 1100,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "CL-osm14003648262": {
+  "waypoint": 40997,
+  "url": "https://www.camptocamp.org/waypoints/40997",
+  "matchedBy": "name",
+  "offsetM": 645,
+  "routes": [
+   {
+    "id": 54824,
+    "title": "par la voie normale chilienne",
+    "titlePrefix": "Volcan San José",
+    "lang": "fr",
+    "activities": [
+     "skitouring",
+     "snow_ice_mixed",
+     "hiking"
+    ],
+    "hiking": "T5",
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 4000,
+    "days": [
+     "4"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "CL-osm2452851750": {
+  "waypoint": 278932,
+  "url": "https://www.camptocamp.org/waypoints/278932",
+  "matchedBy": "position",
+  "offsetM": 67,
+  "routes": [
+   {
+    "id": 295476,
+    "title": "Face NE - depuis le refuge de la Laguna Blanca",
+    "titlePrefix": "Cerro Juriques",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1304,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "CL-osm1005695689": {
+  "waypoint": 117161,
+  "url": "https://www.camptocamp.org/waypoints/117161",
+  "matchedBy": "position",
+  "offsetM": 184,
+  "routes": [
+   {
+    "id": 117174,
+    "title": "par les pistes de l'observatoire",
+    "titlePrefix": "Cerrillo de Chajnantor",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T1",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 639,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "CL-osm1009975243": {
+  "waypoint": 258637,
+  "url": "https://www.camptocamp.org/waypoints/258637",
+  "matchedBy": "name",
+  "offsetM": 5,
+  "routes": [
+   {
+    "id": 799830,
+    "title": "Voie Normale depuis le S",
+    "titlePrefix": "Cerro Toco",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 346,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "CL-osm1005286146": {
+  "waypoint": 42319,
+  "url": "https://www.camptocamp.org/waypoints/42319",
+  "matchedBy": "name",
+  "offsetM": 366,
+  "routes": [
+   {
+    "id": 666246,
+    "title": "Versant NNW.",
+    "titlePrefix": "Volcán Lascar",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1450,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 55946,
+    "title": "Voie normale au sommet E depuis la Laguna Lejía",
+    "titlePrefix": "Volcán Lascar",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 900,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "CL-osm370752749": {
+  "waypoint": 41685,
+  "url": "https://www.camptocamp.org/waypoints/41685",
+  "matchedBy": "position",
+  "offsetM": 36,
+  "routes": [
+   {
+    "id": 51001,
+    "title": "Cara SW (normal & variante glaciar Iver)",
+    "titlePrefix": "Cerro Plomo",
+    "lang": "es",
+    "activities": [
+     "skitouring",
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 3000,
+    "days": [
+     "3"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "CL-osm7844343521": {
+  "waypoint": 171865,
+  "url": "https://www.camptocamp.org/waypoints/171865",
+  "matchedBy": "name",
+  "offsetM": 232,
+  "routes": []
+ },
+ "CL-osm3042817479": {
+  "waypoint": 818423,
+  "url": "https://www.camptocamp.org/waypoints/818423",
+  "matchedBy": "position",
+  "offsetM": 119,
+  "routes": []
+ },
+ "CL-osm4192266216": {
+  "waypoint": 172199,
+  "url": "https://www.camptocamp.org/waypoints/172199",
+  "matchedBy": "name",
+  "offsetM": 38,
+  "routes": []
+ },
+ "CL-osm2626281699": {
+  "waypoint": 818925,
+  "url": "https://www.camptocamp.org/waypoints/818925",
+  "matchedBy": "position",
+  "offsetM": 69,
+  "routes": []
+ },
+ "CL-osm3042817478": {
+  "waypoint": 818933,
+  "url": "https://www.camptocamp.org/waypoints/818933",
+  "matchedBy": "name",
+  "offsetM": 16,
+  "routes": [
+   {
+    "id": 818938,
+    "title": "Traversée arête NW >> arête SW",
+    "titlePrefix": "Cerro Copatanca - Sommet N",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 550,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "CL-osm4556378253": {
+  "waypoint": 141761,
+  "url": "https://www.camptocamp.org/waypoints/141761",
+  "matchedBy": "name",
+  "offsetM": 887,
+  "routes": [
+   {
+    "id": 141765,
+    "title": "Arête SE (voie normale)",
+    "titlePrefix": "Cerro Corona",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 900,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "CL-osm13943880238": {
+  "waypoint": 143919,
+  "url": "https://www.camptocamp.org/waypoints/143919",
+  "matchedBy": "name",
+  "offsetM": 142,
+  "routes": []
+ },
+ "CL-osm7844343517": {
+  "waypoint": 39690,
+  "url": "https://www.camptocamp.org/waypoints/39690",
+  "matchedBy": "position",
+  "offsetM": 47,
+  "routes": [
+   {
+    "id": 48296,
+    "title": "Cara N y arista",
+    "titlePrefix": "Mesón Alto",
+    "lang": "es",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 2900,
+    "days": [
+     "2"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "CL-osm370753032": {
+  "waypoint": 172159,
+  "url": "https://www.camptocamp.org/waypoints/172159",
+  "matchedBy": "name",
+  "offsetM": 40,
+  "routes": [
+   {
+    "id": 172192,
+    "title": "Filo N, por La Paloma y  el Glaciar del Rincón (normal)",
+    "titlePrefix": "Cerro Altar",
+    "lang": "es",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD-",
+    "viaFerrata": null,
+    "gainM": 3190,
+    "days": [
+     "3"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "CL-osm6797617789": {
+  "waypoint": 134848,
+  "url": "https://www.camptocamp.org/waypoints/134848",
+  "matchedBy": "name",
+  "offsetM": 206,
+  "routes": [
+   {
+    "id": 134850,
+    "title": "Glaciar S",
+    "titlePrefix": "Cerro Alma Blanca",
+    "lang": "es",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "AD+",
+    "viaFerrata": null,
+    "gainM": 1200,
+    "days": [
+     "4"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 134849,
+    "title": "Glaciar SE por la quebrada del Rubio y el pico Brasil",
+    "titlePrefix": "Cerro Alma Blanca",
+    "lang": "es",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": 1200,
+    "days": [
+     "4"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "CL-osm339581450": {
+  "waypoint": 1537232,
+  "url": "https://www.camptocamp.org/waypoints/1537232",
+  "matchedBy": "name",
+  "offsetM": 20,
+  "routes": [
+   {
+    "id": 1537246,
+    "title": "Versant S",
+    "titlePrefix": "Cerro Puquios",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1000,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "CL-osm2626885261": {
+  "waypoint": 144405,
+  "url": "https://www.camptocamp.org/waypoints/144405",
+  "matchedBy": "name",
+  "offsetM": 75,
+  "routes": [
+   {
+    "id": 818793,
+    "title": "Versant SW",
+    "titlePrefix": "Cerro Guaneguane",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 700,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 144418,
+    "title": "ladera NW",
+    "titlePrefix": "Cerro Guane Guane",
+    "lang": "es",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 500,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "CL-osm4207975001": {
+  "waypoint": 1494854,
+  "url": "https://www.camptocamp.org/waypoints/1494854",
+  "matchedBy": "position",
+  "offsetM": 4,
+  "routes": [
+   {
+    "id": 1494856,
+    "title": "Voie Patrick et Elisabeth, pic Pilote, vallée Matienzo, Andes, Argentine",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": 1860,
+    "days": [
+     "5"
+    ],
+    "quality": "fine"
+   }
+  ]
+ }
+}

@@ -1,0 +1,91 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-02",
+    "sections": "Famous Ecuadorian volcanoes: standard routes from general guidebook knowledge"
+  },
+  "EC-osm58959434": {
+    "difficulty": "technical",
+    "difficultyReason": "Glacier climb (PD+) to 6,268 m; its summit is the point on Earth farthest from its centre. A licensed guide is compulsory.",
+    "summary": "Chimborazo is Ecuador's highest mountain, a huge ice-capped volcano.",
+    "normalRoute": {
+      "start": "Carrel refuge (4,800 m) and Whymper refuge (5,000 m)",
+      "parking": "Carrel refuge car park",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "1 night at the refuge",
+      "description": "Leave the Whymper refuge around midnight and climb the glacier via El Castillo to the Veintimilla summit, then continue to the higher Whymper summit."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Dec",
+      "Jan",
+      "Jun",
+      "Jul",
+      "Aug"
+    ],
+    "seasonNotes": "December-January and June-August are usually most settled.",
+    "hazards": [
+      "Rockfall below El Castillo",
+      "Crevasses",
+      "Altitude"
+    ],
+    "nearestTown": "Riobamba"
+  },
+  "EC-osm249418469": {
+    "difficulty": "technical",
+    "difficultyReason": "Glaciated volcano (PD) climbed overnight from the José Rivas refuge; a licensed guide is compulsory. Check for volcanic activity.",
+    "summary": "Cotopaxi is one of the highest active volcanoes in the world, a near-perfect cone south of Quito.",
+    "normalRoute": {
+      "start": "José Rivas refuge (4,864 m), Cotopaxi National Park",
+      "parking": "Refuge car park (4,600 m)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "1 night at the refuge",
+      "description": "From the refuge climb to the glacier, then zig-zag up its slopes past crevasses and seracs to the summit crater rim."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Dec",
+      "Jan",
+      "Jun",
+      "Jul",
+      "Aug"
+    ],
+    "seasonNotes": "December-January and June-August are usually most settled.",
+    "hazards": [
+      "Volcanic activity: the park can close",
+      "Crevasses",
+      "Altitude"
+    ],
+    "nearestTown": "Latacunga"
+  },
+  "EC-osm344730641": {
+    "difficulty": "serious",
+    "difficultyReason": "Scramble (T4-T5) on loose rock to the north summit; a popular acclimatisation climb.",
+    "summary": "Illiniza Norte is the easier of the Illinizas, two peaks south-west of Quito.",
+    "normalRoute": {
+      "start": "La Virgen car park, via the Nuevos Horizontes refuge",
+      "parking": "La Virgen",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "1-2 days",
+      "description": "Walk up to the refuge at the col between the two Illinizas, then scramble up the rocky south ridge to the north summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Dec",
+      "Jan",
+      "Jun",
+      "Jul",
+      "Aug"
+    ],
+    "seasonNotes": "December-January and June-August are usually most settled.",
+    "hazards": [
+      "Loose rock",
+      "Verglas",
+      "Altitude"
+    ],
+    "nearestTown": "Machachi"
+  }
+}

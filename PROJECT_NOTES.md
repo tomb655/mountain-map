@@ -260,13 +260,12 @@ Keep the rule from the original brief: **ask before adding any paid service or A
   - Above 6,000 m, seasons are spring and autumn and hazards are altitude and permits.
   - Above 7,000 m, every peak is Technical.
   - Camptocamp hiking routes are ignored above 6,000 m, because they are treks.
+  - Above 5,000 m an easy or moderate route is raised to challenging, because of the altitude (Andes mining tracks and observatory roads).
 - **Front end:** entering a country now zooms to its peaks, not its whole outline. Russia's data is the Caucasus only.
 - **Pipeline per country:**
   1. Download: `fetch-extracts.sh` (Geofabrik) or `fetch-osmfr.sh` (openstreetmap.fr).
   2. Run `osm-peaks.py` with `--side`, then build.
-  3. Run `osm-places.py`, `osm-tiles.py` and `estimate-routes.js`.
-  4. Run `fetch-wikipedia-links.js`, `fetch-wikidata-prominence.js` and `fetch-camptocamp.js`.
-  5. Rebuild and validate.
+  3-5. Run `OSM_PY=<python with pyosmium> scripts/country-pipeline.sh <ISO> <extract.osm.pbf>`: it runs `osm-places.py`, `osm-tiles.py`, `estimate-routes.js`, the Wikipedia, Wikidata prominence, Camptocamp and Commons photo fetches, then rebuilds and validates.
   6. Run `node scripts/build-index.js` to refresh `public/data/index.json` (site-wide search) and each country's `peakCount`.
   7. Run `node scripts/split-country.js` for countries marked `"split": true` (IT, AT, CH, FR): it writes `<ISO>.lite.json` (including `normalRoute.typicalHours`, `ascentM` and `distanceKm`, for the filters) and `<ISO>.details-<n>.json` for faster first loads.
   8. Run `npm test` on the result.

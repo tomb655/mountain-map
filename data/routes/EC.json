@@ -1,0 +1,915 @@
+{
+  "_meta": {
+    "generated": "2027-01-01",
+    "method": "Cheapest route on OpenStreetMap paths (weighted for SAC grade) from the summit to the nearest road open to cars, lift station or railway station; out and back. Ascent from Copernicus DEM GLO-90 with the surveyed summit height.",
+    "attribution": "© OpenStreetMap contributors (ODbL); Copernicus DEM GLO-90 (© DLR, Airbus; EU/ESA)"
+  },
+  "EC-osm58959434": {
+    "status": "ok",
+    "oneWayKm": 5.03,
+    "distanceKm": 10.1,
+    "ascentM": 1459,
+    "startElevationM": 4846,
+    "start": {
+      "kind": "road",
+      "name": "Camino al Refugio",
+      "parking": "",
+      "lat": -1.47432,
+      "lon": -78.84627
+    },
+    "offPathM": 195,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Urbina",
+      "place": "village",
+      "km": 12.9
+    }
+  },
+  "EC-osm249418469": {
+    "status": "ok",
+    "oneWayKm": 3.18,
+    "distanceKm": 6.4,
+    "ascentM": 1282,
+    "startElevationM": 4615,
+    "start": {
+      "kind": "road",
+      "name": "Parqueo 4.630 m",
+      "parking": "Parqueo 4.630 m",
+      "lat": -0.65722,
+      "lon": -78.43837
+    },
+    "offPathM": 15,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Mulaló",
+      "place": "village",
+      "km": 20.5
+    }
+  },
+  "EC-osm1432238208": {
+    "status": "ok",
+    "oneWayKm": 5.04,
+    "distanceKm": 10.1,
+    "ascentM": 1432,
+    "startElevationM": 4394,
+    "start": {
+      "kind": "road",
+      "name": "Vía al Refugio Cayambe",
+      "parking": "",
+      "lat": 0.00714,
+      "lon": -78.02046
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "El Verde",
+      "place": "village",
+      "km": 8.5
+    }
+  },
+  "EC-osm249418500": {
+    "status": "ok",
+    "oneWayKm": 12.91,
+    "distanceKm": 25.8,
+    "ascentM": 1704,
+    "startElevationM": 4049,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -0.51126,
+      "lon": -78.22571
+    },
+    "offPathM": 58,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Papallacta",
+      "place": "village",
+      "km": 17.6
+    }
+  },
+  "EC-osm3255108269": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "La Candelaria",
+      "place": "village",
+      "km": 12.1
+    }
+  },
+  "EC-osm352910343": {
+    "status": "ok",
+    "oneWayKm": 13.71,
+    "distanceKm": 27.4,
+    "ascentM": 3181,
+    "startElevationM": 3108,
+    "start": {
+      "kind": "road",
+      "name": "Camino al Altar",
+      "parking": "",
+      "lat": -1.64027,
+      "lon": -78.50692
+    },
+    "offPathM": 1413,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "La Candelaria",
+      "place": "village",
+      "km": 1.6
+    }
+  },
+  "EC-osm249414631": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Zuñac",
+      "place": "village",
+      "km": 20.4
+    }
+  },
+  "EC-osm58981085": {
+    "status": "ok",
+    "oneWayKm": 4.95,
+    "distanceKm": 9.9,
+    "ascentM": 1315,
+    "startElevationM": 4156,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -0.67588,
+      "lon": -78.69895
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 6,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Toacazo",
+      "place": "village",
+      "km": 9.2
+    }
+  },
+  "EC-osm344730641": {
+    "status": "ok",
+    "oneWayKm": 4.87,
+    "distanceKm": 9.7,
+    "ascentM": 1192,
+    "startElevationM": 4156,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -0.67588,
+      "lon": -78.69895
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Toacazo",
+      "place": "village",
+      "km": 9.2
+    }
+  },
+  "EC-osm249408717": {
+    "status": "ok",
+    "oneWayKm": 5.23,
+    "distanceKm": 10.5,
+    "ascentM": 722,
+    "startElevationM": 4330,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -1.40756,
+      "lon": -78.79373
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Tamboloma",
+      "place": "village",
+      "km": 11.2
+    }
+  },
+  "EC-osm1815344324": {
+    "status": "ok",
+    "oneWayKm": 6.15,
+    "distanceKm": 12.3,
+    "ascentM": 2375,
+    "startElevationM": 2771,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -1.42372,
+      "lon": -78.4452
+    },
+    "offPathM": 281,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Lligua",
+      "place": "village",
+      "km": 3.4
+    }
+  },
+  "EC-osm271138049": {
+    "status": "ok",
+    "oneWayKm": 3.68,
+    "distanceKm": 7.4,
+    "ascentM": 942,
+    "startElevationM": 4019,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 0.33624,
+      "lon": -78.34015
+    },
+    "offPathM": 271,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Quiroga",
+      "place": "village",
+      "km": 8.5
+    }
+  },
+  "EC-osm249415135": {
+    "status": "ok",
+    "oneWayKm": 9.55,
+    "distanceKm": 19.1,
+    "ascentM": 1334,
+    "startElevationM": 3681,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -0.57256,
+      "lon": -78.43395
+    },
+    "offPathM": 22,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Rumipamba",
+      "place": "village",
+      "km": 15.8
+    }
+  },
+  "EC-osm249412184": {
+    "status": "ok",
+    "oneWayKm": 2.56,
+    "distanceKm": 5.1,
+    "ascentM": 1330,
+    "startElevationM": 4580,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -0.17847,
+      "lon": -78.59682
+    },
+    "offPathM": 682,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Lloa",
+      "place": "village",
+      "km": 7.9
+    }
+  },
+  "EC-osm249409499": {
+    "status": "ok",
+    "oneWayKm": 6.21,
+    "distanceKm": 12.4,
+    "ascentM": 1554,
+    "startElevationM": 3275,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -0.5176,
+      "lon": -78.61335
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Aloasí",
+      "place": "village",
+      "km": 3.2
+    }
+  },
+  "EC-osm249412434": {
+    "status": "ok",
+    "oneWayKm": 8.08,
+    "distanceKm": 16.2,
+    "ascentM": 1257,
+    "startElevationM": 3688,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -0.72555,
+      "lon": -78.32402
+    },
+    "offPathM": 453,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Mulaló",
+      "place": "village",
+      "km": 27.3
+    }
+  },
+  "EC-osm271128377": {
+    "status": "ok",
+    "oneWayKm": 2.18,
+    "distanceKm": 4.4,
+    "ascentM": 619,
+    "startElevationM": 4137,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 0.80454,
+      "lon": -77.94221
+    },
+    "offPathM": 347,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Cajon",
+      "place": "village",
+      "km": 9.6
+    }
+  },
+  "EC-osm437980410": {
+    "status": "ok",
+    "oneWayKm": 2.81,
+    "distanceKm": 5.6,
+    "ascentM": 777,
+    "startElevationM": 3719,
+    "start": {
+      "kind": "road",
+      "name": "E182",
+      "parking": "",
+      "lat": 0.80984,
+      "lon": -77.9653
+    },
+    "offPathM": 647,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "LAUREL",
+      "place": "village",
+      "km": 8.4
+    }
+  },
+  "EC-osm3542967969": {
+    "status": "ok",
+    "oneWayKm": 4.97,
+    "distanceKm": 9.9,
+    "ascentM": 1156,
+    "startElevationM": 3856,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -0.55262,
+      "lon": -78.49138
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Machachi",
+      "place": "town",
+      "km": 9.4
+    }
+  },
+  "EC-osm352913103": {
+    "status": "ok",
+    "oneWayKm": 10.28,
+    "distanceKm": 20.6,
+    "ascentM": 1660,
+    "startElevationM": 3374,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -1.759,
+      "lon": -78.53915
+    },
+    "offPathM": 0,
+    "gapsM": 70,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Chambo",
+      "place": "town",
+      "km": 6.9
+    }
+  },
+  "EC-osm249414034": {
+    "status": "ok",
+    "oneWayKm": 4.69,
+    "distanceKm": 9.4,
+    "ascentM": 839,
+    "startElevationM": 4581,
+    "start": {
+      "kind": "road",
+      "name": "Camino al Guagua Pichincha",
+      "parking": "",
+      "lat": -0.17832,
+      "lon": -78.59663
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Lloa",
+      "place": "village",
+      "km": 7.9
+    }
+  },
+  "EC-osm249407951": {
+    "status": "ok",
+    "oneWayKm": 13.53,
+    "distanceKm": 27.1,
+    "ascentM": 1667,
+    "startElevationM": 3764,
+    "start": {
+      "kind": "road",
+      "name": "Via a Ozogoche",
+      "parking": "",
+      "lat": -2.2575,
+      "lon": -78.60008
+    },
+    "offPathM": 786,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ozogoche Alto",
+      "place": "village",
+      "km": 0.6
+    }
+  },
+  "EC-osm249414331": {
+    "status": "ok",
+    "oneWayKm": 21.7,
+    "distanceKm": 43.4,
+    "ascentM": 2880,
+    "startElevationM": 3596,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -0.04216,
+      "lon": -78.03286
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "El Verde",
+      "place": "village",
+      "km": 4.3
+    }
+  },
+  "EC-osm430774352": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ozogoche Alto",
+      "place": "village",
+      "km": 7.1
+    }
+  },
+  "EC-osm249409565": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ozogoche Alto",
+      "place": "village",
+      "km": 9.6
+    }
+  },
+  "EC-osm4812117342": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Angamarca",
+      "place": "village",
+      "km": 10.2
+    }
+  },
+  "EC-osm249410367": {
+    "status": "ok",
+    "oneWayKm": 4.75,
+    "distanceKm": 9.5,
+    "ascentM": 1271,
+    "startElevationM": 3396,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 0.26193,
+      "lon": -78.15129
+    },
+    "offPathM": 15,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "La Esperanza",
+      "place": "village",
+      "km": 5.3
+    }
+  },
+  "EC-osm249416409": {
+    "status": "ok",
+    "oneWayKm": 6.53,
+    "distanceKm": 13.1,
+    "ascentM": 977,
+    "startElevationM": 3686,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 0.48185,
+      "lon": -78.356
+    },
+    "offPathM": 30,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Cahuasquí",
+      "place": "village",
+      "km": 16.3
+    }
+  },
+  "EC-osm249411997": {
+    "status": "ok",
+    "oneWayKm": 13.39,
+    "distanceKm": 26.8,
+    "ascentM": 1228,
+    "startElevationM": 3663,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -2.48661,
+      "lon": -78.87024
+    },
+    "offPathM": 1430,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Jalupata",
+      "place": "village",
+      "km": 6.5
+    }
+  },
+  "EC-osm430758822": {
+    "status": "ok",
+    "oneWayKm": 7.17,
+    "distanceKm": 14.3,
+    "ascentM": 894,
+    "startElevationM": 3897,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -1.24128,
+      "lon": -78.85715
+    },
+    "offPathM": 143,
+    "gapsM": 7,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "San Fernando",
+      "place": "village",
+      "km": 12.6
+    }
+  },
+  "EC-osm249410521": {
+    "status": "ok",
+    "oneWayKm": 16,
+    "distanceKm": 32,
+    "ascentM": 2789,
+    "startElevationM": 2684,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -1.27597,
+      "lon": -78.38721
+    },
+    "offPathM": 9,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ulba",
+      "place": "village",
+      "km": 13.3
+    }
+  },
+  "EC-osm249410102": {
+    "status": "ok",
+    "oneWayKm": 12,
+    "distanceKm": 24,
+    "ascentM": 1044,
+    "startElevationM": 3663,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -2.48661,
+      "lon": -78.87024
+    },
+    "offPathM": 1273,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Marcopamba",
+      "place": "village",
+      "km": 6.3
+    }
+  },
+  "EC-osm249407836": {
+    "status": "ok",
+    "oneWayKm": 1.64,
+    "distanceKm": 3.3,
+    "ascentM": 422,
+    "startElevationM": 4088,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -0.34466,
+      "lon": -78.61602
+    },
+    "offPathM": 187,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Cutuglagua",
+      "place": "village",
+      "km": 7.8
+    }
+  },
+  "EC-osm11691388767": {
+    "status": "ok",
+    "oneWayKm": 7.77,
+    "distanceKm": 15.5,
+    "ascentM": 980,
+    "startElevationM": 3907,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -2.83436,
+      "lon": -79.37285
+    },
+    "offPathM": 952,
+    "gapsM": 256,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Molleturo",
+      "place": "village",
+      "km": 8
+    }
+  },
+  "EC-osm249410379": {
+    "status": "ok",
+    "oneWayKm": 6.53,
+    "distanceKm": 13.1,
+    "ascentM": 752,
+    "startElevationM": 3784,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -1.48596,
+      "lon": -78.60699
+    },
+    "offPathM": 213,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Santa Fe de Galán",
+      "place": "village",
+      "km": 4.9
+    }
+  },
+  "EC-osm7010565316": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Alao LLactapamba",
+      "place": "village",
+      "km": 11.6
+    }
+  },
+  "EC-osm7013221371": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Chismaute Yurac Rumi",
+      "place": "village",
+      "km": 20
+    }
+  },
+  "EC-osm430744853": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Baquerizo Moreno",
+      "place": "village",
+      "km": 11.3
+    }
+  },
+  "EC-osm249410123": {
+    "status": "ok",
+    "oneWayKm": 1.96,
+    "distanceKm": 3.9,
+    "ascentM": 594,
+    "startElevationM": 3723,
+    "start": {
+      "kind": "road",
+      "name": "Vía a Mojanda",
+      "parking": "",
+      "lat": 0.13867,
+      "lon": -78.27856
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Tocagón",
+      "place": "village",
+      "km": 8
+    }
+  },
+  "EC-osm249411973": {
+    "status": "ok",
+    "oneWayKm": 0.9,
+    "distanceKm": 1.8,
+    "ascentM": 335,
+    "startElevationM": 3979,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 0.11689,
+      "lon": -78.25752
+    },
+    "offPathM": 1,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Tocagón",
+      "place": "village",
+      "km": 8.4
+    }
+  },
+  "EC-osm338895626": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Pachanillay",
+      "place": "village",
+      "km": 16.9
+    }
+  },
+  "EC-osm249412318": {
+    "status": "ok",
+    "oneWayKm": 1.2,
+    "distanceKm": 2.4,
+    "ascentM": 475,
+    "startElevationM": 3865,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -0.45943,
+      "lon": -78.47443
+    },
+    "offPathM": 4,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Rumipamba",
+      "place": "village",
+      "km": 7
+    }
+  },
+  "EC-osm376986643": {
+    "status": "ok",
+    "oneWayKm": 4.64,
+    "distanceKm": 9.3,
+    "ascentM": 503,
+    "startElevationM": 3861,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -0.92956,
+      "lon": -78.4223
+    },
+    "offPathM": 1330,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Putzalahua",
+      "place": "village",
+      "km": 16.1
+    }
+  },
+  "EC-osm249416873": {
+    "status": "ok",
+    "oneWayKm": 1.42,
+    "distanceKm": 2.8,
+    "ascentM": 270,
+    "startElevationM": 3801,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -0.08715,
+      "lon": -78.21205
+    },
+    "offPathM": 38,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Cangahua",
+      "place": "village",
+      "km": 5.6
+    }
+  },
+  "EC-osm5451856030": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Zuñac",
+      "place": "village",
+      "km": 10.6
+    }
+  },
+  "EC-osm249409844": {
+    "status": "ok",
+    "oneWayKm": 0.3,
+    "distanceKm": 0.6,
+    "ascentM": 161,
+    "startElevationM": 3891,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 0.16001,
+      "lon": -78.14517
+    },
+    "offPathM": 298,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Catacupamba",
+      "place": "village",
+      "km": 5.4
+    }
+  }
+}

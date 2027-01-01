@@ -180,6 +180,12 @@ const COUNTRY_SEASON = {
 function highAltitude(m) {
   const local = COUNTRY_SEASON[m.id.slice(0, 2)];
   if (local) (m.bestMonths = [...local.months]), (m.seasonNotes = local.notes);
+  // Above 5,000 m even a track or hiking path is a serious day: thin air, cold and altitude sickness.
+  if (m.heightM >= 5000 && (m.difficulty === "easy" || m.difficulty === "moderate")) {
+    m.difficulty = "challenging";
+    m.difficultyReason = (m.difficultyReason ? m.difficultyReason + " " : "") + "Rated challenging because of the altitude: above 5,000 m, even an easy path needs acclimatisation and good fitness.";
+    if (!m.hazards?.some((h) => /altitude/i.test(h))) (m.hazards ??= []).unshift("High altitude: acclimatise first and turn back at signs of altitude sickness");
+  }
   if (m.heightM < 6000) return;
   const season = local ?? HIGH_SEASON[m.id.slice(0, 2)] ?? HIGH_SEASON.NP;
   m.bestMonths = [...season.months];

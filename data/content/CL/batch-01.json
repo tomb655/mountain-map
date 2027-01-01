@@ -1,0 +1,146 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-02",
+    "sections": "Famous Chilean peaks: standard routes from general guidebook knowledge"
+  },
+  "CL-osm96183752": {
+    "difficulty": "serious",
+    "difficultyReason": "Very high non-technical ascent to 6,891 m with a short exposed rock scramble (about UIAA II) at the crater rim; a fixed rope is often in place.",
+    "summary": "Ojos del Salado, on the Chile-Argentina border, is the highest volcano in the world.",
+    "normalRoute": {
+      "start": "Laguna Verde, via the Atacama and Tejos refuges",
+      "parking": "Laguna Verde, via the Atacama and Tejos refuges",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "8-12 days with acclimatisation",
+      "description": "Drive to the refuges at 5,200 m and 5,800 m, acclimatise, then climb loose volcanic slopes into the crater and scramble the final rocky step to the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Dec",
+      "Jan",
+      "Feb",
+      "Mar"
+    ],
+    "seasonNotes": "December to March; the Altiplanic winter can bring summer storms.",
+    "hazards": [
+      "Extreme altitude",
+      "Cold and strong winds",
+      "Remote, with no rescue nearby",
+      "Permit needed"
+    ],
+    "nearestTown": "Copiapó"
+  },
+  "CL-osm365136307": {
+    "difficulty": "serious",
+    "difficultyReason": "Long, very high trek on scree and snow to 6,739 m; non-technical but remote and cold.",
+    "summary": "Llullaillaco is a huge volcano on the Chile-Argentina border, famous for the Inca mummies found near its summit.",
+    "normalRoute": {
+      "start": "Base camp on the Chilean side (4WD from Antofagasta region)",
+      "parking": "Road end (4WD)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-7 days with acclimatisation",
+      "description": "From base camp climb the north-east ridge on loose ground and snow patches to high camp, then continue to the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Dec",
+      "Jan",
+      "Feb",
+      "Mar"
+    ],
+    "seasonNotes": "December to March.",
+    "hazards": [
+      "Extreme altitude",
+      "No water except snow",
+      "Remote"
+    ],
+    "nearestTown": "Taltal"
+  },
+  "CL-osm96305003": {
+    "difficulty": "challenging",
+    "difficultyReason": "Steep non-technical climb on loose volcanic scree to 5,920 m.",
+    "summary": "Licancabur is the perfect cone that rises above San Pedro de Atacama on the Chile-Bolivia border.",
+    "normalRoute": {
+      "start": "Laguna Blanca (Bolivian side) or the Chilean approach from San Pedro",
+      "parking": "Laguna Blanca refuge",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2 days",
+      "description": "Usually climbed from the Bolivian side: camp at about 4,600 m, then ascend the steep scree to the crater rim, which holds a small lake."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Apr",
+      "May",
+      "Sep",
+      "Oct",
+      "Nov"
+    ],
+    "seasonNotes": "Spring and autumn avoid the summer storms and winter cold.",
+    "hazards": [
+      "Altitude",
+      "Loose scree",
+      "Cold"
+    ],
+    "nearestTown": "San Pedro de Atacama"
+  },
+  "CL-osm370752749": {
+    "difficulty": "challenging",
+    "difficultyReason": "Long, high non-technical ascent (T3-T4) to 5,424 m on an Inca trail; the usual acclimatisation peak near Santiago.",
+    "summary": "Cerro El Plomo is the highest peak visible from Santiago, where the Inca mummy of El Plomo was found.",
+    "normalRoute": {
+      "start": "La Parva ski area",
+      "parking": "La Parva",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "3 days",
+      "description": "From La Parva walk via Piedra Numerada and Federación camps, then climb scree past the Inca ruins to the summit."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Dec",
+      "Jan",
+      "Feb",
+      "Mar"
+    ],
+    "seasonNotes": "December to March.",
+    "hazards": [
+      "Altitude",
+      "Afternoon storms",
+      "Cold at night"
+    ],
+    "nearestTown": "Santiago"
+  },
+  "CL-osm353184772": {
+    "difficulty": "technical",
+    "difficultyReason": "High glaciated volcano (PD) on the Chile-Bolivia border, with ice above about 5,600 m.",
+    "summary": "Parinacota is one of the twin Payachata volcanoes above Lake Chungará in Lauca National Park.",
+    "normalRoute": {
+      "start": "Lake Chungará or the Bolivian side near Sajama",
+      "parking": "Road end",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2-3 days",
+      "description": "Camp high on the south-west flank, then climb snow and ice slopes to the crater rim."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "The dry season, May to October.",
+    "hazards": [
+      "Altitude",
+      "Ice slopes",
+      "Strong winds"
+    ],
+    "nearestTown": "Putre"
+  }
+}

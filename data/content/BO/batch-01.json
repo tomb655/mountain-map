@@ -1,0 +1,91 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-02",
+    "sections": "Famous Bolivian peaks: standard routes from general guidebook knowledge"
+  },
+  "BO-osm582796952": {
+    "difficulty": "technical",
+    "difficultyReason": "Popular 6,000 m climb (PD) with glacier travel and a steep summit ridge; close to La Paz.",
+    "summary": "Huayna Potosí is the best-known climb in the Cordillera Real, rising above La Paz and El Alto.",
+    "normalRoute": {
+      "start": "Zongo pass (4,700 m), via the Campamento Argentino or Rock Camp",
+      "parking": "Zongo pass",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2-3 days",
+      "description": "From the Zongo pass walk to the high camp at about 5,200 m, then climb glacier slopes before dawn to the narrow, exposed summit ridge."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "The dry season, May to September, is the climbing season.",
+    "hazards": [
+      "Crevasses",
+      "Exposed summit ridge",
+      "Altitude"
+    ],
+    "nearestTown": "La Paz"
+  },
+  "BO-osm2385986775": {
+    "difficulty": "technical",
+    "difficultyReason": "Long, serious glacier climb (AD-) to 6,462 m on the Pico Sur normal route.",
+    "summary": "Illimani is the triple-summited mountain that dominates the skyline of La Paz.",
+    "normalRoute": {
+      "start": "Pinaya, via Nido de Cóndores (5,450 m)",
+      "parking": "Pinaya",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "4-5 days",
+      "description": "From Pinaya walk to base camp and the rock ridge of Nido de Cóndores, then climb a long glacier ridge to Pico Sur."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "The dry season, May to September, is the climbing season.",
+    "hazards": [
+      "Altitude",
+      "Crevasses",
+      "Cold at the high camp"
+    ],
+    "nearestTown": "La Paz"
+  },
+  "BO-osm313766810": {
+    "difficulty": "technical",
+    "difficultyReason": "Long glaciated volcano climb to 6,542 m, the highest peak in Bolivia.",
+    "summary": "Nevado Sajama is an extinct volcano and the highest mountain in Bolivia, in Sajama National Park.",
+    "normalRoute": {
+      "start": "Sajama village, via base camp and high camp",
+      "parking": "Sajama village",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "4-5 days",
+      "description": "The north-west ridge route climbs from base camp to a high camp at about 5,600 m, then up rock and ice slopes to the broad summit."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "The dry season, May to September, is the climbing season.",
+    "hazards": [
+      "Altitude",
+      "Ice slopes",
+      "Strong winds"
+    ],
+    "nearestTown": "Sajama"
+  }
+}

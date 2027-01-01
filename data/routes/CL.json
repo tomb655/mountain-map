@@ -1,0 +1,2285 @@
+{
+  "_meta": {
+    "generated": "2027-01-01",
+    "method": "Cheapest route on OpenStreetMap paths (weighted for SAC grade) from the summit to the nearest road open to cars, lift station or railway station; out and back. Ascent from Copernicus DEM GLO-90 with the surveyed summit height.",
+    "attribution": "© OpenStreetMap contributors (ODbL); Copernicus DEM GLO-90 (© DLR, Airbus; EU/ESA)"
+  },
+  "CL-osm96183752": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm96186036": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm1272284666": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm365136307": {
+    "status": "ok",
+    "oneWayKm": 9.7,
+    "distanceKm": 19.4,
+    "ascentM": 2113,
+    "startElevationM": 4626,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -24.77382,
+      "lon": -68.46984
+    },
+    "offPathM": 1203,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Socompa",
+      "place": "hamlet",
+      "km": 38.9
+    }
+  },
+  "CL-osm3505286932": {
+    "status": "ok",
+    "oneWayKm": 11.8,
+    "distanceKm": 23.6,
+    "ascentM": 735,
+    "startElevationM": 4626,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -24.77382,
+      "lon": -68.46984
+    },
+    "offPathM": 1494,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": null
+  },
+  "CL-osm96186394": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm14023672851": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm1004555938": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm1272284652": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm353184772": {
+    "status": "ok",
+    "oneWayKm": 15.15,
+    "distanceKm": 30.3,
+    "ascentM": 2072,
+    "startElevationM": 4590,
+    "start": {
+      "kind": "road",
+      "name": "Ruta 11 CH",
+      "parking": "",
+      "lat": -18.23054,
+      "lon": -69.18629
+    },
+    "offPathM": 469,
+    "gapsM": 5,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ajata",
+      "place": "hamlet",
+      "km": 8.9
+    }
+  },
+  "CL-osm353183650": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Caquena",
+      "place": "hamlet",
+      "km": 11.1
+    }
+  },
+  "CL-osm3062218115": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Socompa",
+      "place": "hamlet",
+      "km": 37.4
+    }
+  },
+  "CL-osm96188783": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm96185770": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm1362088707": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "El Yeso - Alto Maipo",
+      "place": "hamlet",
+      "km": 34.7
+    }
+  },
+  "CL-osm1263568645": {
+    "status": "ok",
+    "oneWayKm": 20.64,
+    "distanceKm": 41.3,
+    "ascentM": 1984,
+    "startElevationM": 4365,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -21.10982,
+      "lon": -68.48137
+    },
+    "offPathM": 20,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Amincha",
+      "place": "hamlet",
+      "km": 13.5
+    }
+  },
+  "CL-osm550428875": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Malaguin",
+      "place": "hamlet",
+      "km": 36.4
+    }
+  },
+  "CL-osm96190149": {
+    "status": "ok",
+    "oneWayKm": 15.29,
+    "distanceKm": 30.6,
+    "ascentM": 2587,
+    "startElevationM": 3685,
+    "start": {
+      "kind": "road",
+      "name": "Camino El Carmen",
+      "parking": "",
+      "lat": -29.93331,
+      "lon": -69.97989
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Cancha de Esquí",
+      "place": "hamlet",
+      "km": 15.4
+    }
+  },
+  "CL-osm1273045192": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm3062141660": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Estación San Pedro",
+      "place": "hamlet",
+      "km": 16.8
+    }
+  },
+  "CL-osm1263568764": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ascotán",
+      "place": "hamlet",
+      "km": 19.1
+    }
+  },
+  "CL-osm1272284584": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm14012900726": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Campamento El Volcán - Alto Maipo",
+      "place": "hamlet",
+      "km": 15.2
+    }
+  },
+  "CL-osm14003648262": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Campamento El Volcán - Alto Maipo",
+      "place": "hamlet",
+      "km": 11.9
+    }
+  },
+  "CL-osm353185492": {
+    "status": "ok",
+    "oneWayKm": 17.86,
+    "distanceKm": 35.7,
+    "ascentM": 1668,
+    "startElevationM": 4436,
+    "start": {
+      "kind": "road",
+      "name": "Camino Chiriguaylla",
+      "parking": "",
+      "lat": -18.36013,
+      "lon": -69.17733
+    },
+    "offPathM": 1351,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Guallatire",
+      "place": "hamlet",
+      "km": 10.9
+    }
+  },
+  "CL-osm96306766": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Estancia Caranguillas",
+      "place": "hamlet",
+      "km": 14.5
+    }
+  },
+  "CL-osm3362584081": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Río Blanco",
+      "place": "village",
+      "km": 31
+    }
+  },
+  "CL-osm4877617449": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Mina Los Bronces",
+      "place": "hamlet",
+      "km": 20.8
+    }
+  },
+  "CL-osm4877617222": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Mina Los Bronces",
+      "place": "hamlet",
+      "km": 21.4
+    }
+  },
+  "CL-osm1272284605": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm1272284669": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm96184700": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm506452133": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm96307640": {
+    "status": "ok",
+    "oneWayKm": 19.89,
+    "distanceKm": 39.8,
+    "ascentM": 1834,
+    "startElevationM": 4436,
+    "start": {
+      "kind": "road",
+      "name": "Camino Chiriguaylla",
+      "parking": "",
+      "lat": -18.36013,
+      "lon": -69.17733
+    },
+    "offPathM": 43,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Complejo Aduanero Chungará",
+      "place": "hamlet",
+      "km": 14.8
+    }
+  },
+  "CL-osm1272426508": {
+    "status": "ok",
+    "oneWayKm": 18.56,
+    "distanceKm": 37.1,
+    "ascentM": 2103,
+    "startElevationM": 4002,
+    "start": {
+      "kind": "road",
+      "name": "Ruta C-607",
+      "parking": "",
+      "lat": -27.20509,
+      "lon": -69.01392
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": null
+  },
+  "CL-osm365136344": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Socompa",
+      "place": "hamlet",
+      "km": 7.6
+    }
+  },
+  "CL-osm1005539035": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Toconao",
+      "place": "village",
+      "km": 41.3
+    }
+  },
+  "CL-osm1005539032": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Toconao",
+      "place": "village",
+      "km": 37.3
+    }
+  },
+  "CL-osm4556378332": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Atacama Large Millimeter/submillimeter Array",
+      "place": "hamlet",
+      "km": 21.5
+    }
+  },
+  "CL-osm1272284656": {
+    "status": "ok",
+    "oneWayKm": 7.62,
+    "distanceKm": 15.2,
+    "ascentM": 1640,
+    "startElevationM": 4390,
+    "start": {
+      "kind": "road",
+      "name": "Ruta 31 CH",
+      "parking": "",
+      "lat": -27.02811,
+      "lon": -68.88299
+    },
+    "offPathM": 47,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": null
+  },
+  "CL-osm1273663724": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Socompa",
+      "place": "hamlet",
+      "km": 26.3
+    }
+  },
+  "CL-osm1263568671": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Cebollar",
+      "place": "hamlet",
+      "km": 18.8
+    }
+  },
+  "CL-osm2517710632": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "El Yeso - Alto Maipo",
+      "place": "hamlet",
+      "km": 30
+    }
+  },
+  "CL-osm469614811": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "El Yeso - Alto Maipo",
+      "place": "hamlet",
+      "km": 25.4
+    }
+  },
+  "CL-osm1273045124": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm4121598817": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Las Cuevas",
+      "place": "village",
+      "km": 49.5
+    }
+  },
+  "CL-osm4121345424": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Valle Nevado",
+      "place": "hamlet",
+      "km": 29.4
+    }
+  },
+  "CL-osm503606785": {
+    "status": "ok",
+    "oneWayKm": 16.56,
+    "distanceKm": 33.1,
+    "ascentM": 1896,
+    "startElevationM": 4322,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -17.69711,
+      "lon": -69.71548
+    },
+    "offPathM": 953,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Pamputa",
+      "place": "hamlet",
+      "km": 7.7
+    }
+  },
+  "CL-osm96306220": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Sillajhuay",
+      "place": "hamlet",
+      "km": 6.2
+    }
+  },
+  "CL-osm96305579": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Sillajhuay",
+      "place": "hamlet",
+      "km": 4.9
+    }
+  },
+  "CL-osm96304718": {
+    "status": "ok",
+    "oneWayKm": 0.91,
+    "distanceKm": 1.8,
+    "ascentM": 299,
+    "startElevationM": 5672,
+    "start": {
+      "kind": "road",
+      "name": "Acceso a Volcán Sairecabur",
+      "parking": "",
+      "lat": -22.72487,
+      "lon": -67.88782
+    },
+    "offPathM": 203,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Estancia Río Blanco",
+      "place": "hamlet",
+      "km": 12.2
+    }
+  },
+  "CL-osm3362586497": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Río Blanco",
+      "place": "village",
+      "km": 25.3
+    }
+  },
+  "CL-osm96184120": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm1273663707": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Socompa",
+      "place": "hamlet",
+      "km": 29.5
+    }
+  },
+  "CL-osm1263568494": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Cebollar",
+      "place": "hamlet",
+      "km": 13.8
+    }
+  },
+  "CL-osm4031060155": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Cupo",
+      "place": "hamlet",
+      "km": 10.8
+    }
+  },
+  "CL-osm480539389": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Aguas Ricas",
+      "place": "hamlet",
+      "km": 37.2
+    }
+  },
+  "CL-osm1005539019": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Talabre",
+      "place": "hamlet",
+      "km": 22
+    }
+  },
+  "CL-osm1273045194": {
+    "status": "ok",
+    "oneWayKm": 28.83,
+    "distanceKm": 57.7,
+    "ascentM": 2368,
+    "startElevationM": 3888,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -26.51031,
+      "lon": -68.89639
+    },
+    "offPathM": 4,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": null
+  },
+  "CL-osm96305003": {
+    "status": "ok",
+    "oneWayKm": 3.92,
+    "distanceKm": 7.8,
+    "ascentM": 1305,
+    "startElevationM": 4615,
+    "start": {
+      "kind": "road",
+      "name": "Acceso al Volcan Licancabur",
+      "parking": "",
+      "lat": -22.82868,
+      "lon": -67.85459
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Guatín",
+      "place": "hamlet",
+      "km": 21.1
+    }
+  },
+  "CL-osm2452851750": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Atacama Large Millimeter/submillimeter Array",
+      "place": "hamlet",
+      "km": 20.9
+    }
+  },
+  "CL-osm3445765575": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Campamento El Laco",
+      "place": "hamlet",
+      "km": 27.5
+    }
+  },
+  "CL-osm3445772311": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm1273045204": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm1273045195": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm1272284580": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm1272284618": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm96184721": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm535314679": {
+    "status": "ok",
+    "oneWayKm": 25.99,
+    "distanceKm": 52,
+    "ascentM": 1869,
+    "startElevationM": 4426,
+    "start": {
+      "kind": "road",
+      "name": "Ruta B-245",
+      "parking": "",
+      "lat": -22.61726,
+      "lon": -67.96023
+    },
+    "offPathM": 377,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Estancia Río Blanco",
+      "place": "hamlet",
+      "km": 9.2
+    }
+  },
+  "CL-osm353190536": {
+    "status": "ok",
+    "oneWayKm": 18.12,
+    "distanceKm": 36.2,
+    "ascentM": 1368,
+    "startElevationM": 4512,
+    "start": {
+      "kind": "road",
+      "name": "Camino Hito Cajón-Laguna Colorada",
+      "parking": "",
+      "lat": -22.70044,
+      "lon": -67.79304
+    },
+    "offPathM": 1001,
+    "gapsM": 64,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Estancia Río Blanco",
+      "place": "hamlet",
+      "km": 5.9
+    }
+  },
+  "CL-osm1273179100": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm96305350": {
+    "status": "ok",
+    "oneWayKm": 15.83,
+    "distanceKm": 31.7,
+    "ascentM": 2139,
+    "startElevationM": 3941,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -21.27262,
+      "lon": -68.23121
+    },
+    "offPathM": 764,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ollagüe",
+      "place": "village",
+      "km": 5.9
+    }
+  },
+  "CL-osm1272302335": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm1272254974": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "El Torín",
+      "place": "hamlet",
+      "km": 18.3
+    }
+  },
+  "CL-osm3039971814": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Putre",
+      "place": "town",
+      "km": 10.8
+    }
+  },
+  "CL-osm3062141656": {
+    "status": "ok",
+    "oneWayKm": 18.45,
+    "distanceKm": 36.9,
+    "ascentM": 2010,
+    "startElevationM": 3913,
+    "start": {
+      "kind": "road",
+      "name": "Ruta 21 CH",
+      "parking": "",
+      "lat": -21.73548,
+      "lon": -68.2832
+    },
+    "offPathM": 576,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ascotán",
+      "place": "hamlet",
+      "km": 7.5
+    }
+  },
+  "CL-osm6797617931": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm1272284556": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm1263568343": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Estancia Río Blanco",
+      "place": "hamlet",
+      "km": 23.2
+    }
+  },
+  "CL-osm1273045136": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm1263568684": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Estancia Seccicha",
+      "place": "hamlet",
+      "km": 7.6
+    }
+  },
+  "CL-osm9493108890": {
+    "status": "ok",
+    "oneWayKm": 4.2,
+    "distanceKm": 8.4,
+    "ascentM": 492,
+    "startElevationM": 5214,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -20.94207,
+      "lon": -68.46302
+    },
+    "offPathM": 676,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Estancia Seccicha",
+      "place": "hamlet",
+      "km": 9.2
+    }
+  },
+  "CL-osm96183244": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Junta de Valeriano",
+      "place": "hamlet",
+      "km": 29.5
+    }
+  },
+  "CL-osm3445765573": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Peñaloza",
+      "place": "hamlet",
+      "km": 12.8
+    }
+  },
+  "CL-osm3445765574": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Peñaloza",
+      "place": "hamlet",
+      "km": 18.7
+    }
+  },
+  "CL-osm503606790": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Charicagua",
+      "place": "hamlet",
+      "km": 9.8
+    }
+  },
+  "CL-osm493064873": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Lupe",
+      "place": "hamlet",
+      "km": 11.6
+    }
+  },
+  "CL-osm493064849": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Lirima",
+      "place": "hamlet",
+      "km": 10
+    }
+  },
+  "CL-osm493064870": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Lupe",
+      "place": "hamlet",
+      "km": 11.4
+    }
+  },
+  "CL-osm3060360711": {
+    "status": "ok",
+    "oneWayKm": 20.34,
+    "distanceKm": 40.7,
+    "ascentM": 1520,
+    "startElevationM": 4426,
+    "start": {
+      "kind": "road",
+      "name": "Ruta B-245",
+      "parking": "",
+      "lat": -22.61726,
+      "lon": -67.96023
+    },
+    "offPathM": 1174,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Estancia Río Blanco",
+      "place": "hamlet",
+      "km": 7.3
+    }
+  },
+  "CL-osm535314814": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Estancia Río Blanco",
+      "place": "hamlet",
+      "km": 8.4
+    }
+  },
+  "CL-osm506452027": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm635596541": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Castilluma",
+      "place": "hamlet",
+      "km": 15.2
+    }
+  },
+  "CL-osm3060369877": {
+    "status": "no-start",
+    "offPathM": 1461,
+    "nearestPlace": null
+  },
+  "CL-osm506452016": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm3060360710": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Estancia Río Blanco",
+      "place": "hamlet",
+      "km": 11.8
+    }
+  },
+  "CL-osm3060369868": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Inacaliri",
+      "place": "hamlet",
+      "km": 13.3
+    }
+  },
+  "CL-osm1263568188": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Cebollar",
+      "place": "hamlet",
+      "km": 13.7
+    }
+  },
+  "CL-osm3062141653": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Cebollar",
+      "place": "hamlet",
+      "km": 17.2
+    }
+  },
+  "CL-osm3062141651": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Cebollar",
+      "place": "hamlet",
+      "km": 18.2
+    }
+  },
+  "CL-osm1005695657": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Atacama Large Millimeter/submillimeter Array",
+      "place": "hamlet",
+      "km": 6.6
+    }
+  },
+  "CL-osm1607414761": {
+    "status": "ok",
+    "oneWayKm": 15.38,
+    "distanceKm": 30.8,
+    "ascentM": 1691,
+    "startElevationM": 4079,
+    "start": {
+      "kind": "road",
+      "name": "Ruta B-145",
+      "parking": "",
+      "lat": -22.07117,
+      "lon": -68.06689
+    },
+    "offPathM": 1220,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Inacaliri",
+      "place": "hamlet",
+      "km": 10.9
+    }
+  },
+  "CL-osm9823103751": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Campamento El Laco",
+      "place": "hamlet",
+      "km": 12.6
+    }
+  },
+  "CL-osm96304728": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ascotán",
+      "place": "hamlet",
+      "km": 16.5
+    }
+  },
+  "CL-osm96305028": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ascotán",
+      "place": "hamlet",
+      "km": 17.1
+    }
+  },
+  "CL-osm6797618186": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "El Torín",
+      "place": "hamlet",
+      "km": 22.2
+    }
+  },
+  "CL-osm2390480458": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm3445765572": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "San Francisco",
+      "place": "hamlet",
+      "km": 15
+    }
+  },
+  "CL-osm7844824297": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Cancha de Esquí",
+      "place": "hamlet",
+      "km": 13
+    }
+  },
+  "CL-osm13954964406": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Cancha de Esquí",
+      "place": "hamlet",
+      "km": 10.3
+    }
+  },
+  "CL-osm1263568802": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Cebollar",
+      "place": "hamlet",
+      "km": 21.7
+    }
+  },
+  "CL-osm1005695689": {
+    "status": "ok",
+    "oneWayKm": 18.13,
+    "distanceKm": 36.3,
+    "ascentM": 1121,
+    "startElevationM": 4964,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -22.96543,
+      "lon": -67.79417
+    },
+    "offPathM": 10,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Atacama Large Millimeter/submillimeter Array",
+      "place": "hamlet",
+      "km": 4.2
+    }
+  },
+  "CL-osm1009975243": {
+    "status": "ok",
+    "oneWayKm": 1.76,
+    "distanceKm": 3.5,
+    "ascentM": 413,
+    "startElevationM": 5191,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -22.95714,
+      "lon": -67.78296
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Atacama Large Millimeter/submillimeter Array",
+      "place": "hamlet",
+      "km": 8.8
+    }
+  },
+  "CL-osm3062141644": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Collaguasi",
+      "place": "hamlet",
+      "km": 23.3
+    }
+  },
+  "CL-osm6169595475": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Inacaliri",
+      "place": "hamlet",
+      "km": 5.1
+    }
+  },
+  "CL-osm96305932": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Atacama Large Millimeter/submillimeter Array",
+      "place": "hamlet",
+      "km": 23.5
+    }
+  },
+  "CL-osm1272040825": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "El Tránsito",
+      "place": "village",
+      "km": 53.9
+    }
+  },
+  "CL-osm1474029229": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Santa Rosa",
+      "place": "hamlet",
+      "km": 19.8
+    }
+  },
+  "CL-osm1300337012": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Socompa",
+      "place": "hamlet",
+      "km": 26.5
+    }
+  },
+  "CL-osm1300335806": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Socompa",
+      "place": "hamlet",
+      "km": 15.4
+    }
+  },
+  "CL-osm9506041070": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Socompa",
+      "place": "hamlet",
+      "km": 22.3
+    }
+  },
+  "CL-osm4121598794": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Río Blanco",
+      "place": "village",
+      "km": 25.3
+    }
+  },
+  "CL-osm4192266216": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Río Blanco",
+      "place": "village",
+      "km": 19.3
+    }
+  },
+  "CL-osm4085604599": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Toconce",
+      "place": "hamlet",
+      "km": 22.6
+    }
+  },
+  "CL-osm4084234626": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Inacaliri",
+      "place": "hamlet",
+      "km": 16.9
+    }
+  },
+  "CL-osm96183913": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Campamento El Laco",
+      "place": "hamlet",
+      "km": 25.8
+    }
+  },
+  "CL-osm1005286146": {
+    "status": "ok",
+    "oneWayKm": 17.22,
+    "distanceKm": 34.4,
+    "ascentM": 1362,
+    "startElevationM": 4357,
+    "start": {
+      "kind": "road",
+      "name": "Ruta B-357",
+      "parking": "",
+      "lat": -23.5031,
+      "lon": -67.70848
+    },
+    "offPathM": 130,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Talabre",
+      "place": "hamlet",
+      "km": 16.6
+    }
+  },
+  "CL-osm635692545": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Castilluma",
+      "place": "hamlet",
+      "km": 9
+    }
+  },
+  "CL-osm737607793": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ascotán",
+      "place": "hamlet",
+      "km": 23.4
+    }
+  },
+  "CL-osm6797618400": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "La Plata",
+      "place": "hamlet",
+      "km": 24.9
+    }
+  },
+  "CL-osm3062141658": {
+    "status": "ok",
+    "oneWayKm": 17.49,
+    "distanceKm": 35,
+    "ascentM": 1581,
+    "startElevationM": 4093,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -21.90994,
+      "lon": -68.23088
+    },
+    "offPathM": 1211,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ascotán",
+      "place": "hamlet",
+      "km": 13.9
+    }
+  },
+  "CL-osm3062141659": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ascotán",
+      "place": "hamlet",
+      "km": 15.7
+    }
+  },
+  "CL-osm4556377716": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm4556377721": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm4556377776": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm6446636812": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Pisco Elqui",
+      "place": "village",
+      "km": 45.4
+    }
+  },
+  "CL-osm635692623": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Parcohaylla",
+      "place": "hamlet",
+      "km": 7.7
+    }
+  },
+  "CL-osm3365763841": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Chinchillani",
+      "place": "hamlet",
+      "km": 6.4
+    }
+  },
+  "CL-osm1273018859": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm6797618394": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "El Torín",
+      "place": "hamlet",
+      "km": 28.3
+    }
+  },
+  "CL-osm1027907528": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Atacama Large Millimeter/submillimeter Array",
+      "place": "hamlet",
+      "km": 18.2
+    }
+  },
+  "CL-osm4556378347": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Atacama Large Millimeter/submillimeter Array",
+      "place": "hamlet",
+      "km": 17.9
+    }
+  },
+  "CL-osm2626281702": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Caamaña",
+      "place": "hamlet",
+      "km": 7.9
+    }
+  },
+  "CL-osm506448386": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm6797616670": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Chollay",
+      "place": "hamlet",
+      "km": 27.9
+    }
+  },
+  "CL-osm1273007146": {
+    "status": "ok",
+    "oneWayKm": 2.64,
+    "distanceKm": 5.3,
+    "ascentM": 928,
+    "startElevationM": 4580,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -27.77024,
+      "lon": -69.33736
+    },
+    "offPathM": 1341,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": null
+  },
+  "CL-osm8908368977": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Lo Valdés",
+      "place": "hamlet",
+      "km": 23.5
+    }
+  },
+  "CL-osm10262110074": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm1005695671": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Atacama Large Millimeter/submillimeter Array",
+      "place": "hamlet",
+      "km": 10.3
+    }
+  },
+  "CL-osm4602226543": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm4564110597": {
+    "status": "ok",
+    "oneWayKm": 1.26,
+    "distanceKm": 2.5,
+    "ascentM": 523,
+    "startElevationM": 4951,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -30.06262,
+      "lon": -69.93149
+    },
+    "offPathM": 1257,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Cancha de Esquí",
+      "place": "hamlet",
+      "km": 23.5
+    }
+  },
+  "CL-osm4564110596": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Cancha de Esquí",
+      "place": "hamlet",
+      "km": 26
+    }
+  },
+  "CL-osm11839636494": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Arojane",
+      "place": "hamlet",
+      "km": 7.5
+    }
+  },
+  "CL-osm9415232784": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ollagüe",
+      "place": "village",
+      "km": 34.3
+    }
+  },
+  "CL-osm339581430": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ollagüe",
+      "place": "village",
+      "km": 33.4
+    }
+  },
+  "CL-osm3445765570": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Talabre",
+      "place": "hamlet",
+      "km": 19.5
+    }
+  },
+  "CL-osm3445765569": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Talabre",
+      "place": "hamlet",
+      "km": 16.6
+    }
+  },
+  "CL-osm96185202": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm370752749": {
+    "status": "ok",
+    "oneWayKm": 11.53,
+    "distanceKm": 23.1,
+    "ascentM": 2059,
+    "startElevationM": 4028,
+    "start": {
+      "kind": "lift",
+      "name": "",
+      "parking": "",
+      "lat": -33.30279,
+      "lon": -70.25879
+    },
+    "offPathM": 39,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Mina Los Bronces",
+      "place": "hamlet",
+      "km": 12.1
+    }
+  },
+  "CL-osm96185123": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm7844343521": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "El Yeso - Alto Maipo",
+      "place": "hamlet",
+      "km": 9.7
+    }
+  },
+  "CL-osm506452625": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm3509657063": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm11733374245": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Parajalla Vilacollo",
+      "place": "hamlet",
+      "km": 8.2
+    }
+  },
+  "CL-osm1017973942": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Cosca",
+      "place": "hamlet",
+      "km": 7.5
+    }
+  },
+  "CL-osm339266939": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ancuaque",
+      "place": "hamlet",
+      "km": 5.8
+    }
+  },
+  "CL-osm3042817479": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Caamaña",
+      "place": "hamlet",
+      "km": 5.8
+    }
+  },
+  "CL-osm2626281699": {
+    "status": "ok",
+    "oneWayKm": 3.8,
+    "distanceKm": 7.6,
+    "ascentM": 640,
+    "startElevationM": 4720,
+    "start": {
+      "kind": "road",
+      "name": "Ruta A-129",
+      "parking": "",
+      "lat": -17.86076,
+      "lon": -69.46507
+    },
+    "offPathM": 1051,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Copatanca",
+      "place": "hamlet",
+      "km": 4.9
+    }
+  },
+  "CL-osm3042817478": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Copatanca",
+      "place": "hamlet",
+      "km": 3.1
+    }
+  },
+  "CL-osm1005695613": {
+    "status": "ok",
+    "oneWayKm": 16.37,
+    "distanceKm": 32.7,
+    "ascentM": 585,
+    "startElevationM": 4964,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -22.96543,
+      "lon": -67.79417
+    },
+    "offPathM": 1281,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Atacama Large Millimeter/submillimeter Array",
+      "place": "hamlet",
+      "km": 5.3
+    }
+  },
+  "CL-osm1005695626": {
+    "status": "ok",
+    "oneWayKm": 20.67,
+    "distanceKm": 41.3,
+    "ascentM": 1015,
+    "startElevationM": 4964,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -22.96543,
+      "lon": -67.79417
+    },
+    "offPathM": 867,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Atacama Large Millimeter/submillimeter Array",
+      "place": "hamlet",
+      "km": 8.8
+    }
+  },
+  "CL-osm4556378306": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm4556378198": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Campamento El Laco",
+      "place": "hamlet",
+      "km": 13.5
+    }
+  },
+  "CL-osm6175819792": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm7847499934": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ajata",
+      "place": "hamlet",
+      "km": 4.4
+    }
+  },
+  "CL-osm4121345486": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Valle Nevado",
+      "place": "hamlet",
+      "km": 25.1
+    }
+  },
+  "CL-osm6182114343": {
+    "status": "ok",
+    "oneWayKm": 14.53,
+    "distanceKm": 29.1,
+    "ascentM": 1183,
+    "startElevationM": 4295,
+    "start": {
+      "kind": "road",
+      "name": "Acceso Parque Llullaillaco",
+      "parking": "",
+      "lat": -24.49547,
+      "lon": -68.4607
+    },
+    "offPathM": 356,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Socompa",
+      "place": "hamlet",
+      "km": 10.6
+    }
+  },
+  "CL-osm5122673022": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Socompa",
+      "place": "hamlet",
+      "km": 4.7
+    }
+  },
+  "CL-osm4121803564": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Valle Nevado",
+      "place": "hamlet",
+      "km": 20.4
+    }
+  },
+  "CL-osm4121399808": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Valle Nevado",
+      "place": "hamlet",
+      "km": 24.5
+    }
+  },
+  "CL-osm13954871470": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Potrerillos",
+      "place": "hamlet",
+      "km": 34.7
+    }
+  },
+  "CL-osm4085704712": {
+    "status": "ok",
+    "oneWayKm": 8.57,
+    "distanceKm": 17.1,
+    "ascentM": 807,
+    "startElevationM": 4540,
+    "start": {
+      "kind": "road",
+      "name": "Ruta 23 CH",
+      "parking": "",
+      "lat": -23.84398,
+      "lon": -67.47276
+    },
+    "offPathM": 604,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Campamento El Laco",
+      "place": "hamlet",
+      "km": 4.8
+    }
+  },
+  "CL-osm506451997": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm506451996": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm1273007137": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm1273045159": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm4556378253": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Talabre",
+      "place": "hamlet",
+      "km": 19.8
+    }
+  },
+  "CL-osm4556378321": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Toconao",
+      "place": "village",
+      "km": 54.8
+    }
+  },
+  "CL-osm4556378316": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Toconao",
+      "place": "village",
+      "km": 56.6
+    }
+  },
+  "CL-osm339580861": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Estancia Lliscaya",
+      "place": "hamlet",
+      "km": 14.6
+    }
+  },
+  "CL-osm3062141648": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Cebollar",
+      "place": "hamlet",
+      "km": 15.3
+    }
+  },
+  "CL-osm4356781438": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Las Cuevas",
+      "place": "village",
+      "km": 54.9
+    }
+  },
+  "CL-osm13943880238": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Sewell",
+      "place": "village",
+      "km": 51.5
+    }
+  },
+  "CL-osm13940716348": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Guaillane",
+      "place": "hamlet",
+      "km": 11.4
+    }
+  },
+  "CL-osm506452019": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm7844343517": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "El Yeso - Alto Maipo",
+      "place": "hamlet",
+      "km": 5.3
+    }
+  },
+  "CL-osm4192266337": {
+    "status": "ok",
+    "oneWayKm": 12.71,
+    "distanceKm": 25.4,
+    "ascentM": 2867,
+    "startElevationM": 2461,
+    "start": {
+      "kind": "road",
+      "name": "Ruta E-781",
+      "parking": "",
+      "lat": -32.91583,
+      "lon": -70.09283
+    },
+    "offPathM": 63,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Las Cuevas",
+      "place": "village",
+      "km": 12.1
+    }
+  },
+  "CL-osm480527671": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "El Yeso - Alto Maipo",
+      "place": "hamlet",
+      "km": 23
+    }
+  },
+  "CL-osm4192289700": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Las Cuevas",
+      "place": "village",
+      "km": 16
+    }
+  },
+  "CL-osm3445765592": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm1495367284": {
+    "status": "ok",
+    "oneWayKm": 19.63,
+    "distanceKm": 39.3,
+    "ascentM": 1776,
+    "startElevationM": 3731,
+    "start": {
+      "kind": "road",
+      "name": "Camino a Abra de Napa",
+      "parking": "",
+      "lat": -20.53351,
+      "lon": -68.57017
+    },
+    "offPathM": 830,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Abra de Napa",
+      "place": "hamlet",
+      "km": 12.5
+    }
+  },
+  "CL-osm4556377775": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm13768670361": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "El Colorado",
+      "place": "hamlet",
+      "km": 22.5
+    }
+  },
+  "CL-osm13987644550": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "El Corral",
+      "place": "hamlet",
+      "km": 14.2
+    }
+  },
+  "CL-osm4556377800": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm4556377791": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm353188093": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Campamento Pioneros",
+      "place": "hamlet",
+      "km": 11.6
+    }
+  },
+  "CL-osm1495367303": {
+    "status": "ok",
+    "oneWayKm": 7.66,
+    "distanceKm": 15.3,
+    "ascentM": 1029,
+    "startElevationM": 4134,
+    "start": {
+      "kind": "road",
+      "name": "RN5:San Pedro de Quemes-Hito LX La Laguna",
+      "parking": "",
+      "lat": -20.77042,
+      "lon": -68.50645
+    },
+    "offPathM": 1404,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Campamento Pioneros",
+      "place": "hamlet",
+      "km": 13.9
+    }
+  },
+  "CL-osm14050515950": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Estancia Llocuoma",
+      "place": "hamlet",
+      "km": 10.2
+    }
+  },
+  "CL-osm506446417": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm1495367459": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Collacagua",
+      "place": "hamlet",
+      "km": 13
+    }
+  },
+  "CL-osm370753032": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Mina Los Bronces",
+      "place": "hamlet",
+      "km": 6.1
+    }
+  },
+  "CL-osm2025154069": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Calacalani",
+      "place": "hamlet",
+      "km": 6.3
+    }
+  },
+  "CL-osm503606796": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ayro",
+      "place": "hamlet",
+      "km": 5.2
+    }
+  },
+  "CL-osm6797617789": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Las Cuevas",
+      "place": "village",
+      "km": 27.3
+    }
+  },
+  "CL-osm4207975001": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Las Cuevas",
+      "place": "village",
+      "km": 27.6
+    }
+  },
+  "CL-osm7822483648": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Las Leñas",
+      "place": "hamlet",
+      "km": 25
+    }
+  },
+  "CL-osm6797617809": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Pisco Elqui",
+      "place": "village",
+      "km": 51.7
+    }
+  },
+  "CL-osm4564102716": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Pisco Elqui",
+      "place": "village",
+      "km": 54.7
+    }
+  },
+  "CL-osm4556378009": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Atacama Large Millimeter/submillimeter Array",
+      "place": "hamlet",
+      "km": 34.4
+    }
+  },
+  "CL-osm493041579": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Coipoma",
+      "place": "hamlet",
+      "km": 7.1
+    }
+  },
+  "CL-osm452866158": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Abra de Napa",
+      "place": "hamlet",
+      "km": 9.3
+    }
+  },
+  "CL-osm4556378329": {
+    "status": "ok",
+    "oneWayKm": 22.09,
+    "distanceKm": 44.2,
+    "ascentM": 654,
+    "startElevationM": 4547,
+    "start": {
+      "kind": "road",
+      "name": "Ruta 27 CH",
+      "parking": "",
+      "lat": -23.12234,
+      "lon": -67.53314
+    },
+    "offPathM": 1330,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Toconao",
+      "place": "village",
+      "km": 43.9
+    }
+  },
+  "CL-osm339581450": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ollagüe",
+      "place": "village",
+      "km": 27.3
+    }
+  },
+  "CL-osm1273032260": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm1495367476": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Collacagua",
+      "place": "hamlet",
+      "km": 15.4
+    }
+  },
+  "CL-osm339581387": {
+    "status": "ok",
+    "oneWayKm": 8.91,
+    "distanceKm": 17.8,
+    "ascentM": 927,
+    "startElevationM": 4206,
+    "start": {
+      "kind": "road",
+      "name": "Ruta Andina",
+      "parking": "",
+      "lat": -20.90548,
+      "lon": -68.58393
+    },
+    "offPathM": 26,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ujina",
+      "place": "hamlet",
+      "km": 7.9
+    }
+  },
+  "CL-osm4556378187": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm1495367288": {
+    "status": "ok",
+    "oneWayKm": 14.81,
+    "distanceKm": 29.6,
+    "ascentM": 1312,
+    "startElevationM": 3807,
+    "start": {
+      "kind": "road",
+      "name": "Ruta A-971",
+      "parking": "",
+      "lat": -20.68837,
+      "lon": -68.63552
+    },
+    "offPathM": 1260,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Campamento Pioneros",
+      "place": "hamlet",
+      "km": 18.6
+    }
+  },
+  "CL-osm11678488486": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Guasco Salinas",
+      "place": "hamlet",
+      "km": 18
+    }
+  },
+  "CL-osm2626885261": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Parinacota",
+      "place": "hamlet",
+      "km": 5.4
+    }
+  },
+  "CL-osm3445772302": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "El Salvador",
+      "place": "town",
+      "km": 47.8
+    }
+  },
+  "CL-osm1272455523": {
+    "status": "ok",
+    "oneWayKm": 7.21,
+    "distanceKm": 14.4,
+    "ascentM": 1299,
+    "startElevationM": 3774,
+    "start": {
+      "kind": "road",
+      "name": "Ruta C-601",
+      "parking": "",
+      "lat": -27.08921,
+      "lon": -69.1835
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": null
+  },
+  "CL-osm9506041076": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm4556378141": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Campamento El Laco",
+      "place": "hamlet",
+      "km": 17.1
+    }
+  },
+  "CL-osm4556378260": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Toconao",
+      "place": "village",
+      "km": 57.3
+    }
+  },
+  "CL-osm4121594680": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Mina Los Bronces",
+      "place": "hamlet",
+      "km": 12.8
+    }
+  },
+  "CL-osm13542072795": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm506451985": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm506451984": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "CL-osm96305466": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Collacagua",
+      "place": "hamlet",
+      "km": 8.3
+    }
+  },
+  "CL-osm1005695687": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Atacama Large Millimeter/submillimeter Array",
+      "place": "hamlet",
+      "km": 9.9
+    }
+  },
+  "CL-osm6797616019": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Cuncumén",
+      "place": "village",
+      "km": 30
+    }
+  },
+  "CL-osm8902887293": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "El Azufre",
+      "place": "hamlet",
+      "km": 24.3
+    }
+  },
+  "CL-osm4098115068": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Inacaliri",
+      "place": "hamlet",
+      "km": 15.9
+    }
+  }
+}
