@@ -424,14 +424,14 @@ function updateResults() {
       const c = configByIso.get(h.iso)!;
       li.innerHTML =
         `<span class="cty" aria-hidden="true">⛰</span>` +
-        `<span class="name">${esc(h.name)}<span class="where">Country: ${esc(ruleText(c))}</span></span>`;
+        `<span class="name">${esc(h.name)}<span class="sr-only">, </span><span class="where">Country: ${esc(ruleText(c))}</span></span>`;
     } else {
       const m = h.row;
       const country = configByIso.get(m.iso)?.name ?? m.iso;
       li.innerHTML =
         `<span class="dot ${m.difficulty ?? "none"}" aria-hidden="true"></span>` +
-        `<span class="name">${esc(m.name)}<span class="where">${esc(m.region ? `${m.region}, ${country}` : country)}</span></span>` +
-        `<span class="meta">${height(m.heightM, m.heightFt)}<span class="df">${m.difficulty ? DIFFICULTY_NAME[m.difficulty] : "Not rated"}</span></span>`;
+        `<span class="name">${esc(m.name)}<span class="sr-only">, </span><span class="where">${esc(m.region ? `${m.region}, ${country}` : country)}</span></span>` +
+        `<span class="sr-only">, </span><span class="meta">${height(m.heightM, m.heightFt)}<span class="sr-only">, </span><span class="df">${m.difficulty ? DIFFICULTY_NAME[m.difficulty] : "Not rated"}</span></span>`;
     }
     li.addEventListener("mousedown", (e) => {
       e.preventDefault();
@@ -530,7 +530,7 @@ initList({
     syncUrl("push");
   },
   getBounds: () => (currentIso ? map.getBounds() : null),
-  extraRow: (m) => (isClimbed(m.id) ? `<span class="tick" title="Climbed" aria-label="Climbed">✓</span>` : ""),
+  extraRow: (m) => (isClimbed(m.id) ? `<span class="tick" title="Climbed" aria-hidden="true">✓</span><span class="sr-only">, climbed</span>` : ""),
 });
 map.on("moveend", () => {
   if (currentIso) refreshList();
@@ -622,8 +622,8 @@ function nearbySection(m: Mountain): string {
         return (
           `<li><button type="button" data-goto="${esc(p.id)}">` +
           `<span class="swatch ${d}${est ? " est-swatch" : ""}" aria-hidden="true"></span>` +
-          `<span class="nm">${esc(p.name)}<span class="df">${p.difficulty ? DIFFICULTY_NAME[p.difficulty] : "Not rated"}${isClimbed(p.id) ? ", climbed" : ""}</span></span>` +
-          `<span class="ht">${height(p.heightM, p.heightFt)}<span class="df">${distance(km)} away</span></span>` +
+          `<span class="nm">${esc(p.name)}<span class="sr-only">, </span><span class="df">${p.difficulty ? DIFFICULTY_NAME[p.difficulty] : "Not rated"}${isClimbed(p.id) ? ", climbed" : ""}</span></span>` +
+          `<span class="sr-only">, </span><span class="ht">${height(p.heightM, p.heightFt)}<span class="sr-only">, </span><span class="df">${distance(km)} away</span></span>` +
           `</button></li>`
         );
       })
@@ -897,7 +897,7 @@ function renderCountries() {
     .map((area, gi) => {
       const items = groups.get(area)!.sort((a, b) => a.name.localeCompare(b.name));
       return (
-        `<h3 id="area-${gi}">${esc(area)} <span>${items.length}</span></h3><ul aria-labelledby="area-${gi}">` +
+        `<h3 id="area-${gi}">${esc(area)} <span>${items.length}<span class="sr-only"> ${items.length === 1 ? "country" : "countries"}</span></span></h3><ul aria-labelledby="area-${gi}">` +
         items
           .map((c) => {
             const count = mountainsByIso.get(c.iso)?.length ?? c.peakCount;
@@ -905,9 +905,9 @@ function renderCountries() {
             const bits = [count != null ? `${n(count)} ${c.groupName ?? "peaks"}` : "", ruleText(c)].filter(Boolean).join(", ");
             return (
               `<li><button type="button" data-iso="${esc(c.iso)}">` +
-              `<span class="cn">${esc(c.name)}</span>` +
+              `<span class="cn">${esc(c.name)}</span><span class="sr-only">, </span>` +
               `<span class="cr">${esc(bits)}</span>` +
-              (done ? `<span class="cd">✓ ${n(done)} climbed</span>` : "") +
+              (done ? `<span class="sr-only">, </span><span class="cd"><span aria-hidden="true">✓ </span>${n(done)} climbed</span>` : "") +
               `</button></li>`
             );
           })

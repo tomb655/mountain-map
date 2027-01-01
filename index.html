@@ -13,10 +13,10 @@
     <a class="skip" href="#map">Skip to map</a>
 
     <header id="toolbar">
-      <h1 class="brand">⛰ Mountain Map</h1>
-      <button id="back" type="button">← Back to world</button>
+      <h1 class="brand"><span aria-hidden="true">⛰ </span>Mountain Map</h1>
+      <button id="back" type="button"><span aria-hidden="true">← </span>Back to world</button>
       <div class="search-wrap">
-        <input id="search" type="search" placeholder="Search mountains…" autocomplete="off" aria-label="Search mountain names" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results" />
+        <input id="search" type="search" placeholder="Search mountains…" autocomplete="off" aria-label="Search mountains and countries" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results" />
         <ul id="search-results" role="listbox" aria-label="Matching mountains" hidden></ul>
       </div>
       <button id="list-btn" type="button" aria-expanded="false" aria-controls="list">List</button>
@@ -96,7 +96,7 @@
       </div>
       <p id="list-count" aria-live="polite"></p>
       <p id="list-keys" class="sr-only">One Tab stop: use the up and down arrow keys, Home and End to move through the peaks, and Enter to open one.</p>
-      <ul id="list-items" aria-describedby="list-keys"></ul>
+      <ul id="list-items" aria-label="Peaks" aria-describedby="list-keys"></ul>
     </section>
 
     <nav id="countries" aria-labelledby="countries-title">
