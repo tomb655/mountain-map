@@ -1224,7 +1224,12 @@
     }
   },
   "ES-osm652132556": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Panticosa",
+      "place": "village",
+      "km": 9.4
+    }
   },
   "ES-osm1250036668": {
     "status": "ok",
@@ -3166,7 +3171,12 @@
     }
   },
   "ES-osm1250021606": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Laspaúles",
+      "place": "village",
+      "km": 6.4
+    }
   },
   "ES-osm1400940495": {
     "status": "ok",

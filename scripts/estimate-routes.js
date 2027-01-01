@@ -133,10 +133,15 @@ async function main() {
     const elements = [...byId.values()];
     const g = buildGraph(elements);
     process.stdout.write(`${g.lat.length} nodes `);
+    const nearestPlaceTo = (lat, lon) => {
+      const byDist = g.places.map((q) => ({ ...q, d: distM(q.lat, q.lon, lat, lon) })).sort((x, y) => x.d - y.d);
+      const p = byDist.find((q) => q.place !== "hamlet") ?? byDist[0];
+      return p ? { name: p.name, place: p.place, km: +(p.d / 1000).toFixed(1) } : null;
+    };
     for (const m of ms) {
       const snap = g.nearest(m.lat, m.lon, MAX_SNAP_M, g.reachesStart);
       if (!snap) {
-        out[m.id] = { status: "no-path" };
+        out[m.id] = { status: "no-path", nearestPlace: nearestPlaceTo(m.lat, m.lon) };
         failed++;
         continue;
       }
@@ -161,7 +166,7 @@ async function main() {
       }
       const route = cheapestRoute(g, snap.node, skip) ?? cheapestRoute(g, snap.node);
       if (!route) {
-        out[m.id] = { status: "no-start", offPathM: Math.round(snap.d) };
+        out[m.id] = { status: "no-start", offPathM: Math.round(snap.d), nearestPlace: nearestPlaceTo(m.lat, m.lon) };
         failed++;
         continue;
       }
@@ -217,11 +222,8 @@ async function main() {
           startName = e ? e.name : "";
         }
       }
-      // Nearest village, town or city; a hamlet only when none is loaded (Norway).
-      const byDist = g.places
-        .map((q) => ({ ...q, d: distM(q.lat, q.lon, g.lat[startNode], g.lon[startNode]) }))
-        .sort((x, y) => x.d - y.d);
-      const place = byDist.find((q) => q.place !== "hamlet") ?? byDist[0];
+      // Nearest village, town or city to the start; a hamlet only when none is loaded (Norway).
+      const place = nearestPlaceTo(g.lat[startNode], g.lon[startNode]);
       out[m.id] = {
         status: "ok",
         oneWayKm: +(lengthM / 1000).toFixed(2),
@@ -233,7 +235,7 @@ async function main() {
         gapsM: Math.round(bridgedM),
         maxSac,
         viaFerrata,
-        nearestPlace: place ? { name: place.name, place: place.place, km: +(place.d / 1000).toFixed(1) } : null,
+        nearestPlace: place,
       };
       done++;
     }

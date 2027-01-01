@@ -3243,7 +3243,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Täsch",
     "links": [
       {
         "label": "Wikipedia",
@@ -3471,7 +3471,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "La Forclaz VS",
     "links": [
       {
         "label": "Wikipedia",
@@ -3622,7 +3622,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Grindelwald",
     "links": [
       {
         "label": "Wikipedia",
@@ -4085,7 +4085,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Grindelwald",
     "links": [
       {
         "label": "Wikipedia",
@@ -4157,7 +4157,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Fieschertal",
     "links": [
       {
         "label": "Wikipedia",
@@ -4544,7 +4544,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "La Fouly",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -4616,7 +4616,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Fieschertal",
     "links": [
       {
         "label": "Wikipedia",
@@ -4731,16 +4731,16 @@
     "lat": 46.370804,
     "lon": 9.918187,
     "region": "Bernina Range",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Crast' Agüzza is a 3,872 m peak in the Bernina Range, with about 179 m of prominence.",
+    "difficulty": "technical",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T6 (difficult alpine hiking) on the SAC scale: climbing and glacier skills needed.",
+    "summary": "Crast' Agüzza is a 3,872 m peak in the Bernina Range, with about 179 m of prominence. The nearest village to the start of its shortest mapped route is Surlej.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Via Val Roseg, near Surlej",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 23,
+      "ascentM": 2840,
+      "typicalHours": "9.5-12",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,860 m over 11.7 km from Via Val Roseg, near Surlej to the summit; the last 300 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -4761,13 +4761,14 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early",
-      "Glaciers and crevasses on some approaches above about 3,000 m"
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Surlej",
     "links": [
       {
         "label": "Wikipedia",
@@ -4784,6 +4785,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Via Val Roseg, near Surlej, out and back",
     "gearNeeded": [
       "helmet",
       "crampons",
@@ -4913,7 +4920,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Fieschertal",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -5064,7 +5071,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Fieschertal",
     "links": [
       {
         "label": "Wikipedia",
@@ -5294,7 +5301,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Bourg-Saint-Pierre",
     "links": [
       {
         "label": "Wikipedia",
@@ -5366,7 +5373,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Belalp",
     "links": [
       {
         "label": "Wikipedia",
@@ -5438,7 +5445,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "La Fouly",
     "links": [
       {
         "label": "Wikipedia",
@@ -5510,7 +5517,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Bettmeralp",
     "links": [
       {
         "label": "Wikipedia",
@@ -5819,7 +5826,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Zermatt",
     "links": [
       {
         "label": "Wikipedia",
@@ -5891,7 +5898,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Arolla",
     "links": [
       {
         "label": "Wikipedia",
@@ -6042,7 +6049,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Blatten (Lötschen)",
     "links": [
       {
         "label": "Wikipedia",
@@ -6114,7 +6121,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Stechelberg",
     "links": [
       {
         "label": "Wikipedia",
@@ -6186,7 +6193,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Stechelberg",
     "links": [
       {
         "label": "Wikipedia",
@@ -6495,7 +6502,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Bettmeralp",
     "links": [
       {
         "label": "Wikipedia",
@@ -6642,7 +6649,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Grindelwald",
     "links": [
       {
         "label": "Wikipedia",
@@ -6832,16 +6839,16 @@
     "lat": 45.9713082,
     "lon": 7.6436597,
     "region": "Pennine Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Testa del Leone is a 3,715 m peak in the Pennine Alps, with about 135 m of prominence.",
+    "difficulty": "technical",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T6 (difficult alpine hiking) on the SAC scale: climbing and glacier skills needed.",
+    "summary": "Testa del Leone is a 3,715 m peak in the Pennine Alps, with about 135 m of prominence. The nearest village to the start of its shortest mapped route is Zermatt.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Hirli lift station",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 13,
+      "ascentM": 2790,
+      "typicalHours": "7-9.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 960 m over 6.3 km from Hirli lift station to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -6862,13 +6869,14 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early",
-      "Glaciers and crevasses on some approaches above about 3,000 m"
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Zermatt",
     "links": [
       {
         "label": "Wikipedia",
@@ -6885,6 +6893,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Hirli lift station, out and back",
     "gearNeeded": [
       "helmet",
       "crampons",
@@ -6936,7 +6950,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Arolla",
     "links": [
       {
         "label": "Wikipedia",
@@ -7004,7 +7018,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Arolla",
     "links": [
       {
         "label": "Wikipedia",
@@ -7076,7 +7090,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Arolla",
     "links": [
       {
         "label": "Wikipedia",
@@ -7144,7 +7158,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Arolla",
     "links": [
       {
         "label": "Wikipedia",
@@ -7370,7 +7384,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Grindelwald",
     "links": [
       {
         "label": "Wikipedia",
@@ -7521,7 +7535,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Riederalp",
     "links": [
       {
         "label": "Wikipedia",
@@ -7748,7 +7762,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Grindelwald",
     "links": [
       {
         "label": "Wikipedia",
@@ -7978,7 +7992,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Fionnay",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -8125,7 +8139,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Arolla",
     "links": [
       {
         "label": "Wikipedia",
@@ -8197,7 +8211,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Stechelberg",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -8578,7 +8592,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Grindelwald",
     "links": [
       {
         "label": "Wikipedia",
@@ -8650,7 +8664,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Blatten (Lötschen)",
     "links": [
       {
         "label": "Wikipedia",
@@ -9037,7 +9051,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Kandersteg",
     "links": [
       {
         "label": "Wikipedia",
@@ -9188,7 +9202,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Gluringen",
     "links": [
       {
         "label": "Wikipedia",
@@ -9339,7 +9353,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Realp",
     "links": [
       {
         "label": "Wikipedia",
@@ -9454,16 +9468,16 @@
     "lat": 46.4307697,
     "lon": 7.9977875,
     "region": "Bernese Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Grosses Fusshorn is a 3,627 m peak in the Bernese Alps, with about 122 m of prominence.",
+    "difficulty": "technical",
+    "difficultyReason": "No mapped path reaches the summit: the last 1,300 m cross pathless high-alpine ground, which may mean glacier or rock climbing.",
+    "summary": "Grosses Fusshorn is a 3,627 m peak in the Bernese Alps, with about 122 m of prominence. The nearest village to the start of its shortest mapped route is Belalp.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Sparrhorn lift station",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 19,
+      "ascentM": 2570,
+      "typicalHours": "8-10.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,470 m over 9.4 km from Sparrhorn lift station to the summit; the last 1,300 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -9484,13 +9498,13 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Belalp",
     "links": [
       {
         "label": "Wikipedia",
@@ -9507,6 +9521,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Sparrhorn lift station, out and back",
     "gearNeeded": [
       "helmet",
       "crampons",
@@ -9866,7 +9886,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "La Fouly",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -10017,7 +10037,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Grindelwald",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -10089,7 +10109,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Sils im Engadin",
     "links": [
       {
         "label": "Wikipedia",
@@ -10240,7 +10260,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Realp",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -10434,16 +10454,16 @@
     "lat": 45.9454584,
     "lon": 7.2707157,
     "region": "Pennine Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Le Moine is a 3,566 m peak in the Pennine Alps, with about 148 m of prominence.",
+    "difficulty": "technical",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T6 (difficult alpine hiking) on the SAC scale: climbing and glacier skills needed.",
+    "summary": "Le Moine is a 3,566 m peak in the Pennine Alps, with about 148 m of prominence. The nearest village to the start of its shortest mapped route is Bourg-Saint-Pierre.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Bourg-Saint-Pierre",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 19,
+      "ascentM": 2410,
+      "typicalHours": "8-10",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,790 m over 9.5 km from the road end near Bourg-Saint-Pierre to the summit; the last 850 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -10464,13 +10484,14 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early",
-      "Glaciers and crevasses on some approaches above about 3,000 m"
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Bourg-Saint-Pierre",
     "links": [
       {
         "label": "Wikipedia",
@@ -10487,6 +10508,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Bourg-Saint-Pierre, out and back",
     "gearNeeded": [
       "helmet",
       "crampons",
@@ -10696,7 +10723,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Biel",
     "links": [
       {
         "label": "Wikipedia",
@@ -10925,7 +10952,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Belalp",
     "links": [
       {
         "label": "Wikipedia",
@@ -10997,7 +11024,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Arolla",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -11615,7 +11642,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "La Fouly",
     "links": [
       {
         "label": "Wikipedia",
@@ -11845,7 +11872,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Arolla",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -12154,7 +12181,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Grindelwald",
     "links": [
       {
         "label": "Wikipedia",
@@ -12462,7 +12489,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Grindelwald",
     "links": [
       {
         "label": "Wikipedia",
@@ -12688,7 +12715,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Grindelwald",
     "links": [
       {
         "label": "Wikipedia",
@@ -12841,7 +12868,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Grindelwald",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -12913,7 +12940,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Münster VS",
     "links": [
       {
         "label": "Wikipedia",
@@ -13294,7 +13321,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Arolla",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -13366,7 +13393,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Biel",
     "links": [
       {
         "label": "Wikipedia",
@@ -13438,7 +13465,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Gadmen",
     "links": [
       {
         "label": "Wikipedia",
@@ -14218,7 +14245,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Bourg-Saint-Pierre",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -14290,7 +14317,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Wassen",
     "links": [
       {
         "label": "Wikipedia",
@@ -15130,7 +15157,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Ftan",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -15202,7 +15229,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Sur",
     "links": [
       {
         "label": "Wikipedia",
@@ -16207,7 +16234,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Rona",
     "links": [
       {
         "label": "Wikipedia",
@@ -16279,7 +16306,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Reckingen",
     "links": [
       {
         "label": "Wikipedia",
@@ -16743,7 +16770,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Maloja",
     "links": [
       {
         "label": "Wikipedia",
@@ -16893,7 +16920,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Rabius",
     "links": [
       {
         "label": "Wikipedia",
@@ -17351,7 +17378,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Fionnay",
     "links": [
       {
         "label": "Wikipedia",
@@ -17573,7 +17600,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Grindelwald",
     "links": [
       {
         "label": "Wikipedia",
@@ -17611,14 +17638,14 @@
     "region": "Pennine Alps",
     "difficulty": "technical",
     "difficultyReason": "Camptocamp lists no hiking route: the easiest, \"arista WSW\", is a mountaineering route graded PD, needing rope and alpine skills.",
-    "summary": "Mont Fort is a 3,329 m peak in the Pennine Alps, with about 401 m of prominence. The nearest village to the start of its shortest mapped route is Fionnay.",
+    "summary": "Mont Fort is a 3,329 m peak in the Pennine Alps, with about 401 m of prominence.",
     "normalRoute": {
-      "start": "Mont-Fort lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 0.3,
-      "ascentM": 50,
-      "typicalHours": "0.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 50 m over 0.1 km from Mont-Fort lift station to the summit. Return the same way. Camptocamp lists 15 routes on this summit; the easiest is \"arista WSW\" (PD, 430 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "start": "Start of the \"arista WSW\" route (see Camptocamp)",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": 430,
+      "typicalHours": "",
+      "description": "Outline from route data, not a described route. Camptocamp lists 15 routes on this summit; the easiest is \"arista WSW\" (PD, 430 m of ascent). See Camptocamp for the route's start, description and recent conditions reports."
     },
     "gear": {
       "summer": [
@@ -17666,12 +17693,6 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
-    "estimated": [
-      "distanceKm",
-      "ascentM",
-      "typicalHours"
-    ],
-    "estimateBasis": "Shortest mapped route from Mont-Fort lift station, out and back",
     "gearNeeded": [
       "helmet",
       "crampons",
@@ -17723,7 +17744,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Sedrun",
     "links": [
       {
         "label": "Wikipedia",
@@ -17877,7 +17898,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Vicosoprano",
     "links": [
       {
         "label": "Wikipedia",
@@ -18265,7 +18286,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Bettmeralp",
     "links": [
       {
         "label": "Wikipedia",
@@ -18641,7 +18662,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Guttannen",
     "links": [
       {
         "label": "Wikipedia",
@@ -19189,7 +19210,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Unterschächen",
     "links": [
       {
         "label": "Wikipedia",
@@ -19492,7 +19513,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Trun",
     "links": [
       {
         "label": "Wikipedia (German)",
@@ -19564,7 +19585,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Guttannen",
     "links": [
       {
         "label": "Wikipedia",
@@ -19636,7 +19657,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Reckingen",
     "links": [
       {
         "label": "Wikipedia",
@@ -19708,7 +19729,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Guttannen",
     "links": [
       {
         "label": "Wikipedia",
@@ -19780,7 +19801,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Lavin",
     "links": [
       {
         "label": "Wikipedia",
@@ -19928,7 +19949,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Goppenstein",
     "links": [
       {
         "label": "Wikipedia",
@@ -19996,7 +20017,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Stampa",
     "links": [
       {
         "label": "Wikipedia",
@@ -21375,7 +21396,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Geissholz",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -21447,7 +21468,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Samnaun",
     "links": [
       {
         "label": "Wikipedia",
@@ -21942,16 +21963,16 @@
     "lat": 46.0425305,
     "lon": 7.80279,
     "region": "Pennine Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Bösentrift is a 3,248 m peak in the Pennine Alps, with about 127 m of prominence.",
+    "difficulty": "technical",
+    "difficultyReason": "No mapped path reaches the summit: the last 1,100 m cross pathless high-alpine ground, which may mean glacier or rock climbing.",
+    "summary": "Bösentrift is a 3,248 m peak in the Pennine Alps, with about 127 m of prominence. The nearest village to the start of its shortest mapped route is Zermatt.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Tufternkumme lift station",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 3.3,
+      "ascentM": 690,
+      "typicalHours": "2-2.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 590 m over 1.6 km from Tufternkumme lift station to the summit; the last 1,100 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -21972,13 +21993,13 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Zermatt",
     "links": [
       {
         "label": "Wikipedia",
@@ -21995,6 +22016,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Tufternkumme lift station, out and back",
     "gearNeeded": [
       "helmet",
       "crampons",
@@ -22118,7 +22145,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Guttannen",
     "links": [
       {
         "label": "Wikipedia",
@@ -22264,7 +22291,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Ritzingen",
     "links": [
       {
         "label": "Wikipedia",
@@ -22643,7 +22670,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Guttannen",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -23026,7 +23053,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Fieschertal",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -23407,7 +23434,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Vicosoprano",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -23790,7 +23817,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Guttannen",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -23858,7 +23885,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "S-chanf",
     "links": [
       {
         "label": "Wikipedia",
@@ -24163,7 +24190,7 @@
       "Glaciers and crevasses on some approaches above about 3,000 m",
       "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Finhaut",
     "links": [
       {
         "label": "Wikipedia",
@@ -24385,7 +24412,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "S-chanf",
     "links": [
       {
         "label": "Wikipedia",
@@ -24688,7 +24715,7 @@
       "Glaciers and crevasses on some approaches above about 3,000 m",
       "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Mâche",
     "links": [
       {
         "label": "Wikipedia",
@@ -25373,7 +25400,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Campo (Blenio)",
     "links": [
       {
         "label": "Wikipedia",
@@ -25518,7 +25545,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Cumpadials",
     "links": [
       {
         "label": "Wikipedia",
@@ -25586,7 +25613,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Stampa",
     "links": [
       {
         "label": "Wikipedia",
@@ -27329,7 +27356,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Bedretto",
     "links": [
       {
         "label": "Wikipedia",
@@ -27444,29 +27471,28 @@
     "lat": 46.236722,
     "lon": 8.0551353,
     "region": "Lepontine Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Hübschhorn SW is a 3,190 m peak in the Lepontine Alps, with about 325 m of prominence.",
+    "difficulty": "serious",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T5 (demanding alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Hübschhorn SW is a 3,190 m peak in the Lepontine Alps, with about 325 m of prominence. The nearest village to the start of its shortest mapped route is Simplon Dorf.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Simplon Dorf",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 5.8,
+      "ascentM": 1200,
+      "typicalHours": "3-4",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,200 m over 2.9 km from the road end near Simplon Dorf to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
-        "Mountaineering boots that take crampons, crampons and an ice axe",
-        "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a certified mountain guide)",
-        "Helmet",
-        "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
-        "Glacier glasses and high-factor sun cream",
-        "Map, altimeter or GPS, head torch; hut reservation"
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:25,000 (e.g. swisstopo) or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky T4+ routes"
       ],
       "winter": [
-        "Ski-mountaineering or winter alpinism only: full avalanche kit (transceiver, shovel, probe) and training",
-        "Check the SLF avalanche bulletin; most huts are unguarded outside spring and summer"
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Check the SLF avalanche bulletin; many summer paths are not marked or safe in winter"
       ]
     },
     "bestMonths": [
@@ -27474,13 +27500,14 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early",
-      "Glaciers and crevasses on some approaches above about 3,000 m"
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Simplon Dorf",
     "links": [
       {
         "label": "Wikipedia",
@@ -27497,10 +27524,14 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Simplon Dorf, out and back",
     "gearNeeded": [
-      "helmet",
-      "crampons",
-      "rope"
+      "helmet"
     ]
   },
   {
@@ -28165,7 +28196,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Lavin",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -28620,7 +28651,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Reckingen",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -28765,7 +28796,7 @@
       "Glaciers and crevasses on some approaches above about 3,000 m",
       "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Tschierv",
     "links": [
       {
         "label": "Wikipedia",
@@ -28909,7 +28940,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Guttannen",
     "links": [
       {
         "label": "Wikipedia",
@@ -29213,7 +29244,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Zernez",
     "links": [
       {
         "label": "Wikipedia",
@@ -29285,7 +29316,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Tarasp",
     "links": [
       {
         "label": "Wikipedia",
@@ -29591,7 +29622,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Maloja",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -29742,7 +29773,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Tschierv",
     "links": [
       {
         "label": "Wikipedia",
@@ -29814,7 +29845,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Campo (Blenio)",
     "links": [
       {
         "label": "Wikipedia",
@@ -30037,7 +30068,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Ardez",
     "links": [
       {
         "label": "Wikipedia",
@@ -32033,7 +32064,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Campo (Blenio)",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -32259,7 +32290,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Pian San Giacomo",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -32404,7 +32435,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Spiss",
     "links": [
       {
         "label": "Wikipedia",
@@ -33089,7 +33120,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Tarasp",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -33201,16 +33232,16 @@
     "lat": 46.648686,
     "lon": 8.163126,
     "region": "Bernese Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Dossen is a 3,138 m peak in the Bernese Alps, with about 109 m of prominence.",
+    "difficulty": "technical",
+    "difficultyReason": "No mapped path reaches the summit: the last 750 m cross pathless high-alpine ground, which may mean glacier or rock climbing.",
+    "summary": "Dossen is a 3,138 m peak in the Bernese Alps, with about 109 m of prominence. The nearest village to the start of its shortest mapped route is Schattenhalb.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Gletscherschlucht Rosenlaui",
+      "parking": "Gletscherschlucht Rosenlaui",
+      "distanceKm": 11,
+      "ascentM": 1860,
+      "typicalHours": "5.5-7",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,790 m over 5.6 km from Gletscherschlucht Rosenlaui to the summit; the last 750 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -33231,13 +33262,14 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early",
-      "Glaciers and crevasses on some approaches above about 3,000 m"
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Schattenhalb",
     "links": [
       {
         "label": "Wikipedia",
@@ -33254,6 +33286,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Gletscherschlucht Rosenlaui, out and back",
     "gearNeeded": [
       "helmet",
       "crampons",
@@ -33305,7 +33343,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Unterschächen",
     "links": [
       {
         "label": "Wikipedia",
@@ -33455,7 +33493,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Rona",
     "links": [
       {
         "label": "Wikipedia (German)",
@@ -33756,7 +33794,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Zernez",
     "links": [
       {
         "label": "Wikipedia",
@@ -34292,7 +34330,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Campo (Blenio)",
     "links": [
       {
         "label": "Wikipedia (German)",
@@ -34443,7 +34481,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Trin Mulin",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -34586,7 +34624,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Zernez",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -34965,7 +35003,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Vrin",
     "links": [
       {
         "label": "Wikipedia",
@@ -35266,7 +35304,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Tarasp",
     "links": [
       {
         "label": "Wikipedia",
@@ -35417,7 +35455,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Bedretto",
     "links": [
       {
         "label": "Wikipedia",
@@ -35489,7 +35527,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Ftan",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -35557,7 +35595,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Tarasp",
     "links": [
       {
         "label": "Wikipedia",
@@ -35629,7 +35667,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Trin Mulin",
     "links": [
       {
         "label": "Wikipedia",
@@ -36605,7 +36643,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Grindelwald",
     "links": [
       {
         "label": "Wikipedia",
@@ -37048,7 +37086,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Urnerboden",
     "links": [
       {
         "label": "Wikipedia",
@@ -37573,7 +37611,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Ftan",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -38019,7 +38057,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Tschierv",
     "links": [
       {
         "label": "Wikipedia",
@@ -38278,29 +38316,28 @@
     "lat": 46.5047394,
     "lon": 8.2109096,
     "region": "Bernese Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Heji Zwächte is a 3,086 m peak in the Bernese Alps, with about 111 m of prominence.",
+    "difficulty": "serious",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Heji Zwächte is a 3,086 m peak in the Bernese Alps, with about 111 m of prominence. The nearest village to the start of its shortest mapped route is Münster VS.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Münster VS",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 13,
+      "ascentM": 1710,
+      "typicalHours": "5.5-7",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,640 m over 6.5 km from the road end near Münster VS to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
-        "Mountaineering boots that take crampons, crampons and an ice axe",
-        "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a certified mountain guide)",
-        "Helmet",
-        "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
-        "Glacier glasses and high-factor sun cream",
-        "Map, altimeter or GPS, head torch; hut reservation"
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:25,000 (e.g. swisstopo) or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky T4+ routes"
       ],
       "winter": [
-        "Ski-mountaineering or winter alpinism only: full avalanche kit (transceiver, shovel, probe) and training",
-        "Check the SLF avalanche bulletin; most huts are unguarded outside spring and summer"
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Check the SLF avalanche bulletin; many summer paths are not marked or safe in winter"
       ]
     },
     "bestMonths": [
@@ -38308,13 +38345,14 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early",
-      "Glaciers and crevasses on some approaches above about 3,000 m"
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Münster VS",
     "links": [
       {
         "label": "Wikipedia",
@@ -38331,10 +38369,14 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Münster VS, out and back",
     "gearNeeded": [
-      "helmet",
-      "crampons",
-      "rope"
+      "helmet"
     ]
   },
   {
@@ -38424,16 +38466,16 @@
     "lat": 46.5282156,
     "lon": 8.4748445,
     "region": "Lepontine Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Witenwasserenstock is a 3,085 m peak in the Lepontine Alps, with about 118 m of prominence.",
+    "difficulty": "technical",
+    "difficultyReason": "No mapped path reaches the summit: the last 1,200 m cross pathless high-alpine ground, which may mean glacier or rock climbing.",
+    "summary": "Witenwasserenstock is a 3,085 m peak in the Lepontine Alps, with about 118 m of prominence. The nearest village to the start of its shortest mapped route is Bedretto.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Bedretto",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 9,
+      "ascentM": 1020,
+      "typicalHours": "3.5-4.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 880 m over 4.5 km from the road end near Bedretto to the summit; the last 1,200 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -38454,13 +38496,14 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early",
-      "Glaciers and crevasses on some approaches above about 3,000 m"
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Bedretto",
     "links": [
       {
         "label": "Wikipedia",
@@ -38477,6 +38520,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Bedretto, out and back",
     "gearNeeded": [
       "helmet",
       "crampons",
@@ -38528,7 +38577,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Sedrun",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -39351,7 +39400,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Urnerboden",
     "links": [
       {
         "label": "Wikipedia",
@@ -41362,16 +41411,16 @@
     "lat": 46.6605191,
     "lon": 10.39256,
     "region": "Sesvenna and Ortler Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Piz Starlex is a 3,062 m peak in the Sesvenna and Ortler Alps, with about 779 m of prominence.",
+    "difficulty": "technical",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T6 (difficult alpine hiking) on the SAC scale: climbing and glacier skills needed.",
+    "summary": "Piz Starlex is a 3,062 m peak in the Sesvenna and Ortler Alps, with about 779 m of prominence. The nearest village to the start of its shortest mapped route is Tarasp.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "S-charl, near Tarasp",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 20,
+      "ascentM": 1400,
+      "typicalHours": "6.5-8",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,250 m over 10 km from S-charl, near Tarasp to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -41392,13 +41441,14 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early",
-      "Glaciers and crevasses on some approaches above about 3,000 m"
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Tarasp",
     "links": [
       {
         "label": "Wikipedia",
@@ -41415,6 +41465,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from S-charl, near Tarasp, out and back",
     "gearNeeded": [
       "helmet",
       "crampons",
@@ -41701,7 +41757,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Zernez",
     "links": [
       {
         "label": "Wikipedia",
@@ -41847,7 +41903,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Innerferrera",
     "links": [
       {
         "label": "Wikipedia",
@@ -41993,7 +42049,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Rueras",
     "links": [
       {
         "label": "Wikipedia",
@@ -42826,7 +42882,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Casaccia",
     "links": [
       {
         "label": "Wikipedia",
@@ -43674,7 +43730,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Zernez",
     "links": [
       {
         "label": "Wikipedia",
@@ -43746,7 +43802,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Davos",
     "links": [
       {
         "label": "Wikipedia",
@@ -43814,7 +43870,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Castasegna",
     "links": [
       {
         "label": "Wikipedia",
@@ -44262,7 +44318,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Zuoz",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -44554,7 +44610,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Rueras",
     "links": [
       {
         "label": "Wikipedia",
@@ -45471,7 +45527,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Susch",
     "links": [
       {
         "label": "Wikipedia",
@@ -45614,7 +45670,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "San Bernardino",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -45686,7 +45742,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Vrin",
     "links": [
       {
         "label": "Wikipedia",
@@ -45910,7 +45966,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Ardez",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -46128,7 +46184,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Susch",
     "links": [
       {
         "label": "Wikipedia",
@@ -46509,7 +46565,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Sedrun",
     "links": [
       {
         "label": "Wikipedia",
@@ -46844,16 +46900,16 @@
     "lat": 46.5336907,
     "lon": 8.4672638,
     "region": "Lepontine Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Chli Leckihorn is a 3,024 m peak in the Lepontine Alps, with about 222 m of prominence.",
+    "difficulty": "technical",
+    "difficultyReason": "No mapped path reaches the summit: the last 1,150 m cross pathless high-alpine ground, which may mean glacier or rock climbing.",
+    "summary": "Chli Leckihorn is a 3,024 m peak in the Lepontine Alps, with about 222 m of prominence. The nearest village to the start of its shortest mapped route is Bedretto.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Bedretto",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 8.7,
+      "ascentM": 960,
+      "typicalHours": "3.5-4.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 820 m over 4.4 km from the road end near Bedretto to the summit; the last 1,150 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -46874,13 +46930,14 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early",
-      "Glaciers and crevasses on some approaches above about 3,000 m"
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Bedretto",
     "links": [
       {
         "label": "Wikipedia",
@@ -46897,6 +46954,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Bedretto, out and back",
     "gearNeeded": [
       "helmet",
       "crampons",
@@ -47070,16 +47133,16 @@
     "lat": 46.9229267,
     "lon": 10.3239795,
     "region": "Silvretta",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Sulnerspitz is a 3,024 m peak in the Silvretta, with about 308 m of prominence.",
+    "difficulty": "technical",
+    "difficultyReason": "No mapped path reaches the summit: the last 950 m cross pathless high-alpine ground, which may mean glacier or rock climbing.",
+    "summary": "Sulnerspitz is a 3,024 m peak in the Silvretta, with about 308 m of prominence. The nearest village to the start of its shortest mapped route is Samnaun.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Samnaun",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 4.8,
+      "ascentM": 610,
+      "typicalHours": "2-2.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 550 m over 2.4 km from the road end near Samnaun to the summit; the last 950 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -47100,13 +47163,13 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Samnaun",
     "links": [
       {
         "label": "Wikipedia",
@@ -47123,6 +47186,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Samnaun, out and back",
     "gearNeeded": [
       "helmet",
       "crampons",
@@ -47620,7 +47689,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Ardez",
     "links": [
       {
         "label": "Wikipedia (German)",
@@ -47692,7 +47761,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Ardez",
     "links": [
       {
         "label": "Wikipedia",
@@ -48143,7 +48212,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "S-chanf",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -48363,7 +48432,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Cresta",
     "links": [
       {
         "label": "Wikipedia",
@@ -49185,7 +49254,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Casaccia",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -49403,7 +49472,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Hinterrhein",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -49628,7 +49697,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Tschierv",
     "links": [
       {
         "label": "Wikipedia",
@@ -51261,7 +51330,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Tschierv",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -51613,7 +51682,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Realp",
     "links": [
       {
         "label": "Wikipedia",
@@ -53168,7 +53237,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Spiss",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -53305,7 +53374,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Tschierv",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -54083,7 +54152,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Zuoz",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -55355,16 +55424,16 @@
     "lat": 46.3229672,
     "lon": 9.6287452,
     "region": "Bernina Range",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Piz Cacciabella Sud is a 2,968 m peak in the Bernina Range, with about 120 m of prominence.",
+    "difficulty": "serious",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Piz Cacciabella Sud is a 2,968 m peak in the Bernina Range, with about 120 m of prominence. The nearest village to the start of its shortest mapped route is Vicosoprano.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Vicosoprano",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 6.3,
+      "ascentM": 940,
+      "typicalHours": "3-3.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 810 m over 3.1 km from the road end near Vicosoprano to the summit; the last 600 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -55384,12 +55453,13 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Vicosoprano",
     "links": [
       {
         "label": "Wikipedia",
@@ -55406,7 +55476,15 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
-    "gearNeeded": []
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Vicosoprano, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
   },
   {
     "id": "CH-osm26864288",
@@ -56017,7 +56095,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Rueras",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -56196,16 +56274,16 @@
     "lat": 46.736725,
     "lon": 8.8146852,
     "region": "Glarus Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Piz Cavardiras is a 2,964 m peak in the Glarus Alps, with about 243 m of prominence.",
+    "difficulty": "serious",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Piz Cavardiras is a 2,964 m peak in the Glarus Alps, with about 243 m of prominence. The nearest village to the start of its shortest mapped route is Mumpé Medel.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Caischavedra lift station",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 13,
+      "ascentM": 1670,
+      "typicalHours": "5.5-7",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,110 m over 6.7 km from Caischavedra lift station to the summit; the last 500 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -56225,12 +56303,13 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Mumpé Medel",
     "links": [
       {
         "label": "Wikipedia",
@@ -56247,7 +56326,15 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
-    "gearNeeded": []
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Caischavedra lift station, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
   },
   {
     "id": "CH-osm3732066443",
@@ -56258,16 +56345,16 @@
     "lat": 46.5697343,
     "lon": 9.9652219,
     "region": "Albula Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Piz Mezzaun is a 2,963 m peak in the Albula Alps, with about 216 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 1,000 m are pathless, rough ground.",
+    "summary": "Piz Mezzaun is a 2,963 m peak in the Albula Alps, with about 216 m of prominence. The nearest village to the start of its shortest mapped route is Madulain.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Madulain",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 8.3,
+      "ascentM": 1300,
+      "typicalHours": "4-5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,280 m over 4.2 km from the road end near Madulain to the summit; the last 1,000 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -56287,12 +56374,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Madulain",
     "links": [
       {
         "label": "Wikipedia",
@@ -56309,6 +56396,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Madulain, out and back",
     "gearNeeded": []
   },
   {
@@ -56855,7 +56948,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "La Punt Chamues-ch",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -57340,7 +57433,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Unterschächen",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -57960,16 +58053,16 @@
     "lat": 46.3367774,
     "lon": 8.0937231,
     "region": "Lepontine Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Bättlihorn (Nord) is a 2,951 m peak in the Lepontine Alps, with about 435 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 1,150 m are pathless, rough ground.",
+    "summary": "Bättlihorn (Nord) is a 2,951 m peak in the Lepontine Alps, with about 435 m of prominence. The nearest village to the start of its shortest mapped route is Rosswald.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Rosswald",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 15,
+      "ascentM": 1390,
+      "typicalHours": "5-7",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,120 m over 7.3 km from the road end near Rosswald to the summit; the last 1,150 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -57989,12 +58082,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Rosswald",
     "links": [
       {
         "label": "Wikipedia",
@@ -58011,6 +58104,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Rosswald, out and back",
     "gearNeeded": []
   },
   {
@@ -58056,7 +58155,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Cresta",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -58662,16 +58761,16 @@
     "lat": 46.343609,
     "lon": 9.0711183,
     "region": "Lepontine Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Torent Alto is a 2,948 m peak in the Lepontine Alps, with about 835 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 1,200 m are pathless, rough ground.",
+    "summary": "Torent Alto is a 2,948 m peak in the Lepontine Alps, with about 835 m of prominence. The nearest village to the start of its shortest mapped route is Biasca.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Biasca",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 12,
+      "ascentM": 1680,
+      "typicalHours": "5-7",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 940 m over 6 km from the road end near Biasca to the summit; the last 1,200 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -58691,12 +58790,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Biasca",
     "links": [
       {
         "label": "Wikipedia",
@@ -58713,6 +58812,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Biasca, out and back",
     "gearNeeded": []
   },
   {
@@ -59393,7 +59498,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Unterschächen",
     "links": [
       {
         "label": "Wikipedia",
@@ -61118,7 +61223,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "S-chanf",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -61510,16 +61615,16 @@
     "lat": 46.201004,
     "lon": 7.071253,
     "region": "Bernese Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Petite Dent de Morcles is a 2,929 m peak in the Bernese Alps, with about 466 m of prominence.",
+    "difficulty": "serious",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Petite Dent de Morcles is a 2,929 m peak in the Bernese Alps, with about 466 m of prominence. The nearest village to the start of its shortest mapped route is Collonges.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Collonges",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 9.5,
+      "ascentM": 1520,
+      "typicalHours": "4.5-6",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,270 m over 4.8 km from the road end near Collonges to the summit; the last 150 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -61539,12 +61644,13 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Collonges",
     "links": [
       {
         "label": "Wikipedia",
@@ -61561,7 +61667,15 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
-    "gearNeeded": []
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Collonges, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
   },
   {
     "id": "CH-osm3337464963",
@@ -62352,16 +62466,16 @@
     "lat": 45.9815837,
     "lon": 7.7581491,
     "region": "Pennine Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Riffelhorn is a 2,927 m peak in the Pennine Alps, with about 152 m of prominence.",
+    "difficulty": "serious",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Riffelhorn is a 2,927 m peak in the Pennine Alps, with about 152 m of prominence. The nearest village to the start of its shortest mapped route is Zermatt.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Riffelberg railway station",
+      "parking": "Not needed: the route starts at a railway station",
+      "distanceKm": 4.9,
+      "ascentM": 450,
+      "typicalHours": "1.5-2.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 360 m over 2.4 km from Riffelberg railway station to the summit; the last 100 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -62381,12 +62495,13 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Zermatt",
     "links": [
       {
         "label": "Wikipedia",
@@ -62403,7 +62518,15 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
-    "gearNeeded": []
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Riffelberg railway station, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
   },
   {
     "id": "CH-osm26864560",
@@ -66220,7 +66343,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Curaglia",
     "links": [
       {
         "label": "Wikipedia",
@@ -66645,7 +66768,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Lavin",
     "links": [
       {
         "label": "Wikipedia",
@@ -66783,7 +66906,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Bergün/Bravuogn",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -67132,7 +67255,7 @@
       "Steep ground, and old snow patches into early summer",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Engelberg",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -68567,7 +68690,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Ardez",
     "links": [
       {
         "label": "Wikipedia",
@@ -70714,7 +70837,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Camanaboda",
     "links": [
       {
         "label": "Wikipedia",
@@ -70974,16 +71097,16 @@
     "lat": 46.4143499,
     "lon": 8.0802035,
     "region": "Bernese Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Bettmerhorn is a 2,857 m peak in the Bernese Alps, with about 150 m of prominence.",
+    "difficulty": "serious",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Bettmerhorn is a 2,857 m peak in the Bernese Alps, with about 150 m of prominence. The nearest village to the start of its shortest mapped route is Bettmeralp.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Schönbiel lift station",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 5.7,
+      "ascentM": 600,
+      "typicalHours": "2-3",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 570 m over 2.9 km from Schönbiel lift station to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -71003,12 +71126,13 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Bettmeralp",
     "links": [
       {
         "label": "Wikipedia",
@@ -71025,7 +71149,15 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
-    "gearNeeded": []
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Schönbiel lift station, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
   },
   {
     "id": "CH-osm7450039644",
@@ -71138,7 +71270,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Gondo",
     "links": [
       {
         "label": "Wikipedia",
@@ -71419,7 +71551,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Lostallo",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -71697,7 +71829,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Innerferrera",
     "links": [
       {
         "label": "Wikipedia",
@@ -72332,7 +72464,7 @@
       "Steep ground, and old snow patches into early summer",
       "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Innerferrera",
     "links": [
       {
         "label": "Wikipedia (German)",
@@ -74197,7 +74329,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Klosters Dorf",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -74829,7 +74961,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Davos",
     "links": [
       {
         "label": "Wikipedia",
@@ -79260,16 +79392,16 @@
     "lat": 46.348048,
     "lon": 7.7848202,
     "region": "Bernese Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Chistehorn is a 2,787 m peak in the Bernese Alps, with about 143 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "summary": "Chistehorn is a 2,787 m peak in the Bernese Alps, with about 143 m of prominence. The nearest village to the start of its shortest mapped route is Niedergesteln.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Tatz",
+      "parking": "Tatz",
+      "distanceKm": 7,
+      "ascentM": 1040,
+      "typicalHours": "3-4",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,020 m over 3.5 km from Tatz to the summit; the last 550 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -79289,12 +79421,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Niedergesteln",
     "links": [
       {
         "label": "Wikipedia",
@@ -79311,6 +79443,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Tatz, out and back",
     "gearNeeded": []
   },
   {
@@ -80175,16 +80313,16 @@
     "lat": 46.2336808,
     "lon": 7.8100032,
     "region": "Pennine Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Schwarzhorn is a 2,776 m peak in the Pennine Alps, with about 170 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "summary": "Schwarzhorn is a 2,776 m peak in the Pennine Alps, with about 170 m of prominence. The nearest village to the start of its shortest mapped route is Törbel.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Moosalpstrasse, near Törbel",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 7.8,
+      "ascentM": 720,
+      "typicalHours": "3-3.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 720 m over 3.9 km from Moosalpstrasse, near Törbel to the summit; the last 500 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -80204,12 +80342,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Törbel",
     "links": [
       {
         "label": "Wikipedia",
@@ -80226,6 +80364,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Moosalpstrasse, near Törbel, out and back",
     "gearNeeded": []
   },
   {
@@ -80237,16 +80381,16 @@
     "lat": 46.7590938,
     "lon": 9.6020134,
     "region": "Plessur Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Parpaner Weisshorn is a 2,775 m peak in the Plessur Alps, with about 207 m of prominence.",
+    "difficulty": "serious",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Parpaner Weisshorn is a 2,775 m peak in the Plessur Alps, with about 207 m of prominence. The nearest village to the start of its shortest mapped route is Parpan.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Motta lift station",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 4.5,
+      "ascentM": 560,
+      "typicalHours": "2-2.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 500 m over 2.2 km from Motta lift station to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -80266,12 +80410,13 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Parpan",
     "links": [
       {
         "label": "Wikipedia (German)",
@@ -80288,7 +80433,15 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
-    "gearNeeded": []
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Motta lift station, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
   },
   {
     "id": "CH-osm7556345976",
@@ -80755,7 +80908,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Schlans",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -81077,16 +81230,16 @@
     "lat": 46.7664184,
     "lon": 9.7329442,
     "region": "Plessur Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Amselflue Ostgipfel is a 2,768 m peak in the Plessur Alps, with about 290 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 450 m are pathless, rough ground.",
+    "summary": "Amselflue Ostgipfel is a 2,768 m peak in the Plessur Alps, with about 290 m of prominence. The nearest village to the start of its shortest mapped route is Arosa.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Furggaalpweg, near Arosa",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 11,
+      "ascentM": 1220,
+      "typicalHours": "4-5.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,120 m over 5.3 km from Furggaalpweg, near Arosa to the summit; the last 450 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -81106,12 +81259,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Arosa",
     "links": [
       {
         "label": "Wikipedia",
@@ -81128,6 +81281,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Furggaalpweg, near Arosa, out and back",
     "gearNeeded": []
   },
   {
@@ -87580,7 +87739,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Fusio",
     "links": [
       {
         "label": "Wikipedia",
@@ -89217,16 +89376,16 @@
     "lat": 46.234296,
     "lon": 7.8167,
     "region": "Pennine Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Mällich is a 2,670 m peak in the Pennine Alps, with about 170 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 550 m are pathless, rough ground.",
+    "summary": "Mällich is a 2,670 m peak in the Pennine Alps, with about 170 m of prominence. The nearest village to the start of its shortest mapped route is Törbel.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Moosalpstrasse, near Törbel",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 5.6,
+      "ascentM": 620,
+      "typicalHours": "2-3",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 620 m over 2.8 km from Moosalpstrasse, near Törbel to the summit; the last 550 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -89246,12 +89405,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Törbel",
     "links": [
       {
         "label": "Wikipedia",
@@ -89268,6 +89427,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Moosalpstrasse, near Törbel, out and back",
     "gearNeeded": []
   },
   {
@@ -92953,16 +93118,16 @@
     "lat": 46.8946838,
     "lon": 8.7818471,
     "region": "Glarus Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Alpler Torstock is a 2,621 m peak in the Glarus Alps, with about 174 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 350 m are pathless, rough ground.",
+    "summary": "Alpler Torstock is a 2,621 m peak in the Glarus Alps, with about 174 m of prominence. The nearest village to the start of its shortest mapped route is Unterschächen.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Mettenenstrasse, near Unterschächen",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 7.5,
+      "ascentM": 900,
+      "typicalHours": "3-4",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 850 m over 3.8 km from Mettenenstrasse, near Unterschächen to the summit; the last 350 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -92982,12 +93147,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Unterschächen",
     "links": [
       {
         "label": "Wikipedia",
@@ -93004,6 +93169,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Mettenenstrasse, near Unterschächen, out and back",
     "gearNeeded": []
   },
   {
@@ -101974,16 +102145,16 @@
     "lat": 46.3387475,
     "lon": 9.6380637,
     "region": "Bernina Range",
-    "difficulty": "challenging",
-    "difficultyReason": "The paths on this route have no SAC grade in OpenStreetMap, so the difficulty is uncertain: treat it as demanding.",
-    "summary": "Spazzacaldera is a 2,487 m peak in the Bernina Range, with about 150 m of prominence. The nearest village to the start of its shortest mapped route is Vicosoprano.",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "Spazzacaldera is a 2,487 m peak in the Bernina Range, with about 150 m of prominence.",
     "normalRoute": {
-      "start": "Val d'Albigna, near Vicosoprano",
-      "parking": "No named car park is mapped at the start: check local signs",
-      "distanceKm": 0.5,
-      "ascentM": 320,
-      "typicalHours": "0.5-1",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 320 m over 0.3 km from Val d'Albigna, near Vicosoprano to the summit; the last 250 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
     },
     "gear": {
       "summer": [
@@ -102004,10 +102175,10 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
     "hazards": [
-      "Afternoon thunderstorms in summer: start early",
-      "Steep ground, and old snow patches into early summer"
+      "Pathless, possibly loose or exposed ground",
+      "Afternoon thunderstorms in summer: start early"
     ],
     "nearestTown": "Vicosoprano",
     "links": [
@@ -102030,12 +102201,6 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
-    "estimated": [
-      "distanceKm",
-      "ascentM",
-      "typicalHours"
-    ],
-    "estimateBasis": "Shortest mapped route from Val d'Albigna, near Vicosoprano, out and back",
     "gearNeeded": []
   },
   {
@@ -111574,8 +111739,8 @@
     "normalRoute": {
       "start": "Brienz (Brienz-Rothorn-Bahn), or the Eisee cable car from Sörenberg",
       "parking": "Brienz",
-      "distanceKm": 0.6,
-      "ascentM": 100,
+      "distanceKm": null,
+      "ascentM": null,
       "typicalHours": "4-5 up from Brienz",
       "description": "From Brienz follow the marked path up through Planalp alongside the railway to the summit."
     },
@@ -111624,11 +111789,6 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2027-01-01",
-    "estimated": [
-      "distanceKm",
-      "ascentM"
-    ],
-    "estimateBasis": "Shortest mapped route from the road end near Schwanden, out and back",
     "gearNeeded": []
   },
   {
@@ -123426,16 +123586,16 @@
     "lat": 46.6710397,
     "lon": 8.2308889,
     "region": "Bernese Alps",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Glogghüs is a 2,135 m peak in the Bernese Alps, with about 134 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 700 m are pathless, rough ground.",
+    "summary": "Glogghüs is a 2,135 m peak in the Bernese Alps, with about 134 m of prominence. The nearest village to the start of its shortest mapped route is Innertkirchen.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Understock, near Innertkirchen",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 8.3,
+      "ascentM": 1230,
+      "typicalHours": "3.5-5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,220 m over 4.2 km from Understock, near Innertkirchen to the summit; the last 700 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -123456,12 +123616,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Innertkirchen",
     "links": [
       {
         "label": "Wikipedia",
@@ -123478,6 +123638,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Understock, near Innertkirchen, out and back",
     "gearNeeded": []
   },
   {

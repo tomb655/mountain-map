@@ -60,11 +60,16 @@ function gearPreset(presets, diff, m) {
 export function applyEstimate(m, est, presets, c2c) {
   const pick = pickNormalRoute(c2c, m.heightM);
   // More than 20 km each way is a multi-day expedition, not a usable normal-route estimate.
-  if (est?.status === "ok" && est.oneWayKm > 20) est = null;
+  if (est?.status === "ok" && est.oneWayKm > 20) est = { status: "too-long", nearestPlace: est.nearestPlace };
+  // A road to (almost) the summit, such as an old military road, gives a useless 0 km "route".
+  if (est?.status === "ok" && est.oneWayKm < 0.3) est = { status: "summit-road", nearestPlace: est.nearestPlace };
   if (c2c?.url) m.links = [...(m.links ?? []), { label: pick ? `Routes on Camptocamp (${pick.n})` : "Camptocamp", url: c2c.url }];
   if (!est || est.status !== "ok") {
-    if (pick && m.contentSource === "none") outlineFromCamptocamp(m, pick, presets);
-    else if (m.contentSource === "none" && presets && Object.keys(presets).length) basicsOnly(m, presets);
+    const generated = m.contentSource === "none";
+    if (pick && generated) outlineFromCamptocamp(m, pick, presets);
+    else if (generated && presets && Object.keys(presets).length) basicsOnly(m, presets);
+    // No usable route, but the nearest settlement to the summit is still worth showing.
+    if (generated && !m.nearestTown && est?.nearestPlace) m.nearestTown = est.nearestPlace.name;
     return m;
   }
   const r = m.normalRoute;

@@ -21,7 +21,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Spiterstulen",
+      "place": "hamlet",
+      "km": 0.1
+    }
   },
   "NO-osm3222366716": {
     "status": "ok",
@@ -40,7 +44,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Spiterstulen",
+      "place": "hamlet",
+      "km": 0.1
+    }
   },
   "NO-osm7334281241": {
     "status": "ok",
@@ -59,7 +67,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Spiterstulen",
+      "place": "hamlet",
+      "km": 0.1
+    }
   },
   "NO-osm26862950": {
     "status": "ok",
@@ -78,7 +90,11 @@
     "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Spiterstulen",
+      "place": "hamlet",
+      "km": 4.4
+    }
   },
   "NO-osm3380778594": {
     "status": "ok",
@@ -97,7 +113,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Spiterstulen",
+      "place": "hamlet",
+      "km": 4.4
+    }
   },
   "NO-osm862094572": {
     "status": "ok",
@@ -307,7 +327,12 @@
     }
   },
   "NO-osm9968045208": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Øvre Årdal",
+      "place": "village",
+      "km": 11.9
+    }
   },
   "NO-osm7330004965": {
     "status": "ok",
@@ -372,7 +397,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Heimsetren",
+      "place": "hamlet",
+      "km": 7.4
+    }
   },
   "NO-osm3580926994": {
     "status": "ok",
@@ -391,7 +420,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Heimsetren",
+      "place": "hamlet",
+      "km": 14.5
+    }
   },
   "NO-osm3380778600": {
     "status": "ok",
@@ -410,7 +443,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Heimsetren",
+      "place": "hamlet",
+      "km": 7.4
+    }
   },
   "NO-osm26864870": {
     "status": "ok",
@@ -429,13 +466,27 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Spiterstulen",
+      "place": "hamlet",
+      "km": 19.1
+    }
   },
   "NO-osm5443101996": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Spiterstulen",
+      "place": "hamlet",
+      "km": 8.6
+    }
   },
   "NO-osm7334430288": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Spiterstulen",
+      "place": "hamlet",
+      "km": 9
+    }
   },
   "NO-osm7334366272": {
     "status": "ok",
@@ -454,7 +505,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Spiterstulen",
+      "place": "hamlet",
+      "km": 0.1
+    }
   },
   "NO-osm7329852507": {
     "status": "ok",
@@ -473,7 +528,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Spiterstulen",
+      "place": "hamlet",
+      "km": 0.1
+    }
   },
   "NO-osm7329852503": {
     "status": "ok",
@@ -492,7 +551,11 @@
     "gapsM": 0,
     "maxSac": 1,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Spiterstulen",
+      "place": "hamlet",
+      "km": 0.1
+    }
   },
   "NO-osm5443101993": {
     "status": "ok",
@@ -511,7 +574,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Spiterstulen",
+      "place": "hamlet",
+      "km": 0.1
+    }
   },
   "NO-osm7331364521": {
     "status": "ok",
@@ -530,7 +597,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Spiterstulen",
+      "place": "hamlet",
+      "km": 0.1
+    }
   },
   "NO-osm7329852509": {
     "status": "ok",
@@ -549,7 +620,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Spiterstulen",
+      "place": "hamlet",
+      "km": 0.1
+    }
   },
   "NO-osm1897910387": {
     "status": "ok",
@@ -568,7 +643,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Spiterstulen",
+      "place": "hamlet",
+      "km": 0.1
+    }
   },
   "NO-osm26863396": {
     "status": "ok",
@@ -587,7 +666,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Ole",
+      "place": "hamlet",
+      "km": 21.4
+    }
   },
   "NO-osm26863683": {
     "status": "ok",
@@ -606,7 +689,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Ole",
+      "place": "hamlet",
+      "km": 21.4
+    }
   },
   "NO-osm5443101998": {
     "status": "ok",
@@ -625,7 +712,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Ole",
+      "place": "hamlet",
+      "km": 21.4
+    }
   },
   "NO-osm5443101997": {
     "status": "ok",
@@ -644,7 +735,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Ole",
+      "place": "hamlet",
+      "km": 21.4
+    }
   },
   "NO-osm5443102004": {
     "status": "ok",
@@ -663,7 +758,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Ole",
+      "place": "hamlet",
+      "km": 21.4
+    }
   },
   "NO-osm4161288261": {
     "status": "ok",
@@ -682,7 +781,11 @@
     "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Ole",
+      "place": "hamlet",
+      "km": 17.3
+    }
   },
   "NO-osm5443101999": {
     "status": "ok",
@@ -701,7 +804,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Ole",
+      "place": "hamlet",
+      "km": 14.5
+    }
   },
   "NO-osm26864729": {
     "status": "ok",
@@ -815,10 +922,19 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Fossætren",
+      "place": "hamlet",
+      "km": 9.9
+    }
   },
   "NO-osm3223597471": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Smørlie",
+      "place": "hamlet",
+      "km": 13.5
+    }
   },
   "NO-osm26865101": {
     "status": "ok",
@@ -837,7 +953,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Spiterstulen",
+      "place": "hamlet",
+      "km": 12
+    }
   },
   "NO-osm7331414062": {
     "status": "ok",
@@ -856,7 +976,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Spiterstulen",
+      "place": "hamlet",
+      "km": 11.9
+    }
   },
   "NO-osm7334281243": {
     "status": "ok",
@@ -875,7 +999,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Spiterstulen",
+      "place": "hamlet",
+      "km": 0.1
+    }
   },
   "NO-osm2835162708": {
     "status": "ok",
@@ -894,7 +1022,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Spiterstulen",
+      "place": "hamlet",
+      "km": 12
+    }
   },
   "NO-osm7331311173": {
     "status": "ok",
@@ -913,7 +1045,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Spiterstulen",
+      "place": "hamlet",
+      "km": 0.1
+    }
   },
   "NO-osm7331378474": {
     "status": "ok",
@@ -932,7 +1068,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Spiterstulen",
+      "place": "hamlet",
+      "km": 11.9
+    }
   },
   "NO-osm7331311174": {
     "status": "ok",
@@ -951,7 +1091,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Spiterstulen",
+      "place": "hamlet",
+      "km": 0.1
+    }
   },
   "NO-osm1268047735": {
     "status": "ok",
@@ -970,7 +1114,11 @@
     "gapsM": 0,
     "maxSac": 5,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Heimsetren",
+      "place": "hamlet",
+      "km": 13.1
+    }
   },
   "NO-osm1394236910": {
     "status": "ok",
@@ -989,7 +1137,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Nørdre Høydalen",
+      "place": "hamlet",
+      "km": 10
+    }
   },
   "NO-osm1268047733": {
     "status": "ok",
@@ -1008,7 +1160,11 @@
     "gapsM": 0,
     "maxSac": 5,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Heimsetren",
+      "place": "hamlet",
+      "km": 13.1
+    }
   },
   "NO-osm7329861959": {
     "status": "ok",
@@ -1027,7 +1183,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Heimsetren",
+      "place": "hamlet",
+      "km": 14.7
+    }
   },
   "NO-osm1802241067": {
     "status": "ok",
@@ -1046,7 +1206,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Heimsetren",
+      "place": "hamlet",
+      "km": 14.7
+    }
   },
   "NO-osm7289201563": {
     "status": "ok",
@@ -1065,7 +1229,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Heimsetren",
+      "place": "hamlet",
+      "km": 14.7
+    }
   },
   "NO-osm701940745": {
     "status": "ok",
@@ -1084,7 +1252,11 @@
     "gapsM": 57,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Svartdalsætrin",
+      "place": "hamlet",
+      "km": 2.2
+    }
   },
   "NO-osm3404509054": {
     "status": "ok",
@@ -1103,7 +1275,11 @@
     "gapsM": 57,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Svartdalsætrin",
+      "place": "hamlet",
+      "km": 2.2
+    }
   },
   "NO-osm283297143": {
     "status": "ok",
@@ -1122,7 +1298,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Ole",
+      "place": "hamlet",
+      "km": 14.5
+    }
   },
   "NO-osm7334506147": {
     "status": "ok",
@@ -1141,7 +1321,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Ole",
+      "place": "hamlet",
+      "km": 14.5
+    }
   },
   "NO-osm1374216266": {
     "status": "ok",
@@ -1298,7 +1482,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Ole",
+      "place": "hamlet",
+      "km": 21.4
+    }
   },
   "NO-osm7334506154": {
     "status": "ok",
@@ -1317,7 +1505,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Ole",
+      "place": "hamlet",
+      "km": 21.4
+    }
   },
   "NO-osm7334506164": {
     "status": "ok",
@@ -1374,7 +1566,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Elgevasslien",
+      "place": "hamlet",
+      "km": 17.6
+    }
   },
   "NO-osm5443101980": {
     "status": "ok",
@@ -1393,7 +1589,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Elgevasslien",
+      "place": "hamlet",
+      "km": 9.5
+    }
   },
   "NO-osm5443101981": {
     "status": "ok",
@@ -1412,13 +1612,27 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Elgevasslien",
+      "place": "hamlet",
+      "km": 9.5
+    }
   },
   "NO-osm26863143": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Nørdre Høydalen",
+      "place": "hamlet",
+      "km": 10.2
+    }
   },
   "NO-osm7329850887": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Nørdre Høydalen",
+      "place": "hamlet",
+      "km": 7.7
+    }
   },
   "NO-osm3580926998": {
     "status": "ok",
@@ -1437,7 +1651,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Heimsetren",
+      "place": "hamlet",
+      "km": 4.8
+    }
   },
   "NO-osm3580927006": {
     "status": "ok",
@@ -1456,7 +1674,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Heimsetren",
+      "place": "hamlet",
+      "km": 4.8
+    }
   },
   "NO-osm7334712575": {
     "status": "ok",
@@ -1475,7 +1697,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Eidsbugarden",
+      "place": "hamlet",
+      "km": 19.4
+    }
   },
   "NO-osm26864671": {
     "status": "ok",
@@ -1494,7 +1720,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Eidsbugarden",
+      "place": "hamlet",
+      "km": 19.4
+    }
   },
   "NO-osm7334712579": {
     "status": "ok",
@@ -1513,7 +1743,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Eidsbugarden",
+      "place": "hamlet",
+      "km": 1.1
+    }
   },
   "NO-osm1268047734": {
     "status": "ok",
@@ -1532,7 +1766,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Eidsbugarden",
+      "place": "hamlet",
+      "km": 19.4
+    }
   },
   "NO-osm7334712574": {
     "status": "ok",
@@ -1551,7 +1789,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Eidsbugarden",
+      "place": "hamlet",
+      "km": 0.6
+    }
   },
   "NO-osm7334506165": {
     "status": "ok",
@@ -1570,7 +1812,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Øvre Dalen",
+      "place": "hamlet",
+      "km": 19.6
+    }
   },
   "NO-osm1802234658": {
     "status": "ok",
@@ -1589,7 +1835,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Øvre Dalen",
+      "place": "hamlet",
+      "km": 19.6
+    }
   },
   "NO-osm1268047736": {
     "status": "ok",
@@ -1608,7 +1858,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Heimsetren",
+      "place": "hamlet",
+      "km": 14.5
+    }
   },
   "NO-osm1268047737": {
     "status": "ok",
@@ -1627,7 +1881,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Heimsetren",
+      "place": "hamlet",
+      "km": 14.7
+    }
   },
   "NO-osm748442071": {
     "status": "ok",
@@ -1646,7 +1904,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Heimsetren",
+      "place": "hamlet",
+      "km": 14.7
+    }
   },
   "NO-osm26864412": {
     "status": "ok",
@@ -1665,7 +1927,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Eidsbugarden",
+      "place": "hamlet",
+      "km": 19.4
+    }
   },
   "NO-osm26865007": {
     "status": "ok",
@@ -1684,7 +1950,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Tyinholmen",
+      "place": "hamlet",
+      "km": 6
+    }
   },
   "NO-osm7334712580": {
     "status": "ok",
@@ -1703,7 +1973,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Eidsbugarden",
+      "place": "hamlet",
+      "km": 1.1
+    }
   },
   "NO-osm2392278670": {
     "status": "ok",
@@ -1722,7 +1996,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Tyinholmen",
+      "place": "hamlet",
+      "km": 6
+    }
   },
   "NO-osm9968044788": {
     "status": "ok",
@@ -1741,7 +2019,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Eidsbugarden",
+      "place": "hamlet",
+      "km": 19.4
+    }
   },
   "NO-osm1802236877": {
     "status": "ok",
@@ -1760,7 +2042,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Eidsbugarden",
+      "place": "hamlet",
+      "km": 1.1
+    }
   },
   "NO-osm7334712576": {
     "status": "ok",
@@ -1779,7 +2065,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Eidsbugarden",
+      "place": "hamlet",
+      "km": 19.4
+    }
   },
   "NO-osm11415522161": {
     "status": "ok",
@@ -1798,7 +2088,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Eidsbugarden",
+      "place": "hamlet",
+      "km": 1.1
+    }
   },
   "NO-osm11413033859": {
     "status": "ok",
@@ -1817,7 +2111,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Eidsbugarden",
+      "place": "hamlet",
+      "km": 1.1
+    }
   },
   "NO-osm441922229": {
     "status": "ok",
@@ -1836,7 +2134,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Pungen",
+      "place": "hamlet",
+      "km": 10.1
+    }
   },
   "NO-osm3076412068": {
     "status": "ok",
@@ -1855,7 +2157,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Pungen",
+      "place": "hamlet",
+      "km": 10.1
+    }
   },
   "NO-osm3074267481": {
     "status": "ok",
@@ -1874,7 +2180,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Pungen",
+      "place": "hamlet",
+      "km": 2.5
+    }
   },
   "NO-osm26863203": {
     "status": "ok",
@@ -1893,7 +2203,11 @@
     "gapsM": 0,
     "maxSac": 4,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Bjørnhollia",
+      "place": "hamlet",
+      "km": 2.6
+    }
   },
   "NO-osm8242508576": {
     "status": "ok",
@@ -1912,10 +2226,19 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Elgevasslien",
+      "place": "hamlet",
+      "km": 0.1
+    }
   },
   "NO-osm26863144": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Tundradalsætre",
+      "place": "hamlet",
+      "km": 6.3
+    }
   },
   "NO-osm26864990": {
     "status": "ok",
@@ -1934,13 +2257,27 @@
     "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Mysubytta",
+      "place": "hamlet",
+      "km": 4.9
+    }
   },
   "NO-osm26863559": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Storesætra",
+      "place": "hamlet",
+      "km": 7.5
+    }
   },
   "NO-osm9968045365": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Fåbergstølen",
+      "place": "hamlet",
+      "km": 8.8
+    }
   },
   "NO-osm26864801": {
     "status": "ok",
@@ -2035,7 +2372,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Nørdre Høydalen",
+      "place": "hamlet",
+      "km": 20.4
+    }
   },
   "NO-osm1374223801": {
     "status": "ok",
@@ -2054,7 +2395,11 @@
     "gapsM": 0,
     "maxSac": 4,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Nørdre Høydalen",
+      "place": "hamlet",
+      "km": 16.1
+    }
   },
   "NO-osm8959814380": {
     "status": "ok",
@@ -2073,7 +2418,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Nørdre Høydalen",
+      "place": "hamlet",
+      "km": 9.9
+    }
   },
   "NO-osm7329852758": {
     "status": "ok",
@@ -2099,7 +2448,12 @@
     }
   },
   "NO-osm26863465": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Garmo",
+      "place": "village",
+      "km": 10.2
+    }
   },
   "NO-osm7329849783": {
     "status": "ok",
@@ -2118,7 +2472,11 @@
     "gapsM": 0,
     "maxSac": 1,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Baksidebrennsætri",
+      "place": "hamlet",
+      "km": 17.8
+    }
   },
   "NO-osm7329850885": {
     "status": "ok",
@@ -2137,7 +2495,11 @@
     "gapsM": 0,
     "maxSac": 1,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Baksidebrennsætri",
+      "place": "hamlet",
+      "km": 17.8
+    }
   },
   "NO-osm7329849784": {
     "status": "ok",
@@ -2156,10 +2518,19 @@
     "gapsM": 0,
     "maxSac": 1,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Nørdre Høydalen",
+      "place": "hamlet",
+      "km": 8.8
+    }
   },
   "NO-osm11536402390": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Tundradalsætre",
+      "place": "hamlet",
+      "km": 9.9
+    }
   },
   "NO-osm7454465366": {
     "status": "ok",
@@ -2178,7 +2549,11 @@
     "gapsM": 0,
     "maxSac": 1,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Nørdre Høydalen",
+      "place": "hamlet",
+      "km": 8.8
+    }
   },
   "NO-osm7334713214": {
     "status": "ok",
@@ -2220,7 +2595,11 @@
     "gapsM": 0,
     "maxSac": 4,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Tollevshaugen",
+      "place": "hamlet",
+      "km": 23.6
+    }
   },
   "NO-osm2611360165": {
     "status": "ok",
@@ -2239,7 +2618,11 @@
     "gapsM": 0,
     "maxSac": 4,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Tollevshaugen",
+      "place": "hamlet",
+      "km": 23.6
+    }
   },
   "NO-osm441922260": {
     "status": "ok",
@@ -2258,7 +2641,11 @@
     "gapsM": 0,
     "maxSac": 4,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Tollevshaugen",
+      "place": "hamlet",
+      "km": 23.6
+    }
   },
   "NO-osm11531462143": {
     "status": "ok",
@@ -2277,7 +2664,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Tollevshaugen",
+      "place": "hamlet",
+      "km": 10.3
+    }
   },
   "NO-osm420862615": {
     "status": "ok",
@@ -2296,10 +2687,19 @@
     "gapsM": 0,
     "maxSac": 4,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Bødalssætra",
+      "place": "hamlet",
+      "km": 0.5
+    }
   },
   "NO-osm26863561": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Heggjebotn",
+      "place": "hamlet",
+      "km": 15.2
+    }
   },
   "NO-osm3407691659": {
     "status": "ok",
@@ -2318,7 +2718,11 @@
     "gapsM": 0,
     "maxSac": 1,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Hågåsætre",
+      "place": "hamlet",
+      "km": 13.7
+    }
   },
   "NO-osm26864392": {
     "status": "ok",
@@ -2337,7 +2741,11 @@
     "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Reindalsætra",
+      "place": "hamlet",
+      "km": 4.1
+    }
   },
   "NO-osm9980744326": {
     "status": "ok",
@@ -2356,7 +2764,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Grønningsæter",
+      "place": "hamlet",
+      "km": 1.5
+    }
   },
   "NO-osm9968045180": {
     "status": "ok",
@@ -2375,10 +2787,19 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Grønningsæter",
+      "place": "hamlet",
+      "km": 1.5
+    }
   },
   "NO-osm5895919463": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Røymoen",
+      "place": "hamlet",
+      "km": 14.9
+    }
   },
   "NO-osm9968045042": {
     "status": "ok",
@@ -2397,7 +2818,11 @@
     "gapsM": 0,
     "maxSac": 1,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Røymoen",
+      "place": "hamlet",
+      "km": 2.1
+    }
   },
   "NO-osm4561960028": {
     "status": "ok",
@@ -2416,7 +2841,11 @@
     "gapsM": 0,
     "maxSac": 1,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Røymoen",
+      "place": "hamlet",
+      "km": 2.1
+    }
   },
   "NO-osm2344107846": {
     "status": "ok",
@@ -2435,7 +2864,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Billingen",
+      "place": "hamlet",
+      "km": 0.5
+    }
   },
   "NO-osm11536402377": {
     "status": "ok",
@@ -2454,7 +2887,11 @@
     "gapsM": 0,
     "maxSac": 1,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Billingen",
+      "place": "hamlet",
+      "km": 0.5
+    }
   },
   "NO-osm11536402731": {
     "status": "ok",
@@ -2473,7 +2910,11 @@
     "gapsM": 0,
     "maxSac": 1,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Billingen",
+      "place": "hamlet",
+      "km": 0.5
+    }
   },
   "NO-osm26864945": {
     "status": "ok",
@@ -2492,7 +2933,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Reindalsætra",
+      "place": "hamlet",
+      "km": 4.1
+    }
   },
   "NO-osm7660870766": {
     "status": "ok",
@@ -2511,25 +2956,59 @@
     "gapsM": 0,
     "maxSac": 1,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Mysubytta",
+      "place": "hamlet",
+      "km": 4.9
+    }
   },
   "NO-osm2344109677": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Bjorli",
+      "place": "village",
+      "km": 15.4
+    }
   },
   "NO-osm26864696": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Breidablikk",
+      "place": "hamlet",
+      "km": 10.3
+    }
   },
   "NO-osm9980744414": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Heggjebotn",
+      "place": "hamlet",
+      "km": 12.3
+    }
   },
   "NO-osm13813335791": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Bergset",
+      "place": "hamlet",
+      "km": 7.9
+    }
   },
   "NO-osm4558395881": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Lesja",
+      "place": "village",
+      "km": 15.5
+    }
   },
   "NO-osm4561962073": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Lesja",
+      "place": "village",
+      "km": 20
+    }
   },
   "NO-osm3406135953": {
     "status": "ok",
@@ -2555,7 +3034,12 @@
     }
   },
   "NO-osm9105750278": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Bismo",
+      "place": "village",
+      "km": 9.4
+    }
   },
   "NO-osm9980744254": {
     "status": "ok",
@@ -2574,7 +3058,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Sørhella",
+      "place": "hamlet",
+      "km": 0.1
+    }
   },
   "NO-osm4561958328": {
     "status": "ok",
@@ -2593,7 +3081,11 @@
     "gapsM": 171,
     "maxSac": 1,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Røymoen",
+      "place": "hamlet",
+      "km": 2.1
+    }
   },
   "NO-osm3076474226": {
     "status": "ok",
@@ -2619,7 +3111,12 @@
     }
   },
   "NO-osm9968044793": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Rånå",
+      "place": "hamlet",
+      "km": 13
+    }
   },
   "NO-osm11536402282": {
     "status": "ok",
@@ -2638,7 +3135,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Kabben",
+      "place": "hamlet",
+      "km": 3.6
+    }
   },
   "NO-osm11415521673": {
     "status": "ok",
@@ -2657,7 +3158,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Mysubytta",
+      "place": "hamlet",
+      "km": 8.9
+    }
   },
   "NO-osm11536402380": {
     "status": "ok",
@@ -2676,7 +3181,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Breidablikk",
+      "place": "hamlet",
+      "km": 6.1
+    }
   },
   "NO-osm26862879": {
     "status": "ok",
@@ -2702,13 +3211,28 @@
     }
   },
   "NO-osm7706547125": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kabben",
+      "place": "hamlet",
+      "km": 8.4
+    }
   },
   "NO-osm2344129070": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kabben",
+      "place": "hamlet",
+      "km": 9.5
+    }
   },
   "NO-osm9980744321": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kabben",
+      "place": "hamlet",
+      "km": 11.6
+    }
   },
   "NO-osm11455115164": {
     "status": "ok",
@@ -2727,7 +3251,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Slettane",
+      "place": "hamlet",
+      "km": 9.1
+    }
   },
   "NO-osm9980744358": {
     "status": "ok",
@@ -2746,17 +3274,32 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Mørekvam",
+      "place": "hamlet",
+      "km": 1.2
+    }
   },
   "NO-osm4167887515": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Steikvasselva",
+      "place": "hamlet",
+      "km": 10.9
+    }
   },
   "NO-osm4167891238": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Steikvasselva",
+      "place": "hamlet",
+      "km": 10.1
+    }
   },
   "NO-osm2344104604": {
     "status": "no-start",
-    "offPathM": 0
+    "offPathM": 0,
+    "nearestPlace": null
   },
   "NO-osm8959814383": {
     "status": "ok",
@@ -2775,13 +3318,19 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Ormeli",
+      "place": "hamlet",
+      "km": 9.6
+    }
   },
   "NO-osm26864867": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": null
   },
   "NO-osm9097262094": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": null
   },
   "NO-osm6907724977": {
     "status": "ok",
@@ -2800,7 +3349,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Skora",
+      "place": "hamlet",
+      "km": 8.3
+    }
   },
   "NO-osm5645889062": {
     "status": "ok",
@@ -2819,7 +3372,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Skora",
+      "place": "hamlet",
+      "km": 7.3
+    }
   },
   "NO-osm1876745442": {
     "status": "ok",
@@ -2838,10 +3395,15 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Skora",
+      "place": "hamlet",
+      "km": 10.1
+    }
   },
   "NO-osm26864840": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": null
   },
   "NO-osm9980744380": {
     "status": "ok",
@@ -2860,7 +3422,11 @@
     "gapsM": 0,
     "maxSac": 1,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Sålell",
+      "place": "hamlet",
+      "km": 0.9
+    }
   },
   "NO-osm26862927": {
     "status": "ok",
@@ -2886,10 +3452,20 @@
     }
   },
   "NO-osm26864677": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Lesjaverk",
+      "place": "village",
+      "km": 20.7
+    }
   },
   "NO-osm26864878": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Bjorli",
+      "place": "village",
+      "km": 9.8
+    }
   },
   "NO-osm9968045059": {
     "status": "ok",
@@ -2915,7 +3491,12 @@
     }
   },
   "NO-osm9980744247": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Gåsbue",
+      "place": "hamlet",
+      "km": 9.9
+    }
   },
   "NO-osm9968045311": {
     "status": "ok",
@@ -3056,7 +3637,12 @@
     }
   },
   "NO-osm9968044962": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Lom",
+      "place": "village",
+      "km": 18
+    }
   },
   "NO-osm11202032192": {
     "status": "ok",
@@ -3075,7 +3661,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Storsetra",
+      "place": "hamlet",
+      "km": 17.9
+    }
   },
   "NO-osm9980744238": {
     "status": "ok",
@@ -3094,7 +3684,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Storsetra",
+      "place": "hamlet",
+      "km": 19.8
+    }
   },
   "NO-osm9968045333": {
     "status": "ok",
@@ -3136,7 +3730,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Breidablikk",
+      "place": "hamlet",
+      "km": 5.9
+    }
   },
   "NO-osm9968045286": {
     "status": "ok",
@@ -3178,7 +3776,11 @@
     "gapsM": 0,
     "maxSac": 4,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Hamn",
+      "place": "hamlet",
+      "km": 14.3
+    }
   },
   "NO-osm7830563124": {
     "status": "ok",
@@ -3404,7 +4006,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Maurvangen",
+      "place": "hamlet",
+      "km": 0.1
+    }
   },
   "NO-osm2344414424": {
     "status": "ok",
@@ -3545,7 +4151,12 @@
     }
   },
   "NO-osm3404509053": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Nysætre",
+      "place": "hamlet",
+      "km": 11.2
+    }
   },
   "NO-osm3406105102": {
     "status": "ok",
@@ -3564,19 +4175,43 @@
     "gapsM": 0,
     "maxSac": 1,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Nysætre",
+      "place": "hamlet",
+      "km": 4.8
+    }
   },
   "NO-osm26863278": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Holmbukt",
+      "place": "hamlet",
+      "km": 7.5
+    }
   },
   "NO-osm6153463493": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Holmbukt",
+      "place": "hamlet",
+      "km": 10.2
+    }
   },
   "NO-osm26864043": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Elvevoll - Stállovággi - Staaluvankka",
+      "place": "hamlet",
+      "km": 8.4
+    }
   },
   "NO-osm9980744255": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Jønnstad",
+      "place": "hamlet",
+      "km": 9.7
+    }
   },
   "NO-osm2344550557": {
     "status": "ok",
@@ -3595,13 +4230,27 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Jønnstad",
+      "place": "hamlet",
+      "km": 10.8
+    }
   },
   "NO-osm11507922302": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Lom",
+      "place": "village",
+      "km": 13.1
+    }
   },
   "NO-osm26864732": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Byrkjelo",
+      "place": "village",
+      "km": 11.5
+    }
   },
   "NO-osm3152257880": {
     "status": "ok",
@@ -3620,7 +4269,11 @@
     "gapsM": 0,
     "maxSac": 4,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Sjølisætra",
+      "place": "hamlet",
+      "km": 8.9
+    }
   },
   "NO-osm1870972706": {
     "status": "ok",
@@ -3639,7 +4292,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Maristova",
+      "place": "hamlet",
+      "km": 0.7
+    }
   },
   "NO-osm9968045152": {
     "status": "ok",
@@ -3665,7 +4322,12 @@
     }
   },
   "NO-osm11198382748": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Holssanden",
+      "place": "village",
+      "km": 6.6
+    }
   },
   "NO-osm9980744209": {
     "status": "ok",
@@ -3691,7 +4353,12 @@
     }
   },
   "NO-osm11405742118": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Slettane",
+      "place": "hamlet",
+      "km": 10.5
+    }
   },
   "NO-osm9968044821": {
     "status": "ok",
@@ -3740,7 +4407,12 @@
     }
   },
   "NO-osm26862549": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Øvre Årdal",
+      "place": "village",
+      "km": 13.2
+    }
   },
   "NO-osm7090502694": {
     "status": "ok",
@@ -3759,10 +4431,19 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Baksidebrennsætri",
+      "place": "hamlet",
+      "km": 7.4
+    }
   },
   "NO-osm8900832165": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Baksidebrennsætri",
+      "place": "hamlet",
+      "km": 4.3
+    }
   },
   "NO-osm2344410834": {
     "status": "ok",
@@ -3788,10 +4469,20 @@
     }
   },
   "NO-osm9968045331": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Hjelle",
+      "place": "village",
+      "km": 12.8
+    }
   },
   "NO-osm11415521882": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Hjelle",
+      "place": "village",
+      "km": 14.5
+    }
   },
   "NO-osm26865090": {
     "status": "ok",
@@ -3863,7 +4554,12 @@
     }
   },
   "NO-osm4167889145": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Bessedør",
+      "place": "hamlet",
+      "km": 10
+    }
   },
   "NO-osm4167888889": {
     "status": "ok",
@@ -3882,7 +4578,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Bessedør",
+      "place": "hamlet",
+      "km": 0.3
+    }
   },
   "NO-osm26863099": {
     "status": "ok",
@@ -3901,7 +4601,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Kabben",
+      "place": "hamlet",
+      "km": 2.3
+    }
   },
   "NO-osm7603820321": {
     "status": "ok",
@@ -3920,7 +4624,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Kabben",
+      "place": "hamlet",
+      "km": 2.3
+    }
   },
   "NO-osm7745606411": {
     "status": "ok",
@@ -3939,7 +4647,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Remmem",
+      "place": "hamlet",
+      "km": 6.3
+    }
   },
   "NO-osm9968045162": {
     "status": "ok",
@@ -3981,7 +4693,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Nesdal",
+      "place": "hamlet",
+      "km": 4.4
+    }
   },
   "NO-osm1876649633": {
     "status": "ok",
@@ -4000,7 +4716,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Hyttudn",
+      "place": "hamlet",
+      "km": 5.5
+    }
   },
   "NO-osm26863304": {
     "status": "ok",
@@ -4249,7 +4969,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Tømmerbakken",
+      "place": "hamlet",
+      "km": 22
+    }
   },
   "NO-osm13670189156": {
     "status": "ok",
@@ -4268,7 +4992,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Tømmerbakken",
+      "place": "hamlet",
+      "km": 22
+    }
   },
   "NO-osm2710923873": {
     "status": "ok",
@@ -4540,7 +5268,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Stavem",
+      "place": "hamlet",
+      "km": 6.6
+    }
   },
   "NO-osm7567366641": {
     "status": "ok",
@@ -4566,7 +5298,12 @@
     }
   },
   "NO-osm11536155154": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Lesjaskog",
+      "place": "village",
+      "km": 8.7
+    }
   },
   "NO-osm1870983739": {
     "status": "ok",
@@ -4631,7 +5368,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Prinsehytta",
+      "place": "hamlet",
+      "km": 0.2
+    }
   },
   "NO-osm26865077": {
     "status": "ok",
@@ -4818,10 +5559,20 @@
     }
   },
   "NO-osm9980744446": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Fosnes",
+      "place": "village",
+      "km": 4.9
+    }
   },
   "NO-osm9968044762": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Fåberg",
+      "place": "hamlet",
+      "km": 10
+    }
   },
   "NO-osm9968045047": {
     "status": "ok",
@@ -4840,10 +5591,19 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Fåbergstølen",
+      "place": "hamlet",
+      "km": 8.3
+    }
   },
   "NO-osm3411989863": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Hjerkinn",
+      "place": "village",
+      "km": 18.6
+    }
   },
   "NO-osm9968044791": {
     "status": "ok",
@@ -4862,7 +5622,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Fåbergstølen",
+      "place": "hamlet",
+      "km": 8.3
+    }
   },
   "NO-osm9980744270": {
     "status": "ok",
@@ -4881,7 +5645,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Flatmark",
+      "place": "hamlet",
+      "km": 7.2
+    }
   },
   "NO-osm26862795": {
     "status": "ok",
@@ -4900,7 +5668,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Remmem",
+      "place": "hamlet",
+      "km": 0.1
+    }
   },
   "NO-osm7827807392": {
     "status": "ok",
@@ -4919,7 +5691,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Erstad",
+      "place": "hamlet",
+      "km": 0.6
+    }
   },
   "NO-osm2782703837": {
     "status": "ok",
@@ -4938,7 +5714,11 @@
     "gapsM": 0,
     "maxSac": 4,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Sjølisætra",
+      "place": "hamlet",
+      "km": 0.9
+    }
   },
   "NO-osm8241306157": {
     "status": "ok",
@@ -4957,7 +5737,11 @@
     "gapsM": 0,
     "maxSac": 1,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Sjølisætra",
+      "place": "hamlet",
+      "km": 6.8
+    }
   },
   "NO-osm5777740710": {
     "status": "ok",
@@ -4999,10 +5783,19 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Stavem",
+      "place": "hamlet",
+      "km": 6.9
+    }
   },
   "NO-osm1871004972": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Østerbø",
+      "place": "hamlet",
+      "km": 10
+    }
   },
   "NO-osm26864841": {
     "status": "ok",
@@ -5040,7 +5833,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Fåbergstølen",
+      "place": "hamlet",
+      "km": 8.3
+    }
   },
   "NO-osm9968045006": {
     "status": "ok",
@@ -5112,7 +5909,12 @@
     }
   },
   "NO-osm11455133481": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Jakobsbakken",
+      "place": "hamlet",
+      "km": 14.8
+    }
   },
   "NO-osm26864742": {
     "status": "ok",
@@ -5131,7 +5933,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Åkerådalen",
+      "place": "hamlet",
+      "km": 2.4
+    }
   },
   "NO-osm9968045268": {
     "status": "ok",
@@ -5180,7 +5986,12 @@
     }
   },
   "NO-osm13002470556": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Tjørnberg",
+      "place": "hamlet",
+      "km": 12.2
+    }
   },
   "NO-osm14257697283": {
     "status": "ok",
@@ -5199,10 +6010,19 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Steindalen - Gievdanvággi - Kivetänlahti",
+      "place": "hamlet",
+      "km": 0.4
+    }
   },
   "NO-osm26864126": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Storjord",
+      "place": "hamlet",
+      "km": 7
+    }
   },
   "NO-osm11405122078": {
     "status": "ok",
@@ -5221,7 +6041,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Finse",
+      "place": "hamlet",
+      "km": 0.5
+    }
   },
   "NO-osm5823165197": {
     "status": "ok",
@@ -5247,7 +6071,12 @@
     }
   },
   "NO-osm11415522403": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Fåbergstølen",
+      "place": "hamlet",
+      "km": 8.7
+    }
   },
   "NO-osm26863120": {
     "status": "ok",
@@ -5289,7 +6118,11 @@
     "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Gjendesheim",
+      "place": "hamlet",
+      "km": 0.1
+    }
   },
   "NO-osm9255762723": {
     "status": "ok",
@@ -5308,7 +6141,11 @@
     "gapsM": 0,
     "maxSac": 1,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Billingen",
+      "place": "hamlet",
+      "km": 0.5
+    }
   },
   "NO-osm7905419006": {
     "status": "ok",
@@ -5380,7 +6217,12 @@
     }
   },
   "NO-osm26863206": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Innfjorden",
+      "place": "village",
+      "km": 13.6
+    }
   },
   "NO-osm7779353537": {
     "status": "ok",
@@ -5537,10 +6379,19 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Hallingskeid",
+      "place": "hamlet",
+      "km": 15.3
+    }
   },
   "NO-osm11536155147": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Lesjaverk",
+      "place": "village",
+      "km": 19.8
+    }
   },
   "NO-osm2667287093": {
     "status": "ok",
@@ -5562,7 +6413,12 @@
     "nearestPlace": null
   },
   "NO-osm26862893": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Rånvassbotn - Ránuvuopmi",
+      "place": "hamlet",
+      "km": 5.6
+    }
   },
   "NO-osm9968045353": {
     "status": "ok",
@@ -5588,10 +6444,20 @@
     }
   },
   "NO-osm11410570549": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Borgund",
+      "place": "village",
+      "km": 11.2
+    }
   },
   "NO-osm1407833744": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Haukeliseter",
+      "place": "hamlet",
+      "km": 13.9
+    }
   },
   "NO-osm9088999100": {
     "status": "ok",
@@ -5610,10 +6476,19 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Ljøsne",
+      "place": "hamlet",
+      "km": 9.4
+    }
   },
   "NO-osm1876098085": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Østerbø",
+      "place": "hamlet",
+      "km": 10.8
+    }
   },
   "NO-osm2344117793": {
     "status": "ok",
@@ -5639,7 +6514,12 @@
     }
   },
   "NO-osm11410570223": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kaupanger",
+      "place": "village",
+      "km": 11.1
+    }
   },
   "NO-osm9089024428": {
     "status": "ok",
@@ -5711,10 +6591,12 @@
     }
   },
   "NO-osm26864090": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": null
   },
   "NO-osm3190294808": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": null
   },
   "NO-osm2344096892": {
     "status": "ok",
@@ -5832,7 +6714,8 @@
     }
   },
   "NO-osm1876702728": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": null
   },
   "NO-osm5777740689": {
     "status": "ok",
@@ -5851,7 +6734,11 @@
     "gapsM": 212,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Lyngheim",
+      "place": "hamlet",
+      "km": 14.5
+    }
   },
   "NO-osm7733520358": {
     "status": "ok",
@@ -5870,7 +6757,11 @@
     "gapsM": 212,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Lyngheim",
+      "place": "hamlet",
+      "km": 14.5
+    }
   },
   "NO-osm2344550636": {
     "status": "ok",
@@ -5889,7 +6780,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Remmem",
+      "place": "hamlet",
+      "km": 6.3
+    }
   },
   "NO-osm9968044786": {
     "status": "ok",
@@ -5961,7 +6856,12 @@
     }
   },
   "NO-osm9968045124": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Lesjaverk",
+      "place": "village",
+      "km": 8.8
+    }
   },
   "NO-osm9968044899": {
     "status": "ok",
@@ -6079,10 +6979,20 @@
     }
   },
   "NO-osm26863462": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Bustadmoen",
+      "place": "hamlet",
+      "km": 16.5
+    }
   },
   "NO-osm5232650830": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Bustadmoen",
+      "place": "hamlet",
+      "km": 15.1
+    }
   },
   "NO-osm2710923961": {
     "status": "ok",
@@ -6101,7 +7011,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Snøva",
+      "place": "hamlet",
+      "km": 10.1
+    }
   },
   "NO-osm2826644150": {
     "status": "ok",
@@ -6120,7 +7034,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Ottemsøyan",
+      "place": "hamlet",
+      "km": 0.3
+    }
   },
   "NO-osm2826602424": {
     "status": "ok",
@@ -6139,7 +7057,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Snøva",
+      "place": "hamlet",
+      "km": 10.1
+    }
   },
   "NO-osm2826644149": {
     "status": "ok",
@@ -6158,7 +7080,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Ottemsøyan",
+      "place": "hamlet",
+      "km": 0.3
+    }
   },
   "NO-osm1870649489": {
     "status": "ok",
@@ -6177,7 +7103,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Østerbø",
+      "place": "hamlet",
+      "km": 6.5
+    }
   },
   "NO-osm1875714963": {
     "status": "ok",
@@ -6196,7 +7126,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Østerbø",
+      "place": "hamlet",
+      "km": 4.3
+    }
   },
   "NO-osm9968045343": {
     "status": "ok",
@@ -6215,7 +7149,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Ormeli",
+      "place": "hamlet",
+      "km": 9.6
+    }
   },
   "NO-osm26863395": {
     "status": "ok",
@@ -6264,7 +7202,12 @@
     }
   },
   "NO-osm2028797544": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Hadlaskard",
+      "place": "hamlet",
+      "km": 8.4
+    }
   },
   "NO-osm10852526769": {
     "status": "ok",
@@ -6286,7 +7229,12 @@
     "nearestPlace": null
   },
   "NO-osm1861403682": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Leirbukt - Lánjluokta",
+      "place": "hamlet",
+      "km": 4.5
+    }
   },
   "NO-osm9968044760": {
     "status": "ok",
@@ -6328,7 +7276,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Mistdalen",
+      "place": "hamlet",
+      "km": 0.4
+    }
   },
   "NO-osm5763692788": {
     "status": "ok",
@@ -6347,7 +7299,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Griningsdalen",
+      "place": "hamlet",
+      "km": 2.8
+    }
   },
   "NO-osm8021765577": {
     "status": "ok",
@@ -6366,7 +7322,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Griningsdalen",
+      "place": "hamlet",
+      "km": 2.8
+    }
   },
   "NO-osm3165548887": {
     "status": "ok",
@@ -6530,16 +7490,36 @@
     }
   },
   "NO-osm12818937427": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Nordli",
+      "place": "hamlet",
+      "km": 7.7
+    }
   },
   "NO-osm12818937426": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Bustadmoen",
+      "place": "hamlet",
+      "km": 8.9
+    }
   },
   "NO-osm9112852323": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kinsarvik",
+      "place": "village",
+      "km": 18.2
+    }
   },
   "NO-osm11415522113": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Gaupne",
+      "place": "village",
+      "km": 19.6
+    }
   },
   "NO-osm26863378": {
     "status": "ok",
@@ -6558,10 +7538,19 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Jensvoll",
+      "place": "hamlet",
+      "km": 5.4
+    }
   },
   "NO-osm13547295686": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Jensvoll",
+      "place": "hamlet",
+      "km": 10.8
+    }
   },
   "NO-osm9968044752": {
     "status": "ok",
@@ -6603,7 +7592,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Lissætre",
+      "place": "hamlet",
+      "km": 8
+    }
   },
   "NO-osm6256384701": {
     "status": "ok",
@@ -6668,7 +7661,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Stenbueng",
+      "place": "hamlet",
+      "km": 7
+    }
   },
   "NO-osm7905402642": {
     "status": "ok",
@@ -6733,7 +7730,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Mørekvam",
+      "place": "hamlet",
+      "km": 3.3
+    }
   },
   "NO-osm11536402313": {
     "status": "ok",
@@ -6752,7 +7753,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Reindalsætra",
+      "place": "hamlet",
+      "km": 7.9
+    }
   },
   "NO-osm26864734": {
     "status": "ok",
@@ -6817,10 +7822,19 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Smørlie",
+      "place": "hamlet",
+      "km": 7.7
+    }
   },
   "NO-osm11536155186": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Bjorli",
+      "place": "village",
+      "km": 12.4
+    }
   },
   "NO-osm26864970": {
     "status": "ok",
@@ -6908,7 +7922,11 @@
     "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Kroka",
+      "place": "hamlet",
+      "km": 2.3
+    }
   },
   "NO-osm11398148137": {
     "status": "ok",
@@ -6927,7 +7945,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Haukeliseter",
+      "place": "hamlet",
+      "km": 8.3
+    }
   },
   "NO-osm11398148079": {
     "status": "ok",
@@ -6946,10 +7968,15 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Haukeliseter",
+      "place": "hamlet",
+      "km": 9.2
+    }
   },
   "NO-osm26864400": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": null
   },
   "NO-osm3161949329": {
     "status": "ok",
@@ -6991,13 +8018,27 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Haukeliseter",
+      "place": "hamlet",
+      "km": 1.4
+    }
   },
   "NO-osm9968045144": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Fåberg",
+      "place": "hamlet",
+      "km": 4.8
+    }
   },
   "NO-osm9968044768": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Gaupne",
+      "place": "village",
+      "km": 15.1
+    }
   },
   "NO-osm9968044993": {
     "status": "ok",
@@ -7039,7 +8080,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Bjørnhollia",
+      "place": "hamlet",
+      "km": 2.6
+    }
   },
   "NO-osm8909249025": {
     "status": "ok",
@@ -7058,7 +8103,11 @@
     "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Tveit",
+      "place": "hamlet",
+      "km": 2.4
+    }
   },
   "NO-osm633035976": {
     "status": "ok",
@@ -7077,7 +8126,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Haukeliseter",
+      "place": "hamlet",
+      "km": 1.4
+    }
   },
   "NO-osm5899090630": {
     "status": "ok",
@@ -7126,7 +8179,12 @@
     }
   },
   "NO-osm5248270675": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Elda",
+      "place": "hamlet",
+      "km": 5.9
+    }
   },
   "NO-osm5388921086": {
     "status": "ok",
@@ -7191,7 +8249,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Bulie",
+      "place": "hamlet",
+      "km": 0.3
+    }
   },
   "NO-osm26863205": {
     "status": "ok",
@@ -7210,7 +8272,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Borkhussætra",
+      "place": "hamlet",
+      "km": 5
+    }
   },
   "NO-osm3894581527": {
     "status": "ok",
@@ -7275,7 +8341,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Åsen",
+      "place": "hamlet",
+      "km": 3.9
+    }
   },
   "NO-osm9980744636": {
     "status": "ok",
@@ -7347,7 +8417,12 @@
     }
   },
   "NO-osm2739396651": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Leiråmoen",
+      "place": "hamlet",
+      "km": 7.3
+    }
   },
   "NO-osm11405122055": {
     "status": "ok",
@@ -7366,13 +8441,27 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Myrdal",
+      "place": "hamlet",
+      "km": 5.4
+    }
   },
   "NO-osm26863060": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Skei",
+      "place": "village",
+      "km": 9.7
+    }
   },
   "NO-osm3888558527": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Skei",
+      "place": "village",
+      "km": 17.8
+    }
   },
   "NO-osm8959814381": {
     "status": "ok",
@@ -7391,7 +8480,11 @@
     "gapsM": 0,
     "maxSac": 1,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Nørdre Høydalen",
+      "place": "hamlet",
+      "km": 3.8
+    }
   },
   "NO-osm5763692787": {
     "status": "ok",
@@ -7410,7 +8503,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Hindsæter",
+      "place": "hamlet",
+      "km": 3.3
+    }
   },
   "NO-osm26864827": {
     "status": "ok",
@@ -7429,7 +8526,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Tømmerbakken",
+      "place": "hamlet",
+      "km": 2
+    }
   },
   "NO-osm5272305622": {
     "status": "ok",
@@ -7478,7 +8579,12 @@
     }
   },
   "NO-osm5538123070": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ulvik",
+      "place": "village",
+      "km": 12.4
+    }
   },
   "NO-osm26864717": {
     "status": "ok",
@@ -7642,7 +8748,12 @@
     }
   },
   "NO-osm3940279343": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Arabygdi",
+      "place": "village",
+      "km": 8.6
+    }
   },
   "NO-osm11163376491": {
     "status": "ok",
@@ -7684,16 +8795,35 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Stenbueng",
+      "place": "hamlet",
+      "km": 8.6
+    }
   },
   "NO-osm26864814": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Lattervika - Láhttárluokta",
+      "place": "hamlet",
+      "km": 10.7
+    }
   },
   "NO-osm6225742253": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Lattervika - Láhttárluokta",
+      "place": "hamlet",
+      "km": 10.5
+    }
   },
   "NO-osm7735092139": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Førholen",
+      "place": "hamlet",
+      "km": 7.4
+    }
   },
   "NO-osm11425154850": {
     "status": "ok",
@@ -7712,7 +8842,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Prinsehytta",
+      "place": "hamlet",
+      "km": 5.9
+    }
   },
   "NO-osm8223343547": {
     "status": "ok",
@@ -7819,7 +8953,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Åsen",
+      "place": "hamlet",
+      "km": 3.9
+    }
   },
   "NO-osm9980744591": {
     "status": "ok",
@@ -7838,7 +8976,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Åsen",
+      "place": "hamlet",
+      "km": 3.9
+    }
   },
   "NO-osm9438059539": {
     "status": "ok",
@@ -7864,10 +9006,20 @@
     }
   },
   "NO-osm5063820906": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Røldal",
+      "place": "village",
+      "km": 10.7
+    }
   },
   "NO-osm26864050": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Snøva",
+      "place": "hamlet",
+      "km": 20.3
+    }
   },
   "NO-osm26864806": {
     "status": "ok",
@@ -7886,7 +9038,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Snøva",
+      "place": "hamlet",
+      "km": 12.6
+    }
   },
   "NO-osm510904919": {
     "status": "ok",
@@ -8131,7 +9287,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Storsetra",
+      "place": "hamlet",
+      "km": 17.9
+    }
   },
   "NO-osm9968045045": {
     "status": "ok",
@@ -8180,7 +9340,12 @@
     }
   },
   "NO-osm11414226170": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Steinklepp",
+      "place": "village",
+      "km": 5.1
+    }
   },
   "NO-osm9374686276": {
     "status": "ok",
@@ -8199,7 +9364,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Lægreidsvedal",
+      "place": "hamlet",
+      "km": 4
+    }
   },
   "NO-osm9374686220": {
     "status": "ok",
@@ -8218,7 +9387,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Lægreidsvedal",
+      "place": "hamlet",
+      "km": 4
+    }
   },
   "NO-osm1907537125": {
     "status": "ok",
@@ -8237,7 +9410,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Finse",
+      "place": "hamlet",
+      "km": 13.6
+    }
   },
   "NO-osm5538083061": {
     "status": "ok",
@@ -8440,7 +9617,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Spekedalssætra",
+      "place": "hamlet",
+      "km": 0
+    }
   },
   "NO-osm9968045156": {
     "status": "ok",
@@ -8505,7 +9686,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Indrejorda",
+      "place": "hamlet",
+      "km": 0.3
+    }
   },
   "NO-osm9980744554": {
     "status": "ok",
@@ -8577,10 +9762,20 @@
     }
   },
   "NO-osm2344542087": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Finnset",
+      "place": "hamlet",
+      "km": 6.8
+    }
   },
   "NO-osm9980744248": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Finnset",
+      "place": "hamlet",
+      "km": 3.8
+    }
   },
   "NO-osm26864831": {
     "status": "ok",
@@ -8629,7 +9824,12 @@
     }
   },
   "NO-osm26864516": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Svarthaugen",
+      "place": "hamlet",
+      "km": 3.9
+    }
   },
   "NO-osm8275158252": {
     "status": "ok",
@@ -8648,10 +9848,19 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Søgard",
+      "place": "hamlet",
+      "km": 0.9
+    }
   },
   "NO-osm26864879": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kilvik",
+      "place": "hamlet",
+      "km": 11.4
+    }
   },
   "NO-osm11409952068": {
     "status": "ok",
@@ -8670,7 +9879,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Slettane",
+      "place": "hamlet",
+      "km": 0.2
+    }
   },
   "NO-osm3422058889": {
     "status": "ok",
@@ -8811,10 +10024,20 @@
     }
   },
   "NO-osm11455115153": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Oteren - Čávkkus - Saukkonen",
+      "place": "village",
+      "km": 17.5
+    }
   },
   "NO-osm26863535": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Oteren - Čávkkus - Saukkonen",
+      "place": "village",
+      "km": 13.9
+    }
   },
   "NO-osm26864404": {
     "status": "ok",
@@ -8925,7 +10148,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Flåmsætrin",
+      "place": "hamlet",
+      "km": 2
+    }
   },
   "NO-osm5272305623": {
     "status": "ok",
@@ -8990,13 +10217,27 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Bjørnhollia",
+      "place": "hamlet",
+      "km": 2.6
+    }
   },
   "NO-osm8594522496": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Lakselvbukt - Moskaluokta",
+      "place": "village",
+      "km": 8.7
+    }
   },
   "NO-osm26862557": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Oteren - Čávkkus - Saukkonen",
+      "place": "village",
+      "km": 6.9
+    }
   },
   "NO-osm9968045161": {
     "status": "ok",
@@ -9114,7 +10355,12 @@
     }
   },
   "NO-osm9980744630": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Krokane",
+      "place": "hamlet",
+      "km": 19.9
+    }
   },
   "NO-osm26864130": {
     "status": "ok",
@@ -9202,7 +10448,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Bleskestad",
+      "place": "hamlet",
+      "km": 3.2
+    }
   },
   "NO-osm9968044992": {
     "status": "ok",
@@ -9221,7 +10471,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Sletta",
+      "place": "hamlet",
+      "km": 2.2
+    }
   },
   "NO-osm26864091": {
     "status": "ok",
@@ -9293,7 +10547,12 @@
     }
   },
   "NO-osm9968045113": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Møsstrond",
+      "place": "village",
+      "km": 13.3
+    }
   },
   "NO-osm9968045379": {
     "status": "ok",
@@ -9335,7 +10594,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Straumsmoen",
+      "place": "hamlet",
+      "km": 13.8
+    }
   },
   "NO-osm2344111314": {
     "status": "ok",
@@ -9499,7 +10762,12 @@
     }
   },
   "NO-osm3888558529": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Fjærland",
+      "place": "village",
+      "km": 7.8
+    }
   },
   "NO-osm3094325037": {
     "status": "ok",
@@ -9518,7 +10786,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Verkjessætre",
+      "place": "hamlet",
+      "km": 5.7
+    }
   },
   "NO-osm26864711": {
     "status": "ok",
@@ -9797,10 +11069,20 @@
     }
   },
   "NO-osm9968044855": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Skjolden",
+      "place": "village",
+      "km": 10.7
+    }
   },
   "NO-osm9968045240": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Skjolden",
+      "place": "village",
+      "km": 14.3
+    }
   },
   "NO-osm9968044778": {
     "status": "ok",
@@ -9872,7 +11154,12 @@
     }
   },
   "NO-osm11455133473": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Tuven",
+      "place": "hamlet",
+      "km": 10.8
+    }
   },
   "NO-osm6256434341": {
     "status": "ok",
@@ -9891,7 +11178,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Flåmsætrin",
+      "place": "hamlet",
+      "km": 5.5
+    }
   },
   "NO-osm3342978830": {
     "status": "ok",
@@ -9956,7 +11247,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Bjørnsgardssætre",
+      "place": "hamlet",
+      "km": 0.3
+    }
   },
   "NO-osm3103505292": {
     "status": "ok",
@@ -9975,7 +11270,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Melbysætra",
+      "place": "hamlet",
+      "km": 7.5
+    }
   },
   "NO-osm2344108505": {
     "status": "ok",
@@ -10162,10 +11461,16 @@
     }
   },
   "NO-osm13432614525": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": null
   },
   "NO-osm11536155266": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Langleitsgrendi",
+      "place": "hamlet",
+      "km": 11.8
+    }
   },
   "NO-osm4286657141": {
     "status": "ok",
@@ -10207,7 +11512,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Vålåskaret",
+      "place": "hamlet",
+      "km": 11
+    }
   },
   "NO-osm9968045171": {
     "status": "ok",
@@ -10226,10 +11535,19 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Kyrkjestølane",
+      "place": "hamlet",
+      "km": 13.2
+    }
   },
   "NO-osm9980744578": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Møsstrond",
+      "place": "village",
+      "km": 9.4
+    }
   },
   "NO-osm3347819862": {
     "status": "ok",
@@ -10248,7 +11566,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Stadsbuøyen",
+      "place": "hamlet",
+      "km": 9.2
+    }
   },
   "NO-osm11405122291": {
     "status": "ok",
@@ -10267,7 +11589,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Finse",
+      "place": "hamlet",
+      "km": 0.7
+    }
   },
   "NO-osm26863001": {
     "status": "ok",
@@ -10332,10 +11658,19 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Søreng",
+      "place": "hamlet",
+      "km": 5.9
+    }
   },
   "NO-osm26862619": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Skinnarbu",
+      "place": "village",
+      "km": 10.8
+    }
   },
   "NO-osm5813151050": {
     "status": "ok",
@@ -10377,7 +11712,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Hellandsbygda",
+      "place": "hamlet",
+      "km": 3.3
+    }
   },
   "NO-osm6236387970": {
     "status": "ok",
@@ -10426,7 +11765,12 @@
     }
   },
   "NO-osm11410570687": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Steinklepp",
+      "place": "village",
+      "km": 8.6
+    }
   },
   "NO-osm9980744260": {
     "status": "ok",
@@ -10514,7 +11858,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Lægreidsvedal",
+      "place": "hamlet",
+      "km": 4
+    }
   },
   "NO-osm9968044796": {
     "status": "ok",
@@ -10602,10 +11950,19 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Kjølvollan",
+      "place": "hamlet",
+      "km": 12.1
+    }
   },
   "NO-osm26864501": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Nordkjosbotn - Gárgán",
+      "place": "village",
+      "km": 9.3
+    }
   },
   "NO-osm5780434939": {
     "status": "ok",
@@ -10654,7 +12011,12 @@
     }
   },
   "NO-osm5799846399": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Hellesylt",
+      "place": "village",
+      "km": 9.3
+    }
   },
   "NO-osm7779353538": {
     "status": "ok",
@@ -10696,7 +12058,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Erstad",
+      "place": "hamlet",
+      "km": 0.6
+    }
   },
   "NO-osm9968044827": {
     "status": "ok",
@@ -10761,7 +12127,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Småbakkan",
+      "place": "hamlet",
+      "km": 3.4
+    }
   },
   "NO-osm606354343": {
     "status": "ok",
@@ -10803,7 +12173,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Bergset",
+      "place": "hamlet",
+      "km": 13.4
+    }
   },
   "NO-osm11398148033": {
     "status": "ok",
@@ -10875,7 +12249,12 @@
     }
   },
   "NO-osm8298046255": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Hommestøylane",
+      "place": "hamlet",
+      "km": 7.6
+    }
   },
   "NO-osm3355991272": {
     "status": "ok",
@@ -10894,7 +12273,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Baugslia",
+      "place": "hamlet",
+      "km": 8.8
+    }
   },
   "NO-osm7334506142": {
     "status": "ok",
@@ -10913,7 +12296,11 @@
     "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Maurvangen",
+      "place": "hamlet",
+      "km": 3.3
+    }
   },
   "NO-osm26864504": {
     "status": "ok",
@@ -10978,7 +12365,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Espe",
+      "place": "hamlet",
+      "km": 7.4
+    }
   },
   "NO-osm26862875": {
     "status": "ok",
@@ -11004,7 +12395,8 @@
     }
   },
   "NO-osm26863277": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": null
   },
   "NO-osm2344109223": {
     "status": "ok",
@@ -11046,7 +12438,11 @@
     "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Vegaskilet",
+      "place": "hamlet",
+      "km": 1.8
+    }
   },
   "NO-osm9968045323": {
     "status": "ok",
@@ -11065,7 +12461,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Bygdin",
+      "place": "hamlet",
+      "km": 2.6
+    }
   },
   "NO-osm3447604500": {
     "status": "ok",
@@ -11137,13 +12537,28 @@
     }
   },
   "NO-osm11536612090": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Håkstad",
+      "place": "hamlet",
+      "km": 5.8
+    }
   },
   "NO-osm6159156240": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Nordkjosbotn - Gárgán",
+      "place": "village",
+      "km": 7.9
+    }
   },
   "NO-osm26863194": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Tverrelvmoen",
+      "place": "hamlet",
+      "km": 6.4
+    }
   },
   "NO-osm8223343546": {
     "status": "ok",
@@ -11192,6 +12607,11 @@
     }
   },
   "NO-osm2016395112": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Hellesylt",
+      "place": "village",
+      "km": 7.1
+    }
   }
 }

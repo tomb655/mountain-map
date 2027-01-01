@@ -508,5 +508,34 @@
         "Helmet; crampons early in summer"
       ]
     }
+  },
+  "IT-osm58999222": {
+    "difficulty": "serious",
+    "difficultyReason": "Active volcano: above about 2,900 m the summit craters may only be visited with an authorised volcano guide, and access closes during eruptions.",
+    "summary": "Etna is Europe's highest and most active volcano, above Catania in Sicily. Its height changes with eruptions, and its summit craters are often off limits.",
+    "normalRoute": {
+      "start": "Rifugio Sapienza (south side), with the Funivia dell'Etna cable car to about 2,500 m",
+      "parking": "Rifugio Sapienza",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-7 from the cable car with a guide",
+      "description": "From the Rifugio Sapienza take the cable car and the 4x4 buses to about 2,900 m, then walk with an authorised guide to the summit craters when the authorities allow it. Check the current access ordinance (Protezione Civile and the Parco dell'Etna) before going."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "May to October. Winter brings snow; eruptions can close the summit at any time.",
+    "hazards": [
+      "Volcanic gases, ash and sudden explosions near the craters",
+      "Access restrictions: follow the current ordinance",
+      "Cold wind and fog at altitude; strong sun on black lava"
+    ],
+    "nearestTown": "Nicolosi"
   }
 }

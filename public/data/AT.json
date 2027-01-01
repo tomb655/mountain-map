@@ -3012,7 +3012,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Plangeross",
     "links": [
       {
         "label": "Wikipedia",
@@ -4499,7 +4499,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Vent",
     "links": [
       {
         "label": "Wikipedia",
@@ -4807,7 +4807,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Obergurgl",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -5339,7 +5339,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Plangeross",
     "links": [
       {
         "label": "Wikipedia",
@@ -6876,7 +6876,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Plangeross",
     "links": [
       {
         "label": "Wikipedia",
@@ -8409,7 +8409,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Plangeross",
     "links": [
       {
         "label": "Wikipedia",
@@ -8855,7 +8855,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Hinterbichl",
     "links": [
       {
         "label": "Wikipedia (German)",
@@ -9464,7 +9464,7 @@
       "Glaciers and crevasses on some approaches above about 3,000 m",
       "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Praxmar",
     "links": [
       {
         "label": "Wikipedia",
@@ -9910,7 +9910,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Krimml",
     "links": [
       {
         "label": "Wikipedia",
@@ -12453,7 +12453,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Hinterbichl",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -13199,7 +13199,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Brenner - Brennero",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -13493,7 +13493,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Galtür",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -14534,7 +14534,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Hinterbichl",
     "links": [
       {
         "label": "Wikipedia (German)",
@@ -14566,28 +14566,29 @@
     "lat": 47.1880444,
     "lon": 12.6874982,
     "region": "Hohe Tauern",
-    "difficulty": "serious",
-    "difficultyReason": "The hardest path on the shortest mapped route is graded T5 (demanding alpine hiking) on the SAC scale: exposed, with hands needed.",
-    "summary": "Kitzsteinhorn is a 3,203 m peak in the Hohe Tauern, with about 424 m of prominence. The nearest village to the start of its shortest mapped route is Niedernsill.",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "Kitzsteinhorn is a 3,203 m peak in the Hohe Tauern, with about 424 m of prominence.",
     "normalRoute": {
-      "start": "Gletscher Shuttle railway station",
-      "parking": "Not needed: the route starts at a railway station",
-      "distanceKm": 0.5,
-      "ascentM": 220,
-      "typicalHours": "0.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 220 m over 0.3 km from Gletscher Shuttle railway station to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
     },
     "gear": {
       "summer": [
-        "Sturdy mountain boots with a good grip",
-        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
-        "Hiking map at 1:25,000 (e.g. Alpenverein or Kompass) or a map app with offline maps",
-        "Food, plenty of water, sun cream and sunglasses",
-        "Helmet on rocky and cable-protected routes"
+        "Mountaineering boots that take crampons, crampons and an ice axe",
+        "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a certified mountain guide)",
+        "Helmet",
+        "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
+        "Glacier glasses and high-factor sun cream",
+        "Map, altimeter or GPS, head torch; hut reservation"
       ],
       "winter": [
-        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
-        "Check the avalanche bulletin (lawinen.report or the regional warning service); most summer paths are not marked or safe in winter"
+        "Ski-mountaineering or winter alpinism only: full avalanche kit (transceiver, shovel, probe) and training",
+        "Check the avalanche bulletin; most huts are closed or have only a winter room outside summer"
       ]
     },
     "bestMonths": [
@@ -14595,12 +14596,11 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
     "hazards": [
+      "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early",
-      "Steep ground, and old snow patches into early summer",
-      "Glaciers and crevasses on some approaches above about 3,000 m",
-      "Exposed sections where a slip could be serious"
+      "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
     "nearestTown": "Niedernsill",
     "links": [
@@ -14619,14 +14619,10 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
-    "estimated": [
-      "distanceKm",
-      "ascentM",
-      "typicalHours"
-    ],
-    "estimateBasis": "Shortest mapped route from Gletscher Shuttle railway station, out and back",
     "gearNeeded": [
-      "helmet"
+      "helmet",
+      "crampons",
+      "rope"
     ]
   },
   {
@@ -16634,7 +16630,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Brandberg",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -17507,7 +17503,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Brandberg",
     "links": [
       {
         "label": "Wikipedia (German)",
@@ -18922,7 +18918,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Krimml",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -21367,7 +21363,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Pfunds",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -22705,7 +22701,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Brandberg",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -23967,7 +23963,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Neukirchen am Großvenediger",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -25604,7 +25600,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Krimml",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -28619,7 +28615,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Madseit",
     "links": [
       {
         "label": "Wikipedia (German)",
@@ -29347,7 +29343,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Berg",
     "links": [
       {
         "label": "Wikipedia (German)",
@@ -29782,7 +29778,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Krimml",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -30069,7 +30065,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Krimml",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -31308,7 +31304,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Galtür",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -32187,7 +32183,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Bad Gastein",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -32402,7 +32398,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Bad Gastein",
     "links": [
       {
         "label": "Wikipedia (German)",
@@ -32544,7 +32540,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Ginzling",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -35050,7 +35046,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Brandberg",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -38130,7 +38126,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Sankt Johann im Walde",
     "links": [
       {
         "label": "Wikipedia (German)",
@@ -39138,7 +39134,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Berg",
     "links": [
       {
         "label": "Wikipedia (German)",
@@ -41890,7 +41886,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Böckstein",
     "links": [
       {
         "label": "Wikipedia (German)",
@@ -44640,7 +44636,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Ginzling",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -45478,7 +45474,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Rosental",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -48385,7 +48381,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Ginzling",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -52383,7 +52379,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Reitlehen",
     "links": [
       {
         "label": "Wikipedia (German)",
@@ -54011,7 +54007,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Ginzling",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -61079,7 +61075,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Brandstatt",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -64574,7 +64570,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Ginzling",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -66052,7 +66048,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Gerlos",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -71253,7 +71249,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Absam",
     "links": [
       {
         "label": "Wikipedia (German)",
@@ -78397,7 +78393,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Böckstein",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -79962,7 +79958,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Absam",
     "links": [
       {
         "label": "Wikipedia (German)",
@@ -82955,7 +82951,7 @@
       "Afternoon thunderstorms in summer: start early",
       "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Absam",
     "links": [
       {
         "label": "Wikipedia (German)",
@@ -89945,7 +89941,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Absam",
     "links": [
       {
         "label": "Wikipedia (German)",
@@ -122760,7 +122756,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Hinterhornbach",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -123185,7 +123181,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Torren",
     "links": [
       {
         "label": "Wikipedia (German)",
@@ -134067,7 +134063,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Tenneck",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -149559,7 +149555,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Hinterhornbach",
     "links": [
       {
         "label": "Wikipedia",
@@ -149877,20 +149873,19 @@
     "lat": 47.1697819,
     "lon": 12.7229089,
     "region": "Hohe Tauern",
-    "difficulty": "serious",
-    "difficultyReason": "The shortest mapped route includes a via ferrata (fixed cables and ladders).",
-    "summary": "Höhenburg is a 2,108 m peak in the Hohe Tauern, with about 105 m of prominence. The nearest village to the start of its shortest mapped route is Fusch an der Großglocknerstraße.",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "Höhenburg is a 2,108 m peak in the Hohe Tauern, with about 105 m of prominence.",
     "normalRoute": {
-      "start": "Staumauer, near Fusch an der Großglocknerstraße",
-      "parking": "No named car park is mapped at the start: check local signs",
-      "distanceKm": 0.4,
-      "ascentM": 120,
-      "typicalHours": "0.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 90 m over 0.2 km from Staumauer, near Fusch an der Großglocknerstraße to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
     },
     "gear": {
       "summer": [
-        "Via ferrata set (harness, lanyard with energy absorbers) and helmet",
         "Sturdy mountain boots with a good grip",
         "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
         "Hiking map at 1:25,000 (e.g. Alpenverein or Kompass) or a map app with offline maps",
@@ -149908,12 +149903,10 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
     "hazards": [
-      "Afternoon thunderstorms in summer: start early",
-      "Steep ground, and old snow patches into early summer",
-      "Exposed sections where a slip could be serious",
-      "Via ferrata: needs a via ferrata set and helmet"
+      "Pathless, possibly loose or exposed ground",
+      "Afternoon thunderstorms in summer: start early"
     ],
     "nearestTown": "Fusch an der Großglocknerstraße",
     "links": [
@@ -149932,15 +149925,8 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
-    "estimated": [
-      "distanceKm",
-      "ascentM",
-      "typicalHours"
-    ],
-    "estimateBasis": "Shortest mapped route from Staumauer, near Fusch an der Großglocknerstraße, out and back",
     "gearNeeded": [
-      "helmet",
-      "viaFerrata"
+      "helmet"
     ]
   },
   {
@@ -151066,7 +151052,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Hinterhornbach",
     "links": [
       {
         "label": "Wikipedia",

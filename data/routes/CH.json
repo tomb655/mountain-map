@@ -418,6 +418,29 @@
       "km": 3.5
     }
   },
+  "CH-osm11537755196": {
+    "status": "ok",
+    "oneWayKm": 1.65,
+    "distanceKm": 3.3,
+    "ascentM": 694,
+    "startElevationM": 2659,
+    "start": {
+      "kind": "lift",
+      "name": "Tufternkumme",
+      "parking": "",
+      "lat": 46.03627,
+      "lon": 7.78937
+    },
+    "offPathM": 1080,
+    "gapsM": 52,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Zermatt",
+      "place": "town",
+      "km": 3.5
+    }
+  },
   "CH-osm13135951441": {
     "status": "ok",
     "oneWayKm": 9.99,
@@ -741,7 +764,35 @@
     }
   },
   "CH-osm26862776": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Zermatt",
+      "place": "town",
+      "km": 12.5
+    }
+  },
+  "CH-osm7276514779": {
+    "status": "ok",
+    "oneWayKm": 6.33,
+    "distanceKm": 12.7,
+    "ascentM": 2786,
+    "startElevationM": 2758,
+    "start": {
+      "kind": "lift",
+      "name": "Hirli",
+      "parking": "",
+      "lat": 45.98919,
+      "lon": 7.69878
+    },
+    "offPathM": 64,
+    "gapsM": 158,
+    "maxSac": 6,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Zermatt",
+      "place": "town",
+      "km": 5.3
+    }
   },
   "CH-osm7276463737": {
     "status": "ok",
@@ -836,7 +887,12 @@
     }
   },
   "CH-osm393172219": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "La Forclaz VS",
+      "place": "village",
+      "km": 8.1
+    }
   },
   "CH-osm3042780282": {
     "status": "ok",
@@ -885,7 +941,12 @@
     }
   },
   "CH-osm393169563": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Zermatt",
+      "place": "town",
+      "km": 9.2
+    }
   },
   "CH-osm393169562": {
     "status": "ok",
@@ -1324,6 +1385,29 @@
       "km": 4.3
     }
   },
+  "CH-osm11538122349": {
+    "status": "ok",
+    "oneWayKm": 9.54,
+    "distanceKm": 19.1,
+    "ascentM": 2412,
+    "startElevationM": 1772,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 45.94237,
+      "lon": 7.21728
+    },
+    "offPathM": 866,
+    "gapsM": 0,
+    "maxSac": 6,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Bourg-Saint-Pierre",
+      "place": "village",
+      "km": 1
+    }
+  },
   "CH-osm11537822087": {
     "status": "ok",
     "oneWayKm": 6.76,
@@ -1394,19 +1478,52 @@
     }
   },
   "CH-osm653902561": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Biel",
+      "place": "village",
+      "km": 11.4
+    }
   },
   "CH-osm1372222163": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Grindelwald",
+      "place": "village",
+      "km": 7.3
+    }
   },
   "CH-osm413907884": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Grindelwald",
+      "place": "village",
+      "km": 8.3
+    }
   },
   "CH-osm653902769": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Grindelwald",
+      "place": "village",
+      "km": 10.5
+    }
+  },
+  "CH-osm11538280260": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Grindelwald",
+      "place": "village",
+      "km": 9.3
+    }
   },
   "CH-osm653902617": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Gluringen",
+      "place": "village",
+      "km": 10
+    }
   },
   "CH-osm601525417": {
     "status": "ok",
@@ -1432,7 +1549,12 @@
     }
   },
   "CH-osm5954174148": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Biel",
+      "place": "village",
+      "km": 8.7
+    }
   },
   "CH-osm6801900438": {
     "status": "ok",
@@ -1481,7 +1603,12 @@
     }
   },
   "CH-osm11538003829": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Grindelwald",
+      "place": "village",
+      "km": 10.6
+    }
   },
   "CH-osm1372215859": {
     "status": "ok",
@@ -1507,13 +1634,28 @@
     }
   },
   "CH-osm11537929273": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Grindelwald",
+      "place": "village",
+      "km": 11
+    }
   },
   "CH-osm1372221356": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Grindelwald",
+      "place": "village",
+      "km": 8.2
+    }
   },
   "CH-osm2472024222": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Münster VS",
+      "place": "village",
+      "km": 8.4
+    }
   },
   "CH-osm2472019684": {
     "status": "ok",
@@ -1539,10 +1681,20 @@
     }
   },
   "CH-osm616718869": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Grindelwald",
+      "place": "village",
+      "km": 10.5
+    }
   },
   "CH-osm1372222262": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Guttannen",
+      "place": "village",
+      "km": 11.1
+    }
   },
   "CH-osm364072386": {
     "status": "ok",
@@ -1636,8 +1788,36 @@
       "km": 9.1
     }
   },
+  "CH-osm393165629": {
+    "status": "ok",
+    "oneWayKm": 2.44,
+    "distanceKm": 4.9,
+    "ascentM": 451,
+    "startElevationM": 2571,
+    "start": {
+      "kind": "rail",
+      "name": "Riffelberg",
+      "parking": "",
+      "lat": 45.99282,
+      "lon": 7.75505
+    },
+    "offPathM": 115,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Zermatt",
+      "place": "town",
+      "km": 3.2
+    }
+  },
   "CH-osm26862474": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Bettmeralp",
+      "place": "village",
+      "km": 9.9
+    }
   },
   "CH-osm1372214030": {
     "status": "ok",
@@ -1663,7 +1843,12 @@
     }
   },
   "CH-osm26864059": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Belalp",
+      "place": "village",
+      "km": 5.8
+    }
   },
   "CH-osm344668869": {
     "status": "ok",
@@ -1689,7 +1874,12 @@
     }
   },
   "CH-osm653877997": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Stechelberg",
+      "place": "village",
+      "km": 6.5
+    }
   },
   "CH-osm656427737": {
     "status": "ok",
@@ -1714,8 +1904,36 @@
       "km": 3.6
     }
   },
+  "CH-osm830402796": {
+    "status": "ok",
+    "oneWayKm": 9.37,
+    "distanceKm": 18.7,
+    "ascentM": 2569,
+    "startElevationM": 2158,
+    "start": {
+      "kind": "lift",
+      "name": "Sparrhorn",
+      "parking": "",
+      "lat": 46.3768,
+      "lon": 7.9777
+    },
+    "offPathM": 1292,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Belalp",
+      "place": "village",
+      "km": 0.7
+    }
+  },
   "CH-osm11538123574": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Belalp",
+      "place": "village",
+      "km": 8.1
+    }
   },
   "CH-osm11537485522": {
     "status": "ok",
@@ -1971,7 +2189,12 @@
     }
   },
   "CH-osm12040710125": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Stechelberg",
+      "place": "village",
+      "km": 7.7
+    }
   },
   "CH-osm272880580": {
     "status": "ok",
@@ -1997,13 +2220,28 @@
     }
   },
   "CH-osm653878194": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Grindelwald",
+      "place": "village",
+      "km": 8.3
+    }
   },
   "CH-osm476715219": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Grindelwald",
+      "place": "village",
+      "km": 10.7
+    }
   },
   "CH-osm476715213": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Grindelwald",
+      "place": "village",
+      "km": 9
+    }
   },
   "CH-osm31664302": {
     "status": "ok",
@@ -2052,16 +2290,36 @@
     }
   },
   "CH-osm476715217": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Grindelwald",
+      "place": "village",
+      "km": 10.1
+    }
   },
   "CH-osm2401785474": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Fieschertal",
+      "place": "village",
+      "km": 9.7
+    }
   },
   "CH-osm2478781150": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Fieschertal",
+      "place": "village",
+      "km": 9.9
+    }
   },
   "CH-osm2418263093": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Fieschertal",
+      "place": "village",
+      "km": 10.6
+    }
   },
   "CH-osm26864284": {
     "status": "ok",
@@ -2176,6 +2434,29 @@
       "name": "Pontresina",
       "place": "village",
       "km": 10.2
+    }
+  },
+  "CH-osm1372732761": {
+    "status": "ok",
+    "oneWayKm": 11.69,
+    "distanceKm": 23.4,
+    "ascentM": 2836,
+    "startElevationM": 2009,
+    "start": {
+      "kind": "road",
+      "name": "Via Val Roseg",
+      "parking": "",
+      "lat": 46.43793,
+      "lon": 9.86683
+    },
+    "offPathM": 302,
+    "gapsM": 0,
+    "maxSac": 6,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Surlej",
+      "place": "village",
+      "km": 4.8
     }
   },
   "CH-osm516341440": {
@@ -2455,7 +2736,12 @@
     }
   },
   "CH-osm1373124704": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Täsch",
+      "place": "village",
+      "km": 5.9
+    }
   },
   "CH-osm393167833": {
     "status": "ok",
@@ -2527,7 +2813,12 @@
     }
   },
   "CH-osm1372732187": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Sils im Engadin",
+      "place": "village",
+      "km": 9.4
+    }
   },
   "CH-osm412526084": {
     "status": "ok",
@@ -2691,22 +2982,52 @@
     }
   },
   "CH-osm26863045": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Fieschertal",
+      "place": "village",
+      "km": 8.4
+    }
   },
   "CH-osm526988406": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Fieschertal",
+      "place": "village",
+      "km": 9.1
+    }
   },
   "CH-osm344668897": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Bettmeralp",
+      "place": "village",
+      "km": 10.2
+    }
   },
   "CH-osm344668880": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Bettmeralp",
+      "place": "village",
+      "km": 7.1
+    }
   },
   "CH-osm830402371": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Riederalp",
+      "place": "village",
+      "km": 6.8
+    }
   },
   "CH-osm6558684890": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Bettmeralp",
+      "place": "village",
+      "km": 7.1
+    }
   },
   "CH-osm26862818": {
     "status": "ok",
@@ -2754,14 +3075,52 @@
       "km": 2.6
     }
   },
+  "CH-osm7283087781": {
+    "status": "ok",
+    "oneWayKm": 2.86,
+    "distanceKm": 5.7,
+    "ascentM": 596,
+    "startElevationM": 2284,
+    "start": {
+      "kind": "lift",
+      "name": "Schönbiel",
+      "parking": "",
+      "lat": 46.40369,
+      "lon": 8.0792
+    },
+    "offPathM": 6,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Bettmeralp",
+      "place": "village",
+      "km": 1.9
+    }
+  },
   "CH-osm1373113835": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "La Fouly",
+      "place": "village",
+      "km": 6.5
+    }
   },
   "CH-osm12892609514": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "La Fouly",
+      "place": "village",
+      "km": 4.3
+    }
   },
   "CH-osm12040710684": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "La Fouly",
+      "place": "village",
+      "km": 4.7
+    }
   },
   "CH-osm11538112717": {
     "status": "ok",
@@ -2810,7 +3169,12 @@
     }
   },
   "CH-osm290497902": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "La Fouly",
+      "place": "village",
+      "km": 4.8
+    }
   },
   "CH-osm290497888": {
     "status": "ok",
@@ -2997,7 +3361,12 @@
     }
   },
   "CH-osm1373115635": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Arolla",
+      "place": "village",
+      "km": 5.9
+    }
   },
   "CH-osm290497839": {
     "status": "ok",
@@ -3022,11 +3391,37 @@
       "km": 1.2
     }
   },
+  "CH-osm7276444703": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Arolla",
+      "place": "village",
+      "km": 9.2
+    }
+  },
   "CH-osm964762762": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Arolla",
+      "place": "village",
+      "km": 8.9
+    }
   },
   "CH-osm7276444702": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Arolla",
+      "place": "village",
+      "km": 9.5
+    }
+  },
+  "CH-osm11538274622": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Arolla",
+      "place": "village",
+      "km": 6.8
+    }
   },
   "CH-osm11538239745": {
     "status": "ok",
@@ -3075,7 +3470,12 @@
     }
   },
   "CH-osm7276429908": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Arolla",
+      "place": "village",
+      "km": 10.2
+    }
   },
   "CH-osm3643123701": {
     "status": "ok",
@@ -3124,10 +3524,20 @@
     }
   },
   "CH-osm11537929275": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Arolla",
+      "place": "village",
+      "km": 8
+    }
   },
   "CH-osm3643162003": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Arolla",
+      "place": "village",
+      "km": 14
+    }
   },
   "CH-osm11537911932": {
     "status": "ok",
@@ -3291,7 +3701,12 @@
     }
   },
   "CH-osm11538312182": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Bourg-Saint-Pierre",
+      "place": "village",
+      "km": 9
+    }
   },
   "CH-osm476462649": {
     "status": "ok",
@@ -3340,7 +3755,12 @@
     }
   },
   "CH-osm944026456": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Bourg-Saint-Pierre",
+      "place": "village",
+      "km": 9
+    }
   },
   "CH-osm460428763": {
     "status": "ok",
@@ -3412,13 +3832,28 @@
     }
   },
   "CH-osm658836542": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Blatten (Lötschen)",
+      "place": "village",
+      "km": 5.7
+    }
   },
   "CH-osm392334657": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Stechelberg",
+      "place": "village",
+      "km": 7.6
+    }
   },
   "CH-osm3980816775": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Blatten (Lötschen)",
+      "place": "village",
+      "km": 4.8
+    }
   },
   "CH-osm1372212711": {
     "status": "ok",
@@ -3789,7 +4224,12 @@
     }
   },
   "CH-osm26863705": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Grindelwald",
+      "place": "village",
+      "km": 6.8
+    }
   },
   "CH-osm344627857": {
     "status": "ok",
@@ -3815,22 +4255,52 @@
     }
   },
   "CH-osm401457560": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Grindelwald",
+      "place": "village",
+      "km": 7.7
+    }
   },
   "CH-osm1372223240": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Grindelwald",
+      "place": "village",
+      "km": 8
+    }
   },
   "CH-osm616718873": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Grindelwald",
+      "place": "village",
+      "km": 8.5
+    }
   },
   "CH-osm413907885": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Grindelwald",
+      "place": "village",
+      "km": 5.6
+    }
   },
   "CH-osm401457559": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Guttannen",
+      "place": "village",
+      "km": 8.7
+    }
   },
   "CH-osm401457558": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Geissholz",
+      "place": "village",
+      "km": 9.2
+    }
   },
   "CH-osm1244929527": {
     "status": "ok",
@@ -3869,6 +4339,29 @@
       "lon": 8.15511
     },
     "offPathM": 1037,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Schattenhalb",
+      "place": "village",
+      "km": 5.2
+    }
+  },
+  "CH-osm1244935290": {
+    "status": "ok",
+    "oneWayKm": 5.6,
+    "distanceKm": 11.2,
+    "ascentM": 1855,
+    "startElevationM": 1350,
+    "start": {
+      "kind": "road",
+      "name": "Gletscherschlucht Rosenlaui",
+      "parking": "Gletscherschlucht Rosenlaui",
+      "lat": 46.67858,
+      "lon": 8.15511
+    },
+    "offPathM": 765,
     "gapsM": 0,
     "maxSac": 4,
     "viaFerrata": false,
@@ -4040,7 +4533,12 @@
     }
   },
   "CH-osm316288704": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Fionnay",
+      "place": "village",
+      "km": 4.7
+    }
   },
   "CH-osm60030574": {
     "status": "ok",
@@ -4457,7 +4955,12 @@
     }
   },
   "CH-osm813879778": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Arolla",
+      "place": "village",
+      "km": 3.2
+    }
   },
   "CH-osm4401607323": {
     "status": "ok",
@@ -4575,7 +5078,12 @@
     }
   },
   "CH-osm26862594": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kandersteg",
+      "place": "village",
+      "km": 7.5
+    }
   },
   "CH-osm2526317227": {
     "status": "ok",
@@ -4601,7 +5109,12 @@
     }
   },
   "CH-osm26862792": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kandersteg",
+      "place": "village",
+      "km": 5.6
+    }
   },
   "CH-osm1244930493": {
     "status": "ok",
@@ -4926,10 +5439,20 @@
     }
   },
   "CH-osm26862764": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Realp",
+      "place": "village",
+      "km": 7.9
+    }
   },
   "CH-osm11538149592": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Realp",
+      "place": "village",
+      "km": 7.4
+    }
   },
   "CH-osm286930137": {
     "status": "ok",
@@ -5231,7 +5754,12 @@
     }
   },
   "CH-osm26864931": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Urnerboden",
+      "place": "village",
+      "km": 8.8
+    }
   },
   "CH-osm1185812591": {
     "status": "ok",
@@ -5763,10 +6291,20 @@
     }
   },
   "CH-osm11537990857": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Biel",
+      "place": "village",
+      "km": 6.1
+    }
   },
   "CH-osm12040710938": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Gadmen",
+      "place": "village",
+      "km": 7.2
+    }
   },
   "CH-osm4376099892": {
     "status": "ok",
@@ -5980,6 +6518,29 @@
     "oneWayKm": 3.12,
     "distanceKm": 6.2,
     "ascentM": 1228,
+    "startElevationM": 1992,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.24604,
+      "lon": 8.02737
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Simplon Dorf",
+      "place": "village",
+      "km": 6
+    }
+  },
+  "CH-osm1456536455": {
+    "status": "ok",
+    "oneWayKm": 2.9,
+    "distanceKm": 5.8,
+    "ascentM": 1198,
     "startElevationM": 1992,
     "start": {
       "kind": "road",
@@ -6643,7 +7204,12 @@
     }
   },
   "CH-osm26862872": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Wassen",
+      "place": "village",
+      "km": 7.8
+    }
   },
   "CH-osm1908198600": {
     "status": "ok",
@@ -6922,7 +7488,12 @@
     }
   },
   "CH-osm9287709456": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Engelberg",
+      "place": "village",
+      "km": 8.6
+    }
   },
   "CH-osm26864298": {
     "status": "ok",
@@ -6971,10 +7542,20 @@
     }
   },
   "CH-osm11537105968": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Susch",
+      "place": "village",
+      "km": 6.3
+    }
   },
   "CH-osm5483520402": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Susch",
+      "place": "village",
+      "km": 3.7
+    }
   },
   "CH-osm2336868147": {
     "status": "ok",
@@ -7230,7 +7811,12 @@
     }
   },
   "CH-osm5153211060": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ftan",
+      "place": "village",
+      "km": 11
+    }
   },
   "CH-osm1372812170": {
     "status": "ok",
@@ -7463,10 +8049,20 @@
     }
   },
   "CH-osm410188492": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Sur",
+      "place": "village",
+      "km": 5.2
+    }
   },
   "CH-osm1226848282": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Rona",
+      "place": "village",
+      "km": 5.3
+    }
   },
   "CH-osm2267513803": {
     "status": "ok",
@@ -7699,7 +8295,12 @@
     }
   },
   "CH-osm410443841": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Casaccia",
+      "place": "village",
+      "km": 6.2
+    }
   },
   "CH-osm609521278": {
     "status": "ok",
@@ -7748,10 +8349,20 @@
     }
   },
   "CH-osm3453811791": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Cresta",
+      "place": "village",
+      "km": 5
+    }
   },
   "CH-osm4869786860": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Casaccia",
+      "place": "village",
+      "km": 7.3
+    }
   },
   "CH-osm7272736196": {
     "status": "ok",
@@ -7777,7 +8388,12 @@
     }
   },
   "CH-osm1372734029": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Cresta",
+      "place": "village",
+      "km": 7.4
+    }
   },
   "CH-osm3453702648": {
     "status": "ok",
@@ -8102,7 +8718,12 @@
     }
   },
   "CH-osm2379541584": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Vrin",
+      "place": "village",
+      "km": 9.1
+    }
   },
   "CH-osm1930430815": {
     "status": "ok",
@@ -8174,7 +8795,12 @@
     }
   },
   "CH-osm2379541568": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Vrin",
+      "place": "village",
+      "km": 7.8
+    }
   },
   "CH-osm2379541601": {
     "status": "ok",
@@ -8314,6 +8940,14 @@
       "km": 2.3
     }
   },
+  "CH-osm2402858320": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Stampa",
+      "place": "village",
+      "km": 5.4
+    }
+  },
   "CH-osm2402841038": {
     "status": "ok",
     "oneWayKm": 4.18,
@@ -8374,6 +9008,29 @@
       "lon": 9.64316
     },
     "offPathM": 577,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Vicosoprano",
+      "place": "village",
+      "km": 2.3
+    }
+  },
+  "CH-osm4758368172": {
+    "status": "ok",
+    "oneWayKm": 3.15,
+    "distanceKm": 6.3,
+    "ascentM": 942,
+    "startElevationM": 2157,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.33671,
+      "lon": 9.64316
+    },
+    "offPathM": 578,
     "gapsM": 0,
     "maxSac": 4,
     "viaFerrata": false,
@@ -8499,13 +9156,28 @@
     }
   },
   "CH-osm26862590": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Reckingen",
+      "place": "village",
+      "km": 6.9
+    }
   },
   "CH-osm4926328558": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Reckingen",
+      "place": "village",
+      "km": 8
+    }
   },
   "CH-osm1373182093": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Reckingen",
+      "place": "village",
+      "km": 6.1
+    }
   },
   "CH-osm4341298940": {
     "status": "ok",
@@ -8715,10 +9387,20 @@
     }
   },
   "CH-osm2402858321": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Stampa",
+      "place": "village",
+      "km": 5.7
+    }
   },
   "CH-osm1372730501": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Maloja",
+      "place": "village",
+      "km": 9.6
+    }
   },
   "CH-osm4937172561": {
     "status": "ok",
@@ -8744,7 +9426,12 @@
     }
   },
   "CH-osm412731778": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Maloja",
+      "place": "village",
+      "km": 7.8
+    }
   },
   "CH-osm412731775": {
     "status": "ok",
@@ -8770,10 +9457,20 @@
     }
   },
   "CH-osm1185812590": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Rabius",
+      "place": "village",
+      "km": 7.3
+    }
   },
   "CH-osm3203046068": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Trun",
+      "place": "village",
+      "km": 6.6
+    }
   },
   "CH-osm1372800308": {
     "status": "ok",
@@ -8914,7 +9611,12 @@
     }
   },
   "CH-osm12040710584": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Bergün/Bravuogn",
+      "place": "village",
+      "km": 3
+    }
   },
   "CH-osm519825918": {
     "status": "ok",
@@ -9170,7 +9872,12 @@
     }
   },
   "CH-osm7100059921": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Rona",
+      "place": "village",
+      "km": 7.8
+    }
   },
   "CH-osm1372748879": {
     "status": "ok",
@@ -9472,13 +10179,28 @@
     }
   },
   "CH-osm26864108": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Sedrun",
+      "place": "village",
+      "km": 6.9
+    }
   },
   "CH-osm7450310852": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Sedrun",
+      "place": "village",
+      "km": 7.8
+    }
   },
   "CH-osm1131327497": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Sedrun",
+      "place": "village",
+      "km": 5.3
+    }
   },
   "CH-osm286930143": {
     "status": "ok",
@@ -9550,7 +10272,12 @@
     }
   },
   "CH-osm7450310851": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Rueras",
+      "place": "village",
+      "km": 4.6
+    }
   },
   "CH-osm1372363833": {
     "status": "ok",
@@ -9645,10 +10372,20 @@
     }
   },
   "CH-osm307271040": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Vicosoprano",
+      "place": "village",
+      "km": 9.6
+    }
   },
   "CH-osm1372728725": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Vicosoprano",
+      "place": "village",
+      "km": 8.9
+    }
   },
   "CH-osm293238266": {
     "status": "ok",
@@ -9674,7 +10411,12 @@
     }
   },
   "CH-osm2247070293": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Lavin",
+      "place": "village",
+      "km": 6.6
+    }
   },
   "CH-osm1372809581": {
     "status": "ok",
@@ -9700,10 +10442,20 @@
     }
   },
   "CH-osm1372811259": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ftan",
+      "place": "village",
+      "km": 8.6
+    }
   },
   "CH-osm9418615867": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ftan",
+      "place": "village",
+      "km": 8.1
+    }
   },
   "CH-osm321521317": {
     "status": "ok",
@@ -9959,13 +10711,28 @@
     }
   },
   "CH-osm1372221998": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Guttannen",
+      "place": "village",
+      "km": 9.4
+    }
   },
   "CH-osm1372222002": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Guttannen",
+      "place": "village",
+      "km": 8.6
+    }
   },
   "CH-osm616718875": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Guttannen",
+      "place": "village",
+      "km": 10.1
+    }
   },
   "CH-osm2472027656": {
     "status": "ok",
@@ -10080,6 +10847,29 @@
       "name": "Münster VS",
       "place": "village",
       "km": 0.3
+    }
+  },
+  "CH-osm558976288": {
+    "status": "ok",
+    "oneWayKm": 6.48,
+    "distanceKm": 13,
+    "ascentM": 1714,
+    "startElevationM": 1449,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.49058,
+      "lon": 8.26139
+    },
+    "offPathM": 10,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Münster VS",
+      "place": "village",
+      "km": 0.4
     }
   },
   "CH-osm2472027770": {
@@ -10382,7 +11172,12 @@
     }
   },
   "CH-osm1372808114": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Lavin",
+      "place": "village",
+      "km": 8
+    }
   },
   "CH-osm9865830800": {
     "status": "ok",
@@ -10454,7 +11249,12 @@
     }
   },
   "CH-osm4023578241": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Lavin",
+      "place": "village",
+      "km": 10.8
+    }
   },
   "CH-osm7667597738": {
     "status": "ok",
@@ -10503,7 +11303,12 @@
     }
   },
   "CH-osm286930152": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Unterschächen",
+      "place": "village",
+      "km": 6
+    }
   },
   "CH-osm286930151": {
     "status": "ok",
@@ -10552,10 +11357,20 @@
     }
   },
   "CH-osm1372365609": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Urnerboden",
+      "place": "village",
+      "km": 9.5
+    }
   },
   "CH-osm11537193922": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Urnerboden",
+      "place": "village",
+      "km": 4.5
+    }
   },
   "CH-osm7711404993": {
     "status": "ok",
@@ -10581,7 +11396,12 @@
     }
   },
   "CH-osm1372365313": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Unterschächen",
+      "place": "village",
+      "km": 9.4
+    }
   },
   "CH-osm5054324134": {
     "status": "ok",
@@ -10676,7 +11496,12 @@
     }
   },
   "CH-osm355242348": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Samnaun",
+      "place": "village",
+      "km": 4.7
+    }
   },
   "CH-osm4243545869": {
     "status": "ok",
@@ -10717,6 +11542,29 @@
     "offPathM": 2,
     "gapsM": 0,
     "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Samnaun",
+      "place": "village",
+      "km": 3.5
+    }
+  },
+  "CH-osm11537101392": {
+    "status": "ok",
+    "oneWayKm": 2.41,
+    "distanceKm": 4.8,
+    "ascentM": 609,
+    "startElevationM": 2473,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.94062,
+      "lon": 10.31443
+    },
+    "offPathM": 934,
+    "gapsM": 0,
+    "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {
       "name": "Samnaun",
@@ -10817,10 +11665,20 @@
     }
   },
   "CH-osm1832042980": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Guttannen",
+      "place": "village",
+      "km": 3.4
+    }
   },
   "CH-osm616718876": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Guttannen",
+      "place": "village",
+      "km": 7.4
+    }
   },
   "CH-osm1372223364": {
     "status": "ok",
@@ -10914,6 +11772,29 @@
       "km": 0.2
     }
   },
+  "CH-osm1372232486": {
+    "status": "ok",
+    "oneWayKm": 4.15,
+    "distanceKm": 8.3,
+    "ascentM": 1234,
+    "startElevationM": 920,
+    "start": {
+      "kind": "road",
+      "name": "Understock",
+      "parking": "",
+      "lat": 46.68814,
+      "lon": 8.22456
+    },
+    "offPathM": 682,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Innertkirchen",
+      "place": "village",
+      "km": 1.9
+    }
+  },
   "CH-osm1372738347": {
     "status": "ok",
     "oneWayKm": 4.24,
@@ -10938,7 +11819,12 @@
     }
   },
   "CH-osm8452025760": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Pian San Giacomo",
+      "place": "village",
+      "km": 5.1
+    }
   },
   "CH-osm10308788363": {
     "status": "ok",
@@ -11079,7 +11965,12 @@
     }
   },
   "CH-osm2950767734": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Goppenstein",
+      "place": "village",
+      "km": 3
+    }
   },
   "CH-osm2093981671": {
     "status": "ok",
@@ -11141,6 +12032,29 @@
       "lon": 7.78782
     },
     "offPathM": 615,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Niedergesteln",
+      "place": "village",
+      "km": 2.1
+    }
+  },
+  "CH-osm12040710079": {
+    "status": "ok",
+    "oneWayKm": 3.49,
+    "distanceKm": 7,
+    "ascentM": 1040,
+    "startElevationM": 1764,
+    "start": {
+      "kind": "road",
+      "name": "Tatz",
+      "parking": "Tatz",
+      "lat": 46.33184,
+      "lon": 7.78782
+    },
+    "offPathM": 565,
     "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
@@ -12163,7 +13077,12 @@
     }
   },
   "CH-osm26864949": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Finhaut",
+      "place": "village",
+      "km": 6.3
+    }
   },
   "CH-osm437928286": {
     "status": "ok",
@@ -12419,7 +13338,12 @@
     }
   },
   "CH-osm4057357215": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Cumpadials",
+      "place": "village",
+      "km": 9.1
+    }
   },
   "CH-osm1372363938": {
     "status": "ok",
@@ -12435,6 +13359,29 @@
       "lon": 8.81574
     },
     "offPathM": 348,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Mumpé Medel",
+      "place": "village",
+      "km": 3
+    }
+  },
+  "CH-osm3711148130": {
+    "status": "ok",
+    "oneWayKm": 6.66,
+    "distanceKm": 13.3,
+    "ascentM": 1673,
+    "startElevationM": 1859,
+    "start": {
+      "kind": "lift",
+      "name": "Caischavedra",
+      "parking": "",
+      "lat": 46.70487,
+      "lon": 8.81574
+    },
+    "offPathM": 479,
     "gapsM": 0,
     "maxSac": 4,
     "viaFerrata": false,
@@ -12974,7 +13921,12 @@
     }
   },
   "CH-osm1373179820": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ritzingen",
+      "place": "village",
+      "km": 7
+    }
   },
   "CH-osm3443020312": {
     "status": "ok",
@@ -13253,13 +14205,28 @@
     }
   },
   "CH-osm26864313": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "S-chanf",
+      "place": "village",
+      "km": 8.5
+    }
   },
   "CH-osm6346116240": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "S-chanf",
+      "place": "village",
+      "km": 8.2
+    }
   },
   "CH-osm1372784326": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Zernez",
+      "place": "village",
+      "km": 7.6
+    }
   },
   "CH-osm1372768628": {
     "status": "ok",
@@ -13354,7 +14321,12 @@
     }
   },
   "CH-osm6345968797": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Zuoz",
+      "place": "village",
+      "km": 5.8
+    }
   },
   "CH-osm519825295": {
     "status": "ok",
@@ -13380,7 +14352,12 @@
     }
   },
   "CH-osm1372779328": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "S-chanf",
+      "place": "village",
+      "km": 7.3
+    }
   },
   "CH-osm2387761757": {
     "status": "ok",
@@ -13406,7 +14383,12 @@
     }
   },
   "CH-osm6346100630": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "S-chanf",
+      "place": "village",
+      "km": 5.5
+    }
   },
   "CH-osm12040710847": {
     "status": "ok",
@@ -13662,7 +14644,12 @@
     }
   },
   "CH-osm9296320423": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Realp",
+      "place": "village",
+      "km": 3.8
+    }
   },
   "CH-osm9296320424": {
     "status": "ok",
@@ -13734,7 +14721,12 @@
     }
   },
   "CH-osm26864325": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Bedretto",
+      "place": "village",
+      "km": 3.7
+    }
   },
   "CH-osm660749646": {
     "status": "ok",
@@ -13760,7 +14752,12 @@
     }
   },
   "CH-osm1244931298": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Bedretto",
+      "place": "village",
+      "km": 3.3
+    }
   },
   "CH-osm808269630": {
     "status": "ok",
@@ -13783,6 +14780,29 @@
       "name": "Oberwald",
       "place": "village",
       "km": 6.5
+    }
+  },
+  "CH-osm808269328": {
+    "status": "ok",
+    "oneWayKm": 4.48,
+    "distanceKm": 9,
+    "ascentM": 1024,
+    "startElevationM": 2204,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.55015,
+      "lon": 8.50055
+    },
+    "offPathM": 1222,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Bedretto",
+      "place": "village",
+      "km": 5
     }
   },
   "CH-osm1244935078": {
@@ -13900,6 +14920,29 @@
       "km": 1.5
     }
   },
+  "CH-osm1372360123": {
+    "status": "ok",
+    "oneWayKm": 4.37,
+    "distanceKm": 8.7,
+    "ascentM": 963,
+    "startElevationM": 2204,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.55015,
+      "lon": 8.50055
+    },
+    "offPathM": 1173,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Bedretto",
+      "place": "village",
+      "km": 5
+    }
+  },
   "CH-osm11537097632": {
     "status": "ok",
     "oneWayKm": 7.34,
@@ -13970,7 +15013,12 @@
     }
   },
   "CH-osm459849781": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Mâche",
+      "place": "village",
+      "km": 6.2
+    }
   },
   "CH-osm459849797": {
     "status": "ok",
@@ -14364,10 +15412,20 @@
     }
   },
   "CH-osm26864299": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Campo (Blenio)",
+      "place": "village",
+      "km": 7.1
+    }
   },
   "CH-osm1458176586": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Campo (Blenio)",
+      "place": "village",
+      "km": 8.7
+    }
   },
   "CH-osm3855243709": {
     "status": "ok",
@@ -14462,7 +15520,12 @@
     }
   },
   "CH-osm1130829486": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Curaglia",
+      "place": "village",
+      "km": 3.8
+    }
   },
   "CH-osm1131392163": {
     "status": "ok",
@@ -14878,8 +15941,36 @@
       "km": 2.5
     }
   },
+  "CH-osm3732066443": {
+    "status": "ok",
+    "oneWayKm": 4.16,
+    "distanceKm": 8.3,
+    "ascentM": 1295,
+    "startElevationM": 1687,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.58722,
+      "lon": 9.94984
+    },
+    "offPathM": 996,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Madulain",
+      "place": "village",
+      "km": 0.8
+    }
+  },
   "CH-osm3732066442": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "La Punt Chamues-ch",
+      "place": "village",
+      "km": 5
+    }
   },
   "CH-osm26863042": {
     "status": "ok",
@@ -15227,7 +16318,12 @@
     }
   },
   "CH-osm307261224": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Gondo",
+      "place": "village",
+      "km": 3.4
+    }
   },
   "CH-osm26864563": {
     "status": "ok",
@@ -15437,10 +16533,20 @@
     }
   },
   "CH-osm286930150": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Unterschächen",
+      "place": "village",
+      "km": 5.9
+    }
   },
   "CH-osm1372367468": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Unterschächen",
+      "place": "village",
+      "km": 5.2
+    }
   },
   "CH-osm12040710304": {
     "status": "ok",
@@ -15502,6 +16608,29 @@
       "lon": 8.78047
     },
     "offPathM": 455,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Unterschächen",
+      "place": "village",
+      "km": 1.9
+    }
+  },
+  "CH-osm9216210961": {
+    "status": "ok",
+    "oneWayKm": 3.75,
+    "distanceKm": 7.5,
+    "ascentM": 899,
+    "startElevationM": 1774,
+    "start": {
+      "kind": "road",
+      "name": "Mettenenstrasse",
+      "parking": "",
+      "lat": 46.87892,
+      "lon": 8.78047
+    },
+    "offPathM": 335,
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
@@ -15834,7 +16963,12 @@
     }
   },
   "CH-osm26864301": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Tschierv",
+      "place": "village",
+      "km": 7.3
+    }
   },
   "CH-osm950673950": {
     "status": "ok",
@@ -15975,22 +17109,52 @@
     }
   },
   "CH-osm26864304": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Tarasp",
+      "place": "village",
+      "km": 4
+    }
   },
   "CH-osm6026373749": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ardez",
+      "place": "village",
+      "km": 7.6
+    }
   },
   "CH-osm11537612570": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Tarasp",
+      "place": "village",
+      "km": 4.7
+    }
   },
   "CH-osm11537558093": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Tarasp",
+      "place": "village",
+      "km": 5.1
+    }
   },
   "CH-osm6028739655": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Tarasp",
+      "place": "village",
+      "km": 5.5
+    }
   },
   "CH-osm11537044544": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ardez",
+      "place": "village",
+      "km": 6.2
+    }
   },
   "CH-osm7739030509": {
     "status": "ok",
@@ -16108,16 +17272,36 @@
     }
   },
   "CH-osm26864311": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Tschierv",
+      "place": "village",
+      "km": 6.6
+    }
   },
   "CH-osm2433523123": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Tschierv",
+      "place": "village",
+      "km": 8.4
+    }
   },
   "CH-osm11537020658": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ardez",
+      "place": "village",
+      "km": 8.8
+    }
   },
   "CH-osm11537020029": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ardez",
+      "place": "village",
+      "km": 8.9
+    }
   },
   "CH-osm11537017617": {
     "status": "ok",
@@ -16143,10 +17327,20 @@
     }
   },
   "CH-osm1372776985": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Tschierv",
+      "place": "village",
+      "km": 6.6
+    }
   },
   "CH-osm2433523122": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Tschierv",
+      "place": "village",
+      "km": 7.6
+    }
   },
   "CH-osm26864288": {
     "status": "ok",
@@ -16172,7 +17366,12 @@
     }
   },
   "CH-osm6028733692": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ardez",
+      "place": "village",
+      "km": 10.6
+    }
   },
   "CH-osm12040711105": {
     "status": "ok",
@@ -16313,7 +17512,12 @@
     }
   },
   "CH-osm11537302444": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Zernez",
+      "place": "village",
+      "km": 6.7
+    }
   },
   "CH-osm11537188553": {
     "status": "ok",
@@ -16408,7 +17612,12 @@
     }
   },
   "CH-osm3547016528": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Grindelwald",
+      "place": "village",
+      "km": 3.7
+    }
   },
   "CH-osm26864560": {
     "status": "ok",
@@ -16687,7 +17896,12 @@
     }
   },
   "CH-osm1458176565": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "San Bernardino",
+      "place": "village",
+      "km": 5.6
+    }
   },
   "CH-osm1458176588": {
     "status": "ok",
@@ -16851,10 +18065,20 @@
     }
   },
   "CH-osm1458176585": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Campo (Blenio)",
+      "place": "village",
+      "km": 6.7
+    }
   },
   "CH-osm1458176579": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Campo (Blenio)",
+      "place": "village",
+      "km": 7.1
+    }
   },
   "CH-osm12040710382": {
     "status": "ok",
@@ -17202,7 +18426,12 @@
     }
   },
   "CH-osm7450039643": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Zernez",
+      "place": "village",
+      "km": 7.4
+    }
   },
   "CH-osm26862877": {
     "status": "ok",
@@ -17251,7 +18480,12 @@
     }
   },
   "CH-osm519825402": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Davos",
+      "place": "town",
+      "km": 11.6
+    }
   },
   "CH-osm7295349819": {
     "status": "ok",
@@ -17369,10 +18603,20 @@
     }
   },
   "CH-osm1676302530": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Davos",
+      "place": "town",
+      "km": 7.7
+    }
   },
   "CH-osm3523806544": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Spiss",
+      "place": "village",
+      "km": 3.7
+    }
   },
   "CH-osm10928719131": {
     "status": "ok",
@@ -17398,7 +18642,12 @@
     }
   },
   "CH-osm12040711064": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Spiss",
+      "place": "village",
+      "km": 3.4
+    }
   },
   "CH-osm286930136": {
     "status": "ok",
@@ -17769,10 +19018,20 @@
     }
   },
   "CH-osm11537566785": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Trin Mulin",
+      "place": "village",
+      "km": 7.7
+    }
   },
   "CH-osm10217357346": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Trin Mulin",
+      "place": "village",
+      "km": 7.9
+    }
   },
   "CH-osm482455953": {
     "status": "ok",
@@ -18166,7 +19425,12 @@
     }
   },
   "CH-osm2379541594": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Hinterrhein",
+      "place": "village",
+      "km": 5.7
+    }
   },
   "CH-osm2379541577": {
     "status": "ok",
@@ -19434,10 +20698,20 @@
     }
   },
   "CH-osm11537191021": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Zernez",
+      "place": "village",
+      "km": 9.1
+    }
   },
   "CH-osm1372785544": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Zernez",
+      "place": "village",
+      "km": 7.8
+    }
   },
   "CH-osm12040710927": {
     "status": "ok",
@@ -20083,6 +21357,29 @@
       "km": 9
     }
   },
+  "CH-osm8736685488": {
+    "status": "ok",
+    "oneWayKm": 10.02,
+    "distanceKm": 20,
+    "ascentM": 1402,
+    "startElevationM": 1813,
+    "start": {
+      "kind": "road",
+      "name": "S-charl",
+      "parking": "",
+      "lat": 46.71541,
+      "lon": 10.33507
+    },
+    "offPathM": 5,
+    "gapsM": 0,
+    "maxSac": 6,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Tarasp",
+      "place": "village",
+      "km": 9
+    }
+  },
   "CH-osm2433518490": {
     "status": "ok",
     "oneWayKm": 5.17,
@@ -20107,7 +21404,12 @@
     }
   },
   "CH-osm2473199963": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Tschierv",
+      "place": "village",
+      "km": 5.5
+    }
   },
   "CH-osm950673913": {
     "status": "ok",
@@ -20570,7 +21872,12 @@
     }
   },
   "CH-osm12040710773": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Zuoz",
+      "place": "village",
+      "km": 7
+    }
   },
   "CH-osm6174026358": {
     "status": "ok",
@@ -20619,7 +21926,12 @@
     }
   },
   "CH-osm6164420753": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Innerferrera",
+      "place": "village",
+      "km": 2.6
+    }
   },
   "CH-osm6517040631": {
     "status": "ok",
@@ -20668,7 +21980,12 @@
     }
   },
   "CH-osm6517040633": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Innerferrera",
+      "place": "village",
+      "km": 3.9
+    }
   },
   "CH-osm6517040627": {
     "status": "ok",
@@ -20694,10 +22011,20 @@
     }
   },
   "CH-osm1372363341": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Rueras",
+      "place": "village",
+      "km": 4.1
+    }
   },
   "CH-osm26864294": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Rueras",
+      "place": "village",
+      "km": 7.7
+    }
   },
   "CH-osm6555679020": {
     "status": "ok",
@@ -21344,7 +22671,12 @@
     }
   },
   "CH-osm457161202": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Castasegna",
+      "place": "village",
+      "km": 8.1
+    }
   },
   "CH-osm1244930329": {
     "status": "ok",
@@ -23370,6 +24702,29 @@
       "km": 0.2
     }
   },
+  "CH-osm462691376": {
+    "status": "ok",
+    "oneWayKm": 7.31,
+    "distanceKm": 14.6,
+    "ascentM": 1390,
+    "startElevationM": 1833,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.30581,
+      "lon": 8.04387
+    },
+    "offPathM": 1146,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Rosswald",
+      "place": "village",
+      "km": 0.2
+    }
+  },
   "CH-osm462691377": {
     "status": "ok",
     "oneWayKm": 5.11,
@@ -23738,6 +25093,29 @@
       "km": 1.5
     }
   },
+  "CH-osm262876689": {
+    "status": "ok",
+    "oneWayKm": 2.24,
+    "distanceKm": 4.5,
+    "ascentM": 556,
+    "startElevationM": 2271,
+    "start": {
+      "kind": "lift",
+      "name": "Motta",
+      "parking": "",
+      "lat": 46.75959,
+      "lon": 9.58976
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Parpan",
+      "place": "village",
+      "km": 2.3
+    }
+  },
   "CH-osm1372793645": {
     "status": "ok",
     "oneWayKm": 6.49,
@@ -23946,7 +25324,12 @@
     }
   },
   "CH-osm4023578240": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Klosters Dorf",
+      "place": "village",
+      "km": 10.4
+    }
   },
   "CH-osm8313260650": {
     "status": "ok",
@@ -24661,6 +26044,29 @@
       "km": 3.7
     }
   },
+  "CH-osm26864944": {
+    "status": "ok",
+    "oneWayKm": 5.99,
+    "distanceKm": 12,
+    "ascentM": 1678,
+    "startElevationM": 2009,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.3599,
+      "lon": 9.03352
+    },
+    "offPathM": 1202,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Biasca",
+      "place": "village",
+      "km": 4.8
+    }
+  },
   "CH-osm3004591221": {
     "status": "ok",
     "oneWayKm": 6.28,
@@ -25214,7 +26620,12 @@
     }
   },
   "CH-osm666959603": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Camanaboda",
+      "place": "village",
+      "km": 4.6
+    }
   },
   "CH-osm666959604": {
     "status": "ok",
@@ -25260,6 +26671,52 @@
       "name": "Safien Platz",
       "place": "village",
       "km": 1.9
+    }
+  },
+  "CH-osm1372975397": {
+    "status": "ok",
+    "oneWayKm": 4.76,
+    "distanceKm": 9.5,
+    "ascentM": 1519,
+    "startElevationM": 1662,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 46.18822,
+      "lon": 7.05786
+    },
+    "offPathM": 165,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Collonges",
+      "place": "village",
+      "km": 2.6
+    }
+  },
+  "CH-osm459849666": {
+    "status": "ok",
+    "oneWayKm": 3.59,
+    "distanceKm": 7.2,
+    "ascentM": 929,
+    "startElevationM": 1443,
+    "start": {
+      "kind": "road",
+      "name": "Route de Javerne",
+      "parking": "",
+      "lat": 46.24688,
+      "lon": 7.07731
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Les Plans-sur-Bex",
+      "place": "village",
+      "km": 1.5
     }
   },
   "CH-osm1373126954": {
@@ -26827,7 +28284,12 @@
     }
   },
   "CH-osm452067524": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Innerferrera",
+      "place": "village",
+      "km": 3.4
+    }
   },
   "CH-osm12040710295": {
     "status": "ok",
@@ -28140,6 +29602,29 @@
       "km": 0.9
     }
   },
+  "CH-osm1372798505": {
+    "status": "ok",
+    "oneWayKm": 5.3,
+    "distanceKm": 10.6,
+    "ascentM": 1217,
+    "startElevationM": 1648,
+    "start": {
+      "kind": "road",
+      "name": "Furggaalpweg",
+      "parking": "",
+      "lat": 46.77857,
+      "lon": 9.68945
+    },
+    "offPathM": 432,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Arosa",
+      "place": "village",
+      "km": 0.9
+    }
+  },
   "CH-osm1372793592": {
     "status": "ok",
     "oneWayKm": 5.01,
@@ -28301,8 +29786,59 @@
       "km": 0.9
     }
   },
+  "CH-osm5017481404": {
+    "status": "ok",
+    "oneWayKm": 3.9,
+    "distanceKm": 7.8,
+    "ascentM": 721,
+    "startElevationM": 2055,
+    "start": {
+      "kind": "road",
+      "name": "Moosalpstrasse",
+      "parking": "",
+      "lat": 46.25137,
+      "lon": 7.82939
+    },
+    "offPathM": 476,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Törbel",
+      "place": "village",
+      "km": 2.2
+    }
+  },
+  "CH-osm5017489410": {
+    "status": "ok",
+    "oneWayKm": 2.82,
+    "distanceKm": 5.6,
+    "ascentM": 615,
+    "startElevationM": 2055,
+    "start": {
+      "kind": "road",
+      "name": "Moosalpstrasse",
+      "parking": "",
+      "lat": 46.25137,
+      "lon": 7.82939
+    },
+    "offPathM": 527,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Törbel",
+      "place": "village",
+      "km": 2.2
+    }
+  },
   "CH-osm7105442191": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Schlans",
+      "place": "village",
+      "km": 4
+    }
   },
   "CH-osm7105442192": {
     "status": "ok",
@@ -28397,7 +29933,12 @@
     }
   },
   "CH-osm2089900059": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Fusio",
+      "place": "village",
+      "km": 3.9
+    }
   },
   "CH-osm12040710186": {
     "status": "ok",
@@ -34607,29 +36148,6 @@
       "name": "Miex",
       "place": "village",
       "km": 1.4
-    }
-  },
-  "CH-osm459849666": {
-    "status": "ok",
-    "oneWayKm": 3.59,
-    "distanceKm": 7.2,
-    "ascentM": 929,
-    "startElevationM": 1443,
-    "start": {
-      "kind": "road",
-      "name": "Route de Javerne",
-      "parking": "",
-      "lat": 46.24688,
-      "lon": 7.07731
-    },
-    "offPathM": 2,
-    "gapsM": 0,
-    "maxSac": 4,
-    "viaFerrata": false,
-    "nearestPlace": {
-      "name": "Les Plans-sur-Bex",
-      "place": "village",
-      "km": 1.5
     }
   },
   "CH-osm1933804447": {

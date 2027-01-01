@@ -189,13 +189,28 @@
     }
   },
   "FR-osm26862462": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Argentière",
+      "place": "village",
+      "km": 6.3
+    }
   },
   "FR-osm503688744": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Argentière",
+      "place": "village",
+      "km": 6.4
+    }
   },
   "FR-osm344715584": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Argentière",
+      "place": "village",
+      "km": 7.5
+    }
   },
   "FR-osm344715583": {
     "status": "ok",
@@ -635,7 +650,12 @@
     }
   },
   "FR-osm1323568706": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Villar-d'Arêne",
+      "place": "village",
+      "km": 4.9
+    }
   },
   "FR-osm1324666067": {
     "status": "ok",
@@ -661,7 +681,12 @@
     }
   },
   "FR-osm389043830": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Villar-d'Arêne",
+      "place": "village",
+      "km": 4.9
+    }
   },
   "FR-osm1324656998": {
     "status": "ok",
@@ -710,7 +735,12 @@
     }
   },
   "FR-osm389044820": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Villar-d'Arêne",
+      "place": "village",
+      "km": 9.6
+    }
   },
   "FR-osm11646994183": {
     "status": "ok",
@@ -782,22 +812,52 @@
     }
   },
   "FR-osm7164832188": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Chamonix-Mont-Blanc",
+      "place": "town",
+      "km": 10
+    }
   },
   "FR-osm7164832145": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Chamonix-Mont-Blanc",
+      "place": "town",
+      "km": 9.3
+    }
   },
   "FR-osm340235998": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Chamonix-Mont-Blanc",
+      "place": "town",
+      "km": 9.7
+    }
   },
   "FR-osm7164832201": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Chamonix-Mont-Blanc",
+      "place": "town",
+      "km": 10.2
+    }
   },
   "FR-osm4108319889": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Chamonix-Mont-Blanc",
+      "place": "town",
+      "km": 9.9
+    }
   },
   "FR-osm7164832044": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Les Bossons",
+      "place": "village",
+      "km": 8.7
+    }
   },
   "FR-osm344715578": {
     "status": "ok",
@@ -984,7 +1044,12 @@
     }
   },
   "FR-osm367945277": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Chamonix-Mont-Blanc",
+      "place": "town",
+      "km": 8.5
+    }
   },
   "FR-osm367945276": {
     "status": "ok",
@@ -1332,7 +1397,12 @@
     }
   },
   "FR-osm389047622": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Vallouise",
+      "place": "village",
+      "km": 12
+    }
   },
   "FR-osm848577869": {
     "status": "ok",
@@ -1611,7 +1681,12 @@
     }
   },
   "FR-osm7844301581": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Les Borels",
+      "place": "village",
+      "km": 11.3
+    }
   },
   "FR-osm7165613435": {
     "status": "ok",
@@ -1683,7 +1758,12 @@
     }
   },
   "FR-osm26862463": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Les Contamines-Montjoie",
+      "place": "village",
+      "km": 7.4
+    }
   },
   "FR-osm307676211": {
     "status": "ok",
@@ -1709,7 +1789,12 @@
     }
   },
   "FR-osm7251779825": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Les Contamines-Montjoie",
+      "place": "village",
+      "km": 7
+    }
   },
   "FR-osm13467924049": {
     "status": "ok",
@@ -1735,7 +1820,12 @@
     }
   },
   "FR-osm390988950": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Séez",
+      "place": "village",
+      "km": 11.4
+    }
   },
   "FR-osm5869513985": {
     "status": "ok",
@@ -1784,40 +1874,100 @@
     }
   },
   "FR-osm290497894": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Argentière",
+      "place": "village",
+      "km": 7.5
+    }
   },
   "FR-osm7274586195": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Argentière",
+      "place": "village",
+      "km": 10.5
+    }
   },
   "FR-osm503688527": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Argentière",
+      "place": "village",
+      "km": 8.5
+    }
   },
   "FR-osm13016996006": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Argentière",
+      "place": "village",
+      "km": 8.3
+    }
   },
   "FR-osm290497892": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Argentière",
+      "place": "village",
+      "km": 5.8
+    }
   },
   "FR-osm12892609514": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Argentière",
+      "place": "village",
+      "km": 11.3
+    }
   },
   "FR-osm7274586194": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Argentière",
+      "place": "village",
+      "km": 10.4
+    }
   },
   "FR-osm7165008398": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Argentière",
+      "place": "village",
+      "km": 9.6
+    }
   },
   "FR-osm503688535": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Argentière",
+      "place": "village",
+      "km": 10.9
+    }
   },
   "FR-osm7274586191": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Argentière",
+      "place": "village",
+      "km": 10.4
+    }
   },
   "FR-osm7274341121": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Argentière",
+      "place": "village",
+      "km": 10.5
+    }
   },
   "FR-osm2721124363": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Argentière",
+      "place": "village",
+      "km": 10.5
+    }
   },
   "FR-osm26863476": {
     "status": "ok",
@@ -1889,7 +2039,12 @@
     }
   },
   "FR-osm8445990823": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Champagny-le-haut",
+      "place": "village",
+      "km": 6.9
+    }
   },
   "FR-osm2429985557": {
     "status": "ok",
@@ -2145,13 +2300,28 @@
     }
   },
   "FR-osm392512046": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Arc 2000",
+      "place": "village",
+      "km": 5.3
+    }
   },
   "FR-osm2476578352": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Arc 2000",
+      "place": "village",
+      "km": 4.9
+    }
   },
   "FR-osm392512010": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Tignes",
+      "place": "village",
+      "km": 5.4
+    }
   },
   "FR-osm1724584008": {
     "status": "ok",
@@ -2223,7 +2393,12 @@
     }
   },
   "FR-osm6453148591": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Bessans",
+      "place": "village",
+      "km": 7.5
+    }
   },
   "FR-osm2462648778": {
     "status": "ok",
@@ -2341,7 +2516,12 @@
     }
   },
   "FR-osm2415780274": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "La Daille",
+      "place": "village",
+      "km": 7.9
+    }
   },
   "FR-osm2415780272": {
     "status": "ok",
@@ -2459,10 +2639,20 @@
     }
   },
   "FR-osm307195579": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Argentière",
+      "place": "village",
+      "km": 11
+    }
   },
   "FR-osm307195567": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Argentière",
+      "place": "village",
+      "km": 11.6
+    }
   },
   "FR-osm11646993705": {
     "status": "ok",
@@ -2741,7 +2931,12 @@
     }
   },
   "FR-osm1325131773": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Saint-Christophe-en-Oisans",
+      "place": "village",
+      "km": 10.2
+    }
   },
   "FR-osm582067065": {
     "status": "ok",
@@ -2951,7 +3146,12 @@
     }
   },
   "FR-osm389046974": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Saint-Antoine",
+      "place": "village",
+      "km": 6.1
+    }
   },
   "FR-osm7264754302": {
     "status": "ok",
@@ -3598,7 +3798,12 @@
     }
   },
   "FR-osm392507081": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Pralognan-la-Vanoise",
+      "place": "village",
+      "km": 7.3
+    }
   },
   "FR-osm8997084455": {
     "status": "ok",
@@ -3693,10 +3898,20 @@
     }
   },
   "FR-osm964750464": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Val-d'Isère",
+      "place": "village",
+      "km": 6.2
+    }
   },
   "FR-osm7241034718": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Val-d'Isère",
+      "place": "village",
+      "km": 6
+    }
   },
   "FR-osm13094614681": {
     "status": "ok",
@@ -3975,7 +4190,12 @@
     }
   },
   "FR-osm387867827": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Saint-Christophe-en-Oisans",
+      "place": "village",
+      "km": 10.6
+    }
   },
   "FR-osm345606720": {
     "status": "ok",
@@ -4185,7 +4405,12 @@
     }
   },
   "FR-osm26863017": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Lanslevillard",
+      "place": "village",
+      "km": 4.8
+    }
   },
   "FR-osm392506941": {
     "status": "ok",
@@ -4372,7 +4597,12 @@
     }
   },
   "FR-osm13393699313": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Villar-Loubière",
+      "place": "village",
+      "km": 4.4
+    }
   },
   "FR-osm389502735": {
     "status": "ok",
@@ -5088,7 +5318,12 @@
     }
   },
   "FR-osm6535219830": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Bessans",
+      "place": "village",
+      "km": 3.3
+    }
   },
   "FR-osm6535219832": {
     "status": "ok",
@@ -5137,13 +5372,28 @@
     }
   },
   "FR-osm393762427": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Bessans",
+      "place": "village",
+      "km": 4.5
+    }
   },
   "FR-osm8997084460": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Lanslevillard",
+      "place": "village",
+      "km": 5.9
+    }
   },
   "FR-osm393762367": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Bessans",
+      "place": "village",
+      "km": 3
+    }
   },
   "FR-osm866797949": {
     "status": "ok",
@@ -5675,7 +5925,12 @@
     }
   },
   "FR-osm7507504802": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Les Borels",
+      "place": "village",
+      "km": 10.7
+    }
   },
   "FR-osm1938153554": {
     "status": "ok",
@@ -5701,10 +5956,20 @@
     }
   },
   "FR-osm7598167091": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Les Borels",
+      "place": "village",
+      "km": 10.6
+    }
   },
   "FR-osm7851175572": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Orcières",
+      "place": "village",
+      "km": 9.7
+    }
   },
   "FR-osm697892282": {
     "status": "ok",
@@ -6719,7 +6984,12 @@
     }
   },
   "FR-osm9954358509": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Moncenisio",
+      "place": "village",
+      "km": 8.1
+    }
   },
   "FR-osm11646993724": {
     "status": "ok",
@@ -8079,10 +8349,20 @@
     }
   },
   "FR-osm7165613441": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Puy-Saint-Vincent",
+      "place": "village",
+      "km": 9.6
+    }
   },
   "FR-osm7165613440": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Freissinières",
+      "place": "village",
+      "km": 8.7
+    }
   },
   "FR-osm2135314443": {
     "status": "ok",
@@ -8131,7 +8411,12 @@
     }
   },
   "FR-osm2944428626": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Orcières",
+      "place": "village",
+      "km": 6.8
+    }
   },
   "FR-osm2148678917": {
     "status": "ok",
@@ -13305,7 +13590,12 @@
     }
   },
   "FR-osm1382998326": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Orcières",
+      "place": "village",
+      "km": 6.3
+    }
   },
   "FR-osm1382998336": {
     "status": "ok",
@@ -13837,7 +14127,12 @@
     }
   },
   "FR-osm7568676008": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "La Chapelle-en-Valgaudémar",
+      "place": "village",
+      "km": 5.3
+    }
   },
   "FR-osm7540768593": {
     "status": "ok",
@@ -18394,7 +18689,12 @@
     }
   },
   "FR-osm9701042363": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Jausiers",
+      "place": "village",
+      "km": 8.3
+    }
   },
   "FR-osm9700994939": {
     "status": "ok",
@@ -18443,7 +18743,12 @@
     }
   },
   "FR-osm2116584083": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Jausiers",
+      "place": "village",
+      "km": 7.5
+    }
   },
   "FR-osm2114841871": {
     "status": "ok",
@@ -19473,7 +19778,12 @@
     }
   },
   "FR-osm12376685028": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Tramezaïgues",
+      "place": "village",
+      "km": 7
+    }
   },
   "FR-osm1250033874": {
     "status": "ok",
@@ -20534,7 +20844,12 @@
     }
   },
   "FR-osm733939402": {
-    "status": "no-path"
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Cauterets",
+      "place": "village",
+      "km": 6.3
+    }
   },
   "FR-osm9811382368": {
     "status": "ok",
