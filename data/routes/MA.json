@@ -1,0 +1,1070 @@
+{
+  "_meta": {
+    "generated": "2027-01-01",
+    "method": "Cheapest route on OpenStreetMap paths (weighted for SAC grade) from the summit to the nearest road open to cars, lift station or railway station; out and back. Ascent from Copernicus DEM GLO-90 with the surveyed summit height.",
+    "attribution": "© OpenStreetMap contributors (ODbL); Copernicus DEM GLO-90 (© DLR, Airbus; EU/ESA)"
+  },
+  "MA-osm87828608": {
+    "status": "ok",
+    "oneWayKm": 10.24,
+    "distanceKm": 20.5,
+    "ascentM": 2177,
+    "startElevationM": 2185,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 31.06256,
+      "lon": -7.85343
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Azib tifni",
+      "place": "town",
+      "km": 4.1
+    }
+  },
+  "MA-osm1074922700": {
+    "status": "ok",
+    "oneWayKm": 12.46,
+    "distanceKm": 24.9,
+    "ascentM": 2250,
+    "startElevationM": 1937,
+    "start": {
+      "kind": "road",
+      "name": "Arumd-Sidi Chamarouch-CAF Refuge",
+      "parking": "",
+      "lat": 31.12005,
+      "lon": -7.92175
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Aroumd",
+      "place": "village",
+      "km": 0.8
+    }
+  },
+  "MA-osm4747223022": {
+    "status": "ok",
+    "oneWayKm": 12.74,
+    "distanceKm": 25.5,
+    "ascentM": 2568,
+    "startElevationM": 1937,
+    "start": {
+      "kind": "road",
+      "name": "Arumd-Sidi Chamarouch-CAF Refuge",
+      "parking": "",
+      "lat": 31.12005,
+      "lon": -7.92175
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Aroumd",
+      "place": "village",
+      "km": 0.8
+    }
+  },
+  "MA-osm2186773999": {
+    "status": "ok",
+    "oneWayKm": 11.25,
+    "distanceKm": 22.5,
+    "ascentM": 2231,
+    "startElevationM": 1937,
+    "start": {
+      "kind": "road",
+      "name": "Arumd-Sidi Chamarouch-CAF Refuge",
+      "parking": "",
+      "lat": 31.12005,
+      "lon": -7.92175
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Aroumd",
+      "place": "village",
+      "km": 0.8
+    }
+  },
+  "MA-osm431222292": {
+    "status": "ok",
+    "oneWayKm": 12.82,
+    "distanceKm": 25.6,
+    "ascentM": 2104,
+    "startElevationM": 2359,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 31.46756,
+      "lon": -6.35203
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Talate n'ait Ahmed",
+      "place": "village",
+      "km": 15.4
+    }
+  },
+  "MA-osm2370763775": {
+    "status": "ok",
+    "oneWayKm": 7.67,
+    "distanceKm": 15.3,
+    "ascentM": 1383,
+    "startElevationM": 2937,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 31.05292,
+      "lon": -7.81269
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Amsouzart أمسوزارت",
+      "place": "village",
+      "km": 4.6
+    }
+  },
+  "MA-osm2370763786": {
+    "status": "ok",
+    "oneWayKm": 9.83,
+    "distanceKm": 19.7,
+    "ascentM": 2133,
+    "startElevationM": 2402,
+    "start": {
+      "kind": "road",
+      "name": "RP2030",
+      "parking": "",
+      "lat": 31.1486,
+      "lon": -7.84358
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Tacheddirt ⵜⴰⵛⴷⴷⵉⵔⵜ",
+      "place": "village",
+      "km": 0.8
+    }
+  },
+  "MA-osm2370763782": {
+    "status": "ok",
+    "oneWayKm": 7.41,
+    "distanceKm": 14.8,
+    "ascentM": 1694,
+    "startElevationM": 2402,
+    "start": {
+      "kind": "road",
+      "name": "RP2030",
+      "parking": "",
+      "lat": 31.1486,
+      "lon": -7.84358
+    },
+    "offPathM": 1294,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Tacheddirt ⵜⴰⵛⴷⴷⵉⵔⵜ",
+      "place": "village",
+      "km": 0.8
+    }
+  },
+  "MA-osm6980170278": {
+    "status": "ok",
+    "oneWayKm": 3.6,
+    "distanceKm": 7.2,
+    "ascentM": 1364,
+    "startElevationM": 2407,
+    "start": {
+      "kind": "road",
+      "name": "RP2030",
+      "parking": "",
+      "lat": 31.15649,
+      "lon": -7.84308
+    },
+    "offPathM": 1271,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Tacheddirt ⵜⴰⵛⴷⴷⵉⵔⵜ",
+      "place": "village",
+      "km": 0.1
+    }
+  },
+  "MA-osm6980175141": {
+    "status": "ok",
+    "oneWayKm": 2.29,
+    "distanceKm": 4.6,
+    "ascentM": 599,
+    "startElevationM": 2652,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 31.19266,
+      "lon": -7.85053
+    },
+    "offPathM": 82,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Oukaïmeden ⵓⴽⴰⵢⵎⴷⴰⵏ أوكايمدن",
+      "place": "town",
+      "km": 1.7
+    }
+  },
+  "MA-osm2370763794": {
+    "status": "ok",
+    "oneWayKm": 12.11,
+    "distanceKm": 24.2,
+    "ascentM": 2311,
+    "startElevationM": 2313,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 31.45108,
+      "lon": -6.48974
+    },
+    "offPathM": 714,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Tassaout",
+      "place": "village",
+      "km": 8.8
+    }
+  },
+  "MA-osm2370763778": {
+    "status": "ok",
+    "oneWayKm": 6.56,
+    "distanceKm": 13.1,
+    "ascentM": 1668,
+    "startElevationM": 2313,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 31.45108,
+      "lon": -6.48974
+    },
+    "offPathM": 874,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Tassaout",
+      "place": "village",
+      "km": 8.8
+    }
+  },
+  "MA-osm2370763808": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Tamatert ⵜⴰⵎⴰⵜⴰⵔⵜ",
+      "place": "village",
+      "km": 7.1
+    }
+  },
+  "MA-osm2390689414": {
+    "status": "ok",
+    "oneWayKm": 17.25,
+    "distanceKm": 34.5,
+    "ascentM": 3926,
+    "startElevationM": 1897,
+    "start": {
+      "kind": "road",
+      "name": "RR112",
+      "parking": "",
+      "lat": 31.12349,
+      "lon": -7.5985
+    },
+    "offPathM": 584,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Sour",
+      "place": "village",
+      "km": 1.4
+    }
+  },
+  "MA-osm9051318720": {
+    "status": "ok",
+    "oneWayKm": 15.21,
+    "distanceKm": 30.4,
+    "ascentM": 3578,
+    "startElevationM": 1897,
+    "start": {
+      "kind": "road",
+      "name": "RR112",
+      "parking": "",
+      "lat": 31.12349,
+      "lon": -7.5985
+    },
+    "offPathM": 1288,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Sour",
+      "place": "village",
+      "km": 1.4
+    }
+  },
+  "MA-osm2370763800": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Iabassene ⵍⴰⴱⴰⵙⵏ لاباسن",
+      "place": "village",
+      "km": 3.7
+    }
+  },
+  "MA-osm3720566666": {
+    "status": "ok",
+    "oneWayKm": 14.69,
+    "distanceKm": 29.4,
+    "ascentM": 1857,
+    "startElevationM": 2309,
+    "start": {
+      "kind": "road",
+      "name": "Route Ichbaken - Amezri",
+      "parking": "",
+      "lat": 31.44901,
+      "lon": -6.62965
+    },
+    "offPathM": 5,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Amezri",
+      "place": "village",
+      "km": 0.4
+    }
+  },
+  "MA-osm2698799471": {
+    "status": "ok",
+    "oneWayKm": 10.55,
+    "distanceKm": 21.1,
+    "ascentM": 1834,
+    "startElevationM": 2186,
+    "start": {
+      "kind": "road",
+      "name": "Ait Mdiwal",
+      "parking": "",
+      "lat": 31.51711,
+      "lon": -6.81707
+    },
+    "offPathM": 1135,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Tazakht",
+      "place": "village",
+      "km": 0.2
+    }
+  },
+  "MA-osm2674786261": {
+    "status": "ok",
+    "oneWayKm": 32.23,
+    "distanceKm": 64.5,
+    "ascentM": 2425,
+    "startElevationM": 2125,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 32.42483,
+      "lon": -4.93268
+    },
+    "offPathM": 22,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Taârâart",
+      "place": "village",
+      "km": 0.1
+    }
+  },
+  "MA-osm9051390978": {
+    "status": "ok",
+    "oneWayKm": 7.97,
+    "distanceKm": 15.9,
+    "ascentM": 2053,
+    "startElevationM": 1937,
+    "start": {
+      "kind": "road",
+      "name": "Arumd-Sidi Chamarouch-CAF Refuge",
+      "parking": "",
+      "lat": 31.12005,
+      "lon": -7.92175
+    },
+    "offPathM": 677,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Aroumd",
+      "place": "village",
+      "km": 0.8
+    }
+  },
+  "MA-osm2370766630": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Taskalia",
+      "place": "village",
+      "km": 4.6
+    }
+  },
+  "MA-osm3278736615": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Zaouiat Oulmzi",
+      "place": "town",
+      "km": 5.6
+    }
+  },
+  "MA-osm512117393": {
+    "status": "ok",
+    "oneWayKm": 14.34,
+    "distanceKm": 28.7,
+    "ascentM": 2034,
+    "startElevationM": 2163,
+    "start": {
+      "kind": "road",
+      "name": "RN23",
+      "parking": "",
+      "lat": 31.34313,
+      "lon": -6.91526
+    },
+    "offPathM": 284,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ait Touda",
+      "place": "village",
+      "km": 2.8
+    }
+  },
+  "MA-osm2370763797": {
+    "status": "ok",
+    "oneWayKm": 27.25,
+    "distanceKm": 54.5,
+    "ascentM": 4698,
+    "startElevationM": 2163,
+    "start": {
+      "kind": "road",
+      "name": "RN23",
+      "parking": "",
+      "lat": 31.34313,
+      "lon": -6.91526
+    },
+    "offPathM": 1354,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ait Touda",
+      "place": "village",
+      "km": 2.8
+    }
+  },
+  "MA-osm2366881935": {
+    "status": "ok",
+    "oneWayKm": 5.97,
+    "distanceKm": 11.9,
+    "ascentM": 1817,
+    "startElevationM": 1921,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 30.92054,
+      "lon": -8.43647
+    },
+    "offPathM": 982,
+    "gapsM": 59,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Adouz",
+      "place": "village",
+      "km": 0.2
+    }
+  },
+  "MA-osm580093052": {
+    "status": "ok",
+    "oneWayKm": 6.75,
+    "distanceKm": 13.5,
+    "ascentM": 1564,
+    "startElevationM": 2171,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 31.08322,
+      "lon": -8.39002
+    },
+    "offPathM": 765,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Aït Dawd",
+      "place": "village",
+      "km": 2.8
+    }
+  },
+  "MA-osm2370763789": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Tourcht ⵜⵓⵕⵛⵜ تورشت",
+      "place": "village",
+      "km": 5.2
+    }
+  },
+  "MA-osm4078852927": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kuilalt",
+      "place": "village",
+      "km": 4.8
+    }
+  },
+  "MA-osm2362723785": {
+    "status": "ok",
+    "oneWayKm": 6.41,
+    "distanceKm": 12.8,
+    "ascentM": 1856,
+    "startElevationM": 1752,
+    "start": {
+      "kind": "road",
+      "name": "chemin vers m Awlin 3370m",
+      "parking": "",
+      "lat": 30.86341,
+      "lon": -8.81991
+    },
+    "offPathM": 1112,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Amasa",
+      "place": "village",
+      "km": 0.8
+    }
+  },
+  "MA-osm2390669641": {
+    "status": "ok",
+    "oneWayKm": 12.01,
+    "distanceKm": 24,
+    "ascentM": 1670,
+    "startElevationM": 2304,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 31.29601,
+      "lon": -7.38773
+    },
+    "offPathM": 698,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Imouzzer Tichka",
+      "place": "village",
+      "km": 3.5
+    }
+  },
+  "MA-osm2900367331": {
+    "status": "ok",
+    "oneWayKm": 12.71,
+    "distanceKm": 25.4,
+    "ascentM": 2009,
+    "startElevationM": 1830,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 31.62333,
+      "lon": -6.49531
+    },
+    "offPathM": 1199,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ait Said ⴰⵢⵜ ⵙⵄⵉⴷ",
+      "place": "village",
+      "km": 0.7
+    }
+  },
+  "MA-osm3723986807": {
+    "status": "ok",
+    "oneWayKm": 10.29,
+    "distanceKm": 20.6,
+    "ascentM": 1669,
+    "startElevationM": 1830,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 31.62333,
+      "lon": -6.49531
+    },
+    "offPathM": 963,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ait Said ⴰⵢⵜ ⵙⵄⵉⴷ",
+      "place": "village",
+      "km": 0.7
+    }
+  },
+  "MA-osm2661671547": {
+    "status": "ok",
+    "oneWayKm": 36.94,
+    "distanceKm": 73.9,
+    "ascentM": 4066,
+    "startElevationM": 2633,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 31.69759,
+      "lon": -5.93971
+    },
+    "offPathM": 654,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Aït Hammou",
+      "place": "village",
+      "km": 14.6
+    }
+  },
+  "MA-osm2674786128": {
+    "status": "ok",
+    "oneWayKm": 9.12,
+    "distanceKm": 18.2,
+    "ascentM": 1523,
+    "startElevationM": 1907,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 32.52322,
+      "lon": -5.01428
+    },
+    "offPathM": 1297,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Aït Ouchèn",
+      "place": "village",
+      "km": 2.6
+    }
+  },
+  "MA-osm2362723778": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Taghrat",
+      "place": "village",
+      "km": 5.8
+    }
+  },
+  "MA-osm2371111010": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Targa Oufella",
+      "place": "village",
+      "km": 6.5
+    }
+  },
+  "MA-osm2371110731": {
+    "status": "ok",
+    "oneWayKm": 5.17,
+    "distanceKm": 10.3,
+    "ascentM": 1307,
+    "startElevationM": 1969,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 30.93175,
+      "lon": -8.63475
+    },
+    "offPathM": 1234,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Targa Oufella",
+      "place": "village",
+      "km": 0.1
+    }
+  },
+  "MA-osm8300547116": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Oulad Ali Youssef ⴰⵢⵜ ⵄⵍⵉ ⵢⵓⵙⴼ أولاد علي يوسف",
+      "place": "village",
+      "km": 13.8
+    }
+  },
+  "MA-osm2362723780": {
+    "status": "ok",
+    "oneWayKm": 5.65,
+    "distanceKm": 11.3,
+    "ascentM": 1725,
+    "startElevationM": 1745,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 30.92643,
+      "lon": -8.67654
+    },
+    "offPathM": 496,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Tinarghat",
+      "place": "village",
+      "km": 2
+    }
+  },
+  "MA-osm2361719581": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Targa Oufella",
+      "place": "village",
+      "km": 4.2
+    }
+  },
+  "MA-osm9051318707": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Amlouggui ⴰⵎⵍⵓⴳⴳⵉ أملوكي",
+      "place": "village",
+      "km": 3.9
+    }
+  },
+  "MA-osm644626953": {
+    "status": "ok",
+    "oneWayKm": 12.02,
+    "distanceKm": 24,
+    "ascentM": 1323,
+    "startElevationM": 2098,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 30.62762,
+      "lon": -7.57669
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Tizgui n'Ait Oubial",
+      "place": "village",
+      "km": 0.1
+    }
+  },
+  "MA-osm654356035": {
+    "status": "ok",
+    "oneWayKm": 3.37,
+    "distanceKm": 6.7,
+    "ascentM": 492,
+    "startElevationM": 2510,
+    "start": {
+      "kind": "road",
+      "name": "Askaoun - Amassine piste",
+      "parking": "",
+      "lat": 30.78234,
+      "lon": -7.62901
+    },
+    "offPathM": 786,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Iriri",
+      "place": "village",
+      "km": 4.3
+    }
+  },
+  "MA-osm2370763792": {
+    "status": "ok",
+    "oneWayKm": 11.7,
+    "distanceKm": 23.4,
+    "ascentM": 1707,
+    "startElevationM": 2037,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 31.44043,
+      "lon": -7.0546
+    },
+    "offPathM": 846,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Aït Oumdis ⴰⵢⵜ ⵓⵎⴷⵉⵙ آيت أومديس",
+      "place": "village",
+      "km": 6.1
+    }
+  },
+  "MA-osm2362723779": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Aït Haddou Youssef ⴰⵢⵜ ⵃⴷⵓ ⵢⵓⵙⵙⴼ آيت حدو يوسف",
+      "place": "village",
+      "km": 8.9
+    }
+  },
+  "MA-osm580093055": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ourmer",
+      "place": "village",
+      "km": 4.3
+    }
+  },
+  "MA-osm14352727384": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Oulad Ali Youssef ⴰⵢⵜ ⵄⵍⵉ ⵢⵓⵙⴼ أولاد علي يوسف",
+      "place": "village",
+      "km": 11.2
+    }
+  },
+  "MA-osm5970491200": {
+    "status": "ok",
+    "oneWayKm": 12.46,
+    "distanceKm": 24.9,
+    "ascentM": 1048,
+    "startElevationM": 2602,
+    "start": {
+      "kind": "road",
+      "name": "RP3107",
+      "parking": "",
+      "lat": 31.81302,
+      "lon": -6.18815
+    },
+    "offPathM": 406,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ism Souq",
+      "place": "village",
+      "km": 4
+    }
+  },
+  "MA-osm7215675459": {
+    "status": "ok",
+    "oneWayKm": 16.32,
+    "distanceKm": 32.6,
+    "ascentM": 1779,
+    "startElevationM": 2085,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 32.09236,
+      "lon": -5.74734
+    },
+    "offPathM": 685,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Oulghazi",
+      "place": "village",
+      "km": 0.2
+    }
+  },
+  "MA-osm2098987210": {
+    "status": "ok",
+    "oneWayKm": 11.31,
+    "distanceKm": 22.6,
+    "ascentM": 2028,
+    "startElevationM": 1945,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 31.19353,
+      "lon": -7.76912
+    },
+    "offPathM": 849,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Anemiter ⴰⵏⵎⵉⵜⵔ أنميتر",
+      "place": "village",
+      "km": 1.6
+    }
+  },
+  "MA-osm6146383973": {
+    "status": "ok",
+    "oneWayKm": 5.1,
+    "distanceKm": 10.2,
+    "ascentM": 1179,
+    "startElevationM": 1993,
+    "start": {
+      "kind": "road",
+      "name": "RN29",
+      "parking": "",
+      "lat": 33.71005,
+      "lon": -4.0923
+    },
+    "offPathM": 26,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Tamgilt",
+      "place": "village",
+      "km": 10.3
+    }
+  },
+  "MA-osm6146384288": {
+    "status": "ok",
+    "oneWayKm": 4.55,
+    "distanceKm": 9.1,
+    "ascentM": 1088,
+    "startElevationM": 1993,
+    "start": {
+      "kind": "road",
+      "name": "RN29",
+      "parking": "",
+      "lat": 33.71005,
+      "lon": -4.0923
+    },
+    "offPathM": 805,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Tamgilt",
+      "place": "village",
+      "km": 10.3
+    }
+  },
+  "MA-osm2691076005": {
+    "status": "ok",
+    "oneWayKm": 7.28,
+    "distanceKm": 14.6,
+    "ascentM": 1238,
+    "startElevationM": 2037,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 31.44043,
+      "lon": -7.0546
+    },
+    "offPathM": 1186,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Aït Oumdis ⴰⵢⵜ ⵓⵎⴷⵉⵙ آيت أومديس",
+      "place": "village",
+      "km": 6.1
+    }
+  },
+  "MA-osm11093005835": {
+    "status": "ok",
+    "oneWayKm": 5.58,
+    "distanceKm": 11.2,
+    "ascentM": 1359,
+    "startElevationM": 1932,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 31.78905,
+      "lon": -6.07527
+    },
+    "offPathM": 256,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Taghia ⵜⴰⵖⵢⴰ",
+      "place": "village",
+      "km": 0.1
+    }
+  },
+  "MA-osm6980177524": {
+    "status": "ok",
+    "oneWayKm": 6.12,
+    "distanceKm": 12.2,
+    "ascentM": 1483,
+    "startElevationM": 1951,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 31.11998,
+      "lon": -7.92224
+    },
+    "offPathM": 428,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Aroumd",
+      "place": "village",
+      "km": 0.8
+    }
+  },
+  "MA-osm431222245": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Vallée heureuse",
+      "place": "village",
+      "km": 2.6
+    }
+  }
+}
