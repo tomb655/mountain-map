@@ -505,3 +505,25 @@ table.forecast td:last-child { white-space: nowrap; text-align: right; padding-r
   .print-link { font-size: 9pt; color: #333; word-break: break-all; border-top: 1px solid #999; padding-top: 6px; }
   .badges span, .swatch { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
 }
+
+/* ---------- Review mode (?review) ---------- */
+#review {
+  position: fixed; z-index: 1200; left: 12px; bottom: 28px; width: min(380px, calc(100vw - var(--panel-w) - 36px));
+  background: #fff; border: 2px solid #7c3aed; border-radius: 10px; box-shadow: 0 4px 16px rgba(0,0,0,.25);
+  padding: 8px 12px 10px; font-size: 14px;
+}
+#review p { margin: 4px 0; }
+#review .rv-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+#review button { min-height: 32px; padding: 4px 10px; border: 1px solid #cbd5e1; border-radius: 6px; background: #fff; font: inherit; cursor: pointer; }
+#review button:disabled { opacity: .45; cursor: default; }
+#review .rv-ok { background: #15803d; border-color: #15803d; color: #fff; font-weight: 600; }
+#review .rv-fix { background: #b91c1c; border-color: #b91c1c; color: #fff; font-weight: 600; }
+#review .rv-note { display: block; font-size: 13px; color: var(--muted); }
+#review textarea { display: block; width: 100%; box-sizing: border-box; font: inherit; color: var(--ink); margin-top: 2px; }
+#review .rv-tag { font-size: 12px; padding: 1px 6px; border-radius: 4px; }
+#review .rv-tag.ok { background: #dcfce7; color: #14532d; }
+#review .rv-tag.fix { background: #fee2e2; color: #7f1d1d; }
+@media (max-width: 720px) {
+  #review { left: 8px; right: 8px; bottom: auto; top: 60px; width: auto; }
+}
+@media print { #review { display: none; } }

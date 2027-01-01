@@ -268,6 +268,7 @@ async function enterCountry(iso: string, bounds?: L.LatLngBounds | null, opts: {
   document.body.classList.add("in-country");
   updateTitle();
   renderStatus();
+  changed();
 }
 
 function backToWorld() {
@@ -282,6 +283,12 @@ function backToWorld() {
   setStatus("Click a highlighted country to explore its mountains.");
   renderCountries();
   syncUrl("push");
+  changed();
+}
+
+/** Tell optional parts (review mode) that the country or open peak changed. */
+function changed() {
+  document.dispatchEvent(new Event("mm:change"));
 }
 
 const isEstimated = (m: Mountain) => m.contentSource === "generated" || m.contentSource === "none";
@@ -592,6 +599,7 @@ function showPeak(m: Mountain, opts: { push?: boolean; focus?: boolean; keepScro
       () => flashStatus(`Couldn't load the details for ${m.name}. Check your connection and try again.`),
     );
     if (opts.push !== false) syncUrl("push");
+    changed();
     return;
   }
   currentPeak = m;
@@ -615,6 +623,7 @@ function showPeak(m: Mountain, opts: { push?: boolean; focus?: boolean; keepScro
   drawRoute(m);
   updateTitle();
   if (opts.push !== false) syncUrl("push");
+  changed();
 }
 
 /** A GitHub issue form with this peak filled in (.github/ISSUE_TEMPLATE/peak-problem.yml). */
@@ -1101,6 +1110,7 @@ function hidePeak(opts: { sync?: boolean } = {}) {
   closePanel();
   updateTitle();
   if (opts.sync !== false) syncUrl("push");
+  changed();
 }
 setPanelHandlers({ onClose: () => hidePeak(), onStep: stepPeak });
 
@@ -1394,6 +1404,20 @@ document.getElementById("legend")!.innerHTML =
 
 
 // Expose a tiny hook for automated checks.
+// Review mode for checking the content: loaded only when the address has ?review.
+if (new URLSearchParams(location.search).has("review"))
+  void import("./review").then(({ initReview }) =>
+    initReview({
+      iso: () => currentIso,
+      peak: () => currentPeak,
+      peaks: () => (currentIso ? mountainsByIso.get(currentIso) ?? [] : []),
+      open: (m) => {
+        focusPeak(m);
+        syncUrl("push");
+      },
+    }),
+  );
+
 (window as unknown as { mountainMap: unknown }).mountainMap = { map, enterCountry, backToWorld, markerById, configByIso };
 
 adoptPathRoute(); // opened from a peak or country page (/p/<id>/, /c/<ISO>/)

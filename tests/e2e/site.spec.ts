@@ -1,5 +1,6 @@
 import { test, expect } from "@playwright/test";
 import { stubOutside, fresh } from "./helpers";
+import { readFileSync } from "node:fs";
 
 test.beforeEach(async ({ page }) => {
   await fresh(page);
@@ -382,4 +383,26 @@ test("save a trip for offline: data and map tiles go into the offline cache", as
   expect(counts.t).toBeGreaterThan(20);
   expect(counts.d).toContain("GB.lite.json");
   expect(counts.d.some((f) => /^GB\.details-\d+\.json$/.test(f!))).toBe(true);
+});
+
+test("review mode: mark peaks, move on to the next, and download the notes", async ({ page }) => {
+  await page.goto("/?review#/GB");
+  const bar = page.getByRole("region", { name: "Checking peaks" });
+  await expect(bar).toContainText("0 of 303 checked");
+  await bar.getByRole("button", { name: "Start ›" }).click();
+  await expect(page.locator("#panel-title")).toHaveText("Ben Nevis [Beinn Nibheis]");
+  await bar.getByRole("button", { name: "✓ Looks right" }).click();
+  await expect(page.locator("#panel-title")).not.toHaveText("Ben Nevis [Beinn Nibheis]");
+  await bar.getByLabel("Note").fill("Start is at the visitor centre, not the car park");
+  await bar.getByRole("button", { name: "✗ Needs fixing" }).click();
+  await expect(bar).toContainText("2 of 303 checked, 1 need fixing");
+  const download = page.waitForEvent("download");
+  await bar.getByRole("button", { name: "Download notes" }).click();
+  const file = await (await download).path();
+  const notes = JSON.parse(readFileSync(file, "utf8"));
+  expect(notes.needsFixing).toBe(1);
+  expect(notes.peaks[0]).toMatchObject({ verdict: "needs-fixing", note: "Start is at the visitor centre, not the car park" });
+  await bar.getByRole("button", { name: "Stop checking" }).click();
+  await expect(bar).toHaveCount(0);
+  await expect(page).not.toHaveURL(/review/);
 });
