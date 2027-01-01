@@ -1501,7 +1501,7 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 1,200 m with at least 100 m prominence (Krkonoše, Jeseníky, Šumava and the Beskids), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 3
+    "borderToleranceKm": 5
   },
   {
     "iso": "UA",

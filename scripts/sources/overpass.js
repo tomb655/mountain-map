@@ -15,6 +15,8 @@
 //   regions: [{ name, minLat, maxLat, minLon, maxLon } or { name, polygon: [[lon, lat], ...] }, ...]
 //            first match gives the region
 import { transliterate } from "../lib/translit.js";
+
+const titleIfLower = (n) => (n === n.toLowerCase() ? n.replace(/(^|[\s-])(\p{L})/gu, (_, a, b) => a + b.toUpperCase()) : n);
 import fs from "node:fs";
 import { p } from "../lib/paths.js";
 import { computeProminence } from "../lib/prominence.js";
@@ -80,7 +82,8 @@ export async function fetchPoints(cfg) {
       return {
         sourceId: `osm${el.id}`,
         // Some mappers append the height to the name ("Profitis Ilias 2299m"); the height has its own field.
-        name: transliterate(nameTags.map((t) => el.tags[t]).find(Boolean) ?? el.tags.name, opts.transliterate).replace(/\s*\(?\d{3,4}(?:[.,]\d+)?\s?m?\)?$/, "").replace(/\s*\(B\d+(?:\/[IVXL]+)?\)$/, "")
+        // OSM multi-values ("A;B") keep the first; all-lowercase names are capitalised.
+        name: titleIfLower(transliterate((nameTags.map((t) => el.tags[t]).find(Boolean) ?? el.tags.name).split(";")[0].trim(), opts.transliterate)).replace(/\s*\(?\d{3,4}(?:[.,]\d+)?\s?m?\)?$/, "").replace(/\s*\(B\d+(?:\/[IVXL]+)?\)$/, "")
           // Bilingual names become "Rudoka / Rudoka" once transliterated: keep one copy.
           .replace(/^(.+?)(?:\s*\/\s*|\s+)\1$/iu, "$1"),
         heightM: heightM == null ? null : Math.round(heightM * 10) / 10,

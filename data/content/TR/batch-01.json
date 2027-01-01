@@ -1,0 +1,148 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "sections": "Famous Turkish peaks: standard routes from general guidebook knowledge. Check permits and security advice before travelling to eastern Turkey."
+  },
+  "TR-osm130065410": {
+    "difficulty": "technical",
+    "difficultyReason": "Long high-altitude ascent to 5,137 m with a summit ice cap (crampons needed); a climbing permit and licensed agency are required.",
+    "summary": "Ağrı Dağı (Mount Ararat) is the highest mountain in Turkey, a huge dormant volcano near the Iranian and Armenian borders.",
+    "normalRoute": {
+      "start": "Eli village (south route), via camps at 3,200 m and 4,200 m",
+      "parking": "Eli village (agency transport from Doğubayazıt)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "4-5 days with acclimatisation",
+      "description": "The south route climbs from Eli village to Camp 1 (3,200 m) and Camp 2 (4,200 m), then a long summit day up scree and the ice cap. A permit and a licensed Turkish agency are compulsory."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to early September.",
+    "hazards": [
+      "Altitude sickness",
+      "Summit ice cap: crampons needed",
+      "Permits and security restrictions"
+    ],
+    "nearestTown": "Doğubayazıt"
+  },
+  "TR-osm320969687": {
+    "difficulty": "challenging",
+    "difficultyReason": "Long trail (T3-T4) from Yukarı Kavrun or Olgunlar via the Deniz Gölü lake; snowfields near the top.",
+    "summary": "Kaçkar Dağı is the highest peak of the Kaçkar Mountains, the alpine range above the Black Sea coast.",
+    "normalRoute": {
+      "start": "Olgunlar (Yusufeli side) or Yukarı Kavrun (Çamlıhemşin side)",
+      "parking": "Olgunlar",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2 days (camp at Deniz Gölü)",
+      "description": "From Olgunlar walk up to the Dilberdüzü camp, then climb past the Deniz Gölü lake to the summit ridge. Snowfields and a small glacier remnant lie on the north side."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September; the Black Sea side is often in cloud.",
+    "hazards": [
+      "Fog from the Black Sea",
+      "Snowfields",
+      "Remote"
+    ],
+    "nearestTown": "Yusufeli"
+  },
+  "TR-osm100778739": {
+    "difficulty": "serious",
+    "difficultyReason": "Steep scree and rock (T4) from the Tekir plateau or the ski area; an extinct stratovolcano.",
+    "summary": "Erciyes Dağı is the highest mountain of central Anatolia, a volcano above Kayseri with a large ski resort.",
+    "normalRoute": {
+      "start": "Tekir Yaylası (Erciyes ski resort)",
+      "parking": "Tekir car park",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "8-9",
+      "description": "From Tekir climb the north-east ridge through scree and loose rock to the summit. Snow lingers in the gullies into July."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "June to September.",
+    "hazards": [
+      "Loose rock and stonefall",
+      "Snow in gullies"
+    ],
+    "nearestTown": "Kayseri",
+    "gearExtra": {
+      "summer": [
+        "Helmet"
+      ]
+    }
+  },
+  "TR-osm6017431752": {
+    "difficulty": "serious",
+    "difficultyReason": "Scrambling (II-III) in the Aladağlar limestone range; approached from Çukurbağ.",
+    "summary": "Demirkazık is the iconic peak of the Aladağlar range in the Taurus Mountains, above the village of Çukurbağ.",
+    "normalRoute": {
+      "start": "Çukurbağ (Niğde), via the Arpalık camp",
+      "parking": "Çukurbağ",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "10-12",
+      "description": "From Çukurbağ walk up to the Arpalık camp, then climb steep scree and limestone with scrambling to the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "June to September.",
+    "hazards": [
+      "Exposed scrambling",
+      "Stonefall",
+      "Heat low down"
+    ],
+    "nearestTown": "Niğde",
+    "gearExtra": {
+      "summer": [
+        "Helmet"
+      ]
+    }
+  },
+  "TR-osm161859493": {
+    "difficulty": "challenging",
+    "difficultyReason": "Long volcanic ascent (T3) above Lake Van.",
+    "summary": "Süphan Dağı is a large stratovolcano on the north shore of Lake Van, the second-highest volcano in Turkey.",
+    "normalRoute": {
+      "start": "Harmantepe (Adilcevaz)",
+      "parking": "Harmantepe",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "10-12",
+      "description": "From Harmantepe climb long slopes of volcanic scree to the crater rim and the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "June to September.",
+    "hazards": [
+      "Long day",
+      "Check local security advice"
+    ],
+    "nearestTown": "Adilcevaz"
+  }
+}
