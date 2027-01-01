@@ -265,3 +265,23 @@ test("a peak photo shows with its credit; links are grouped by kind", async ({ p
   await expect(page.getByRole("link", { name: "Mountain forecast", exact: true })).toHaveAttribute("href", /meteoswiss/);
   await expect(page.locator(".link-group")).toHaveText(["Guidebooks and route reports", "Weather"]);
 });
+
+test("climb and distance filters hide long routes and go in the link", async ({ page }) => {
+  await page.goto("/#/SI");
+  await expect(page.locator("#status")).toContainText("71 peaks");
+  await page.locator("#filters-btn").click();
+  await page.locator("#f-climb").selectOption("800");
+  await page.locator("#f-dist").selectOption("10");
+  const shown = Number((await page.locator("#filters-summary").innerText()).match(/Showing ([\d,]+)/)![1].replace(/,/g, ""));
+  expect(shown).toBe(11); // every Slovenian peak has both; 11 are within 800 m and 10 km
+  await expect(page).toHaveURL(/climb=800/);
+  await expect(page).toHaveURL(/dist=10/);
+});
+
+test("climb and distance hide nothing where the country's data has neither", async ({ page }) => {
+  await page.goto("/#/GB?climb=800&dist=10");
+  await expect(page.locator("#status")).toContainText("303 peaks");
+  await page.locator("#filters-btn").click();
+  await expect(page.locator("#filters-summary")).toHaveText("Showing 303 of 303");
+  await expect(page.locator("#f-hours-note")).toContainText("Climb and Distance aren't in this country's data yet");
+});
