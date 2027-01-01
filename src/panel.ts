@@ -15,6 +15,8 @@ export interface PanelContext {
   shareUrl: string;
   /** Extra HTML for the header (e.g. the climbed toggle). */
   headerExtra?: string;
+  /** Extra HTML section after the hazards (e.g. nearby peaks). */
+  extraSection?: string;
 }
 
 let handlers: { onClose: () => void; onStep: (delta: number) => void } = {
@@ -200,6 +202,8 @@ export function openPanel(m: Mountain, ctx: PanelContext, opts: { focus?: boolea
       <h3>Hazards</h3>
       ${list(m.hazards)}
     </section>
+
+    ${ctx.extraSection ?? ""}
 
     <section>
       <h3>Links</h3>

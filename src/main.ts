@@ -10,9 +10,9 @@ import { initFilters, passes, setCountry, resetFilters, closeFilters, toParams, 
 import { openPanel, closePanel, setPanelHandlers } from "./panel";
 import { parseHash, buildHash, urlFor, type Route } from "./router";
 import { initList, setListData, refreshList, setActive, orderedPeaks } from "./list";
-import { esc, normalise } from "./util";
+import { esc, normalise, distanceKm } from "./util";
 import { areaOf, AREA_ORDER } from "./continents";
-import { height } from "./units";
+import { height, distance } from "./units";
 import { isClimbed, climbedEntry, setClimbed, setClimbedDate, climbedCount, climbedInCountry } from "./climbed";
 
 const configs = countryConfigs as CountryConfig[];
@@ -446,12 +446,58 @@ function showPeak(m: Mountain, opts: { push?: boolean; focus?: boolean; keepScro
       position: index >= 0 ? { index, total: order.length } : undefined,
       shareUrl: urlFor({ iso: currentIso, peakId: m.id, params: toParams() }),
       headerExtra: climbedControl(m),
+      extraSection: nearbySection(m),
     },
     { focus: opts.focus, keepScroll: opts.keepScroll },
   );
   updateTitle();
   if (opts.push !== false) syncUrl("push");
 }
+
+/** The closest summits in any loaded country, to link peaks into a day or find an easier neighbour. */
+function nearbySection(m: Mountain): string {
+  const near: { p: Mountain; km: number }[] = [];
+  for (const list of mountainsByIso.values())
+    for (const p of list) {
+      if (p.id === m.id || Math.abs(p.lat - m.lat) > 0.3 || Math.abs(p.lon - m.lon) > 0.5) continue;
+      near.push({ p, km: distanceKm(m, p) });
+    }
+  near.sort((a, b) => a.km - b.km);
+  const top = near.slice(0, 5);
+  if (!top.length) return "";
+  return (
+    `<section><h3>Nearby peaks</h3><ul class="nearby">` +
+    top
+      .map(({ p, km }) => {
+        const d = p.difficulty ?? "none";
+        const est = p.contentSource === "generated" || p.contentSource === "none";
+        return (
+          `<li><button type="button" data-goto="${esc(p.id)}">` +
+          `<span class="swatch ${d}${est ? " est-swatch" : ""}" aria-hidden="true"></span>` +
+          `<span class="nm">${esc(p.name)}<span class="df">${p.difficulty ? DIFFICULTY_NAME[p.difficulty] : "Not rated"}${isClimbed(p.id) ? ", climbed" : ""}</span></span>` +
+          `<span class="ht">${height(p.heightM, p.heightFt)}<span class="df">${distance(km)} away</span></span>` +
+          `</button></li>`
+        );
+      })
+      .join("") +
+    `</ul></section>`
+  );
+}
+
+document.getElementById("panel-body")!.addEventListener("click", (e) => {
+  const b = (e.target as HTMLElement).closest<HTMLButtonElement>("button[data-goto]");
+  if (!b) return;
+  for (const [iso, list] of mountainsByIso) {
+    const p = list.find((x) => x.id === b.dataset.goto);
+    if (!p) continue;
+    void (async () => {
+      if (currentIso !== iso) await enterCountry(iso, null, { fit: false });
+      focusPeak(p, { focus: true });
+      syncUrl("push");
+    })();
+    return;
+  }
+});
 
 function climbedControl(m: Mountain): string {
   const e = climbedEntry(m.id);
