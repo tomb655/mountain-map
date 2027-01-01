@@ -3,7 +3,12 @@ import { DIFFICULTY_LABEL, DIFFICULTY_NAME, GEAR_NAME } from "./icons";
 
 const panel = document.getElementById("panel") as HTMLElement;
 const body = document.getElementById("panel-body") as HTMLElement;
-document.getElementById("panel-close")!.addEventListener("click", () => closePanel());
+let onUserClose: () => void = () => closePanel();
+/** What the close button does (main.ts also updates the URL). */
+export function setOnUserClose(cb: () => void) {
+  onUserClose = cb;
+}
+document.getElementById("panel-close")!.addEventListener("click", () => onUserClose());
 
 const esc = (s: unknown) =>
   String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);

@@ -6,8 +6,9 @@ import "./style.css";
 import countryConfigs from "../data/countries.json";
 import { DIFFICULTIES, type CountryConfig, type Mountain } from "./types";
 import { peakIcon, DIFFICULTY_LABEL, DIFFICULTY_NAME } from "./icons";
-import { initFilters, passes, setCountry, resetFilters, closeFilters } from "./filters";
-import { openPanel, closePanel } from "./panel";
+import { initFilters, passes, setCountry, resetFilters, closeFilters, toParams, fromParams } from "./filters";
+import { openPanel, closePanel, setOnUserClose } from "./panel";
+import { parseHash, buildHash, type Route } from "./router";
 
 const configs = countryConfigs as CountryConfig[];
 const configByIso = new Map(configs.map((c) => [c.iso, c]));
@@ -41,6 +42,7 @@ L.tileLayer("https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png", {
 
 // ---------- State ----------
 let currentIso: string | null = null;
+let currentPeak: Mountain | null = null;
 const mountainsByIso = new Map<string, Mountain[]>();
 const markerById = new Map<string, L.Marker>();
 
@@ -101,7 +103,7 @@ async function loadCountries() {
               .openOn(map);
             return;
           }
-          void enterCountry(iso, (layer as L.Polygon).getBounds());
+          void enterCountry(iso, (layer as L.Polygon).getBounds()).then(() => syncUrl("push"));
         },
       });
     },
@@ -135,6 +137,7 @@ function boundsFor(iso: string): L.LatLngBounds | null {
 async function enterCountry(iso: string, bounds?: L.LatLngBounds | null, opts: { fit?: boolean } = { fit: true }) {
   map.closePopup();
   const list = await loadMountains(iso);
+  if (currentIso !== iso) hidePeak({ sync: false });
   currentIso = iso;
   countriesLayer?.setStyle(baseStyle);
   const b = bounds ?? boundsFor(iso);
@@ -149,7 +152,7 @@ async function enterCountry(iso: string, bounds?: L.LatLngBounds | null, opts: {
 }
 
 function backToWorld() {
-  closePanel();
+  hidePeak({ sync: false });
   closeFilters();
   currentIso = null;
   map.removeLayer(clusterLayer);
@@ -157,6 +160,7 @@ function backToWorld() {
   map.flyTo(WORLD_CENTER, WORLD_ZOOM, { duration: 0.8 });
   document.body.classList.remove("in-country");
   setStatus("Click a highlighted country to explore its mountains.");
+  syncUrl("push");
 }
 
 function renderMarkers(list: Mountain[]) {
@@ -169,7 +173,7 @@ function renderMarkers(list: Mountain[]) {
     const est = m.contentSource === "generated";
     const marker = L.marker([m.lat, m.lon], { icon: peakIcon(diff, est), title: m.name, riseOnHover: true });
     marker.bindTooltip(`${m.name} · ${m.heightM} m${est ? " · estimated" : ""}`, { direction: "top", offset: [0, -14] });
-    marker.on("click", () => openPanel(m, attributionFor(m.id)));
+    marker.on("click", () => showPeak(m));
     markerById.set(m.id, marker);
     markers.push(marker);
   }
@@ -182,6 +186,7 @@ backBtn.addEventListener("click", backToWorld);
 
 initFilters(() => {
   if (currentIso) renderMarkers(mountainsByIso.get(currentIso) ?? []);
+  syncUrl("replace");
 });
 
 // Search: searches every country that has data (loaded on first focus).
@@ -242,18 +247,85 @@ async function selectMountain(m: Mountain, iso: string) {
   searchInput.value = m.name;
   searchInput.blur();
   if (currentIso !== iso) await enterCountry(iso, null, { fit: false });
-  // If the filters hide this mountain, clear them so its marker exists.
+  focusPeak(m);
+  syncUrl("push");
+}
+
+/** Fly to a peak and open its panel, clearing the filters if they hide it. */
+function focusPeak(m: Mountain) {
   if (!passes(m)) {
     resetFilters();
     setStatus(`Filters cleared to show ${m.name}.`);
   }
-  map.flyTo([m.lat, m.lon], 13, { duration: 1 });
+  map.flyTo([m.lat, m.lon], Math.max(map.getZoom(), 13), { duration: 1 });
   const marker = markerById.get(m.id);
   map.once("moveend", () => {
     if (marker) cluster.zoomToShowLayer(marker, () => undefined);
   });
-  openPanel(m, configByIso.get(iso)?.attribution);
+  showPeak(m, { push: false });
 }
+
+// ---------- Peak panel + URL ----------
+function showPeak(m: Mountain, opts: { push?: boolean } = {}) {
+  currentPeak = m;
+  openPanel(m, attributionFor(m.id));
+  updateTitle();
+  if (opts.push !== false) syncUrl("push");
+}
+
+function hidePeak(opts: { sync?: boolean } = {}) {
+  if (!currentPeak) return closePanel();
+  currentPeak = null;
+  closePanel();
+  updateTitle();
+  if (opts.sync !== false) syncUrl("push");
+}
+setOnUserClose(() => hidePeak());
+
+function updateTitle() {
+  const country = currentIso ? configByIso.get(currentIso)?.name : null;
+  document.title = [currentPeak?.name, country, "Mountain Map"].filter(Boolean).join(" – ");
+}
+
+function currentRoute(): Route {
+  return { iso: currentIso, peakId: currentPeak?.id ?? null, params: currentIso ? toParams() : new URLSearchParams() };
+}
+
+let applyingRoute = false;
+function syncUrl(mode: "push" | "replace") {
+  if (applyingRoute) return;
+  const hash = buildHash(currentRoute());
+  if (hash === location.hash || (!hash && !location.hash)) return;
+  const url = hash || location.pathname + location.search;
+  if (mode === "push") history.pushState(null, "", url);
+  else history.replaceState(null, "", url);
+}
+
+/** Show whatever the URL describes (first load, Back/Forward, or an edited hash). */
+async function applyRoute(r: Route) {
+  applyingRoute = true;
+  try {
+    if (!r.iso || !hasData(r.iso)) {
+      if (currentIso) backToWorld();
+      else hidePeak();
+      return;
+    }
+    if (currentIso !== r.iso) await enterCountry(r.iso, null, { fit: !r.peakId });
+    fromParams(r.params);
+    const m = r.peakId ? mountainsByIso.get(r.iso)?.find((x) => x.id === r.peakId) : null;
+    if (m) {
+      if (currentPeak?.id !== m.id) focusPeak(m);
+    } else hidePeak();
+  } catch (err) {
+    console.error(err);
+  } finally {
+    applyingRoute = false;
+    updateTitle();
+    // Tidy the URL (e.g. unknown peak id, filters that were snapped to a valid band).
+    syncUrl("replace");
+  }
+}
+window.addEventListener("popstate", () => void applyRoute(parseHash()));
 
 searchInput.addEventListener("focus", () => void ensureSearchIndex().then(updateResults));
 searchInput.addEventListener("input", updateResults);
@@ -274,7 +346,7 @@ searchInput.addEventListener("keydown", (e) => {
 });
 
 document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape" && document.activeElement !== searchInput) closePanel();
+  if (e.key === "Escape" && document.activeElement !== searchInput) hidePeak();
 });
 
 // ---------- Legend + status ----------
@@ -294,4 +366,6 @@ function escapeHtml(s: string) {
 // Expose a tiny hook for automated checks.
 (window as unknown as { mountainMap: unknown }).mountainMap = { map, enterCountry, backToWorld, markerById };
 
-void loadCountries();
+void loadCountries().then(() => {
+  if (location.hash) void applyRoute(parseHash());
+});

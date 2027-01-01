@@ -195,6 +195,55 @@ export function resetFilters() {
   changed();
 }
 
+/**
+ * Filters as URL parameters; only what differs from the defaults is written.
+ *   d=easy,moderate      difficulties shown (incl. "none")
+ *   nogear=rope,crampons gear not carried
+ *   min=2500&max=3500    height band in metres
+ *   routes=written|estimated  only one kind of route information
+ */
+export function toParams(): URLSearchParams {
+  const p = new URLSearchParams();
+  const shown = DIFF_KEYS.filter((k) => state.diff[k]);
+  if (shown.length !== DIFF_KEYS.length) p.set("d", shown.join(",") || "-");
+  const noGear = GEAR_KEYS.filter((k) => !state.gear[k]);
+  if (noGear.length) p.set("nogear", noGear.join(","));
+  if (state.minM) p.set("min", String(state.minM));
+  if (state.maxM) p.set("max", String(state.maxM));
+  if (state.written !== state.estimated) p.set("routes", state.written ? "written" : state.estimated ? "estimated" : "none");
+  else if (!state.written) p.set("routes", "none");
+  return p;
+}
+
+/** Apply filters from URL parameters (missing = default). Not saved, so a shared link doesn't overwrite your own choices until you change something. */
+export function fromParams(p: URLSearchParams) {
+  const before = JSON.stringify(state);
+  const next = defaults();
+  const d = p.get("d");
+  if (d !== null) {
+    const on = new Set(d.split(","));
+    for (const k of DIFF_KEYS) next.diff[k] = on.has(k);
+  }
+  for (const g of (p.get("nogear") ?? "").split(",")) if ((GEAR_KEYS as string[]).includes(g)) next.gear[g as GearKey] = false;
+  const snap = (v: string | null) => {
+    const n = Number(v);
+    return Number.isFinite(n) && n > 0 ? Math.round(n / HEIGHT_STEP) * HEIGHT_STEP : 0;
+  };
+  next.minM = snap(p.get("min"));
+  next.maxM = snap(p.get("max"));
+  if (next.minM && next.maxM && next.maxM <= next.minM) next.maxM = 0;
+  const routes = p.get("routes");
+  if (routes === "written") next.estimated = false;
+  else if (routes === "estimated") next.written = false;
+  else if (routes === "none") next.written = next.estimated = false;
+  Object.assign(state, next);
+  if (JSON.stringify(state) === before) return;
+  buildStatic();
+  if (list.length) buildHeights();
+  refresh();
+  onChange();
+}
+
 export function closeFilters() {
   form.hidden = true;
   btn.setAttribute("aria-expanded", "false");
