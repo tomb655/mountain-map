@@ -1,88 +1,10 @@
 [
   {
-    "id": "PE-osm272369115",
-    "name": "Huascarán Norte",
-    "heightM": 6768,
-    "heightFt": 22205,
-    "prominenceM": null,
-    "lat": -9.1017342,
-    "lon": -77.6212247,
-    "region": "Cordillera Blanca",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Huascarán Norte is a 6,768 m peak in the Cordillera Blanca.",
-    "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
-    },
-    "gear": {
-      "summer": [
-        "Mountaineering boots that take crampons, crampons and an ice axe",
-        "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a certified mountain guide)",
-        "Helmet",
-        "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
-        "Glacier glasses and high-factor sun cream",
-        "Map, altimeter or GPS, head torch; hut reservation"
-      ],
-      "winter": [
-        "Ski-mountaineering or winter alpinism only: full avalanche kit (transceiver, shovel, probe) and training",
-        "Check the avalanche bulletin; most huts are closed or have only a winter room outside summer"
-      ]
-    },
-    "bestMonths": [
-      "May",
-      "Jun",
-      "Jul",
-      "Aug",
-      "Sep"
-    ],
-    "seasonNotes": "The dry season (May-September) is the climbing season; December to March is wet, with heavy snow and cloud.",
-    "hazards": [
-      "Extreme altitude: acclimatise slowly and descend at the first signs of altitude sickness",
-      "Glaciers, crevasses, avalanches and serac fall",
-      "Climbing permits and a licensed agency are usually required"
-    ],
-    "nearestTown": "Cajapampa",
-    "links": [
-      {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Huascar%C3%A1n%20Norte%20mountain",
-        "kind": "wiki"
-      },
-      {
-        "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/272369115",
-        "kind": "other"
-      },
-      {
-        "label": "Mountain forecast (SENAMHI Perú)",
-        "url": "https://www.senamhi.gob.pe/",
-        "kind": "forecast"
-      },
-      {
-        "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/",
-        "kind": "forecast"
-      }
-    ],
-    "contentSource": "generated",
-    "lastUpdated": "2027-01-01",
-    "gearNeeded": [
-      "helmet",
-      "crampons",
-      "rope"
-    ]
-  },
-  {
     "id": "PE-osm365119592",
     "name": "Huascarán Sur",
     "heightM": 6768,
     "heightFt": 22205,
-    "prominenceM": 803,
+    "prominenceM": 2776,
     "lat": -9.1212329,
     "lon": -77.6043009,
     "region": "Cordillera Blanca",
@@ -162,6 +84,85 @@
       "license": "CC BY 2.5",
       "page": "https://commons.wikimedia.org/wiki/File:Huascaran_norte.JPG"
     },
+    "gearNeeded": [
+      "helmet",
+      "crampons",
+      "rope"
+    ]
+  },
+  {
+    "id": "PE-osm272369115",
+    "name": "Huascarán Norte",
+    "heightM": 6655,
+    "heightFt": 21834,
+    "prominenceM": 690,
+    "lat": -9.1017342,
+    "lon": -77.6212247,
+    "region": "Cordillera Blanca",
+    "difficulty": "technical",
+    "difficultyReason": "Glacier climb (AD-) from the Garganta col, steeper than the south summit, with ice slopes up to about 50°.",
+    "summary": "Huascarán Norte is the lower, steeper of Huascarán's two summits, in the Cordillera Blanca.",
+    "normalRoute": {
+      "start": "Musho village, via the Huascarán refuge (4,700 m) and the Garganta col",
+      "parking": "Musho",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-7 days",
+      "description": "Follow the Huascarán Sur route through the icefall to the Garganta col (about 6,000 m), then turn north and climb steeper ice and snow slopes to the north summit."
+    },
+    "gear": {
+      "summer": [
+        "Mountaineering boots that take crampons, crampons and an ice axe",
+        "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a certified mountain guide)",
+        "Helmet",
+        "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
+        "Glacier glasses and high-factor sun cream",
+        "Map, altimeter or GPS, head torch; hut reservation"
+      ],
+      "winter": [
+        "Ski-mountaineering or winter alpinism only: full avalanche kit (transceiver, shovel, probe) and training",
+        "Check the avalanche bulletin; most huts are closed or have only a winter room outside summer"
+      ]
+    },
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "The dry season, May to September, is the climbing season.",
+    "hazards": [
+      "Serac and avalanche danger below the Garganta",
+      "Crevasses",
+      "Altitude",
+      "Huascarán National Park fee"
+    ],
+    "nearestTown": "Yungay",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Huascar%C3%A1n%20Norte%20mountain",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/272369115",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (SENAMHI Perú)",
+        "url": "https://www.senamhi.gob.pe/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-02",
     "gearNeeded": [
       "helmet",
       "crampons",
@@ -268,15 +269,15 @@
     "lon": -72.6617966,
     "region": "Arequipa volcanoes and the south",
     "difficulty": "technical",
-    "difficultyReason": "Camptocamp lists no hiking route: the easiest, \"Ladera W desde la Laguna Pallarcocha (normal)\", is a mountaineering route graded F, needing rope and alpine skills.",
-    "summary": "Volcán Coropuna is a 6,425 m peak in the Arequipa volcanoes and the south. The nearest village to the start of its shortest mapped route is Mauca Llacta.",
+    "difficultyReason": "Broad glaciated volcano (PD-) climbed on gentle snow slopes from a high camp; the challenge is altitude and crevasses rather than steepness.",
+    "summary": "Coropuna is Peru's highest volcano and a huge ice-capped massif in the Arequipa region.",
     "normalRoute": {
-      "start": "The road end near Mauca Llacta",
-      "parking": "No named car park is mapped at the start: check local signs",
+      "start": "Lake Pallarcocha (about 4,800 m), reached by 4WD from Chuquibamba",
+      "parking": "Lake Pallarcocha",
       "distanceKm": 9.6,
       "ascentM": 1260,
-      "typicalHours": "4-5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,260 m over 4.8 km from the road end near Mauca Llacta to the summit. Return the same way. Camptocamp lists 1 route on this summit; the easiest is \"Ladera W desde la Laguna Pallarcocha (normal)\" (F, 1,750 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "typicalHours": "3-4 days",
+      "description": "Camp near Lake Pallarcocha, move to a high camp at the glacier edge (about 5,600 m), then climb the long snow slopes to one of the summits before the afternoon wind."
     },
     "gear": {
       "summer": [
@@ -299,13 +300,13 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "The dry season (May-September) is the climbing season; December to March is wet, with heavy snow and cloud.",
+    "seasonNotes": "The dry season, May to September, is the climbing season.",
     "hazards": [
-      "Extreme altitude: acclimatise slowly and descend at the first signs of altitude sickness",
-      "Glaciers, crevasses, avalanches and serac fall",
-      "Climbing permits and a licensed agency are usually required"
+      "Altitude",
+      "Crevasses",
+      "Strong winds and cold"
     ],
-    "nearestTown": "Mauca Llacta",
+    "nearestTown": "Chuquibamba",
     "links": [
       {
         "label": "Wikipedia",
@@ -333,8 +334,8 @@
         "kind": "guidebook"
       }
     ],
-    "contentSource": "generated",
-    "lastUpdated": "2027-01-01",
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-02",
     "route": {
       "line": [
         [-15.54686, -72.69928, 5166],
@@ -384,8 +385,7 @@
     },
     "estimated": [
       "distanceKm",
-      "ascentM",
-      "typicalHours"
+      "ascentM"
     ],
     "estimateBasis": "Shortest mapped route from the road end near Mauca Llacta, out and back",
     "photo": {
