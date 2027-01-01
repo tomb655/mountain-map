@@ -109,7 +109,7 @@ Fourth batch (branch `claude/round-four`):
 Still to do:
 
 - [ ] A listen-through with a real screen reader. The names are checked from the accessibility tree, but VoiceOver itself couldn't be driven here
-- [ ] Publishing: the repo is private, and GitHub Pages needs a public repo or a paid plan. Decide on a host
+- [x] Published on GitHub Pages: https://tomb655.github.io/mountain-map/ (`npm run deploy` from an up-to-date main)
 - [ ] Switch big countries to split files once the data build writes them (no front-end change needed)
 - [ ] A QR code on the printed card (needs a small QR encoder)
 - [ ] Elevation profiles (needs route geometry); photos
@@ -125,6 +125,7 @@ Still to do:
 
 - `window.mountainMap` exposes `map`, `enterCountry`, `backToWorld`, `markerById` and `configByIso` for automated checks.
 - Tests: `npm test` (unit and data contract, Node's own runner) and `npm run test:e2e` (Playwright; first run `npx playwright install chromium`).
+- Publishing: `npm run deploy` builds with the `/mountain-map/` base and force-pushes `dist/` as the only commit on `gh-pages`. Run it after merging to main; GitHub updates the site a minute or two later.
 - The service worker only registers in the built site. After changing `public/sw.js`, bump its `VERSION` so old caches are cleared.
 - localStorage keys: `mountain-map-filters-v1`, `mountain-map-list-v1`, `mountain-map-units-v1`, `mountain-map-climbed-v1`, `mountain-map-climbed-filter-v1`, `mountain-map-countries-hidden-v1`.
 - The climbed filter is deliberately kept out of the URL: it's personal, so a shared link shouldn't depend on the sharer's list.
