@@ -106,6 +106,20 @@ body.in-country #list-btn { display: inline-block; }
 body.in-country.list-open .leaflet-bottom.leaflet-left, body.in-country.list-open #status { margin-left: 342px; }
 body.in-country.list-open #status { max-width: min(560px, calc(100vw - 80px - 342px)); }
 
+.climbed-tools { display: flex; flex-wrap: wrap; gap: 6px; margin: 2px 0 4px; }
+.climbed-tools button { font: inherit; font-size: 12px; padding: 4px 9px; border: 1px solid #cbd5e1; border-radius: 6px; background: #f8fafc; cursor: pointer; }
+.climbed-tools button:hover:not(:disabled) { background: #eff6ff; }
+.climbed-tools button:disabled { opacity: .45; cursor: default; }
+#climbed-msg:empty { display: none; }
+
+.climbed { display: flex; align-items: center; gap: 8px; margin-top: 10px; font-size: 13px; color: #334155; }
+#climb-toggle { font: inherit; font-size: 13px; padding: 5px 11px; border: 1px solid #86efac; border-radius: 6px; background: #f0fdf4; color: #166534; cursor: pointer; }
+#climb-toggle:hover { background: #dcfce7; }
+#climb-toggle[aria-pressed="true"] { background: #15803d; border-color: #15803d; color: #fff; font-weight: 600; }
+#climb-date { font: inherit; font-size: 13px; padding: 2px 4px; border: 1px solid #cbd5e1; border-radius: 4px; }
+#list-items .tick { color: #15803d; font-weight: 700; }
+#status .progress { color: #15803d; font-weight: 600; }
+
 /* Legend */
 #legend { display: none; gap: 10px; padding: 6px 10px; align-items: center; font-size: 12px; }
 body.in-country #legend { display: flex; flex-wrap: wrap; }

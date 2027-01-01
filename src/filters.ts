@@ -2,6 +2,10 @@
 // Difficulty, gear and route choices are remembered between visits; the height band is per country.
 import { DIFFICULTIES, GEAR_KEYS, type Difficulty, type GearKey, type Mountain } from "./types";
 import { DIFFICULTY_LABEL, DIFFICULTY_NAME, GEAR_NAME } from "./icons";
+import {
+  passesClimbed, getClimbedFilter, setClimbedFilter, climbedCount, exportCsv, exportJson, importText, totalClimbed,
+  type ClimbedFilter,
+} from "./climbed";
 
 export const HEIGHT_STEP = 250;
 type DiffKey = Difficulty | "none";
@@ -60,7 +64,7 @@ export function passes(m: Mountain): boolean {
   for (const g of m.gearNeeded ?? []) if (!state.gear[g]) return false;
   const estimated = m.contentSource === "generated" || m.contentSource === "none";
   if (estimated ? !state.estimated : !state.written) return false;
-  return true;
+  return passesClimbed(m);
 }
 
 /** Number of filters that differ from the defaults (shown on the button). */
@@ -71,7 +75,8 @@ function activeCount(): number {
     (state.written ? 0 : 1) +
     (state.estimated ? 0 : 1) +
     (state.minM ? 1 : 0) +
-    (state.maxM ? 1 : 0)
+    (state.maxM ? 1 : 0) +
+    (getClimbedFilter() === "all" ? 0 : 1)
   );
 }
 
@@ -104,6 +109,7 @@ function buildStatic() {
   ).join("");
   writtenCb.checked = state.written;
   estimatedCb.checked = state.estimated;
+  for (const r of form.querySelectorAll<HTMLInputElement>('input[name="climbed"]')) r.checked = r.value === getClimbedFilter();
 }
 
 /** Rebuild the height options for the current country: 250 m steps covering its range. */
@@ -135,6 +141,45 @@ function refresh() {
     const el = gearBox.querySelector<HTMLElement>(`[data-n-gear="${k}"]`);
     if (el) el.textContent = `${fmt(list.filter((m) => m.gearNeeded?.includes(k)).length)} need it`;
   }
+  const done = climbedCount(list);
+  form.querySelector('[data-n-climbed="climbed"]')!.textContent = fmt(done);
+  form.querySelector('[data-n-climbed="todo"]')!.textContent = fmt(list.length - done);
+  (document.getElementById("climbed-csv") as HTMLButtonElement).disabled = totalClimbed() === 0;
+  (document.getElementById("climbed-json") as HTMLButtonElement).disabled = totalClimbed() === 0;
+}
+
+function download(name: string, type: string, text: string) {
+  const url = URL.createObjectURL(new Blob([text], { type }));
+  const a = Object.assign(document.createElement("a"), { href: url, download: name });
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+function initClimbedTools() {
+  const msg = document.getElementById("climbed-msg")!;
+  const file = document.getElementById("climbed-file") as HTMLInputElement;
+  const stamp = () => new Date().toISOString().slice(0, 10);
+  document.getElementById("climbed-csv")!.addEventListener("click", () => download(`climbed-peaks-${stamp()}.csv`, "text/csv", exportCsv()));
+  document.getElementById("climbed-json")!.addEventListener("click", () => download(`climbed-peaks-${stamp()}.json`, "application/json", exportJson()));
+  document.getElementById("climbed-import")!.addEventListener("click", () => file.click());
+  file.addEventListener("change", async () => {
+    const f = file.files?.[0];
+    if (!f) return;
+    try {
+      const added = importText(await f.text());
+      msg.textContent = added ? `Added ${fmt(added)} climbed ${added === 1 ? "peak" : "peaks"} from ${f.name}.` : `No new peaks in ${f.name}: they're all on your list already.`;
+    } catch {
+      msg.textContent = `Couldn't read ${f.name}. Import a CSV or JSON file exported from Mountain Map.`;
+    }
+    file.value = "";
+  });
+  // Ticking a peak changes the counts, and what passes when showing only climbed or not-yet peaks.
+  window.addEventListener("climbedchange", () => {
+    refresh();
+    if (getClimbedFilter() !== "all") onChange();
+  });
 }
 
 function changed() {
@@ -146,6 +191,7 @@ function changed() {
 export function initFilters(cb: () => void) {
   onChange = cb;
   buildStatic();
+  initClimbedTools();
   btn.addEventListener("click", () => {
     const open = form.hidden;
     form.hidden = !open;
@@ -161,6 +207,7 @@ export function initFilters(cb: () => void) {
     const t = e.target as HTMLInputElement | HTMLSelectElement;
     if (t instanceof HTMLInputElement && t.dataset.diff) state.diff[t.dataset.diff as DiffKey] = t.checked;
     else if (t instanceof HTMLInputElement && t.dataset.gear) state.gear[t.dataset.gear as GearKey] = t.checked;
+    else if (t instanceof HTMLInputElement && t.name === "climbed") setClimbedFilter(t.value as ClimbedFilter);
     else if (t === writtenCb) state.written = writtenCb.checked;
     else if (t === estimatedCb) state.estimated = estimatedCb.checked;
     else if (t === minSel || t === maxSel) {
@@ -190,6 +237,7 @@ export function setCountry(mountains: Mountain[]) {
 
 export function resetFilters() {
   Object.assign(state, defaults());
+  setClimbedFilter("all");
   buildStatic();
   buildHeights();
   changed();

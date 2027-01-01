@@ -11,6 +11,7 @@ import { openPanel, closePanel, setPanelHandlers } from "./panel";
 import { parseHash, buildHash, urlFor, type Route } from "./router";
 import { initList, setListData, refreshList, setActive, orderedPeaks } from "./list";
 import { esc, normalise } from "./util";
+import { isClimbed, climbedEntry, setClimbed, setClimbedDate, climbedCount } from "./climbed";
 
 const configs = countryConfigs as CountryConfig[];
 const configByIso = new Map(configs.map((c) => [c.iso, c]));
@@ -203,9 +204,9 @@ function renderMarkers(list: Mountain[]) {
     if (!passes(m)) continue;
     const diff = m.difficulty;
     const est = m.contentSource === "generated";
-    const marker = L.marker([m.lat, m.lon], { icon: peakIcon(diff, est), title: m.name, riseOnHover: true });
+    const marker = L.marker([m.lat, m.lon], { icon: peakIcon(diff, est, isClimbed(m.id)), title: m.name, riseOnHover: true });
     diffOfMarker.set(marker, diff ?? "none");
-    marker.bindTooltip(`${m.name} · ${m.heightM} m${est ? " · estimated" : ""}`, { direction: "top", offset: [0, -14] });
+    marker.bindTooltip(`${m.name} · ${m.heightM} m${est ? " · estimated" : ""}${isClimbed(m.id) ? " · climbed" : ""}`, { direction: "top", offset: [0, -14] });
     marker.on("click", () => showPeak(m, { focus: true }));
     markerById.set(m.id, marker);
     markers.push(marker);
@@ -338,6 +339,7 @@ initList({
     syncUrl("push");
   },
   getBounds: () => (currentIso ? map.getBounds() : null),
+  extraRow: (m) => (isClimbed(m.id) ? `<span class="tick" title="Climbed" aria-label="Climbed">✓</span>` : ""),
 });
 map.on("moveend", () => {
   if (currentIso) refreshList();
@@ -355,12 +357,48 @@ function showPeak(m: Mountain, opts: { push?: boolean; focus?: boolean; keepScro
       attribution: attributionFor(m.id),
       position: index >= 0 ? { index, total: order.length } : undefined,
       shareUrl: urlFor({ iso: currentIso, peakId: m.id, params: toParams() }),
+      headerExtra: climbedControl(m),
     },
     { focus: opts.focus, keepScroll: opts.keepScroll },
   );
   updateTitle();
   if (opts.push !== false) syncUrl("push");
 }
+
+function climbedControl(m: Mountain): string {
+  const e = climbedEntry(m.id);
+  const today = new Date().toISOString().slice(0, 10);
+  return (
+    `<div class="climbed">` +
+    `<button type="button" id="climb-toggle" aria-pressed="${!!e}">${e ? "✓ Climbed" : "Mark as climbed"}</button>` +
+    (e
+      ? `<label>on <input type="date" id="climb-date" value="${esc(e.date ?? "")}" max="${today}" aria-label="Date climbed (optional)" /></label>`
+      : "") +
+    `</div>`
+  );
+}
+
+document.getElementById("panel-body")!.addEventListener("click", (e) => {
+  if (!currentPeak || (e.target as HTMLElement).id !== "climb-toggle") return;
+  setClimbed(currentPeak, !isClimbed(currentPeak.id));
+  showPeak(currentPeak, { push: false, keepScroll: true });
+  document.getElementById("climb-toggle")?.focus();
+});
+document.getElementById("panel-body")!.addEventListener("change", (e) => {
+  const t = e.target as HTMLInputElement;
+  if (currentPeak && t.id === "climb-date") setClimbedDate(currentPeak.id, t.value);
+});
+
+// A tick changes that peak's icon, its list row and the progress count.
+window.addEventListener("climbedchange", () => {
+  if (!currentIso) return;
+  for (const m of mountainsByIso.get(currentIso) ?? []) {
+    const marker = markerById.get(m.id);
+    if (marker) marker.setIcon(peakIcon(m.difficulty, m.contentSource === "generated", isClimbed(m.id)));
+  }
+  refreshList();
+  renderStatus();
+});
 
 /** Previous/next peak in the list's order (filters and sort). */
 function stepPeak(delta: number) {
@@ -509,6 +547,7 @@ function renderStatus() {
     `<span class="mix">${counts
       .map(([d, c]) => `<span title="${d === "none" ? "Not rated" : DIFFICULTY_NAME[d]}"><span class="swatch ${d}"></span>${n(c)}</span>`)
       .join("")}</span>` +
+    (climbedCount(all) ? `<span class="progress" title="Peaks you've climbed in ${esc(cfg.name)}">✓ ${n(climbedCount(all))} of ${n(all.length)} climbed</span>` : "") +
     (shown.length ? `<button type="button" id="zoom-results">Zoom to these</button>` : "");
 }
 statusEl.addEventListener("click", (e) => {

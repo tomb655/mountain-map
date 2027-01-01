@@ -43,6 +43,22 @@
               <label><input type="checkbox" id="f-estimated" checked /> Estimated from map data <span class="swatch est"></span></label>
             </div>
           </fieldset>
+          <fieldset>
+            <legend>Climbed</legend>
+            <div class="opts" id="f-climbed">
+              <label><input type="radio" name="climbed" value="all" /> All peaks</label>
+              <label><input type="radio" name="climbed" value="todo" /> Not climbed yet<span class="n" data-n-climbed="todo"></span></label>
+              <label><input type="radio" name="climbed" value="climbed" /> Climbed<span class="n" data-n-climbed="climbed"></span></label>
+            </div>
+            <p class="hint">Your climbed list stays in this browser. Export it to back it up or move it to another device.</p>
+            <div class="climbed-tools">
+              <button type="button" id="climbed-csv">Export CSV</button>
+              <button type="button" id="climbed-json">Export JSON</button>
+              <button type="button" id="climbed-import">Import…</button>
+              <input type="file" id="climbed-file" accept=".csv,.json,text/csv,application/json" hidden />
+            </div>
+            <p class="hint" id="climbed-msg" aria-live="polite"></p>
+          </fieldset>
           <div class="filters-foot">
             <span id="filters-summary"></span>
             <button id="filters-reset" type="button">Reset</button>
