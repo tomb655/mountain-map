@@ -114,6 +114,7 @@ export function applyEstimate(m, est, presets, c2c) {
     if (m.heightM >= 3000 || difficulty === "technical") m.hazards.push("Glaciers and crevasses on some approaches above about 3,000 m");
     if (est.maxSac >= 4 || difficulty === "serious") m.hazards.push("Exposed sections where a slip could be serious");
     if (est.viaFerrata) m.hazards.push("Via ferrata: needs a via ferrata set and helmet");
+    highAltitude(m);
     m.nearestTown = place ?? "";
     m.contentSource = "generated";
     m.lastUpdated = new Date().toISOString().slice(0, 10);
@@ -151,8 +152,22 @@ function outlineFromCamptocamp(m, pick, presets) {
   m.hazards = ["Afternoon thunderstorms in summer: start early", "Steep ground, and old snow patches into early summer"];
   if (m.heightM >= 3000 || difficulty === "technical") m.hazards.push("Glaciers and crevasses on some approaches above about 3,000 m");
   if (difficulty === "serious") m.hazards.push("Exposed sections where a slip could be serious");
+  highAltitude(m);
   m.contentSource = "generated";
   m.lastUpdated = new Date().toISOString().slice(0, 10);
+}
+
+// Himalayan heights: the seasons fall either side of the monsoon, altitude is the main hazard, and any
+// summit over 7,000 m is a high-altitude expedition whatever the route.
+function highAltitude(m) {
+  if (m.heightM < 6000) return;
+  m.bestMonths = ["Apr", "May", "Oct", "Nov"];
+  m.seasonNotes = "Climbing seasons are spring (April-May) and autumn (October-November), either side of the monsoon; winter is extremely cold.";
+  m.hazards = ["Extreme altitude: acclimatise slowly and descend at the first signs of altitude sickness", "Glaciers, crevasses, avalanches and serac fall", "Climbing permits and a licensed agency are usually required"];
+  if (m.heightM >= 7000) {
+    m.difficulty = "technical";
+    m.difficultyReason = (m.difficultyReason ? m.difficultyReason + " " : "") + "Above 7,000 m every ascent is a high-altitude expedition: glacier and snow climbing, fixed ropes, high camps and weeks of acclimatisation.";
+  }
 }
 
 // No usable mapped route and no graded Camptocamp route: fill the general fields, but leave the
@@ -169,6 +184,7 @@ function basicsOnly(m, presets) {
   if (high) m.hazards.push("Glaciers and crevasses on some approaches above about 3,000 m");
   m.difficulty = null;
   m.difficultyReason = "";
+  highAltitude(m);
   m.contentSource = "generated";
   m.lastUpdated = new Date().toISOString().slice(0, 10);
 }

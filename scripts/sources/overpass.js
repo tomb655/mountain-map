@@ -22,6 +22,10 @@ const wikiName = (tags, n) => {
   const title = (tags.wikipedia ?? "").replace(/^[a-z-]+:/, "").replace(/_/g, " ");
   return title.length > n.length && title.endsWith(" " + n) && !/[()]/.test(title) ? title : n;
 };
+// "Kota 2500", "Sommet 2931", "Quota 3000": the number is the name, so it stays.
+const GENERIC = /^(kota|kote|cota|quota|sommet|summit|peak|point|punta|pic|pico|pizzo|cima|vrh|vârf|varf|tepe|höhe|hohe|gipfel|top|vrv|maja|mali|kuppe)$/i;
+// Unicode Roman numerals (Ⅰ Ⅱ Ⅲ...), as in "Ngozumpa Kang Ⅰ", written with plain letters.
+const ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"];
 const titleIfLower = (n) => (n === n.toLowerCase() ? n.replace(/(^|[\s-])(\p{L})/gu, (_, a, b) => a + b.toUpperCase()) : n);
 import fs from "node:fs";
 import { p } from "../lib/paths.js";
@@ -89,7 +93,7 @@ export async function fetchPoints(cfg) {
         sourceId: `osm${el.id}`,
         // Some mappers append the height to the name ("Profitis Ilias 2299m"); the height has its own field.
         // OSM multi-values ("A;B") keep the first; all-lowercase names are capitalised.
-        name: (opts.nameFromWikipedia ? wikiName : (_t, n) => n)(el.tags, titleIfLower(transliterate((nameTags.map((t) => el.tags[t]).find(Boolean) ?? el.tags.name).split(";")[0].trim(), opts.transliterate)).replace(/\s*\(?\d{3,4}(?:[.,]\d+)?\s?(?:m|metr|metre|metres|meter|meters|м)?\)?$/i, "").replace(/\s*\(B\d+(?:\/[IVXL]+)?\)$/, "")
+        name: (opts.nameFromWikipedia ? wikiName : (_t, n) => n)(el.tags, titleIfLower(transliterate((nameTags.map((t) => el.tags[t]).find(Boolean) ?? el.tags.name).split(";")[0].trim().normalize("NFC").replace(/[\u2160-\u216B]/g, (c) => ROMAN[c.charCodeAt(0) - 0x2160]).replace(/(\p{Ll})(I{1,3}|IV|V|VI{0,3})$/u, "$1 $2"), opts.transliterate)).replace(/^(.+?)\s*\(?\d{3,4}(?:[.,]\d+)?\s?(?:m|metr|metre|metres|meter|meters|м)?\)?$/i, (all, rest) => (GENERIC.test(rest) ? all : rest)).replace(/\s*\(B\d+(?:\/[IVXL]+)?\)$/, "")
           // Bilingual names become "Rudoka / Rudoka" once transliterated: keep one copy.
           .replace(/^(.+?)(?:\s*\/\s*|\s+)\1$/iu, "$1")),
         heightM: heightM == null ? null : Math.round(heightM * 10) / 10,
@@ -105,7 +109,9 @@ export async function fetchPoints(cfg) {
     .filter((pt) => pt.heightM != null)
     // Border stones ("B6/XII", "B26") are sometimes tagged as peaks; they are not summits. Names that
     // were only a height ("3115") are empty after cleaning.
-    .filter((pt) => pt.name && !/^B\d+(\/[IVXL]+)?$/.test(pt.name));
+    .filter((pt) => pt.name && !/^B\d+(\/[IVXL]+)?$/.test(pt.name))
+    // A name with no Latin letters left (Chinese or Devanagari, with no English name) can't be read or searched.
+    .filter((pt) => /\p{Script=Latin}/u.test(pt.name));
 
   if (opts.prominence === "dem") {
     // Only peaks that pass the height rule need a prominence; this keeps the DEM area small.

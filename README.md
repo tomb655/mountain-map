@@ -41,6 +41,7 @@ Four countries are covered so far:
 | Portugal | Named peaks of 1,500 m+ with 100 m+ prominence (Pico in the Azores, Madeira, Serra da Estrela, Peneda-Gerês) | 17 | OpenStreetMap, prominence from the Copernicus DEM | 3 drafted (Pico, Torre, Pico Ruivo); the rest outlined |
 | Azerbaijan | Named peaks of 3,000 m+ with 150 m+ prominence (Greater and Lesser Caucasus) | 69 | OpenStreetMap, prominence from the Copernicus DEM | 3 drafted (Bazardüzü, Şahdağ, Tufandağ); the rest outlined |
 | Morocco | Named peaks of 3,000 m+ with 150 m+ prominence (Toubkal, M'Goun, Ayachi) | 56 | OpenStreetMap, prominence from the Copernicus DEM, Camptocamp grades for 15 | 3 drafted (Toubkal, M'Goun, Ayachi); the rest outlined |
+| Nepal | Named peaks of 6,000 m+ with 300 m+ prominence (Everest, Kangchenjunga, Lhotse, Makalu, Annapurna...) | 232 | OpenStreetMap, prominence from the Copernicus DEM, Camptocamp for 113 | 8 drafted (Everest, Lhotse, Kangchenjunga, Annapurna I, Ama Dablam, Island Peak, Mera Peak, Machapuchare); the rest outlined. Every peak over 7,000 m is rated Technical |
 
 Wherever a drafted entry has no distance, ascent or time, the panel shows an estimate, marked "≈". Mountains with no drafted entry get an outline worked out from map data, with an "Estimated from map data" badge. See "Route estimates" below.
 

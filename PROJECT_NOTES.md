@@ -236,3 +236,37 @@ Keep the rule from the original brief: **ask before adding any paid service or A
 - **Drafted write-ups:** 22 Austrian, 10 Spanish, 4 Andorran, 20 French, 19 Italian, 16 Norwegian and 17 more Swiss classics.
 - **Site-features agent:** a separate session was set up for front-end features and flow, but it never started (its setup failed). Restart it from the sidebar if wanted.
 - **PR:** tomb655/mountain-map#3 (not merged).
+
+## Session: 25 more countries, Europe to the Himalaya (1 Jan 2027, continued)
+
+- **New countries:**
+  - Alps and Carpathians: Germany, Liechtenstein, Slovakia, Poland, Czechia, Romania, Ukraine.
+  - Balkans: Bulgaria, Greece, Montenegro, Albania, North Macedonia, Kosovo, Bosnia and Herzegovina, Serbia, Croatia.
+  - North and west: Sweden, Iceland, Portugal (with the Azores and Madeira).
+  - Caucasus and beyond: Georgia, Armenia, Azerbaijan, the Russian Caucasus (only), Turkey, Morocco, Nepal.
+  - Thresholds and regions for each are in `data/countries.json`.
+- **Border test:**
+  - `osm-peaks.py --side LAT,LON` keeps peaks inside the country by counting crossings of the country's own OSM boundary relation.
+  - Pick a reference town well inside the country (its capital, or a mountain town).
+  - Counting every national border was wrong wherever a line passed through a third country.
+- **Names** (`scripts/sources/overpass.js`, `scripts/lib/translit.js`):
+  - Transliterated to Latin script: Bulgarian, Serbian, Macedonian, Ukrainian, Russian, Greek, Georgian and Armenian (set `sourceOptions.transliterate`).
+  - Removed: height suffixes ("2464m", "4020metr"), border-stone codes, duplicated bilingual halves, OSM multi-values and Unicode Roman numerals.
+  - Peaks whose name has no Latin letters are dropped.
+  - `nameFromWikipedia` restores dropped generic words, as in Portugal's "Pico Ruivo".
+- **Nearest village:** `scripts/osm-places.py <ISO> extracts...` lists every settlement, so remote summits (Sarek, Norway, Iceland) still get one.
+- **High-altitude rules:**
+  - The glacier line is set per country: 3,300 m in the Alps, 3,600 m in the Caucasus, 4,500 m in Turkey, 5,500 m in Nepal.
+  - Above 6,000 m, seasons are spring and autumn and hazards are altitude and permits.
+  - Above 7,000 m, every peak is Technical.
+  - Camptocamp hiking routes are ignored above 6,000 m, because they are treks.
+- **Front end:** entering a country now zooms to its peaks, not its whole outline. Russia's data is the Caucasus only.
+- **Pipeline per country:**
+  1. Download: `fetch-extracts.sh` (Geofabrik) or `fetch-osmfr.sh` (openstreetmap.fr).
+  2. Run `osm-peaks.py` with `--side`, then build.
+  3. Run `osm-places.py`, `osm-tiles.py` and `estimate-routes.js`.
+  4. Run `fetch-wikipedia-links.js`, `fetch-wikidata-prominence.js` and `fetch-camptocamp.js`.
+  5. Rebuild and validate.
+- **Still to do:**
+  - Tanzania was downloading when this was written.
+  - Candidate next countries: Kenya, Iran, Kyrgyzstan, Pakistan, India, the Andes, North America. Each needs a config and presets.

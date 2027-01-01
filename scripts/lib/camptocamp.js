@@ -18,8 +18,9 @@ export function pickNormalRoute(entry, heightM = 9000) {
   const routes = (entry?.routes ?? [])
     .filter((r) => !TREK.test(r.title))
     .map((r) => (r.gainM != null && r.gainM > Math.min(heightM, 3500) ? { ...r, gainM: null } : r));
+  // Above 6,000 m a hiking-graded route is a trek past the mountain (the Manaslu circuit), not an ascent.
   const hikes = routes
-    .filter((r) => r.activities.includes("hiking") && hikeNum(r))
+    .filter((r) => heightM < 6000 && r.activities.includes("hiking") && hikeNum(r))
     .sort((a, b) => hikeNum(a) - hikeNum(b) || (a.gainM == null) - (b.gainM == null) || (a.gainM ?? 0) - (b.gainM ?? 0));
   // Prefer a plain ascent to a multi-summit traverse of the same or harder grade.
   const TRAVERSE = /travers|überschreitung|uberschreitung|traversata|>>|→/i;
