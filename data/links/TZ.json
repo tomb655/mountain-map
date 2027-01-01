@@ -1,0 +1,21 @@
+{
+  "_comment": "OSM peaks have no curated hill page, so the source page is the OSM node. The Tanzania Meteorological Authority publishes forecasts.",
+  "sourcePage": {
+    "label": "OpenStreetMap peak",
+    "urlTemplate": "https://www.openstreetmap.org/node/{osmNodeId}"
+  },
+  "weatherAreas": {
+    "tma": {
+      "label": "Tanzania Meteorological Authority",
+      "url": "https://www.meteo.go.tz/"
+    },
+    "yr": {
+      "label": "Yr point forecast",
+      "url": "https://www.yr.no/"
+    }
+  },
+  "weatherDefault": [
+    "tma",
+    "yr"
+  ]
+}

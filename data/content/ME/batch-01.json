@@ -1,0 +1,116 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "sections": "Famous Montenegrin peaks: standard routes from general guidebook knowledge"
+  },
+  "ME-osm26862595": {
+    "difficulty": "challenging",
+    "difficultyReason": "Marked trail (T3) from the Sedlo pass with a short cable-protected scramble below the summit.",
+    "summary": "Bobotov Kuk is the highest peak of Durmitor National Park, above the Black Lake and Žabljak.",
+    "normalRoute": {
+      "start": "Sedlo pass (road from Žabljak to Plužine)",
+      "parking": "Sedlo pass",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-6",
+      "description": "From the Sedlo pass follow the marked trail through the Urdeni Do valley and up rocky ground, with a short cable section, to the summit. A longer route starts at the Black Lake."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October; the Sedlo road is usually open from June.",
+    "hazards": [
+      "Short exposed section with cables",
+      "Fog on the karst plateau",
+      "No water on the route"
+    ],
+    "nearestTown": "Žabljak"
+  },
+  "ME-osm4729418097": {
+    "difficulty": "challenging",
+    "difficultyReason": "Marked trail (T3) from Grbaja valley above Gusinje; on the Albanian border, the highest point of Montenegro.",
+    "summary": "Zla Kolata is the highest point of Montenegro, on the Albanian border in the Prokletije (Accursed Mountains).",
+    "normalRoute": {
+      "start": "Grbaja valley (road end above Gusinje)",
+      "parking": "Grbaja valley",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "8-9",
+      "description": "From Grbaja climb the steep trail to the Kolata saddle, then follow the rocky ridge to the summit. The neighbouring Dobra Kolata is close by."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September; snow lingers in the gullies into July.",
+    "hazards": [
+      "Steep, loose ground",
+      "Remote border area: carry ID"
+    ],
+    "nearestTown": "Gusinje"
+  },
+  "ME-osm3578892458": {
+    "difficulty": "serious",
+    "difficultyReason": "Marked route (T4) with scrambling on the final summit block; Komovi is a classic of the Balkan Peaks trail.",
+    "summary": "Kom Kučki is the highest of the three Komovi peaks, striking limestone summits in eastern Montenegro.",
+    "normalRoute": {
+      "start": "Eco-katun Štavna (gravel road from Andrijevica or Kolašin)",
+      "parking": "Štavna",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-6",
+      "description": "From Štavna cross the meadows to the base of Kom Kučki, then scramble up the steep summit rocks."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September.",
+    "hazards": [
+      "Exposed scrambling",
+      "Loose rock"
+    ],
+    "nearestTown": "Andrijevica",
+    "gearExtra": {
+      "summer": [
+        "Helmet"
+      ]
+    }
+  },
+  "ME-osm3578887698": {
+    "difficulty": "challenging",
+    "difficultyReason": "Marked trail (T3) from Štavna; easier than Kom Kučki.",
+    "summary": "Kom Vasojevićki is the second of the Komovi peaks, reached on a steep but straightforward path.",
+    "normalRoute": {
+      "start": "Štavna (eco-katun)",
+      "parking": "Štavna",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "4-5",
+      "description": "From Štavna follow the marked path across meadows and up the steep grassy and rocky slopes to the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October.",
+    "hazards": [
+      "Steep slopes"
+    ],
+    "nearestTown": "Andrijevica"
+  }
+}

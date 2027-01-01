@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated": "2026-12-31",
+    "generated": "2027-01-01",
     "method": "Cheapest route on OpenStreetMap paths (weighted for SAC grade) from the summit to the nearest road open to cars, lift station or railway station; out and back. Ascent from Copernicus DEM GLO-90 with the surveyed summit height.",
     "attribution": "© OpenStreetMap contributors (ODbL); Copernicus DEM GLO-90 (© DLR, Airbus; EU/ESA)"
   },
@@ -13,10 +13,12 @@
     "start": {
       "kind": "road",
       "name": "Lisleibane",
+      "parking": "Lisleibane",
       "lat": 52.0258,
       "lon": -9.70993
     },
     "offPathM": 3,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -34,10 +36,12 @@
     "start": {
       "kind": "road",
       "name": "",
+      "parking": "",
       "lat": 52.02296,
       "lon": -9.78954
     },
     "offPathM": 8,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -55,10 +59,12 @@
     "start": {
       "kind": "road",
       "name": "",
+      "parking": "",
       "lat": 52.03584,
       "lon": -9.63641
     },
     "offPathM": 4,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -76,10 +82,12 @@
     "start": {
       "kind": "road",
       "name": "",
+      "parking": "",
       "lat": 52.02296,
       "lon": -9.78954
     },
     "offPathM": 12,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -97,10 +105,12 @@
     "start": {
       "kind": "road",
       "name": "Lisleibane",
+      "parking": "Lisleibane",
       "lat": 52.0258,
       "lon": -9.70993
     },
     "offPathM": 0,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -118,10 +128,12 @@
     "start": {
       "kind": "road",
       "name": "Lisleibane",
+      "parking": "Lisleibane",
       "lat": 52.0258,
       "lon": -9.70993
     },
     "offPathM": 3,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -139,10 +151,12 @@
     "start": {
       "kind": "road",
       "name": "",
+      "parking": "",
       "lat": 52.02296,
       "lon": -9.78954
     },
     "offPathM": 10,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -160,10 +174,12 @@
     "start": {
       "kind": "road",
       "name": "Lisleibane",
+      "parking": "Lisleibane",
       "lat": 52.0258,
       "lon": -9.70993
     },
     "offPathM": 3,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -181,10 +197,12 @@
     "start": {
       "kind": "road",
       "name": "",
+      "parking": "",
       "lat": 52.03584,
       "lon": -9.63641
     },
     "offPathM": 5,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -202,10 +220,12 @@
     "start": {
       "kind": "road",
       "name": "",
+      "parking": "",
       "lat": 52.03584,
       "lon": -9.63641
     },
     "offPathM": 3,
+    "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
     "nearestPlace": {
@@ -223,10 +243,12 @@
     "start": {
       "kind": "road",
       "name": "",
+      "parking": "",
       "lat": 52.21689,
       "lon": -10.28772
     },
     "offPathM": 3,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -244,10 +266,12 @@
     "start": {
       "kind": "road",
       "name": "",
+      "parking": "",
       "lat": 52.95527,
       "lon": -6.53262
     },
     "offPathM": 7,
+    "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
     "nearestPlace": {
@@ -265,10 +289,12 @@
     "start": {
       "kind": "road",
       "name": "",
+      "parking": "",
       "lat": 52.33181,
       "lon": -8.18375
     },
     "offPathM": 19,
+    "gapsM": 0,
     "maxSac": 0,
     "viaFerrata": false,
     "nearestPlace": {

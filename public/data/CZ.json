@@ -1,0 +1,2799 @@
+[
+  {
+    "id": "CZ-osm1850303773",
+    "name": "Sněžka",
+    "heightM": 1603.3,
+    "heightFt": 5260,
+    "prominenceM": 1197,
+    "lat": 50.7360326,
+    "lon": 15.7396072,
+    "region": "Krkonoše",
+    "difficulty": "easy",
+    "difficultyReason": "Well-made paths (T1) from Pec pod Sněžkou or Špindlerův Mlýn; a chairlift reaches the summit.",
+    "summary": "Sněžka is the highest mountain in Czechia, on the Polish border in the Krkonoše (Giant Mountains), with a cable car to the top.",
+    "normalRoute": {
+      "start": "Pec pod Sněžkou (cable car or Obří důl path)",
+      "parking": "Pec pod Sněžkou",
+      "distanceKm": 9.7,
+      "ascentM": 590,
+      "typicalHours": "4-5 (or the cable car)",
+      "description": "From Pec pod Sněžkou walk up the Obří důl valley and the steep path to the summit, or take the two-stage cable car. The ridge path from Luční bouda is a popular alternative."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "KČT hiking map at 1:50,000 or Mapy.cz with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Check the Horská služba (mountain rescue) avalanche forecast in Krkonoše and Jeseníky"
+      ]
+    },
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "May to October; very crowded in summer.",
+    "hazards": [
+      "Strong wind and fog on the ridge",
+      "Crowds"
+    ],
+    "nearestTown": "Pec pod Sněžkou",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sn%C4%9B%C5%BEka"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1850303773"
+      },
+      {
+        "label": "Mountain forecast (ČHMÚ forecast)",
+        "url": "https://www.chmi.cz/"
+      },
+      {
+        "label": "Mountain forecast (Horská služba (mountain rescue))",
+        "url": "https://www.horska-sluzba.cz/"
+      },
+      {
+        "label": "Routes on Camptocamp (2)",
+        "url": "https://www.camptocamp.org/waypoints/148032"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Portášovy boudy lift station, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "CZ-osm343643864",
+    "name": "Luční hora",
+    "heightM": 1555.6,
+    "heightFt": 5104,
+    "prominenceM": 168,
+    "lat": 50.7277722,
+    "lon": 15.6827565,
+    "region": "Krkonoše",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 400 m are pathless, rough ground.",
+    "summary": "Luční hora is a 1,556 m peak in the Krkonoše, with about 168 m of prominence. The nearest village to the start of its shortest mapped route is Pec pod Sněžkou.",
+    "normalRoute": {
+      "start": "The road end near Pec pod Sněžkou",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 2.4,
+      "ascentM": 140,
+      "typicalHours": "0.5-1",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 140 m over 1.2 km from the road end near Pec pod Sněžkou to the summit; the last 400 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "KČT hiking map at 1:50,000 or Mapy.cz with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Check the Horská služba (mountain rescue) avalanche forecast in Krkonoše and Jeseníky"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Pec pod Sněžkou",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lu%C4%8Dn%C3%AD_hora"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/343643864"
+      },
+      {
+        "label": "Mountain forecast (ČHMÚ forecast)",
+        "url": "https://www.chmi.cz/"
+      },
+      {
+        "label": "Mountain forecast (Horská služba (mountain rescue))",
+        "url": "https://www.horska-sluzba.cz/"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/991963"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Pec pod Sněžkou, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "CZ-osm4026496252",
+    "name": "Vysoké kolo",
+    "heightM": 1510,
+    "heightFt": 4954,
+    "prominenceM": 332,
+    "lat": 50.7769175,
+    "lon": 15.5677871,
+    "region": "Krkonoše",
+    "difficulty": "easy",
+    "difficultyReason": "Mapped paths graded T1 (hiking) lead to the summit.",
+    "summary": "Vysoké kolo is a 1,510 m peak in the Krkonoše, with about 332 m of prominence. The nearest village to the start of its shortest mapped route is Horní Mísečky.",
+    "normalRoute": {
+      "start": "The road end near Horní Mísečky",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 4.6,
+      "ascentM": 280,
+      "typicalHours": "1.5-2",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 250 m over 2.3 km from the road end near Horní Mísečky to the summit; the last 150 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "KČT hiking map at 1:50,000 or Mapy.cz with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Check the Horská služba (mountain rescue) avalanche forecast in Krkonoše and Jeseníky"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Horní Mísečky",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wielki_Szyszak"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/4026496252"
+      },
+      {
+        "label": "Mountain forecast (ČHMÚ forecast)",
+        "url": "https://www.chmi.cz/"
+      },
+      {
+        "label": "Mountain forecast (Horská služba (mountain rescue))",
+        "url": "https://www.horska-sluzba.cz/"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/991962"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Horní Mísečky, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "CZ-osm26864355",
+    "name": "Praděd",
+    "heightM": 1491,
+    "heightFt": 4892,
+    "prominenceM": 983,
+    "lat": 50.0832353,
+    "lon": 17.2308693,
+    "region": "Hrubý Jeseník and Králický Sněžník",
+    "difficulty": "easy",
+    "difficultyReason": "Road and paths (T1) from Ovčárna; a TV tower stands on the summit.",
+    "summary": "Praděd is the highest peak of the Hrubý Jeseník, with a tall TV tower on its summit.",
+    "normalRoute": {
+      "start": "Ovčárna (shuttle bus from Karlova Studánka), or Karlova Studánka",
+      "parking": "Hvězda car park (Karlova Studánka)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "3-4",
+      "description": "From Ovčárna walk up the summit road and paths to Praděd; longer routes climb from Karlova Studánka through the Bílá Opava gorge."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "KČT hiking map at 1:50,000 or Mapy.cz with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Check the Horská služba (mountain rescue) avalanche forecast in Krkonoše and Jeseníky"
+      ]
+    },
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "May to October.",
+    "hazards": [
+      "Fog and wind on the open ridge"
+    ],
+    "nearestTown": "Karlova Studánka",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Prad%C4%9Bd"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/26864355"
+      },
+      {
+        "label": "Mountain forecast (ČHMÚ forecast)",
+        "url": "https://www.chmi.cz/"
+      },
+      {
+        "label": "Mountain forecast (Horská služba (mountain rescue))",
+        "url": "https://www.horska-sluzba.cz/"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "CZ-osm614916291",
+    "name": "Vysoká hole",
+    "heightM": 1465,
+    "heightFt": 4806,
+    "prominenceM": 144,
+    "lat": 50.062649,
+    "lon": 17.2352703,
+    "region": "Hrubý Jeseník and Králický Sněžník",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Vysoká hole is a 1,465 m peak in the Hrubý Jeseník and Králický Sněžník, with about 144 m of prominence. The nearest village to the start of its shortest mapped route is Karlova Studánka.",
+    "normalRoute": {
+      "start": "Hotel VZ OVČÁRNA",
+      "parking": "Hotel VZ OVČÁRNA",
+      "distanceKm": 3.4,
+      "ascentM": 160,
+      "typicalHours": "1",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 160 m over 1.7 km from Hotel VZ OVČÁRNA to the summit; the last 150 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "KČT hiking map at 1:50,000 or Mapy.cz with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Check the Horská služba (mountain rescue) avalanche forecast in Krkonoše and Jeseníky"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Karlova Studánka",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vysok%C3%A1_hole"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/614916291"
+      },
+      {
+        "label": "Mountain forecast (ČHMÚ forecast)",
+        "url": "https://www.chmi.cz/"
+      },
+      {
+        "label": "Mountain forecast (Horská služba (mountain rescue))",
+        "url": "https://www.horska-sluzba.cz/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Hotel VZ OVČÁRNA, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "CZ-osm325789840",
+    "name": "Keprník",
+    "heightM": 1423,
+    "heightFt": 4669,
+    "prominenceM": 408,
+    "lat": 50.1709405,
+    "lon": 17.1164418,
+    "region": "Hrubý Jeseník and Králický Sněžník",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Keprník is a 1,423 m peak in the Hrubý Jeseník and Králický Sněžník, with about 408 m of prominence. The nearest village to the start of its shortest mapped route is Ostružná.",
+    "normalRoute": {
+      "start": "Černava lift station",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 7.8,
+      "ascentM": 440,
+      "typicalHours": "2.5-3",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 370 m over 3.9 km from Černava lift station to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "KČT hiking map at 1:50,000 or Mapy.cz with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Check the Horská služba (mountain rescue) avalanche forecast in Krkonoše and Jeseníky"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Ostružná",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Keprn%C3%ADk"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/325789840"
+      },
+      {
+        "label": "Mountain forecast (ČHMÚ forecast)",
+        "url": "https://www.chmi.cz/"
+      },
+      {
+        "label": "Mountain forecast (Horská služba (mountain rescue))",
+        "url": "https://www.horska-sluzba.cz/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Černava lift station, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "CZ-osm26863429",
+    "name": "Králický Sněžník",
+    "heightM": 1423,
+    "heightFt": 4669,
+    "prominenceM": 663,
+    "lat": 50.2074081,
+    "lon": 16.847424,
+    "region": "Hrubý Jeseník and Králický Sněžník",
+    "difficulty": "moderate",
+    "difficultyReason": "Marked trail (T2) from Dolní Morava or Stříbrnice.",
+    "summary": "Králický Sněžník is a broad summit on the Polish border, the source of the Morava river.",
+    "normalRoute": {
+      "start": "Dolní Morava",
+      "parking": "Dolní Morava",
+      "distanceKm": 8.4,
+      "ascentM": 550,
+      "typicalHours": "5-6",
+      "description": "From Dolní Morava climb through forest past the Morava spring to the open summit on the border."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "KČT hiking map at 1:50,000 or Mapy.cz with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Check the Horská služba (mountain rescue) avalanche forecast in Krkonoše and Jeseníky"
+      ]
+    },
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "May to October.",
+    "hazards": [
+      "Fog"
+    ],
+    "nearestTown": "Králíky",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kr%C3%A1lick%C3%BD_Sn%C4%9B%C5%BEn%C3%ADk"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/26863429"
+      },
+      {
+        "label": "Mountain forecast (ČHMÚ forecast)",
+        "url": "https://www.chmi.cz/"
+      },
+      {
+        "label": "Mountain forecast (Horská služba (mountain rescue))",
+        "url": "https://www.horska-sluzba.cz/"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Nová Seninka, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "CZ-osm8002871958",
+    "name": "Plechý",
+    "heightM": 1379,
+    "heightFt": 4524,
+    "prominenceM": 514,
+    "lat": 48.7712735,
+    "lon": 13.8573087,
+    "region": "Šumava",
+    "difficulty": "challenging",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "summary": "Plechý is a 1,379 m peak in the Šumava, with about 514 m of prominence. The nearest village to the start of its shortest mapped route is Haidmühle.",
+    "normalRoute": {
+      "start": "The road end near Haidmühle",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 7.2,
+      "ascentM": 490,
+      "typicalHours": "2.5-3",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 460 m over 3.6 km from the road end near Haidmühle to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "KČT hiking map at 1:50,000 or Mapy.cz with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Check the Horská služba (mountain rescue) avalanche forecast in Krkonoše and Jeseníky"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Haidmühle",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pl%C3%B6ckenstein"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/8002871958"
+      },
+      {
+        "label": "Mountain forecast (ČHMÚ forecast)",
+        "url": "https://www.chmi.cz/"
+      },
+      {
+        "label": "Mountain forecast (Horská služba (mountain rescue))",
+        "url": "https://www.horska-sluzba.cz/"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1428273"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Haidmühle, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "CZ-osm577336416",
+    "name": "Velká Mokrůvka",
+    "heightM": 1370,
+    "heightFt": 4495,
+    "prominenceM": 180,
+    "lat": 48.9546312,
+    "lon": 13.5065256,
+    "region": "Šumava",
+    "difficulty": "challenging",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "summary": "Velká Mokrůvka is a 1,370 m peak in the Šumava, with about 180 m of prominence. The nearest village to the start of its shortest mapped route is Modrava.",
+    "normalRoute": {
+      "start": "Waldhausreibe",
+      "parking": "Waldhausreibe",
+      "distanceKm": 11,
+      "ascentM": 630,
+      "typicalHours": "3.5-4",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 250 m over 5.5 km from Waldhausreibe to the summit; the last 500 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "KČT hiking map at 1:50,000 or Mapy.cz with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Check the Horská služba (mountain rescue) avalanche forecast in Krkonoše and Jeseníky"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Modrava",
+    "links": [
+      {
+        "label": "Wikipedia (cs)",
+        "url": "https://cs.wikipedia.org/wiki/Velk%C3%A1_Mokr%C5%AFvka"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/577336416"
+      },
+      {
+        "label": "Mountain forecast (ČHMÚ forecast)",
+        "url": "https://www.chmi.cz/"
+      },
+      {
+        "label": "Mountain forecast (Horská služba (mountain rescue))",
+        "url": "https://www.horska-sluzba.cz/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Waldhausreibe, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "CZ-osm283601695",
+    "name": "Boubín",
+    "heightM": 1362,
+    "heightFt": 4469,
+    "prominenceM": 360,
+    "lat": 48.9912763,
+    "lon": 13.8174987,
+    "region": "Šumava",
+    "difficulty": "easy",
+    "difficultyReason": "Mapped paths graded T1 (hiking) lead to the summit.",
+    "summary": "Boubín is a 1,362 m peak in the Šumava, with about 360 m of prominence. The nearest village to the start of its shortest mapped route is Kubova Huť.",
+    "normalRoute": {
+      "start": "The road end near Kubova Huť",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 7.8,
+      "ascentM": 360,
+      "typicalHours": "2-3",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 360 m over 3.9 km from the road end near Kubova Huť to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "KČT hiking map at 1:50,000 or Mapy.cz with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Check the Horská služba (mountain rescue) avalanche forecast in Krkonoše and Jeseníky"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Kubova Huť",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Boub%C3%ADn"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/283601695"
+      },
+      {
+        "label": "Mountain forecast (ČHMÚ forecast)",
+        "url": "https://www.chmi.cz/"
+      },
+      {
+        "label": "Mountain forecast (Horská služba (mountain rescue))",
+        "url": "https://www.horska-sluzba.cz/"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1428390"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Kubova Huť, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "CZ-osm344120503",
+    "name": "Dlouhé stráně",
+    "heightM": 1354,
+    "heightFt": 4442,
+    "prominenceM": 170,
+    "lat": 50.0712796,
+    "lon": 17.1564667,
+    "region": "Hrubý Jeseník and Králický Sněžník",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "Dlouhé stráně is a 1,354 m peak in the Hrubý Jeseník and Králický Sněžník, with about 170 m of prominence.",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "KČT hiking map at 1:50,000 or Mapy.cz with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Check the Horská služba (mountain rescue) avalanche forecast in Krkonoše and Jeseníky"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Pathless, possibly loose or exposed ground",
+      "Afternoon thunderstorms in summer: start early"
+    ],
+    "nearestTown": "Kouty nad Desnou",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dlouh%C3%A9_str%C3%A1n%C4%9B"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/344120503"
+      },
+      {
+        "label": "Mountain forecast (ČHMÚ forecast)",
+        "url": "https://www.chmi.cz/"
+      },
+      {
+        "label": "Mountain forecast (Horská služba (mountain rescue))",
+        "url": "https://www.horska-sluzba.cz/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "CZ-osm576699851",
+    "name": "Jezerní hora",
+    "heightM": 1344,
+    "heightFt": 4409,
+    "prominenceM": 313,
+    "lat": 49.168656,
+    "lon": 13.1847617,
+    "region": "Šumava",
+    "difficulty": "easy",
+    "difficultyReason": "Mapped paths graded T1 (hiking) lead to the summit.",
+    "summary": "Jezerní hora is a 1,344 m peak in the Šumava, with about 313 m of prominence. The nearest village to the start of its shortest mapped route is Špičák.",
+    "normalRoute": {
+      "start": "The road end near Špičák",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 7.5,
+      "ascentM": 560,
+      "typicalHours": "2.5-3",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 470 m over 3.8 km from the road end near Špičák to the summit; the last 300 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "KČT hiking map at 1:50,000 or Mapy.cz with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Check the Horská služba (mountain rescue) avalanche forecast in Krkonoše and Jeseníky"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Špičák",
+    "links": [
+      {
+        "label": "Wikipedia (cs)",
+        "url": "https://cs.wikipedia.org/wiki/Jezern%C3%AD_hora"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/576699851"
+      },
+      {
+        "label": "Mountain forecast (ČHMÚ forecast)",
+        "url": "https://www.chmi.cz/"
+      },
+      {
+        "label": "Mountain forecast (Horská služba (mountain rescue))",
+        "url": "https://www.horska-sluzba.cz/"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1428572"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Špičák, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "CZ-osm1401427466",
+    "name": "Plesná",
+    "heightM": 1338,
+    "heightFt": 4390,
+    "prominenceM": 251,
+    "lat": 49.1050636,
+    "lon": 13.3128899,
+    "region": "Šumava",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Plesná is a 1,338 m peak in the Šumava, with about 251 m of prominence. The nearest village to the start of its shortest mapped route is Alžbětín.",
+    "normalRoute": {
+      "start": "Hotelparkplatz",
+      "parking": "Hotelparkplatz",
+      "distanceKm": 13,
+      "ascentM": 640,
+      "typicalHours": "3.5-5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 620 m over 6.5 km from Hotelparkplatz to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "KČT hiking map at 1:50,000 or Mapy.cz with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Check the Horská služba (mountain rescue) avalanche forecast in Krkonoše and Jeseníky"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Alžbětín",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lackenberg"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1401427466"
+      },
+      {
+        "label": "Mountain forecast (ČHMÚ forecast)",
+        "url": "https://www.chmi.cz/"
+      },
+      {
+        "label": "Mountain forecast (Horská služba (mountain rescue))",
+        "url": "https://www.horska-sluzba.cz/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Hotelparkplatz, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "CZ-osm656536645",
+    "name": "Smrčina",
+    "heightM": 1338,
+    "heightFt": 4390,
+    "prominenceM": 311,
+    "lat": 48.73658,
+    "lon": 13.92098,
+    "region": "Šumava",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Smrčina is a 1,338 m peak in the Šumava, with about 311 m of prominence. The nearest village to the start of its shortest mapped route is Láz.",
+    "normalRoute": {
+      "start": "Parkplatz Hochficht",
+      "parking": "Parkplatz Hochficht",
+      "distanceKm": 6.6,
+      "ascentM": 350,
+      "typicalHours": "2-2.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 360 m over 3.3 km from Parkplatz Hochficht to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "KČT hiking map at 1:50,000 or Mapy.cz with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Check the Horská služba (mountain rescue) avalanche forecast in Krkonoše and Jeseníky"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Láz",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hochficht"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/656536645"
+      },
+      {
+        "label": "Mountain forecast (ČHMÚ forecast)",
+        "url": "https://www.chmi.cz/"
+      },
+      {
+        "label": "Mountain forecast (Horská služba (mountain rescue))",
+        "url": "https://www.horska-sluzba.cz/"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1428382"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Parkplatz Hochficht, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "CZ-osm4202684106",
+    "name": "Červená hora",
+    "heightM": 1333,
+    "heightFt": 4373,
+    "prominenceM": 127,
+    "lat": 50.1442477,
+    "lon": 17.1359754,
+    "region": "Hrubý Jeseník and Králický Sněžník",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Červená hora is a 1,333 m peak in the Hrubý Jeseník and Králický Sněžník, with about 127 m of prominence. The nearest village to the start of its shortest mapped route is Kouty nad Desnou.",
+    "normalRoute": {
+      "start": "The road end near Kouty nad Desnou",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 5.9,
+      "ascentM": 310,
+      "typicalHours": "1.5-2",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 310 m over 3 km from the road end near Kouty nad Desnou to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "KČT hiking map at 1:50,000 or Mapy.cz with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Check the Horská služba (mountain rescue) avalanche forecast in Krkonoše and Jeseníky"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Kouty nad Desnou",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/%C4%8Cerven%C3%A1_hora_(Hrub%C3%BD_Jesen%C3%ADk)"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/4202684106"
+      },
+      {
+        "label": "Mountain forecast (ČHMÚ forecast)",
+        "url": "https://www.chmi.cz/"
+      },
+      {
+        "label": "Mountain forecast (Horská služba (mountain rescue))",
+        "url": "https://www.horska-sluzba.cz/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Kouty nad Desnou, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "CZ-osm26863579",
+    "name": "Lysá hora",
+    "heightM": 1324,
+    "heightFt": 4344,
+    "prominenceM": 768,
+    "lat": 49.5459784,
+    "lon": 18.4472696,
+    "region": "Beskids",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "Lysá hora is a 1,324 m peak in the Beskids, with about 768 m of prominence.",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "KČT hiking map at 1:50,000 or Mapy.cz with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Check the Horská služba (mountain rescue) avalanche forecast in Krkonoše and Jeseníky"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Pathless, possibly loose or exposed ground",
+      "Afternoon thunderstorms in summer: start early"
+    ],
+    "nearestTown": "Ostravice",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lys%C3%A1_hora"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/26863579"
+      },
+      {
+        "label": "Mountain forecast (ČHMÚ forecast)",
+        "url": "https://www.chmi.cz/"
+      },
+      {
+        "label": "Mountain forecast (Horská služba (mountain rescue))",
+        "url": "https://www.horska-sluzba.cz/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "CZ-osm2683129601",
+    "name": "Sušina",
+    "heightM": 1321,
+    "heightFt": 4334,
+    "prominenceM": 110,
+    "lat": 50.1737664,
+    "lon": 16.8633153,
+    "region": "Hrubý Jeseník and Králický Sněžník",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Sušina is a 1,321 m peak in the Hrubý Jeseník and Králický Sněžník, with about 110 m of prominence. The nearest village to the start of its shortest mapped route is Hynčice pod Sušinou.",
+    "normalRoute": {
+      "start": "The road end near Hynčice pod Sušinou",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 6.6,
+      "ascentM": 540,
+      "typicalHours": "2-3",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 540 m over 3.3 km from the road end near Hynčice pod Sušinou to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "KČT hiking map at 1:50,000 or Mapy.cz with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Check the Horská služba (mountain rescue) avalanche forecast in Krkonoše and Jeseníky"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Hynčice pod Sušinou",
+    "links": [
+      {
+        "label": "Wikipedia (cs)",
+        "url": "https://cs.wikipedia.org/wiki/Su%C5%A1ina_(Kr%C3%A1lick%C3%BD_Sn%C4%9B%C5%BEn%C3%ADk)"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/2683129601"
+      },
+      {
+        "label": "Mountain forecast (ČHMÚ forecast)",
+        "url": "https://www.chmi.cz/"
+      },
+      {
+        "label": "Mountain forecast (Horská služba (mountain rescue))",
+        "url": "https://www.horska-sluzba.cz/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Hynčice pod Sušinou, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "CZ-osm283596131",
+    "name": "Poledník",
+    "heightM": 1314.7,
+    "heightFt": 4313,
+    "prominenceM": 186,
+    "lat": 49.064218,
+    "lon": 13.3947908,
+    "region": "Šumava",
+    "difficulty": "challenging",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "summary": "Poledník is a 1,315 m peak in the Šumava, with about 186 m of prominence. The nearest village to the start of its shortest mapped route is Prášily.",
+    "normalRoute": {
+      "start": "16911, near Prášily",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 13,
+      "ascentM": 470,
+      "typicalHours": "3.5-4.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 430 m over 6.3 km from 16911, near Prášily to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "KČT hiking map at 1:50,000 or Mapy.cz with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Check the Horská služba (mountain rescue) avalanche forecast in Krkonoše and Jeseníky"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Prášily",
+    "links": [
+      {
+        "label": "Wikipedia (cs)",
+        "url": "https://cs.wikipedia.org/wiki/Poledn%C3%ADk_(%C5%A0umava)"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/283596131"
+      },
+      {
+        "label": "Mountain forecast (ČHMÚ forecast)",
+        "url": "https://www.chmi.cz/"
+      },
+      {
+        "label": "Mountain forecast (Horská služba (mountain rescue))",
+        "url": "https://www.horska-sluzba.cz/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from 16911, near Prášily, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "CZ-osm357913555",
+    "name": "Stráž",
+    "heightM": 1308,
+    "heightFt": 4291,
+    "prominenceM": 139,
+    "lat": 48.9758532,
+    "lon": 13.5799288,
+    "region": "Šumava",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Stráž is a 1,308 m peak in the Šumava, with about 139 m of prominence. The nearest village to the start of its shortest mapped route is Františkov.",
+    "normalRoute": {
+      "start": "The road end near Františkov",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 2.3,
+      "ascentM": 110,
+      "typicalHours": "0.5-1",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 120 m over 1.2 km from the road end near Františkov to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "KČT hiking map at 1:50,000 or Mapy.cz with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Check the Horská služba (mountain rescue) avalanche forecast in Krkonoše and Jeseníky"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Františkov",
+    "links": [
+      {
+        "label": "Wikipedia (cs)",
+        "url": "https://cs.wikipedia.org/wiki/Str%C3%A1%C5%BE_(%C5%A0umava)"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/357913555"
+      },
+      {
+        "label": "Mountain forecast (ČHMÚ forecast)",
+        "url": "https://www.chmi.cz/"
+      },
+      {
+        "label": "Mountain forecast (Horská služba (mountain rescue))",
+        "url": "https://www.horska-sluzba.cz/"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1428393"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Františkov, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "CZ-osm9350086945",
+    "name": "Ždánidla",
+    "heightM": 1308,
+    "heightFt": 4291,
+    "prominenceM": 113,
+    "lat": 49.1040136,
+    "lon": 13.3470931,
+    "region": "Šumava",
+    "difficulty": "easy",
+    "difficultyReason": "Mapped paths graded T1 (hiking) lead to the summit.",
+    "summary": "Ždánidla is a 1,308 m peak in the Šumava, with about 113 m of prominence. The nearest village to the start of its shortest mapped route is Prášily.",
+    "normalRoute": {
+      "start": "P1",
+      "parking": "P1",
+      "distanceKm": 12,
+      "ascentM": 410,
+      "typicalHours": "3-4",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 360 m over 5.8 km from P1 to the summit; the last 250 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "KČT hiking map at 1:50,000 or Mapy.cz with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Check the Horská služba (mountain rescue) avalanche forecast in Krkonoše and Jeseníky"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Prášily",
+    "links": [
+      {
+        "label": "Wikipedia (cs)",
+        "url": "https://cs.wikipedia.org/wiki/%C5%BDd%C3%A1nidla"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/9350086945"
+      },
+      {
+        "label": "Mountain forecast (ČHMÚ forecast)",
+        "url": "https://www.chmi.cz/"
+      },
+      {
+        "label": "Mountain forecast (Horská služba (mountain rescue))",
+        "url": "https://www.horska-sluzba.cz/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from P1, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "CZ-osm343645888",
+    "name": "Černá hora",
+    "heightM": 1300,
+    "heightFt": 4265,
+    "prominenceM": 216,
+    "lat": 50.6528305,
+    "lon": 15.7418438,
+    "region": "Krkonoše",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Černá hora is a 1,300 m peak in the Krkonoše, with about 216 m of prominence. The nearest village to the start of its shortest mapped route is Janské Lázně.",
+    "normalRoute": {
+      "start": "Horská, near Janské Lázně",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 1.1,
+      "ascentM": 10,
+      "typicalHours": "0.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 10 m over 0.5 km from Horská, near Janské Lázně to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "KČT hiking map at 1:50,000 or Mapy.cz with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Check the Horská služba (mountain rescue) avalanche forecast in Krkonoše and Jeseníky"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Janské Lázně",
+    "links": [
+      {
+        "label": "Wikipedia (cs)",
+        "url": "https://cs.wikipedia.org/wiki/%C4%8Cern%C3%A1_hora_(Krkono%C5%A1e)"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/343645888"
+      },
+      {
+        "label": "Mountain forecast (ČHMÚ forecast)",
+        "url": "https://www.chmi.cz/"
+      },
+      {
+        "label": "Mountain forecast (Horská služba (mountain rescue))",
+        "url": "https://www.horska-sluzba.cz/"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/991994"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Horská, near Janské Lázně, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "CZ-osm3588572929",
+    "name": "Polom",
+    "heightM": 1295,
+    "heightFt": 4249,
+    "prominenceM": 103,
+    "lat": 49.1303558,
+    "lon": 13.2886361,
+    "region": "Šumava",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Polom is a 1,295 m peak in the Šumava, with about 103 m of prominence. The nearest village to the start of its shortest mapped route is Železná Ruda.",
+    "normalRoute": {
+      "start": "190, near Železná Ruda",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 6.7,
+      "ascentM": 340,
+      "typicalHours": "2-2.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 340 m over 3.4 km from 190, near Železná Ruda to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "KČT hiking map at 1:50,000 or Mapy.cz with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Check the Horská služba (mountain rescue) avalanche forecast in Krkonoše and Jeseníky"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Železná Ruda",
+    "links": [
+      {
+        "label": "Wikipedia (cs)",
+        "url": "https://cs.wikipedia.org/wiki/Polom_(%C5%A0umava)"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/3588572929"
+      },
+      {
+        "label": "Mountain forecast (ČHMÚ forecast)",
+        "url": "https://www.chmi.cz/"
+      },
+      {
+        "label": "Mountain forecast (Horská služba (mountain rescue))",
+        "url": "https://www.horska-sluzba.cz/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from 190, near Železná Ruda, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "CZ-osm96428403",
+    "name": "Ostrý",
+    "heightM": 1293,
+    "heightFt": 4242,
+    "prominenceM": 175,
+    "lat": 49.2031833,
+    "lon": 13.1097845,
+    "region": "Šumava",
+    "difficulty": "challenging",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "summary": "Ostrý is a 1,293 m peak in the Šumava, with about 175 m of prominence. The nearest village to the start of its shortest mapped route is Hamry.",
+    "normalRoute": {
+      "start": "Wanderparkplatz Osser-Sattel",
+      "parking": "Wanderparkplatz Osser-Sattel",
+      "distanceKm": 4.4,
+      "ascentM": 370,
+      "typicalHours": "1.5-2",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 350 m over 2.2 km from Wanderparkplatz Osser-Sattel to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "KČT hiking map at 1:50,000 or Mapy.cz with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Check the Horská služba (mountain rescue) avalanche forecast in Krkonoše and Jeseníky"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Hamry",
+    "links": [
+      {
+        "label": "Wikipedia (cs)",
+        "url": "https://cs.wikipedia.org/wiki/Ostr%C3%BD_(%C5%A0umava)"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/96428403"
+      },
+      {
+        "label": "Mountain forecast (ČHMÚ forecast)",
+        "url": "https://www.chmi.cz/"
+      },
+      {
+        "label": "Mountain forecast (Horská služba (mountain rescue))",
+        "url": "https://www.horska-sluzba.cz/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Wanderparkplatz Osser-Sattel, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "CZ-osm292521318",
+    "name": "Skalny Stół / Tabule",
+    "heightM": 1284,
+    "heightFt": 4213,
+    "prominenceM": 119,
+    "lat": 50.7529209,
+    "lon": 15.7921639,
+    "region": "Krkonoše",
+    "difficulty": "easy",
+    "difficultyReason": "Mapped paths graded T1 (hiking) lead to the summit.",
+    "summary": "Skalny Stół / Tabule is a 1,284 m peak in the Krkonoše, with about 119 m of prominence. The nearest village to the start of its shortest mapped route is Horní Malá Úpa.",
+    "normalRoute": {
+      "start": "252, near Horní Malá Úpa",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 4.8,
+      "ascentM": 320,
+      "typicalHours": "1.5-2",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 320 m over 2.4 km from 252, near Horní Malá Úpa to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "KČT hiking map at 1:50,000 or Mapy.cz with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Check the Horská služba (mountain rescue) avalanche forecast in Krkonoše and Jeseníky"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Horní Malá Úpa",
+    "links": [
+      {
+        "label": "Wikipedia (cs)",
+        "url": "https://cs.wikipedia.org/wiki/Tabule_(Krkono%C5%A1e)"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/292521318"
+      },
+      {
+        "label": "Mountain forecast (ČHMÚ forecast)",
+        "url": "https://www.chmi.cz/"
+      },
+      {
+        "label": "Mountain forecast (Horská služba (mountain rescue))",
+        "url": "https://www.horska-sluzba.cz/"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/991964"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from 252, near Horní Malá Úpa, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "CZ-osm26864720",
+    "name": "Smrk",
+    "heightM": 1278,
+    "heightFt": 4193,
+    "prominenceM": 594,
+    "lat": 49.5081691,
+    "lon": 18.3704576,
+    "region": "Beskids",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Smrk is a 1,278 m peak in the Beskids, with about 594 m of prominence. The nearest village to the start of its shortest mapped route is Ostravice.",
+    "normalRoute": {
+      "start": "The road end near Ostravice",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 7.5,
+      "ascentM": 660,
+      "typicalHours": "2.5-3.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 600 m over 3.8 km from the road end near Ostravice to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "KČT hiking map at 1:50,000 or Mapy.cz with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Check the Horská služba (mountain rescue) avalanche forecast in Krkonoše and Jeseníky"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Ostravice",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Smrk_(Moravian-Silesian_Beskids)"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/26864720"
+      },
+      {
+        "label": "Mountain forecast (ČHMÚ forecast)",
+        "url": "https://www.chmi.cz/"
+      },
+      {
+        "label": "Mountain forecast (Horská služba (mountain rescue))",
+        "url": "https://www.horska-sluzba.cz/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Ostravice, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "CZ-osm576602744",
+    "name": "Bobík",
+    "heightM": 1265,
+    "heightFt": 4150,
+    "prominenceM": 167,
+    "lat": 48.9586959,
+    "lon": 13.8654306,
+    "region": "Šumava",
+    "difficulty": "easy",
+    "difficultyReason": "Mapped paths graded T1 (hiking) lead to the summit.",
+    "summary": "Bobík is a 1,265 m peak in the Šumava, with about 167 m of prominence. The nearest village to the start of its shortest mapped route is Zátoň.",
+    "normalRoute": {
+      "start": "The road end near Zátoň",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 6.3,
+      "ascentM": 420,
+      "typicalHours": "2-2.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 420 m over 3.1 km from the road end near Zátoň to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "KČT hiking map at 1:50,000 or Mapy.cz with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Check the Horská služba (mountain rescue) avalanche forecast in Krkonoše and Jeseníky"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Zátoň",
+    "links": [
+      {
+        "label": "Wikipedia (cs)",
+        "url": "https://cs.wikipedia.org/wiki/Bob%C3%ADk_(%C5%A0umava)"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/576602744"
+      },
+      {
+        "label": "Mountain forecast (ČHMÚ forecast)",
+        "url": "https://www.chmi.cz/"
+      },
+      {
+        "label": "Mountain forecast (Horská služba (mountain rescue))",
+        "url": "https://www.horska-sluzba.cz/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Zátoň, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "CZ-osm1362736189",
+    "name": "Kněhyně",
+    "heightM": 1258,
+    "heightFt": 4127,
+    "prominenceM": 499,
+    "lat": 49.4958454,
+    "lon": 18.312649,
+    "region": "Beskids",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Kněhyně is a 1,258 m peak in the Beskids, with about 499 m of prominence. The nearest village to the start of its shortest mapped route is Kunčice pod Ondřejníkem.",
+    "normalRoute": {
+      "start": "The road end near Kunčice pod Ondřejníkem",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 6.7,
+      "ascentM": 660,
+      "typicalHours": "2.5-3",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 660 m over 3.4 km from the road end near Kunčice pod Ondřejníkem to the summit; the last 250 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "KČT hiking map at 1:50,000 or Mapy.cz with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Check the Horská služba (mountain rescue) avalanche forecast in Krkonoše and Jeseníky"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Kunčice pod Ondřejníkem",
+    "links": [
+      {
+        "label": "Wikipedia (cs)",
+        "url": "https://cs.wikipedia.org/wiki/Kn%C4%9Bhyn%C4%9B"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1362736189"
+      },
+      {
+        "label": "Mountain forecast (ČHMÚ forecast)",
+        "url": "https://www.chmi.cz/"
+      },
+      {
+        "label": "Mountain forecast (Horská služba (mountain rescue))",
+        "url": "https://www.horska-sluzba.cz/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Kunčice pod Ondřejníkem, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "CZ-osm576602735",
+    "name": "Antýgl",
+    "heightM": 1254,
+    "heightFt": 4114,
+    "prominenceM": 109,
+    "lat": 49.0479931,
+    "lon": 13.5359635,
+    "region": "Šumava",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Antýgl is a 1,254 m peak in the Šumava, with about 109 m of prominence. The nearest village to the start of its shortest mapped route is Horská Kvilda.",
+    "normalRoute": {
+      "start": "The road end near Horská Kvilda",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 3.9,
+      "ascentM": 160,
+      "typicalHours": "1-1.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 160 m over 1.9 km from the road end near Horská Kvilda to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "KČT hiking map at 1:50,000 or Mapy.cz with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Check the Horská služba (mountain rescue) avalanche forecast in Krkonoše and Jeseníky"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Horská Kvilda",
+    "links": [
+      {
+        "label": "Wikipedia (cs)",
+        "url": "https://cs.wikipedia.org/wiki/Ant%C3%BDgl_(%C5%A0umava)"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/576602735"
+      },
+      {
+        "label": "Mountain forecast (ČHMÚ forecast)",
+        "url": "https://www.chmi.cz/"
+      },
+      {
+        "label": "Mountain forecast (Horská služba (mountain rescue))",
+        "url": "https://www.horska-sluzba.cz/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Horská Kvilda, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "CZ-osm26863386",
+    "name": "Klínovec",
+    "heightM": 1243.7,
+    "heightFt": 4080,
+    "prominenceM": 748,
+    "lat": 50.3962004,
+    "lon": 12.9679678,
+    "region": "Czech mountains",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "Klínovec is a 1,244 m peak in the Czech mountains, with about 748 m of prominence.",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "KČT hiking map at 1:50,000 or Mapy.cz with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Check the Horská služba (mountain rescue) avalanche forecast in Krkonoše and Jeseníky"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Pathless, possibly loose or exposed ground",
+      "Afternoon thunderstorms in summer: start early"
+    ],
+    "nearestTown": "Kurort Oberwiesenthal",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kl%C3%ADnovec"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/26863386"
+      },
+      {
+        "label": "Mountain forecast (ČHMÚ forecast)",
+        "url": "https://www.chmi.cz/"
+      },
+      {
+        "label": "Mountain forecast (Horská služba (mountain rescue))",
+        "url": "https://www.horska-sluzba.cz/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "CZ-osm576717515",
+    "name": "Knížecí stolec",
+    "heightM": 1237,
+    "heightFt": 4058,
+    "prominenceM": 435,
+    "lat": 48.846832,
+    "lon": 14.0201335,
+    "region": "Šumava",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Knížecí stolec is a 1,237 m peak in the Šumava, with about 435 m of prominence. The nearest village to the start of its shortest mapped route is Želnava.",
+    "normalRoute": {
+      "start": "The road end near Želnava",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 10,
+      "ascentM": 430,
+      "typicalHours": "2.5-3.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 420 m over 5 km from the road end near Želnava to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "KČT hiking map at 1:50,000 or Mapy.cz with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Check the Horská služba (mountain rescue) avalanche forecast in Krkonoše and Jeseníky"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Želnava",
+    "links": [
+      {
+        "label": "Wikipedia (cs)",
+        "url": "https://cs.wikipedia.org/wiki/Kn%C3%AD%C5%BEec%C3%AD_stolec"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/576717515"
+      },
+      {
+        "label": "Mountain forecast (ČHMÚ forecast)",
+        "url": "https://www.chmi.cz/"
+      },
+      {
+        "label": "Mountain forecast (Horská služba (mountain rescue))",
+        "url": "https://www.horska-sluzba.cz/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Želnava, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "CZ-osm3838530045",
+    "name": "Černá stráň",
+    "heightM": 1236.9,
+    "heightFt": 4058,
+    "prominenceM": 203,
+    "lat": 50.1215655,
+    "lon": 17.0776664,
+    "region": "Hrubý Jeseník and Králický Sněžník",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Černá stráň is a 1,237 m peak in the Hrubý Jeseník and Králický Sněžník, with about 203 m of prominence. The nearest village to the start of its shortest mapped route is Nové Losiny.",
+    "normalRoute": {
+      "start": "3696, near Nové Losiny",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 12,
+      "ascentM": 580,
+      "typicalHours": "3.5-4.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 520 m over 6 km from 3696, near Nové Losiny to the summit; the last 150 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "KČT hiking map at 1:50,000 or Mapy.cz with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Check the Horská služba (mountain rescue) avalanche forecast in Krkonoše and Jeseníky"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Nové Losiny",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/%C4%8Cern%C3%A1_str%C3%A1%C5%88"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/3838530045"
+      },
+      {
+        "label": "Mountain forecast (ČHMÚ forecast)",
+        "url": "https://www.chmi.cz/"
+      },
+      {
+        "label": "Mountain forecast (Horská služba (mountain rescue))",
+        "url": "https://www.horska-sluzba.cz/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from 3696, near Nové Losiny, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "CZ-osm568265878",
+    "name": "Můstek",
+    "heightM": 1234,
+    "heightFt": 4049,
+    "prominenceM": 261,
+    "lat": 49.2022274,
+    "lon": 13.2468267,
+    "region": "Šumava",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Můstek is a 1,234 m peak in the Šumava, with about 261 m of prominence. The nearest village to the start of its shortest mapped route is Hojsova Stráž.",
+    "normalRoute": {
+      "start": "190, near Hojsova Stráž",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 5.1,
+      "ascentM": 350,
+      "typicalHours": "1.5-2",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 300 m over 2.5 km from 190, near Hojsova Stráž to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "KČT hiking map at 1:50,000 or Mapy.cz with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Check the Horská služba (mountain rescue) avalanche forecast in Krkonoše and Jeseníky"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Hojsova Stráž",
+    "links": [
+      {
+        "label": "Wikipedia (cs)",
+        "url": "https://cs.wikipedia.org/wiki/M%C5%AFstek_(%C5%A0umava)"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/568265878"
+      },
+      {
+        "label": "Mountain forecast (ČHMÚ forecast)",
+        "url": "https://www.chmi.cz/"
+      },
+      {
+        "label": "Mountain forecast (Horská služba (mountain rescue))",
+        "url": "https://www.horska-sluzba.cz/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from 190, near Hojsova Stráž, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "CZ-osm357866488",
+    "name": "Přílba",
+    "heightM": 1221,
+    "heightFt": 4006,
+    "prominenceM": 162,
+    "lat": 49.0406127,
+    "lon": 13.6178259,
+    "region": "Šumava",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Přílba is a 1,221 m peak in the Šumava, with about 162 m of prominence. The nearest village to the start of its shortest mapped route is Nové Hutě.",
+    "normalRoute": {
+      "start": "Pod Přilbou - zaparkuj a jdi dál",
+      "parking": "Pod Přilbou - zaparkuj a jdi dál",
+      "distanceKm": 2.5,
+      "ascentM": 70,
+      "typicalHours": "0.5-1",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 70 m over 1.2 km from Pod Přilbou - zaparkuj a jdi dál to the summit; the last 100 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "KČT hiking map at 1:50,000 or Mapy.cz with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Check the Horská služba (mountain rescue) avalanche forecast in Krkonoše and Jeseníky"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Nové Hutě",
+    "links": [
+      {
+        "label": "Wikipedia (cs)",
+        "url": "https://cs.wikipedia.org/wiki/P%C5%99%C3%ADlba_(%C5%A0umava)"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/357866488"
+      },
+      {
+        "label": "Mountain forecast (ČHMÚ forecast)",
+        "url": "https://www.chmi.cz/"
+      },
+      {
+        "label": "Mountain forecast (Horská služba (mountain rescue))",
+        "url": "https://www.horska-sluzba.cz/"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1428394"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Pod Přilbou - zaparkuj a jdi dál, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "CZ-osm577323242",
+    "name": "Špičák",
+    "heightM": 1221,
+    "heightFt": 4006,
+    "prominenceM": 188,
+    "lat": 48.8152556,
+    "lon": 14.0384026,
+    "region": "Šumava",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Špičák is a 1,221 m peak in the Šumava, with about 188 m of prominence. The nearest village to the start of its shortest mapped route is Hodňov.",
+    "normalRoute": {
+      "start": "The road end near Hodňov",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 9.6,
+      "ascentM": 390,
+      "typicalHours": "2.5-3.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 390 m over 4.8 km from the road end near Hodňov to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "KČT hiking map at 1:50,000 or Mapy.cz with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Check the Horská služba (mountain rescue) avalanche forecast in Krkonoše and Jeseníky"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Hodňov",
+    "links": [
+      {
+        "label": "Wikipedia (cs)",
+        "url": "https://cs.wikipedia.org/wiki/%C5%A0pi%C4%8D%C3%A1k_(%C5%A0umava,_1223_m)"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/577323242"
+      },
+      {
+        "label": "Mountain forecast (ČHMÚ forecast)",
+        "url": "https://www.chmi.cz/"
+      },
+      {
+        "label": "Mountain forecast (Horská služba (mountain rescue))",
+        "url": "https://www.horska-sluzba.cz/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Hodňov, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "CZ-osm1902833715",
+    "name": "Medvědí vrch",
+    "heightM": 1216,
+    "heightFt": 3990,
+    "prominenceM": 275,
+    "lat": 50.1597865,
+    "lon": 17.3119881,
+    "region": "Hrubý Jeseník and Králický Sněžník",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Medvědí vrch is a 1,216 m peak in the Hrubý Jeseník and Králický Sněžník, with about 275 m of prominence. The nearest village to the start of its shortest mapped route is Železná.",
+    "normalRoute": {
+      "start": "Suchohorská cesta, near Železná",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 9.6,
+      "ascentM": 560,
+      "typicalHours": "3-3.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 560 m over 4.8 km from Suchohorská cesta, near Železná to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "KČT hiking map at 1:50,000 or Mapy.cz with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Check the Horská služba (mountain rescue) avalanche forecast in Krkonoše and Jeseníky"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Železná",
+    "links": [
+      {
+        "label": "Wikipedia (cs)",
+        "url": "https://cs.wikipedia.org/wiki/Medv%C4%9Bd%C3%AD_vrch"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1902833715"
+      },
+      {
+        "label": "Mountain forecast (ČHMÚ forecast)",
+        "url": "https://www.chmi.cz/"
+      },
+      {
+        "label": "Mountain forecast (Horská služba (mountain rescue))",
+        "url": "https://www.horska-sluzba.cz/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Suchohorská cesta, near Železná, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "CZ-osm3157091063",
+    "name": "Jelení loučky",
+    "heightM": 1205,
+    "heightFt": 3953,
+    "prominenceM": 204,
+    "lat": 50.1461169,
+    "lon": 17.266228,
+    "region": "Hrubý Jeseník and Králický Sněžník",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Jelení loučky is a 1,205 m peak in the Hrubý Jeseník and Králický Sněžník, with about 204 m of prominence. The nearest village to the start of its shortest mapped route is Bělá pod Pradědem.",
+    "normalRoute": {
+      "start": "450, near Bělá pod Pradědem",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 12,
+      "ascentM": 630,
+      "typicalHours": "3.5-4.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 610 m over 6 km from 450, near Bělá pod Pradědem to the summit; the last 150 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "KČT hiking map at 1:50,000 or Mapy.cz with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Check the Horská služba (mountain rescue) avalanche forecast in Krkonoše and Jeseníky"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Bělá pod Pradědem",
+    "links": [
+      {
+        "label": "Wikipedia (cs)",
+        "url": "https://cs.wikipedia.org/wiki/Jelen%C3%AD_lou%C4%8Dky"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/3157091063"
+      },
+      {
+        "label": "Mountain forecast (ČHMÚ forecast)",
+        "url": "https://www.chmi.cz/"
+      },
+      {
+        "label": "Mountain forecast (Horská služba (mountain rescue))",
+        "url": "https://www.horska-sluzba.cz/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from 450, near Bělá pod Pradědem, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "CZ-osm11618346097",
+    "name": "Travný",
+    "heightM": 1203,
+    "heightFt": 3947,
+    "prominenceM": 486,
+    "lat": 49.5615932,
+    "lon": 18.5069527,
+    "region": "Beskids",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Travný is a 1,203 m peak in the Beskids, with about 486 m of prominence. The nearest village to the start of its shortest mapped route is Morávka.",
+    "normalRoute": {
+      "start": "The road end near Morávka",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 5.6,
+      "ascentM": 320,
+      "typicalHours": "1.5-2",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 300 m over 2.8 km from the road end near Morávka to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "KČT hiking map at 1:50,000 or Mapy.cz with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Check the Horská služba (mountain rescue) avalanche forecast in Krkonoše and Jeseníky"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Morávka",
+    "links": [
+      {
+        "label": "Wikipedia (cs)",
+        "url": "https://cs.wikipedia.org/wiki/Travn%C3%BD"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/11618346097"
+      },
+      {
+        "label": "Mountain forecast (ČHMÚ forecast)",
+        "url": "https://www.chmi.cz/"
+      },
+      {
+        "label": "Mountain forecast (Horská služba (mountain rescue))",
+        "url": "https://www.horska-sluzba.cz/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Morávka, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  }
+]

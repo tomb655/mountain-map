@@ -1,0 +1,16 @@
+{
+  "_comment": "OSM peaks have no curated hill page, so the source page is the OSM node. The Alpenverein publishes the Alpine weather report (with DWD and ZAMG); the Bavarian avalanche service covers the Bavarian Alps.",
+  "sourcePage": {
+    "label": "OpenStreetMap peak",
+    "urlTemplate": "https://www.openstreetmap.org/node/{osmNodeId}"
+  },
+  "weatherAreas": {
+    "dav": {
+      "label": "Alpenverein Alpine weather report",
+      "url": "https://www.alpenverein.de/bergsport/sicherheit/wetter-lawine/alpenwetterbericht"
+    }
+  },
+  "weatherDefault": [
+    "dav"
+  ]
+}

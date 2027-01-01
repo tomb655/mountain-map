@@ -69,9 +69,12 @@ async function prominenceForBox(points, { padDeg, matchRadiusM, demResolution, b
     return m;
   };
   const underread = new Map(points.map((pt) => [pt.sourceId, pt.heightM == null ? 0 : Math.max(0, pt.heightM - nearbyMax(pt.lat, pt.lon))]));
+  // An OSM height far above the terrain is a typo (9118 for 911.8, or feet): never burn it in.
+  const BAD_ELE_M = 600;
+  const badEle = (b) => b.heightM != null && b.heightM - nearbyMax(b.lat, b.lon) > BAD_ELE_M;
   // Write surveyed summit heights into the grid (only ever raising it).
   for (const b of burnIn) {
-    if (b.heightM == null) continue;
+    if (b.heightM == null || badEle(b)) continue;
     const r = Math.floor((g.north - b.lat) / g.dLat), c = Math.floor((b.lon - g.west) / g.dLon);
     if (r < 0 || r >= H || c < 0 || c >= W) continue;
     if (b.heightM > elev[r * W + c]) elev[r * W + c] = b.heightM;
@@ -165,6 +168,10 @@ async function prominenceForBox(points, { padDeg, matchRadiusM, demResolution, b
     const cands = near.get(cell).filter((pt) => !out.has(pt.sourceId));
     if (!cands.length) continue;
     cands.sort((a, b) => (b.heightM ?? 0) - (a.heightM ?? 0) || String(a.name).length - String(b.name).length);
+    if (badEle(cands[0])) {
+      out.set(cands[0].sourceId, { prominenceM: null, unbounded: false, demHeightM: null, demSummit: null, underreadM: null, unreliable: true, badEle: true });
+      continue;
+    }
     const isUnbounded = unbounded.has(cell);
     const pm = isUnbounded ? null : Math.round(prom[cell]);
     const ur = Math.round(underread.get(cands[0].sourceId) ?? 0);

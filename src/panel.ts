@@ -43,7 +43,7 @@ export function openPanel(m: Mountain, attribution = "") {
   const approx = (key: string, text: string | null) => (text != null && est.has(key) ? `≈ ${text}` : text);
   const disclaimer =
     m.contentSource === "generated"
-      ? "No one has written up this mountain yet. Its route, time and difficulty are worked out automatically from OpenStreetMap paths and elevation data, and may be badly wrong. Check a current guidebook, map and mountain forecast before you go."
+      ? "No one has written up this mountain yet. Its route, time and difficulty are worked out automatically from OpenStreetMap paths, elevation data and route grades listed on Camptocamp, and may be badly wrong. Check a current guidebook, map and mountain forecast before you go."
       : "Route and gear info is AI-drafted and may be wrong. Check a current guidebook, map and mountain forecast before you go.";
 
   body.innerHTML = `

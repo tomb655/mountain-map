@@ -1,0 +1,93 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "sections": "Famous Croatian peaks: standard routes from general guidebook knowledge"
+  },
+  "HR-osm26862787": {
+    "difficulty": "moderate",
+    "difficultyReason": "Long marked trail (T2) from Glavaš near Knin over open karst; Croatia's highest point.",
+    "summary": "Dinara (Sinjal) is the highest point of Croatia, on the long limestone ridge that gives the Dinaric Alps their name.",
+    "normalRoute": {
+      "start": "Glavaš (near Kijevo, south of Knin)",
+      "parking": "Glavaš",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "8-9",
+      "description": "From Glavaš climb the marked trail past the Brezovac hut onto the bare karst ridge and follow it to the summit. There is no water on the ridge."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "May to June and September to October; very hot in midsummer.",
+    "hazards": [
+      "Heat and no water",
+      "Bura winds",
+      "Stay on marked paths: mine risk was cleared but check"
+    ],
+    "nearestTown": "Knin"
+  },
+  "HR-osm335634790": {
+    "difficulty": "easy",
+    "difficultyReason": "A narrow road reaches the summit; marked paths (T2) climb from Makarska.",
+    "summary": "Sveti Jure is the highest peak of Biokovo, rising almost straight out of the Adriatic above Makarska.",
+    "normalRoute": {
+      "start": "Makarska (path), or the Biokovo Nature Park road",
+      "parking": "Biokovo road (park fee)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-7 on foot from Makarska",
+      "description": "From Makarska climb the steep path via Vošac to Sveti Jure, or drive the park road to just below the summit chapel."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "May to October; very hot low down in summer.",
+    "hazards": [
+      "Heat",
+      "Steep, rocky path"
+    ],
+    "nearestTown": "Makarska"
+  },
+  "HR-osm26865014": {
+    "difficulty": "moderate",
+    "difficultyReason": "Marked trail (T2) in Paklenica National Park via the Paklenica hut.",
+    "summary": "Vaganski vrh is the highest peak of Velebit, above the gorges of Paklenica National Park.",
+    "normalRoute": {
+      "start": "Starigrad-Paklenica, via Velika Paklenica gorge and the Paklenica hut",
+      "parking": "Velika Paklenica (park entrance)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2 days (hut night), or a very long day",
+      "description": "From the park entrance walk up the Velika Paklenica gorge to the Paklenica hut, then climb through forest and karst to the summit ridge."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "May to October.",
+    "hazards": [
+      "Long ascent",
+      "Bura winds on the ridge",
+      "No water high up"
+    ],
+    "nearestTown": "Starigrad"
+  }
+}

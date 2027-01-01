@@ -1,0 +1,21 @@
+{
+  "_comment": "OSM peaks have no curated hill page, so the source page is the OSM node. The Federal Hydrometeorological Institute publishes forecasts for Bosnia and Herzegovina.",
+  "sourcePage": {
+    "label": "OpenStreetMap peak",
+    "urlTemplate": "https://www.openstreetmap.org/node/{osmNodeId}"
+  },
+  "weatherAreas": {
+    "fhmz": {
+      "label": "FHMZ BiH forecast",
+      "url": "https://www.fhmzbih.gov.ba/"
+    },
+    "yr": {
+      "label": "Yr point forecast",
+      "url": "https://www.yr.no/"
+    }
+  },
+  "weatherDefault": [
+    "fhmz",
+    "yr"
+  ]
+}

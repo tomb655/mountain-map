@@ -1,0 +1,21 @@
+{
+  "_comment": "OSM peaks have no curated hill page, so the source page is the OSM node. The Hydrometeorological Service of North Macedonia publishes forecasts.",
+  "sourcePage": {
+    "label": "OpenStreetMap peak",
+    "urlTemplate": "https://www.openstreetmap.org/node/{osmNodeId}"
+  },
+  "weatherAreas": {
+    "uhmr": {
+      "label": "North Macedonia forecast (UHMR)",
+      "url": "https://uhmr.gov.mk/"
+    },
+    "yr": {
+      "label": "Yr point forecast",
+      "url": "https://www.yr.no/"
+    }
+  },
+  "weatherDefault": [
+    "uhmr",
+    "yr"
+  ]
+}

@@ -1,0 +1,452 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "sections": "Classic Swiss peaks below 4,000 m: standard routes from general guidebook knowledge (SAC hiking T-scale and alpine grades)"
+  },
+  "CH-osm31664302": {
+    "difficulty": "technical",
+    "difficultyReason": "The west flank normal route is an exposed, loose rock and snow scramble (AD-) with serious stonefall; the north face is a famous extreme climb.",
+    "summary": "The Eiger is the most famous mountain of the Bernese Oberland, with its notorious 1,800 m north face above Grindelwald and Kleine Scheidegg.",
+    "normalRoute": {
+      "start": "Eigergletscher station (Jungfrau railway), or the Mittellegi hut for the north-east ridge",
+      "parking": "Grindelwald or Lauterbrunnen (railway to Eigergletscher)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "10-12 from Eigergletscher",
+      "description": "The west flank climbs from Eigergletscher up broken rock bands, scree and snow to the summit, descending the same way; route-finding is hard and stonefall common. The Mittellegi ridge (AD) from the Mittellegi hut is the classic guided route."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September, when the huts are staffed. Conditions vary a lot from year to year.",
+    "hazards": [
+      "Stonefall and loose rock on the west flank",
+      "Route-finding, especially in descent",
+      "Fast weather changes"
+    ],
+    "nearestTown": "Grindelwald"
+  },
+  "CH-osm26864931": {
+    "difficulty": "technical",
+    "difficultyReason": "Long glacier climb (PD) from the Fridolinshütte or Planurahütte, with a big height gain; the highest peak of the Glarus Alps.",
+    "summary": "Tödi is the highest peak of the Glarus Alps, a massive glaciated mountain at the head of the Linthal.",
+    "normalRoute": {
+      "start": "Tierfed (Linthal), via the Fridolinshütte and Grünhornhütte",
+      "parking": "Tierfed, above Linthal",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2 days (hut night)",
+      "description": "From the Fridolinshütte climb the Bifertenfirn glacier, passing the steep, crevassed 'Gelbe Wand' section, to the summit plateau of Piz Russein."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September, when the huts are staffed. Conditions vary a lot from year to year.",
+    "hazards": [
+      "Steep, crevassed glacier section",
+      "Crevasses: rope up on all glacier ground",
+      "Afternoon thunderstorms: start very early"
+    ],
+    "nearestTown": "Linthal"
+  },
+  "CH-osm26864510": {
+    "difficulty": "challenging",
+    "difficultyReason": "Marked mountain path (T3) from Schwägalp with steps and cables near the top; a cable car also reaches the summit.",
+    "summary": "Säntis is the highest peak of the Alpstein in north-eastern Switzerland, with a summit weather station, restaurant and cable car, and views across six countries.",
+    "normalRoute": {
+      "start": "Schwägalp (Säntis-Schwebebahn valley station)",
+      "parking": "Schwägalp",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "4-5 up; the cable car is an easy way down",
+      "description": "From Schwägalp follow the marked path up the Tierwis route, past the Tierwis hut, with rock steps and fixed cables near the summit. The Lisengrat ridge from the Rotsteinpass is a popular, exposed alternative (T3-T4)."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October; snow lingers on the north side into June.",
+    "hazards": [
+      "Slippery limestone and cables near the summit",
+      "Thunderstorms"
+    ],
+    "nearestTown": "Urnäsch"
+  },
+  "CH-osm26864921": {
+    "difficulty": "serious",
+    "difficultyReason": "Cable cars reach Klein Titlis; the summit is a short glacier walk (F) from there, or a long T4 route on foot from Engelberg.",
+    "summary": "Titlis is the highest peak of central Switzerland reachable by cable car, above Engelberg, with a glacier, an ice cave and the Ice Flyer lift.",
+    "normalRoute": {
+      "start": "Klein Titlis (Titlis Rotair top station) from Engelberg",
+      "parking": "Engelberg (Titlis Xpress valley station)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "1-2 from Klein Titlis",
+      "description": "From the Klein Titlis top station cross the glacier slope along a tracked route to the summit ridge. This is glacier ground: crevasses and ice are possible, and it is not a casual walk."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September; the glacier section is easiest when tracked in summer.",
+    "hazards": [
+      "Glacier ground: crevasses and ice",
+      "Altitude and cold wind at the summit"
+    ],
+    "nearestTown": "Engelberg",
+    "gearExtra": {
+      "summer": [
+        "Microspikes or crampons; a rope for the glacier if in doubt"
+      ]
+    }
+  },
+  "CH-osm1372766013": {
+    "difficulty": "technical",
+    "difficultyReason": "Glacier (Porchabella) and a rocky summit ridge with easy climbing (PD-, II) from the Keschhütte.",
+    "summary": "Piz Kesch is the highest peak of the Albula Alps, a striking rock and glacier summit above the Engadine and the Keschhütte.",
+    "normalRoute": {
+      "start": "Chants (Val Tuors, Bergün), via the Keschhütte",
+      "parking": "Chants (Val Tuors)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2 days (hut night)",
+      "description": "From the Keschhütte cross the Porchabella glacier to the Keschnadel col, then scramble the rocky summit ridge (II)."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September, when the huts are staffed. Conditions vary a lot from year to year.",
+    "hazards": [
+      "Easy but exposed rock on the summit ridge",
+      "Crevasses: rope up on all glacier ground",
+      "Afternoon thunderstorms: start very early"
+    ],
+    "nearestTown": "Bergün"
+  },
+  "CH-osm31664299": {
+    "difficulty": "moderate",
+    "difficultyReason": "Long, steep mountain path (T2) from Wimmis or Mülenen; a funicular also reaches the summit.",
+    "summary": "Niesen is a pyramid-shaped peak above Lake Thun, reached by a funicular with one of the world's longest stairways beside it.",
+    "normalRoute": {
+      "start": "Mülenen (Niesenbahn valley station), or Wimmis",
+      "parking": "Mülenen",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-6 up; the funicular is an easy way down",
+      "description": "From Mülenen or Wimmis follow the steep marked path through forest and alpine meadows to the summit hotel."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October.",
+    "hazards": [
+      "Steep, sustained path"
+    ],
+    "nearestTown": "Frutigen"
+  },
+  "CH-osm26864297": {
+    "difficulty": "challenging",
+    "difficultyReason": "Marked mountain path (T2-T3) from Pontresina or the Alp Languard chairlift, rocky near the top; a summit hut (Chamanna Georgy).",
+    "summary": "Piz Languard is a celebrated viewpoint above Pontresina in the Upper Engadine, facing the Bernina group across the valley.",
+    "normalRoute": {
+      "start": "Pontresina (Alp Languard chairlift top station)",
+      "parking": "Pontresina",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "4-5 from the chairlift",
+      "description": "From Alp Languard follow the marked path up the slopes past the Paradis viewpoint to the Georgy hut, then up the rocky final section to the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September.",
+    "hazards": [
+      "Rocky, exposed final section",
+      "Thunderstorms"
+    ],
+    "nearestTown": "Pontresina"
+  },
+  "CH-osm271904229": {
+    "difficulty": "moderate",
+    "difficultyReason": "Marked mountain path (T2-T3) from Mürren, or the cable car to the summit's revolving restaurant.",
+    "summary": "Schilthorn is the peak above Mürren famous for its revolving Piz Gloria restaurant and the James Bond film 'On Her Majesty's Secret Service'.",
+    "normalRoute": {
+      "start": "Mürren (Schilthornbahn)",
+      "parking": "Stechelberg (cable car to Mürren; Mürren is car-free)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-6 from Mürren",
+      "description": "From Mürren walk up through Blumental and the Schiltalp to the Rote Nollen and the summit ridge. Many walk up and take the cable car down."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September; old snow lingers on the upper slopes.",
+    "hazards": [
+      "Old snow on the upper path",
+      "Crowded summit"
+    ],
+    "nearestTown": "Mürren"
+  },
+  "CH-osm482455953": {
+    "difficulty": "challenging",
+    "difficultyReason": "Marked mountain route (T3) with a short scramble from the Pizolhütte; the classic Five Lakes hike passes below.",
+    "summary": "Pizol is a peak in the Sardona area above Bad Ragaz, known for the Five Lakes Walk (5-Seen-Wanderung) on its flanks.",
+    "normalRoute": {
+      "start": "Pizolhütte (Pizolbahnen from Bad Ragaz or Wangs)",
+      "parking": "Bad Ragaz or Wangs (Pizolbahnen valley stations)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "4-5 from the Pizolhütte",
+      "description": "From the Pizolhütte climb past the Wildsee and the Pizol glacier remnant to the summit ridge with a short scramble."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September.",
+    "hazards": [
+      "Glacier remnant: stay on the route",
+      "Scrambling near the top"
+    ],
+    "nearestTown": "Bad Ragaz"
+  },
+  "CH-osm800161777": {
+    "difficulty": "moderate",
+    "difficultyReason": "Marked mountain path (T2) from First or Schynige Platte; the summit has one of the oldest mountain hotels in Switzerland.",
+    "summary": "Faulhorn is a classic Bernese Oberland viewpoint between Grindelwald and Lake Brienz, with a historic summit hotel.",
+    "normalRoute": {
+      "start": "Grindelwald First (gondola top station), via the Bachalpsee",
+      "parking": "Grindelwald (First gondola)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2.5-3 from First; 6 from Schynige Platte",
+      "description": "From First follow the busy path to the Bachalpsee and on up to the summit hotel. The traverse to Schynige Platte is a classic day."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "Late June to October.",
+    "hazards": [
+      "Busy path in summer",
+      "Old snow early in the season"
+    ],
+    "nearestTown": "Grindelwald"
+  },
+  "CH-osm26862632": {
+    "difficulty": "moderate",
+    "difficultyReason": "Marked mountain path (T2) from Brienz or Sörenberg; a steam rack railway reaches the summit.",
+    "summary": "Brienzer Rothorn is the peak above Lake Brienz served by a steam cog railway, with views over the Bernese Alps.",
+    "normalRoute": {
+      "start": "Brienz (Brienz-Rothorn-Bahn), or the Eisee cable car from Sörenberg",
+      "parking": "Brienz",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "4-5 up from Brienz",
+      "description": "From Brienz follow the marked path up through Planalp alongside the railway to the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October.",
+    "hazards": [
+      "Steep sections"
+    ],
+    "nearestTown": "Brienz"
+  },
+  "CH-osm26864298": {
+    "difficulty": "serious",
+    "difficultyReason": "Steep, loose route on the south flank (T5, I-II) from the Chamanna dal Linard; the highest peak of the Silvretta.",
+    "summary": "Piz Linard is the highest peak of the Silvretta, a steep rock pyramid above Lavin in the Lower Engadine.",
+    "normalRoute": {
+      "start": "Lavin, via the Chamanna dal Linard",
+      "parking": "Lavin",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "8-10",
+      "description": "From the Linard hut climb scree and a loose gully on the south flank, then easy rock to the summit. Stonefall is a real hazard."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September.",
+    "hazards": [
+      "Loose rock and stonefall",
+      "Old snow in the gully"
+    ],
+    "nearestTown": "Lavin",
+    "gearExtra": {
+      "summer": [
+        "Helmet"
+      ]
+    }
+  },
+  "CH-osm435179302": {
+    "difficulty": "technical",
+    "difficultyReason": "Glacier walk (Glacier de la Plaine Morte or Wildstrubelgletscher, F) from the Lämmerenhütte.",
+    "summary": "Wildstrubel is a broad glaciated massif on the Bernese-Valais border between the Gemmi pass and Crans-Montana.",
+    "normalRoute": {
+      "start": "Gemmi pass (cable car from Leukerbad), via the Lämmerenhütte",
+      "parking": "Leukerbad (Gemmibahn)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2 days (hut night), or a long day",
+      "description": "From the Lämmerenhütte climb the Lämmerengletscher glacier to the summit ridge and the west summit."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September, when the huts are staffed. Conditions vary a lot from year to year.",
+    "hazards": [
+      "Crevasses: rope up on all glacier ground",
+      "Afternoon thunderstorms: start very early"
+    ],
+    "nearestTown": "Leukerbad"
+  },
+  "CH-osm26865142": {
+    "difficulty": "technical",
+    "difficultyReason": "Glacier (Glacier du Wildhorn) from the Wildhornhütte, an easy glacier ascent (F).",
+    "summary": "Wildhorn is a glaciated peak on the Bernese-Valais border above the Lenk and Iffigenalp valleys.",
+    "normalRoute": {
+      "start": "Iffigenalp (Lenk), via the Wildhornhütte",
+      "parking": "Iffigenalp (toll road from Lenk)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2 days (hut night), or a long day",
+      "description": "From the Wildhornhütte climb to the Wildhorn glacier and up its gentle slopes to the summit ridge."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September, when the huts are staffed. Conditions vary a lot from year to year.",
+    "hazards": [
+      "Crevasses: rope up on all glacier ground",
+      "Afternoon thunderstorms: start very early"
+    ],
+    "nearestTown": "Lenk"
+  },
+  "CH-osm31664301": {
+    "difficulty": "technical",
+    "difficultyReason": "Glacier and a snow ridge (PD) from the Schwarenbach hut on the Gemmi route.",
+    "summary": "Balmhorn is the highest peak between the Gemmi and Lötschen passes, a glaciated summit above Kandersteg and Leukerbad.",
+    "normalRoute": {
+      "start": "Kandersteg (Sunnbüel cable car), via the Berghotel Schwarenbach",
+      "parking": "Kandersteg (Sunnbüel valley station)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2 days (hut night)",
+      "description": "From Schwarenbach climb to the Schwarzgletscher and up the Zackengrat or the glacier to the summit."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September, when the huts are staffed. Conditions vary a lot from year to year.",
+    "hazards": [
+      "Crevasses: rope up on all glacier ground",
+      "Afternoon thunderstorms: start very early"
+    ],
+    "nearestTown": "Kandersteg"
+  },
+  "CH-osm26862594": {
+    "difficulty": "technical",
+    "difficultyReason": "Glacier and a steep snow and rock ridge (PD+/AD-) from the Blüemlisalphütte.",
+    "summary": "Blüemlisalphorn is the highest summit of the Blüemlisalp massif above the Oeschinensee near Kandersteg.",
+    "normalRoute": {
+      "start": "Kandersteg (Oeschinensee gondola), via the Blüemlisalphütte",
+      "parking": "Kandersteg",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2 days (hut night)",
+      "description": "From the Blüemlisalphütte climb the Blüemlisalpgletscher and the steep north-west ridge of snow and rock to the summit."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September, when the huts are staffed. Conditions vary a lot from year to year.",
+    "hazards": [
+      "Steep, often icy ridge",
+      "Crevasses: rope up on all glacier ground",
+      "Afternoon thunderstorms: start very early"
+    ],
+    "nearestTown": "Kandersteg"
+  },
+  "CH-osm412526082": {
+    "difficulty": "moderate",
+    "difficultyReason": "The cable car reaches a station just below the summit; the short final path is rough but easy (T2). On foot it is a long T3 hike.",
+    "summary": "Piz Corvatsch is the Upper Engadine peak above Silvaplana and St. Moritz, with a cable car to the highest station in eastern Switzerland.",
+    "normalRoute": {
+      "start": "Corvatsch top station (from Surlej)",
+      "parking": "Surlej (Corvatsch cable car)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "1 from the top station; 6-7 on foot from Surlej",
+      "description": "From the top station follow the rough path along the ridge to the summit. Walkers from the valley climb via the Fuorcla Surlej path."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September.",
+    "hazards": [
+      "Altitude: 3,300 m+",
+      "Rocky ridge"
+    ],
+    "nearestTown": "Silvaplana"
+  }
+}

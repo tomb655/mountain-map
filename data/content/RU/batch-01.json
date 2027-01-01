@@ -1,0 +1,136 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "sections": "Famous Russian Caucasus peaks: standard routes from general guidebook knowledge"
+  },
+  "RU-osm281936304": {
+    "difficulty": "technical",
+    "difficultyReason": "High-altitude glacier climb (F/PD) to 5,642 m; the normal south route is not steep, but altitude, cold and whiteouts make it serious.",
+    "summary": "Elbrus is the highest mountain in Europe (by the usual Caucasus boundary), a double-summited dormant volcano; the west summit is the higher.",
+    "normalRoute": {
+      "start": "Azau (Elbrus village), by cable car to Garabashi",
+      "parking": "Azau",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-8 days with acclimatisation",
+      "description": "From Azau take the cable cars and chairlift to Garabashi (3,850 m) and stay at the huts near the Barrels, acclimatising with trips towards the Pastukhov Rocks. On summit day (often starting with a snowcat to about 4,700 m) follow the long diagonal traverse to the saddle between the two summits (5,400 m), then climb to the chosen summit. Whiteouts on the traverse have caused many deaths."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to early September.",
+    "hazards": [
+      "Altitude sickness",
+      "Whiteouts on the traverse: many fatalities",
+      "Extreme cold and wind",
+      "Check current government travel advice first; border-zone permits are needed near the Georgian border"
+    ],
+    "nearestTown": "Terskol"
+  },
+  "RU-osm281936405": {
+    "difficulty": "technical",
+    "difficultyReason": "High-altitude glacier climb (F/PD) to 5,621 m on the south route, the same approach as the west summit.",
+    "summary": "The east summit of Elbrus is slightly lower than the west, with the rim of the volcanic crater on top.",
+    "normalRoute": {
+      "start": "Azau (Elbrus village), by cable car to Garabashi",
+      "parking": "Azau",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-8 days with acclimatisation",
+      "description": "From Azau take the cable cars and chairlift to Garabashi (3,850 m) and stay at the huts near the Barrels, acclimatising with trips towards the Pastukhov Rocks. On summit day (often starting with a snowcat to about 4,700 m) follow the long diagonal traverse to the saddle between the two summits (5,400 m), then climb to the chosen summit. Whiteouts on the traverse have caused many deaths."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to early September.",
+    "hazards": [
+      "Altitude sickness",
+      "Whiteouts",
+      "Extreme cold and wind",
+      "Check current government travel advice first; border-zone permits are needed near the Georgian border"
+    ],
+    "nearestTown": "Terskol"
+  },
+  "RU-osm287407114": {
+    "difficulty": "technical",
+    "difficultyReason": "Serious mountaineering (grade 4A-5A Russian, AD-D) on rock and ice above the Bezengi glacier.",
+    "summary": "Dykhtau is the second-highest peak of the Caucasus, above the Bezengi glacier in Kabardino-Balkaria.",
+    "normalRoute": {
+      "start": "Bezengi alpine camp",
+      "parking": "Bezengi",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "Expedition of 1-2 weeks",
+      "description": "All routes are serious technical climbs from the Bezengi camp, usually with a high camp on the Mizhirgi glacier."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug"
+    ],
+    "seasonNotes": "July and August.",
+    "hazards": [
+      "Serious technical climbing",
+      "Remote glacier terrain",
+      "Check current government travel advice first; border-zone permits are needed near the Georgian border"
+    ],
+    "nearestTown": "Bezengi"
+  },
+  "RU-osm2329585298": {
+    "difficulty": "technical",
+    "difficultyReason": "Serious mountaineering (grade 4A-5B Russian) on the Bezengi Wall area; remote.",
+    "summary": "Koshtantau is one of the great 5,000 m peaks of the Bezengi region, first climbed in 1889.",
+    "normalRoute": {
+      "start": "Bezengi alpine camp",
+      "parking": "Bezengi",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "Expedition of 1-2 weeks",
+      "description": "Routes climb from the Bezengi and Koshtantau glaciers on long ridges of rock and ice."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug"
+    ],
+    "seasonNotes": "July and August.",
+    "hazards": [
+      "Serious technical climbing",
+      "Remote",
+      "Check current government travel advice first; border-zone permits are needed near the Georgian border"
+    ],
+    "nearestTown": "Bezengi"
+  },
+  "RU-osm1912476552": {
+    "difficulty": "technical",
+    "difficultyReason": "Glacier and scree ascent (grade 1B-2A Russian) on the Azerbaijani border; access from Dagestan is restricted.",
+    "summary": "Bazardüzü is the highest peak of the Eastern Caucasus, on the Russia-Azerbaijan border in Dagestan.",
+    "normalRoute": {
+      "start": "Kurush (Dagestan), or from Azerbaijan",
+      "parking": "Kurush",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "3-4 days",
+      "description": "Climbs usually cross a glacier and scree to the summit ridge. Border permits are required on both sides."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug"
+    ],
+    "seasonNotes": "July and August.",
+    "hazards": [
+      "Border permits",
+      "Glacier",
+      "Check current government travel advice first; border-zone permits are needed near the Georgian border"
+    ],
+    "nearestTown": "Kurush"
+  }
+}

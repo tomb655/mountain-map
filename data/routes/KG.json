@@ -1,0 +1,1499 @@
+{
+  "_meta": {
+    "generated": "2027-01-01",
+    "method": "Cheapest route on OpenStreetMap paths (weighted for SAC grade) from the summit to the nearest road open to cars, lift station or railway station; out and back. Ascent from Copernicus DEM GLO-90 with the surveyed summit height.",
+    "attribution": "© OpenStreetMap contributors (ODbL); Copernicus DEM GLO-90 (© DLR, Airbus; EU/ESA)"
+  },
+  "KG-osm274275911": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "KG-osm2117818681": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "KG-osm2117819287": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "KG-osm349008747": {
+    "status": "ok",
+    "oneWayKm": 19.49,
+    "distanceKm": 39,
+    "ascentM": 3872,
+    "startElevationM": 3622,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.47666,
+      "lon": 72.91262
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 6,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ачык-Суу",
+      "place": "village",
+      "km": 35.6
+    }
+  },
+  "KG-osm2117690354": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "KG-osm349005227": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "KG-osm2147900801": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "KG-osm349008657": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Нура",
+      "place": "village",
+      "km": 33.3
+    }
+  },
+  "KG-osm2117818840": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "KG-osm349019516": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Нура",
+      "place": "village",
+      "km": 30.8
+    }
+  },
+  "KG-osm2117848611": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Нура",
+      "place": "village",
+      "km": 26.7
+    }
+  },
+  "KG-osm10218619992": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "KG-osm2117819488": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "KG-osm349008663": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Бор-Дөбө",
+      "place": "hamlet",
+      "km": 19.7
+    }
+  },
+  "KG-osm2117818364": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "KG-osm5605661250": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "KG-osm10218619965": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "KG-osm10223837942": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "KG-osm10223837934": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "KG-osm5607882249": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Нура",
+      "place": "village",
+      "km": 24.6
+    }
+  },
+  "KG-osm8926032546": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Кубергенти",
+      "place": "hamlet",
+      "km": 29.6
+    }
+  },
+  "KG-osm5604553748": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Кубергенти",
+      "place": "hamlet",
+      "km": 29.6
+    }
+  },
+  "KG-osm2439758751": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Сары-Могол",
+      "place": "village",
+      "km": 31
+    }
+  },
+  "KG-osm10223837925": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "KG-osm10223837920": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "KG-osm3676271134": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ачык-Суу",
+      "place": "village",
+      "km": 21.2
+    }
+  },
+  "KG-osm2117848928": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Нура",
+      "place": "village",
+      "km": 17.8
+    }
+  },
+  "KG-osm7077078687": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ачык-Суу",
+      "place": "village",
+      "km": 13.7
+    }
+  },
+  "KG-osm3292066658": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "KG-osm10218666692": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "KG-osm3299276604": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Сары-Жаз",
+      "place": "hamlet",
+      "km": 30.7
+    }
+  },
+  "KG-osm10218666341": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Эңилчек",
+      "place": "village",
+      "km": 48.5
+    }
+  },
+  "KG-osm12388655427": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "KG-osm5620399589": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Зардалы",
+      "place": "village",
+      "km": 20.4
+    }
+  },
+  "KG-osm5620398279": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Раут",
+      "place": "village",
+      "km": 21.7
+    }
+  },
+  "KG-osm10223838133": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Сары-Жаз",
+      "place": "hamlet",
+      "km": 33.1
+    }
+  },
+  "KG-osm5604553757": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Кубергенти",
+      "place": "hamlet",
+      "km": 27.9
+    }
+  },
+  "KG-osm5509179557": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Тандиқул",
+      "place": "hamlet",
+      "km": 12.1
+    }
+  },
+  "KG-osm5767976387": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Кулуб",
+      "place": "hamlet",
+      "km": 11.5
+    }
+  },
+  "KG-osm366138164": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Өзгөрүш",
+      "place": "village",
+      "km": 25.5
+    }
+  },
+  "KG-osm2576005853": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Өзгөрүш",
+      "place": "village",
+      "km": 21.8
+    }
+  },
+  "KG-osm3663348924": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Өзгөрүш",
+      "place": "village",
+      "km": 26.5
+    }
+  },
+  "KG-osm5607882247": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Жекенди",
+      "place": "village",
+      "km": 20.3
+    }
+  },
+  "KG-osm5528660779": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Жекенди",
+      "place": "village",
+      "km": 25.6
+    }
+  },
+  "KG-osm349008858": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Алтын-Мазар",
+      "place": "hamlet",
+      "km": 7.3
+    }
+  },
+  "KG-osm349009792": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Мехнатабат",
+      "place": "village",
+      "km": 30.8
+    }
+  },
+  "KG-osm3795767675": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Бор-Дөбө",
+      "place": "hamlet",
+      "km": 20
+    }
+  },
+  "KG-osm3791434742": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Бор-Дөбө",
+      "place": "hamlet",
+      "km": 18.6
+    }
+  },
+  "KG-osm5604553755": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Кубергенти",
+      "place": "hamlet",
+      "km": 22.2
+    }
+  },
+  "KG-osm5604553749": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Кубергенти",
+      "place": "hamlet",
+      "km": 22.3
+    }
+  },
+  "KG-osm10223838340": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "KG-osm2440392911": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Бор-Дөбө",
+      "place": "hamlet",
+      "km": 14.3
+    }
+  },
+  "KG-osm5607881894": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Бор-Дөбө",
+      "place": "hamlet",
+      "km": 11
+    }
+  },
+  "KG-osm5607881895": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Бор-Дөбө",
+      "place": "hamlet",
+      "km": 6.8
+    }
+  },
+  "KG-osm3073821756": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Тескей",
+      "place": "village",
+      "km": 26.9
+    }
+  },
+  "KG-osm8863222883": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Нура",
+      "place": "village",
+      "km": 22.1
+    }
+  },
+  "KG-osm2117817531": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Эңилчек",
+      "place": "village",
+      "km": 46.3
+    }
+  },
+  "KG-osm349009947": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Өзгөрүш",
+      "place": "village",
+      "km": 21.4
+    }
+  },
+  "KG-osm3667603562": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Өзгөрүш",
+      "place": "village",
+      "km": 19
+    }
+  },
+  "KG-osm13515923935": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Сары-Жаз",
+      "place": "hamlet",
+      "km": 39.5
+    }
+  },
+  "KG-osm5605660233": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ак-Шыйрак",
+      "place": "village",
+      "km": 27.4
+    }
+  },
+  "KG-osm349009747": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Зардалы",
+      "place": "village",
+      "km": 27.3
+    }
+  },
+  "KG-osm5605660268": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ак-Шыйрак",
+      "place": "village",
+      "km": 23.3
+    }
+  },
+  "KG-osm7614932738": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ак-Шыйрак",
+      "place": "village",
+      "km": 26.4
+    }
+  },
+  "KG-osm1995173694": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Өзгөрүш",
+      "place": "village",
+      "km": 24.1
+    }
+  },
+  "KG-osm9198874219": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Өзгөрүш",
+      "place": "village",
+      "km": 23.5
+    }
+  },
+  "KG-osm1995173698": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Өзгөрүш",
+      "place": "village",
+      "km": 22.8
+    }
+  },
+  "KG-osm5605660899": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Таш-Кыя",
+      "place": "village",
+      "km": 33.2
+    }
+  },
+  "KG-osm5605660831": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Таш-Кыя",
+      "place": "village",
+      "km": 30.1
+    }
+  },
+  "KG-osm1867556461": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Эңилчек",
+      "place": "village",
+      "km": 14.3
+    }
+  },
+  "KG-osm5605661080": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Эңилчек",
+      "place": "village",
+      "km": 9.7
+    }
+  },
+  "KG-osm9863706966": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Мехнатабат",
+      "place": "village",
+      "km": 27.9
+    }
+  },
+  "KG-osm10223838175": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Сары-Жаз",
+      "place": "hamlet",
+      "km": 37.1
+    }
+  },
+  "KG-osm3363499003": {
+    "status": "ok",
+    "oneWayKm": 18.14,
+    "distanceKm": 36.3,
+    "ascentM": 4666,
+    "startElevationM": 3033,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.80449,
+      "lon": 71.62008
+    },
+    "offPathM": 10,
+    "gapsM": 0,
+    "maxSac": 6,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Yordon",
+      "place": "village",
+      "km": 19.3
+    }
+  },
+  "KG-osm3417331103": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Yordon",
+      "place": "village",
+      "km": 23.2
+    }
+  },
+  "KG-osm1995173704": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Өзгөрүш",
+      "place": "village",
+      "km": 19.2
+    }
+  },
+  "KG-osm9164779322": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Yordon",
+      "place": "village",
+      "km": 27.1
+    }
+  },
+  "KG-osm9164779335": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Yordon",
+      "place": "village",
+      "km": 26.8
+    }
+  },
+  "KG-osm5605661079": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ак-Шыйрак",
+      "place": "village",
+      "km": 24.1
+    }
+  },
+  "KG-osm5605660236": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ак-Шыйрак",
+      "place": "village",
+      "km": 29.9
+    }
+  },
+  "KG-osm1867556488": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Челпек",
+      "place": "village",
+      "km": 34.3
+    }
+  },
+  "KG-osm2568788473": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ворух",
+      "place": "village",
+      "km": 25.7
+    }
+  },
+  "KG-osm3398537782": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ворух",
+      "place": "village",
+      "km": 19.9
+    }
+  },
+  "KG-osm7341716024": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Кыштут",
+      "place": "village",
+      "km": 15.3
+    }
+  },
+  "KG-osm5605660235": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ак-Шыйрак",
+      "place": "village",
+      "km": 25.3
+    }
+  },
+  "KG-osm5605660234": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ак-Шыйрак",
+      "place": "village",
+      "km": 20.7
+    }
+  },
+  "KG-osm5605660237": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ак-Шыйрак",
+      "place": "village",
+      "km": 19.8
+    }
+  },
+  "KG-osm5767351232": {
+    "status": "ok",
+    "oneWayKm": 18.81,
+    "distanceKm": 37.6,
+    "ascentM": 3891,
+    "startElevationM": 3255,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.70223,
+      "lon": 71.71538
+    },
+    "offPathM": 754,
+    "gapsM": 303,
+    "maxSac": 6,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Карамык",
+      "place": "village",
+      "km": 22
+    }
+  },
+  "KG-osm5760494014": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Карамык",
+      "place": "village",
+      "km": 20.3
+    }
+  },
+  "KG-osm5767351224": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Карамык",
+      "place": "village",
+      "km": 23.9
+    }
+  },
+  "KG-osm5607881688": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ачык-Суу",
+      "place": "village",
+      "km": 23.7
+    }
+  },
+  "KG-osm5604552012": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "苏约克村 سۆڭەك / سۅۅك",
+      "place": "village",
+      "km": 12.3
+    }
+  },
+  "KG-osm5604552013": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "苏约克村 سۆڭەك / سۅۅك",
+      "place": "village",
+      "km": 12.3
+    }
+  },
+  "KG-osm5604552010": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "苏约克村 سۆڭەك / سۅۅك",
+      "place": "village",
+      "km": 10.6
+    }
+  },
+  "KG-osm5604552016": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "苏约克村 سۆڭەك / سۅۅك",
+      "place": "village",
+      "km": 10.3
+    }
+  },
+  "KG-osm5605661126": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ак-Шыйрак",
+      "place": "village",
+      "km": 29.9
+    }
+  },
+  "KG-osm5605661078": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ак-Шыйрак",
+      "place": "village",
+      "km": 24.2
+    }
+  },
+  "KG-osm5605661082": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Эңилчек",
+      "place": "village",
+      "km": 24.2
+    }
+  },
+  "KG-osm1867556465": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ак-Шыйрак",
+      "place": "village",
+      "km": 25.4
+    }
+  },
+  "KG-osm5605661081": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Эңилчек",
+      "place": "village",
+      "km": 23.8
+    }
+  },
+  "KG-osm5588966373": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Таш-Кыя",
+      "place": "village",
+      "km": 32.6
+    }
+  },
+  "KG-osm5605660902": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Таш-Кыя",
+      "place": "village",
+      "km": 32.7
+    }
+  },
+  "KG-osm2621685411": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ворух",
+      "place": "village",
+      "km": 29.4
+    }
+  },
+  "KG-osm10215578409": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ак-Шыйрак",
+      "place": "village",
+      "km": 27.1
+    }
+  },
+  "KG-osm5605661125": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ак-Шыйрак",
+      "place": "village",
+      "km": 27.1
+    }
+  },
+  "KG-osm5604553165": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Кубергенти",
+      "place": "hamlet",
+      "km": 25.7
+    }
+  },
+  "KG-osm7249263223": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Кашка-суу",
+      "place": "village",
+      "km": 17.7
+    }
+  },
+  "KG-osm5760392688": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Тескей",
+      "place": "village",
+      "km": 29.9
+    }
+  },
+  "KG-osm5605661127": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ак-Шыйрак",
+      "place": "village",
+      "km": 35.1
+    }
+  },
+  "KG-osm9014307126": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Нура",
+      "place": "village",
+      "km": 10.6
+    }
+  },
+  "KG-osm3299235107": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Эңилчек",
+      "place": "village",
+      "km": 33.2
+    }
+  },
+  "KG-osm5604555953": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Иштык",
+      "place": "hamlet",
+      "km": 17
+    }
+  },
+  "KG-osm3667603862": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Өзгөрүш",
+      "place": "village",
+      "km": 12.3
+    }
+  },
+  "KG-osm5765349765": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Мехнатабат",
+      "place": "village",
+      "km": 30.1
+    }
+  },
+  "KG-osm5604555955": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Иштык",
+      "place": "hamlet",
+      "km": 24.8
+    }
+  },
+  "KG-osm3363501887": {
+    "status": "ok",
+    "oneWayKm": 15.32,
+    "distanceKm": 30.6,
+    "ascentM": 3008,
+    "startElevationM": 2319,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.9171,
+      "lon": 71.76018
+    },
+    "offPathM": 5,
+    "gapsM": 86,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Yordon",
+      "place": "village",
+      "km": 5
+    }
+  },
+  "KG-osm5605660735": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Кайырма-Арык",
+      "place": "village",
+      "km": 32.3
+    }
+  },
+  "KG-osm349009586": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Кабык",
+      "place": "village",
+      "km": 31
+    }
+  },
+  "KG-osm5605660736": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ак-Суу",
+      "place": "town",
+      "km": 34.5
+    }
+  },
+  "KG-osm11649241172": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Кайырма-Арык",
+      "place": "village",
+      "km": 31.8
+    }
+  },
+  "KG-osm1867556519": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ак-Суу",
+      "place": "town",
+      "km": 36.1
+    }
+  },
+  "KG-osm5604556495": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Кара-Шоро жаратылыш паркы",
+      "place": "village",
+      "km": 25
+    }
+  },
+  "KG-osm5604556493": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Кара-Шоро жаратылыш паркы",
+      "place": "village",
+      "km": 21
+    }
+  },
+  "KG-osm5604555990": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Кубергенти",
+      "place": "hamlet",
+      "km": 10.6
+    }
+  },
+  "KG-osm8925821379": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Кубергенти",
+      "place": "hamlet",
+      "km": 26.6
+    }
+  },
+  "KG-osm5767976408": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Yordon",
+      "place": "village",
+      "km": 23.9
+    }
+  },
+  "KG-osm7315161547": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Жекенди",
+      "place": "village",
+      "km": 24.1
+    }
+  },
+  "KG-osm5767976406": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Yordon",
+      "place": "village",
+      "km": 23.3
+    }
+  },
+  "KG-osm3345999243": {
+    "status": "ok",
+    "oneWayKm": 8.65,
+    "distanceKm": 17.3,
+    "ascentM": 2587,
+    "startElevationM": 2519,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.55676,
+      "lon": 74.49726
+    },
+    "offPathM": 1129,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Кашка-Суу",
+      "place": "village",
+      "km": 16.1
+    }
+  },
+  "KG-osm3700494182": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Өзгөрүш",
+      "place": "village",
+      "km": 20
+    }
+  },
+  "KG-osm2956454570": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Кичи Сары-Могол",
+      "place": "hamlet",
+      "km": 10.8
+    }
+  },
+  "KG-osm3364599681": {
+    "status": "ok",
+    "oneWayKm": 16.92,
+    "distanceKm": 33.8,
+    "ascentM": 2626,
+    "startElevationM": 2319,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.9171,
+      "lon": 71.76018
+    },
+    "offPathM": 1077,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Yordon",
+      "place": "village",
+      "km": 5
+    }
+  },
+  "KG-osm349008994": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Тоҷварон",
+      "place": "village",
+      "km": 15.7
+    }
+  },
+  "KG-osm3336726226": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Үч-Эмчек",
+      "place": "village",
+      "km": 26.1
+    }
+  },
+  "KG-osm3336576809": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Алмалуу",
+      "place": "village",
+      "km": 22.3
+    }
+  },
+  "KG-osm3336726184": {
+    "status": "ok",
+    "oneWayKm": 20.46,
+    "distanceKm": 40.9,
+    "ascentM": 2795,
+    "startElevationM": 2337,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.54888,
+      "lon": 74.87562
+    },
+    "offPathM": 951,
+    "gapsM": 135,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Карагай-Булак",
+      "place": "village",
+      "km": 29.6
+    }
+  },
+  "KG-osm3336576802": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Үч-Эмчек",
+      "place": "village",
+      "km": 23.3
+    }
+  },
+  "KG-osm5604556494": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Коо-Чаты",
+      "place": "village",
+      "km": 34.9
+    }
+  },
+  "KG-osm5604554298": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Жылгыз-Өрүк",
+      "place": "village",
+      "km": 33.8
+    }
+  },
+  "KG-osm1867556445": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Жылгыз-Өрүк",
+      "place": "village",
+      "km": 32.7
+    }
+  },
+  "KG-osm5605660267": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ак-Шыйрак",
+      "place": "village",
+      "km": 21.3
+    }
+  },
+  "KG-osm2439696849": {
+    "status": "ok",
+    "oneWayKm": 3.94,
+    "distanceKm": 7.9,
+    "ascentM": 1238,
+    "startElevationM": 3621,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.47745,
+      "lon": 72.91208
+    },
+    "offPathM": 16,
+    "gapsM": 0,
+    "maxSac": 6,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Сары-Могол",
+      "place": "village",
+      "km": 24.2
+    }
+  },
+  "KG-osm5742773372": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Өзгөрүш",
+      "place": "village",
+      "km": 25.2
+    }
+  },
+  "KG-osm5742772086": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Өзгөрүш",
+      "place": "village",
+      "km": 24
+    }
+  },
+  "KG-osm5604554296": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Кичи-Жаргылчак",
+      "place": "village",
+      "km": 29.3
+    }
+  },
+  "KG-osm2147900832": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "KG-osm3346060493": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Малиновка",
+      "place": "village",
+      "km": 22.6
+    }
+  },
+  "KG-osm3667603561": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Өзгөрүш",
+      "place": "village",
+      "km": 32.9
+    }
+  },
+  "KG-osm5604556498": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Коо-Чаты",
+      "place": "village",
+      "km": 30.4
+    }
+  },
+  "KG-osm5578960584": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Чок-Тал",
+      "place": "village",
+      "km": 21.1
+    }
+  },
+  "KG-osm9626351187": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Кок-Ойрок",
+      "place": "hamlet",
+      "km": 12.1
+    }
+  },
+  "KG-osm11198182869": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ичке-Джергез",
+      "place": "village",
+      "km": 31.6
+    }
+  },
+  "KG-osm2145680101": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Тогуз-Булак",
+      "place": "village",
+      "km": 16.9
+    }
+  },
+  "KG-osm5604556422": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Казыбек",
+      "place": "village",
+      "km": 17
+    }
+  },
+  "KG-osm13823974264": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ай-Көл",
+      "place": "village",
+      "km": 18.2
+    }
+  },
+  "KG-osm5604556453": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "苏约克村 سۆڭەك / سۅۅك",
+      "place": "village",
+      "km": 22.2
+    }
+  },
+  "KG-osm9875873146": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "苏约克村 سۆڭەك / سۅۅك",
+      "place": "village",
+      "km": 24
+    }
+  },
+  "KG-osm5605660847": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Таш-Кыя",
+      "place": "village",
+      "km": 29.6
+    }
+  },
+  "KG-osm5605660841": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Таш-Кыя",
+      "place": "village",
+      "km": 29.1
+    }
+  },
+  "KG-osm5604555989": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Кубергенти",
+      "place": "hamlet",
+      "km": 20.8
+    }
+  },
+  "KG-osm5605660827": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ичке-Джергез",
+      "place": "village",
+      "km": 22.6
+    }
+  },
+  "KG-osm2117849223": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Нура",
+      "place": "village",
+      "km": 6.7
+    }
+  },
+  "KG-osm10076719993": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Чий-талаа",
+      "place": "village",
+      "km": 14.7
+    }
+  },
+  "KG-osm2117852203": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Кайың-Талаа",
+      "place": "village",
+      "km": 31
+    }
+  },
+  "KG-osm5604556436": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ача-Каинды",
+      "place": "village",
+      "km": 18.6
+    }
+  },
+  "KG-osm3336576829": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Үч-Эмчек",
+      "place": "village",
+      "km": 20.4
+    }
+  },
+  "KG-osm11155837757": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Корумду",
+      "place": "village",
+      "km": 25.2
+    }
+  },
+  "KG-osm12241649625": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Корумду",
+      "place": "village",
+      "km": 24.3
+    }
+  },
+  "KG-osm349004946": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Корумду",
+      "place": "village",
+      "km": 27.1
+    }
+  },
+  "KG-osm5604555314": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Сөөк",
+      "place": "hamlet",
+      "km": 10.9
+    }
+  },
+  "KG-osm3998101934": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Арчалы",
+      "place": "hamlet",
+      "km": 15.8
+    }
+  },
+  "KG-osm5604555808": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Таш-Башат",
+      "place": "village",
+      "km": 13.9
+    }
+  },
+  "KG-osm11987843844": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Чоң-Бүлөлү",
+      "place": "village",
+      "km": 14.6
+    }
+  },
+  "KG-osm5610389644": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Турпачаты",
+      "place": "hamlet",
+      "km": 5.7
+    }
+  },
+  "KG-osm6187403488": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ак-Булак",
+      "place": "village",
+      "km": 15.2
+    }
+  },
+  "KG-osm9592100184": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Турпачаты",
+      "place": "hamlet",
+      "km": 7.4
+    }
+  },
+  "KG-osm11137546877": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Бостери",
+      "place": "village",
+      "km": 25.6
+    }
+  },
+  "KG-osm5604554269": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Барскоон",
+      "place": "village",
+      "km": 20.8
+    }
+  },
+  "KG-osm6854463945": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Кубергенти",
+      "place": "hamlet",
+      "km": 33.2
+    }
+  },
+  "KG-osm10297463105": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ай-Көл",
+      "place": "village",
+      "km": 17.4
+    }
+  },
+  "KG-osm5604555742": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Кош-Дөбө",
+      "place": "village",
+      "km": 24
+    }
+  },
+  "KG-osm3345999025": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Малиновка",
+      "place": "village",
+      "km": 27.8
+    }
+  }
+}

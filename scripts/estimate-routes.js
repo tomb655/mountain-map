@@ -9,7 +9,7 @@
 //      public road open to cars, a lift station or a railway station. Path cost is length, weighted
 //      up for harder SAC grades (sac_scale) and via ferratas, so the route prefers the easier way up,
 //      as normal routes usually do. If no path reaches the summit, the last part is a straight line
-//      (recorded as offPathM); summits more than 1.5 km from any path get no estimate.
+//      (recorded as offPathM); summits more than 1.5 km (3 km in Norway, Sweden and Iceland) from any path get no estimate.
 //   3. Sample the Copernicus DEM (90 m) along the route for the ascent. The summit uses its surveyed
 //      height. Distance and ascent are for the round trip, out and back by the same route.
 //   4. Record the hardest SAC grade on the route, any via ferrata, the start's name and the nearest
@@ -33,10 +33,13 @@ if (!iso) {
 // The map is downloaded in TILE x TILE degree tiles, each once (cached). A summit's route is searched
 // on its own tile plus RING tiles all round (2 for the long walk-ins of Scotland and Ireland).
 const SPARSE = iso === "GB" || iso === "IE"; // long walk-ins, sparse path network: bigger tiles
+const PYRENEES = (lat) => iso === "ES" || iso === "AD" || (iso === "FR" && lat < 43.5);
 const TILE = SPARSE ? 0.2 : 0.1;
 const RING = 1;
 const PAUSE_MS = 8000; // between Overpass requests, to stay within the public servers' fair use
-const MAX_SNAP_M = 1500; // summits further than this from any path get no estimate
+// Summits further than this from any path get no estimate. Norway's fells are often climbed over
+// open, pathless ground, so allow a longer off-path finish there.
+const MAX_SNAP_M = ["NO", "SE", "IS"].includes(iso) ? 3000 : 1500;
 // Public Overpass servers, tried in turn when one is busy or throttling.
 const ENDPOINTS = [
   "https://overpass.private.coffee/api/interpreter",
@@ -130,16 +133,40 @@ async function main() {
     const elements = [...byId.values()];
     const g = buildGraph(elements);
     process.stdout.write(`${g.lat.length} nodes `);
+    const nearestPlaceTo = (lat, lon) => {
+      const byDist = g.places.map((q) => ({ ...q, d: distM(q.lat, q.lon, lat, lon) })).sort((x, y) => x.d - y.d);
+      const p = byDist.find((q) => q.place !== "hamlet") ?? byDist[0];
+      return p ? { name: p.name, place: p.place, km: +(p.d / 1000).toFixed(1) } : null;
+    };
     for (const m of ms) {
       const snap = g.nearest(m.lat, m.lon, MAX_SNAP_M, g.reachesStart);
       if (!snap) {
-        out[m.id] = { status: "no-path" };
+        out[m.id] = { status: "no-path", nearestPlace: nearestPlaceTo(m.lat, m.lon) };
         failed++;
         continue;
       }
-      const route = cheapestRoute(g, snap.node);
+      // Lifts and railways that end near the summit (Snowdon, Säntis, the Cairngorm funicular) make
+      // the "route" a stroll from the top station, so ignore stations less than 350 m below the summit.
+      const skip = new Set();
+      for (const [node, st] of g.startInfo) {
+        if (st.kind === "road") continue;
+        // British and Irish hillwalks start from roads or mainline stations (Corrour, Rannoch); ski
+        // lifts and tourist railways (Snowdon, the Cairngorm funicular) aren't used as starts.
+        if (SPARSE && (st.kind === "lift" || st.tourist)) {
+          skip.add(node);
+          continue;
+        }
+        // Pyrenean ski chairlifts rarely run in summer, so walks there start from the road.
+        if (st.chair && PYRENEES(g.lat[node])) {
+          skip.add(node);
+          continue;
+        }
+        if (distM(g.lat[node], g.lon[node], m.lat, m.lon) > 15000) continue;
+        if (m.heightM - (await sample(g.lat[node], g.lon[node])) < 350) skip.add(node);
+      }
+      const route = cheapestRoute(g, snap.node, skip) ?? cheapestRoute(g, snap.node);
       if (!route) {
-        out[m.id] = { status: "no-start", offPathM: Math.round(snap.d) };
+        out[m.id] = { status: "no-start", offPathM: Math.round(snap.d), nearestPlace: nearestPlaceTo(m.lat, m.lon) };
         failed++;
         continue;
       }
@@ -195,9 +222,8 @@ async function main() {
           startName = e ? e.name : "";
         }
       }
-      const place = g.places
-        .map((q) => ({ ...q, d: distM(q.lat, q.lon, g.lat[startNode], g.lon[startNode]) }))
-        .sort((x, y) => x.d - y.d)[0];
+      // Nearest village, town or city to the start; a hamlet only when none is loaded (Norway).
+      const place = nearestPlaceTo(g.lat[startNode], g.lon[startNode]);
       out[m.id] = {
         status: "ok",
         oneWayKm: +(lengthM / 1000).toFixed(2),
@@ -209,12 +235,44 @@ async function main() {
         gapsM: Math.round(bridgedM),
         maxSac,
         viaFerrata,
-        nearestPlace: place ? { name: place.name, place: place.place, km: +(place.d / 1000).toFixed(1) } : null,
+        nearestPlace: place,
       };
       done++;
     }
     console.log(`done (${done} ok, ${failed} without estimate so far)`);
     writeJson(p("data/routes", `${iso}.json`), out);
+  }
+  // Remote summits (Sarek, the Norwegian fells) can have no village in the tiles round them: fall back
+  // to the nearest village or town in any tile downloaded for the country.
+  const orphans = Object.values(out).filter((r) => r && !r.nearestPlace);
+  if (orphans.length) {
+    const all = [];
+    for (const f of fs.readdirSync(CACHE).filter((n) => n.endsWith(".json"))) {
+      for (const el of JSON.parse(fs.readFileSync(path.join(CACHE, f), "utf8")).elements ?? []) {
+        const t = el.tags ?? {};
+        const lat = el.lat ?? el.center?.lat, lon = el.lon ?? el.center?.lon;
+        if (t.name && ["city", "town", "village"].includes(t.place) && lat != null) all.push({ name: t.name, place: t.place, lat, lon });
+      }
+    }
+    // scripts/osm-places.py writes every settlement in the extract, hamlets included, for this case.
+    const placesFile = p("data/cache", `places-${iso}.json`);
+    if (fs.existsSync(placesFile)) all.push(...JSON.parse(fs.readFileSync(placesFile, "utf8")));
+    const coords = new Map(mountains.map((m) => [m.id, m]));
+    for (const [id, r] of Object.entries(out)) {
+      const m = coords.get(id);
+      if (!r || r.nearestPlace || !m || !all.length) continue;
+      let best = null, bd = Infinity;
+      // A village up to 1.5 times further away is preferred to a closer hamlet.
+      for (const q of all) {
+        const d = distM(q.lat, q.lon, m.lat, m.lon) * (q.place === "hamlet" ? 1.5 : 1);
+        if (d < bd) (bd = d), (best = q);
+      }
+      if (best && bd < 60000) {
+        const km = distM(best.lat, best.lon, m.lat, m.lon) / 1000;
+        r.nearestPlace = { name: best.name, place: best.place, km: +km.toFixed(1) };
+      }
+    }
+    console.log(`  nearest village for remote summits: ${orphans.filter((r) => r.nearestPlace).length} of ${orphans.length}`);
   }
   writeJson(p("data/routes", `${iso}.json`), out);
   console.log(`Wrote data/routes/${iso}.json: ${done} estimates, ${failed} without (no path within ${MAX_SNAP_M} m or no start found).`);

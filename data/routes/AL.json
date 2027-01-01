@@ -1,0 +1,2127 @@
+{
+  "_meta": {
+    "generated": "2027-01-01",
+    "method": "Cheapest route on OpenStreetMap paths (weighted for SAC grade) from the summit to the nearest road open to cars, lift station or railway station; out and back. Ascent from Copernicus DEM GLO-90 with the surveyed summit height.",
+    "attribution": "© OpenStreetMap contributors (ODbL); Copernicus DEM GLO-90 (© DLR, Airbus; EU/ESA)"
+  },
+  "AL-osm2590602216": {
+    "status": "ok",
+    "oneWayKm": 8.07,
+    "distanceKm": 16.1,
+    "ascentM": 1543,
+    "startElevationM": 1262,
+    "start": {
+      "kind": "road",
+      "name": "Rruga Tejes",
+      "parking": "",
+      "lat": 41.81407,
+      "lon": 20.48876
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Radomirë",
+      "place": "village",
+      "km": 0.4
+    }
+  },
+  "AL-osm10879709261": {
+    "status": "ok",
+    "oneWayKm": 13.15,
+    "distanceKm": 26.3,
+    "ascentM": 2362,
+    "startElevationM": 1262,
+    "start": {
+      "kind": "road",
+      "name": "Rruga Tejes",
+      "parking": "",
+      "lat": 41.81407,
+      "lon": 20.48876
+    },
+    "offPathM": 415,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Radomirë",
+      "place": "village",
+      "km": 0.4
+    }
+  },
+  "AL-osm11626809728": {
+    "status": "ok",
+    "oneWayKm": 16.61,
+    "distanceKm": 33.2,
+    "ascentM": 2510,
+    "startElevationM": 1484,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.87864,
+      "lon": 20.52163
+    },
+    "offPathM": 214,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Cajë",
+      "place": "village",
+      "km": 0.3
+    }
+  },
+  "AL-osm26863594": {
+    "status": "ok",
+    "oneWayKm": 6.02,
+    "distanceKm": 12,
+    "ascentM": 1584,
+    "startElevationM": 1226,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.41191,
+      "lon": 19.83199
+    },
+    "offPathM": 10,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Rragam",
+      "place": "village",
+      "km": 0.7
+    }
+  },
+  "AL-osm3946902154": {
+    "status": "ok",
+    "oneWayKm": 4.78,
+    "distanceKm": 9.6,
+    "ascentM": 1486,
+    "startElevationM": 1226,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.41191,
+      "lon": 19.83199
+    },
+    "offPathM": 598,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Rragam",
+      "place": "village",
+      "km": 0.7
+    }
+  },
+  "AL-osm4731983581": {
+    "status": "ok",
+    "oneWayKm": 3.36,
+    "distanceKm": 6.7,
+    "ascentM": 1393,
+    "startElevationM": 1164,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.42295,
+      "lon": 19.87897
+    },
+    "offPathM": 383,
+    "gapsM": 162,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Llomi",
+      "place": "village",
+      "km": 1.2
+    }
+  },
+  "AL-osm3642869135": {
+    "status": "ok",
+    "oneWayKm": 5.26,
+    "distanceKm": 10.5,
+    "ascentM": 1309,
+    "startElevationM": 1249,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.45841,
+      "lon": 19.85991
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Valbonë",
+      "place": "village",
+      "km": 2.8
+    }
+  },
+  "AL-osm3948868406": {
+    "status": "ok",
+    "oneWayKm": 7.35,
+    "distanceKm": 14.7,
+    "ascentM": 2143,
+    "startElevationM": 1226,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.41191,
+      "lon": 19.83199
+    },
+    "offPathM": 412,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Rragam",
+      "place": "village",
+      "km": 0.7
+    }
+  },
+  "AL-osm13050175111": {
+    "status": "ok",
+    "oneWayKm": 5,
+    "distanceKm": 10,
+    "ascentM": 1529,
+    "startElevationM": 991,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.45824,
+      "lon": 19.89706
+    },
+    "offPathM": 1143,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Valbonë",
+      "place": "village",
+      "km": 0.7
+    }
+  },
+  "AL-osm4729418090": {
+    "status": "ok",
+    "oneWayKm": 1.75,
+    "distanceKm": 3.5,
+    "ascentM": 1281,
+    "startElevationM": 1125,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.45403,
+      "lon": 19.8723
+    },
+    "offPathM": 1102,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Valbonë",
+      "place": "village",
+      "km": 1.7
+    }
+  },
+  "AL-osm26863063": {
+    "status": "ok",
+    "oneWayKm": 4.4,
+    "distanceKm": 8.8,
+    "ascentM": 1578,
+    "startElevationM": 1164,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.42295,
+      "lon": 19.87897
+    },
+    "offPathM": 44,
+    "gapsM": 162,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Llomi",
+      "place": "village",
+      "km": 1.2
+    }
+  },
+  "AL-osm4729418104": {
+    "status": "ok",
+    "oneWayKm": 6.87,
+    "distanceKm": 13.7,
+    "ascentM": 1999,
+    "startElevationM": 991,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.45824,
+      "lon": 19.89706
+    },
+    "offPathM": 880,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Valbonë",
+      "place": "village",
+      "km": 0.7
+    }
+  },
+  "AL-osm4731983598": {
+    "status": "ok",
+    "oneWayKm": 3.77,
+    "distanceKm": 7.5,
+    "ascentM": 1614,
+    "startElevationM": 1164,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.42295,
+      "lon": 19.87897
+    },
+    "offPathM": 2,
+    "gapsM": 162,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Llomi",
+      "place": "village",
+      "km": 1.2
+    }
+  },
+  "AL-osm5327013906": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Valbonë",
+      "place": "village",
+      "km": 2.6
+    }
+  },
+  "AL-osm4732089876": {
+    "status": "ok",
+    "oneWayKm": 0.23,
+    "distanceKm": 0.5,
+    "ascentM": 196,
+    "startElevationM": 2047,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.47824,
+      "lon": 19.98767
+    },
+    "offPathM": 232,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Çerem",
+      "place": "village",
+      "km": 2.9
+    }
+  },
+  "AL-osm3524513124": {
+    "status": "ok",
+    "oneWayKm": 1.27,
+    "distanceKm": 2.5,
+    "ascentM": 371,
+    "startElevationM": 1938,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.46077,
+      "lon": 19.98823
+    },
+    "offPathM": 4,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Dragobi",
+      "place": "village",
+      "km": 2.9
+    }
+  },
+  "AL-osm26863609": {
+    "status": "ok",
+    "oneWayKm": 2.6,
+    "distanceKm": 5.2,
+    "ascentM": 1677,
+    "startElevationM": 950,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.41716,
+      "lon": 19.75234
+    },
+    "offPathM": 569,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Theth",
+      "place": "village",
+      "km": 3.1
+    }
+  },
+  "AL-osm26863615": {
+    "status": "ok",
+    "oneWayKm": 8.82,
+    "distanceKm": 17.6,
+    "ascentM": 1789,
+    "startElevationM": 1356,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.53178,
+      "lon": 19.71884
+    },
+    "offPathM": 843,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Lepushë",
+      "place": "village",
+      "km": 1
+    }
+  },
+  "AL-osm4729503738": {
+    "status": "ok",
+    "oneWayKm": 10.35,
+    "distanceKm": 20.7,
+    "ascentM": 2504,
+    "startElevationM": 694,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.47727,
+      "lon": 19.69149
+    },
+    "offPathM": 870,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Nikç",
+      "place": "village",
+      "km": 0.5
+    }
+  },
+  "AL-osm3948858781": {
+    "status": "ok",
+    "oneWayKm": 10.42,
+    "distanceKm": 20.8,
+    "ascentM": 1798,
+    "startElevationM": 1356,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.53178,
+      "lon": 19.71884
+    },
+    "offPathM": 512,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Lepushë",
+      "place": "village",
+      "km": 1
+    }
+  },
+  "AL-osm12747666618": {
+    "status": "ok",
+    "oneWayKm": 2.96,
+    "distanceKm": 5.9,
+    "ascentM": 1640,
+    "startElevationM": 950,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.41716,
+      "lon": 19.75234
+    },
+    "offPathM": 1104,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Theth",
+      "place": "village",
+      "km": 3.1
+    }
+  },
+  "AL-osm3948868404": {
+    "status": "ok",
+    "oneWayKm": 9.68,
+    "distanceKm": 19.4,
+    "ascentM": 1757,
+    "startElevationM": 1356,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.53178,
+      "lon": 19.71884
+    },
+    "offPathM": 281,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Lepushë",
+      "place": "village",
+      "km": 1
+    }
+  },
+  "AL-osm4729503823": {
+    "status": "ok",
+    "oneWayKm": 7.57,
+    "distanceKm": 15.1,
+    "ascentM": 2031,
+    "startElevationM": 694,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.47727,
+      "lon": 19.69149
+    },
+    "offPathM": 793,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Nikç",
+      "place": "village",
+      "km": 0.5
+    }
+  },
+  "AL-osm3959653660": {
+    "status": "ok",
+    "oneWayKm": 9,
+    "distanceKm": 18,
+    "ascentM": 1959,
+    "startElevationM": 1249,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.45841,
+      "lon": 19.85991
+    },
+    "offPathM": 333,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Valbonë",
+      "place": "village",
+      "km": 2.8
+    }
+  },
+  "AL-osm4683690459": {
+    "status": "ok",
+    "oneWayKm": 4.15,
+    "distanceKm": 8.3,
+    "ascentM": 1369,
+    "startElevationM": 1226,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.41191,
+      "lon": 19.83199
+    },
+    "offPathM": 195,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Rragam",
+      "place": "village",
+      "km": 0.7
+    }
+  },
+  "AL-osm3642869315": {
+    "status": "ok",
+    "oneWayKm": 9.5,
+    "distanceKm": 19,
+    "ascentM": 2094,
+    "startElevationM": 1249,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.45841,
+      "lon": 19.85991
+    },
+    "offPathM": 1,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Valbonë",
+      "place": "village",
+      "km": 2.8
+    }
+  },
+  "AL-osm3959631560": {
+    "status": "ok",
+    "oneWayKm": 9.58,
+    "distanceKm": 19.2,
+    "ascentM": 2269,
+    "startElevationM": 863,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.4175,
+      "lon": 19.75995
+    },
+    "offPathM": 556,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Theth",
+      "place": "village",
+      "km": 2.8
+    }
+  },
+  "AL-osm11301870201": {
+    "status": "ok",
+    "oneWayKm": 5,
+    "distanceKm": 10,
+    "ascentM": 1363,
+    "startElevationM": 1149,
+    "start": {
+      "kind": "road",
+      "name": "Dolina Grebaje",
+      "parking": "",
+      "lat": 42.52152,
+      "lon": 19.78643
+    },
+    "offPathM": 8,
+    "gapsM": 0,
+    "maxSac": 6,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Dolja",
+      "place": "village",
+      "km": 4.5
+    }
+  },
+  "AL-osm3948831154": {
+    "status": "ok",
+    "oneWayKm": 4.45,
+    "distanceKm": 8.9,
+    "ascentM": 1649,
+    "startElevationM": 1149,
+    "start": {
+      "kind": "road",
+      "name": "Dolina Grebaje",
+      "parking": "",
+      "lat": 42.52152,
+      "lon": 19.78643
+    },
+    "offPathM": 413,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Dolja",
+      "place": "village",
+      "km": 4.5
+    }
+  },
+  "AL-osm3948858784": {
+    "status": "ok",
+    "oneWayKm": 5.36,
+    "distanceKm": 10.7,
+    "ascentM": 1400,
+    "startElevationM": 1149,
+    "start": {
+      "kind": "road",
+      "name": "Dolina Grebaje",
+      "parking": "",
+      "lat": 42.52152,
+      "lon": 19.78643
+    },
+    "offPathM": 519,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Dolja",
+      "place": "village",
+      "km": 4.5
+    }
+  },
+  "AL-osm4729503717": {
+    "status": "ok",
+    "oneWayKm": 3.59,
+    "distanceKm": 7.2,
+    "ascentM": 1858,
+    "startElevationM": 950,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.41716,
+      "lon": 19.75234
+    },
+    "offPathM": 583,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Theth",
+      "place": "village",
+      "km": 3.1
+    }
+  },
+  "AL-osm4729503825": {
+    "status": "ok",
+    "oneWayKm": 6.22,
+    "distanceKm": 12.4,
+    "ascentM": 1594,
+    "startElevationM": 863,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.4175,
+      "lon": 19.75995
+    },
+    "offPathM": 618,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Theth",
+      "place": "village",
+      "km": 2.8
+    }
+  },
+  "AL-osm2375564894": {
+    "status": "ok",
+    "oneWayKm": 7.28,
+    "distanceKm": 14.6,
+    "ascentM": 1935,
+    "startElevationM": 863,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.4175,
+      "lon": 19.75995
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Theth",
+      "place": "village",
+      "km": 2.8
+    }
+  },
+  "AL-osm4731983585": {
+    "status": "ok",
+    "oneWayKm": 3.24,
+    "distanceKm": 6.5,
+    "ascentM": 1518,
+    "startElevationM": 1097,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.4127,
+      "lon": 19.84668
+    },
+    "offPathM": 1389,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Rragam",
+      "place": "village",
+      "km": 0.5
+    }
+  },
+  "AL-osm4946199127": {
+    "status": "ok",
+    "oneWayKm": 5.04,
+    "distanceKm": 10.1,
+    "ascentM": 1552,
+    "startElevationM": 1097,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.4127,
+      "lon": 19.84668
+    },
+    "offPathM": 19,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Rragam",
+      "place": "village",
+      "km": 0.5
+    }
+  },
+  "AL-osm4729503684": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Lekaj",
+      "place": "village",
+      "km": 2.9
+    }
+  },
+  "AL-osm4732047516": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Qerec-Mulaj",
+      "place": "village",
+      "km": 4.6
+    }
+  },
+  "AL-osm4731983577": {
+    "status": "ok",
+    "oneWayKm": 6.78,
+    "distanceKm": 13.6,
+    "ascentM": 1971,
+    "startElevationM": 574,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.43263,
+      "lon": 19.97244
+    },
+    "offPathM": 1267,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Dragobi",
+      "place": "village",
+      "km": 1
+    }
+  },
+  "AL-osm305681514": {
+    "status": "ok",
+    "oneWayKm": 11.44,
+    "distanceKm": 22.9,
+    "ascentM": 1616,
+    "startElevationM": 1166,
+    "start": {
+      "kind": "road",
+      "name": "Rruga Kroi I Shoqerise",
+      "parking": "",
+      "lat": 40.33291,
+      "lon": 20.70884
+    },
+    "offPathM": 2,
+    "gapsM": 235,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Rehovë",
+      "place": "village",
+      "km": 0.1
+    }
+  },
+  "AL-osm356504956": {
+    "status": "ok",
+    "oneWayKm": 10.67,
+    "distanceKm": 21.3,
+    "ascentM": 1589,
+    "startElevationM": 1166,
+    "start": {
+      "kind": "road",
+      "name": "Rruga Kroi I Shoqerise",
+      "parking": "",
+      "lat": 40.33291,
+      "lon": 20.70884
+    },
+    "offPathM": 1419,
+    "gapsM": 235,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Rehovë",
+      "place": "village",
+      "km": 0.1
+    }
+  },
+  "AL-osm4729503736": {
+    "status": "ok",
+    "oneWayKm": 6,
+    "distanceKm": 12,
+    "ascentM": 1774,
+    "startElevationM": 1004,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.40177,
+      "lon": 19.65579
+    },
+    "offPathM": 481,
+    "gapsM": 0,
+    "maxSac": 6,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Bogë",
+      "place": "village",
+      "km": 1.1
+    }
+  },
+  "AL-osm26863635": {
+    "status": "ok",
+    "oneWayKm": 5.87,
+    "distanceKm": 11.7,
+    "ascentM": 1291,
+    "startElevationM": 1284,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.99477,
+      "lon": 20.50899
+    },
+    "offPathM": 115,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Breki",
+      "place": "village",
+      "km": 0.3
+    }
+  },
+  "AL-osm26863591": {
+    "status": "ok",
+    "oneWayKm": 9.24,
+    "distanceKm": 18.5,
+    "ascentM": 1695,
+    "startElevationM": 893,
+    "start": {
+      "kind": "road",
+      "name": "Rruga Poliçan - Skore - Sopik",
+      "parking": "",
+      "lat": 40.10825,
+      "lon": 20.38378
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Skore",
+      "place": "village",
+      "km": 1.4
+    }
+  },
+  "AL-osm2365600493": {
+    "status": "ok",
+    "oneWayKm": 6.29,
+    "distanceKm": 12.6,
+    "ascentM": 1616,
+    "startElevationM": 913,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.73465,
+      "lon": 20.12582
+    },
+    "offPathM": 1,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Dardhë",
+      "place": "village",
+      "km": 1
+    }
+  },
+  "AL-osm4732089157": {
+    "status": "ok",
+    "oneWayKm": 9.05,
+    "distanceKm": 18.1,
+    "ascentM": 1719,
+    "startElevationM": 946,
+    "start": {
+      "kind": "road",
+      "name": "Rruga Gosturan",
+      "parking": "",
+      "lat": 42.42211,
+      "lon": 20.12923
+    },
+    "offPathM": 114,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kovaç",
+      "place": "village",
+      "km": 1.4
+    }
+  },
+  "AL-osm4732089146": {
+    "status": "ok",
+    "oneWayKm": 4.34,
+    "distanceKm": 8.7,
+    "ascentM": 672,
+    "startElevationM": 2068,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.5018,
+      "lon": 20.08003
+    },
+    "offPathM": 94,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Zalli i Kuc",
+      "place": "village",
+      "km": 3.4
+    }
+  },
+  "AL-osm4732089137": {
+    "status": "ok",
+    "oneWayKm": 1.15,
+    "distanceKm": 2.3,
+    "ascentM": 846,
+    "startElevationM": 1179,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.47388,
+      "lon": 20.15153
+    },
+    "offPathM": 1154,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ujeza",
+      "place": "village",
+      "km": 2.4
+    }
+  },
+  "AL-osm4569318201": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Belë",
+      "place": "village",
+      "km": 3
+    }
+  },
+  "AL-osm2365600489": {
+    "status": "ok",
+    "oneWayKm": 0.02,
+    "distanceKm": 0,
+    "ascentM": 16,
+    "startElevationM": 2368,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.63617,
+      "lon": 20.16277
+    },
+    "offPathM": 7,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Luadh",
+      "place": "village",
+      "km": 3.6
+    }
+  },
+  "AL-osm5273510868": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Faqekuq",
+      "place": "village",
+      "km": 3
+    }
+  },
+  "AL-osm5271956364": {
+    "status": "ok",
+    "oneWayKm": 4.8,
+    "distanceKm": 9.6,
+    "ascentM": 1156,
+    "startElevationM": 1245,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.51026,
+      "lon": 20.39951
+    },
+    "offPathM": 1168,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Backë",
+      "place": "village",
+      "km": 0.3
+    }
+  },
+  "AL-osm5271956358": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Marjan",
+      "place": "village",
+      "km": 3.2
+    }
+  },
+  "AL-osm26863618": {
+    "status": "ok",
+    "oneWayKm": 7.14,
+    "distanceKm": 14.3,
+    "ascentM": 791,
+    "startElevationM": 1675,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.79054,
+      "lon": 20.51025
+    },
+    "offPathM": 540,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Mesmal",
+      "place": "village",
+      "km": 2.9
+    }
+  },
+  "AL-osm1878992818": {
+    "status": "ok",
+    "oneWayKm": 6.31,
+    "distanceKm": 12.6,
+    "ascentM": 970,
+    "startElevationM": 1043,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.76097,
+      "lon": 20.39178
+    },
+    "offPathM": 862,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Bicaj",
+      "place": "village",
+      "km": 0.3
+    }
+  },
+  "AL-osm696964994": {
+    "status": "ok",
+    "oneWayKm": 11.47,
+    "distanceKm": 22.9,
+    "ascentM": 1713,
+    "startElevationM": 1313,
+    "start": {
+      "kind": "road",
+      "name": "Ilnice",
+      "parking": "",
+      "lat": 41.65656,
+      "lon": 20.48724
+    },
+    "offPathM": 4,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ilnicë",
+      "place": "village",
+      "km": 0.3
+    }
+  },
+  "AL-osm11222197559": {
+    "status": "ok",
+    "oneWayKm": 7.54,
+    "distanceKm": 15.1,
+    "ascentM": 1382,
+    "startElevationM": 1187,
+    "start": {
+      "kind": "road",
+      "name": "Rruga Zagrad",
+      "parking": "",
+      "lat": 41.70253,
+      "lon": 20.50101
+    },
+    "offPathM": 4,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Zagrad",
+      "place": "village",
+      "km": 0.1
+    }
+  },
+  "AL-osm11222197558": {
+    "status": "ok",
+    "oneWayKm": 7.76,
+    "distanceKm": 15.5,
+    "ascentM": 1451,
+    "startElevationM": 1187,
+    "start": {
+      "kind": "road",
+      "name": "Rruga Zagrad",
+      "parking": "",
+      "lat": 41.70253,
+      "lon": 20.50101
+    },
+    "offPathM": 266,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Zagrad",
+      "place": "village",
+      "km": 0.1
+    }
+  },
+  "AL-osm5046248833": {
+    "status": "ok",
+    "oneWayKm": 9.58,
+    "distanceKm": 19.2,
+    "ascentM": 1148,
+    "startElevationM": 1484,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.87864,
+      "lon": 20.52163
+    },
+    "offPathM": 6,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Cajë",
+      "place": "village",
+      "km": 0.3
+    }
+  },
+  "AL-osm5387110181": {
+    "status": "ok",
+    "oneWayKm": 8.44,
+    "distanceKm": 16.9,
+    "ascentM": 760,
+    "startElevationM": 1498,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.87945,
+      "lon": 20.52546
+    },
+    "offPathM": 55,
+    "gapsM": 291,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Cajë",
+      "place": "village",
+      "km": 0.2
+    }
+  },
+  "AL-osm696964876": {
+    "status": "ok",
+    "oneWayKm": 16.61,
+    "distanceKm": 33.2,
+    "ascentM": 2056,
+    "startElevationM": 1313,
+    "start": {
+      "kind": "road",
+      "name": "Ilnice",
+      "parking": "",
+      "lat": 41.65656,
+      "lon": 20.48724
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ilnicë",
+      "place": "village",
+      "km": 0.3
+    }
+  },
+  "AL-osm26863608": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Bogë",
+      "place": "village",
+      "km": 3.4
+    }
+  },
+  "AL-osm4729503709": {
+    "status": "ok",
+    "oneWayKm": 4.04,
+    "distanceKm": 8.1,
+    "ascentM": 1236,
+    "startElevationM": 1107,
+    "start": {
+      "kind": "road",
+      "name": "SH21",
+      "parking": "",
+      "lat": 42.3975,
+      "lon": 19.68284
+    },
+    "offPathM": 1105,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Bogë",
+      "place": "village",
+      "km": 3.2
+    }
+  },
+  "AL-osm4730279839": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Plan",
+      "place": "village",
+      "km": 3
+    }
+  },
+  "AL-osm4732089845": {
+    "status": "ok",
+    "oneWayKm": 10.92,
+    "distanceKm": 21.8,
+    "ascentM": 1915,
+    "startElevationM": 946,
+    "start": {
+      "kind": "road",
+      "name": "Rruga Gosturan",
+      "parking": "",
+      "lat": 42.42211,
+      "lon": 20.12923
+    },
+    "offPathM": 563,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kovaç",
+      "place": "village",
+      "km": 1.4
+    }
+  },
+  "AL-osm4732089870": {
+    "status": "ok",
+    "oneWayKm": 0.38,
+    "distanceKm": 0.8,
+    "ascentM": 330,
+    "startElevationM": 1936,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.47336,
+      "lon": 20.00922
+    },
+    "offPathM": 380,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Çerem",
+      "place": "village",
+      "km": 4.6
+    }
+  },
+  "AL-osm4732089865": {
+    "status": "ok",
+    "oneWayKm": 1.71,
+    "distanceKm": 3.4,
+    "ascentM": 393,
+    "startElevationM": 1960,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.4598,
+      "lon": 20.016
+    },
+    "offPathM": 908,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Dragobi",
+      "place": "village",
+      "km": 3.8
+    }
+  },
+  "AL-osm26864333": {
+    "status": "ok",
+    "oneWayKm": 5.37,
+    "distanceKm": 10.7,
+    "ascentM": 1245,
+    "startElevationM": 1148,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.88311,
+      "lon": 20.79464
+    },
+    "offPathM": 285,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Peshkëpi",
+      "place": "village",
+      "km": 2.1
+    }
+  },
+  "AL-osm5297308165": {
+    "status": "ok",
+    "oneWayKm": 4.47,
+    "distanceKm": 8.9,
+    "ascentM": 1068,
+    "startElevationM": 1002,
+    "start": {
+      "kind": "road",
+      "name": "SH79",
+      "parking": "",
+      "lat": 40.803,
+      "lon": 20.90098
+    },
+    "offPathM": 736,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Diellas",
+      "place": "village",
+      "km": 0.8
+    }
+  },
+  "AL-osm5736388713": {
+    "status": "ok",
+    "oneWayKm": 4.45,
+    "distanceKm": 8.9,
+    "ascentM": 881,
+    "startElevationM": 2051,
+    "start": {
+      "kind": "road",
+      "name": "Hridsko jezero",
+      "parking": "",
+      "lat": 42.5687,
+      "lon": 20.03017
+    },
+    "offPathM": 276,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Dobërdol",
+      "place": "village",
+      "km": 3.9
+    }
+  },
+  "AL-osm3951457934": {
+    "status": "ok",
+    "oneWayKm": 0.17,
+    "distanceKm": 0.3,
+    "ascentM": 91,
+    "startElevationM": 2031,
+    "start": {
+      "kind": "road",
+      "name": "Çerem - Doberdol",
+      "parking": "",
+      "lat": 42.50637,
+      "lon": 20.00885
+    },
+    "offPathM": 70,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Çerem",
+      "place": "village",
+      "km": 4.1
+    }
+  },
+  "AL-osm5230729559": {
+    "status": "ok",
+    "oneWayKm": 7.2,
+    "distanceKm": 14.4,
+    "ascentM": 1376,
+    "startElevationM": 893,
+    "start": {
+      "kind": "road",
+      "name": "Rruga Poliçan - Skore - Sopik",
+      "parking": "",
+      "lat": 40.10825,
+      "lon": 20.38378
+    },
+    "offPathM": 1210,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Skore",
+      "place": "village",
+      "km": 1.4
+    }
+  },
+  "AL-osm26863613": {
+    "status": "ok",
+    "oneWayKm": 10.87,
+    "distanceKm": 21.7,
+    "ascentM": 1543,
+    "startElevationM": 1194,
+    "start": {
+      "kind": "road",
+      "name": "Rruga Qarrishtes",
+      "parking": "",
+      "lat": 41.22478,
+      "lon": 20.39263
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Librazhd Katund",
+      "place": "village",
+      "km": 2.9
+    }
+  },
+  "AL-osm698004658": {
+    "status": "ok",
+    "oneWayKm": 15.79,
+    "distanceKm": 31.6,
+    "ascentM": 1814,
+    "startElevationM": 1109,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.26044,
+      "lon": 20.4482
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Qarrishtë",
+      "place": "village",
+      "km": 1.6
+    }
+  },
+  "AL-osm9161427583": {
+    "status": "ok",
+    "oneWayKm": 14.39,
+    "distanceKm": 28.8,
+    "ascentM": 1715,
+    "startElevationM": 1109,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.26044,
+      "lon": 20.4482
+    },
+    "offPathM": 614,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Qarrishtë",
+      "place": "village",
+      "km": 1.6
+    }
+  },
+  "AL-osm26863588": {
+    "status": "ok",
+    "oneWayKm": 3.97,
+    "distanceKm": 7.9,
+    "ascentM": 964,
+    "startElevationM": 1573,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.70598,
+      "lon": 20.19609
+    },
+    "offPathM": 520,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Sinë e Sipërme",
+      "place": "village",
+      "km": 4.6
+    }
+  },
+  "AL-osm4730279825": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Gimaj",
+      "place": "village",
+      "km": 4
+    }
+  },
+  "AL-osm4729503771": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ndërlysaj",
+      "place": "village",
+      "km": 5.6
+    }
+  },
+  "AL-osm4729503753": {
+    "status": "ok",
+    "oneWayKm": 1.48,
+    "distanceKm": 3,
+    "ascentM": 518,
+    "startElevationM": 1703,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.38986,
+      "lon": 19.7264
+    },
+    "offPathM": 227,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Theth",
+      "place": "village",
+      "km": 4
+    }
+  },
+  "AL-osm4588355650": {
+    "status": "ok",
+    "oneWayKm": 9.42,
+    "distanceKm": 18.8,
+    "ascentM": 2044,
+    "startElevationM": 1138,
+    "start": {
+      "kind": "road",
+      "name": "Jošanica - Katun Mojanska rijeka",
+      "parking": "",
+      "lat": 42.66148,
+      "lon": 19.68532
+    },
+    "offPathM": 9,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Japan",
+      "place": "village",
+      "km": 4.2
+    }
+  },
+  "AL-osm4588355662": {
+    "status": "ok",
+    "oneWayKm": 5.02,
+    "distanceKm": 10,
+    "ascentM": 1245,
+    "startElevationM": 1138,
+    "start": {
+      "kind": "road",
+      "name": "Jošanica - Katun Mojanska rijeka",
+      "parking": "",
+      "lat": 42.66148,
+      "lon": 19.68532
+    },
+    "offPathM": 4,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Japan",
+      "place": "village",
+      "km": 4.2
+    }
+  },
+  "AL-osm3642084855": {
+    "status": "ok",
+    "oneWayKm": 2.53,
+    "distanceKm": 5.1,
+    "ascentM": 522,
+    "startElevationM": 1714,
+    "start": {
+      "kind": "road",
+      "name": "Stolak - Štavni do",
+      "parking": "",
+      "lat": 42.65288,
+      "lon": 19.75206
+    },
+    "offPathM": 500,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Stolak",
+      "place": "village",
+      "km": 4
+    }
+  },
+  "AL-osm3944101982": {
+    "status": "ok",
+    "oneWayKm": 5.43,
+    "distanceKm": 10.9,
+    "ascentM": 856,
+    "startElevationM": 1356,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.49815,
+      "lon": 19.93634
+    },
+    "offPathM": 227,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Çerem",
+      "place": "village",
+      "km": 2.1
+    }
+  },
+  "AL-osm3921620256": {
+    "status": "ok",
+    "oneWayKm": 4.57,
+    "distanceKm": 9.1,
+    "ascentM": 1036,
+    "startElevationM": 1313,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.53611,
+      "lon": 19.72814
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Lepushë",
+      "place": "village",
+      "km": 0.9
+    }
+  },
+  "AL-osm5157105256": {
+    "status": "ok",
+    "oneWayKm": 3.74,
+    "distanceKm": 7.5,
+    "ascentM": 757,
+    "startElevationM": 1317,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.52692,
+      "lon": 19.73342
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Lepushë",
+      "place": "village",
+      "km": 0.3
+    }
+  },
+  "AL-osm702868839": {
+    "status": "ok",
+    "oneWayKm": 5.6,
+    "distanceKm": 11.2,
+    "ascentM": 739,
+    "startElevationM": 1435,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.95496,
+      "lon": 20.57068
+    },
+    "offPathM": 151,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Turaj",
+      "place": "village",
+      "km": 2.2
+    }
+  },
+  "AL-osm26863610": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Koritë",
+      "place": "village",
+      "km": 3.3
+    }
+  },
+  "AL-osm26863600": {
+    "status": "ok",
+    "oneWayKm": 7.56,
+    "distanceKm": 15.1,
+    "ascentM": 1475,
+    "startElevationM": 714,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.10566,
+      "lon": 20.22753
+    },
+    "offPathM": 559,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Saraqinisht",
+      "place": "village",
+      "km": 0.3
+    }
+  },
+  "AL-osm26863595": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Elez",
+      "place": "village",
+      "km": 4.3
+    }
+  },
+  "AL-osm26863599": {
+    "status": "ok",
+    "oneWayKm": 1.05,
+    "distanceKm": 2.1,
+    "ascentM": 393,
+    "startElevationM": 1726,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.78685,
+      "lon": 20.19388
+    },
+    "offPathM": 989,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Borie-Lurë",
+      "place": "village",
+      "km": 2.5
+    }
+  },
+  "AL-osm694543502": {
+    "status": "ok",
+    "oneWayKm": 8.76,
+    "distanceKm": 17.5,
+    "ascentM": 1349,
+    "startElevationM": 856,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.50612,
+      "lon": 20.21009
+    },
+    "offPathM": 617,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Vajkal",
+      "place": "village",
+      "km": 0.6
+    }
+  },
+  "AL-osm4155027827": {
+    "status": "ok",
+    "oneWayKm": 2.99,
+    "distanceKm": 6,
+    "ascentM": 747,
+    "startElevationM": 1402,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.5678,
+      "lon": 19.59241
+    },
+    "offPathM": 594,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Selcë",
+      "place": "village",
+      "km": 6.4
+    }
+  },
+  "AL-osm4590065763": {
+    "status": "ok",
+    "oneWayKm": 3.85,
+    "distanceKm": 7.7,
+    "ascentM": 1232,
+    "startElevationM": 852,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.49264,
+      "lon": 19.64289
+    },
+    "offPathM": 802,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Vukël",
+      "place": "village",
+      "km": 0.8
+    }
+  },
+  "AL-osm9161445400": {
+    "status": "ok",
+    "oneWayKm": 4.01,
+    "distanceKm": 8,
+    "ascentM": 699,
+    "startElevationM": 1406,
+    "start": {
+      "kind": "road",
+      "name": "R2241",
+      "parking": "",
+      "lat": 41.32718,
+      "lon": 20.50263
+    },
+    "offPathM": 316,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Steblevë",
+      "place": "village",
+      "km": 2.8
+    }
+  },
+  "AL-osm4730278585": {
+    "status": "ok",
+    "oneWayKm": 6.07,
+    "distanceKm": 12.1,
+    "ascentM": 1249,
+    "startElevationM": 992,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.31151,
+      "lon": 19.89281
+    },
+    "offPathM": 833,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Peraj",
+      "place": "village",
+      "km": 2.7
+    }
+  },
+  "AL-osm26863625": {
+    "status": "ok",
+    "oneWayKm": 7.09,
+    "distanceKm": 14.2,
+    "ascentM": 1494,
+    "startElevationM": 1044,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.1969,
+      "lon": 19.59694
+    },
+    "offPathM": 19,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Palasë",
+      "place": "village",
+      "km": 4.1
+    }
+  },
+  "AL-osm5304403912": {
+    "status": "ok",
+    "oneWayKm": 5.69,
+    "distanceKm": 11.4,
+    "ascentM": 950,
+    "startElevationM": 1216,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.22377,
+      "lon": 20.67546
+    },
+    "offPathM": 1266,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Gërmenj",
+      "place": "village",
+      "km": 0.1
+    }
+  },
+  "AL-osm2806078758": {
+    "status": "ok",
+    "oneWayKm": 10.33,
+    "distanceKm": 20.7,
+    "ascentM": 923,
+    "startElevationM": 1261,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.43496,
+      "lon": 20.72492
+    },
+    "offPathM": 432,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Butkë",
+      "place": "village",
+      "km": 0.2
+    }
+  },
+  "AL-osm5297308155": {
+    "status": "ok",
+    "oneWayKm": 6.95,
+    "distanceKm": 13.9,
+    "ascentM": 1205,
+    "startElevationM": 823,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.77096,
+      "lon": 20.82192
+    },
+    "offPathM": 793,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Bregas",
+      "place": "village",
+      "km": 1.2
+    }
+  },
+  "AL-osm4735802264": {
+    "status": "ok",
+    "oneWayKm": 3.29,
+    "distanceKm": 6.6,
+    "ascentM": 974,
+    "startElevationM": 1044,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.1969,
+      "lon": 19.59694
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Palasë",
+      "place": "village",
+      "km": 4.1
+    }
+  },
+  "AL-osm5271956347": {
+    "status": "ok",
+    "oneWayKm": 0.63,
+    "distanceKm": 1.3,
+    "ascentM": 341,
+    "startElevationM": 1664,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.63711,
+      "lon": 20.40978
+    },
+    "offPathM": 625,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Mazrek",
+      "place": "village",
+      "km": 3.2
+    }
+  }
+}

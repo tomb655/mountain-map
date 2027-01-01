@@ -1,0 +1,21 @@
+{
+  "_comment": "OSM peaks have no curated hill page, so the source page is the OSM node. ČHMÚ publishes Czech forecasts; the Horská služba (mountain rescue) publishes avalanche forecasts.",
+  "sourcePage": {
+    "label": "OpenStreetMap peak",
+    "urlTemplate": "https://www.openstreetmap.org/node/{osmNodeId}"
+  },
+  "weatherAreas": {
+    "chmi": {
+      "label": "ČHMÚ forecast",
+      "url": "https://www.chmi.cz/"
+    },
+    "hs": {
+      "label": "Horská služba (mountain rescue)",
+      "url": "https://www.horska-sluzba.cz/"
+    }
+  },
+  "weatherDefault": [
+    "chmi",
+    "hs"
+  ]
+}

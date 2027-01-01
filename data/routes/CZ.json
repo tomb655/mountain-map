@@ -1,0 +1,858 @@
+{
+  "_meta": {
+    "generated": "2027-01-01",
+    "method": "Cheapest route on OpenStreetMap paths (weighted for SAC grade) from the summit to the nearest road open to cars, lift station or railway station; out and back. Ascent from Copernicus DEM GLO-90 with the surveyed summit height.",
+    "attribution": "© OpenStreetMap contributors (ODbL); Copernicus DEM GLO-90 (© DLR, Airbus; EU/ESA)"
+  },
+  "CZ-osm1850303773": {
+    "status": "ok",
+    "oneWayKm": 4.84,
+    "distanceKm": 9.7,
+    "ascentM": 589,
+    "startElevationM": 1071,
+    "start": {
+      "kind": "lift",
+      "name": "Portášovy boudy",
+      "parking": "",
+      "lat": 50.70308,
+      "lon": 15.7702
+    },
+    "offPathM": 11,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Pec pod Sněžkou",
+      "place": "town",
+      "km": 2.8
+    }
+  },
+  "CZ-osm292521318": {
+    "status": "ok",
+    "oneWayKm": 2.38,
+    "distanceKm": 4.8,
+    "ascentM": 315,
+    "startElevationM": 969,
+    "start": {
+      "kind": "road",
+      "name": "252",
+      "parking": "",
+      "lat": 50.73806,
+      "lon": 15.80161
+    },
+    "offPathM": 8,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Horní Malá Úpa",
+      "place": "village",
+      "km": 1.6
+    }
+  },
+  "CZ-osm343643864": {
+    "status": "ok",
+    "oneWayKm": 1.19,
+    "distanceKm": 2.4,
+    "ascentM": 136,
+    "startElevationM": 1420,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 50.7195,
+      "lon": 15.68444
+    },
+    "offPathM": 417,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Pec pod Sněžkou",
+      "place": "town",
+      "km": 4.5
+    }
+  },
+  "CZ-osm4026496252": {
+    "status": "ok",
+    "oneWayKm": 2.3,
+    "distanceKm": 4.6,
+    "ascentM": 284,
+    "startElevationM": 1262,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 50.77194,
+      "lon": 15.57572
+    },
+    "offPathM": 162,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Horní Mísečky",
+      "place": "village",
+      "km": 4
+    }
+  },
+  "CZ-osm26864355": {
+    "status": "ok",
+    "oneWayKm": 0.03,
+    "distanceKm": 0.1,
+    "ascentM": 13,
+    "startElevationM": 1478,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 50.08347,
+      "lon": 17.23076
+    },
+    "offPathM": 27,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Bělá pod Pradědem",
+      "place": "village",
+      "km": 5.5
+    }
+  },
+  "CZ-osm614916291": {
+    "status": "ok",
+    "oneWayKm": 1.72,
+    "distanceKm": 3.4,
+    "ascentM": 159,
+    "startElevationM": 1302,
+    "start": {
+      "kind": "road",
+      "name": "Hotel VZ OVČÁRNA",
+      "parking": "Hotel VZ OVČÁRNA",
+      "lat": 50.07061,
+      "lon": 17.23966
+    },
+    "offPathM": 137,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Karlova Studánka",
+      "place": "village",
+      "km": 4.8
+    }
+  },
+  "CZ-osm325789840": {
+    "status": "ok",
+    "oneWayKm": 3.88,
+    "distanceKm": 7.8,
+    "ascentM": 438,
+    "startElevationM": 1058,
+    "start": {
+      "kind": "lift",
+      "name": "Černava",
+      "parking": "",
+      "lat": 50.18126,
+      "lon": 17.08008
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ostružná",
+      "place": "village",
+      "km": 2.1
+    }
+  },
+  "CZ-osm4202684106": {
+    "status": "ok",
+    "oneWayKm": 2.97,
+    "distanceKm": 5.9,
+    "ascentM": 314,
+    "startElevationM": 1019,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 50.12581,
+      "lon": 17.1531
+    },
+    "offPathM": 80,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kouty nad Desnou",
+      "place": "village",
+      "km": 3.8
+    }
+  },
+  "CZ-osm26863429": {
+    "status": "ok",
+    "oneWayKm": 4.21,
+    "distanceKm": 8.4,
+    "ascentM": 550,
+    "startElevationM": 867,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 50.1939,
+      "lon": 16.886
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Nová Seninka",
+      "place": "village",
+      "km": 1.8
+    }
+  },
+  "CZ-osm8002871958": {
+    "status": "ok",
+    "oneWayKm": 3.62,
+    "distanceKm": 7.2,
+    "ascentM": 492,
+    "startElevationM": 924,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 48.75718,
+      "lon": 13.8277
+    },
+    "offPathM": 4,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Haidmühle",
+      "place": "village",
+      "km": 8.4
+    }
+  },
+  "CZ-osm577336416": {
+    "status": "ok",
+    "oneWayKm": 5.54,
+    "distanceKm": 11.1,
+    "ascentM": 625,
+    "startElevationM": 1121,
+    "start": {
+      "kind": "road",
+      "name": "Waldhausreibe",
+      "parking": "Waldhausreibe",
+      "lat": 48.92967,
+      "lon": 13.49209
+    },
+    "offPathM": 488,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Modrava",
+      "place": "village",
+      "km": 10.5
+    }
+  },
+  "CZ-osm357913555": {
+    "status": "ok",
+    "oneWayKm": 1.17,
+    "distanceKm": 2.3,
+    "ascentM": 114,
+    "startElevationM": 1188,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 48.97794,
+      "lon": 13.59082
+    },
+    "offPathM": 6,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Františkov",
+      "place": "village",
+      "km": 3.3
+    }
+  },
+  "CZ-osm283601695": {
+    "status": "ok",
+    "oneWayKm": 3.91,
+    "distanceKm": 7.8,
+    "ascentM": 355,
+    "startElevationM": 1003,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 48.98508,
+      "lon": 13.77266
+    },
+    "offPathM": 7,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kubova Huť",
+      "place": "village",
+      "km": 0.2
+    }
+  },
+  "CZ-osm576602744": {
+    "status": "ok",
+    "oneWayKm": 3.13,
+    "distanceKm": 6.3,
+    "ascentM": 423,
+    "startElevationM": 842,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 48.95492,
+      "lon": 13.82707
+    },
+    "offPathM": 32,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Zátoň",
+      "place": "village",
+      "km": 2.4
+    }
+  },
+  "CZ-osm344120503": {
+    "status": "ok",
+    "oneWayKm": 0.22,
+    "distanceKm": 0.4,
+    "ascentM": 36,
+    "startElevationM": 1318,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 50.07045,
+      "lon": 17.15381
+    },
+    "offPathM": 6,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kouty nad Desnou",
+      "place": "village",
+      "km": 4.3
+    }
+  },
+  "CZ-osm576699851": {
+    "status": "ok",
+    "oneWayKm": 3.77,
+    "distanceKm": 7.5,
+    "ascentM": 559,
+    "startElevationM": 871,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 49.16477,
+      "lon": 13.22117
+    },
+    "offPathM": 298,
+    "gapsM": 145,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Špičák",
+      "place": "village",
+      "km": 0.8
+    }
+  },
+  "CZ-osm1401427466": {
+    "status": "ok",
+    "oneWayKm": 6.49,
+    "distanceKm": 13,
+    "ascentM": 641,
+    "startElevationM": 717,
+    "start": {
+      "kind": "road",
+      "name": "Hotelparkplatz",
+      "parking": "Hotelparkplatz",
+      "lat": 49.09728,
+      "lon": 13.24512
+    },
+    "offPathM": 60,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Alžbětín",
+      "place": "village",
+      "km": 3.9
+    }
+  },
+  "CZ-osm9350086945": {
+    "status": "ok",
+    "oneWayKm": 5.79,
+    "distanceKm": 11.6,
+    "ascentM": 411,
+    "startElevationM": 947,
+    "start": {
+      "kind": "road",
+      "name": "P1",
+      "parking": "P1",
+      "lat": 49.10552,
+      "lon": 13.37293
+    },
+    "offPathM": 245,
+    "gapsM": 518,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Prášily",
+      "place": "village",
+      "km": 0.4
+    }
+  },
+  "CZ-osm656536645": {
+    "status": "ok",
+    "oneWayKm": 3.28,
+    "distanceKm": 6.6,
+    "ascentM": 353,
+    "startElevationM": 980,
+    "start": {
+      "kind": "road",
+      "name": "Parkplatz Hochficht",
+      "parking": "Parkplatz Hochficht",
+      "lat": 48.73743,
+      "lon": 13.89662
+    },
+    "offPathM": 30,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Láz",
+      "place": "village",
+      "km": 5.6
+    }
+  },
+  "CZ-osm26863579": {
+    "status": "ok",
+    "oneWayKm": 0.04,
+    "distanceKm": 0.1,
+    "ascentM": 40,
+    "startElevationM": 1310,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 49.5459,
+      "lon": 18.44774
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ostravice",
+      "place": "village",
+      "km": 4
+    }
+  },
+  "CZ-osm2683129601": {
+    "status": "ok",
+    "oneWayKm": 3.32,
+    "distanceKm": 6.6,
+    "ascentM": 540,
+    "startElevationM": 781,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 50.16549,
+      "lon": 16.89364
+    },
+    "offPathM": 8,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Hynčice pod Sušinou",
+      "place": "village",
+      "km": 0.9
+    }
+  },
+  "CZ-osm283596131": {
+    "status": "ok",
+    "oneWayKm": 6.3,
+    "distanceKm": 12.6,
+    "ascentM": 469,
+    "startElevationM": 887,
+    "start": {
+      "kind": "road",
+      "name": "16911",
+      "parking": "",
+      "lat": 49.10324,
+      "lon": 13.39449
+    },
+    "offPathM": 5,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Prášily",
+      "place": "village",
+      "km": 1.2
+    }
+  },
+  "CZ-osm343645888": {
+    "status": "ok",
+    "oneWayKm": 0.53,
+    "distanceKm": 1.1,
+    "ascentM": 9,
+    "startElevationM": 1286,
+    "start": {
+      "kind": "road",
+      "name": "Horská",
+      "parking": "",
+      "lat": 50.65161,
+      "lon": 15.74866
+    },
+    "offPathM": 20,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Janské Lázně",
+      "place": "town",
+      "km": 3.3
+    }
+  },
+  "CZ-osm3588572929": {
+    "status": "ok",
+    "oneWayKm": 3.37,
+    "distanceKm": 6.7,
+    "ascentM": 336,
+    "startElevationM": 952,
+    "start": {
+      "kind": "road",
+      "name": "190",
+      "parking": "",
+      "lat": 49.1549,
+      "lon": 13.30004
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Železná Ruda",
+      "place": "town",
+      "km": 5.1
+    }
+  },
+  "CZ-osm96428403": {
+    "status": "ok",
+    "oneWayKm": 2.2,
+    "distanceKm": 4.4,
+    "ascentM": 373,
+    "startElevationM": 939,
+    "start": {
+      "kind": "road",
+      "name": "Wanderparkplatz Osser-Sattel",
+      "parking": "Wanderparkplatz Osser-Sattel",
+      "lat": 49.20771,
+      "lon": 13.08761
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Hamry",
+      "place": "village",
+      "km": 5.3
+    }
+  },
+  "CZ-osm26864720": {
+    "status": "ok",
+    "oneWayKm": 3.75,
+    "distanceKm": 7.5,
+    "ascentM": 663,
+    "startElevationM": 677,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 49.52546,
+      "lon": 18.36436
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ostravice",
+      "place": "village",
+      "km": 2.5
+    }
+  },
+  "CZ-osm1362736189": {
+    "status": "ok",
+    "oneWayKm": 3.35,
+    "distanceKm": 6.7,
+    "ascentM": 657,
+    "startElevationM": 601,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 49.51968,
+      "lon": 18.30971
+    },
+    "offPathM": 254,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kunčice pod Ondřejníkem",
+      "place": "village",
+      "km": 3.6
+    }
+  },
+  "CZ-osm576602735": {
+    "status": "ok",
+    "oneWayKm": 1.94,
+    "distanceKm": 3.9,
+    "ascentM": 162,
+    "startElevationM": 1092,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 49.04719,
+      "lon": 13.54949
+    },
+    "offPathM": 12,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Horská Kvilda",
+      "place": "village",
+      "km": 1.3
+    }
+  },
+  "CZ-osm26863386": {
+    "status": "ok",
+    "oneWayKm": 0.03,
+    "distanceKm": 0.1,
+    "ascentM": 0,
+    "startElevationM": 1242,
+    "start": {
+      "kind": "road",
+      "name": "Klínovec",
+      "parking": "",
+      "lat": 50.39644,
+      "lon": 12.96798
+    },
+    "offPathM": 26,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kurort Oberwiesenthal",
+      "place": "town",
+      "km": 2.6
+    }
+  },
+  "CZ-osm576717515": {
+    "status": "ok",
+    "oneWayKm": 5.01,
+    "distanceKm": 10,
+    "ascentM": 432,
+    "startElevationM": 822,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 48.82906,
+      "lon": 13.98529
+    },
+    "offPathM": 29,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Želnava",
+      "place": "village",
+      "km": 2.4
+    }
+  },
+  "CZ-osm577323242": {
+    "status": "ok",
+    "oneWayKm": 4.8,
+    "distanceKm": 9.6,
+    "ascentM": 388,
+    "startElevationM": 829,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 48.78883,
+      "lon": 14.04524
+    },
+    "offPathM": 24,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Hodňov",
+      "place": "village",
+      "km": 2.3
+    }
+  },
+  "CZ-osm3838530045": {
+    "status": "ok",
+    "oneWayKm": 6.04,
+    "distanceKm": 12.1,
+    "ascentM": 581,
+    "startElevationM": 712,
+    "start": {
+      "kind": "road",
+      "name": "3696",
+      "parking": "",
+      "lat": 50.11361,
+      "lon": 17.04637
+    },
+    "offPathM": 153,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Nové Losiny",
+      "place": "village",
+      "km": 1.8
+    }
+  },
+  "CZ-osm568265878": {
+    "status": "ok",
+    "oneWayKm": 2.54,
+    "distanceKm": 5.1,
+    "ascentM": 350,
+    "startElevationM": 939,
+    "start": {
+      "kind": "road",
+      "name": "190",
+      "parking": "",
+      "lat": 49.1954,
+      "lon": 13.23294
+    },
+    "offPathM": 23,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Hojsova Stráž",
+      "place": "village",
+      "km": 3.1
+    }
+  },
+  "CZ-osm357866488": {
+    "status": "ok",
+    "oneWayKm": 1.24,
+    "distanceKm": 2.5,
+    "ascentM": 73,
+    "startElevationM": 1152,
+    "start": {
+      "kind": "road",
+      "name": "Pod Přilbou - zaparkuj a jdi dál",
+      "parking": "Pod Přilbou - zaparkuj a jdi dál",
+      "lat": 49.05067,
+      "lon": 13.61967
+    },
+    "offPathM": 123,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Nové Hutě",
+      "place": "village",
+      "km": 2.3
+    }
+  },
+  "CZ-osm1902833715": {
+    "status": "ok",
+    "oneWayKm": 4.78,
+    "distanceKm": 9.6,
+    "ascentM": 558,
+    "startElevationM": 658,
+    "start": {
+      "kind": "road",
+      "name": "Suchohorská cesta",
+      "parking": "",
+      "lat": 50.15303,
+      "lon": 17.36161
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Železná",
+      "place": "village",
+      "km": 2.8
+    }
+  },
+  "CZ-osm3157091063": {
+    "status": "ok",
+    "oneWayKm": 5.95,
+    "distanceKm": 11.9,
+    "ascentM": 627,
+    "startElevationM": 593,
+    "start": {
+      "kind": "road",
+      "name": "450",
+      "parking": "",
+      "lat": 50.14666,
+      "lon": 17.2066
+    },
+    "offPathM": 129,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Bělá pod Pradědem",
+      "place": "village",
+      "km": 1.8
+    }
+  },
+  "CZ-osm11618346097": {
+    "status": "ok",
+    "oneWayKm": 2.82,
+    "distanceKm": 5.6,
+    "ascentM": 319,
+    "startElevationM": 901,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 49.55784,
+      "lon": 18.53629
+    },
+    "offPathM": 39,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Morávka",
+      "place": "village",
+      "km": 4.3
+    }
+  }
+}

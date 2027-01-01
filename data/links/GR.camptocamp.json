@@ -1,0 +1,411 @@
+{
+ "_meta": {
+  "source": "Camptocamp.org (CC BY-SA)",
+  "generated": "2027-01-01"
+ },
+ "GR-osm354099249": {
+  "waypoint": 308404,
+  "url": "https://www.camptocamp.org/waypoints/308404",
+  "matchedBy": "name",
+  "offsetM": 6,
+  "routes": [
+   {
+    "id": 990004,
+    "title": "versant E par le plateau des Muses",
+    "titlePrefix": "Mytikas",
+    "lang": "fr",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 2100,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 375111,
+    "title": "Aller-retour au Mont Olympe, depuis Kalivia Kokinoplou",
+    "titlePrefix": "Traversée du Massif de l'Olympe",
+    "lang": "fr",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1700,
+    "days": [
+     "3"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 47743,
+    "title": "Megali Gourna >> Mytikas >> Skolio >> Megali Gourna",
+    "titlePrefix": "Mytikas",
+    "lang": "fr",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 600,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "GR-osm26864716": {
+  "waypoint": 37762,
+  "url": "https://www.camptocamp.org/waypoints/37762",
+  "matchedBy": "name",
+  "offsetM": 8,
+  "routes": [
+   {
+    "id": 45759,
+    "title": "depuis Palioselli",
+    "titlePrefix": "Smolikas",
+    "lang": "fr",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1300,
+    "days": [
+     "2"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "GR-osm305681514": {
+  "waypoint": 1001585,
+  "url": "https://www.camptocamp.org/waypoints/1001585",
+  "matchedBy": "position",
+  "offsetM": 15,
+  "routes": []
+ },
+ "GR-osm26864140": {
+  "waypoint": 989669,
+  "url": "https://www.camptocamp.org/waypoints/989669",
+  "matchedBy": "position",
+  "offsetM": 8,
+  "routes": [
+   {
+    "id": 989729,
+    "title": "Voie normale depuis Kaloskopi",
+    "titlePrefix": "Giona - La Pyramide",
+    "lang": "fr",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1600,
+    "days": [],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GR-osm305712711": {
+  "waypoint": 37764,
+  "url": "https://www.camptocamp.org/waypoints/37764",
+  "matchedBy": "name",
+  "offsetM": 52,
+  "routes": [
+   {
+    "id": 1437010,
+    "title": "Depuis Mikro Papigko via l'Astraka Refuge",
+    "titlePrefix": "Gamila",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1860,
+    "days": [
+     "2",
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 1364401,
+    "title": "Trek des Zagori",
+    "titlePrefix": "Gamila",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 45761,
+    "title": "Du Col de Vradeto",
+    "titlePrefix": "Gamila",
+    "lang": "fr",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 2100,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GR-osm26865029": {
+  "waypoint": 989672,
+  "url": "https://www.camptocamp.org/waypoints/989672",
+  "matchedBy": "position",
+  "offsetM": 187,
+  "routes": [
+   {
+    "id": 989740,
+    "title": "Voie normale depuis Athanasios Diakos",
+    "titlePrefix": "Vardousia",
+    "lang": "fr",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1400,
+    "days": [],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GR-osm286460323": {
+  "waypoint": 1436923,
+  "url": "https://www.camptocamp.org/waypoints/1436923",
+  "matchedBy": "name",
+  "offsetM": 19,
+  "routes": [
+   {
+    "id": 1885839,
+    "title": "Crème Brutalée",
+    "titlePrefix": "Astraka",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 1436979,
+    "title": "Traversée E-W depuis Mikro Papigko via l'Astraka Refuge",
+    "titlePrefix": "Astraka",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1630,
+    "days": [
+     "2",
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "GR-osm26863541": {
+  "waypoint": 989670,
+  "url": "https://www.camptocamp.org/waypoints/989670",
+  "matchedBy": "position",
+  "offsetM": 40,
+  "routes": [
+   {
+    "id": 989734,
+    "title": "Boucle depuis Kellaria",
+    "titlePrefix": "Parnassos - Liakoura",
+    "lang": "fr",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1500,
+    "days": [],
+    "quality": "draft"
+   }
+  ]
+ },
+ "GR-osm26863232": {
+  "waypoint": 241407,
+  "url": "https://www.camptocamp.org/waypoints/241407",
+  "matchedBy": "position",
+  "offsetM": 46,
+  "routes": [
+   {
+    "id": 1419463,
+    "title": "depuis le refuge de Mygerou",
+    "titlePrefix": "Mont Ida / Mont Psiloritis / Ψηλορείτης",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 874,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 675791,
+    "title": "Depuis le plateau Nida",
+    "titlePrefix": "Mont Ida / Mont Psiloritis / Ψηλορείτης",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1200,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 353979,
+    "title": "Par le refuge Toubotos",
+    "titlePrefix": "Mont Ida / Mont Psiloritis / Ψηλορείτης",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 2000,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "GR-osm26863295": {
+  "waypoint": 37765,
+  "url": "https://www.camptocamp.org/waypoints/37765",
+  "matchedBy": "name",
+  "offsetM": 679,
+  "routes": [
+   {
+    "id": 45762,
+    "title": "De Matsouki",
+    "titlePrefix": "Kakarditsa",
+    "lang": "fr",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1500,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "GR-osm26864359": {
+  "waypoint": 1472557,
+  "url": "https://www.camptocamp.org/waypoints/1472557",
+  "matchedBy": "position",
+  "offsetM": 3,
+  "routes": [
+   {
+    "id": 1472562,
+    "title": "voie normale depuis la fontaine de Manganiari",
+    "titlePrefix": "Taygete - Profiti Ilias",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1450,
+    "days": [],
+    "quality": "fine"
+   }
+  ]
+ },
+ "GR-osm26862783": {
+  "waypoint": 571944,
+  "url": "https://www.camptocamp.org/waypoints/571944",
+  "matchedBy": "name",
+  "offsetM": 59,
+  "routes": [
+   {
+    "id": 571950,
+    "title": "depuis la chapelle de Limnakarou (voie normale)",
+    "titlePrefix": "Spathi",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1050,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "GR-osm26862510": {
+  "waypoint": 1811754,
+  "url": "https://www.camptocamp.org/waypoints/1811754",
+  "matchedBy": "position",
+  "offsetM": 12,
+  "routes": []
+ },
+ "GR-osm1969931435": {
+  "waypoint": 1002124,
+  "url": "https://www.camptocamp.org/waypoints/1002124",
+  "matchedBy": "position",
+  "offsetM": 31,
+  "routes": []
+ }
+}

@@ -1,0 +1,1479 @@
+{
+  "_meta": {
+    "generated": "2027-01-01",
+    "method": "Cheapest route on OpenStreetMap paths (weighted for SAC grade) from the summit to the nearest road open to cars, lift station or railway station; out and back. Ascent from Copernicus DEM GLO-90 with the surveyed summit height.",
+    "attribution": "© OpenStreetMap contributors (ODbL); Copernicus DEM GLO-90 (© DLR, Airbus; EU/ESA)"
+  },
+  "SK-osm26862937": {
+    "status": "ok",
+    "oneWayKm": 3.82,
+    "distanceKm": 7.6,
+    "ascentM": 1031,
+    "startElevationM": 1670,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 49.15601,
+      "lon": 20.15689
+    },
+    "offPathM": 1,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Vysoké Tatry",
+      "place": "town",
+      "km": 4.9
+    }
+  },
+  "SK-osm380717332": {
+    "status": "ok",
+    "oneWayKm": 9.03,
+    "distanceKm": 18.1,
+    "ascentM": 1497,
+    "startElevationM": 1279,
+    "start": {
+      "kind": "rail",
+      "name": "Hrebienok",
+      "parking": "",
+      "lat": 49.15808,
+      "lon": 20.22457
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Vysoké Tatry",
+      "place": "town",
+      "km": 2.6
+    }
+  },
+  "SK-osm385118677": {
+    "status": "ok",
+    "oneWayKm": 5.15,
+    "distanceKm": 10.3,
+    "ascentM": 952,
+    "startElevationM": 1669,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 49.15632,
+      "lon": 20.15644
+    },
+    "offPathM": 629,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Vysoké Tatry",
+      "place": "town",
+      "km": 5
+    }
+  },
+  "SK-osm385125633": {
+    "status": "ok",
+    "oneWayKm": 2.57,
+    "distanceKm": 5.1,
+    "ascentM": 841,
+    "startElevationM": 1670,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 49.15601,
+      "lon": 20.15689
+    },
+    "offPathM": 283,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Vysoké Tatry",
+      "place": "town",
+      "km": 4.9
+    }
+  },
+  "SK-osm385095983": {
+    "status": "ok",
+    "oneWayKm": 10.17,
+    "distanceKm": 20.3,
+    "ascentM": 2289,
+    "startElevationM": 1269,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 49.12758,
+      "lon": 20.07436
+    },
+    "offPathM": 0,
+    "gapsM": 473,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Štôla",
+      "place": "village",
+      "km": 6.3
+    }
+  },
+  "SK-osm385076971": {
+    "status": "ok",
+    "oneWayKm": 8.37,
+    "distanceKm": 16.7,
+    "ascentM": 1364,
+    "startElevationM": 1279,
+    "start": {
+      "kind": "rail",
+      "name": "Hrebienok",
+      "parking": "",
+      "lat": 49.15808,
+      "lon": 20.22457
+    },
+    "offPathM": 187,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": true,
+    "nearestPlace": {
+      "name": "Vysoké Tatry",
+      "place": "town",
+      "km": 2.6
+    }
+  },
+  "SK-osm380721955": {
+    "status": "ok",
+    "oneWayKm": 6.17,
+    "distanceKm": 12.3,
+    "ascentM": 1482,
+    "startElevationM": 1279,
+    "start": {
+      "kind": "rail",
+      "name": "Hrebienok",
+      "parking": "",
+      "lat": 49.15808,
+      "lon": 20.22457
+    },
+    "offPathM": 12,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Vysoké Tatry",
+      "place": "town",
+      "km": 2.6
+    }
+  },
+  "SK-osm385113132": {
+    "status": "ok",
+    "oneWayKm": 5.97,
+    "distanceKm": 11.9,
+    "ascentM": 1286,
+    "startElevationM": 1279,
+    "start": {
+      "kind": "rail",
+      "name": "Hrebienok",
+      "parking": "",
+      "lat": 49.15808,
+      "lon": 20.22457
+    },
+    "offPathM": 263,
+    "gapsM": 308,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Vysoké Tatry",
+      "place": "town",
+      "km": 2.6
+    }
+  },
+  "SK-osm382487001": {
+    "status": "ok",
+    "oneWayKm": 3.57,
+    "distanceKm": 7.1,
+    "ascentM": 874,
+    "startElevationM": 1670,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 49.15601,
+      "lon": 20.15689
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Vysoké Tatry",
+      "place": "town",
+      "km": 4.9
+    }
+  },
+  "SK-osm605040274": {
+    "status": "ok",
+    "oneWayKm": 6.06,
+    "distanceKm": 12.1,
+    "ascentM": 1330,
+    "startElevationM": 1279,
+    "start": {
+      "kind": "rail",
+      "name": "Hrebienok",
+      "parking": "",
+      "lat": 49.15808,
+      "lon": 20.22457
+    },
+    "offPathM": 326,
+    "gapsM": 308,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Vysoké Tatry",
+      "place": "town",
+      "km": 2.6
+    }
+  },
+  "SK-osm604540323": {
+    "status": "ok",
+    "oneWayKm": 8.61,
+    "distanceKm": 17.2,
+    "ascentM": 1396,
+    "startElevationM": 1279,
+    "start": {
+      "kind": "rail",
+      "name": "Hrebienok",
+      "parking": "",
+      "lat": 49.15808,
+      "lon": 20.22457
+    },
+    "offPathM": 7,
+    "gapsM": 264,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Vysoké Tatry",
+      "place": "town",
+      "km": 2.6
+    }
+  },
+  "SK-osm5568348340": {
+    "status": "ok",
+    "oneWayKm": 5.68,
+    "distanceKm": 11.4,
+    "ascentM": 799,
+    "startElevationM": 1669,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 49.15632,
+      "lon": 20.15644
+    },
+    "offPathM": 261,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Vysoké Tatry",
+      "place": "town",
+      "km": 5
+    }
+  },
+  "SK-osm604540297": {
+    "status": "ok",
+    "oneWayKm": 4.68,
+    "distanceKm": 9.4,
+    "ascentM": 1156,
+    "startElevationM": 1670,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 49.15601,
+      "lon": 20.15689
+    },
+    "offPathM": 624,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Vysoké Tatry",
+      "place": "town",
+      "km": 4.9
+    }
+  },
+  "SK-osm605282365": {
+    "status": "ok",
+    "oneWayKm": 7.04,
+    "distanceKm": 14.1,
+    "ascentM": 854,
+    "startElevationM": 1669,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 49.15632,
+      "lon": 20.15644
+    },
+    "offPathM": 278,
+    "gapsM": 234,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Vysoké Tatry",
+      "place": "town",
+      "km": 5
+    }
+  },
+  "SK-osm2610887841": {
+    "status": "ok",
+    "oneWayKm": 9.48,
+    "distanceKm": 19,
+    "ascentM": 1216,
+    "startElevationM": 976,
+    "start": {
+      "kind": "road",
+      "name": "Łysa Polana",
+      "parking": "Łysa Polana",
+      "lat": 49.26333,
+      "lon": 20.11489
+    },
+    "offPathM": 948,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Tatranská Javorina",
+      "place": "village",
+      "km": 2.1
+    }
+  },
+  "SK-osm891526548": {
+    "status": "ok",
+    "oneWayKm": 0.89,
+    "distanceKm": 1.8,
+    "ascentM": 457,
+    "startElevationM": 2195,
+    "start": {
+      "kind": "lift",
+      "name": "Lomnické sedlo",
+      "parking": "",
+      "lat": 49.19052,
+      "lon": 20.21723
+    },
+    "offPathM": 3,
+    "gapsM": 410,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Vysoké Tatry",
+      "place": "town",
+      "km": 6.1
+    }
+  },
+  "SK-osm385101740": {
+    "status": "ok",
+    "oneWayKm": 1.35,
+    "distanceKm": 2.7,
+    "ascentM": 445,
+    "startElevationM": 2195,
+    "start": {
+      "kind": "lift",
+      "name": "Lomnické sedlo",
+      "parking": "",
+      "lat": 49.19052,
+      "lon": 20.21723
+    },
+    "offPathM": 404,
+    "gapsM": 410,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Vysoké Tatry",
+      "place": "town",
+      "km": 6.1
+    }
+  },
+  "SK-osm380695970": {
+    "status": "ok",
+    "oneWayKm": 1.49,
+    "distanceKm": 3,
+    "ascentM": 587,
+    "startElevationM": 2195,
+    "start": {
+      "kind": "lift",
+      "name": "Lomnické sedlo",
+      "parking": "",
+      "lat": 49.19052,
+      "lon": 20.21723
+    },
+    "offPathM": 629,
+    "gapsM": 410,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Vysoké Tatry",
+      "place": "town",
+      "km": 6.1
+    }
+  },
+  "SK-osm12655996884": {
+    "status": "ok",
+    "oneWayKm": 8.96,
+    "distanceKm": 17.9,
+    "ascentM": 1440,
+    "startElevationM": 1269,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 49.12758,
+      "lon": 20.07436
+    },
+    "offPathM": 23,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Štôla",
+      "place": "village",
+      "km": 6.3
+    }
+  },
+  "SK-osm1862536196": {
+    "status": "ok",
+    "oneWayKm": 8.69,
+    "distanceKm": 17.4,
+    "ascentM": 1307,
+    "startElevationM": 1269,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 49.12758,
+      "lon": 20.07436
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Štôla",
+      "place": "village",
+      "km": 6.3
+    }
+  },
+  "SK-osm260278694": {
+    "status": "ok",
+    "oneWayKm": 5.95,
+    "distanceKm": 11.9,
+    "ascentM": 1399,
+    "startElevationM": 1133,
+    "start": {
+      "kind": "road",
+      "name": "Cesta slobody",
+      "parking": "",
+      "lat": 49.13933,
+      "lon": 19.9641
+    },
+    "offPathM": 1,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Važec",
+      "place": "village",
+      "km": 9
+    }
+  },
+  "SK-osm615589377": {
+    "status": "ok",
+    "oneWayKm": 12.36,
+    "distanceKm": 24.7,
+    "ascentM": 1826,
+    "startElevationM": 986,
+    "start": {
+      "kind": "road",
+      "name": "Postój dorożek",
+      "parking": "Postój dorożek",
+      "lat": 49.25496,
+      "lon": 20.10332
+    },
+    "offPathM": 67,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Tatranská Javorina",
+      "place": "village",
+      "km": 3.2
+    }
+  },
+  "SK-osm943064021": {
+    "status": "ok",
+    "oneWayKm": 4.13,
+    "distanceKm": 8.3,
+    "ascentM": 819,
+    "startElevationM": 1838,
+    "start": {
+      "kind": "lift",
+      "name": "Furkota",
+      "parking": "",
+      "lat": 49.14429,
+      "lon": 20.04023
+    },
+    "offPathM": 289,
+    "gapsM": 51,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Štôla",
+      "place": "village",
+      "km": 9.4
+    }
+  },
+  "SK-osm5131055060": {
+    "status": "ok",
+    "oneWayKm": 5.02,
+    "distanceKm": 10,
+    "ascentM": 1046,
+    "startElevationM": 1393,
+    "start": {
+      "kind": "road",
+      "name": "Lyžiarsky areál Štrbské Pleso",
+      "parking": "Lyžiarsky areál Štrbské Pleso",
+      "lat": 49.13012,
+      "lon": 20.05997
+    },
+    "offPathM": 773,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Štôla",
+      "place": "village",
+      "km": 7.3
+    }
+  },
+  "SK-osm605282320": {
+    "status": "ok",
+    "oneWayKm": 3.15,
+    "distanceKm": 6.3,
+    "ascentM": 683,
+    "startElevationM": 1838,
+    "start": {
+      "kind": "lift",
+      "name": "Furkota",
+      "parking": "",
+      "lat": 49.14429,
+      "lon": 20.04023
+    },
+    "offPathM": 289,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Štôla",
+      "place": "village",
+      "km": 9.4
+    }
+  },
+  "SK-osm385103809": {
+    "status": "ok",
+    "oneWayKm": 11.66,
+    "distanceKm": 23.3,
+    "ascentM": 1744,
+    "startElevationM": 986,
+    "start": {
+      "kind": "road",
+      "name": "Postój dorożek",
+      "parking": "Postój dorożek",
+      "lat": 49.25496,
+      "lon": 20.10332
+    },
+    "offPathM": 34,
+    "gapsM": 17,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Tatranská Javorina",
+      "place": "village",
+      "km": 3.2
+    }
+  },
+  "SK-osm9670462949": {
+    "status": "ok",
+    "oneWayKm": 4.79,
+    "distanceKm": 9.6,
+    "ascentM": 1159,
+    "startElevationM": 1838,
+    "start": {
+      "kind": "lift",
+      "name": "Furkota",
+      "parking": "",
+      "lat": 49.14429,
+      "lon": 20.04023
+    },
+    "offPathM": 487,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Štôla",
+      "place": "village",
+      "km": 9.4
+    }
+  },
+  "SK-osm321624997": {
+    "status": "ok",
+    "oneWayKm": 12.13,
+    "distanceKm": 24.3,
+    "ascentM": 1723,
+    "startElevationM": 986,
+    "start": {
+      "kind": "road",
+      "name": "Postój dorożek",
+      "parking": "Postój dorożek",
+      "lat": 49.25496,
+      "lon": 20.10332
+    },
+    "offPathM": 87,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Tatranská Javorina",
+      "place": "village",
+      "km": 3.2
+    }
+  },
+  "SK-osm385095985": {
+    "status": "ok",
+    "oneWayKm": 4.4,
+    "distanceKm": 8.8,
+    "ascentM": 945,
+    "startElevationM": 1838,
+    "start": {
+      "kind": "lift",
+      "name": "Furkota",
+      "parking": "",
+      "lat": 49.14429,
+      "lon": 20.04023
+    },
+    "offPathM": 888,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Štôla",
+      "place": "village",
+      "km": 9.4
+    }
+  },
+  "SK-osm380745908": {
+    "status": "ok",
+    "oneWayKm": 8.18,
+    "distanceKm": 16.4,
+    "ascentM": 1116,
+    "startElevationM": 1269,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 49.12758,
+      "lon": 20.07436
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Štôla",
+      "place": "village",
+      "km": 6.3
+    }
+  },
+  "SK-osm385092714": {
+    "status": "ok",
+    "oneWayKm": 6.87,
+    "distanceKm": 13.7,
+    "ascentM": 1103,
+    "startElevationM": 1269,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 49.12758,
+      "lon": 20.07436
+    },
+    "offPathM": 532,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Štôla",
+      "place": "village",
+      "km": 6.3
+    }
+  },
+  "SK-osm385100707": {
+    "status": "ok",
+    "oneWayKm": 3.85,
+    "distanceKm": 7.7,
+    "ascentM": 656,
+    "startElevationM": 1838,
+    "start": {
+      "kind": "lift",
+      "name": "Furkota",
+      "parking": "",
+      "lat": 49.14429,
+      "lon": 20.04023
+    },
+    "offPathM": 335,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Štôla",
+      "place": "village",
+      "km": 9.4
+    }
+  },
+  "SK-osm13998476072": {
+    "status": "ok",
+    "oneWayKm": 6.35,
+    "distanceKm": 12.7,
+    "ascentM": 1668,
+    "startElevationM": 1133,
+    "start": {
+      "kind": "road",
+      "name": "Cesta slobody",
+      "parking": "",
+      "lat": 49.13933,
+      "lon": 19.9641
+    },
+    "offPathM": 387,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Važec",
+      "place": "village",
+      "km": 9
+    }
+  },
+  "SK-osm385126469": {
+    "status": "ok",
+    "oneWayKm": 8.42,
+    "distanceKm": 16.8,
+    "ascentM": 1378,
+    "startElevationM": 1279,
+    "start": {
+      "kind": "rail",
+      "name": "Hrebienok",
+      "parking": "",
+      "lat": 49.15808,
+      "lon": 20.22457
+    },
+    "offPathM": 635,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Vysoké Tatry",
+      "place": "town",
+      "km": 2.6
+    }
+  },
+  "SK-osm385120972": {
+    "status": "ok",
+    "oneWayKm": 8.27,
+    "distanceKm": 16.5,
+    "ascentM": 1837,
+    "startElevationM": 1756,
+    "start": {
+      "kind": "lift",
+      "name": "Skalnaté pleso",
+      "parking": "",
+      "lat": 49.18767,
+      "lon": 20.23307
+    },
+    "offPathM": 368,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Vysoké Tatry",
+      "place": "town",
+      "km": 5.9
+    }
+  },
+  "SK-osm385075802": {
+    "status": "ok",
+    "oneWayKm": 9.02,
+    "distanceKm": 18,
+    "ascentM": 1284,
+    "startElevationM": 1026,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 49.25974,
+      "lon": 20.14194
+    },
+    "offPathM": 56,
+    "gapsM": 273,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Tatranská Javorina",
+      "place": "village",
+      "km": 0.9
+    }
+  },
+  "SK-osm5397007407": {
+    "status": "ok",
+    "oneWayKm": 4.63,
+    "distanceKm": 9.3,
+    "ascentM": 1124,
+    "startElevationM": 1086,
+    "start": {
+      "kind": "road",
+      "name": "Cesta slobody",
+      "parking": "",
+      "lat": 49.27792,
+      "lon": 20.20681
+    },
+    "offPathM": 690,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Tatranská Javorina",
+      "place": "village",
+      "km": 4.8
+    }
+  },
+  "SK-osm605507577": {
+    "status": "ok",
+    "oneWayKm": 9.11,
+    "distanceKm": 18.2,
+    "ascentM": 1248,
+    "startElevationM": 1026,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 49.25974,
+      "lon": 20.14194
+    },
+    "offPathM": 322,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Tatranská Javorina",
+      "place": "village",
+      "km": 0.9
+    }
+  },
+  "SK-osm3343362920": {
+    "status": "ok",
+    "oneWayKm": 2.94,
+    "distanceKm": 5.9,
+    "ascentM": 574,
+    "startElevationM": 1941,
+    "start": {
+      "kind": "lift",
+      "name": "Kolej krzesełkowa Gąsienicowa",
+      "parking": "",
+      "lat": 49.23269,
+      "lon": 19.98277
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Zakopane",
+      "place": "town",
+      "km": 7.5
+    }
+  },
+  "SK-osm9024560462": {
+    "status": "ok",
+    "oneWayKm": 7.99,
+    "distanceKm": 16,
+    "ascentM": 1695,
+    "startElevationM": 1756,
+    "start": {
+      "kind": "lift",
+      "name": "Skalnaté pleso",
+      "parking": "",
+      "lat": 49.18767,
+      "lon": 20.23307
+    },
+    "offPathM": 118,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Vysoké Tatry",
+      "place": "town",
+      "km": 5.9
+    }
+  },
+  "SK-osm385127091": {
+    "status": "ok",
+    "oneWayKm": 7.76,
+    "distanceKm": 15.5,
+    "ascentM": 1642,
+    "startElevationM": 1756,
+    "start": {
+      "kind": "lift",
+      "name": "Skalnaté pleso",
+      "parking": "",
+      "lat": 49.18767,
+      "lon": 20.23307
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Vysoké Tatry",
+      "place": "town",
+      "km": 5.9
+    }
+  },
+  "SK-osm380645481": {
+    "status": "ok",
+    "oneWayKm": 6.61,
+    "distanceKm": 13.2,
+    "ascentM": 1570,
+    "startElevationM": 923,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 49.26847,
+      "lon": 20.24943
+    },
+    "offPathM": 654,
+    "gapsM": 79,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ždiar",
+      "place": "village",
+      "km": 1.6
+    }
+  },
+  "SK-osm380644502": {
+    "status": "ok",
+    "oneWayKm": 6.31,
+    "distanceKm": 12.6,
+    "ascentM": 1406,
+    "startElevationM": 923,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 49.26847,
+      "lon": 20.24943
+    },
+    "offPathM": 226,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ždiar",
+      "place": "village",
+      "km": 1.6
+    }
+  },
+  "SK-osm495957137": {
+    "status": "ok",
+    "oneWayKm": 8.07,
+    "distanceKm": 16.1,
+    "ascentM": 1443,
+    "startElevationM": 1107,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 49.22901,
+      "lon": 19.85876
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kościelisko",
+      "place": "village",
+      "km": 7.2
+    }
+  },
+  "SK-osm495956991": {
+    "status": "ok",
+    "oneWayKm": 7.71,
+    "distanceKm": 15.4,
+    "ascentM": 1421,
+    "startElevationM": 918,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 49.13459,
+      "lon": 19.79167
+    },
+    "offPathM": 1,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Pribylina",
+      "place": "village",
+      "km": 4
+    }
+  },
+  "SK-osm1294543835": {
+    "status": "ok",
+    "oneWayKm": 6.96,
+    "distanceKm": 13.9,
+    "ascentM": 1370,
+    "startElevationM": 1107,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 49.22901,
+      "lon": 19.85876
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kościelisko",
+      "place": "village",
+      "km": 7.2
+    }
+  },
+  "SK-osm2630293329": {
+    "status": "ok",
+    "oneWayKm": 8.84,
+    "distanceKm": 17.7,
+    "ascentM": 1501,
+    "startElevationM": 857,
+    "start": {
+      "kind": "road",
+      "name": "537",
+      "parking": "",
+      "lat": 49.12071,
+      "lon": 19.85972
+    },
+    "offPathM": 1000,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Liptovská Kokava",
+      "place": "village",
+      "km": 4.9
+    }
+  },
+  "SK-osm1295341400": {
+    "status": "ok",
+    "oneWayKm": 8.95,
+    "distanceKm": 17.9,
+    "ascentM": 1204,
+    "startElevationM": 960,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 49.1424,
+      "lon": 19.89743
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Liptovská Kokava",
+      "place": "village",
+      "km": 8.6
+    }
+  },
+  "SK-osm495953908": {
+    "status": "ok",
+    "oneWayKm": 5.41,
+    "distanceKm": 10.8,
+    "ascentM": 1331,
+    "startElevationM": 888,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 49.13324,
+      "lon": 19.7416
+    },
+    "offPathM": 1,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Konská",
+      "place": "village",
+      "km": 2.4
+    }
+  },
+  "SK-osm2910369166": {
+    "status": "ok",
+    "oneWayKm": 4.41,
+    "distanceKm": 8.8,
+    "ascentM": 1003,
+    "startElevationM": 1194,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 49.22063,
+      "lon": 19.72589
+    },
+    "offPathM": 6,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Zuberec",
+      "place": "village",
+      "km": 9.2
+    }
+  },
+  "SK-osm1735156627": {
+    "status": "ok",
+    "oneWayKm": 5.51,
+    "distanceKm": 11,
+    "ascentM": 1400,
+    "startElevationM": 1194,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 49.22063,
+      "lon": 19.72589
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Zuberec",
+      "place": "village",
+      "km": 9.2
+    }
+  },
+  "SK-osm495997371": {
+    "status": "ok",
+    "oneWayKm": 6.7,
+    "distanceKm": 13.4,
+    "ascentM": 1667,
+    "startElevationM": 888,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 49.13324,
+      "lon": 19.7416
+    },
+    "offPathM": 1,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Konská",
+      "place": "village",
+      "km": 2.4
+    }
+  },
+  "SK-osm1674619682": {
+    "status": "ok",
+    "oneWayKm": 4.28,
+    "distanceKm": 8.6,
+    "ascentM": 1032,
+    "startElevationM": 1194,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 49.22063,
+      "lon": 19.72589
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Zuberec",
+      "place": "village",
+      "km": 9.2
+    }
+  },
+  "SK-osm1674619679": {
+    "status": "ok",
+    "oneWayKm": 4.57,
+    "distanceKm": 9.1,
+    "ascentM": 1132,
+    "startElevationM": 1194,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 49.22063,
+      "lon": 19.72589
+    },
+    "offPathM": 4,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Zuberec",
+      "place": "village",
+      "km": 9.2
+    }
+  },
+  "SK-osm1674619681": {
+    "status": "ok",
+    "oneWayKm": 6.21,
+    "distanceKm": 12.4,
+    "ascentM": 1169,
+    "startElevationM": 1191,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 49.22365,
+      "lon": 19.72755
+    },
+    "offPathM": 6,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Zuberec",
+      "place": "village",
+      "km": 9.2
+    }
+  },
+  "SK-osm2302916813": {
+    "status": "ok",
+    "oneWayKm": 5.26,
+    "distanceKm": 10.5,
+    "ascentM": 926,
+    "startElevationM": 1191,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 49.22365,
+      "lon": 19.72755
+    },
+    "offPathM": 4,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Zuberec",
+      "place": "village",
+      "km": 9.2
+    }
+  },
+  "SK-osm1295341402": {
+    "status": "ok",
+    "oneWayKm": 6.8,
+    "distanceKm": 13.6,
+    "ascentM": 1346,
+    "startElevationM": 927,
+    "start": {
+      "kind": "road",
+      "name": "Parking TPN Dolina Kościeliska - Kiry",
+      "parking": "Parking TPN Dolina Kościeliska - Kiry",
+      "lat": 49.27542,
+      "lon": 19.86876
+    },
+    "offPathM": 5,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kościelisko",
+      "place": "village",
+      "km": 2.2
+    }
+  },
+  "SK-osm9620407832": {
+    "status": "ok",
+    "oneWayKm": 10.28,
+    "distanceKm": 20.6,
+    "ascentM": 1252,
+    "startElevationM": 1133,
+    "start": {
+      "kind": "road",
+      "name": "Cesta slobody",
+      "parking": "",
+      "lat": 49.13933,
+      "lon": 19.9641
+    },
+    "offPathM": 8,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Zakopane",
+      "place": "town",
+      "km": 17.6
+    }
+  },
+  "SK-osm13998476068": {
+    "status": "ok",
+    "oneWayKm": 7.61,
+    "distanceKm": 15.2,
+    "ascentM": 2084,
+    "startElevationM": 1133,
+    "start": {
+      "kind": "road",
+      "name": "Cesta slobody",
+      "parking": "",
+      "lat": 49.13933,
+      "lon": 19.9641
+    },
+    "offPathM": 185,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Važec",
+      "place": "village",
+      "km": 9
+    }
+  },
+  "SK-osm5266496787": {
+    "status": "ok",
+    "oneWayKm": 8.33,
+    "distanceKm": 16.7,
+    "ascentM": 1563,
+    "startElevationM": 1133,
+    "start": {
+      "kind": "road",
+      "name": "Cesta slobody",
+      "parking": "",
+      "lat": 49.13933,
+      "lon": 19.9641
+    },
+    "offPathM": 308,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Važec",
+      "place": "village",
+      "km": 9
+    }
+  },
+  "SK-osm3560769900": {
+    "status": "ok",
+    "oneWayKm": 10.68,
+    "distanceKm": 21.4,
+    "ascentM": 2350,
+    "startElevationM": 927,
+    "start": {
+      "kind": "road",
+      "name": "Parking TPN Dolina Kościeliska - Kiry",
+      "parking": "Parking TPN Dolina Kościeliska - Kiry",
+      "lat": 49.27542,
+      "lon": 19.86876
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kościelisko",
+      "place": "village",
+      "km": 2.2
+    }
+  },
+  "SK-osm3264150963": {
+    "status": "ok",
+    "oneWayKm": 3.59,
+    "distanceKm": 7.2,
+    "ascentM": 801,
+    "startElevationM": 1496,
+    "start": {
+      "kind": "lift",
+      "name": "Sedačka Leitner CD6",
+      "parking": "",
+      "lat": 49.22253,
+      "lon": 19.70131
+    },
+    "offPathM": 6,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Zuberec",
+      "place": "village",
+      "km": 7.6
+    }
+  },
+  "SK-osm26862807": {
+    "status": "ok",
+    "oneWayKm": 3.93,
+    "distanceKm": 7.9,
+    "ascentM": 632,
+    "startElevationM": 1503,
+    "start": {
+      "kind": "lift",
+      "name": "Kosodrevina",
+      "parking": "",
+      "lat": 48.93263,
+      "lon": 19.59852
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Demänovská Dolina",
+      "place": "village",
+      "km": 4.5
+    }
+  },
+  "SK-osm245954616": {
+    "status": "ok",
+    "oneWayKm": 1.76,
+    "distanceKm": 3.5,
+    "ascentM": 395,
+    "startElevationM": 1646,
+    "start": {
+      "kind": "lift",
+      "name": "Luková",
+      "parking": "",
+      "lat": 48.95285,
+      "lon": 19.58805
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Demänovská Dolina",
+      "place": "village",
+      "km": 2.2
+    }
+  }
+}

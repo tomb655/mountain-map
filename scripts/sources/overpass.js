@@ -11,8 +11,22 @@
 //   prominence: "dem"          compute prominence from the Copernicus DEM instead of OSM tags
 //   demResolution: 30 | 90     DEM resolution in metres (default 30)
 //   nameTags: ["name:sl", ...] tags to try for the name, in order (default name:en, then name)
+//   transliterate: "bg" | "el" turns Cyrillic or Greek names into Latin script (scripts/lib/translit.js)
 //   regions: [{ name, minLat, maxLat, minLon, maxLon } or { name, polygon: [[lon, lat], ...] }, ...]
 //            first match gives the region
+import { transliterate } from "../lib/translit.js";
+
+// Where OSM names drop a generic word that the Wikipedia title keeps ("Ruivo" for "Pico Ruivo"), use the
+// title (sourceOptions.nameFromWikipedia; only when the title is the name with words in front).
+const wikiName = (tags, n) => {
+  const title = (tags.wikipedia ?? "").replace(/^[a-z-]+:/, "").replace(/_/g, " ");
+  return title.length > n.length && title.endsWith(" " + n) && !/[()]/.test(title) ? title : n;
+};
+// "Kota 2500", "Sommet 2931", "Quota 3000": the number is the name, so it stays.
+const GENERIC = /^(kota|kote|cota|quota|sommet|summit|peak|point|punta|pic|pico|pizzo|cima|vrh|vârf|varf|tepe|höhe|hohe|gipfel|top|vrv|maja|mali|kuppe)$/i;
+// Unicode Roman numerals (Ⅰ Ⅱ Ⅲ...), as in "Ngozumpa Kang Ⅰ", written with plain letters.
+const ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"];
+const titleIfLower = (n) => (n === n.toLowerCase() ? n.replace(/(^|[\s-])(\p{L})/gu, (_, a, b) => a + b.toUpperCase()) : n);
 import fs from "node:fs";
 import { p } from "../lib/paths.js";
 import { computeProminence } from "../lib/prominence.js";
@@ -77,7 +91,13 @@ export async function fetchPoints(cfg) {
       const prom = parseEle(el.tags.prominence);
       return {
         sourceId: `osm${el.id}`,
-        name: nameTags.map((t) => el.tags[t]).find(Boolean) ?? el.tags.name,
+        // Some mappers append the height to the name ("Profitis Ilias 2299m"); the height has its own field.
+        // OSM multi-values ("A;B") keep the first; all-lowercase names are capitalised.
+        name: (opts.nameFromWikipedia ? wikiName : (_t, n) => n)(el.tags, titleIfLower(transliterate((nameTags.map((t) => el.tags[t]).find(Boolean) ?? el.tags.name).split(/[;|]/)[0].replace(/^[\p{Script=Han}\s]+(?=[\p{Script=Latin}\p{Script=Cyrillic}])/u, "").replace(/\s+/g, " ").trim().normalize("NFC").replace(/[\u2160-\u216B]/g, (c) => ROMAN[c.charCodeAt(0) - 0x2160]).replace(/(\p{Ll})(I{1,3}|IV|V|VI{0,3})$/u, "$1 $2"), opts.transliterate)).replace(/^(.+?)\s*\(?\d{3,4}(?:[.,]\d+)?\s?(?:m|metr|metre|metres|meter|meters|м)?\)?$/i, (all, rest) => (GENERIC.test(rest) ? all : rest)).replace(/\s*\(B\d+(?:\/[IVXL]+)?\)$/, "")
+          // Bilingual names become "Rudoka / Rudoka" once transliterated: keep one copy.
+          .replace(/^(.+?)(?:\s*\/\s*|\s+)\1$/iu, "$1")
+          // "pik Maksima Gorkogo", "tron Petra Pervogo": capitalise the first letter.
+          .replace(/^\p{Ll}/u, (c) => c.toUpperCase())),
         heightM: heightM == null ? null : Math.round(heightM * 10) / 10,
         heightFt: heightM == null ? null : Math.round(heightM / 0.3048),
         prominenceM: prom,
@@ -88,7 +108,14 @@ export async function fetchPoints(cfg) {
         wikidata: el.tags.wikidata ?? null,
       };
     })
-    .filter((pt) => pt.heightM != null);
+    .filter((pt) => pt.heightM != null)
+    // Border stones ("B6/XII", "B26") are sometimes tagged as peaks; they are not summits. Names that
+    // were only a height ("3115") are empty after cleaning.
+    .filter((pt) => pt.name && !/^B\d+(\/[IVXL]+)?$/.test(pt.name))
+    // A name with no Latin letters left (Chinese or Devanagari, with no English name) can't be read or searched.
+    .filter((pt) => /\p{Script=Latin}/u.test(pt.name))
+    // sourceOptions.excludeNodes: OSM node IDs whose names are jokes or vandalism.
+    .filter((pt) => !(opts.excludeNodes ?? []).includes(Number(pt.sourceId.slice(3))));
 
   if (opts.prominence === "dem") {
     // Only peaks that pass the height rule need a prominence; this keeps the DEM area small.
@@ -99,6 +126,9 @@ export async function fetchPoints(cfg) {
     // Every named OSM peak's surveyed height is burned into the DEM, not just the candidates, so that
     // lower peaks on the way to a key col are not under-read either.
     const prom = await computeProminence(points, { demResolution: opts.demResolution ?? 30, burnIn: allPeaks });
+    const bad = points.filter((pt) => prom.get(pt.sourceId)?.badEle);
+    if (bad.length) console.log(`  dropped ${bad.length} peaks whose OSM height is far above the terrain (likely typos): ${bad.map((pt) => `${pt.name} ${pt.heightM} m`).slice(0, 5).join(", ")}`);
+    points = points.filter((pt) => !prom.get(pt.sourceId)?.badEle);
     for (const pt of points) {
       const r = prom.get(pt.sourceId);
       // An "unreliable" value is no bigger than the DEM's under-reading of the summit (a top right
@@ -107,6 +137,13 @@ export async function fetchPoints(cfg) {
       // The highest summit in the area: its key col is outside the DEM box, so its prominence is
       // unknown but certainly large. The builder lets it pass a prominence rule.
       if (r?.unbounded) pt.prominenceUnknownButHigh = true;
+    }
+    // Unbounded or unreliable DEM values: use Wikidata's prominence (P2660) where it has one.
+    // data/links/<ISO>.wikidata-prominence.json is made by scripts/fetch-wikidata-prominence.js.
+    const wdFile = p("data/links", `${cfg.iso}.wikidata-prominence.json`);
+    if (fs.existsSync(wdFile)) {
+      const wd = JSON.parse(fs.readFileSync(wdFile, "utf8"));
+      for (const pt of points) if (pt.prominenceM == null && pt.wikidata && wd[pt.wikidata] > 0) pt.prominenceM = wd[pt.wikidata];
     }
     // Several OSM nodes can mark one summit (e.g. "X" and "X (west top)"). Keep one per DEM summit:
     // the highest, then the one with the shortest name.

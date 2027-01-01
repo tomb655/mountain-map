@@ -1,0 +1,411 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "sections": "Famous Norwegian peaks: standard routes from general guidebook knowledge"
+  },
+  "NO-osm26862903": {
+    "difficulty": "moderate",
+    "difficultyReason": "Marked path (T2) over boulders from Juvasshytta (with a guided glacier crossing), or the longer glacier-free route from Spiterstulen.",
+    "summary": "Galdhøpiggen is the highest mountain in Norway and Northern Europe, in Jotunheimen above Lom.",
+    "normalRoute": {
+      "start": "Spiterstulen (Visdalen), or Juvasshytta for the guided glacier route",
+      "parking": "Spiterstulen (toll road) or Juvasshytta",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-8 from Spiterstulen; 5-6 from Juvasshytta",
+      "description": "From Spiterstulen follow the marked, cairned path up boulder fields over Svellnosbreahesten to the summit hut. From Juvasshytta a guided group crosses the Styggebreen glacier roped up; do not cross it alone."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September. Snow covers the high ground well into July, and weather changes fast; the DNT huts are staffed in summer.",
+    "hazards": [
+      "Boulder fields and snow patches",
+      "Styggebreen glacier: only with a guided group",
+      "Cold wind and fog"
+    ],
+    "nearestTown": "Lom"
+  },
+  "NO-osm26862950": {
+    "difficulty": "moderate",
+    "difficultyReason": "Long marked path (T2) from Glitterheim or Spiterstulen; the summit is a snow dome with cornices.",
+    "summary": "Glittertinden is Norway's second-highest mountain, a broad summit capped by a snow dome in eastern Jotunheimen.",
+    "normalRoute": {
+      "start": "Glitterheim or Spiterstulen",
+      "parking": "Spiterstulen or Raubergstulen",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-8",
+      "description": "From Glitterheim follow the cairned path up the east ridge to the snow dome summit. Stay well back from the cornices on the north side."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September. Snow covers the high ground well into July, and weather changes fast; the DNT huts are staffed in summer.",
+    "hazards": [
+      "Cornices on the summit snow dome",
+      "Fog on a broad summit"
+    ],
+    "nearestTown": "Lom"
+  },
+  "NO-osm862094572": {
+    "difficulty": "technical",
+    "difficultyReason": "A rock climb (Heftyes renne, III-IV) after a glacier approach; Norway's most famous climbing summit.",
+    "summary": "Store Skagastølstind ('Storen') is the third-highest mountain in Norway and the centrepiece of the Hurrungane, first climbed solo by William Cecil Slingsby in 1876.",
+    "normalRoute": {
+      "start": "Turtagrø, via the Skagastølsbu bivouac hut",
+      "parking": "Turtagrø",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "10-14",
+      "description": "From Turtagrø climb to the Skagastølsbu hut on the Bandet col, then follow the exposed rock climb (Heftyes renne or Andrews renne) to the summit. Most people go with a guide from Turtagrø."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September. Snow covers the high ground well into July, and weather changes fast; the DNT huts are staffed in summer.",
+    "hazards": [
+      "Exposed climbing",
+      "Glacier on the approach",
+      "Fast weather changes",
+      "Crevasses: cross glaciers only roped up or with a guided group"
+    ],
+    "nearestTown": "Turtagrø"
+  },
+  "NO-osm26864729": {
+    "difficulty": "moderate",
+    "difficultyReason": "Long marked path (T2) from Snøheim; the summit ridge is narrow near the top.",
+    "summary": "Snøhetta is the highest mountain in Norway outside Jotunheimen, in Dovrefjell national park, home to musk oxen and wild reindeer.",
+    "normalRoute": {
+      "start": "Snøheim (bus from Hjerkinn in summer)",
+      "parking": "Hjerkinn (bus or bike to Snøheim)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6",
+      "description": "From Snøheim follow the marked path over boulders and snow patches to the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September. Snow covers the high ground well into July, and weather changes fast; the DNT huts are staffed in summer.",
+    "hazards": [
+      "Musk oxen: keep at least 200 m away",
+      "Boulders and fog"
+    ],
+    "nearestTown": "Hjerkinn"
+  },
+  "NO-osm2344116640": {
+    "difficulty": "technical",
+    "difficultyReason": "Rock climb (III) from the Venjesdalen side; one of Norway's classic summits above Åndalsnes.",
+    "summary": "Romsdalshornet is the striking rock tower above Åndalsnes and the Romsdal valley.",
+    "normalRoute": {
+      "start": "Venjesdalen",
+      "parking": "Venjesdalen",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "8-10",
+      "description": "From Venjesdalen climb to the Halls renne gully and the rock climb to the summit. Guided ascents are available from Åndalsnes."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September. Snow covers the high ground well into July, and weather changes fast; the DNT huts are staffed in summer.",
+    "hazards": [
+      "Exposed climbing",
+      "Loose rock in the gully"
+    ],
+    "nearestTown": "Åndalsnes"
+  },
+  "NO-osm1394236910": {
+    "difficulty": "technical",
+    "difficultyReason": "Glacier crossing and a steep snow slope or rock scramble; a classic Jotunheimen glacier summit.",
+    "summary": "Store Smørstabbtinden is the highest peak of the Smørstabb massif, above the Sognefjellet road in Jotunheimen.",
+    "normalRoute": {
+      "start": "Krossbu (Sognefjellsvegen)",
+      "parking": "Krossbu",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "8-10",
+      "description": "From Krossbu cross the Smørstabbreen glacier roped up and climb the north-east ridge to the summit."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September. Snow covers the high ground well into July, and weather changes fast; the DNT huts are staffed in summer.",
+    "hazards": [
+      "Crevasses: cross glaciers only roped up or with a guided group",
+      "Fast weather changes and poor visibility"
+    ],
+    "nearestTown": "Lom"
+  },
+  "NO-osm441922229": {
+    "difficulty": "moderate",
+    "difficultyReason": "Marked path (T2) over boulders from Rondvassbu.",
+    "summary": "Storronden is one of the classic summits of Rondane, Norway's first national park.",
+    "normalRoute": {
+      "start": "Rondvassbu (Spranget car park)",
+      "parking": "Spranget, above Mysuseter",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-6",
+      "description": "From Rondvassbu follow the marked path up the boulder slopes to the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September. Snow covers the high ground well into July, and weather changes fast; the DNT huts are staffed in summer.",
+    "hazards": [
+      "Boulder fields",
+      "Wind"
+    ],
+    "nearestTown": "Otta"
+  },
+  "NO-osm3259124961": {
+    "difficulty": "moderate",
+    "difficultyReason": "Long marked path (T2) over boulders from Rondvassbu; the highest peak of Rondane.",
+    "summary": "Rondslottet is the highest mountain in Rondane national park.",
+    "normalRoute": {
+      "start": "Rondvassbu (boat across Rondvatnet, or walk)",
+      "parking": "Spranget, above Mysuseter",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "7-8",
+      "description": "From Rondvassbu walk or take the boat along Rondvatnet, then climb the marked path over Vinjeronden to the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September. Snow covers the high ground well into July, and weather changes fast; the DNT huts are staffed in summer.",
+    "hazards": [
+      "Boulder fields",
+      "Long day"
+    ],
+    "nearestTown": "Otta"
+  },
+  "NO-osm26862555": {
+    "difficulty": "moderate",
+    "difficultyReason": "Marked path (T2) from Memurubu or Gjendebu; a big Jotunheimen viewpoint near Besseggen.",
+    "summary": "Besshøe is a broad peak in Jotunheimen north of the famous Besseggen ridge.",
+    "normalRoute": {
+      "start": "Memurubu or Glitterheim",
+      "parking": "Gjendesheim (boat to Memurubu)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "7-8",
+      "description": "From Memurubu follow the marked route north up the long slopes to the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September. Snow covers the high ground well into July, and weather changes fast; the DNT huts are staffed in summer.",
+    "hazards": [
+      "Long day",
+      "Fog"
+    ],
+    "nearestTown": "Vågå"
+  },
+  "NO-osm26863278": {
+    "difficulty": "technical",
+    "difficultyReason": "Long glacier ascent; the highest peak in Troms and the Lyngen Alps, usually done with a guide.",
+    "summary": "Jiehkkevárri is the highest mountain of the Lyngen Alps and of Troms county, rising from the fjord.",
+    "normalRoute": {
+      "start": "Lyngseidet side (Sydbukt or Lakselvdalen)",
+      "parking": "Lakselvdalen",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "12-14",
+      "description": "The usual route climbs from Lakselvdalen to the Fugldalsbreen glacier and the long glaciated upper slopes to the summit."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September. Snow covers the high ground well into July, and weather changes fast; the DNT huts are staffed in summer.",
+    "hazards": [
+      "Crevasses: cross glaciers only roped up or with a guided group",
+      "Fast weather changes and poor visibility"
+    ],
+    "nearestTown": "Lyngseidet"
+  },
+  "NO-osm26864711": {
+    "difficulty": "challenging",
+    "difficultyReason": "Steep marked path (T3) from Øye or Urke, exposed near the top; huge views over the Hjørundfjord.",
+    "summary": "Slogen is the famous Sunnmøre Alps peak rising straight from the Hjørundfjord and Norangsfjord.",
+    "normalRoute": {
+      "start": "Øye (Norangsfjord), via Patchellhytta",
+      "parking": "Øye",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "7-8",
+      "description": "From Øye climb steeply through the forest to the Patchell hut, then up the narrow ridge to the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September. Snow covers the high ground well into July, and weather changes fast; the DNT huts are staffed in summer.",
+    "hazards": [
+      "Steep, exposed ridge",
+      "Steep ground from sea level"
+    ],
+    "nearestTown": "Øye"
+  },
+  "NO-osm26862927": {
+    "difficulty": "moderate",
+    "difficultyReason": "Marked path (T2) from Stavsro, or the Gaustabanen mountain railway; a summit hut on top.",
+    "summary": "Gaustatoppen is a prominent peak in Telemark with views over a sixth of Norway, served by a railway inside the mountain.",
+    "normalRoute": {
+      "start": "Stavsro (Rjukan)",
+      "parking": "Stavsro",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "3",
+      "description": "From Stavsro follow the rocky, marked path to the summit hut."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October.",
+    "hazards": [
+      "Rocky path",
+      "Wind and fog"
+    ],
+    "nearestTown": "Rjukan"
+  },
+  "NO-osm26864814": {
+    "difficulty": "technical",
+    "difficultyReason": "Glacier and a steep ridge; a serious peak in the Lyngen Alps.",
+    "summary": "Store Lenangstinden is one of the most striking peaks of the Lyngen Alps.",
+    "normalRoute": {
+      "start": "Lenangen",
+      "parking": "Lenangen",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "10-12",
+      "description": "From Lenangen climb the valley to the Lenangsbreen glacier and the steep ridge to the summit."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September. Snow covers the high ground well into July, and weather changes fast; the DNT huts are staffed in summer.",
+    "hazards": [
+      "Crevasses: cross glaciers only roped up or with a guided group",
+      "Fast weather changes and poor visibility"
+    ],
+    "nearestTown": "Lyngseidet"
+  },
+  "NO-osm26863559": {
+    "difficulty": "technical",
+    "difficultyReason": "Glacier and a rocky ridge; the highest point around Jostedalsbreen, mainland Europe's largest glacier.",
+    "summary": "Lodalskåpa is the highest peak around Jostedalsbreen, the largest glacier in continental Europe.",
+    "normalRoute": {
+      "start": "Bødalsseter (Loen)",
+      "parking": "Bødalsseter",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "10-12",
+      "description": "From Bødalsseter climb to the Bødalsbreen glacier area and the north-east ridge to the summit."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September. Snow covers the high ground well into July, and weather changes fast; the DNT huts are staffed in summer.",
+    "hazards": [
+      "Crevasses: cross glaciers only roped up or with a guided group",
+      "Fast weather changes and poor visibility"
+    ],
+    "nearestTown": "Loen"
+  },
+  "NO-osm748442071": {
+    "difficulty": "challenging",
+    "difficultyReason": "Marked path (T3) with a short scramble from Leirvassbu.",
+    "summary": "Kyrkja ('the church') is a pointed peak in Jotunheimen above Leirvassbu.",
+    "normalRoute": {
+      "start": "Leirvassbu",
+      "parking": "Leirvassbu",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "4-5",
+      "description": "From Leirvassbu climb the marked path to the south ridge and scramble to the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September. Snow covers the high ground well into July, and weather changes fast; the DNT huts are staffed in summer.",
+    "hazards": [
+      "Scrambling near the top",
+      "Loose rock"
+    ],
+    "nearestTown": "Lom"
+  },
+  "NO-osm26862851": {
+    "difficulty": "moderate",
+    "difficultyReason": "Marked path (T2) from Turtagrø to the summit hut.",
+    "summary": "Fannaråki is a Jotunheimen peak with a DNT hut and weather station on the summit, above Turtagrø.",
+    "normalRoute": {
+      "start": "Turtagrø",
+      "parking": "Turtagrø",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6",
+      "description": "From Turtagrø follow the marked path up to the summit hut."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September. Snow covers the high ground well into July, and weather changes fast; the DNT huts are staffed in summer.",
+    "hazards": [
+      "Fog and wind"
+    ],
+    "nearestTown": "Turtagrø"
+  }
+}

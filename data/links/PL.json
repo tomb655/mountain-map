@@ -1,0 +1,16 @@
+{
+  "_comment": "OSM peaks have no curated hill page, so the source page is the OSM node. IMGW publishes mountain forecasts; TOPR publishes avalanche warnings for the Polish Tatras.",
+  "sourcePage": {
+    "label": "OpenStreetMap peak",
+    "urlTemplate": "https://www.openstreetmap.org/node/{osmNodeId}"
+  },
+  "weatherAreas": {
+    "topr": {
+      "label": "TOPR Tatra conditions and avalanche bulletin",
+      "url": "https://lawiny.topr.pl/"
+    }
+  },
+  "weatherDefault": [
+    "topr"
+  ]
+}

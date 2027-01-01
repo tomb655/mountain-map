@@ -1,0 +1,110 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "sections": "Famous Pamir and Fann peaks in Tajikistan: standard routes from general guidebook knowledge"
+  },
+  "TJ-osm2501236146": {
+    "difficulty": "technical",
+    "difficultyReason": "Very remote seven-thousander; the Borodkin ridge route has steep snow and ice.",
+    "summary": "Ismoil Somoni Peak (formerly Communism Peak) is the highest mountain in Tajikistan and the former USSR.",
+    "normalRoute": {
+      "start": "Moskvina glade base camp (4,200 m), by helicopter from Dushanbe",
+      "parking": "Helicopter from Dushanbe",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "4 weeks as an expedition",
+      "description": "From Moskvina glade climb the Borodkin ridge to the Pamir firn plateau (6,000 m) and cross it to the summit pyramid."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug"
+    ],
+    "seasonNotes": "Climbing season is July and August, when the base camps are open.",
+    "hazards": [
+      "Extreme altitude",
+      "Remote: helicopter-only access",
+      "Avalanches",
+      "GBAO permit"
+    ],
+    "nearestTown": "Dushanbe"
+  },
+  "TJ-osm3986092540": {
+    "difficulty": "technical",
+    "difficultyReason": "Seven-thousander (Korzhenevskaya) climbed from Moskvina glade by the south ridge, with steep snow and rock.",
+    "summary": "Ozodi Peak (formerly Pik Korzhenevskaya) is the second-highest peak of the Pamir in Tajikistan.",
+    "normalRoute": {
+      "start": "Moskvina glade base camp (helicopter from Dushanbe)",
+      "parking": "Helicopter from Dushanbe",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "3-4 weeks as an expedition",
+      "description": "The south ridge climbs from Moskvina glade through several camps on snow and rock to the summit."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug"
+    ],
+    "seasonNotes": "Climbing season is July and August, when the base camps are open.",
+    "hazards": [
+      "Altitude",
+      "Avalanches",
+      "GBAO permit"
+    ],
+    "nearestTown": "Dushanbe"
+  },
+  "TJ-osm3800709736": {
+    "difficulty": "technical",
+    "difficultyReason": "Seven-thousander with a glaciated normal route (Razdelnaya route, Russian grade 2-3A); non-technical for its height but serious at altitude.",
+    "summary": "Lenin Peak (Ibn Sina Peak) straddles the Kyrgyz-Tajik border in the Zaalay Range and is one of the most climbed 7,000 m peaks.",
+    "normalRoute": {
+      "start": "Achik Tash base camp (3,600 m), by road from Osh via Sary-Tash",
+      "parking": "Achik Tash base camp",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "3 weeks as an expedition",
+      "description": "From Achik Tash climb to Camp 1 (4,400 m) on Lenin glacier, then through crevassed slopes to Camp 2 and over Razdelnaya peak (6,148 m) to Camp 3, before the long summit ridge."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug"
+    ],
+    "seasonNotes": "Climbing season is July and August, when the base camps are open.",
+    "hazards": [
+      "Altitude",
+      "Avalanches (a 1990 avalanche killed 43 climbers at Camp 2)",
+      "Crevasses",
+      "Border-zone permit"
+    ],
+    "nearestTown": "Osh"
+  },
+  "TJ-osm366184519": {
+    "difficulty": "serious",
+    "difficultyReason": "Highest peak of the Fann Mountains; a non-technical but long and high scramble on scree and snow (Russian 1B-2A).",
+    "summary": "Chimtarga is the highest peak of the Fann Mountains, above the turquoise Alauddin lakes.",
+    "normalRoute": {
+      "start": "Alauddin lakes or Mutnye lakes camp, via Artuch",
+      "parking": "Artuch alpine camp",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2-3 days",
+      "description": "From Artuch walk to the Mutnye lakes, then climb over the Chimtarga pass area and long scree and snow slopes to the summit."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September.",
+    "hazards": [
+      "Loose scree and rockfall",
+      "Altitude",
+      "Snow slopes"
+    ],
+    "nearestTown": "Panjakent"
+  }
+}

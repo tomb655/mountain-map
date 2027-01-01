@@ -1,0 +1,311 @@
+{
+ "_meta": {
+  "source": "Camptocamp.org (CC BY-SA)",
+  "generated": "2027-01-01"
+ },
+ "TR-osm161859493": {
+  "waypoint": 224074,
+  "url": "https://www.camptocamp.org/waypoints/224074",
+  "matchedBy": "name",
+  "offsetM": 558,
+  "routes": [
+   {
+    "id": 269850,
+    "title": "Versant E",
+    "titlePrefix": "Süphan Dağı",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1558,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 224076,
+    "title": "Versant S",
+    "titlePrefix": "Süphan Dağı",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "TR-osm320969687": {
+  "waypoint": 294778,
+  "url": "https://www.camptocamp.org/waypoints/294778",
+  "matchedBy": "name",
+  "offsetM": 24,
+  "routes": [
+   {
+    "id": 377743,
+    "title": "Voie normale depuis Olgunlar",
+    "titlePrefix": "Kaçkar Dağı",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1900,
+    "days": [
+     "2"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 294779,
+    "title": "via del glaciar NW",
+    "titlePrefix": "Kaçkar Dağı",
+    "lang": "es",
+    "activities": [
+     "mountain_climbing",
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "AD+",
+    "viaFerrata": null,
+    "gainM": 1700,
+    "days": [
+     "2"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "TR-osm100778739": {
+  "waypoint": 41365,
+  "url": "https://www.camptocamp.org/waypoints/41365",
+  "matchedBy": "name",
+  "offsetM": 52,
+  "routes": [
+   {
+    "id": 1203025,
+    "title": "Face NW",
+    "titlePrefix": "Erciyes Dağı",
+    "lang": "fr",
+    "activities": [
+     "skitouring",
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD+",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "medium"
+   },
+   {
+    "id": 278385,
+    "title": "Arête E",
+    "titlePrefix": "Erciyes Dağı",
+    "lang": "fr",
+    "activities": [
+     "skitouring",
+     "snow_ice_mixed",
+     "hiking"
+    ],
+    "hiking": "T5",
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 1720,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 50665,
+    "title": "Face E",
+    "titlePrefix": "Erciyes Dağı",
+    "lang": "fr",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1900,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "TR-osm6017431752": {
+  "waypoint": 42150,
+  "url": "https://www.camptocamp.org/waypoints/42150",
+  "matchedBy": "name",
+  "offsetM": 509,
+  "routes": [
+   {
+    "id": 436291,
+    "title": "Arête E",
+    "titlePrefix": "Demirkazık",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD+",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 51723,
+    "title": "Tour anti-horaire",
+    "titlePrefix": "Demirkazık",
+    "lang": "fr",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1230,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "TR-osm295416869": {
+  "waypoint": 41384,
+  "url": "https://www.camptocamp.org/waypoints/41384",
+  "matchedBy": "position",
+  "offsetM": 85,
+  "routes": [
+   {
+    "id": 50704,
+    "title": "per la Yalak Deresi e Celikbuyduran Pinari",
+    "titlePrefix": "Embler / Emler / Engin Tepe",
+    "lang": "it",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 2000,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "TR-osm1860375410": {
+  "waypoint": 268255,
+  "url": "https://www.camptocamp.org/waypoints/268255",
+  "matchedBy": "position",
+  "offsetM": 102,
+  "routes": [
+   {
+    "id": 268275,
+    "title": "Face W, depuis Sapakonak",
+    "titlePrefix": "Mont Baset",
+    "lang": "fr",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1180,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "TR-osm8578886151": {
+  "waypoint": 42897,
+  "url": "https://www.camptocamp.org/waypoints/42897",
+  "matchedBy": "position",
+  "offsetM": 29,
+  "routes": [
+   {
+    "id": 52733,
+    "title": "Tour",
+    "titlePrefix": "Alaça",
+    "lang": "fr",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1638,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 52717,
+    "title": "Depuis le vallon d'Emli Bogazi",
+    "titlePrefix": "Alaça",
+    "lang": "fr",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 2100,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "TR-osm244313497": {
+  "waypoint": 41354,
+  "url": "https://www.camptocamp.org/waypoints/41354",
+  "matchedBy": "name",
+  "offsetM": 76,
+  "routes": [
+   {
+    "id": 50638,
+    "title": "Couloir NE",
+    "titlePrefix": "Hasan Dag",
+    "lang": "fr",
+    "activities": [
+     "skitouring",
+     "hiking"
+    ],
+    "hiking": "T5",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1266,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ }
+}

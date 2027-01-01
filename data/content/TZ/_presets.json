@@ -1,0 +1,30 @@
+{
+  "_comment": "Shared gear lists for the Tanzanian mountains. Kilimanjaro and Meru can only be climbed with a licensed guide and park permits; acclimatisation is essential.",
+  "alpinehike": {
+    "summer": [
+      "Sturdy mountain boots with a good grip",
+      "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+      "Park map; guides are compulsory",
+      "Food, plenty of water, sun cream and sunglasses",
+      "Helmet on rocky and cable-protected routes"
+    ],
+    "winter": [
+      "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+      "Rainy seasons (March-May, November) make the trails muddy and the summit icy"
+    ]
+  },
+  "highalpine": {
+    "summer": [
+      "Mountaineering boots that take crampons, crampons and an ice axe",
+      "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a certified mountain guide)",
+      "Helmet",
+      "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
+      "Glacier glasses and high-factor sun cream",
+      "Map, altimeter or GPS, head torch; hut reservation"
+    ],
+    "winter": [
+      "Ski-mountaineering or winter alpinism only: full avalanche kit (transceiver, shovel, probe) and training",
+      "Check the avalanche bulletin; most huts are closed or have only a winter room outside summer"
+    ]
+  }
+}

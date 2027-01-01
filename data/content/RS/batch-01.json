@@ -1,0 +1,60 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "sections": "Famous Serbian peaks: standard routes from general guidebook knowledge"
+  },
+  "RS-osm3617105363": {
+    "difficulty": "moderate",
+    "difficultyReason": "Marked trail (T2) from Babin Zub in Stara Planina Nature Park, on the Bulgarian border.",
+    "summary": "Midžor is the highest peak of Serbia outside Kosovo, on the Bulgarian border in the Stara Planina range.",
+    "normalRoute": {
+      "start": "Babin Zub (road from Knjaževac)",
+      "parking": "Babin Zub",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-7",
+      "description": "From the Babin Zub area follow the marked ridge trail east over open grassland to Midžor on the border."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October.",
+    "hazards": [
+      "Fog on the open ridge",
+      "Border area: carry ID"
+    ],
+    "nearestTown": "Knjaževac"
+  },
+  "RS-osm470378461": {
+    "difficulty": "easy",
+    "difficultyReason": "Road and ski slopes to the summit area of Kopaonik (T1); a mausoleum of the botanist Josif Pančić stands on top.",
+    "summary": "Pančićev vrh is the highest point of Kopaonik, Serbia's biggest ski resort, with Josif Pančić's mausoleum on its summit.",
+    "normalRoute": {
+      "start": "Kopaonik resort (Suvo Rudište)",
+      "parking": "Kopaonik resort",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2-3",
+      "description": "From the Kopaonik resort walk up the ski slopes or the road to the summit area."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October for walking; the summit holds a military installation with restricted areas.",
+    "hazards": [
+      "Restricted military area on the summit"
+    ],
+    "nearestTown": "Brus"
+  }
+}

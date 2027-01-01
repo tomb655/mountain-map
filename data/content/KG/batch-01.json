@@ -1,0 +1,85 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "sections": "Famous Tian Shan and Pamir peaks in Kyrgyzstan: standard routes from general guidebook knowledge"
+  },
+  "KG-osm274275911": {
+    "difficulty": "technical",
+    "difficultyReason": "The northernmost 7,000 m peak, notorious for cold and storms; the Zvezdochka glacier route needs long glacier travel and steep snow.",
+    "summary": "Jengish Chokusu (Pik Pobeda, Victory Peak) is the highest mountain in the Tian Shan, on the Kyrgyz-Chinese border.",
+    "normalRoute": {
+      "start": "South Inylchek base camp (4,000 m), reached by helicopter from Karkara or Maida Adyr",
+      "parking": "Helicopter from Karkara or Maida Adyr",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "4-5 weeks as an expedition",
+      "description": "From South Inylchek base camp the classic route climbs to Vazha Pshavela peak and then along a very long, exposed ridge at over 7,000 m to the summit."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug"
+    ],
+    "seasonNotes": "Climbing season is July and August, when the base camps are open.",
+    "hazards": [
+      "Extreme cold and storms",
+      "Very long summit ridge above 7,000 m",
+      "Avalanches",
+      "Border-zone permit"
+    ],
+    "nearestTown": "Karakol"
+  },
+  "KG-osm2117690354": {
+    "difficulty": "technical",
+    "difficultyReason": "Steep rock, ice and fixed ropes on the west ridge from the North or South Inylchek glacier.",
+    "summary": "Khan Tengri is a beautiful marble pyramid in the central Tian Shan, glowing red at sunset, on the Kyrgyz-Kazakh-Chinese border.",
+    "normalRoute": {
+      "start": "North or South Inylchek base camp (helicopter from Karkara)",
+      "parking": "Helicopter from Karkara or Maida Adyr",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "3-4 weeks as an expedition",
+      "description": "The classic route from South Inylchek climbs to the West ridge and follows it on mixed ground with fixed ropes to the summit."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug"
+    ],
+    "seasonNotes": "Climbing season is July and August, when the base camps are open.",
+    "hazards": [
+      "Avalanches on the approach",
+      "Altitude",
+      "Storms",
+      "Border-zone permit"
+    ],
+    "nearestTown": "Karakol"
+  },
+  "KG-osm349008747": {
+    "difficulty": "technical",
+    "difficultyReason": "Seven-thousander with a glaciated normal route (Razdelnaya route, Russian grade 2-3A); non-technical for its height but serious at altitude.",
+    "summary": "Lenin Peak (Ibn Sina Peak) straddles the Kyrgyz-Tajik border in the Zaalay Range and is one of the most climbed 7,000 m peaks.",
+    "normalRoute": {
+      "start": "Achik Tash base camp (3,600 m), by road from Osh via Sary-Tash",
+      "parking": "Achik Tash base camp",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "3 weeks as an expedition",
+      "description": "From Achik Tash climb to Camp 1 (4,400 m) on Lenin glacier, then through crevassed slopes to Camp 2 and over Razdelnaya peak (6,148 m) to Camp 3, before the long summit ridge."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug"
+    ],
+    "seasonNotes": "Climbing season is July and August, when the base camps are open.",
+    "hazards": [
+      "Altitude",
+      "Avalanches (a 1990 avalanche killed 43 climbers at Camp 2)",
+      "Crevasses",
+      "Border-zone permit"
+    ],
+    "nearestTown": "Osh"
+  }
+}

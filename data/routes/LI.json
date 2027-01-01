@@ -1,0 +1,145 @@
+{
+  "_meta": {
+    "generated": "2027-01-01",
+    "method": "Cheapest route on OpenStreetMap paths (weighted for SAC grade) from the summit to the nearest road open to cars, lift station or railway station; out and back. Ascent from Copernicus DEM GLO-90 with the surveyed summit height.",
+    "attribution": "© OpenStreetMap contributors (ODbL); Copernicus DEM GLO-90 (© DLR, Airbus; EU/ESA)"
+  },
+  "LI-osm1966389671": {
+    "status": "ok",
+    "oneWayKm": 9.68,
+    "distanceKm": 19.4,
+    "ascentM": 1501,
+    "startElevationM": 1833,
+    "start": {
+      "kind": "lift",
+      "name": "Älpli",
+      "parking": "",
+      "lat": 47.01257,
+      "lon": 9.58846
+    },
+    "offPathM": 1,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Jenins",
+      "place": "village",
+      "km": 2.6
+    }
+  },
+  "LI-osm425270092": {
+    "status": "ok",
+    "oneWayKm": 8.28,
+    "distanceKm": 16.6,
+    "ascentM": 1334,
+    "startElevationM": 1833,
+    "start": {
+      "kind": "lift",
+      "name": "Älpli",
+      "parking": "",
+      "lat": 47.01257,
+      "lon": 9.58846
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Jenins",
+      "place": "village",
+      "km": 2.6
+    }
+  },
+  "LI-osm333223250": {
+    "status": "ok",
+    "oneWayKm": 6.73,
+    "distanceKm": 13.5,
+    "ascentM": 1285,
+    "startElevationM": 1357,
+    "start": {
+      "kind": "road",
+      "name": "Löchera",
+      "parking": "",
+      "lat": 47.08793,
+      "lon": 9.65002
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Brand",
+      "place": "village",
+      "km": 6.9
+    }
+  },
+  "LI-osm890269809": {
+    "status": "ok",
+    "oneWayKm": 11.48,
+    "distanceKm": 23,
+    "ascentM": 1810,
+    "startElevationM": 1034,
+    "start": {
+      "kind": "road",
+      "name": "Wanderparkplatz Alpe Gamp",
+      "parking": "Wanderparkplatz Alpe Gamp",
+      "lat": 47.18107,
+      "lon": 9.65388
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Latz",
+      "place": "village",
+      "km": 1.1
+    }
+  },
+  "LI-osm12040710625": {
+    "status": "ok",
+    "oneWayKm": 9.82,
+    "distanceKm": 19.6,
+    "ascentM": 1987,
+    "startElevationM": 780,
+    "start": {
+      "kind": "road",
+      "name": "Saminaweg",
+      "parking": "",
+      "lat": 47.20786,
+      "lon": 9.61205
+    },
+    "offPathM": 794,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Frastanz",
+      "place": "village",
+      "km": 1.7
+    }
+  },
+  "LI-osm26863444": {
+    "status": "ok",
+    "oneWayKm": 9.04,
+    "distanceKm": 18.1,
+    "ascentM": 1756,
+    "startElevationM": 881,
+    "start": {
+      "kind": "road",
+      "name": "Herrenweg",
+      "parking": "",
+      "lat": 47.20701,
+      "lon": 9.60774
+    },
+    "offPathM": 9,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Frastanz",
+      "place": "village",
+      "km": 2.1
+    }
+  }
+}

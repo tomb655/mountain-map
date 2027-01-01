@@ -1,0 +1,59 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "sections": "Famous Armenian peaks: standard routes from general guidebook knowledge"
+  },
+  "AM-osm2264359074": {
+    "difficulty": "challenging",
+    "difficultyReason": "Rough path and scree (T3) from Lake Kari; the north summit is the highest point of Armenia and needs some scrambling.",
+    "summary": "Mount Aragats is the highest mountain in Armenia, a huge extinct volcano with four summits around a crater.",
+    "normalRoute": {
+      "start": "Lake Kari (road from Byurakan, 3,200 m)",
+      "parking": "Lake Kari",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "8-10 for the north summit",
+      "description": "From Lake Kari the south summit (3,879 m) is a straightforward walk. The north summit, the highest, needs a long crossing of the crater with snowfields and a scramble on its final ridge."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September; snow lingers in the crater into July.",
+    "hazards": [
+      "Snowfields in the crater",
+      "Storms",
+      "Altitude"
+    ],
+    "nearestTown": "Byurakan"
+  },
+  "AM-osm1247758356": {
+    "difficulty": "moderate",
+    "difficultyReason": "Rough path (T2) up a volcanic cone with a crater lake, in the Geghama range.",
+    "summary": "Azhdahak is the highest peak of the Geghama Mountains, a volcano with a small crater lake on top.",
+    "normalRoute": {
+      "start": "Geghama plateau (4x4 track from Gavar or Garni)",
+      "parking": "End of the 4x4 track",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "4-5",
+      "description": "From the end of the 4x4 track walk up the open volcanic slopes to the crater rim and the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "June to September.",
+    "hazards": [
+      "Rough 4x4 access",
+      "Fog"
+    ],
+    "nearestTown": "Gavar"
+  }
+}

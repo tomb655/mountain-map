@@ -1,0 +1,214 @@
+{
+ "_meta": {
+  "source": "Camptocamp.org (CC BY-SA)",
+  "generated": "2027-01-01"
+ },
+ "KG-osm274275911": {
+  "waypoint": 535351,
+  "url": "https://www.camptocamp.org/waypoints/535351",
+  "matchedBy": "position",
+  "offsetM": 77,
+  "routes": []
+ },
+ "KG-osm2117690354": {
+  "waypoint": 183429,
+  "url": "https://www.camptocamp.org/waypoints/183429",
+  "matchedBy": "name",
+  "offsetM": 56,
+  "routes": [
+   {
+    "id": 938527,
+    "title": "Versant S",
+    "titlePrefix": "Khan Tengri",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "4"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 372191,
+    "title": "Voie Solomatov (voie normale face N)",
+    "titlePrefix": "Khan Tengri",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": 3210,
+    "days": [
+     "5"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 228198,
+    "title": "Par la route Progrebietski jusqu'au camp III (voie normale kirghize du Khan Tengri)",
+    "titlePrefix": "Pic Petka - пик Петьки (épaule du Khan Tengri)",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": 2120,
+    "days": [
+     "4"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 183408,
+    "title": "Arête N",
+    "titlePrefix": "Pic Petka - пик Петьки (épaule du Khan Tengri)",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "AD",
+    "viaFerrata": null,
+    "gainM": 2000,
+    "days": [
+     "3"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "KG-osm5604553748": {
+  "waypoint": 1365944,
+  "url": "https://www.camptocamp.org/waypoints/1365944",
+  "matchedBy": "position",
+  "offsetM": 26,
+  "routes": [
+   {
+    "id": 1365945,
+    "title": "Face N",
+    "titlePrefix": "Pik Kosmos / Pik Schmidt",
+    "lang": "fr",
+    "activities": [
+     "mountain_climbing",
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   }
+  ]
+ },
+ "KG-osm349009586": {
+  "waypoint": 1601228,
+  "url": "https://www.camptocamp.org/waypoints/1601228",
+  "matchedBy": "name",
+  "offsetM": 0,
+  "routes": [
+   {
+    "id": 1601184,
+    "title": "Standard ascent",
+    "titlePrefix": "Gezart",
+    "lang": "en",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD-",
+    "viaFerrata": null,
+    "gainM": 1100,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   }
+  ]
+ },
+ "KG-osm3345999243": {
+  "waypoint": 947477,
+  "url": "https://www.camptocamp.org/waypoints/947477",
+  "matchedBy": "position",
+  "offsetM": 67,
+  "routes": [
+   {
+    "id": 917607,
+    "title": "Versant NW (voie normale)",
+    "titlePrefix": "Pic Semionova/Семенова-Тяньшанского",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "AD+",
+    "viaFerrata": null,
+    "gainM": 1500,
+    "days": [
+     "2"
+    ],
+    "quality": "fine"
+   }
+  ]
+ },
+ "KG-osm2439696849": {
+  "waypoint": 291357,
+  "url": "https://www.camptocamp.org/waypoints/291357",
+  "matchedBy": "position",
+  "offsetM": 17,
+  "routes": [
+   {
+    "id": 292757,
+    "title": "Par la crête N depuis le camp de base Achik Tash du Pic Lénine",
+    "titlePrefix": "Pic Petrovski- пик Петровский",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD-",
+    "viaFerrata": null,
+    "gainM": 1207,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "KG-osm5605660902": {
+  "waypoint": 470891,
+  "url": "https://www.camptocamp.org/waypoints/470891",
+  "matchedBy": "position",
+  "offsetM": 11,
+  "routes": [
+   {
+    "id": 471262,
+    "title": "epiur pass y arista SW",
+    "titlePrefix": "Pic Albatros - Пик Альбатрос",
+    "lang": "es",
+    "activities": [
+     "mountain_climbing",
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": 2170,
+    "days": [
+     "3"
+    ],
+    "quality": "medium"
+   }
+  ]
+ }
+}

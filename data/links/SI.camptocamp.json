@@ -1,0 +1,4727 @@
+{
+ "_meta": {
+  "source": "Camptocamp.org (CC BY-SA)",
+  "generated": "2027-01-01"
+ },
+ "SI-osm26864958": {
+  "waypoint": 38951,
+  "url": "https://www.camptocamp.org/waypoints/38951",
+  "matchedBy": "name",
+  "offsetM": 0,
+  "routes": [
+   {
+    "id": 1937865,
+    "title": "Transversale Alpine Slovène",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "10+"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 1588106,
+    "title": "Helba",
+    "titlePrefix": "Triglav",
+    "lang": "sl",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "TD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 1268880,
+    "title": "Smer Prusik - Szalay",
+    "titlePrefix": "Triglav",
+    "lang": "sl",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1266974,
+    "title": "Sanjski ozebnik",
+    "titlePrefix": "Triglav",
+    "lang": "en",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "ED",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1266919,
+    "title": "Čopov steber",
+    "titlePrefix": "Triglav",
+    "lang": "es",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "TD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 800203,
+    "title": "Winter standard ascent (E ridge)",
+    "titlePrefix": "Triglav",
+    "lang": "en",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": 1914,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 784948,
+    "title": "Slovenska smer",
+    "titlePrefix": "Triglav",
+    "lang": "sl",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": 1200,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 681751,
+    "title": "SW ridge from Dom Planika",
+    "titlePrefix": "Triglav",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 463,
+    "days": [
+     "2"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 679424,
+    "title": "E ridge from Triglavski dom",
+    "titlePrefix": "Triglav",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 349,
+    "days": [],
+    "quality": "medium"
+   },
+   {
+    "id": 583353,
+    "title": "Skalaška smer in Gorenjska smer",
+    "titlePrefix": "Triglav",
+    "lang": "sl",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "D+",
+    "viaFerrata": null,
+    "gainM": 1485,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 552798,
+    "title": "E ridge from Dom Planika",
+    "titlePrefix": "Triglav",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 463,
+    "days": [],
+    "quality": "medium"
+   },
+   {
+    "id": 363028,
+    "title": "SW ridge from Koča na Doliču",
+    "titlePrefix": "Triglav",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 713,
+    "days": [
+     "2"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 238577,
+    "title": "Bavarska smer y Nemška smer",
+    "titlePrefix": "Triglav",
+    "lang": "es",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": 1850,
+    "days": [],
+    "quality": "medium"
+   },
+   {
+    "id": 56101,
+    "title": "NW ridge (Plemenice route)",
+    "titlePrefix": "Triglav",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T5",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1849,
+    "days": [],
+    "quality": "fine"
+   }
+  ]
+ },
+ "SI-osm26864590": {
+  "waypoint": 668348,
+  "url": "https://www.camptocamp.org/waypoints/668348",
+  "matchedBy": "name",
+  "offsetM": 12,
+  "routes": [
+   {
+    "id": 1932127,
+    "title": "Extended Slovenian Mountain Trail",
+    "titlePrefix": "",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "medium"
+   },
+   {
+    "id": 1499330,
+    "title": "from Krnica",
+    "titlePrefix": "Škrlatica",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1640,
+    "days": [],
+    "quality": "medium"
+   },
+   {
+    "id": 1499213,
+    "title": "from the Vrata valley",
+    "titlePrefix": "Škrlatica",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1740,
+    "days": [],
+    "quality": "medium"
+   },
+   {
+    "id": 668373,
+    "title": "Škrlatica et Dolkova Špica en boucle",
+    "titlePrefix": "Škrlatica",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1730,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SI-osm474849673": {
+  "waypoint": 38823,
+  "url": "https://www.camptocamp.org/waypoints/38823",
+  "matchedBy": "name",
+  "offsetM": 2,
+  "routes": [
+   {
+    "id": 1932127,
+    "title": "Extended Slovenian Mountain Trail",
+    "titlePrefix": "",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "medium"
+   },
+   {
+    "id": 1819190,
+    "title": "Briljantina",
+    "titlePrefix": "Mangart",
+    "lang": "en",
+    "activities": [
+     "rock_climbing"
+    ],
+    "hiking": null,
+    "alpine": "TD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 1808799,
+    "title": "Standard ascent from Mangartsko sedlo",
+    "titlePrefix": "Mangart",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 780,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1672398,
+    "title": "via Travnik",
+    "titlePrefix": "Mangart",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1670610,
+    "title": "The Italian Ferrata",
+    "titlePrefix": "Mangart",
+    "lang": "en",
+    "activities": [
+     "hiking",
+     "via_ferrata"
+    ],
+    "hiking": "T5",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1663335,
+    "title": "from the Koritnica Valley",
+    "titlePrefix": "Mangart",
+    "lang": "en",
+    "activities": [
+     "hiking",
+     "via_ferrata"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 787808,
+    "title": "slovenska pot",
+    "titlePrefix": "Mangart",
+    "lang": "sl",
+    "activities": [
+     "hiking",
+     "via_ferrata"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": "K2",
+    "gainM": 780,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 164746,
+    "title": "z Belopeških jezer",
+    "titlePrefix": "Klanška škrbina",
+    "lang": "sl",
+    "activities": [
+     "skitouring",
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1125,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 47162,
+    "title": "s severa",
+    "titlePrefix": "Mangart",
+    "lang": "sl",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1750,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SI-osm1330277039": {
+  "waypoint": 38789,
+  "url": "https://www.camptocamp.org/waypoints/38789",
+  "matchedBy": "name",
+  "offsetM": 1,
+  "routes": [
+   {
+    "id": 1937865,
+    "title": "Transversale Alpine Slovène",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "10+"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 1668131,
+    "title": "iz Zadnje Trente",
+    "titlePrefix": "Jalovec",
+    "lang": "sl",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1685,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 1668129,
+    "title": "from Tamar via Jalovška škrbina",
+    "titlePrefix": "Jalovec",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1657669,
+    "title": "from Zavetišče pod Špičkom",
+    "titlePrefix": "Jalovec",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1657403,
+    "title": "from Kotovo sedlo",
+    "titlePrefix": "Jalovec",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 53312,
+    "title": "Ozebnik",
+    "titlePrefix": "Jalovec",
+    "lang": "sl",
+    "activities": [
+     "skitouring",
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "AD",
+    "viaFerrata": null,
+    "gainM": 1705,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SI-osm2914618312": {
+  "waypoint": 785321,
+  "url": "https://www.camptocamp.org/waypoints/785321",
+  "matchedBy": "name",
+  "offsetM": 15,
+  "routes": [
+   {
+    "id": 1812064,
+    "title": "from Za Ak",
+    "titlePrefix": "Veliki Oltar",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T5",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1870,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1659417,
+    "title": "from Bivak II",
+    "titlePrefix": "Veliki Oltar",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T5",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   }
+  ]
+ },
+ "SI-osm4980134620": {
+  "waypoint": 38900,
+  "url": "https://www.camptocamp.org/waypoints/38900",
+  "matchedBy": "name",
+  "offsetM": 74,
+  "routes": [
+   {
+    "id": 1660180,
+    "title": "from Pogačnikov dom",
+    "titlePrefix": "Razor",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 550,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 47260,
+    "title": "z Mlinarice (JZ)",
+    "titlePrefix": "Razor",
+    "lang": "sl",
+    "activities": [
+     "skitouring",
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "AD",
+    "viaFerrata": null,
+    "gainM": 1170,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SI-osm2914618212": {
+  "waypoint": 668346,
+  "url": "https://www.camptocamp.org/waypoints/668346",
+  "matchedBy": "name",
+  "offsetM": 11,
+  "routes": [
+   {
+    "id": 668373,
+    "title": "Škrlatica et Dolkova Špica en boucle",
+    "titlePrefix": "Škrlatica",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1730,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SI-osm363608488": {
+  "waypoint": 38794,
+  "url": "https://www.camptocamp.org/waypoints/38794",
+  "matchedBy": "name",
+  "offsetM": 8,
+  "routes": [
+   {
+    "id": 1814608,
+    "title": "from the Čez Hribarice col",
+    "titlePrefix": "Kanjavec",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 204,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1814561,
+    "title": "from the Dolič hut",
+    "titlePrefix": "Kanjavec",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 520,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 673077,
+    "title": "Skozi Rižo (vires du Kanjavec)",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T5",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 465862,
+    "title": "Traversée S-N, du refuge de Savica au refuge de Dolič (Tržaška koča)",
+    "titlePrefix": "Kanjavec",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 2000,
+    "days": [
+     "2"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 47128,
+    "title": "Depuis Komna",
+    "titlePrefix": "Kanjavec",
+    "lang": "fr",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1915,
+    "days": [
+     "2"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 47127,
+    "title": "Da Krma",
+    "titlePrefix": "Kanjavec",
+    "lang": "it",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 2300,
+    "days": [
+     "2"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 47126,
+    "title": "Da Trenta (N)",
+    "titlePrefix": "Kanjavec",
+    "lang": "it",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1868,
+    "days": [
+     "2"
+    ],
+    "quality": "fine"
+   }
+  ]
+ },
+ "SI-osm10234455751": {
+  "waypoint": 43017,
+  "url": "https://www.camptocamp.org/waypoints/43017",
+  "matchedBy": "name",
+  "offsetM": 2,
+  "routes": [
+   {
+    "id": 1962131,
+    "title": "Dolge stene (Arête SE)",
+    "titlePrefix": "Grintovec",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T5",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1660,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1937865,
+    "title": "Transversale Alpine Slovène",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "10+"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 794837,
+    "title": "Špremova pot (SZ greben)",
+    "titlePrefix": "Grintovec",
+    "lang": "sl",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1678,
+    "days": [
+     "2"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 794565,
+    "title": "Arête NE (voie Frischauf)",
+    "titlePrefix": "Grintovec",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1678,
+    "days": [
+     "2"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 577151,
+    "title": "Voie normale",
+    "titlePrefix": "Grintovec",
+    "lang": "fr",
+    "activities": [
+     "hiking",
+     "skitouring"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1957,
+    "days": [
+     "2",
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 52966,
+    "title": "Na Jame",
+    "titlePrefix": "Grintovec",
+    "lang": "it",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1650,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SI-osm26864358": {
+  "waypoint": 129957,
+  "url": "https://www.camptocamp.org/waypoints/129957",
+  "matchedBy": "name",
+  "offsetM": 1,
+  "routes": [
+   {
+    "id": 1951650,
+    "title": "Turn - Rašiška smer",
+    "titlePrefix": "Prisojnik",
+    "lang": "sl",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "medium"
+   },
+   {
+    "id": 1697847,
+    "title": "Hudičev žleb",
+    "titlePrefix": "Prisojnik",
+    "lang": "en",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "AD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "medium"
+   },
+   {
+    "id": 1688661,
+    "title": "Slap pod Hudičevim žlebom",
+    "titlePrefix": "Pod Prisojnikom",
+    "lang": "en",
+    "activities": [
+     "ice_climbing"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1665028,
+    "title": "Jubilejna pot",
+    "titlePrefix": "Prisojnik",
+    "lang": "en",
+    "activities": [
+     "hiking",
+     "via_ferrata"
+    ],
+    "hiking": "T5",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1658093,
+    "title": "Ridge route",
+    "titlePrefix": "Prisojnik",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1657940,
+    "title": "Slovenska pot (south)",
+    "titlePrefix": "Prisojnik",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "medium"
+   },
+   {
+    "id": 1292559,
+    "title": "Hudičev steber",
+    "titlePrefix": "Prisojnik",
+    "lang": "fr",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1268125,
+    "title": "Srednji slap",
+    "titlePrefix": "Pod Prisojnikom",
+    "lang": "en",
+    "activities": [
+     "ice_climbing"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1268121,
+    "title": "Centralni slap",
+    "titlePrefix": "Pod Prisojnikom",
+    "lang": "en",
+    "activities": [
+     "ice_climbing"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1268089,
+    "title": "Lambada",
+    "titlePrefix": "Pod Prisojnikom",
+    "lang": "en",
+    "activities": [
+     "ice_climbing"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 912188,
+    "title": "Hanzova pot",
+    "titlePrefix": "Prisojnik",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T5",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 692486,
+    "title": "Desni slap",
+    "titlePrefix": "Pod Prisojnikom",
+    "lang": "fr",
+    "activities": [
+     "ice_climbing"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 583124,
+    "title": "Obraz Ajdovske deklice",
+    "titlePrefix": "Prisojnik",
+    "lang": "fr",
+    "activities": [
+     "rock_climbing"
+    ],
+    "hiking": null,
+    "alpine": "TD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 130165,
+    "title": "skozi Prednje okno",
+    "titlePrefix": "Prisojnik",
+    "lang": "sl",
+    "activities": [
+     "hiking",
+     "via_ferrata"
+    ],
+    "hiking": "T5",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1100,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   }
+  ]
+ },
+ "SI-osm2914618216": {
+  "waypoint": 672236,
+  "url": "https://www.camptocamp.org/waypoints/672236",
+  "matchedBy": "name",
+  "offsetM": 7,
+  "routes": [
+   {
+    "id": 822882,
+    "title": "Jugova grapa",
+    "titlePrefix": "Dovški križ",
+    "lang": "fr",
+    "activities": [
+     "skitouring",
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "AD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 678052,
+    "title": "Megakamin",
+    "titlePrefix": "Dovški križ",
+    "lang": "es",
+    "activities": [
+     "rock_climbing"
+    ],
+    "hiking": null,
+    "alpine": "AD+",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 672268,
+    "title": "običajni pristop mimo bivaka II",
+    "titlePrefix": "Dovški križ",
+    "lang": "sl",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T5",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1612,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SI-osm2959489693": {
+  "waypoint": 1588925,
+  "url": "https://www.camptocamp.org/waypoints/1588925",
+  "matchedBy": "name",
+  "offsetM": 7,
+  "routes": [
+   {
+    "id": 1937865,
+    "title": "Transversale Alpine Slovène",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "10+"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 794678,
+    "title": "Kremžarjeva pot (S greben)",
+    "titlePrefix": "Kočna",
+    "lang": "sl",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1660,
+    "days": [
+     "2",
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 52970,
+    "title": "Z vrha v Dolce",
+    "titlePrefix": "Kočna",
+    "lang": "it",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1650,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SI-osm1595165507": {
+  "waypoint": 585069,
+  "url": "https://www.camptocamp.org/waypoints/585069",
+  "matchedBy": "name",
+  "offsetM": 18,
+  "routes": [
+   {
+    "id": 1932127,
+    "title": "Extended Slovenian Mountain Trail",
+    "titlePrefix": "",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "medium"
+   },
+   {
+    "id": 1695430,
+    "title": "Smer lenuhov",
+    "titlePrefix": "Rjavina",
+    "lang": "en",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1659572,
+    "title": "from Dom Valentina Staniča",
+    "titlePrefix": "Rjavina",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1599286,
+    "title": "Lepotica in zver",
+    "titlePrefix": "Rjavina",
+    "lang": "en",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "ED5",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1263304,
+    "title": "NE ridge",
+    "titlePrefix": "Rjavina",
+    "lang": "en",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "AD-",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1263303,
+    "title": "Drofenik - Križaj",
+    "titlePrefix": "Rjavina",
+    "lang": "en",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "AD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1263295,
+    "title": "Dimnik - Krušic",
+    "titlePrefix": "Rjavina",
+    "lang": "en",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "AD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1263271,
+    "title": "Centralna smer",
+    "titlePrefix": "Rjavina",
+    "lang": "sl",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "TD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1263269,
+    "title": "Rjavinine grede",
+    "titlePrefix": "Rjavina",
+    "lang": "en",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "AD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1263265,
+    "title": "Milijarda",
+    "titlePrefix": "Rjavina",
+    "lang": "fr",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "TD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1263264,
+    "title": "Babilon",
+    "titlePrefix": "Rjavina",
+    "lang": "en",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1258869,
+    "title": "plezalna pot iz Pekla",
+    "titlePrefix": "Rjavina",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "medium"
+   },
+   {
+    "id": 587009,
+    "title": "Labirint",
+    "titlePrefix": "Rjavina",
+    "lang": "fr",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "TD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SI-osm4491766056": {
+  "waypoint": 684709,
+  "url": "https://www.camptocamp.org/waypoints/684709",
+  "matchedBy": "name",
+  "offsetM": 0,
+  "routes": [
+   {
+    "id": 1937865,
+    "title": "Transversale Alpine Slovène",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "10+"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 1930348,
+    "title": "Streža",
+    "titlePrefix": "Skuta",
+    "lang": "en",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 1932,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1292141,
+    "title": "Direktna čez ploščo (slab direct)",
+    "titlePrefix": "Skuta",
+    "lang": "en",
+    "activities": [
+     "rock_climbing"
+    ],
+    "hiking": null,
+    "alpine": "ED",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1267554,
+    "title": "Arista Sur",
+    "titlePrefix": "Skuta",
+    "lang": "es",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "AD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 792773,
+    "title": "običajni pristop (čez Velike pode)",
+    "titlePrefix": "Skuta",
+    "lang": "sl",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1931,
+    "days": [
+     "2"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 791940,
+    "title": "iz Malih podov",
+    "titlePrefix": "Skuta",
+    "lang": "sl",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 418,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 667949,
+    "title": "Turska gora et Skuta en boucle depuis Kamniška Bistrica",
+    "titlePrefix": "Skuta",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 2200,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SI-osm1330277049": {
+  "waypoint": 38939,
+  "url": "https://www.camptocamp.org/waypoints/38939",
+  "matchedBy": "name",
+  "offsetM": 4,
+  "routes": [
+   {
+    "id": 1690177,
+    "title": "Tomazinova smer",
+    "titlePrefix": "Stenar",
+    "lang": "en",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1661481,
+    "title": "from Pogačnikov dom",
+    "titlePrefix": "Stenar",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 47314,
+    "title": "Per la Sovatna",
+    "titlePrefix": "Stenar",
+    "lang": "it",
+    "activities": [
+     "skitouring",
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1486,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 47313,
+    "title": "Per la Stenarska vratca da NE",
+    "titlePrefix": "Stenar",
+    "lang": "it",
+    "activities": [
+     "skitouring",
+     "hiking"
+    ],
+    "hiking": "T5",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1486,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SI-osm2914618916": {
+  "waypoint": 783346,
+  "url": "https://www.camptocamp.org/waypoints/783346",
+  "matchedBy": "name",
+  "offsetM": 53,
+  "routes": [
+   {
+    "id": 1297382,
+    "title": "Zasmojena",
+    "titlePrefix": "Široka peč",
+    "lang": "en",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1292556,
+    "title": "Opium",
+    "titlePrefix": "Široka peč",
+    "lang": "en",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "TD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1292541,
+    "title": "Vzhodni steber (E pillar)",
+    "titlePrefix": "Široka peč",
+    "lang": "en",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "AD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1264216,
+    "title": "Čihula route",
+    "titlePrefix": "Široka peč",
+    "lang": "en",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "TD+",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   }
+  ]
+ },
+ "SI-osm2376257108": {
+  "waypoint": 38937,
+  "url": "https://www.camptocamp.org/waypoints/38937",
+  "matchedBy": "name",
+  "offsetM": 1,
+  "routes": [
+   {
+    "id": 1932127,
+    "title": "Extended Slovenian Mountain Trail",
+    "titlePrefix": "",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "medium"
+   },
+   {
+    "id": 1499155,
+    "title": "from Krnica",
+    "titlePrefix": "Špik",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1350,
+    "days": [],
+    "quality": "medium"
+   },
+   {
+    "id": 1268881,
+    "title": "Dibona - Escher",
+    "titlePrefix": "Špik",
+    "lang": "en",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 583434,
+    "title": "Direktna",
+    "titlePrefix": "Špik",
+    "lang": "fr",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "D+",
+    "viaFerrata": null,
+    "gainM": 1048,
+    "days": [],
+    "quality": "medium"
+   },
+   {
+    "id": 47311,
+    "title": "Da W",
+    "titlePrefix": "Špik",
+    "lang": "it",
+    "activities": [
+     "skitouring",
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1572,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SI-osm2143684697": {
+  "waypoint": 1577101,
+  "url": "https://www.camptocamp.org/waypoints/1577101",
+  "matchedBy": "name",
+  "offsetM": 1,
+  "routes": [
+   {
+    "id": 1673985,
+    "title": "from the S along the Visoka Rosojanska route",
+    "titlePrefix": "Kanin",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1577154,
+    "title": "from the Kanin cable car Upper station",
+    "titlePrefix": "Lasca Plagna",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 550,
+    "days": [
+     "1",
+     "2"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "SI-osm5171115987": {
+  "waypoint": 781256,
+  "url": "https://www.camptocamp.org/waypoints/781256",
+  "matchedBy": "name",
+  "offsetM": 25,
+  "routes": [
+   {
+    "id": 787049,
+    "title": "(Z) SZ greben",
+    "titlePrefix": "Pelc nad Klonicami",
+    "lang": "sl",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": 1558,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SI-osm2418090660": {
+  "waypoint": 672006,
+  "url": "https://www.camptocamp.org/waypoints/672006",
+  "matchedBy": "name",
+  "offsetM": 1,
+  "routes": [
+   {
+    "id": 672029,
+    "title": "običajni pristop",
+    "titlePrefix": "Kukova špica",
+    "lang": "sl",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1577,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "SI-osm5182200408": {
+  "waypoint": 783351,
+  "url": "https://www.camptocamp.org/waypoints/783351",
+  "matchedBy": "name",
+  "offsetM": 15,
+  "routes": [
+   {
+    "id": 1816550,
+    "title": "Pot k spominski plošči Tinetu Miheliču",
+    "titlePrefix": "",
+    "lang": "sl",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1115,
+    "days": [],
+    "quality": "medium"
+   },
+   {
+    "id": 1662188,
+    "title": "from Pogačnikov dom",
+    "titlePrefix": "Pihavec",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   }
+  ]
+ },
+ "SI-osm2510809399": {
+  "waypoint": 38842,
+  "url": "https://www.camptocamp.org/waypoints/38842",
+  "matchedBy": "name",
+  "offsetM": 6,
+  "routes": [
+   {
+    "id": 47183,
+    "title": "Da NW",
+    "titlePrefix": "Monte Leupa",
+    "lang": "it",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 552,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SI-osm363301055": {
+  "waypoint": 793797,
+  "url": "https://www.camptocamp.org/waypoints/793797",
+  "matchedBy": "name",
+  "offsetM": 9,
+  "routes": [
+   {
+    "id": 794145,
+    "title": "Traversée Koča pri Triglavskih Jezerih >> Zasavska koča na Prehodavcih",
+    "titlePrefix": "Veliko špičje",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 900,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 389900,
+    "title": "z Zasavske koče",
+    "titlePrefix": "Veliko Špičje (Lepo Špičje)",
+    "lang": "sl",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 327,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SI-osm9139683499": {
+  "waypoint": 578745,
+  "url": "https://www.camptocamp.org/waypoints/578745",
+  "matchedBy": "position",
+  "offsetM": 282,
+  "routes": [
+   {
+    "id": 1962388,
+    "title": "Kombinacija Klubske smeri in Sešetre",
+    "titlePrefix": "Planjava",
+    "lang": "sl",
+    "activities": [
+     "rock_climbing"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1962385,
+    "title": "Greben",
+    "titlePrefix": "Planjava",
+    "lang": "sl",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "medium"
+   },
+   {
+    "id": 1962125,
+    "title": "Zlatolaska",
+    "titlePrefix": "Planjava",
+    "lang": "sl",
+    "activities": [
+     "rock_climbing"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1962122,
+    "title": "Mali cekin",
+    "titlePrefix": "Planjava",
+    "lang": "sl",
+    "activities": [
+     "rock_climbing"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1267267,
+    "title": "Bela grapa",
+    "titlePrefix": "Planjava ",
+    "lang": "en",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "TD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1265409,
+    "title": "Celjska smer ",
+    "titlePrefix": "Planjava",
+    "lang": "fr",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "AD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1263963,
+    "title": "Stolp",
+    "titlePrefix": "Planjava",
+    "lang": "fr",
+    "activities": [
+     "rock_climbing"
+    ],
+    "hiking": null,
+    "alpine": "TD-",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "medium"
+   },
+   {
+    "id": 1263962,
+    "title": "Kratkohlača",
+    "titlePrefix": "Planjava",
+    "lang": "fr",
+    "activities": [
+     "rock_climbing"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "medium"
+   },
+   {
+    "id": 1263960,
+    "title": "Humar - Škarja",
+    "titlePrefix": "Planjava",
+    "lang": "fr",
+    "activities": [
+     "rock_climbing"
+    ],
+    "hiking": null,
+    "alpine": "D-",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "medium"
+   },
+   {
+    "id": 1263943,
+    "title": "Arista SSW desde Sukalnik",
+    "titlePrefix": "Planjava",
+    "lang": "es",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "medium"
+   },
+   {
+    "id": 1263927,
+    "title": "Arista desde Macesnovec",
+    "titlePrefix": "Planjava",
+    "lang": "es",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "medium"
+   },
+   {
+    "id": 1263911,
+    "title": "Grapa za Rdečim kupom",
+    "titlePrefix": "Planjava",
+    "lang": "es",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "AD",
+    "viaFerrata": null,
+    "gainM": 1793,
+    "days": [],
+    "quality": "medium"
+   },
+   {
+    "id": 1263893,
+    "title": "Wisiakova grapa",
+    "titlePrefix": "Planjava",
+    "lang": "es",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": 1449,
+    "days": [],
+    "quality": "medium"
+   },
+   {
+    "id": 1263781,
+    "title": "Poševna zajeda",
+    "titlePrefix": "Planjava",
+    "lang": "sl",
+    "activities": [
+     "rock_climbing"
+    ],
+    "hiking": null,
+    "alpine": "AD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "medium"
+   },
+   {
+    "id": 1263766,
+    "title": "Smer Svetelove",
+    "titlePrefix": "Planjava",
+    "lang": "sl",
+    "activities": [
+     "rock_climbing"
+    ],
+    "hiking": null,
+    "alpine": "AD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "medium"
+   },
+   {
+    "id": 1263755,
+    "title": "Steber (\"X\")",
+    "titlePrefix": "Planjava",
+    "lang": "es",
+    "activities": [
+     "rock_climbing"
+    ],
+    "hiking": null,
+    "alpine": "AD",
+    "viaFerrata": null,
+    "gainM": 1470,
+    "days": [],
+    "quality": "medium"
+   },
+   {
+    "id": 1161051,
+    "title": "Arista NW",
+    "titlePrefix": "Planjava",
+    "lang": "es",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "PD+",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "medium"
+   },
+   {
+    "id": 823813,
+    "title": "Križaj - Rupar",
+    "titlePrefix": "Planjava",
+    "lang": "es",
+    "activities": [
+     "rock_climbing"
+    ],
+    "hiking": null,
+    "alpine": "AD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 791125,
+    "title": "par la face W",
+    "titlePrefix": "Planjava",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1793,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 791065,
+    "title": "depuis la brèche Škarje",
+    "titlePrefix": "Planjava",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 934,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 791021,
+    "title": "s Korošice in preko Srebrnega sedla",
+    "titlePrefix": "Planjava",
+    "lang": "sl",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 586,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 699324,
+    "title": "Kovač - Michler - Roller",
+    "titlePrefix": "Planjava",
+    "lang": "fr",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "PD+",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 673466,
+    "title": "čez Planjavske zelenice",
+    "titlePrefix": "Planjava",
+    "lang": "sl",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T5",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1793,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SI-osm471529350": {
+  "waypoint": 38681,
+  "url": "https://www.camptocamp.org/waypoints/38681",
+  "matchedBy": "name",
+  "offsetM": 0,
+  "routes": [
+   {
+    "id": 1702237,
+    "title": "via Sovatna",
+    "titlePrefix": "Bovški Gamsovec",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1380,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1690153,
+    "title": "Velika grapa (The big gully)",
+    "titlePrefix": "Bovški Gamsovec",
+    "lang": "en",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "D-",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1661479,
+    "title": "iz Pogačnikovega doma",
+    "titlePrefix": "Bovški Gamsovec",
+    "lang": "sl",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 1661477,
+    "title": "from Luknja",
+    "titlePrefix": "Bovški Gamsovec",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1380,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 46988,
+    "title": "Da S (da Luknja)",
+    "titlePrefix": "Bovški Gamsovec",
+    "lang": "it",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SI-osm2418090672": {
+  "waypoint": 583840,
+  "url": "https://www.camptocamp.org/waypoints/583840",
+  "matchedBy": "name",
+  "offsetM": 14,
+  "routes": [
+   {
+    "id": 1517424,
+    "title": "Sveča",
+    "titlePrefix": "Travnik",
+    "lang": "en",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "TD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 1292520,
+    "title": "Zajeda",
+    "titlePrefix": "Travnik",
+    "lang": "es",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "TD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1292440,
+    "title": "Gully between Travnik and Šite",
+    "titlePrefix": "Travnik",
+    "lang": "en",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1264225,
+    "title": "Črni biser (black pearl)",
+    "titlePrefix": "Travnik",
+    "lang": "en",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "ED",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 583845,
+    "title": "Debeljakova Varianta",
+    "titlePrefix": "Travnik",
+    "lang": "sl",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "TD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SI-osm1843185025": {
+  "waypoint": 581941,
+  "url": "https://www.camptocamp.org/waypoints/581941",
+  "matchedBy": "name",
+  "offsetM": 0,
+  "routes": [
+   {
+    "id": 1937865,
+    "title": "Transversale Alpine Slovène",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "10+"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 1928326,
+    "title": "Južni greben (South Ridge)",
+    "titlePrefix": "Ojstrica",
+    "lang": "en",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1820209,
+    "title": "from Planina Ravne",
+    "titlePrefix": "Ojstrica",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 850,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1292128,
+    "title": "Desna smer (right route)",
+    "titlePrefix": "Ojstrica",
+    "lang": "en",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1267543,
+    "title": "Herle - Vršnik",
+    "titlePrefix": "Ojstrica",
+    "lang": "en",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 790528,
+    "title": "Voie Kopinšek",
+    "titlePrefix": "Ojstrica",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1513,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 790281,
+    "title": "Voie normale (S)",
+    "titlePrefix": "Ojstrica",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1700,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 790188,
+    "title": "depuis la brèche Škarje (W)",
+    "titlePrefix": "Ojstrica",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1513,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 673653,
+    "title": "Vzhodni greben (Kocbekov greben)",
+    "titlePrefix": "Ojstrica",
+    "lang": "sl",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1700,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 667966,
+    "title": "Krog Kamniška Bela - Kamniško sedlo",
+    "titlePrefix": "Ojstrica",
+    "lang": "sl",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1850,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 581959,
+    "title": "Ogrin - Omersa",
+    "titlePrefix": "Ojstrica",
+    "lang": "sl",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SI-osm1675512681": {
+  "waypoint": 783353,
+  "url": "https://www.camptocamp.org/waypoints/783353",
+  "matchedBy": "name",
+  "offsetM": 58,
+  "routes": [
+   {
+    "id": 1932127,
+    "title": "Extended Slovenian Mountain Trail",
+    "titlePrefix": "",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "medium"
+   },
+   {
+    "id": 1664662,
+    "title": "from Koča pri izviru Soče (Zadnja Trenta)",
+    "titlePrefix": "Bavški Grintavec",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1664651,
+    "title": "from Sedlo Kanja (Kanjski preval)",
+    "titlePrefix": "Bavški Grintavec",
+    "lang": "en",
+    "activities": [
+     "hiking",
+     "via_ferrata"
+    ],
+    "hiking": "T5",
+    "alpine": null,
+    "viaFerrata": "K4",
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1270484,
+    "title": "Arête SW",
+    "titlePrefix": "Bavški Grintavec",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1700,
+    "days": [],
+    "quality": "draft"
+   }
+  ]
+ },
+ "SI-osm1676708361": {
+  "waypoint": 43016,
+  "url": "https://www.camptocamp.org/waypoints/43016",
+  "matchedBy": "name",
+  "offsetM": 2,
+  "routes": [
+   {
+    "id": 1269626,
+    "title": "Medvedova kri",
+    "titlePrefix": "Briceljk",
+    "lang": "en",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "TD+",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1268757,
+    "title": "Novogoriška",
+    "titlePrefix": "Briceljk",
+    "lang": "en",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "TD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1266144,
+    "title": "Lovska smer",
+    "titlePrefix": "Briceljk",
+    "lang": "en",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "AD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1264338,
+    "title": "Cesar - Comici",
+    "titlePrefix": "Briceljk",
+    "lang": "en",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "TD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 52965,
+    "title": "Per via normale",
+    "titlePrefix": "Briceljk",
+    "lang": "it",
+    "activities": [
+     "skitouring",
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1646,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   }
+  ]
+ },
+ "SI-osm2510809383": {
+  "waypoint": 1814133,
+  "url": "https://www.camptocamp.org/waypoints/1814133",
+  "matchedBy": "name",
+  "offsetM": 1,
+  "routes": [
+   {
+    "id": 1814182,
+    "title": "from Prevala",
+    "titlePrefix": "Velika Črnelska špica",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   }
+  ]
+ },
+ "SI-osm5510746523": {
+  "waypoint": 585276,
+  "url": "https://www.camptocamp.org/waypoints/585276",
+  "matchedBy": "name",
+  "offsetM": 618,
+  "routes": [
+   {
+    "id": 1292538,
+    "title": "Herlec - Kočevar",
+    "titlePrefix": "Šite",
+    "lang": "en",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1264221,
+    "title": "Zajeda (dihedral)",
+    "titlePrefix": "Šite",
+    "lang": "en",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "TD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 585286,
+    "title": "Belač - Zupan",
+    "titlePrefix": "Šite",
+    "lang": "sl",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": 1310,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SI-osm11962546130": {
+  "waypoint": 825870,
+  "url": "https://www.camptocamp.org/waypoints/825870",
+  "matchedBy": "name",
+  "offsetM": 58,
+  "routes": []
+ },
+ "SI-osm304095171": {
+  "waypoint": 767570,
+  "url": "https://www.camptocamp.org/waypoints/767570",
+  "matchedBy": "name",
+  "offsetM": 0,
+  "routes": [
+   {
+    "id": 1811903,
+    "title": "from Rudno Polje",
+    "titlePrefix": "Tosc",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 950,
+    "days": [],
+    "quality": "draft"
+   }
+  ]
+ },
+ "SI-osm459740371": {
+  "waypoint": 589152,
+  "url": "https://www.camptocamp.org/waypoints/589152",
+  "matchedBy": "name",
+  "offsetM": 1,
+  "routes": [
+   {
+    "id": 1558853,
+    "title": "Klasična smer",
+    "titlePrefix": "Brana",
+    "lang": "en",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": 1653,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1546420,
+    "title": "Zelena sled",
+    "titlePrefix": "Brana",
+    "lang": "en",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "D+",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1263488,
+    "title": "Šija",
+    "titlePrefix": "Brana",
+    "lang": "fr",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1263476,
+    "title": "Bosova grapa",
+    "titlePrefix": "Brana",
+    "lang": "sl",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1263446,
+    "title": "Zgornji steber",
+    "titlePrefix": "Brana",
+    "lang": "fr",
+    "activities": [
+     "rock_climbing"
+    ],
+    "hiking": null,
+    "alpine": "AD-",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1263443,
+    "title": "Lower pillar (spodnji steber)",
+    "titlePrefix": "Brana",
+    "lang": "en",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "AD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1263440,
+    "title": "Gully between the pillars",
+    "titlePrefix": "Brana",
+    "lang": "en",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1263418,
+    "title": "Domžalska grapa",
+    "titlePrefix": "Brana",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "AD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1263417,
+    "title": "Kamniška grapa",
+    "titlePrefix": "Brana",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "AD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1263413,
+    "title": "Gamsje police",
+    "titlePrefix": "Brana",
+    "lang": "sl",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1263405,
+    "title": "Kovač's route",
+    "titlePrefix": "Brana",
+    "lang": "en",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "TD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 788387,
+    "title": "Voie normale",
+    "titlePrefix": "Brana",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 389,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   }
+  ]
+ },
+ "SI-osm26863438": {
+  "waypoint": 38806,
+  "url": "https://www.camptocamp.org/waypoints/38806",
+  "matchedBy": "name",
+  "offsetM": 0,
+  "routes": [
+   {
+    "id": 1937865,
+    "title": "Transversale Alpine Slovène",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "10+"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 1674710,
+    "title": "from Krnsko jezero",
+    "titlePrefix": "Krn / Monte Nero",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1550,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1674475,
+    "title": "Silvo Koren route",
+    "titlePrefix": "Krn / Monte Nero",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T5",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1700,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1674460,
+    "title": "Zahodna drežniška smer",
+    "titlePrefix": "Krn / Monte Nero",
+    "lang": "en",
+    "activities": [
+     "hiking",
+     "via_ferrata"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1700,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1674455,
+    "title": "SW ridge from Drežnica",
+    "titlePrefix": "Krn / Monte Nero",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1700,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1674229,
+    "title": "SW ridge from Planina Kuhinja",
+    "titlePrefix": "Krn / Monte Nero",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1250,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 47140,
+    "title": "Da S",
+    "titlePrefix": "Monte Nero",
+    "lang": "it",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1254,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SI-osm474857405": {
+  "waypoint": 39421,
+  "url": "https://www.camptocamp.org/waypoints/39421",
+  "matchedBy": "name",
+  "offsetM": 10,
+  "routes": [
+   {
+    "id": 1818153,
+    "title": "from Ljubelj",
+    "titlePrefix": "Stol",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1400,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1687438,
+    "title": "from Završnica",
+    "titlePrefix": "Stol",
+    "lang": "en",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1170,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1687372,
+    "title": "from Podnar",
+    "titlePrefix": "Stol",
+    "lang": "en",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1200,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 717534,
+    "title": "Severni greben (ferata)",
+    "titlePrefix": "Stol",
+    "lang": "sl",
+    "activities": [
+     "via_ferrata",
+     "hiking"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1280,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 717449,
+    "title": "Johannsenrinne",
+    "titlePrefix": "Hochstuhl / Stol",
+    "lang": "fr",
+    "activities": [
+     "skitouring",
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": 1280,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 705314,
+    "title": "od Valvasorjevega doma",
+    "titlePrefix": "Stol",
+    "lang": "sl",
+    "activities": [
+     "hiking",
+     "skitouring"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1100,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 518198,
+    "title": "Grüne Ries",
+    "titlePrefix": "Stol",
+    "lang": "en",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1250,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 161376,
+    "title": "Gipfelrinne",
+    "titlePrefix": "Hochstuhl",
+    "lang": "de",
+    "activities": [
+     "skitouring",
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": 1280,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 47923,
+    "title": "iz Medvedjega dola čez sedlo Belščica",
+    "titlePrefix": "Stol",
+    "lang": "sl",
+    "activities": [
+     "skitouring",
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1276,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SI-osm13042711137": {
+  "waypoint": 792205,
+  "url": "https://www.camptocamp.org/waypoints/792205",
+  "matchedBy": "name",
+  "offsetM": 96,
+  "routes": [
+   {
+    "id": 1686965,
+    "title": "via Koren",
+    "titlePrefix": "Kalški greben",
+    "lang": "en",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1360,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 795826,
+    "title": "Severni greben",
+    "titlePrefix": "Kalški greben",
+    "lang": "sl",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1663,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   }
+  ]
+ },
+ "SI-osm2914618315": {
+  "waypoint": 1050331,
+  "url": "https://www.camptocamp.org/waypoints/1050331",
+  "matchedBy": "name",
+  "offsetM": 0,
+  "routes": [
+   {
+    "id": 1050333,
+    "title": "običajni pristop",
+    "titlePrefix": "Vernar",
+    "lang": "sl",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1275,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SI-osm2513074861": {
+  "waypoint": 672926,
+  "url": "https://www.camptocamp.org/waypoints/672926",
+  "matchedBy": "name",
+  "offsetM": 0,
+  "routes": [
+   {
+    "id": 1932127,
+    "title": "Extended Slovenian Mountain Trail",
+    "titlePrefix": "",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "medium"
+   },
+   {
+    "id": 1393631,
+    "title": "Mokre sanje",
+    "titlePrefix": "Rombon",
+    "lang": "sl",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "TD+",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1265085,
+    "title": "Soška fronta",
+    "titlePrefix": "Rombon",
+    "lang": "en",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "TD+",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 672930,
+    "title": "depuis le fort de Kluže",
+    "titlePrefix": "Rombon",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1676,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   }
+  ]
+ },
+ "SI-osm2466988785": {
+  "waypoint": 773482,
+  "url": "https://www.camptocamp.org/waypoints/773482",
+  "matchedBy": "name",
+  "offsetM": 4,
+  "routes": [
+   {
+    "id": 1932127,
+    "title": "Extended Slovenian Mountain Trail",
+    "titlePrefix": "",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "medium"
+   },
+   {
+    "id": 1817099,
+    "title": "Hudi prask (crossing from Okrešelj to Matkov kot)",
+    "titlePrefix": "",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T5",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 940,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 786718,
+    "title": "Avrikelj",
+    "titlePrefix": "Mrzla gora",
+    "lang": "es",
+    "activities": [
+     "rock_climbing"
+    ],
+    "hiking": null,
+    "alpine": "AD+",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 786717,
+    "title": "Direktna",
+    "titlePrefix": "Mrzla gora",
+    "lang": "fr",
+    "activities": [
+     "rock_climbing"
+    ],
+    "hiking": null,
+    "alpine": "D+",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 786371,
+    "title": "Arête W (voie normale)",
+    "titlePrefix": "Mrzla gora",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 807,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   }
+  ]
+ },
+ "SI-osm474855258": {
+  "waypoint": 148548,
+  "url": "https://www.camptocamp.org/waypoints/148548",
+  "matchedBy": "name",
+  "offsetM": 30,
+  "routes": [
+   {
+    "id": 1792582,
+    "title": "NE ridge",
+    "titlePrefix": "Kepa",
+    "lang": "en",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 1245,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1792542,
+    "title": "Hornerweg",
+    "titlePrefix": "Kepa",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1245,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 934632,
+    "title": "z Dovjega",
+    "titlePrefix": "Kepa",
+    "lang": "sl",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 149781,
+    "title": "Zahodna vesina",
+    "titlePrefix": "Kepa",
+    "lang": "sl",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1225,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SI-osm26863420": {
+  "waypoint": 1349316,
+  "url": "https://www.camptocamp.org/waypoints/1349316",
+  "matchedBy": "name",
+  "offsetM": 1,
+  "routes": [
+   {
+    "id": 1819702,
+    "title": "via Dolga njiva",
+    "titlePrefix": "Košutnikov turn",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1054,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1138481,
+    "title": "ÖTK Klettersteig",
+    "titlePrefix": "Košutnikov turn",
+    "lang": "fr",
+    "activities": [
+     "via_ferrata"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": "K4",
+    "gainM": 800,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SI-osm1936298585": {
+  "waypoint": 688873,
+  "url": "https://www.camptocamp.org/waypoints/688873",
+  "matchedBy": "name",
+  "offsetM": 5,
+  "routes": [
+   {
+    "id": 688886,
+    "title": "iz Srenjskega prevala",
+    "titlePrefix": "Mali Draški vrh ",
+    "lang": "sl",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 173,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   }
+  ]
+ },
+ "SI-osm26864845": {
+  "waypoint": 40180,
+  "url": "https://www.camptocamp.org/waypoints/40180",
+  "matchedBy": "name",
+  "offsetM": 5,
+  "routes": [
+   {
+    "id": 1937865,
+    "title": "Transversale Alpine Slovène",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "10+"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 1687061,
+    "title": "Peto žrelo",
+    "titlePrefix": "Storžič",
+    "lang": "en",
+    "activities": [
+     "skitouring",
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD+",
+    "viaFerrata": null,
+    "gainM": 1300,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 1581765,
+    "title": "via Škarjev rob",
+    "titlePrefix": "Storžič",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1581715,
+    "title": "through Žrelo",
+    "titlePrefix": "Storžič",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1581675,
+    "title": "via Psica",
+    "titlePrefix": "Storžič",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "medium"
+   },
+   {
+    "id": 1546957,
+    "title": "SW ridge",
+    "titlePrefix": "Storžič",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1500,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1266856,
+    "title": "Kramarjeva smer",
+    "titlePrefix": "Storžič",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "AD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 830077,
+    "title": "from Bašeljski preval (E)",
+    "titlePrefix": "Storžič",
+    "lang": "en",
+    "activities": [
+     "hiking",
+     "snow_ice_mixed"
+    ],
+    "hiking": "T2",
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 501,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 48949,
+    "title": "JZ grapa (Ror)",
+    "titlePrefix": "Storžič",
+    "lang": "sl",
+    "activities": [
+     "skitouring",
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1530,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SI-osm474860432": {
+  "waypoint": 579204,
+  "url": "https://www.camptocamp.org/waypoints/579204",
+  "matchedBy": "name",
+  "offsetM": 0,
+  "routes": [
+   {
+    "id": 1932127,
+    "title": "Extended Slovenian Mountain Trail",
+    "titlePrefix": "",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "medium"
+   },
+   {
+    "id": 794416,
+    "title": "Arête N",
+    "titlePrefix": "Velika Baba",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1200,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 794140,
+    "title": "po ferati",
+    "titlePrefix": "Velika Baba",
+    "lang": "sl",
+    "activities": [
+     "via_ferrata"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": "K3",
+    "gainM": 1130,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 794096,
+    "title": "Voie normale",
+    "titlePrefix": "Velika Baba",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1260,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 579213,
+    "title": "Nova centralna smer",
+    "titlePrefix": "Velika Baba",
+    "lang": "sl",
+    "activities": [
+     "rock_climbing"
+    ],
+    "hiking": null,
+    "alpine": "AD+",
+    "viaFerrata": null,
+    "gainM": 1103,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SI-osm474863256": {
+  "waypoint": 1078651,
+  "url": "https://www.camptocamp.org/waypoints/1078651",
+  "matchedBy": "position",
+  "offsetM": 1,
+  "routes": [
+   {
+    "id": 1932127,
+    "title": "Extended Slovenian Mountain Trail",
+    "titlePrefix": "",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SI-osm3849384685": {
+  "waypoint": 1820503,
+  "url": "https://www.camptocamp.org/waypoints/1820503",
+  "matchedBy": "name",
+  "offsetM": 1,
+  "routes": [
+   {
+    "id": 1820583,
+    "title": "Veliki vrh and Velika Zelenica from Podvežak",
+    "titlePrefix": "",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 954,
+    "days": [],
+    "quality": "draft"
+   }
+  ]
+ },
+ "SI-osm1330277041": {
+  "waypoint": 807230,
+  "url": "https://www.camptocamp.org/waypoints/807230",
+  "matchedBy": "name",
+  "offsetM": 1,
+  "routes": [
+   {
+    "id": 1821651,
+    "title": "from  Dolga njiva (ridge traverse)",
+    "titlePrefix": "Kladivo",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1200,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1821650,
+    "title": "from Kofce",
+    "titlePrefix": "Kladivo",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1200,
+    "days": [],
+    "quality": "draft"
+   }
+  ]
+ },
+ "SI-osm8942557424": {
+  "waypoint": 587308,
+  "url": "https://www.camptocamp.org/waypoints/587308",
+  "matchedBy": "name",
+  "offsetM": 7,
+  "routes": [
+   {
+    "id": 1263320,
+    "title": "Gully between Ribežni and Srebrnjak",
+    "titlePrefix": "Srebrnjak",
+    "lang": "en",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 782986,
+    "title": "Pilier NW",
+    "titlePrefix": "Srebrnjak",
+    "lang": "fr",
+    "activities": [
+     "rock_climbing"
+    ],
+    "hiking": null,
+    "alpine": "AD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 587432,
+    "title": "Še bolj centralna",
+    "titlePrefix": "Srebrnjak",
+    "lang": "sl",
+    "activities": [
+     "rock_climbing"
+    ],
+    "hiking": null,
+    "alpine": "D",
+    "viaFerrata": null,
+    "gainM": 1138,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SI-osm1330277050": {
+  "waypoint": 1161140,
+  "url": "https://www.camptocamp.org/waypoints/1161140",
+  "matchedBy": "position",
+  "offsetM": 2,
+  "routes": [
+   {
+    "id": 1932127,
+    "title": "Extended Slovenian Mountain Trail",
+    "titlePrefix": "",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "medium"
+   },
+   {
+    "id": 1811899,
+    "title": "from Hajnževo sedlo",
+    "titlePrefix": "Veliki vrh (Košuta)",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1180,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1161189,
+    "title": "depuis Kofce",
+    "titlePrefix": "Veliki vrh (Košuta)",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SI-osm1369928139": {
+  "waypoint": 773293,
+  "url": "https://www.camptocamp.org/waypoints/773293",
+  "matchedBy": "name",
+  "offsetM": 1,
+  "routes": [
+   {
+    "id": 1814062,
+    "title": "Tolminski Kuk - Vrh nad Škrbino traverse",
+    "titlePrefix": "",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1814053,
+    "title": "from Tolminske Ravne",
+    "titlePrefix": "Tolminski Kuk",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1200,
+    "days": [],
+    "quality": "draft"
+   }
+  ]
+ },
+ "SI-osm2402201041": {
+  "waypoint": 790666,
+  "url": "https://www.camptocamp.org/waypoints/790666",
+  "matchedBy": "name",
+  "offsetM": 1,
+  "routes": [
+   {
+    "id": 1821175,
+    "title": "Ute - Krofička traverse",
+    "titlePrefix": "",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1300,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 790736,
+    "title": "Voie normale",
+    "titlePrefix": "Krofička",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1246,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   }
+  ]
+ },
+ "SI-osm2418090685": {
+  "waypoint": 38966,
+  "url": "https://www.camptocamp.org/waypoints/38966",
+  "matchedBy": "name",
+  "offsetM": 30,
+  "routes": [
+   {
+    "id": 47343,
+    "title": "Da E",
+    "titlePrefix": "Zadnjiški Ozebnik",
+    "lang": "it",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1383,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SI-osm1594993025": {
+  "waypoint": 231343,
+  "url": "https://www.camptocamp.org/waypoints/231343",
+  "matchedBy": "name",
+  "offsetM": 11,
+  "routes": [
+   {
+    "id": 1937865,
+    "title": "Transversale Alpine Slovène",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "10+"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 1804849,
+    "title": "via Durce",
+    "titlePrefix": "Raduha",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 750,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1804841,
+    "title": "Climbing path",
+    "titlePrefix": "Raduha",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 750,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1687188,
+    "title": "via the Koča na Loki hut (from Radušnik)",
+    "titlePrefix": "Raduha",
+    "lang": "en",
+    "activities": [
+     "skitouring",
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1010,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "SI-osm4208908065": {
+  "waypoint": 783352,
+  "url": "https://www.camptocamp.org/waypoints/783352",
+  "matchedBy": "position",
+  "offsetM": 6,
+  "routes": [
+   {
+    "id": 1937865,
+    "title": "Transversale Alpine Slovène",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "10+"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 1815753,
+    "title": "from Roblekov dom",
+    "titlePrefix": "Begunjščica",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 400,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1813196,
+    "title": "from Zelenica",
+    "titlePrefix": "Begunjščica",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1813194,
+    "title": "through the Born tunnel and via Prevala",
+    "titlePrefix": "Begunjščica",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1698299,
+    "title": "Smokuški plaz",
+    "titlePrefix": "Begunjščica",
+    "lang": "en",
+    "activities": [
+     "snow_ice_mixed",
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "medium"
+   },
+   {
+    "id": 1395668,
+    "title": "Šentanski plaz",
+    "titlePrefix": "Begunjščica",
+    "lang": "sl",
+    "activities": [
+     "skitouring",
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1395644,
+    "title": "Y  ",
+    "titlePrefix": "Begunjščica",
+    "lang": "sl",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1395642,
+    "title": "Osrednja grapa",
+    "titlePrefix": "Begunjščica",
+    "lang": "sl",
+    "activities": [
+     "snow_ice_mixed",
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   }
+  ]
+ },
+ "SI-osm1369928071": {
+  "waypoint": 41988,
+  "url": "https://www.camptocamp.org/waypoints/41988",
+  "matchedBy": "name",
+  "offsetM": 1,
+  "routes": [
+   {
+    "id": 1814062,
+    "title": "Tolminski Kuk - Vrh nad Škrbino traverse",
+    "titlePrefix": "",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 51427,
+    "title": "iz Tolminskih Raven",
+    "titlePrefix": "Vrh nad Škrbino",
+    "lang": "sl",
+    "activities": [
+     "skitouring",
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1141,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SI-osm2377793271": {
+  "waypoint": 41678,
+  "url": "https://www.camptocamp.org/waypoints/41678",
+  "matchedBy": "name",
+  "offsetM": 3,
+  "routes": [
+   {
+    "id": 1932127,
+    "title": "Extended Slovenian Mountain Trail",
+    "titlePrefix": "",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "medium"
+   },
+   {
+    "id": 1821648,
+    "title": "The hunter's path",
+    "titlePrefix": "Debela peč",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T5",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1144,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1334995,
+    "title": "depuis Krma",
+    "titlePrefix": "Debela peč",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 674908,
+    "title": "Parižanka",
+    "titlePrefix": "Debela peč",
+    "lang": "es",
+    "activities": [
+     "rock_climbing"
+    ],
+    "hiking": null,
+    "alpine": "TD-",
+    "viaFerrata": null,
+    "gainM": 930,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 674603,
+    "title": "Jesih - Potočnik",
+    "titlePrefix": "Debela peč",
+    "lang": "fr",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "AD",
+    "viaFerrata": null,
+    "gainM": 1144,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 51000,
+    "title": "by the SW edge",
+    "titlePrefix": "Debela peč",
+    "lang": "en",
+    "activities": [
+     "skitouring",
+     "hiking",
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 800,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SI-osm826487944": {
+  "waypoint": 1676197,
+  "url": "https://www.camptocamp.org/waypoints/1676197",
+  "matchedBy": "name",
+  "offsetM": 4,
+  "routes": []
+ }
+}

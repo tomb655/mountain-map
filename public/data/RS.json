@@ -1,0 +1,4228 @@
+[
+  {
+    "id": "RS-osm3617105363",
+    "name": "Midžor",
+    "heightM": 2169,
+    "heightFt": 7116,
+    "prominenceM": 1482,
+    "lat": 43.3952461,
+    "lon": 22.6775705,
+    "region": "Stara Planina",
+    "difficulty": "moderate",
+    "difficultyReason": "Marked trail (T2) from Babin Zub in Stara Planina Nature Park, on the Bulgarian border.",
+    "summary": "Midžor is the highest peak of Serbia outside Kosovo, on the Bulgarian border in the Stara Planina range.",
+    "normalRoute": {
+      "start": "Babin Zub (road from Knjaževac)",
+      "parking": "Babin Zub",
+      "distanceKm": 7.7,
+      "ascentM": 740,
+      "typicalHours": "6-7",
+      "description": "From the Babin Zub area follow the marked ridge trail east over open grassland to Midžor on the border."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October.",
+    "hazards": [
+      "Fog on the open ridge",
+      "Border area: carry ID"
+    ],
+    "nearestTown": "Knjaževac",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mid%C5%BEor"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/3617105363"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Crni Vrh, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm5172935830",
+    "name": "Pogled",
+    "heightM": 2154,
+    "heightFt": 7067,
+    "prominenceM": 380,
+    "lat": 42.8322797,
+    "lon": 20.3636462,
+    "region": "Serbian mountains",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Pogled is a 2,154 m peak in the Serbian mountains, with about 380 m of prominence. The nearest village to the start of its shortest mapped route is Vrba.",
+    "normalRoute": {
+      "start": "The road end near Vrba",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 15,
+      "ascentM": 1090,
+      "typicalHours": "5-6",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 860 m over 7.3 km from the road end near Vrba to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Vrba",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pogled_(mountain_peak)"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/5172935830"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Vrba, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm1168480953",
+    "name": "Dupljak",
+    "heightM": 2033,
+    "heightFt": 6670,
+    "prominenceM": 268,
+    "lat": 43.4260121,
+    "lon": 22.6612464,
+    "region": "Stara Planina",
+    "difficulty": "easy",
+    "difficultyReason": "Mapped paths graded T1 (hiking) lead to the summit.",
+    "summary": "Dupljak is a 2,033 m peak in the Stara Planina, with about 268 m of prominence. The nearest village to the start of its shortest mapped route is Crni Vrh.",
+    "normalRoute": {
+      "start": "The road end near Crni Vrh",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 6,
+      "ascentM": 580,
+      "typicalHours": "2-3",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 560 m over 3 km from the road end near Crni Vrh to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Crni Vrh",
+    "links": [
+      {
+        "label": "Wikipedia (sr)",
+        "url": "https://sr.wikipedia.org/wiki/%D0%94%D1%83%D0%BF%D1%99%D0%B0%D0%BA"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1168480953"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Crni Vrh, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm470378461",
+    "name": "Pančićev vrh",
+    "heightM": 2017,
+    "heightFt": 6617,
+    "prominenceM": 1477,
+    "lat": 43.2692547,
+    "lon": 20.8236633,
+    "region": "Kopaonik",
+    "difficulty": "easy",
+    "difficultyReason": "Road and ski slopes to the summit area of Kopaonik (T1); a mausoleum of the botanist Josif Pančić stands on top.",
+    "summary": "Pančićev vrh is the highest point of Kopaonik, Serbia's biggest ski resort, with Josif Pančić's mausoleum on its summit.",
+    "normalRoute": {
+      "start": "Kopaonik resort (Suvo Rudište)",
+      "parking": "Kopaonik resort",
+      "distanceKm": 4.9,
+      "ascentM": 290,
+      "typicalHours": "2-3",
+      "description": "From the Kopaonik resort walk up the ski slopes or the road to the summit area."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October for walking; the summit holds a military installation with restricted areas.",
+    "hazards": [
+      "Restricted military area on the summit"
+    ],
+    "nearestTown": "Brus",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pan%C4%8Di%C4%87%27s_Peak"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/470378461"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Garaža Kopaonik, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm4679577152",
+    "name": "Martinova čuka",
+    "heightM": 2011.1,
+    "heightFt": 6598,
+    "prominenceM": 104,
+    "lat": 43.3874001,
+    "lon": 22.7464817,
+    "region": "Stara Planina",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Martinova čuka is a 2,011 m peak in the Stara Planina, with about 104 m of prominence. The nearest village to the start of its shortest mapped route is Topli Do.",
+    "normalRoute": {
+      "start": "The road end near Topli Do",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 17,
+      "ascentM": 820,
+      "typicalHours": "5-6",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 320 m over 8.5 km from the road end near Topli Do to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Topli Do",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Martinova%20%C4%8Duka%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/4679577152"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Topli Do, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm4312385205",
+    "name": "Golemi Kamen",
+    "heightM": 1969,
+    "heightFt": 6460,
+    "prominenceM": 103,
+    "lat": 43.4334241,
+    "lon": 22.6388122,
+    "region": "Stara Planina",
+    "difficulty": "easy",
+    "difficultyReason": "Mapped paths graded T1 (hiking) lead to the summit.",
+    "summary": "Golemi Kamen is a 1,969 m peak in the Stara Planina, with about 103 m of prominence. The nearest village to the start of its shortest mapped route is Crni Vrh.",
+    "normalRoute": {
+      "start": "The road end near Crni Vrh",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 10,
+      "ascentM": 810,
+      "typicalHours": "3.5-4.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 500 m over 5 km from the road end near Crni Vrh to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Crni Vrh",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Golemi%20Kamen%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/4312385205"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Crni Vrh, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm4679575298",
+    "name": "Golema Čuka",
+    "heightM": 1967,
+    "heightFt": 6453,
+    "prominenceM": 119,
+    "lat": 43.3763811,
+    "lon": 22.7682814,
+    "region": "Stara Planina",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Golema Čuka is a 1,967 m peak in the Stara Planina, with about 119 m of prominence. The nearest village to the start of its shortest mapped route is Topli Do.",
+    "normalRoute": {
+      "start": "The road end near Topli Do",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 12,
+      "ascentM": 560,
+      "typicalHours": "3.5-4.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 270 m over 6.1 km from the road end near Topli Do to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Topli Do",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Golema%20%C4%8Cuka%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/4679575298"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Topli Do, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm1168463034",
+    "name": "Kopren",
+    "heightM": 1965,
+    "heightFt": 6447,
+    "prominenceM": 202,
+    "lat": 43.3042935,
+    "lon": 22.838299,
+    "region": "Stara Planina",
+    "difficulty": "challenging",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "summary": "Kopren is a 1,965 m peak in the Stara Planina, with about 202 m of prominence. The nearest village to the start of its shortest mapped route is Dojkinci.",
+    "normalRoute": {
+      "start": "The road end near Dojkinci",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 14,
+      "ascentM": 740,
+      "typicalHours": "4-5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 270 m over 6.9 km from the road end near Dojkinci to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Dojkinci",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kopren"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1168463034"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Dojkinci, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm4251007390",
+    "name": "Bratkova strana",
+    "heightM": 1943,
+    "heightFt": 6375,
+    "prominenceM": 245,
+    "lat": 43.3233755,
+    "lon": 22.7619711,
+    "region": "Stara Planina",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "Bratkova strana is a 1,943 m peak in the Stara Planina, with about 245 m of prominence.",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Pathless, possibly loose or exposed ground",
+      "Afternoon thunderstorms in summer: start early"
+    ],
+    "nearestTown": "Topli Do",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Bratkova%20strana%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/4251007390"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm2247303917",
+    "name": "Tri čuke",
+    "heightM": 1937,
+    "heightFt": 6355,
+    "prominenceM": 105,
+    "lat": 43.332222,
+    "lon": 22.823333,
+    "region": "Stara Planina",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Tri čuke is a 1,937 m peak in the Stara Planina, with about 105 m of prominence. The nearest village to the start of its shortest mapped route is Dojkinci.",
+    "normalRoute": {
+      "start": "The road end near Dojkinci",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 7.6,
+      "ascentM": 330,
+      "typicalHours": "2-2.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 240 m over 3.8 km from the road end near Dojkinci to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Dojkinci",
+    "links": [
+      {
+        "label": "Wikipedia (sr)",
+        "url": "https://sr.wikipedia.org/wiki/%D0%A2%D1%80%D0%B8_%D1%87%D1%83%D0%BA%D0%B5"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/2247303917"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Dojkinci, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm1357717119",
+    "name": "Vučak",
+    "heightM": 1936,
+    "heightFt": 6352,
+    "prominenceM": 133,
+    "lat": 43.2968745,
+    "lon": 20.8295541,
+    "region": "Kopaonik",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Vučak is a 1,936 m peak in the Kopaonik, with about 133 m of prominence. The nearest village to the start of its shortest mapped route is Kopaonik.",
+    "normalRoute": {
+      "start": "Zaselak Jaram, near Kopaonik",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 2.2,
+      "ascentM": 150,
+      "typicalHours": "0.5-1",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 150 m over 1.1 km from Zaselak Jaram, near Kopaonik to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Kopaonik",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Vu%C4%8Dak%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1357717119"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Zaselak Jaram, near Kopaonik, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm7819356891",
+    "name": "Velika gobelja",
+    "heightM": 1934,
+    "heightFt": 6345,
+    "prominenceM": 144,
+    "lat": 43.3178167,
+    "lon": 20.82345,
+    "region": "Kopaonik",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Velika gobelja is a 1,934 m peak in the Kopaonik, with about 144 m of prominence. The nearest village to the start of its shortest mapped route is Kopaonik.",
+    "normalRoute": {
+      "start": "Srebrnac, near Kopaonik",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 2.8,
+      "ascentM": 170,
+      "typicalHours": "1",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 170 m over 1.4 km from Srebrnac, near Kopaonik to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Kopaonik",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Velika%20gobelja%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/7819356891"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Srebrnac, near Kopaonik, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm2247303916",
+    "name": "Srebrna glava",
+    "heightM": 1933,
+    "heightFt": 6342,
+    "prominenceM": 175,
+    "lat": 43.1928885,
+    "lon": 23.0062766,
+    "region": "Stara Planina",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Srebrna glava is a 1,933 m peak in the Stara Planina, with about 175 m of prominence. The nearest village to the start of its shortest mapped route is Donji Krivodol.",
+    "normalRoute": {
+      "start": "Senokos, near Donji Krivodol",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 23,
+      "ascentM": 1170,
+      "typicalHours": "6.5-8.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,030 m over 11.7 km from Senokos, near Donji Krivodol to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Donji Krivodol",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Srebrna%20glava%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/2247303916"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Senokos, near Donji Krivodol, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm26862552",
+    "name": "Besna kobila",
+    "heightM": 1922,
+    "heightFt": 6306,
+    "prominenceM": 810,
+    "lat": 42.5295008,
+    "lon": 22.2305074,
+    "region": "Suva Planina and the south-east",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Besna kobila is a 1,922 m peak in the Suva Planina and the south-east, with about 810 m of prominence. The nearest village to the start of its shortest mapped route is Ploča.",
+    "normalRoute": {
+      "start": "442, near Ploča",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 6.9,
+      "ascentM": 350,
+      "typicalHours": "2-2.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 310 m over 3.5 km from 442, near Ploča to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Ploča",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Besna_Kobila"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/26862552"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from 442, near Ploča, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm5812784178",
+    "name": "Crnook",
+    "heightM": 1881,
+    "heightFt": 6171,
+    "prominenceM": 395,
+    "lat": 42.4253359,
+    "lon": 22.3907144,
+    "region": "Suva Planina and the south-east",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Crnook is a 1,881 m peak in the Suva Planina and the south-east, with about 395 m of prominence. The nearest village to the start of its shortest mapped route is Nazarica.",
+    "normalRoute": {
+      "start": "The road end near Nazarica",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 3.8,
+      "ascentM": 300,
+      "typicalHours": "1.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 300 m over 1.9 km from the road end near Nazarica to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Nazarica",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Crnook%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/5812784178"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Nazarica, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm2172295055",
+    "name": "Veliki Strešer",
+    "heightM": 1876,
+    "heightFt": 6155,
+    "prominenceM": 300,
+    "lat": 42.6265849,
+    "lon": 22.26745,
+    "region": "Suva Planina and the south-east",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Veliki Strešer is a 1,876 m peak in the Suva Planina and the south-east, with about 300 m of prominence. The nearest village to the start of its shortest mapped route is Ploča.",
+    "normalRoute": {
+      "start": "The road end near Ploča",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 6,
+      "ascentM": 340,
+      "typicalHours": "2-2.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 280 m over 3 km from the road end near Ploča to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Ploča",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Veliki%20Stre%C5%A1er%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/2172295055"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Ploča, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm6017304825",
+    "name": "Šuplja padina",
+    "heightM": 1862,
+    "heightFt": 6109,
+    "prominenceM": 236,
+    "lat": 42.5056486,
+    "lon": 22.2361254,
+    "region": "Suva Planina and the south-east",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 1,200 m are pathless, rough ground.",
+    "summary": "Šuplja padina is a 1,862 m peak in the Suva Planina and the south-east, with about 236 m of prominence. The nearest village to the start of its shortest mapped route is Musulj.",
+    "normalRoute": {
+      "start": "The road end near Musulj",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 2.4,
+      "ascentM": 420,
+      "typicalHours": "1-1.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 420 m over 1.2 km from the road end near Musulj to the summit; the last 1,200 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Musulj",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=%C5%A0uplja%20padina%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/6017304825"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Musulj, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm5641346854",
+    "name": "Bezimeni vrh",
+    "heightM": 1841,
+    "heightFt": 6040,
+    "prominenceM": 268,
+    "lat": 42.8852903,
+    "lon": 20.5390012,
+    "region": "Serbian mountains",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "Bezimeni vrh is a 1,841 m peak in the Serbian mountains, with about 268 m of prominence.",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Pathless, possibly loose or exposed ground",
+      "Afternoon thunderstorms in summer: start early"
+    ],
+    "nearestTown": "Istočni Mojstir",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Bezimeni%20vrh%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/5641346854"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm26863270",
+    "name": "Jankov kamen",
+    "heightM": 1833,
+    "heightFt": 6014,
+    "prominenceM": 682,
+    "lat": 43.339306,
+    "lon": 20.276559,
+    "region": "Serbian mountains",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "Jankov kamen is a 1,833 m peak in the Serbian mountains, with about 682 m of prominence.",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Pathless, possibly loose or exposed ground",
+      "Afternoon thunderstorms in summer: start early"
+    ],
+    "nearestTown": "Lijeva Reka",
+    "links": [
+      {
+        "label": "Wikipedia (sr)",
+        "url": "https://sr.wikipedia.org/wiki/%D0%88%D0%B0%D0%BD%D0%BA%D0%BE%D0%B2_%D0%BA%D0%B0%D0%BC%D0%B5%D0%BD"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/26863270"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm7806052066",
+    "name": "Merčit",
+    "heightM": 1829,
+    "heightFt": 6001,
+    "prominenceM": 296,
+    "lat": 42.4257833,
+    "lon": 22.3564833,
+    "region": "Suva Planina and the south-east",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Merčit is a 1,829 m peak in the Suva Planina and the south-east, with about 296 m of prominence. The nearest village to the start of its shortest mapped route is Nazarica.",
+    "normalRoute": {
+      "start": "The road end near Nazarica",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 1.2,
+      "ascentM": 270,
+      "typicalHours": "0.5-1",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 270 m over 0.6 km from the road end near Nazarica to the summit; the last 150 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Nazarica",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Mer%C4%8Dit%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/7806052066"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Nazarica, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm6017301174",
+    "name": "Valozi",
+    "heightM": 1829,
+    "heightFt": 6001,
+    "prominenceM": 410,
+    "lat": 42.5495316,
+    "lon": 22.3124,
+    "region": "Suva Planina and the south-east",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "Valozi is a 1,829 m peak in the Suva Planina and the south-east, with about 410 m of prominence.",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Pathless, possibly loose or exposed ground",
+      "Afternoon thunderstorms in summer: start early"
+    ],
+    "nearestTown": "Ploča",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Valozi%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/6017301174"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm5812784179",
+    "name": "Golemi vrh",
+    "heightM": 1828,
+    "heightFt": 5997,
+    "prominenceM": 293,
+    "lat": 42.3735602,
+    "lon": 22.3143895,
+    "region": "Suva Planina and the south-east",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Golemi vrh is a 1,828 m peak in the Suva Planina and the south-east, with about 293 m of prominence. The nearest village to the start of its shortest mapped route is Crna Reka.",
+    "normalRoute": {
+      "start": "The road end near Crna Reka",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 6.8,
+      "ascentM": 230,
+      "typicalHours": "1.5-2.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 160 m over 3.4 km from the road end near Crna Reka to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Crna Reka",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Golemi%20vrh%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/5812784179"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Crna Reka, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm26864956",
+    "name": "Trem",
+    "heightM": 1810,
+    "heightFt": 5938,
+    "prominenceM": 1213,
+    "lat": 43.183438,
+    "lon": 22.1713247,
+    "region": "Suva Planina and the south-east",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Trem is a 1,810 m peak in the Suva Planina and the south-east, with about 1,213 m of prominence. The nearest village to the start of its shortest mapped route is Veta.",
+    "normalRoute": {
+      "start": "Kraljev put, near Veta",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 9.9,
+      "ascentM": 880,
+      "typicalHours": "3.5-4.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 770 m over 5 km from Kraljev put, near Veta to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Veta",
+    "links": [
+      {
+        "label": "Wikipedia (sr)",
+        "url": "https://sr.wikipedia.org/wiki/%D0%A2%D1%80%D0%B5%D0%BC_(%D0%B2%D1%80%D1%85)"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/26864956"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Kraljev put, near Veta, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm5641433421",
+    "name": "Vrhovi",
+    "heightM": 1801,
+    "heightFt": 5909,
+    "prominenceM": 242,
+    "lat": 43.2963922,
+    "lon": 20.3435464,
+    "region": "Serbian mountains",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 300 m are pathless, rough ground.",
+    "summary": "Vrhovi is a 1,801 m peak in the Serbian mountains, with about 242 m of prominence. The nearest village to the start of its shortest mapped route is Odvraćenica.",
+    "normalRoute": {
+      "start": "Koritnik, near Odvraćenica",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 5,
+      "ascentM": 200,
+      "typicalHours": "1.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 140 m over 2.5 km from Koritnik, near Odvraćenica to the summit; the last 300 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Odvraćenica",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Vrhovi%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/5641433421"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Koritnik, near Odvraćenica, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm3307645010",
+    "name": "Crni Vrh",
+    "heightM": 1796,
+    "heightFt": 5892,
+    "prominenceM": 210,
+    "lat": 43.3122684,
+    "lon": 20.3912516,
+    "region": "Serbian mountains",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "Crni Vrh is a 1,796 m peak in the Serbian mountains, with about 210 m of prominence.",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Pathless, possibly loose or exposed ground",
+      "Afternoon thunderstorms in summer: start early"
+    ],
+    "nearestTown": "Plešin",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Crni%20Vrh%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/3307645010"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm1935321547",
+    "name": "Željin",
+    "heightM": 1784,
+    "heightFt": 5853,
+    "prominenceM": 708,
+    "lat": 43.4782157,
+    "lon": 20.8054318,
+    "region": "Serbian mountains",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Željin is a 1,784 m peak in the Serbian mountains, with about 708 m of prominence. The nearest village to the start of its shortest mapped route is Rogavčina.",
+    "normalRoute": {
+      "start": "The road end near Rogavčina",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 2.4,
+      "ascentM": 260,
+      "typicalHours": "1",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 260 m over 1.2 km from the road end near Rogavčina to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Rogavčina",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/%C5%BDeljin"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1935321547"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Rogavčina, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm2247303909",
+    "name": "Babin zub",
+    "heightM": 1758,
+    "heightFt": 5768,
+    "prominenceM": 216,
+    "lat": 43.3694303,
+    "lon": 22.6090016,
+    "region": "Stara Planina",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Babin zub is a 1,758 m peak in the Stara Planina, with about 216 m of prominence. The nearest village to the start of its shortest mapped route is Crni Vrh.",
+    "normalRoute": {
+      "start": "The road end near Crni Vrh",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 2.9,
+      "ascentM": 190,
+      "typicalHours": "1",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 190 m over 1.5 km from the road end near Crni Vrh to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Crni Vrh",
+    "links": [
+      {
+        "label": "Wikipedia (sr)",
+        "url": "https://sr.wikipedia.org/wiki/%D0%91%D0%B0%D0%B1%D0%B8%D0%BD_%D0%B7%D1%83%D0%B1"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/2247303909"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Crni Vrh, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm3978079671",
+    "name": "Krstača",
+    "heightM": 1758,
+    "heightFt": 5768,
+    "prominenceM": 414,
+    "lat": 42.9638076,
+    "lon": 20.121532,
+    "region": "Serbian mountains",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 400 m are pathless, rough ground.",
+    "summary": "Krstača is a 1,758 m peak in the Serbian mountains, with about 414 m of prominence. The nearest village to the start of its shortest mapped route is Haništa.",
+    "normalRoute": {
+      "start": "The road end near Haništa",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 7.4,
+      "ascentM": 390,
+      "typicalHours": "2-3",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 220 m over 3.7 km from the road end near Haništa to the summit; the last 400 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Haništa",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Krsta%C4%8Da"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/3978079671"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Haništa, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm6017313848",
+    "name": "Mečit",
+    "heightM": 1756,
+    "heightFt": 5761,
+    "prominenceM": 365,
+    "lat": 42.5280213,
+    "lon": 22.3751592,
+    "region": "Suva Planina and the south-east",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 1,400 m are pathless, rough ground.",
+    "summary": "Mečit is a 1,756 m peak in the Suva Planina and the south-east, with about 365 m of prominence. The nearest village to the start of its shortest mapped route is Gložje.",
+    "normalRoute": {
+      "start": "The road end near Gložje",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 2.8,
+      "ascentM": 330,
+      "typicalHours": "1-1.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 330 m over 1.4 km from the road end near Gložje to the summit; the last 1,400 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Gložje",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Me%C4%8Dit%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/6017313848"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Gložje, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm5647224119",
+    "name": "Golemi vrh",
+    "heightM": 1753,
+    "heightFt": 5751,
+    "prominenceM": 171,
+    "lat": 42.6000973,
+    "lon": 22.3141858,
+    "region": "Suva Planina and the south-east",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 950 m are pathless, rough ground.",
+    "summary": "Golemi vrh is a 1,753 m peak in the Suva Planina and the south-east, with about 171 m of prominence. The nearest village to the start of its shortest mapped route is Ploča.",
+    "normalRoute": {
+      "start": "The road end near Ploča",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 5.8,
+      "ascentM": 340,
+      "typicalHours": "1.5-2",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 170 m over 2.9 km from the road end near Ploča to the summit; the last 950 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Ploča",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Golemi%20vrh%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/5647224119"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Ploča, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm5641445423",
+    "name": "Pašina česma",
+    "heightM": 1752,
+    "heightFt": 5748,
+    "prominenceM": 177,
+    "lat": 43.3437029,
+    "lon": 20.2312613,
+    "region": "Serbian mountains",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Pašina česma is a 1,752 m peak in the Serbian mountains, with about 177 m of prominence. The nearest village to the start of its shortest mapped route is Medovine.",
+    "normalRoute": {
+      "start": "197, near Medovine",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 4.7,
+      "ascentM": 190,
+      "typicalHours": "1.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 180 m over 2.4 km from 197, near Medovine to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Medovine",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Pa%C5%A1ina%20%C4%8Desma%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/5641445423"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from 197, near Medovine, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm7577504260",
+    "name": "Golema ravnica",
+    "heightM": 1744,
+    "heightFt": 5722,
+    "prominenceM": 132,
+    "lat": 42.58445,
+    "lon": 22.2594333,
+    "region": "Suva Planina and the south-east",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Golema ravnica is a 1,744 m peak in the Suva Planina and the south-east, with about 132 m of prominence. The nearest village to the start of its shortest mapped route is Ploča.",
+    "normalRoute": {
+      "start": "The road end near Ploča",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 1.9,
+      "ascentM": 90,
+      "typicalHours": "0.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 90 m over 0.9 km from the road end near Ploča to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Ploča",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Golema%20ravnica%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/7577504260"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Ploča, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm3992156786",
+    "name": "Orlov kamen",
+    "heightM": 1737,
+    "heightFt": 5699,
+    "prominenceM": 361,
+    "lat": 43.4617781,
+    "lon": 22.5540058,
+    "region": "Stara Planina",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Orlov kamen is a 1,737 m peak in the Stara Planina, with about 361 m of prominence. The nearest village to the start of its shortest mapped route is Ravno Bučje.",
+    "normalRoute": {
+      "start": "Timočka, near Ravno Bučje",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 13,
+      "ascentM": 930,
+      "typicalHours": "4-5.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 730 m over 6.6 km from Timočka, near Ravno Bučje to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Ravno Bučje",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Orlov%20kamen%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/3992156786"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Timočka, near Ravno Bučje, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm1361151892",
+    "name": "Krvavi kamen",
+    "heightM": 1736.9,
+    "heightFt": 5698,
+    "prominenceM": 391,
+    "lat": 42.6823514,
+    "lon": 22.4656427,
+    "region": "Suva Planina and the south-east",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Krvavi kamen is a 1,737 m peak in the Suva Planina and the south-east, with about 391 m of prominence. The nearest village to the start of its shortest mapped route is Pobit kamak.",
+    "normalRoute": {
+      "start": "The road end near Pobit kamak",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 26,
+      "ascentM": 740,
+      "typicalHours": "6.5-8.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 330 m over 13.1 km from the road end near Pobit kamak to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Pobit kamak",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Krvavi%20kamen%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1361151892"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Pobit kamak, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm3989624689",
+    "name": "Bandera",
+    "heightM": 1736,
+    "heightFt": 5696,
+    "prominenceM": 311,
+    "lat": 42.5652505,
+    "lon": 22.4392854,
+    "region": "Suva Planina and the south-east",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Bandera is a 1,736 m peak in the Suva Planina and the south-east, with about 311 m of prominence. The nearest village to the start of its shortest mapped route is Grujinci.",
+    "normalRoute": {
+      "start": "The road end near Grujinci",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 12,
+      "ascentM": 570,
+      "typicalHours": "3.5-4.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 550 m over 6 km from the road end near Grujinci to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Grujinci",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Bandera%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/3989624689"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Grujinci, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm5644460945",
+    "name": "Katunić",
+    "heightM": 1733,
+    "heightFt": 5686,
+    "prominenceM": 529,
+    "lat": 43.2769463,
+    "lon": 19.8335227,
+    "region": "Serbian mountains",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "Katunić is a 1,733 m peak in the Serbian mountains, with about 529 m of prominence.",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Pathless, possibly loose or exposed ground",
+      "Afternoon thunderstorms in summer: start early"
+    ],
+    "nearestTown": "Božov Potok",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Katuni%C4%87%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/5644460945"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm9909574418",
+    "name": "Oklačka glava",
+    "heightM": 1729,
+    "heightFt": 5673,
+    "prominenceM": 329,
+    "lat": 42.8940043,
+    "lon": 20.4788094,
+    "region": "Serbian mountains",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 650 m are pathless, rough ground.",
+    "summary": "Oklačka glava is a 1,729 m peak in the Serbian mountains, with about 329 m of prominence. The nearest village to the start of its shortest mapped route is Istočni Mojstir.",
+    "normalRoute": {
+      "start": "The road end near Istočni Mojstir",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 1.3,
+      "ascentM": 330,
+      "typicalHours": "1",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 330 m over 0.6 km from the road end near Istočni Mojstir to the summit; the last 650 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Istočni Mojstir",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Okla%C4%8Dka%20glava%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/9909574418"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Istočni Mojstir, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm5646620263",
+    "name": "Muči baba",
+    "heightM": 1727,
+    "heightFt": 5666,
+    "prominenceM": 177,
+    "lat": 43.2127751,
+    "lon": 22.9280607,
+    "region": "Stara Planina",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Muči baba is a 1,727 m peak in the Stara Planina, with about 177 m of prominence. The nearest village to the start of its shortest mapped route is Izatovci.",
+    "normalRoute": {
+      "start": "Senokos, near Izatovci",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 20,
+      "ascentM": 990,
+      "typicalHours": "5.5-7.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 820 m over 9.8 km from Senokos, near Izatovci to the summit; the last 100 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Izatovci",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Mu%C4%8Di%20baba%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/5646620263"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Senokos, near Izatovci, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm5641439429",
+    "name": "Kukavica",
+    "heightM": 1726,
+    "heightFt": 5663,
+    "prominenceM": 219,
+    "lat": 43.3293816,
+    "lon": 20.7433058,
+    "region": "Kopaonik",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Kukavica is a 1,726 m peak in the Kopaonik, with about 219 m of prominence. The nearest village to the start of its shortest mapped route is Semeteš.",
+    "normalRoute": {
+      "start": "210, near Semeteš",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 4.9,
+      "ascentM": 290,
+      "typicalHours": "1.5-2",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 290 m over 2.4 km from 210, near Semeteš to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Semeteš",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Kukavica%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/5641439429"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from 210, near Semeteš, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm2171722379",
+    "name": "Vrtop",
+    "heightM": 1721,
+    "heightFt": 5646,
+    "prominenceM": 456,
+    "lat": 42.7929883,
+    "lon": 22.3733206,
+    "region": "Suva Planina and the south-east",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "Vrtop is a 1,721 m peak in the Suva Planina and the south-east, with about 456 m of prominence.",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Pathless, possibly loose or exposed ground",
+      "Afternoon thunderstorms in summer: start early"
+    ],
+    "nearestTown": "Groznatovci",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Vrtop%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/2171722379"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm2247303912",
+    "name": "Golemo stražište",
+    "heightM": 1714,
+    "heightFt": 5623,
+    "prominenceM": 122,
+    "lat": 43.144182,
+    "lon": 22.2152993,
+    "region": "Suva Planina and the south-east",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Golemo stražište is a 1,714 m peak in the Suva Planina and the south-east, with about 122 m of prominence. The nearest village to the start of its shortest mapped route is Veliki Vrtop.",
+    "normalRoute": {
+      "start": "Majke Jugovića, near Veliki Vrtop",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 11,
+      "ascentM": 1080,
+      "typicalHours": "4-5.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,080 m over 5.6 km from Majke Jugovića, near Veliki Vrtop to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Veliki Vrtop",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Golemo%20stra%C5%BEi%C5%A1te%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/2247303912"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Majke Jugovića, near Veliki Vrtop, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm7819471535",
+    "name": "Vučak",
+    "heightM": 1714,
+    "heightFt": 5623,
+    "prominenceM": 132,
+    "lat": 43.3489,
+    "lon": 20.7851666,
+    "region": "Kopaonik",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 650 m are pathless, rough ground.",
+    "summary": "Vučak is a 1,714 m peak in the Kopaonik, with about 132 m of prominence. The nearest village to the start of its shortest mapped route is Jošanička Banja.",
+    "normalRoute": {
+      "start": "Arsenija Aca Gajevića, near Jošanička Banja",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 9.9,
+      "ascentM": 490,
+      "typicalHours": "3-3.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 430 m over 4.9 km from Arsenija Aca Gajevića, near Jošanička Banja to the summit; the last 650 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Jošanička Banja",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Vu%C4%8Dak%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/7819471535"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Arsenija Aca Gajevića, near Jošanička Banja, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm7819497040",
+    "name": "Čupino brdo",
+    "heightM": 1710,
+    "heightFt": 5610,
+    "prominenceM": 346,
+    "lat": 42.3548995,
+    "lon": 22.2535846,
+    "region": "Suva Planina and the south-east",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Čupino brdo is a 1,710 m peak in the Suva Planina and the south-east, with about 346 m of prominence. The nearest village to the start of its shortest mapped route is Prolesje.",
+    "normalRoute": {
+      "start": "The road end near Prolesje",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 5.8,
+      "ascentM": 410,
+      "typicalHours": "2-2.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 370 m over 2.9 km from the road end near Prolesje to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Prolesje",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=%C4%8Cupino%20brdo%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/7819497040"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Prolesje, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm7810413027",
+    "name": "Orlovac",
+    "heightM": 1707,
+    "heightFt": 5600,
+    "prominenceM": 116,
+    "lat": 42.8238833,
+    "lon": 22.3565834,
+    "region": "Suva Planina and the south-east",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Orlovac is a 1,707 m peak in the Suva Planina and the south-east, with about 116 m of prominence. The nearest village to the start of its shortest mapped route is Zlatance.",
+    "normalRoute": {
+      "start": "The road end near Zlatance",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 1.6,
+      "ascentM": 50,
+      "typicalHours": "0.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 50 m over 0.8 km from the road end near Zlatance to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Zlatance",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Orlovac%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/7810413027"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Zlatance, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm1222092102",
+    "name": "Ruj",
+    "heightM": 1706,
+    "heightFt": 5597,
+    "prominenceM": 611,
+    "lat": 42.8629089,
+    "lon": 22.5754274,
+    "region": "Suva Planina and the south-east",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Ruj is a 1,706 m peak in the Suva Planina and the south-east, with about 611 m of prominence. The nearest village to the start of its shortest mapped route is Vuči Del.",
+    "normalRoute": {
+      "start": "Kamik, near Vuči Del",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 10,
+      "ascentM": 560,
+      "typicalHours": "3-4",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 510 m over 5.1 km from Kamik, near Vuči Del to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Vuči Del",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ruy_(mountain)"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1222092102"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Kamik, near Vuči Del, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm5332190242",
+    "name": "Pilatovica",
+    "heightM": 1703,
+    "heightFt": 5587,
+    "prominenceM": 120,
+    "lat": 43.1308532,
+    "lon": 20.968156,
+    "region": "Kopaonik",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 350 m are pathless, rough ground.",
+    "summary": "Pilatovica is a 1,703 m peak in the Kopaonik, with about 120 m of prominence. The nearest village to the start of its shortest mapped route is Bellasicë.",
+    "normalRoute": {
+      "start": "Abaz Sinani, near Bellasicë",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 7.4,
+      "ascentM": 560,
+      "typicalHours": "2.5-3",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 530 m over 3.7 km from Abaz Sinani, near Bellasicë to the summit; the last 350 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Bellasicë",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pilatovica"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/5332190242"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Abaz Sinani, near Bellasicë, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm6017308632",
+    "name": "Oštra čuka",
+    "heightM": 1700,
+    "heightFt": 5577,
+    "prominenceM": 179,
+    "lat": 42.4496467,
+    "lon": 22.3042644,
+    "region": "Suva Planina and the south-east",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "Oštra čuka is a 1,700 m peak in the Suva Planina and the south-east, with about 179 m of prominence.",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Pathless, possibly loose or exposed ground",
+      "Afternoon thunderstorms in summer: start early"
+    ],
+    "nearestTown": "Dukat",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=O%C5%A1tra%20%C4%8Duka%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/6017308632"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm5644476121",
+    "name": "Orlovača",
+    "heightM": 1693,
+    "heightFt": 5554,
+    "prominenceM": 202,
+    "lat": 43.2448264,
+    "lon": 19.8461199,
+    "region": "Serbian mountains",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Orlovača is a 1,693 m peak in the Serbian mountains, with about 202 m of prominence. The nearest village to the start of its shortest mapped route is Milakovići.",
+    "normalRoute": {
+      "start": "Mahalska, near Milakovići",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 8.2,
+      "ascentM": 530,
+      "typicalHours": "2.5-3.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 410 m over 4.1 km from Mahalska, near Milakovići to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Milakovići",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Orlova%C4%8Da%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/5644476121"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Mahalska, near Milakovići, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm2229816802",
+    "name": "Litica",
+    "heightM": 1683,
+    "heightFt": 5522,
+    "prominenceM": 279,
+    "lat": 43.1183849,
+    "lon": 22.2529814,
+    "region": "Suva Planina and the south-east",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Litica is a 1,683 m peak in the Suva Planina and the south-east, with about 279 m of prominence. The nearest village to the start of its shortest mapped route is Veliki Krčimir.",
+    "normalRoute": {
+      "start": "Stojana Čavdara, near Veliki Krčimir",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 11,
+      "ascentM": 1100,
+      "typicalHours": "4-5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,080 m over 5.4 km from Stojana Čavdara, near Veliki Krčimir to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Veliki Krčimir",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Litica%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/2229816802"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Stojana Čavdara, near Veliki Krčimir, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm7812014664",
+    "name": "Prijate",
+    "heightM": 1666,
+    "heightFt": 5466,
+    "prominenceM": 102,
+    "lat": 42.8680167,
+    "lon": 20.43545,
+    "region": "Serbian mountains",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 600 m are pathless, rough ground.",
+    "summary": "Prijate is a 1,666 m peak in the Serbian mountains, with about 102 m of prominence. The nearest village to the start of its shortest mapped route is Zapadni Mojstir.",
+    "normalRoute": {
+      "start": "The road end near Zapadni Mojstir",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 6,
+      "ascentM": 300,
+      "typicalHours": "1.5-2",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 180 m over 3 km from the road end near Zapadni Mojstir to the summit; the last 600 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Zapadni Mojstir",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Prijate%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/7812014664"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Zapadni Mojstir, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm2216640381",
+    "name": "Pandžin grob",
+    "heightM": 1664,
+    "heightFt": 5459,
+    "prominenceM": 161,
+    "lat": 42.6381267,
+    "lon": 22.3355194,
+    "region": "Suva Planina and the south-east",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 300 m are pathless, rough ground.",
+    "summary": "Pandžin grob is a 1,664 m peak in the Suva Planina and the south-east, with about 161 m of prominence. The nearest village to the start of its shortest mapped route is Vlasina Okruglica.",
+    "normalRoute": {
+      "start": "The road end near Vlasina Okruglica",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 8.3,
+      "ascentM": 420,
+      "typicalHours": "2.5-3",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 330 m over 4.1 km from the road end near Vlasina Okruglica to the summit; the last 300 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Vlasina Okruglica",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Pand%C5%BEin%20grob%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/2216640381"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Vlasina Okruglica, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm4520241690",
+    "name": "Krivača",
+    "heightM": 1643,
+    "heightFt": 5390,
+    "prominenceM": 450,
+    "lat": 43.4743444,
+    "lon": 20.473404,
+    "region": "Serbian mountains",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Krivača is a 1,643 m peak in the Serbian mountains, with about 450 m of prominence. The nearest village to the start of its shortest mapped route is Miliće.",
+    "normalRoute": {
+      "start": "The road end near Miliće",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 5.1,
+      "ascentM": 290,
+      "typicalHours": "1.5-2",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 230 m over 2.6 km from the road end near Miliće to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Miliće",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Kriva%C4%8Da%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/4520241690"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Miliće, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm7765724381",
+    "name": "Vrlo osoje",
+    "heightM": 1638,
+    "heightFt": 5374,
+    "prominenceM": 396,
+    "lat": 42.735137,
+    "lon": 22.2775004,
+    "region": "Suva Planina and the south-east",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Vrlo osoje is a 1,638 m peak in the Suva Planina and the south-east, with about 396 m of prominence. The nearest village to the start of its shortest mapped route is Vlasina Rid.",
+    "normalRoute": {
+      "start": "The road end near Vlasina Rid",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 1.2,
+      "ascentM": 60,
+      "typicalHours": "0.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 60 m over 0.6 km from the road end near Vlasina Rid to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Vlasina Rid",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Vrlo%20osoje%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/7765724381"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Vlasina Rid, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm5644479229",
+    "name": "Velika krševa",
+    "heightM": 1625,
+    "heightFt": 5331,
+    "prominenceM": 419,
+    "lat": 43.4100185,
+    "lon": 19.7902537,
+    "region": "Serbian mountains",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Velika krševa is a 1,625 m peak in the Serbian mountains, with about 419 m of prominence. The nearest village to the start of its shortest mapped route is Pravoševo.",
+    "normalRoute": {
+      "start": "The road end near Pravoševo",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 1.2,
+      "ascentM": 140,
+      "typicalHours": "0.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 140 m over 0.6 km from the road end near Pravoševo to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Pravoševo",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Velika%20kr%C5%A1eva%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/5644479229"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Pravoševo, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm5645490689",
+    "name": "Jelenak",
+    "heightM": 1617,
+    "heightFt": 5305,
+    "prominenceM": 225,
+    "lat": 43.179345,
+    "lon": 19.9075438,
+    "region": "Serbian mountains",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 350 m are pathless, rough ground.",
+    "summary": "Jelenak is a 1,617 m peak in the Serbian mountains, with about 225 m of prominence. The nearest village to the start of its shortest mapped route is Višnjeva.",
+    "normalRoute": {
+      "start": "Kumanička, near Višnjeva",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 4.9,
+      "ascentM": 300,
+      "typicalHours": "1.5-2",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 300 m over 2.4 km from Kumanička, near Višnjeva to the summit; the last 350 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Višnjeva",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Jelenak%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/5645490689"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Kumanička, near Višnjeva, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm1449742971",
+    "name": "Žilindar",
+    "heightM": 1616,
+    "heightFt": 5302,
+    "prominenceM": 185,
+    "lat": 43.0425931,
+    "lon": 20.0122058,
+    "region": "Serbian mountains",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 900 m are pathless, rough ground.",
+    "summary": "Žilindar is a 1,616 m peak in the Serbian mountains, with about 185 m of prominence. The nearest village to the start of its shortest mapped route is Boljare.",
+    "normalRoute": {
+      "start": "Donjokučanska, near Boljare",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 9.7,
+      "ascentM": 400,
+      "typicalHours": "2.5-3.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 330 m over 4.8 km from Donjokučanska, near Boljare to the summit; the last 900 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Boljare",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/%C5%BDilindar"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1449742971"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Donjokučanska, near Boljare, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "RS-osm7556596352",
+    "name": "Čir",
+    "heightM": 1600,
+    "heightFt": 5249,
+    "prominenceM": 136,
+    "lat": 43.24335,
+    "lon": 19.8061,
+    "region": "Serbian mountains",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 350 m are pathless, rough ground.",
+    "summary": "Čir is a 1,600 m peak in the Serbian mountains, with about 136 m of prominence. The nearest village to the start of its shortest mapped route is Mrčkovina.",
+    "normalRoute": {
+      "start": "The road end near Mrčkovina",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 12,
+      "ascentM": 810,
+      "typicalHours": "3.5-5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 440 m over 6 km from the road end near Mrčkovina to the summit; the last 350 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Hiking map at 1:50,000 or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high ground from November to April"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Mrčkovina",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=%C4%8Cir%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/7556596352"
+      },
+      {
+        "label": "Mountain forecast (Serbia forecast (RHMZ))",
+        "url": "https://www.hidmet.gov.rs/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Mrčkovina, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  }
+]

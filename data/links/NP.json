@@ -1,0 +1,26 @@
+{
+  "_comment": "OSM peaks have no curated hill page, so the source page is the OSM node. The Department of Hydrology and Meteorology publishes Nepali forecasts; the Nepal Mountaineering Association lists climbing peaks and permits.",
+  "sourcePage": {
+    "label": "OpenStreetMap peak",
+    "urlTemplate": "https://www.openstreetmap.org/node/{osmNodeId}"
+  },
+  "weatherAreas": {
+    "dhm": {
+      "label": "Nepal DHM forecast",
+      "url": "https://www.dhm.gov.np/"
+    },
+    "nma": {
+      "label": "Nepal Mountaineering Association",
+      "url": "https://www.nepalmountaineering.org/"
+    },
+    "yr": {
+      "label": "Yr point forecast",
+      "url": "https://www.yr.no/"
+    }
+  },
+  "weatherDefault": [
+    "dhm",
+    "nma",
+    "yr"
+  ]
+}

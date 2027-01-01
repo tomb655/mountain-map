@@ -1,0 +1,89 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "sections": "Famous Czech peaks: standard routes from general guidebook knowledge"
+  },
+  "CZ-osm1850303773": {
+    "difficulty": "easy",
+    "difficultyReason": "Well-made paths (T1) from Pec pod Sněžkou or Špindlerův Mlýn; a chairlift reaches the summit.",
+    "summary": "Sněžka is the highest mountain in Czechia, on the Polish border in the Krkonoše (Giant Mountains), with a cable car to the top.",
+    "normalRoute": {
+      "start": "Pec pod Sněžkou (cable car or Obří důl path)",
+      "parking": "Pec pod Sněžkou",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "4-5 (or the cable car)",
+      "description": "From Pec pod Sněžkou walk up the Obří důl valley and the steep path to the summit, or take the two-stage cable car. The ridge path from Luční bouda is a popular alternative."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "May to October; very crowded in summer.",
+    "hazards": [
+      "Strong wind and fog on the ridge",
+      "Crowds"
+    ],
+    "nearestTown": "Pec pod Sněžkou"
+  },
+  "CZ-osm26864355": {
+    "difficulty": "easy",
+    "difficultyReason": "Road and paths (T1) from Ovčárna; a TV tower stands on the summit.",
+    "summary": "Praděd is the highest peak of the Hrubý Jeseník, with a tall TV tower on its summit.",
+    "normalRoute": {
+      "start": "Ovčárna (shuttle bus from Karlova Studánka), or Karlova Studánka",
+      "parking": "Hvězda car park (Karlova Studánka)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "3-4",
+      "description": "From Ovčárna walk up the summit road and paths to Praděd; longer routes climb from Karlova Studánka through the Bílá Opava gorge."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "May to October.",
+    "hazards": [
+      "Fog and wind on the open ridge"
+    ],
+    "nearestTown": "Karlova Studánka"
+  },
+  "CZ-osm26863429": {
+    "difficulty": "moderate",
+    "difficultyReason": "Marked trail (T2) from Dolní Morava or Stříbrnice.",
+    "summary": "Králický Sněžník is a broad summit on the Polish border, the source of the Morava river.",
+    "normalRoute": {
+      "start": "Dolní Morava",
+      "parking": "Dolní Morava",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-6",
+      "description": "From Dolní Morava climb through forest past the Morava spring to the open summit on the border."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "May to October.",
+    "hazards": [
+      "Fog"
+    ],
+    "nearestTown": "Králíky"
+  }
+}

@@ -1,0 +1,1732 @@
+{
+  "_meta": {
+    "generated": "2027-01-01",
+    "method": "Cheapest route on OpenStreetMap paths (weighted for SAC grade) from the summit to the nearest road open to cars, lift station or railway station; out and back. Ascent from Copernicus DEM GLO-90 with the surveyed summit height.",
+    "attribution": "© OpenStreetMap contributors (ODbL); Copernicus DEM GLO-90 (© DLR, Airbus; EU/ESA)"
+  },
+  "BG-osm274078231": {
+    "status": "ok",
+    "oneWayKm": 4.07,
+    "distanceKm": 8.1,
+    "ascentM": 517,
+    "startElevationM": 2469,
+    "start": {
+      "kind": "lift",
+      "name": "Маркуджик 2",
+      "parking": "",
+      "lat": 42.21282,
+      "lon": 23.5766
+    },
+    "offPathM": 7,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Бели Искър",
+      "place": "village",
+      "km": 7.6
+    }
+  },
+  "BG-osm274078214": {
+    "status": "ok",
+    "oneWayKm": 7.48,
+    "distanceKm": 15,
+    "ascentM": 1134,
+    "startElevationM": 1841,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.11737,
+      "lon": 23.6234
+    },
+    "offPathM": 4,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Семково",
+      "place": "village",
+      "km": 11.3
+    }
+  },
+  "BG-osm274078240": {
+    "status": "ok",
+    "oneWayKm": 18.9,
+    "distanceKm": 37.8,
+    "ascentM": 2585,
+    "startElevationM": 1696,
+    "start": {
+      "kind": "road",
+      "name": "BLG1021",
+      "parking": "",
+      "lat": 42.04798,
+      "lon": 23.53053
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Семково",
+      "place": "village",
+      "km": 0.4
+    }
+  },
+  "BG-osm274078129": {
+    "status": "ok",
+    "oneWayKm": 11.68,
+    "distanceKm": 23.4,
+    "ascentM": 1430,
+    "startElevationM": 1696,
+    "start": {
+      "kind": "road",
+      "name": "BLG1021",
+      "parking": "",
+      "lat": 42.04798,
+      "lon": 23.53053
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Семково",
+      "place": "village",
+      "km": 0.4
+    }
+  },
+  "BG-osm1263733073": {
+    "status": "ok",
+    "oneWayKm": 17.6,
+    "distanceKm": 35.2,
+    "ascentM": 2464,
+    "startElevationM": 1696,
+    "start": {
+      "kind": "road",
+      "name": "BLG1021",
+      "parking": "",
+      "lat": 42.04798,
+      "lon": 23.53053
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Семково",
+      "place": "village",
+      "km": 0.4
+    }
+  },
+  "BG-osm274078138": {
+    "status": "ok",
+    "oneWayKm": 13.77,
+    "distanceKm": 27.5,
+    "ascentM": 1688,
+    "startElevationM": 1696,
+    "start": {
+      "kind": "road",
+      "name": "BLG1021",
+      "parking": "",
+      "lat": 42.04798,
+      "lon": 23.53053
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Семково",
+      "place": "village",
+      "km": 0.4
+    }
+  },
+  "BG-osm274078078": {
+    "status": "ok",
+    "oneWayKm": 5.53,
+    "distanceKm": 11.1,
+    "ascentM": 704,
+    "startElevationM": 1976,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.09259,
+      "lon": 23.61863
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Семково",
+      "place": "village",
+      "km": 9.2
+    }
+  },
+  "BG-osm4239006638": {
+    "status": "ok",
+    "oneWayKm": 7.57,
+    "distanceKm": 15.1,
+    "ascentM": 1031,
+    "startElevationM": 1841,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.11737,
+      "lon": 23.6234
+    },
+    "offPathM": 1,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Семково",
+      "place": "village",
+      "km": 11.3
+    }
+  },
+  "BG-osm274078063": {
+    "status": "ok",
+    "oneWayKm": 3.4,
+    "distanceKm": 6.8,
+    "ascentM": 1109,
+    "startElevationM": 1970,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.75694,
+      "lon": 23.41638
+    },
+    "offPathM": 4,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Банско",
+      "place": "town",
+      "km": 10.3
+    }
+  },
+  "BG-osm298783934": {
+    "status": "ok",
+    "oneWayKm": 7.85,
+    "distanceKm": 15.7,
+    "ascentM": 1634,
+    "startElevationM": 1131,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.8462,
+      "lon": 23.38844
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Разлог",
+      "place": "town",
+      "km": 7.8
+    }
+  },
+  "BG-osm274078217": {
+    "status": "ok",
+    "oneWayKm": 3.45,
+    "distanceKm": 6.9,
+    "ascentM": 731,
+    "startElevationM": 1973,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.7567,
+      "lon": 23.41643
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Банско",
+      "place": "town",
+      "km": 10.3
+    }
+  },
+  "BG-osm1960336388": {
+    "status": "ok",
+    "oneWayKm": 4.27,
+    "distanceKm": 8.5,
+    "ascentM": 850,
+    "startElevationM": 1973,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.7567,
+      "lon": 23.41643
+    },
+    "offPathM": 1,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Банско",
+      "place": "town",
+      "km": 10.3
+    }
+  },
+  "BG-osm298782423": {
+    "status": "ok",
+    "oneWayKm": 2.21,
+    "distanceKm": 4.4,
+    "ascentM": 673,
+    "startElevationM": 2464,
+    "start": {
+      "kind": "lift",
+      "name": "Църна Могила",
+      "parking": "",
+      "lat": 41.78802,
+      "lon": 23.41427
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Банско",
+      "place": "town",
+      "km": 7.8
+    }
+  },
+  "BG-osm274078333": {
+    "status": "ok",
+    "oneWayKm": 3.55,
+    "distanceKm": 7.1,
+    "ascentM": 802,
+    "startElevationM": 2220,
+    "start": {
+      "kind": "lift",
+      "name": "Станция х.Безбог",
+      "parking": "",
+      "lat": 41.73484,
+      "lon": 23.52545
+    },
+    "offPathM": 6,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Добринище",
+      "place": "town",
+      "km": 10.1
+    }
+  },
+  "BG-osm274078346": {
+    "status": "ok",
+    "oneWayKm": 2.33,
+    "distanceKm": 4.7,
+    "ascentM": 550,
+    "startElevationM": 2213,
+    "start": {
+      "kind": "lift",
+      "name": "Железен мост - Плато",
+      "parking": "",
+      "lat": 41.7606,
+      "lon": 23.44858
+    },
+    "offPathM": 7,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Банско",
+      "place": "town",
+      "km": 8.7
+    }
+  },
+  "BG-osm298837494": {
+    "status": "ok",
+    "oneWayKm": 5.42,
+    "distanceKm": 10.8,
+    "ascentM": 909,
+    "startElevationM": 1973,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.7567,
+      "lon": 23.41643
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Банско",
+      "place": "town",
+      "km": 10.3
+    }
+  },
+  "BG-osm274078189": {
+    "status": "ok",
+    "oneWayKm": 6.24,
+    "distanceKm": 12.5,
+    "ascentM": 1090,
+    "startElevationM": 1791,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.67401,
+      "lon": 23.42826
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Бождово",
+      "place": "village",
+      "km": 9.9
+    }
+  },
+  "BG-osm274078228": {
+    "status": "ok",
+    "oneWayKm": 6.15,
+    "distanceKm": 12.3,
+    "ascentM": 1049,
+    "startElevationM": 1791,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.67401,
+      "lon": 23.42826
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Бождово",
+      "place": "village",
+      "km": 9.9
+    }
+  },
+  "BG-osm274078188": {
+    "status": "ok",
+    "oneWayKm": 4.74,
+    "distanceKm": 9.5,
+    "ascentM": 938,
+    "startElevationM": 1792,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.67391,
+      "lon": 23.42817
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Бождово",
+      "place": "village",
+      "km": 9.9
+    }
+  },
+  "BG-osm274078230": {
+    "status": "ok",
+    "oneWayKm": 6.85,
+    "distanceKm": 13.7,
+    "ascentM": 1194,
+    "startElevationM": 1713,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.21059,
+      "lon": 23.3886
+    },
+    "offPathM": 15,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Говедарци",
+      "place": "village",
+      "km": 9.4
+    }
+  },
+  "BG-osm274078291": {
+    "status": "ok",
+    "oneWayKm": 5.58,
+    "distanceKm": 11.2,
+    "ascentM": 1097,
+    "startElevationM": 1713,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.21059,
+      "lon": 23.3886
+    },
+    "offPathM": 1,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Говедарци",
+      "place": "village",
+      "km": 9.4
+    }
+  },
+  "BG-osm10550666926": {
+    "status": "ok",
+    "oneWayKm": 7.32,
+    "distanceKm": 14.6,
+    "ascentM": 1001,
+    "startElevationM": 2088,
+    "start": {
+      "kind": "lift",
+      "name": "Пионерска - Рилски Езера",
+      "parking": "",
+      "lat": 42.2209,
+      "lon": 23.32253
+    },
+    "offPathM": 753,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Паничище",
+      "place": "village",
+      "km": 5.4
+    }
+  },
+  "BG-osm6340713180": {
+    "status": "ok",
+    "oneWayKm": 10.73,
+    "distanceKm": 21.5,
+    "ascentM": 1301,
+    "startElevationM": 1696,
+    "start": {
+      "kind": "road",
+      "name": "BLG1021",
+      "parking": "",
+      "lat": 42.04798,
+      "lon": 23.53053
+    },
+    "offPathM": 13,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Семково",
+      "place": "village",
+      "km": 0.4
+    }
+  },
+  "BG-osm274078224": {
+    "status": "ok",
+    "oneWayKm": 12.03,
+    "distanceKm": 24.1,
+    "ascentM": 1684,
+    "startElevationM": 1696,
+    "start": {
+      "kind": "road",
+      "name": "BLG1021",
+      "parking": "",
+      "lat": 42.04798,
+      "lon": 23.53053
+    },
+    "offPathM": 7,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Семково",
+      "place": "village",
+      "km": 0.4
+    }
+  },
+  "BG-osm274078255": {
+    "status": "ok",
+    "oneWayKm": 10.11,
+    "distanceKm": 20.2,
+    "ascentM": 1370,
+    "startElevationM": 1502,
+    "start": {
+      "kind": "road",
+      "name": "BLG1021",
+      "parking": "",
+      "lat": 42.04331,
+      "lon": 23.51608
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Семково",
+      "place": "village",
+      "km": 0.9
+    }
+  },
+  "BG-osm11348287319": {
+    "status": "ok",
+    "oneWayKm": 9.54,
+    "distanceKm": 19.1,
+    "ascentM": 1140,
+    "startElevationM": 1502,
+    "start": {
+      "kind": "road",
+      "name": "BLG1021",
+      "parking": "",
+      "lat": 42.04331,
+      "lon": 23.51608
+    },
+    "offPathM": 10,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Семково",
+      "place": "village",
+      "km": 0.9
+    }
+  },
+  "BG-osm1168667663": {
+    "status": "ok",
+    "oneWayKm": 11.75,
+    "distanceKm": 23.5,
+    "ascentM": 1494,
+    "startElevationM": 1478,
+    "start": {
+      "kind": "road",
+      "name": "Кирилова поляна",
+      "parking": "Кирилова поляна",
+      "lat": 42.15398,
+      "lon": 23.39789
+    },
+    "offPathM": 20,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Говедарци",
+      "place": "village",
+      "km": 13.7
+    }
+  },
+  "BG-osm274078115": {
+    "status": "ok",
+    "oneWayKm": 7.12,
+    "distanceKm": 14.2,
+    "ascentM": 1242,
+    "startElevationM": 1577,
+    "start": {
+      "kind": "road",
+      "name": "6206",
+      "parking": "",
+      "lat": 42.21852,
+      "lon": 23.40223
+    },
+    "offPathM": 5,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Говедарци",
+      "place": "village",
+      "km": 7.9
+    }
+  },
+  "BG-osm274078069": {
+    "status": "ok",
+    "oneWayKm": 9.91,
+    "distanceKm": 19.8,
+    "ascentM": 1437,
+    "startElevationM": 1478,
+    "start": {
+      "kind": "road",
+      "name": "Кирилова поляна",
+      "parking": "Кирилова поляна",
+      "lat": 42.15398,
+      "lon": 23.39789
+    },
+    "offPathM": 1,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Говедарци",
+      "place": "village",
+      "km": 13.7
+    }
+  },
+  "BG-osm274078174": {
+    "status": "ok",
+    "oneWayKm": 6.87,
+    "distanceKm": 13.7,
+    "ascentM": 1063,
+    "startElevationM": 2220,
+    "start": {
+      "kind": "lift",
+      "name": "Станция х.Безбог",
+      "parking": "",
+      "lat": 41.73484,
+      "lon": 23.52545
+    },
+    "offPathM": 6,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Кремен",
+      "place": "village",
+      "km": 9.7
+    }
+  },
+  "BG-osm3723248125": {
+    "status": "ok",
+    "oneWayKm": 4.59,
+    "distanceKm": 9.2,
+    "ascentM": 699,
+    "startElevationM": 2088,
+    "start": {
+      "kind": "lift",
+      "name": "Пионерска - Рилски Езера",
+      "parking": "",
+      "lat": 42.2209,
+      "lon": 23.32253
+    },
+    "offPathM": 20,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Паничище",
+      "place": "village",
+      "km": 5.4
+    }
+  },
+  "BG-osm3639441611": {
+    "status": "ok",
+    "oneWayKm": 8.63,
+    "distanceKm": 17.3,
+    "ascentM": 1498,
+    "startElevationM": 2088,
+    "start": {
+      "kind": "lift",
+      "name": "Пионерска - Рилски Езера",
+      "parking": "",
+      "lat": 42.2209,
+      "lon": 23.32253
+    },
+    "offPathM": 7,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Паничище",
+      "place": "village",
+      "km": 5.4
+    }
+  },
+  "BG-osm274078187": {
+    "status": "ok",
+    "oneWayKm": 5.54,
+    "distanceKm": 11.1,
+    "ascentM": 789,
+    "startElevationM": 1965,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.14342,
+      "lon": 23.75845
+    },
+    "offPathM": 32,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Черна Места",
+      "place": "village",
+      "km": 10.6
+    }
+  },
+  "BG-osm274078245": {
+    "status": "ok",
+    "oneWayKm": 4.7,
+    "distanceKm": 9.4,
+    "ascentM": 870,
+    "startElevationM": 1965,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.14342,
+      "lon": 23.75845
+    },
+    "offPathM": 13,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Черна Места",
+      "place": "village",
+      "km": 10.6
+    }
+  },
+  "BG-osm599351772": {
+    "status": "ok",
+    "oneWayKm": 3.12,
+    "distanceKm": 6.2,
+    "ascentM": 611,
+    "startElevationM": 2015,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.17896,
+      "lon": 23.80728
+    },
+    "offPathM": 19,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Костенец",
+      "place": "village",
+      "km": 9.5
+    }
+  },
+  "BG-osm274078233": {
+    "status": "ok",
+    "oneWayKm": 10.9,
+    "distanceKm": 21.8,
+    "ascentM": 1951,
+    "startElevationM": 1796,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.12811,
+      "lon": 23.62428
+    },
+    "offPathM": 876,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Семково",
+      "place": "village",
+      "km": 12.2
+    }
+  },
+  "BG-osm274078077": {
+    "status": "ok",
+    "oneWayKm": 14.23,
+    "distanceKm": 28.5,
+    "ascentM": 1798,
+    "startElevationM": 873,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.28006,
+      "lon": 23.68683
+    },
+    "offPathM": 793,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Радуил",
+      "place": "village",
+      "km": 0.8
+    }
+  },
+  "BG-osm274078064": {
+    "status": "ok",
+    "oneWayKm": 8.1,
+    "distanceKm": 16.2,
+    "ascentM": 1922,
+    "startElevationM": 1108,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.88788,
+      "lon": 23.31365
+    },
+    "offPathM": 1,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Долно Осеново",
+      "place": "village",
+      "km": 9.6
+    }
+  },
+  "BG-osm274078159": {
+    "status": "ok",
+    "oneWayKm": 7.09,
+    "distanceKm": 14.2,
+    "ascentM": 1450,
+    "startElevationM": 1330,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.86668,
+      "lon": 23.33901
+    },
+    "offPathM": 7,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Разлог",
+      "place": "town",
+      "km": 10.7
+    }
+  },
+  "BG-osm274078282": {
+    "status": "ok",
+    "oneWayKm": 5.58,
+    "distanceKm": 11.2,
+    "ascentM": 1485,
+    "startElevationM": 1108,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.88788,
+      "lon": 23.31365
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Долно Осеново",
+      "place": "village",
+      "km": 9.6
+    }
+  },
+  "BG-osm11348289224": {
+    "status": "ok",
+    "oneWayKm": 13.71,
+    "distanceKm": 27.4,
+    "ascentM": 1570,
+    "startElevationM": 1454,
+    "start": {
+      "kind": "road",
+      "name": "BLG2061",
+      "parking": "",
+      "lat": 42.04383,
+      "lon": 23.36073
+    },
+    "offPathM": 287,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Добърско",
+      "place": "village",
+      "km": 12.6
+    }
+  },
+  "BG-osm274078098": {
+    "status": "ok",
+    "oneWayKm": 6.73,
+    "distanceKm": 13.5,
+    "ascentM": 1201,
+    "startElevationM": 1223,
+    "start": {
+      "kind": "road",
+      "name": "BLG2061",
+      "parking": "",
+      "lat": 42.045,
+      "lon": 23.32624
+    },
+    "offPathM": 23,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Долно Осеново",
+      "place": "village",
+      "km": 12.4
+    }
+  },
+  "BG-osm274078154": {
+    "status": "ok",
+    "oneWayKm": 8.87,
+    "distanceKm": 17.7,
+    "ascentM": 1240,
+    "startElevationM": 1223,
+    "start": {
+      "kind": "road",
+      "name": "BLG2061",
+      "parking": "",
+      "lat": 42.045,
+      "lon": 23.32624
+    },
+    "offPathM": 57,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Долно Осеново",
+      "place": "village",
+      "km": 12.4
+    }
+  },
+  "BG-osm274078275": {
+    "status": "ok",
+    "oneWayKm": 9.27,
+    "distanceKm": 18.5,
+    "ascentM": 1170,
+    "startElevationM": 1318,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.0912,
+      "lon": 23.38291
+    },
+    "offPathM": 9,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Пастра",
+      "place": "village",
+      "km": 14
+    }
+  },
+  "BG-osm26862606": {
+    "status": "ok",
+    "oneWayKm": 6.31,
+    "distanceKm": 12.6,
+    "ascentM": 1390,
+    "startElevationM": 1386,
+    "start": {
+      "kind": "lift",
+      "name": "",
+      "parking": "",
+      "lat": 42.7498,
+      "lon": 24.89639
+    },
+    "offPathM": 26,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Априлци",
+      "place": "town",
+      "km": 10.2
+    }
+  },
+  "BG-osm599902461": {
+    "status": "ok",
+    "oneWayKm": 4.21,
+    "distanceKm": 8.4,
+    "ascentM": 416,
+    "startElevationM": 1890,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.12329,
+      "lon": 23.78782
+    },
+    "offPathM": 16,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Юндола",
+      "place": "village",
+      "km": 8.7
+    }
+  },
+  "BG-osm274078365": {
+    "status": "ok",
+    "oneWayKm": 9.2,
+    "distanceKm": 18.4,
+    "ascentM": 1021,
+    "startElevationM": 1328,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.09523,
+      "lon": 23.86128
+    },
+    "offPathM": 806,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Юндола",
+      "place": "village",
+      "km": 3.6
+    }
+  },
+  "BG-osm26862677": {
+    "status": "ok",
+    "oneWayKm": 2.62,
+    "distanceKm": 5.2,
+    "ascentM": 389,
+    "startElevationM": 1901,
+    "start": {
+      "kind": "lift",
+      "name": "Лалето 2",
+      "parking": "",
+      "lat": 42.57701,
+      "lon": 23.29508
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Бистрица",
+      "place": "village",
+      "km": 5.4
+    }
+  },
+  "BG-osm274078246": {
+    "status": "ok",
+    "oneWayKm": 9.75,
+    "distanceKm": 19.5,
+    "ascentM": 2051,
+    "startElevationM": 558,
+    "start": {
+      "kind": "road",
+      "name": "Тонзос",
+      "parking": "",
+      "lat": 42.66565,
+      "lon": 25.05311
+    },
+    "offPathM": 9,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Тъжа",
+      "place": "village",
+      "km": 2.8
+    }
+  },
+  "BG-osm274078117": {
+    "status": "ok",
+    "oneWayKm": 8.47,
+    "distanceKm": 16.9,
+    "ascentM": 1417,
+    "startElevationM": 886,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.74265,
+      "lon": 25.14843
+    },
+    "offPathM": 437,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Скобелево",
+      "place": "village",
+      "km": 8.3
+    }
+  },
+  "BG-osm2875686107": {
+    "status": "ok",
+    "oneWayKm": 3.59,
+    "distanceKm": 7.2,
+    "ascentM": 903,
+    "startElevationM": 1386,
+    "start": {
+      "kind": "lift",
+      "name": "",
+      "parking": "",
+      "lat": 42.7498,
+      "lon": 24.89639
+    },
+    "offPathM": 40,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Априлци",
+      "place": "town",
+      "km": 10.2
+    }
+  },
+  "BG-osm274078374": {
+    "status": "ok",
+    "oneWayKm": 7.55,
+    "distanceKm": 15.1,
+    "ascentM": 1002,
+    "startElevationM": 1692,
+    "start": {
+      "kind": "lift",
+      "name": "Междинна - горна станция",
+      "parking": "",
+      "lat": 42.69925,
+      "lon": 24.74732
+    },
+    "offPathM": 4,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Сопот",
+      "place": "town",
+      "km": 5
+    }
+  },
+  "BG-osm1696045002": {
+    "status": "ok",
+    "oneWayKm": 9.97,
+    "distanceKm": 19.9,
+    "ascentM": 1314,
+    "startElevationM": 1170,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.21776,
+      "lon": 22.46271
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Гюешево",
+      "place": "village",
+      "km": 2.3
+    }
+  },
+  "BG-osm1964698715": {
+    "status": "ok",
+    "oneWayKm": 6,
+    "distanceKm": 12,
+    "ascentM": 1267,
+    "startElevationM": 979,
+    "start": {
+      "kind": "road",
+      "name": "1906",
+      "parking": "",
+      "lat": 41.4041,
+      "lon": 23.58468
+    },
+    "offPathM": 7,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Голешово",
+      "place": "village",
+      "km": 3.4
+    }
+  },
+  "BG-osm8948623034": {
+    "status": "ok",
+    "oneWayKm": 5.17,
+    "distanceKm": 10.3,
+    "ascentM": 1091,
+    "startElevationM": 1176,
+    "start": {
+      "kind": "road",
+      "name": "1906",
+      "parking": "",
+      "lat": 41.42586,
+      "lon": 23.65033
+    },
+    "offPathM": 27,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Парил",
+      "place": "village",
+      "km": 2.7
+    }
+  },
+  "BG-osm274078251": {
+    "status": "ok",
+    "oneWayKm": 6.07,
+    "distanceKm": 12.1,
+    "ascentM": 1110,
+    "startElevationM": 1107,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.70525,
+      "lon": 24.38843
+    },
+    "offPathM": 6,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Клисура",
+      "place": "town",
+      "km": 5.1
+    }
+  },
+  "BG-osm274078296": {
+    "status": "ok",
+    "oneWayKm": 0.62,
+    "distanceKm": 1.2,
+    "ascentM": 184,
+    "startElevationM": 2007,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.60339,
+      "lon": 24.59141
+    },
+    "offPathM": 29,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Стикъл",
+      "place": "village",
+      "km": 4.5
+    }
+  },
+  "BG-osm1511669182": {
+    "status": "ok",
+    "oneWayKm": 0.01,
+    "distanceKm": 0,
+    "ascentM": 26,
+    "startElevationM": 2165,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.60264,
+      "lon": 24.57435
+    },
+    "offPathM": 15,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Стикъл",
+      "place": "village",
+      "km": 4.6
+    }
+  },
+  "BG-osm1693444437": {
+    "status": "ok",
+    "oneWayKm": 3.3,
+    "distanceKm": 6.6,
+    "ascentM": 693,
+    "startElevationM": 1515,
+    "start": {
+      "kind": "road",
+      "name": "PAZ3184",
+      "parking": "",
+      "lat": 41.90246,
+      "lon": 24.05329
+    },
+    "offPathM": 1,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ракитово",
+      "place": "town",
+      "km": 10.1
+    }
+  },
+  "BG-osm3617105363": {
+    "status": "ok",
+    "oneWayKm": 6.76,
+    "distanceKm": 13.5,
+    "ascentM": 1383,
+    "startElevationM": 826,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.42887,
+      "lon": 22.71682
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Горни Лом",
+      "place": "village",
+      "km": 6.2
+    }
+  },
+  "BG-osm274078273": {
+    "status": "ok",
+    "oneWayKm": 4.02,
+    "distanceKm": 8,
+    "ascentM": 526,
+    "startElevationM": 1692,
+    "start": {
+      "kind": "lift",
+      "name": "Междинна - горна станция",
+      "parking": "",
+      "lat": 42.69925,
+      "lon": 24.74732
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Сопот",
+      "place": "town",
+      "km": 5
+    }
+  },
+  "BG-osm274078092": {
+    "status": "ok",
+    "oneWayKm": 0.46,
+    "distanceKm": 0.9,
+    "ascentM": 114,
+    "startElevationM": 1994,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.61097,
+      "lon": 24.60342
+    },
+    "offPathM": 35,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Стикъл",
+      "place": "village",
+      "km": 3.9
+    }
+  },
+  "BG-osm1976233077": {
+    "status": "ok",
+    "oneWayKm": 3.69,
+    "distanceKm": 7.4,
+    "ascentM": 703,
+    "startElevationM": 1454,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.55313,
+      "lon": 23.63238
+    },
+    "offPathM": 27,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Попови ливади",
+      "place": "village",
+      "km": 1
+    }
+  },
+  "BG-osm3723867340": {
+    "status": "ok",
+    "oneWayKm": 3.54,
+    "distanceKm": 7.1,
+    "ascentM": 488,
+    "startElevationM": 1596,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.82052,
+      "lon": 24.57323
+    },
+    "offPathM": 220,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Забърдо",
+      "place": "village",
+      "km": 4.3
+    }
+  },
+  "BG-osm274078272": {
+    "status": "ok",
+    "oneWayKm": 3.57,
+    "distanceKm": 7.1,
+    "ascentM": 478,
+    "startElevationM": 1596,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.82052,
+      "lon": 24.57323
+    },
+    "offPathM": 5,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Забърдо",
+      "place": "village",
+      "km": 4.3
+    }
+  },
+  "BG-osm274078271": {
+    "status": "ok",
+    "oneWayKm": 2.96,
+    "distanceKm": 5.9,
+    "ascentM": 436,
+    "startElevationM": 1633,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.90272,
+      "lon": 24.52817
+    },
+    "offPathM": 47,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Осиково",
+      "place": "village",
+      "km": 4
+    }
+  },
+  "BG-osm274078196": {
+    "status": "ok",
+    "oneWayKm": 6.1,
+    "distanceKm": 12.2,
+    "ascentM": 699,
+    "startElevationM": 1567,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.89582,
+      "lon": 24.30141
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Фотиново",
+      "place": "village",
+      "km": 4.3
+    }
+  },
+  "BG-osm274078167": {
+    "status": "ok",
+    "oneWayKm": 6.41,
+    "distanceKm": 12.8,
+    "ascentM": 1188,
+    "startElevationM": 893,
+    "start": {
+      "kind": "road",
+      "name": "6",
+      "parking": "",
+      "lat": 42.73942,
+      "lon": 24.26523
+    },
+    "offPathM": 7,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Антон",
+      "place": "village",
+      "km": 0.7
+    }
+  },
+  "BG-osm6984655385": {
+    "status": "ok",
+    "oneWayKm": 3.82,
+    "distanceKm": 7.6,
+    "ascentM": 470,
+    "startElevationM": 1630,
+    "start": {
+      "kind": "road",
+      "name": "6202",
+      "parking": "",
+      "lat": 42.19681,
+      "lon": 22.62366
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Цървена ябълка",
+      "place": "village",
+      "km": 4.3
+    }
+  },
+  "BG-osm274078060": {
+    "status": "ok",
+    "oneWayKm": 4.93,
+    "distanceKm": 9.9,
+    "ascentM": 1020,
+    "startElevationM": 1022,
+    "start": {
+      "kind": "road",
+      "name": "6",
+      "parking": "",
+      "lat": 42.73166,
+      "lon": 24.32104
+    },
+    "offPathM": 6,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Антон",
+      "place": "village",
+      "km": 5
+    }
+  },
+  "BG-osm1168480953": {
+    "status": "ok",
+    "oneWayKm": 4.34,
+    "distanceKm": 8.7,
+    "ascentM": 717,
+    "startElevationM": 1333,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.4544,
+      "lon": 22.63826
+    },
+    "offPathM": 1,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Чупрене",
+      "place": "village",
+      "km": 7.3
+    }
+  },
+  "BG-osm1969931435": {
+    "status": "ok",
+    "oneWayKm": 3.8,
+    "distanceKm": 7.6,
+    "ascentM": 646,
+    "startElevationM": 1629,
+    "start": {
+      "kind": "road",
+      "name": ">Καταφύγιο ΕΟΠΣ Μπέλλες",
+      "parking": "",
+      "lat": 41.31722,
+      "lon": 23.07998
+    },
+    "offPathM": 10,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Камена",
+      "place": "village",
+      "km": 5.2
+    }
+  },
+  "BG-osm274078342": {
+    "status": "ok",
+    "oneWayKm": 0.79,
+    "distanceKm": 1.6,
+    "ascentM": 222,
+    "startElevationM": 1804,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.57994,
+      "lon": 24.54425
+    },
+    "offPathM": 788,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Мугла",
+      "place": "village",
+      "km": 6
+    }
+  },
+  "BG-osm2874340140": {
+    "status": "ok",
+    "oneWayKm": 9.43,
+    "distanceKm": 18.9,
+    "ascentM": 1583,
+    "startElevationM": 562,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.64714,
+      "lon": 24.82446
+    },
+    "offPathM": 1246,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Карлово",
+      "place": "town",
+      "km": 2
+    }
+  },
+  "BG-osm26863408": {
+    "status": "ok",
+    "oneWayKm": 4.12,
+    "distanceKm": 8.2,
+    "ascentM": 546,
+    "startElevationM": 1506,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.19006,
+      "lon": 23.07895
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Берковица",
+      "place": "town",
+      "km": 6.6
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "sections": "Famous North Macedonian peaks: standard routes from general guidebook knowledge"
+  },
+  "MK-osm2590602216": {
+    "difficulty": "challenging",
+    "difficultyReason": "Long marked trail (T3) from the Strezimir army post, where a border permit check is usual.",
+    "summary": "Korab is the highest mountain of North Macedonia and Albania, on the border between them in Mavrovo National Park.",
+    "normalRoute": {
+      "start": "Strezimir (gravel road from Mavrovo)",
+      "parking": "Strezimir",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "7-8",
+      "description": "From Strezimir follow the marked trail over grassy ridges to the Korab summit on the border. An organised group climb takes place each September."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September; the road to Strezimir is rough.",
+    "hazards": [
+      "Border area: carry your passport",
+      "Storms on open ridges"
+    ],
+    "nearestTown": "Mavrovo"
+  },
+  "MK-osm470409541": {
+    "difficulty": "moderate",
+    "difficultyReason": "Marked trail (T2) from the Popova Šapka ski area.",
+    "summary": "Titov Vrv is the highest peak of the Šar Mountains on the North Macedonian side, above Tetovo.",
+    "normalRoute": {
+      "start": "Popova Šapka (road from Tetovo)",
+      "parking": "Popova Šapka",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "7-8",
+      "description": "From Popova Šapka follow the marked trail along the Šar ridge to the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October.",
+    "hazards": [
+      "Long ridge walk",
+      "Fog"
+    ],
+    "nearestTown": "Tetovo"
+  },
+  "MK-osm26864198": {
+    "difficulty": "easy",
+    "difficultyReason": "Well-marked trail (T1-T2) from the Kopanki hut in Pelister National Park.",
+    "summary": "Pelister is the highest peak of the Baba range above Bitola, with the glacial 'Pelister Eyes' lakes below it.",
+    "normalRoute": {
+      "start": "Kopanki hut (road from Bitola), or Nižepole",
+      "parking": "Kopanki hut",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-6",
+      "description": "From the Kopanki hut walk up the broad ridge to the summit transmitter; a detour visits the Golemo Ezero lake."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October.",
+    "hazards": [
+      "Fog on the open ridge"
+    ],
+    "nearestTown": "Bitola"
+  },
+  "MK-osm26864743": {
+    "difficulty": "moderate",
+    "difficultyReason": "Marked trail (T2) from Dolno Solnje or the Karadžica hut.",
+    "summary": "Solunska Glava is the highest peak of the Jakupica range in central North Macedonia.",
+    "normalRoute": {
+      "start": "Dolno Solnje (near Skopje), via the Karadžica hut",
+      "parking": "Dolno Solnje",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "8-9",
+      "description": "From Dolno Solnje climb to the Karadžica area and along the ridge to Solunska Glava."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October.",
+    "hazards": [
+      "Long day",
+      "Storms"
+    ],
+    "nearestTown": "Skopje"
+  }
+}

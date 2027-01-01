@@ -1,0 +1,84 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "sections": "Famous Azerbaijani peaks: standard routes from general guidebook knowledge"
+  },
+  "AZ-osm1912476552": {
+    "difficulty": "technical",
+    "difficultyReason": "Glacier and scree ascent (grade 1B-2A Russian) from the Azerbaijani side; a border-zone permit is required.",
+    "summary": "Bazardüzü is the highest peak of Azerbaijan, on the Russian border in the Greater Caucasus.",
+    "normalRoute": {
+      "start": "Laza or Khinalug (Quba district), via base camp",
+      "parking": "Laza",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "3-4 days",
+      "description": "From a base camp above Laza, climb glacier and scree slopes to the summit ridge. The border-zone permit comes from the State Border Service; most parties use a local agency."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to early September.",
+    "hazards": [
+      "Border permit required",
+      "Glacier",
+      "Rockfall"
+    ],
+    "nearestTown": "Qusar"
+  },
+  "AZ-osm5672907199": {
+    "difficulty": "technical",
+    "difficultyReason": "Long glacier ascent from Laza or Khinalug; permits required in Shahdag National Park.",
+    "summary": "Şahdağ (Shahdagh) is a broad limestone massif in the Greater Caucasus above the Shahdag ski resort.",
+    "normalRoute": {
+      "start": "Laza or Khinalug",
+      "parking": "Laza",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2-3 days",
+      "description": "Routes climb from Laza or Khinalug to a high camp, then over the summit glacier to the top."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to early September.",
+    "hazards": [
+      "Glacier",
+      "Border and park permits"
+    ],
+    "nearestTown": "Qusar"
+  },
+  "AZ-osm2838010665": {
+    "difficulty": "serious",
+    "difficultyReason": "Rough route (T4) from the Tufandag ski resort above Gabala; scree and snow near the top.",
+    "summary": "Tufandağ is a Greater Caucasus peak above Gabala, whose lower slopes hold the Tufandag ski resort.",
+    "normalRoute": {
+      "start": "Tufandag resort (Gabala)",
+      "parking": "Tufandag resort",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2 days",
+      "description": "From the top of the Tufandag lifts continue over steep scree and snowfields to the summit ridge."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September.",
+    "hazards": [
+      "Loose scree",
+      "Snowfields",
+      "Border zone"
+    ],
+    "nearestTown": "Gabala"
+  }
+}

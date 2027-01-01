@@ -1,0 +1,21 @@
+{
+  "_comment": "OSM peaks have no curated hill page, so the source page is the OSM node. Yr (Norwegian Meteorological Institute) gives point forecasts for Swedish summits; lavinprognoser.se publishes avalanche forecasts.",
+  "sourcePage": {
+    "label": "OpenStreetMap peak",
+    "urlTemplate": "https://www.openstreetmap.org/node/{osmNodeId}"
+  },
+  "weatherAreas": {
+    "yr": {
+      "label": "Yr point forecast",
+      "url": "https://www.yr.no/"
+    },
+    "lavin": {
+      "label": "Swedish avalanche forecasts",
+      "url": "https://www.lavinprognoser.se/"
+    }
+  },
+  "weatherDefault": [
+    "yr",
+    "lavin"
+  ]
+}

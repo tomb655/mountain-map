@@ -1,0 +1,21 @@
+{
+  "_comment": "OSM peaks have no curated hill page, so the source page is the OSM node. DHMZ (meteo.hr) publishes Croatian forecasts; HGSS is the mountain rescue service.",
+  "sourcePage": {
+    "label": "OpenStreetMap peak",
+    "urlTemplate": "https://www.openstreetmap.org/node/{osmNodeId}"
+  },
+  "weatherAreas": {
+    "dhmz": {
+      "label": "DHMZ forecast",
+      "url": "https://meteo.hr/"
+    },
+    "hgss": {
+      "label": "HGSS (mountain rescue)",
+      "url": "https://www.hgss.hr/"
+    }
+  },
+  "weatherDefault": [
+    "dhmz",
+    "hgss"
+  ]
+}

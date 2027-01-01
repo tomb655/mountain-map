@@ -1,0 +1,112 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "sections": "Andorra's best-known peaks: standard routes"
+  },
+  "AD-osm901125108": {
+    "difficulty": "moderate",
+    "difficultyReason": "Marked path (T2-T3) from Arinsal via the Comapedrosa refuge, with a rocky final section; Andorra's highest peak.",
+    "summary": "Pic de Comapedrosa is the highest mountain in Andorra, on the north-west edge of the country near the French and Spanish borders.",
+    "normalRoute": {
+      "start": "Aparcament de Comapedrosa, above Arinsal",
+      "parking": "Aparcament de Comapedrosa (Arinsal)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-7",
+      "description": "From the car park climb past the Comapedrosa refuge and the Estany Negre to the summit ridge and the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October; snow lies on the upper path into June.",
+    "hazards": [
+      "Steep scree near the top",
+      "Afternoon thunderstorms"
+    ],
+    "nearestTown": "Arinsal"
+  },
+  "AD-osm2188365878": {
+    "difficulty": "challenging",
+    "difficultyReason": "Long marked path (T3) through the Vall del Riu or the Sorteny valley, with a rocky final slope.",
+    "summary": "Pic de l'Estanyó is Andorra's second-highest peak, in the Sorteny natural park north of Ordino.",
+    "normalRoute": {
+      "start": "Sorteny valley (Borda de Sorteny), above El Serrat",
+      "parking": "Sorteny car park",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-8",
+      "description": "From the Borda de Sorteny walk up the Sorteny valley to the Collada de l'Estanyó and climb the rocky slope to the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October.",
+    "hazards": [
+      "Rocky final slope",
+      "Afternoon thunderstorms"
+    ],
+    "nearestTown": "Ordino"
+  },
+  "AD-osm277377889": {
+    "difficulty": "moderate",
+    "difficultyReason": "Steady marked path (T2) from the Coll d'Ordino; a classic Andorran viewpoint.",
+    "summary": "Casamanya is a central Andorran peak between Ordino and Canillo with wide views over the whole country.",
+    "normalRoute": {
+      "start": "Coll d'Ordino",
+      "parking": "Coll d'Ordino",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "3-4",
+      "description": "From the Coll d'Ordino follow the path up the grassy south ridge to the southern and northern summits."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October.",
+    "hazards": [
+      "Exposed to wind and storms"
+    ],
+    "nearestTown": "Ordino"
+  },
+  "AD-osm45160958": {
+    "difficulty": "challenging",
+    "difficultyReason": "Long route (T3) from the Tristaina or Arinsal side with rough ground on the summit ridge; a tripoint of Andorra, France and Spain.",
+    "summary": "Pic de Medacorba is the tripoint of Andorra, France and Spain in the north-west of the country.",
+    "normalRoute": {
+      "start": "Tristaina lakes car park, above El Serrat",
+      "parking": "Tristaina car park",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "7-9",
+      "description": "From the Tristaina lakes climb to the Port de Rat area and follow the frontier ridge, rough and rocky, to the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September.",
+    "hazards": [
+      "Rough frontier ridge",
+      "Afternoon thunderstorms"
+    ],
+    "nearestTown": "Ordino"
+  }
+}
