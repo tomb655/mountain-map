@@ -42,7 +42,7 @@ const map = L.map("map", {
 });
 L.control.zoom({ position: "bottomleft" }).addTo(map);
 
-L.tileLayer("https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png", {
+const topoLayer = L.tileLayer("https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png", {
   subdomains: "abc",
   crossOrigin: true, // so the offline cache can keep tiles you've viewed (the server allows it)
   maxZoom: 17,
@@ -50,11 +50,51 @@ L.tileLayer("https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png", {
   attribution:
     'Map data: &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, ' +
     '<a href="http://viewfinderpanoramas.org">SRTM</a> | Map style: &copy; <a href="https://opentopomap.org">OpenTopoMap</a> ' +
-    '(<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC-BY-SA</a>) | Borders: <a href="https://www.naturalearthdata.com">Natural Earth</a> | ' +
+    '(<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC-BY-SA</a>)',
+});
+// Satellite: Sentinel-2 cloudless by EOX (free, no key; 10 m per pixel, so sharp to about zoom 14).
+const satLayer = L.tileLayer("https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless-2021_3857/default/g/{z}/{y}/{x}.jpg", {
+  crossOrigin: true,
+  maxNativeZoom: 15,
+  maxZoom: 17,
+  noWrap: true,
+  attribution:
+    'Satellite: <a href="https://s2maps.eu">Sentinel-2 cloudless</a> by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2021, ' +
+    '<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>)',
+});
+map.attributionControl.addAttribution(
+  'Borders: <a href="https://www.naturalearthdata.com">Natural Earth</a> | ' +
     'UK and Irish hills: <a href="https://www.hills-database.co.uk">DoBIH</a> (CC BY 4.0) | ' +
     'Alpine prominence: <a href="https://registry.opendata.aws/copernicus-dem/">Copernicus DEM</a> (&copy; DLR, Airbus; EU/ESA) | ' +
     'Route grades: <a href="https://www.camptocamp.org">Camptocamp</a> (CC BY-SA)',
-}).addTo(map);
+);
+const BASE_KEY = "mountain-map-base-v1";
+let satellite = localStorage.getItem(BASE_KEY) === "satellite";
+(satellite ? satLayer : topoLayer).addTo(map);
+const BaseToggle = L.Control.extend({
+  onAdd() {
+    const b = L.DomUtil.create("button", "base-toggle") as HTMLButtonElement;
+    b.type = "button";
+    b.id = "base-toggle";
+    const label = () => {
+      b.textContent = satellite ? "Map view" : "Satellite view";
+      b.setAttribute("aria-label", satellite ? "Switch to the topographic map" : "Switch to satellite imagery");
+    };
+    label();
+    L.DomEvent.disableClickPropagation(b);
+    b.addEventListener("click", () => {
+      satellite = !satellite;
+      map.removeLayer(satellite ? topoLayer : satLayer);
+      (satellite ? satLayer : topoLayer).addTo(map);
+      document.body.classList.toggle("satellite", satellite);
+      localStorage.setItem(BASE_KEY, satellite ? "satellite" : "map");
+      label();
+    });
+    return b;
+  },
+});
+new BaseToggle({ position: "bottomleft" }).addTo(map);
+document.body.classList.toggle("satellite", satellite);
 
 // ---------- State ----------
 let currentIso: string | null = null;

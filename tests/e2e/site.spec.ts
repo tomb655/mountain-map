@@ -447,3 +447,14 @@ test("the offline cache also keeps the parts loaded later (clustering, translati
     )
     .toEqual(expect.arrayContaining([expect.stringMatching(/^i18n-words-.*\.js$/), expect.stringMatching(/^src-.*\.js$/)]));
 });
+
+test("the map can switch to satellite and back, and remembers it", async ({ page }) => {
+  await page.goto("/#/SI");
+  await page.getByRole("button", { name: "Switch to satellite imagery" }).click();
+  await expect(page.locator("img.leaflet-tile[src*='tiles.maps.eox.at']").first()).toBeAttached();
+  await expect(page.locator(".leaflet-control-attribution")).toContainText("Sentinel-2 cloudless");
+  await page.reload();
+  await expect(page.getByRole("button", { name: "Switch to the topographic map" })).toBeVisible();
+  await page.getByRole("button", { name: "Switch to the topographic map" }).click();
+  await expect(page.locator("img.leaflet-tile[src*='opentopomap']").first()).toBeAttached();
+});

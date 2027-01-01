@@ -537,3 +537,8 @@ table.forecast td:last-child { white-space: nowrap; text-align: right; padding-r
 
 #near-me { display: block; width: 100%; margin: 0 0 8px; min-height: 36px; padding: 6px 10px; border: 1px solid #2563eb; border-radius: 8px; background: #eff6ff; color: #1e40af; font: 600 14px system-ui, sans-serif; cursor: pointer; }
 #near-me:hover { background: #dbeafe; }
+
+/* Map / satellite switch (bottom left, above the zoom buttons) */
+.base-toggle { min-height: 34px; padding: 6px 10px; border: 2px solid rgba(0,0,0,.2); border-radius: 6px; background: #fff; background-clip: padding-box; color: var(--ink); font: 600 13px system-ui, sans-serif; cursor: pointer; }
+.base-toggle:hover { background: #f1f5f9; }
+@media print { .base-toggle { display: none; } }
