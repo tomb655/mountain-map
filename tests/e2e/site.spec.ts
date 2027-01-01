@@ -469,3 +469,13 @@ test("the map can switch to satellite and back, and remembers it", async ({ page
   await page.getByRole("button", { name: "Switch to the topographic map" }).click();
   await expect(page.locator("img.leaflet-tile[src*='opentopomap']").first()).toBeAttached();
 });
+
+test("a peak with no mapped route says so in one line instead of a column of Unknown", async ({ page }) => {
+  await page.goto("/#/PE/PE-osm806210817");
+  await expect(page.locator("#panel-title")).toHaveText("Yerupajá");
+  await expect(page.locator(".no-route")).toContainText("No known route");
+  await expect(page.locator(".facts.route")).toHaveCount(0);
+  await page.goto("/#/GB/GB-278");
+  await expect(page.locator(".facts.route")).toBeVisible();
+  await expect(page.locator(".no-route")).toHaveCount(0);
+});
