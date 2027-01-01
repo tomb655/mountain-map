@@ -413,3 +413,14 @@ test("a peak says when to start today to be down before dark", async ({ page }) 
   const row = page.locator(".fact").filter({ hasText: "Start by today" });
   await expect(row).toContainText(/12:1\d to be down an hour before sunset \(22:1\d\)/);
 });
+
+test("peak photos show small in the list and search, and on the printed card", async ({ page }) => {
+  await page.goto("/#/SI");
+  await page.locator("#list-btn").click();
+  await expect(page.locator("#list-items img.mini-photo").first()).toHaveAttribute("src", /\/120px-/);
+  await page.locator("#search").fill("Trig");
+  await expect(page.locator("#search-results img.mini-photo").first()).toBeVisible();
+  await page.goto("/#/GB/GB-519");
+  await page.emulateMedia({ media: "print" });
+  await expect(page.locator(".peak-photo img")).toBeVisible();
+});

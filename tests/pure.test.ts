@@ -134,3 +134,11 @@ test("daylight: sunset and start-by times", async () => {
   assert.equal(zoneFor({ id: "ES-1", lon: -16.6 }), "Atlantic/Canary");
   assert.equal(startByText({ ...m, normalRoute: { typicalHours: "2 days" } } as never), null);
 });
+
+test("photo thumbnails at Commons' standard widths, from originals or thumbnails", async () => {
+  const { thumbUrl } = await import("../src/util.ts");
+  const orig = "https://upload.wikimedia.org/wikipedia/commons/8/89/Braeriach.jpg";
+  assert.equal(thumbUrl({ url: orig }, 120), "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Braeriach.jpg/120px-Braeriach.jpg");
+  const thumb = "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Braeriach.jpg/500px-Braeriach.jpg";
+  assert.equal(thumbUrl({ url: "https://example.org/x.jpg", thumb }, 120), thumb.replace("500px", "120px"));
+});

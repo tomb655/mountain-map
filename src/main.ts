@@ -16,7 +16,7 @@ import { saveForOffline } from "./offline";
 import { renderClimbs, climbsPicture, type ClimbsView } from "./climbs";
 import { tripEntries, inTrip, toggleTrip, removeFromTrip, moveInTrip, clearTrip, setTrip, entriesFor, tripHash, renderTrip, type TripEntry } from "./trip";
 import { initList, setListData, refreshList, setActive, orderedPeaks, focusNearest } from "./list";
-import { esc, normalise, distanceKm } from "./util";
+import { esc, normalise, distanceKm, miniPhoto } from "./util";
 import { forecastSection, loadForecast } from "./forecast";
 import { areaOf, AREA_ORDER } from "./continents";
 import { height, distance } from "./units";
@@ -365,6 +365,7 @@ initFilters(() => {
 // every country's full data.
 const searchInput = document.getElementById("search") as HTMLInputElement;
 const results = document.getElementById("search-results") as HTMLUListElement;
+results.addEventListener("error", (e) => (e.target as HTMLElement).closest?.(".mini-photo")?.remove(), true);
 let activeIndex = -1;
 
 interface IndexRow {
@@ -375,6 +376,7 @@ interface IndexRow {
   heightM: number;
   heightFt?: number;
   difficulty?: Mountain["difficulty"];
+  photo?: Mountain["photo"];
 }
 let peakIndex: IndexRow[] | null = null;
 let indexTried = false;
@@ -447,6 +449,7 @@ function updateResults() {
       const country = configByIso.get(m.iso)?.name ?? m.iso;
       li.innerHTML =
         `<span class="dot ${m.difficulty ?? "none"}" aria-hidden="true"></span>` +
+        miniPhoto(m.photo ?? mountainsByIso.get(m.iso)?.find((x) => x.id === m.id)?.photo) +
         `<span class="name">${esc(m.name)}<span class="sr-only">, </span><span class="where">${esc(m.region ? `${m.region}, ${country}` : country)}</span></span>` +
         `<span class="sr-only">, </span><span class="meta">${height(m.heightM, m.heightFt)}<span class="sr-only">, </span><span class="df">${m.difficulty ? DIFFICULTY_NAME[m.difficulty] : "Not rated"}</span></span>`;
     }

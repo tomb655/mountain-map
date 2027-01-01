@@ -4,7 +4,7 @@ import type L from "leaflet";
 import { DIFFICULTIES, type Mountain } from "./types";
 import { DIFFICULTY_NAME } from "./icons";
 import { passes } from "./filters";
-import { esc, normalise, distanceKm } from "./util";
+import { esc, normalise, distanceKm, miniPhoto } from "./util";
 import { height, distance } from "./units";
 import { makeSheet } from "./sheet";
 
@@ -112,6 +112,8 @@ export function initList(opts: {
     e.preventDefault();
     if (j !== i) buttons[j].focus();
   });
+  // A picture that won't load is just left out.
+  ul.addEventListener("error", (e) => (e.target as HTMLElement).closest?.(".mini-photo")?.remove(), true);
   ul.addEventListener("focusin", (e) => {
     const b = (e.target as HTMLElement).closest<HTMLButtonElement>("button[data-id]");
     if (b) setRoving(b);
@@ -219,6 +221,7 @@ export function refreshList() {
     return;
   }
   const focusId = shown.some((m) => m.id === activeId) ? activeId : shown[0].id;
+  const anyPhoto = shown.some((m) => m.photo);
   ul.innerHTML = shown
     .map((m) => {
       const d = m.difficulty ?? "none";
@@ -226,6 +229,7 @@ export function refreshList() {
       return (
         `<li><button type="button" data-id="${esc(m.id)}" tabindex="${m.id === focusId ? 0 : -1}"${m.id === activeId ? ' aria-current="true"' : ""}>` +
         `<span class="swatch ${d}${est ? " est-swatch" : ""}" aria-hidden="true"></span>` +
+        (miniPhoto(m.photo) || (anyPhoto ? `<span class="mini-photo" aria-hidden="true"></span>` : "")) +
         `<span class="nm"><span class="name">${esc(m.name)}</span><span class="sr-only">, </span><span class="rg">${esc(
           prefs.sort === "distance" && here ? `${distance(away(m))} away, ${m.region}` : m.region,
         )}</span></span>` +
