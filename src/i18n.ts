@@ -259,6 +259,9 @@ export const currentLang = () => lang;
 function pick(): Lang {
   const saved = localStorage.getItem(KEY) as Lang | null;
   if (saved && saved in INDEX) return saved;
+  // Arrived from a translated country page (/de/c/CH/): use its language.
+  const fromPage = location.pathname.match(/\/(de|fr|it)\/c\/[A-Za-z]{2,3}\//)?.[1] as Lang | undefined;
+  if (fromPage) return fromPage;
   const nav = (navigator.language || "en").slice(0, 2).toLowerCase();
   return (nav in INDEX ? nav : "en") as Lang;
 }
@@ -343,6 +346,15 @@ function walk(root: Node) {
 
 let observer: MutationObserver | null = null;
 
+/** Point "About" links at the About page in this language (about.html, about.de.html, …). */
+function aboutLinks(l: Lang, root: ParentNode = document) {
+  for (const a of root.querySelectorAll<HTMLAnchorElement>("a[href*='about']")) {
+    const href = a.getAttribute("href")!;
+    const m = href.match(/^(.*?)about(?:\.(?:de|fr|it))?\.html$/);
+    if (m) a.setAttribute("href", `${m[1]}${l === "en" ? "about.html" : `about.${l}.html`}`);
+  }
+}
+
 /** Show the interface in a language, now and on later visits. */
 export function setLang(l: Lang, save = true) {
   if (save) localStorage.setItem(KEY, l);
@@ -351,6 +363,7 @@ export function setLang(l: Lang, save = true) {
   document.documentElement.lang = l;
   const note = document.getElementById("lang-note");
   if (note) note.hidden = l === "en";
+  aboutLinks(l);
   if (l === "en") return;
   const i = INDEX[l];
   dict = new Map(WORDS.map((w) => [w[0], w[i]]));
@@ -358,7 +371,11 @@ export function setLang(l: Lang, save = true) {
   observer ??= new MutationObserver((records) => {
     if (lang === "en") return;
     for (const r of records) {
-      if (r.type === "childList") r.addedNodes.forEach(walk);
+      if (r.type === "childList")
+        r.addedNodes.forEach((n) => {
+          walk(n);
+          if (n instanceof Element) aboutLinks(lang, n);
+        });
       else if (r.type === "characterData") walk(r.target);
       else if (r.type === "attributes") element(r.target as Element);
     }

@@ -330,3 +330,14 @@ test("Escape closes the trip and Your climbs panels and returns focus", async ({
   await expect(page.locator("#climbs")).toBeHidden();
   await expect(page.locator("#climbs-link button")).toBeFocused();
 });
+
+test("a translated country page opens that country in its language; About follows the language", async ({ page }) => {
+  await page.goto("/fr/c/CH/");
+  await expect(page).toHaveURL(/\/#\/CH$/);
+  await expect(page.locator("#back")).toHaveText(/Retour au monde/);
+  await page.locator("#back").click();
+  await expect(page.locator("a[href$='about.fr.html']")).toHaveCount(1);
+  await page.goto("/about.fr.html");
+  await expect(page.locator("h1")).toHaveText("À propos de Mountain Map");
+  await expect(page.getByRole("navigation", { name: "Langue" }).getByRole("link", { name: "Français" })).toHaveAttribute("aria-current", "page");
+});

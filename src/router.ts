@@ -55,7 +55,8 @@ export function routeFromPath(pathname = location.pathname): Route | null {
     const id = decodeURIComponent(peak[1]);
     return { iso: id.split("-")[0].toUpperCase(), peakId: id, params: new URLSearchParams() };
   }
-  const country = rest.match(/^c\/([A-Za-z]{2,3})\/?(?:index\.html)?$/);
+  // Country pages also come in German, French and Italian: /de/c/CH/ and so on.
+  const country = rest.match(/^(?:(?:de|fr|it)\/)?c\/([A-Za-z]{2,3})\/?(?:index\.html)?$/);
   if (country) return { iso: country[1].toUpperCase(), peakId: null, params: new URLSearchParams() };
   return null;
 }
