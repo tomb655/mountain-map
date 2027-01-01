@@ -380,3 +380,12 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .gear-label { margin: 0 0 6px; font-size: 14px; }
 
 body.loading, body.loading #map { cursor: progress; }
+
+/* Summit forecast */
+table.forecast { width: 100%; border-collapse: collapse; font-size: 13px; }
+table.forecast th, table.forecast td { text-align: left; vertical-align: top; padding: 6px 6px 6px 0; border-bottom: 1px solid #f1f5f9; }
+table.forecast th { font-weight: 600; white-space: nowrap; }
+table.forecast td:last-child { white-space: nowrap; text-align: right; padding-right: 0; }
+.fc-sub { display: block; color: var(--muted); font-size: 12px; }
+.fc-warn { display: block; color: #b45309; font-weight: 600; font-size: 12px; }
+.fc-note { font-size: 12px; color: var(--muted); margin: 6px 0 0; }

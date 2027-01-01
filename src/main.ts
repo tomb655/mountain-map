@@ -11,6 +11,7 @@ import { openPanel, closePanel, setPanelHandlers } from "./panel";
 import { parseHash, buildHash, urlFor, type Route } from "./router";
 import { initList, setListData, refreshList, setActive, orderedPeaks } from "./list";
 import { esc, normalise, distanceKm } from "./util";
+import { forecastSection, loadForecast } from "./forecast";
 import { areaOf, AREA_ORDER } from "./continents";
 import { height, distance } from "./units";
 import { isClimbed, climbedEntry, setClimbed, setClimbedDate, climbedCount, climbedInCountry } from "./climbed";
@@ -522,10 +523,11 @@ function showPeak(m: Mountain, opts: { push?: boolean; focus?: boolean; keepScro
       position: index >= 0 ? { index, total: order.length } : undefined,
       shareUrl: urlFor({ iso: currentIso, peakId: m.id, params: toParams() }),
       headerExtra: climbedControl(m),
-      extraSection: nearbySection(m),
+      extraSection: forecastSection(m) + nearbySection(m),
     },
     { focus: opts.focus, keepScroll: opts.keepScroll },
   );
+  loadForecast(m, m.links?.find((l) => /forecast|weather/i.test(l.label))?.url);
   updateTitle();
   if (opts.push !== false) syncUrl("push");
 }
