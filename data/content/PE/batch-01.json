@@ -146,5 +146,62 @@
       "Altitude on the trek pass"
     ],
     "nearestTown": "Mollepata"
+  },
+  "PE-osm272369115": {
+    "difficulty": "technical",
+    "difficultyReason": "Glacier climb (AD-) from the Garganta col, steeper than the south summit, with ice slopes up to about 50°.",
+    "summary": "Huascarán Norte is the lower, steeper of Huascarán's two summits, in the Cordillera Blanca.",
+    "normalRoute": {
+      "start": "Musho village, via the Huascarán refuge (4,700 m) and the Garganta col",
+      "parking": "Musho",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-7 days",
+      "description": "Follow the Huascarán Sur route through the icefall to the Garganta col (about 6,000 m), then turn north and climb steeper ice and snow slopes to the north summit."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "The dry season, May to September, is the climbing season.",
+    "hazards": [
+      "Serac and avalanche danger below the Garganta",
+      "Crevasses",
+      "Altitude",
+      "Huascarán National Park fee"
+    ],
+    "nearestTown": "Yungay"
+  },
+  "PE-osm1728615859": {
+    "difficulty": "technical",
+    "difficultyReason": "Broad glaciated volcano (PD-) climbed on gentle snow slopes from a high camp; the challenge is altitude and crevasses rather than steepness.",
+    "summary": "Coropuna is Peru's highest volcano and a huge ice-capped massif in the Arequipa region.",
+    "normalRoute": {
+      "start": "Lake Pallarcocha (about 4,800 m), reached by 4WD from Chuquibamba",
+      "parking": "Lake Pallarcocha",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "3-4 days",
+      "description": "Camp near Lake Pallarcocha, move to a high camp at the glacier edge (about 5,600 m), then climb the long snow slopes to one of the summits before the afternoon wind."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "The dry season, May to September, is the climbing season.",
+    "hazards": [
+      "Altitude",
+      "Crevasses",
+      "Strong winds and cold"
+    ],
+    "nearestTown": "Chuquibamba"
   }
 }

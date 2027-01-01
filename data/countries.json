@@ -2262,7 +2262,10 @@
       "excludeNodes": [
         1728615867,
         14135021553
-      ]
+      ],
+      "heightFixes": {
+        "272369115": 6655
+      }
     },
     "notes": "Named OpenStreetMap peaks of at least 5,000 m with at least 300 m prominence (Cordillera Blanca, Huayhuash, Vilcanota, Arequipa volcanoes), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",

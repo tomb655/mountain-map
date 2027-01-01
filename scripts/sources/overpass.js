@@ -116,6 +116,11 @@ export async function fetchPoints(cfg) {
     .filter((pt) => /\p{Script=Latin}/u.test(pt.name))
     // sourceOptions.excludeNodes: OSM node IDs whose names are jokes or vandalism.
     .filter((pt) => !(opts.excludeNodes ?? []).includes(Number(pt.sourceId.slice(3))));
+  // sourceOptions.heightFixes: {"<OSM node ID>": metres} where the OSM ele tag is wrong.
+  for (const pt of points) {
+    const fix = opts.heightFixes?.[pt.sourceId.slice(3)];
+    if (fix != null) (pt.heightM = fix), (pt.heightFt = Math.round(fix / 0.3048));
+  }
 
   if (opts.prominence === "dem") {
     // Only peaks that pass the height rule need a prominence; this keeps the DEM area small.
