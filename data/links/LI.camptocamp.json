@@ -1,0 +1,74 @@
+{
+ "_meta": {
+  "source": "Camptocamp.org (CC BY-SA)",
+  "generated": "2027-01-01"
+ },
+ "LI-osm1966389671": {
+  "waypoint": 1112078,
+  "url": "https://www.camptocamp.org/waypoints/1112078",
+  "matchedBy": "position",
+  "offsetM": 1,
+  "routes": [
+   {
+    "id": 1938255,
+    "title": "Arête NE depuis Steg",
+    "titlePrefix": "Grauspitz",
+    "lang": "fr",
+    "activities": [
+     "hiking",
+     "mountain_climbing"
+    ],
+    "hiking": "T5",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1375,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "LI-osm333223250": {
+  "waypoint": 39222,
+  "url": "https://www.camptocamp.org/waypoints/39222",
+  "matchedBy": "name",
+  "offsetM": 1,
+  "routes": [
+   {
+    "id": 611671,
+    "title": "en traversée Malbun--> Steg par Nenzinger Himmel",
+    "titlePrefix": "Naafkopf",
+    "lang": "fr",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1250,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 47594,
+    "title": "Per la Cresta NE con ritorno dalla Gamperdonatal e il Sareiserjoch",
+    "titlePrefix": "Naafkopf",
+    "lang": "it",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1650,
+    "days": [
+     "2"
+    ],
+    "quality": "medium"
+   }
+  ]
+ }
+}

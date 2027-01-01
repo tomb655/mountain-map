@@ -55,6 +55,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Routes on Camptocamp (5)",
+        "url": "https://www.camptocamp.org/waypoints/41376"
       }
     ],
     "contentSource": "ai-drafted",
@@ -121,6 +125,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/42953"
       }
     ],
     "contentSource": "ai-drafted",
@@ -191,6 +199,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Routes on Camptocamp (2)",
+        "url": "https://www.camptocamp.org/waypoints/1018190"
       }
     ],
     "contentSource": "ai-drafted",
@@ -419,8 +431,8 @@
     "lat": 61.5340585,
     "lon": 8.5726091,
     "region": "Jotunheimen",
-    "difficulty": "challenging",
-    "difficultyReason": "The paths on this route have no SAC grade in OpenStreetMap, so the difficulty is uncertain: treat it as demanding.",
+    "difficulty": "serious",
+    "difficultyReason": "The easiest route listed on Camptocamp, \"Crête de Besseggen\", is graded T4 on the SAC hiking scale: an alpine route with scrambling.",
     "summary": "Surtningssue is a 2,368 m peak in the Jotunheimen, with about 719 m of prominence. The nearest village to the start of its shortest mapped route is Spiterstulen.",
     "normalRoute": {
       "start": "The road end near Spiterstulen",
@@ -428,7 +440,7 @@
       "distanceKm": 18,
       "ascentM": 1610,
       "typicalHours": "6-8",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,350 m over 8.8 km from the road end near Spiterstulen to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,350 m over 8.8 km from the road end near Spiterstulen to the summit. Return the same way. Camptocamp lists 1 route on this summit; the easiest is \"Crête de Besseggen\" (T4, 1,100 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -451,7 +463,8 @@
     "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
       "Afternoon thunderstorms in summer: start early",
-      "Steep ground, and old snow patches into early summer"
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
     ],
     "nearestTown": "Spiterstulen",
     "links": [
@@ -466,6 +479,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Routes on Camptocamp (1)",
+        "url": "https://www.camptocamp.org/waypoints/988657"
       }
     ],
     "contentSource": "generated",
@@ -476,7 +493,9 @@
       "typicalHours"
     ],
     "estimateBasis": "Shortest mapped route from the road end near Spiterstulen, out and back",
-    "gearNeeded": []
+    "gearNeeded": [
+      "helmet"
+    ]
   },
   {
     "id": "NO-osm7334366272",
@@ -1283,6 +1302,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Routes on Camptocamp (3)",
+        "url": "https://www.camptocamp.org/waypoints/43506"
       }
     ],
     "contentSource": "ai-drafted",
@@ -1547,6 +1570,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Routes on Camptocamp (1)",
+        "url": "https://www.camptocamp.org/waypoints/988653"
       }
     ],
     "contentSource": "ai-drafted",
@@ -1881,6 +1908,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/988661"
       }
     ],
     "contentSource": "generated",
@@ -2761,6 +2792,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/422980"
       }
     ],
     "contentSource": "ai-drafted",
@@ -2952,6 +2987,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/341099"
       }
     ],
     "contentSource": "generated",
@@ -3360,6 +3399,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1421848"
       }
     ],
     "contentSource": "generated",
@@ -3517,8 +3560,8 @@
     "lat": 61.4595409,
     "lon": 7.8299147,
     "region": "Hurrungane",
-    "difficulty": "challenging",
-    "difficultyReason": "The paths on this route have no SAC grade in OpenStreetMap, so the difficulty is uncertain: treat it as demanding.",
+    "difficulty": "technical",
+    "difficultyReason": "Camptocamp lists no hiking route: the easiest, \"Cara NE\", is a mountaineering route graded AD+, needing rope and alpine skills.",
     "summary": "Store Dyrhaugstinden is a 2,147 m peak in the Hurrungane, with about 424 m of prominence. The nearest village to the start of its shortest mapped route is Øvre Årdal.",
     "normalRoute": {
       "start": "The road end near Øvre Årdal",
@@ -3526,18 +3569,20 @@
       "distanceKm": 9.2,
       "ascentM": 1150,
       "typicalHours": "4-5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,120 m over 4.6 km from the road end near Øvre Årdal to the summit; the last 250 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,120 m over 4.6 km from the road end near Øvre Årdal to the summit; the last 250 m are off any mapped path. Return the same way. Camptocamp lists 3 routes on this summit; the easiest is \"Cara NE\" (AD+, 1,250 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
-        "Sturdy walking boots with a good grip (expect boulder fields, wet ground and snow patches)",
-        "Waterproof jacket and trousers, warm layer, hat and gloves: weather changes fast and summits are often near freezing",
-        "Map at 1:50,000 or 1:25,000 and compass (Norgeskart or a map app with offline maps); many summits have only cairned routes",
-        "Food and water, sun protection, and a head torch outside the midsummer months"
+        "Mountaineering boots, crampons and an ice axe",
+        "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a guided group, which is required on some glaciers)",
+        "Helmet",
+        "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
+        "Glacier glasses and high-factor sun cream",
+        "Map, compass and GPS"
       ],
       "winter": [
-        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
-        "Check varsom.no for the avalanche forecast; days are very short in midwinter"
+        "Winter mountaineering or ski mountaineering only: full avalanche kit and training",
+        "Check varsom.no for the avalanche forecast"
       ]
     },
     "bestMonths": [
@@ -3549,7 +3594,8 @@
     "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
       "Afternoon thunderstorms in summer: start early",
-      "Steep ground, and old snow patches into early summer"
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
     "nearestTown": "Øvre Årdal",
     "links": [
@@ -3564,6 +3610,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Routes on Camptocamp (3)",
+        "url": "https://www.camptocamp.org/waypoints/128909"
       }
     ],
     "contentSource": "generated",
@@ -3574,7 +3624,11 @@
       "typicalHours"
     ],
     "estimateBasis": "Shortest mapped route from the road end near Øvre Årdal, out and back",
-    "gearNeeded": []
+    "gearNeeded": [
+      "helmet",
+      "crampons",
+      "rope"
+    ]
   },
   {
     "id": "NO-osm3380778594",
@@ -4033,6 +4087,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/461574"
       }
     ],
     "contentSource": "generated",
@@ -4234,6 +4292,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1867270"
       }
     ],
     "contentSource": "generated",
@@ -4905,6 +4967,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Routes on Camptocamp (2)",
+        "url": "https://www.camptocamp.org/waypoints/42952"
       }
     ],
     "contentSource": "ai-drafted",
@@ -5107,6 +5173,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/355206"
       }
     ],
     "contentSource": "generated",
@@ -5241,6 +5311,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1421860"
       }
     ],
     "contentSource": "ai-drafted",
@@ -5512,6 +5586,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1431386"
       }
     ],
     "contentSource": "generated",
@@ -6259,6 +6337,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/128911"
       }
     ],
     "contentSource": "generated",
@@ -7021,6 +7103,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1542030"
       }
     ],
     "contentSource": "generated",
@@ -7284,6 +7370,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1542064"
       }
     ],
     "contentSource": "generated",
@@ -7550,6 +7640,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1867384"
       }
     ],
     "contentSource": "generated",
@@ -7674,6 +7768,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1542086"
       }
     ],
     "contentSource": "generated",
@@ -8655,6 +8753,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1542094"
       }
     ],
     "contentSource": "generated",
@@ -8983,6 +9085,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1867457"
       }
     ],
     "contentSource": "generated",
@@ -9181,6 +9287,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1867458"
       }
     ],
     "contentSource": "generated",
@@ -9311,6 +9421,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1542063"
       }
     ],
     "contentSource": "generated",
@@ -10018,6 +10132,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/122629"
       }
     ],
     "contentSource": "ai-drafted",
@@ -11152,6 +11270,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1353180"
       }
     ],
     "contentSource": "generated",
@@ -11377,8 +11499,8 @@
     "lat": 62.6834339,
     "lon": 8.7423235,
     "region": "Romsdal and Trollheimen",
-    "difficulty": "challenging",
-    "difficultyReason": "No mapped path reaches the summit: the last 1,750 m are pathless, rough ground.",
+    "difficulty": "technical",
+    "difficultyReason": "Camptocamp lists no hiking route: the easiest, \"Face E\", is a mountaineering route graded AD, needing rope and alpine skills.",
     "summary": "Store Trolla is a 1,842 m peak in the Romsdal and Trollheimen, with about 1,281 m of prominence. The nearest village to the start of its shortest mapped route is Holssanden.",
     "normalRoute": {
       "start": "Parkering Innerdalen",
@@ -11386,18 +11508,20 @@
       "distanceKm": 22,
       "ascentM": 1800,
       "typicalHours": "7.5-9.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,580 m over 11 km from Parkering Innerdalen to the summit; the last 1,750 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,580 m over 11 km from Parkering Innerdalen to the summit; the last 1,750 m are off any mapped path. Return the same way. Camptocamp lists 1 route on this summit; the easiest is \"Face E\" (AD, 1,500 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
-        "Sturdy walking boots with a good grip (expect boulder fields, wet ground and snow patches)",
-        "Waterproof jacket and trousers, warm layer, hat and gloves: weather changes fast and summits are often near freezing",
-        "Map at 1:50,000 or 1:25,000 and compass (Norgeskart or a map app with offline maps); many summits have only cairned routes",
-        "Food and water, sun protection, and a head torch outside the midsummer months"
+        "Mountaineering boots, crampons and an ice axe",
+        "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a guided group, which is required on some glaciers)",
+        "Helmet",
+        "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
+        "Glacier glasses and high-factor sun cream",
+        "Map, compass and GPS"
       ],
       "winter": [
-        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
-        "Check varsom.no for the avalanche forecast; days are very short in midwinter"
+        "Winter mountaineering or ski mountaineering only: full avalanche kit and training",
+        "Check varsom.no for the avalanche forecast"
       ]
     },
     "bestMonths": [
@@ -11409,7 +11533,8 @@
     "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
       "Afternoon thunderstorms in summer: start early",
-      "Steep ground, and old snow patches into early summer"
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
     "nearestTown": "Holssanden",
     "links": [
@@ -11424,6 +11549,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Routes on Camptocamp (1)",
+        "url": "https://www.camptocamp.org/waypoints/127411"
       }
     ],
     "contentSource": "generated",
@@ -11434,7 +11563,11 @@
       "typicalHours"
     ],
     "estimateBasis": "Shortest mapped route from Parkering Innerdalen, out and back",
-    "gearNeeded": []
+    "gearNeeded": [
+      "helmet",
+      "crampons",
+      "rope"
+    ]
   },
   {
     "id": "NO-osm2390389824",
@@ -11759,6 +11892,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/43626"
       }
     ],
     "contentSource": "ai-drafted",
@@ -12080,6 +12217,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1867259"
       }
     ],
     "contentSource": "generated",
@@ -12936,6 +13077,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1542046"
       }
     ],
     "contentSource": "generated",
@@ -13004,6 +13149,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/456561"
       }
     ],
     "contentSource": "generated",
@@ -13746,6 +13895,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1527435"
       }
     ],
     "contentSource": "generated",
@@ -14559,6 +14712,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1867459"
       }
     ],
     "contentSource": "generated",
@@ -15086,6 +15243,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1867264"
       }
     ],
     "contentSource": "generated",
@@ -15354,6 +15515,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1867383"
       }
     ],
     "contentSource": "generated",
@@ -15620,6 +15785,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/128912"
       }
     ],
     "contentSource": "generated",
@@ -15818,6 +15987,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1867258"
       }
     ],
     "contentSource": "generated",
@@ -15954,6 +16127,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/993624"
       }
     ],
     "contentSource": "generated",
@@ -16347,6 +16524,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1414141"
       }
     ],
     "contentSource": "generated",
@@ -16619,6 +16800,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/115367"
       }
     ],
     "contentSource": "generated",
@@ -16687,6 +16872,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/345187"
       }
     ],
     "contentSource": "generated",
@@ -17157,6 +17346,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1717190"
       }
     ],
     "contentSource": "generated",
@@ -17355,6 +17548,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/890206"
       }
     ],
     "contentSource": "generated",
@@ -17615,6 +17812,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1867497"
       }
     ],
     "contentSource": "generated",
@@ -18011,6 +18212,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/344778"
       }
     ],
     "contentSource": "generated",
@@ -18079,6 +18284,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1640720"
       }
     ],
     "contentSource": "generated",
@@ -18141,6 +18350,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/247534"
       }
     ],
     "contentSource": "generated",
@@ -18271,6 +18484,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1527857"
       }
     ],
     "contentSource": "generated",
@@ -18939,6 +19156,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1408251"
       }
     ],
     "contentSource": "generated",
@@ -19205,6 +19426,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1542034"
       }
     ],
     "contentSource": "generated",
@@ -19273,6 +19498,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/124894"
       }
     ],
     "contentSource": "generated",
@@ -19805,6 +20034,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1867372"
       }
     ],
     "contentSource": "generated",
@@ -19873,6 +20106,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1867538"
       }
     ],
     "contentSource": "generated",
@@ -20133,6 +20370,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/344391"
       }
     ],
     "contentSource": "generated",
@@ -21537,6 +21778,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1867274"
       }
     ],
     "contentSource": "generated",
@@ -22211,6 +22456,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1867261"
       }
     ],
     "contentSource": "generated",
@@ -22601,6 +22850,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1867462"
       }
     ],
     "contentSource": "generated",
@@ -23810,6 +24063,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1867583"
       }
     ],
     "contentSource": "generated",
@@ -24280,6 +24537,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1867273"
       }
     ],
     "contentSource": "generated",
@@ -25087,6 +25348,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1867544"
       }
     ],
     "contentSource": "generated",
@@ -25368,8 +25633,8 @@
     "lat": 68.3135324,
     "lon": 17.7312647,
     "region": "Northern Norway",
-    "difficulty": "challenging",
-    "difficultyReason": "No mapped path reaches the summit: the last 1,150 m are pathless, rough ground.",
+    "difficulty": "technical",
+    "difficultyReason": "Camptocamp lists no hiking route: the easiest, \"Traversée Face NW >> Arête S\", is a mountaineering route graded PD-, needing rope and alpine skills.",
     "summary": "Storfjellet is a 1,633 m peak in the Northern Norway, with about 708 m of prominence. The nearest village to the start of its shortest mapped route is Tømmerbakken.",
     "normalRoute": {
       "start": "The road end near Tømmerbakken",
@@ -25377,18 +25642,20 @@
       "distanceKm": 15,
       "ascentM": 1420,
       "typicalHours": "5.5-7",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,390 m over 7.3 km from the road end near Tømmerbakken to the summit; the last 1,150 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,390 m over 7.3 km from the road end near Tømmerbakken to the summit; the last 1,150 m are off any mapped path. Return the same way. Camptocamp lists 4 routes on this summit; the easiest is \"Traversée Face NW >> Arête S\" (PD-, 1,470 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
-        "Sturdy walking boots with a good grip (expect boulder fields, wet ground and snow patches)",
-        "Waterproof jacket and trousers, warm layer, hat and gloves: weather changes fast and summits are often near freezing",
-        "Map at 1:50,000 or 1:25,000 and compass (Norgeskart or a map app with offline maps); many summits have only cairned routes",
-        "Food and water, sun protection, and a head torch outside the midsummer months"
+        "Mountaineering boots, crampons and an ice axe",
+        "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a guided group, which is required on some glaciers)",
+        "Helmet",
+        "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
+        "Glacier glasses and high-factor sun cream",
+        "Map, compass and GPS"
       ],
       "winter": [
-        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
-        "Check varsom.no for the avalanche forecast; days are very short in midwinter"
+        "Winter mountaineering or ski mountaineering only: full avalanche kit and training",
+        "Check varsom.no for the avalanche forecast"
       ]
     },
     "bestMonths": [
@@ -25400,7 +25667,8 @@
     "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
       "Afternoon thunderstorms in summer: start early",
-      "Steep ground, and old snow patches into early summer"
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
     "nearestTown": "Tømmerbakken",
     "links": [
@@ -25415,6 +25683,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Routes on Camptocamp (4)",
+        "url": "https://www.camptocamp.org/waypoints/211991"
       }
     ],
     "contentSource": "generated",
@@ -25425,7 +25697,11 @@
       "typicalHours"
     ],
     "estimateBasis": "Shortest mapped route from the road end near Tømmerbakken, out and back",
-    "gearNeeded": []
+    "gearNeeded": [
+      "helmet",
+      "crampons",
+      "rope"
+    ]
   },
   {
     "id": "NO-osm5272305622",
@@ -25551,6 +25827,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/870705"
       }
     ],
     "contentSource": "generated",
@@ -25953,6 +26233,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/43630"
       }
     ],
     "contentSource": "generated",
@@ -26288,6 +26572,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/886861"
       }
     ],
     "contentSource": "ai-drafted",
@@ -27022,6 +27310,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1867543"
       }
     ],
     "contentSource": "generated",
@@ -27288,6 +27580,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1867580"
       }
     ],
     "contentSource": "generated",
@@ -27418,6 +27714,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1739056"
       }
     ],
     "contentSource": "generated",
@@ -27486,6 +27786,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1867541"
       }
     ],
     "contentSource": "generated",
@@ -28663,7 +28967,7 @@
       "distanceKm": 3.7,
       "ascentM": 440,
       "typicalHours": "1.5-2",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 440 m over 1.9 km from Bygdinvegen, near Ryfoss to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 440 m over 1.9 km from Bygdinvegen, near Ryfoss to the summit. Return the same way. Camptocamp lists 1 route on this summit; the easiest is \"Sørøstveggen\" (AD-, 427 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -28701,6 +29005,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Routes on Camptocamp (1)",
+        "url": "https://www.camptocamp.org/waypoints/432523"
       }
     ],
     "contentSource": "generated",
@@ -28837,6 +29145,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1867380"
       }
     ],
     "contentSource": "generated",
@@ -28905,6 +29217,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1867269"
       }
     ],
     "contentSource": "generated",
@@ -29777,6 +30093,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1867263"
       }
     ],
     "contentSource": "generated",
@@ -29901,6 +30221,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1717293"
       }
     ],
     "contentSource": "generated",
@@ -30241,6 +30565,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/257437"
       }
     ],
     "contentSource": "generated",
@@ -30575,6 +30903,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/870701"
       }
     ],
     "contentSource": "generated",
@@ -30915,6 +31247,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1867546"
       }
     ],
     "contentSource": "generated",
@@ -31583,6 +31919,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/461752"
       }
     ],
     "contentSource": "generated",
@@ -31651,6 +31991,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/211911"
       }
     ],
     "contentSource": "generated",
@@ -33332,6 +33676,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/872068"
       }
     ],
     "contentSource": "ai-drafted",
@@ -36498,6 +36846,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1867272"
       }
     ],
     "contentSource": "generated",
@@ -36560,6 +36912,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/886862"
       }
     ],
     "contentSource": "generated",
@@ -36826,6 +37182,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/43617"
       }
     ],
     "contentSource": "generated",
@@ -37296,6 +37656,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/886527"
       }
     ],
     "contentSource": "generated",
@@ -38372,6 +38736,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/344368"
       }
     ],
     "contentSource": "generated",
@@ -39185,6 +39553,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/38482"
       }
     ],
     "contentSource": "generated",
@@ -40645,6 +41017,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1527861"
       }
     ],
     "contentSource": "generated",
@@ -42111,6 +42487,10 @@
       {
         "label": "Mountain forecast (Yr mountain forecast)",
         "url": "https://www.yr.no/en"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/344785"
       }
     ],
     "contentSource": "generated",

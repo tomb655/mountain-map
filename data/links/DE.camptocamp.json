@@ -1,0 +1,637 @@
+{
+ "_meta": {
+  "source": "Camptocamp.org (CC BY-SA)",
+  "generated": "2027-01-01"
+ },
+ "DE-osm27384190": {
+  "waypoint": 132028,
+  "url": "https://www.camptocamp.org/waypoints/132028",
+  "matchedBy": "name",
+  "offsetM": 1,
+  "routes": [
+   {
+    "id": 1961742,
+    "title": "Therapie",
+    "titlePrefix": "Zugspitze",
+    "lang": "en",
+    "activities": [
+     "rock_climbing"
+    ],
+    "hiking": null,
+    "alpine": "ED+",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "2",
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 1508808,
+    "title": "Gazert / Völcker 1.Mai ",
+    "titlePrefix": "Zugspitze",
+    "lang": "en",
+    "activities": [
+     "snow_ice_mixed",
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 1495959,
+    "title": "Superdirekte Nordwand",
+    "titlePrefix": "Zugspitze",
+    "lang": "de",
+    "activities": [
+     "snow_ice_mixed",
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1495958,
+    "title": "Himmel und Hölle",
+    "titlePrefix": "Zugspitze",
+    "lang": "de",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1495957,
+    "title": "Direkte Nordwand",
+    "titlePrefix": "Zugspitze",
+    "lang": "de",
+    "activities": [
+     "snow_ice_mixed",
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1437214,
+    "title": "Eisenzeit",
+    "titlePrefix": "Zugspitze",
+    "lang": "en",
+    "activities": [
+     "mountain_climbing",
+     "via_ferrata"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": "K2",
+    "gainM": 1962,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 1158135,
+    "title": "Jubiläumsgrat",
+    "titlePrefix": "Zugspitze",
+    "lang": "fr",
+    "activities": [
+     "mountain_climbing",
+     "via_ferrata"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": "K4",
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 176341,
+    "title": "En traversée NW >> S",
+    "titlePrefix": "Zugspitze",
+    "lang": "fr",
+    "activities": [
+     "hiking",
+     "via_ferrata"
+    ],
+    "hiking": "T5",
+    "alpine": null,
+    "viaFerrata": "K2",
+    "gainM": 2000,
+    "days": [
+     "2"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 137635,
+    "title": "De Zugspitzplatt (train)",
+    "titlePrefix": "Zugspitze",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 360,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 132030,
+    "title": "Via ferrata Höllental",
+    "titlePrefix": "Zugspitze",
+    "lang": "fr",
+    "activities": [
+     "via_ferrata",
+     "snow_ice_mixed",
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": "K3",
+    "gainM": 2162,
+    "days": [
+     "1",
+     "2"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "DE-osm364134323": {
+  "waypoint": 769262,
+  "url": "https://www.camptocamp.org/waypoints/769262",
+  "matchedBy": "position",
+  "offsetM": 13,
+  "routes": [
+   {
+    "id": 1350603,
+    "title": "Traversée N→S",
+    "titlePrefix": "Watzmann",
+    "lang": "fr",
+    "activities": [
+     "via_ferrata",
+     "mountain_climbing",
+     "hiking"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": "K2",
+    "gainM": 2300,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 930267,
+    "title": "berchtesgadener weg",
+    "titlePrefix": "Watzmann",
+    "lang": "es",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "AD-",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "2"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 769265,
+    "title": "standard ascent",
+    "titlePrefix": "Watzmann",
+    "lang": "en",
+    "activities": [
+     "mountain_climbing",
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 850,
+    "days": [
+     "2"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "DE-osm323258238": {
+  "waypoint": 1961743,
+  "url": "https://www.camptocamp.org/waypoints/1961743",
+  "matchedBy": "position",
+  "offsetM": 8,
+  "routes": [
+   {
+    "id": 1961744,
+    "title": "Aquaria",
+    "titlePrefix": "Plattspitze",
+    "lang": "en",
+    "activities": [
+     "rock_climbing"
+    ],
+    "hiking": null,
+    "alpine": "D+",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "DE-osm472565283": {
+  "waypoint": 1485112,
+  "url": "https://www.camptocamp.org/waypoints/1485112",
+  "matchedBy": "position",
+  "offsetM": 217,
+  "routes": []
+ },
+ "DE-osm259486622": {
+  "waypoint": 1932967,
+  "url": "https://www.camptocamp.org/waypoints/1932967",
+  "matchedBy": "name",
+  "offsetM": 1,
+  "routes": [
+   {
+    "id": 1932981,
+    "title": "Jubiläumsgrat - Traverse Between Zugspitze and Alpspitze with Return Kreuzeckbahn",
+    "titlePrefix": "Alpspitze",
+    "lang": "en",
+    "activities": [
+     "mountain_climbing",
+     "via_ferrata"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": 740,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   }
+  ]
+ },
+ "DE-osm26863176": {
+  "waypoint": 1485389,
+  "url": "https://www.camptocamp.org/waypoints/1485389",
+  "matchedBy": "name",
+  "offsetM": 3,
+  "routes": []
+ },
+ "DE-osm6090168221": {
+  "waypoint": 1492473,
+  "url": "https://www.camptocamp.org/waypoints/1492473",
+  "matchedBy": "name",
+  "offsetM": 2,
+  "routes": []
+ },
+ "DE-osm2622553312": {
+  "waypoint": 1471819,
+  "url": "https://www.camptocamp.org/waypoints/1471819",
+  "matchedBy": "name",
+  "offsetM": 9,
+  "routes": [
+   {
+    "id": 1471829,
+    "title": "Ostgrat",
+    "titlePrefix": "Hochvogel",
+    "lang": "de",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "DE-osm3186071317": {
+  "waypoint": 668181,
+  "url": "https://www.camptocamp.org/waypoints/668181",
+  "matchedBy": "name",
+  "offsetM": 8,
+  "routes": [
+   {
+    "id": 668351,
+    "title": "Kleiner Trichter",
+    "titlePrefix": "Hoher Göll",
+    "lang": "fr",
+    "activities": [
+     "rock_climbing"
+    ],
+    "hiking": null,
+    "alpine": "TD+",
+    "viaFerrata": null,
+    "gainM": 1100,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "DE-osm469641200": {
+  "waypoint": 251065,
+  "url": "https://www.camptocamp.org/waypoints/251065",
+  "matchedBy": "name",
+  "offsetM": 16,
+  "routes": [
+   {
+    "id": 251066,
+    "title": "Dalla  Wildental",
+    "titlePrefix": "Liechelkopf",
+    "lang": "it",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1250,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "DE-osm293247920": {
+  "waypoint": 1821099,
+  "url": "https://www.camptocamp.org/waypoints/1821099",
+  "matchedBy": "name",
+  "offsetM": 9,
+  "routes": [
+   {
+    "id": 1821103,
+    "title": "Via Ferrata de Mittenwald",
+    "titlePrefix": "Nördliche Linderspitze",
+    "lang": "fr",
+    "activities": [
+     "hiking",
+     "via_ferrata"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": "K2",
+    "gainM": 1900,
+    "days": [],
+    "quality": "fine"
+   }
+  ]
+ },
+ "DE-osm281708195": {
+  "waypoint": 617174,
+  "url": "https://www.camptocamp.org/waypoints/617174",
+  "matchedBy": "position",
+  "offsetM": 36,
+  "routes": [
+   {
+    "id": 1400481,
+    "title": "From Giebelhaus to Grosser Daumen",
+    "titlePrefix": "Grosser Daumen",
+    "lang": "en",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1215,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 617176,
+    "title": "Du Nebelhorn à Giebelhaus",
+    "titlePrefix": "Grosser Daumen",
+    "lang": "fr",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 300,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "DE-osm1868477930": {
+  "waypoint": 1805976,
+  "url": "https://www.camptocamp.org/waypoints/1805976",
+  "matchedBy": "name",
+  "offsetM": 36,
+  "routes": [
+   {
+    "id": 1894813,
+    "title": "depuis Jennerbahn",
+    "titlePrefix": "Schneibstein",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "DE-osm822263083": {
+  "waypoint": 251090,
+  "url": "https://www.camptocamp.org/waypoints/251090",
+  "matchedBy": "name",
+  "offsetM": 33,
+  "routes": [
+   {
+    "id": 251091,
+    "title": "Dalla  Giebelhause per la BargundleTal e la cresta S.",
+    "titlePrefix": "Schneck",
+    "lang": "it",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1200,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "DE-osm3673190039": {
+  "waypoint": 1485114,
+  "url": "https://www.camptocamp.org/waypoints/1485114",
+  "matchedBy": "position",
+  "offsetM": 144,
+  "routes": []
+ },
+ "DE-osm455155017": {
+  "waypoint": 1485114,
+  "url": "https://www.camptocamp.org/waypoints/1485114",
+  "matchedBy": "position",
+  "offsetM": 2,
+  "routes": []
+ },
+ "DE-osm323607635": {
+  "waypoint": 1403040,
+  "url": "https://www.camptocamp.org/waypoints/1403040",
+  "matchedBy": "name",
+  "offsetM": 10,
+  "routes": []
+ },
+ "DE-osm26863047": {
+  "waypoint": 1485501,
+  "url": "https://www.camptocamp.org/waypoints/1485501",
+  "matchedBy": "position",
+  "offsetM": 7,
+  "routes": []
+ },
+ "DE-osm13160041419": {
+  "waypoint": 1356350,
+  "url": "https://www.camptocamp.org/waypoints/1356350",
+  "matchedBy": "name",
+  "offsetM": 3,
+  "routes": [
+   {
+    "id": 1356368,
+    "title": "N-Grat durch das Kuchelbachtal",
+    "titlePrefix": "Kreuzspitze",
+    "lang": "de",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1280,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "DE-osm26863440": {
+  "waypoint": 1819461,
+  "url": "https://www.camptocamp.org/waypoints/1819461",
+  "matchedBy": "name",
+  "offsetM": 9,
+  "routes": [
+   {
+    "id": 1819493,
+    "title": "En traversée d'Eschenlohe à Garmisch",
+    "titlePrefix": "Krottenkopf",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 2100,
+    "days": [],
+    "quality": "fine"
+   }
+  ]
+ },
+ "DE-osm277722457": {
+  "waypoint": 1497733,
+  "url": "https://www.camptocamp.org/waypoints/1497733",
+  "matchedBy": "name",
+  "offsetM": 9,
+  "routes": [
+   {
+    "id": 1497734,
+    "title": "Königlich-Bayerische Eisrinnen-Jagd",
+    "titlePrefix": "Frieder",
+    "lang": "de",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   }
+  ]
+ },
+ "DE-osm324258250": {
+  "waypoint": 251059,
+  "url": "https://www.camptocamp.org/waypoints/251059",
+  "matchedBy": "name",
+  "offsetM": 34,
+  "routes": [
+   {
+    "id": 251060,
+    "title": "Da Schattwald per il versante N e la cresta SW.",
+    "titlePrefix": "Ponten",
+    "lang": "it",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1000,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ }
+}

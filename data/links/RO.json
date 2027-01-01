@@ -1,0 +1,21 @@
+{
+  "_comment": "OSM peaks have no curated hill page, so the source page is the OSM node. The National Meteorological Administration (ANM) publishes mountain forecasts and avalanche bulletins; Salvamont is the mountain rescue service.",
+  "sourcePage": {
+    "label": "OpenStreetMap peak",
+    "urlTemplate": "https://www.openstreetmap.org/node/{osmNodeId}"
+  },
+  "weatherAreas": {
+    "anm": {
+      "label": "ANM mountain forecast",
+      "url": "https://www.meteoromania.ro/"
+    },
+    "salvamont": {
+      "label": "Salvamont Romania",
+      "url": "https://www.salvamontromania.ro/"
+    }
+  },
+  "weatherDefault": [
+    "anm",
+    "salvamont"
+  ]
+}

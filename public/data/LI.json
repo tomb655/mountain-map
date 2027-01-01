@@ -8,19 +8,20 @@
     "lat": 47.0527317,
     "lon": 9.5812795,
     "region": "Rätikon",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Vorder Grauspitz is a 2,599 m peak in the Rätikon, with about 389 m of prominence.",
+    "difficulty": "serious",
+    "difficultyReason": "Rough, unmarked alpine route (T4-T5) with scrambling; Liechtenstein's highest point.",
+    "summary": "Vorder Grauspitz is the highest point of Liechtenstein, on the Swiss border in the Rätikon.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Malbun or Steg, via the Lawenatal",
+      "parking": "Steg",
+      "distanceKm": 19,
+      "ascentM": 1500,
+      "typicalHours": "7-8",
+      "description": "From the Lawena valley climb to the Grauspitz ridge; the final section is exposed scrambling."
     },
     "gear": {
       "summer": [
+        "Helmet",
         "Sturdy mountain boots with a good grip",
         "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
         "Hiking map at 1:25,000 (e.g. swisstopo, which covers Liechtenstein) or a map app with offline maps",
@@ -37,12 +38,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "July to September.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Exposed scrambling",
+      "Loose rock"
     ],
-    "nearestTown": "",
+    "nearestTown": "Triesenberg",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -55,10 +56,19 @@
       {
         "label": "Mountain forecast (MeteoSwiss forecast)",
         "url": "https://www.meteoswiss.admin.ch/weather.html"
+      },
+      {
+        "label": "Routes on Camptocamp (1)",
+        "url": "https://www.camptocamp.org/waypoints/1112078"
       }
     ],
-    "contentSource": "generated",
+    "contentSource": "ai-drafted",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Älpli lift station, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -72,16 +82,16 @@
     "lat": 47.0607725,
     "lon": 9.6070544,
     "region": "Rätikon",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Naafkopf is a 2,571 m peak in the Rätikon, with about 264 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "Marked alpine path (T3) from Malbun via the Pfälzerhütte; a tripoint of Liechtenstein, Switzerland and Austria.",
+    "summary": "The Naafkopf is the tripoint of Liechtenstein, Switzerland and Austria in the Rätikon.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Malbun, via the Pfälzerhütte",
+      "parking": "Malbun",
+      "distanceKm": 14,
+      "ascentM": 1290,
+      "typicalHours": "6-7",
+      "description": "From Malbun follow the marked path to the Pfälzerhütte and up the rocky ridge to the summit."
     },
     "gear": {
       "summer": [
@@ -101,16 +111,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "July to September.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Rocky ridge",
+      "Thunderstorms"
     ],
-    "nearestTown": "",
+    "nearestTown": "Malbun",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Naafkopf%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Naafkopf"
       },
       {
         "label": "OpenStreetMap peak",
@@ -119,10 +129,19 @@
       {
         "label": "Mountain forecast (MeteoSwiss forecast)",
         "url": "https://www.meteoswiss.admin.ch/weather.html"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/39222"
       }
     ],
-    "contentSource": "generated",
+    "contentSource": "ai-drafted",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Löchera, near Brand, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -136,16 +155,16 @@
     "lat": 47.0504402,
     "lon": 9.5640342,
     "region": "Rätikon",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Falknis is a 2,565 m peak in the Rätikon, with about 122 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Falknis is a 2,565 m peak in the Rätikon, with about 122 m of prominence. The nearest village to the start of its shortest mapped route is Jenins.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Älpli lift station",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 17,
+      "ascentM": 1330,
+      "typicalHours": "5.5-7",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 730 m over 8.3 km from Älpli lift station to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -165,16 +184,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Jenins",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Falknis%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Falknis"
       },
       {
         "label": "OpenStreetMap peak",
@@ -187,6 +206,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Älpli lift station, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -200,16 +225,16 @@
     "lat": 47.114693,
     "lon": 9.6246738,
     "region": "Rätikon",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Ochsenkopf is a 2,286 m peak in the Rätikon, with about 343 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Ochsenkopf is a 2,286 m peak in the Rätikon, with about 343 m of prominence. The nearest village to the start of its shortest mapped route is Latz.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Wanderparkplatz Alpe Gamp",
+      "parking": "Wanderparkplatz Alpe Gamp",
+      "distanceKm": 23,
+      "ascentM": 1810,
+      "typicalHours": "7.5-10",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,250 m over 11.5 km from Wanderparkplatz Alpe Gamp to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -230,16 +255,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Latz",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Ochsenkopf%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ochsenkopf_(Malbun)"
       },
       {
         "label": "OpenStreetMap peak",
@@ -252,6 +277,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Wanderparkplatz Alpe Gamp, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -265,16 +296,16 @@
     "lat": 47.1666716,
     "lon": 9.5608307,
     "region": "Rätikon",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Kuhgrat is a 2,122 m peak in the Rätikon, with about 683 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "summary": "Kuhgrat is a 2,122 m peak in the Rätikon, with about 683 m of prominence. The nearest village to the start of its shortest mapped route is Frastanz.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Herrenweg, near Frastanz",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 18,
+      "ascentM": 1760,
+      "typicalHours": "6.5-8.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,240 m over 9 km from Herrenweg, near Frastanz to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -295,16 +326,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Frastanz",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Kuhgrat%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kuhgrat"
       },
       {
         "label": "OpenStreetMap peak",
@@ -317,6 +348,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Herrenweg, near Frastanz, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -330,16 +367,16 @@
     "lat": 47.1502823,
     "lon": 9.6043751,
     "region": "Rätikon",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Langspetz is a 2,050 m peak in the Rätikon, with about 106 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 800 m are pathless, rough ground.",
+    "summary": "Langspetz is a 2,050 m peak in the Rätikon, with about 106 m of prominence. The nearest village to the start of its shortest mapped route is Frastanz.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Saminaweg, near Frastanz",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 20,
+      "ascentM": 1990,
+      "typicalHours": "7-9.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,270 m over 9.8 km from Saminaweg, near Frastanz to the summit; the last 800 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -360,12 +397,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Frastanz",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -382,6 +419,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Saminaweg, near Frastanz, out and back",
     "gearNeeded": [
       "helmet"
     ]

@@ -1,0 +1,421 @@
+{
+  "_meta": {
+    "generated": "2027-01-01",
+    "method": "Cheapest route on OpenStreetMap paths (weighted for SAC grade) from the summit to the nearest road open to cars, lift station or railway station; out and back. Ascent from Copernicus DEM GLO-90 with the surveyed summit height.",
+    "attribution": "© OpenStreetMap contributors (ODbL); Copernicus DEM GLO-90 (© DLR, Airbus; EU/ESA)"
+  },
+  "PL-osm1862536196": {
+    "status": "ok",
+    "oneWayKm": 8.69,
+    "distanceKm": 17.4,
+    "ascentM": 1307,
+    "startElevationM": 1269,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 49.12758,
+      "lon": 20.07436
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Štôla",
+      "place": "village",
+      "km": 6.3
+    }
+  },
+  "PL-osm615589377": {
+    "status": "ok",
+    "oneWayKm": 12.36,
+    "distanceKm": 24.7,
+    "ascentM": 1826,
+    "startElevationM": 986,
+    "start": {
+      "kind": "road",
+      "name": "Postój dorożek",
+      "parking": "Postój dorożek",
+      "lat": 49.25496,
+      "lon": 20.10332
+    },
+    "offPathM": 67,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Tatranská Javorina",
+      "place": "village",
+      "km": 3.2
+    }
+  },
+  "PL-osm385103809": {
+    "status": "ok",
+    "oneWayKm": 11.66,
+    "distanceKm": 23.3,
+    "ascentM": 1744,
+    "startElevationM": 986,
+    "start": {
+      "kind": "road",
+      "name": "Postój dorożek",
+      "parking": "Postój dorożek",
+      "lat": 49.25496,
+      "lon": 20.10332
+    },
+    "offPathM": 34,
+    "gapsM": 17,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Tatranská Javorina",
+      "place": "village",
+      "km": 3.2
+    }
+  },
+  "PL-osm321624997": {
+    "status": "ok",
+    "oneWayKm": 12.13,
+    "distanceKm": 24.3,
+    "ascentM": 1723,
+    "startElevationM": 986,
+    "start": {
+      "kind": "road",
+      "name": "Postój dorożek",
+      "parking": "Postój dorożek",
+      "lat": 49.25496,
+      "lon": 20.10332
+    },
+    "offPathM": 87,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Tatranská Javorina",
+      "place": "village",
+      "km": 3.2
+    }
+  },
+  "PL-osm3343362920": {
+    "status": "ok",
+    "oneWayKm": 2.94,
+    "distanceKm": 5.9,
+    "ascentM": 574,
+    "startElevationM": 1941,
+    "start": {
+      "kind": "lift",
+      "name": "Kolej krzesełkowa Gąsienicowa",
+      "parking": "",
+      "lat": 49.23269,
+      "lon": 19.98277
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Zakopane",
+      "place": "town",
+      "km": 7.5
+    }
+  },
+  "PL-osm460928401": {
+    "status": "ok",
+    "oneWayKm": 5.46,
+    "distanceKm": 10.9,
+    "ascentM": 932,
+    "startElevationM": 1617,
+    "start": {
+      "kind": "lift",
+      "name": "Kolej krzesełkowa Gąsienicowa",
+      "parking": "",
+      "lat": 49.23639,
+      "lon": 19.99666
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Zakopane",
+      "place": "town",
+      "km": 7.5
+    }
+  },
+  "PL-osm1103423432": {
+    "status": "ok",
+    "oneWayKm": 8.77,
+    "distanceKm": 17.5,
+    "ascentM": 1774,
+    "startElevationM": 1617,
+    "start": {
+      "kind": "lift",
+      "name": "Kolej krzesełkowa Gąsienicowa",
+      "parking": "",
+      "lat": 49.23639,
+      "lon": 19.99666
+    },
+    "offPathM": 321,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Zakopane",
+      "place": "town",
+      "km": 7.5
+    }
+  },
+  "PL-osm2103273001": {
+    "status": "ok",
+    "oneWayKm": 5.72,
+    "distanceKm": 11.4,
+    "ascentM": 1019,
+    "startElevationM": 1617,
+    "start": {
+      "kind": "lift",
+      "name": "Kolej krzesełkowa Gąsienicowa",
+      "parking": "",
+      "lat": 49.23639,
+      "lon": 19.99666
+    },
+    "offPathM": 689,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Zakopane",
+      "place": "town",
+      "km": 7.5
+    }
+  },
+  "PL-osm1294543835": {
+    "status": "ok",
+    "oneWayKm": 6.96,
+    "distanceKm": 13.9,
+    "ascentM": 1370,
+    "startElevationM": 1107,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 49.22901,
+      "lon": 19.85876
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kościelisko",
+      "place": "village",
+      "km": 7.2
+    }
+  },
+  "PL-osm1295341400": {
+    "status": "ok",
+    "oneWayKm": 8.95,
+    "distanceKm": 17.9,
+    "ascentM": 1204,
+    "startElevationM": 960,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 49.1424,
+      "lon": 19.89743
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Liptovská Kokava",
+      "place": "village",
+      "km": 8.6
+    }
+  },
+  "PL-osm1295341402": {
+    "status": "ok",
+    "oneWayKm": 6.8,
+    "distanceKm": 13.6,
+    "ascentM": 1346,
+    "startElevationM": 927,
+    "start": {
+      "kind": "road",
+      "name": "Parking TPN Dolina Kościeliska - Kiry",
+      "parking": "Parking TPN Dolina Kościeliska - Kiry",
+      "lat": 49.27542,
+      "lon": 19.86876
+    },
+    "offPathM": 5,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kościelisko",
+      "place": "village",
+      "km": 2.2
+    }
+  },
+  "PL-osm1295341387": {
+    "status": "ok",
+    "oneWayKm": 8.81,
+    "distanceKm": 17.6,
+    "ascentM": 1902,
+    "startElevationM": 927,
+    "start": {
+      "kind": "road",
+      "name": "Parking TPN Dolina Kościeliska - Kiry",
+      "parking": "Parking TPN Dolina Kościeliska - Kiry",
+      "lat": 49.27542,
+      "lon": 19.86876
+    },
+    "offPathM": 1,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kościelisko",
+      "place": "village",
+      "km": 2.2
+    }
+  },
+  "PL-osm1295278137": {
+    "status": "ok",
+    "oneWayKm": 4.93,
+    "distanceKm": 9.9,
+    "ascentM": 976,
+    "startElevationM": 1328,
+    "start": {
+      "kind": "lift",
+      "name": "Kolej linowa Kasprowy Wierch - odcinek II",
+      "parking": "",
+      "lat": 49.2517,
+      "lon": 19.97414
+    },
+    "offPathM": 43,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Zakopane",
+      "place": "town",
+      "km": 5.3
+    }
+  },
+  "PL-osm1295278143": {
+    "status": "ok",
+    "oneWayKm": 5.66,
+    "distanceKm": 11.3,
+    "ascentM": 1025,
+    "startElevationM": 1032,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 49.26849,
+      "lon": 19.97984
+    },
+    "offPathM": 6,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Zakopane",
+      "place": "town",
+      "km": 3.8
+    }
+  },
+  "PL-osm3560769900": {
+    "status": "ok",
+    "oneWayKm": 10.68,
+    "distanceKm": 21.4,
+    "ascentM": 2350,
+    "startElevationM": 927,
+    "start": {
+      "kind": "road",
+      "name": "Parking TPN Dolina Kościeliska - Kiry",
+      "parking": "Parking TPN Dolina Kościeliska - Kiry",
+      "lat": 49.27542,
+      "lon": 19.86876
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kościelisko",
+      "place": "village",
+      "km": 2.2
+    }
+  },
+  "PL-osm1295379325": {
+    "status": "ok",
+    "oneWayKm": 3.59,
+    "distanceKm": 7.2,
+    "ascentM": 977,
+    "startElevationM": 1107,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 49.22901,
+      "lon": 19.85876
+    },
+    "offPathM": 783,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kościelisko",
+      "place": "village",
+      "km": 7.2
+    }
+  },
+  "PL-osm2302916813": {
+    "status": "ok",
+    "oneWayKm": 5.26,
+    "distanceKm": 10.5,
+    "ascentM": 926,
+    "startElevationM": 1191,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 49.22365,
+      "lon": 19.72755
+    },
+    "offPathM": 4,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Zuberec",
+      "place": "village",
+      "km": 9.2
+    }
+  },
+  "PL-osm1294543790": {
+    "status": "ok",
+    "oneWayKm": 6.53,
+    "distanceKm": 13.1,
+    "ascentM": 1268,
+    "startElevationM": 1191,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 49.22365,
+      "lon": 19.72755
+    },
+    "offPathM": 86,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Zuberec",
+      "place": "village",
+      "km": 9.2
+    }
+  }
+}

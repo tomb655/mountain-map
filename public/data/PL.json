@@ -8,16 +8,16 @@
     "lat": 49.1793186,
     "lon": 20.0884638,
     "region": "High Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Rysy is a 2,503 m peak in the High Tatras, with about 302 m of prominence.",
+    "difficulty": "serious",
+    "difficultyReason": "Marked trail with long chain sections (T4) from Morskie Oko; dangerous with snow or ice.",
+    "summary": "Rysy is the highest point of Poland, on the Polish-Slovak border above the Morskie Oko lake.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Palenica Białczańska, via Morskie Oko and Czarny Staw",
+      "parking": "Palenica Białczańska (book parking in summer)",
+      "distanceKm": 17,
+      "ascentM": 1310,
+      "typicalHours": "10-12",
+      "description": "From Palenica walk the road to Morskie Oko, climb to Czarny Staw pod Rysami, then up the steep, chained rock route to the summit."
     },
     "gear": {
       "summer": [
@@ -33,20 +33,23 @@
       ]
     },
     "bestMonths": [
+      "Jun",
       "Jul",
       "Aug",
-      "Sep"
+      "Sep",
+      "Oct"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Summer and early autumn; the chains are dangerous under snow or ice, which is common until late June.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Long chain sections: a fall would be serious",
+      "Crowds and stonefall from people above",
+      "Snow and ice early in the season"
     ],
-    "nearestTown": "",
+    "nearestTown": "Zakopane",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Rysy%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rysy"
       },
       {
         "label": "OpenStreetMap peak",
@@ -55,10 +58,19 @@
       {
         "label": "Mountain forecast (TOPR Tatra conditions and avalanche bulletin)",
         "url": "https://lawiny.topr.pl/"
+      },
+      {
+        "label": "Routes on Camptocamp (3)",
+        "url": "https://www.camptocamp.org/waypoints/417003"
       }
     ],
-    "contentSource": "generated",
+    "contentSource": "ai-drafted",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Štôla, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -72,16 +84,16 @@
     "lat": 49.18703,
     "lon": 20.0592982,
     "region": "High Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Mięguszowiecki Szczyt Wielki is a 2,438 m peak in the High Tatras, with about 280 m of prominence.",
+    "difficulty": "serious",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T5 (demanding alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Mięguszowiecki Szczyt Wielki is a 2,438 m peak in the High Tatras, with about 280 m of prominence. The nearest village to the start of its shortest mapped route is Tatranská Javorina.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Postój dorożek",
+      "parking": "Postój dorożek",
+      "distanceKm": 25,
+      "ascentM": 1830,
+      "typicalHours": "8-10.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,450 m over 12.4 km from Postój dorożek to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -102,16 +114,17 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Tatranská Javorina",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Mi%C4%99guszowiecki%20Szczyt%20Wielki%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mi%C4%99guszowiecki_Szczyt_Wielki"
       },
       {
         "label": "OpenStreetMap peak",
@@ -124,6 +137,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Postój dorożek, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -137,16 +156,16 @@
     "lat": 49.1828242,
     "lon": 20.0674662,
     "region": "High Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Mięguszowiecki Szczyt Czarny is a 2,410 m peak in the High Tatras, with about 150 m of prominence.",
+    "difficulty": "serious",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Mięguszowiecki Szczyt Czarny is a 2,410 m peak in the High Tatras, with about 150 m of prominence. The nearest village to the start of its shortest mapped route is Tatranská Javorina.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Postój dorożek",
+      "parking": "Postój dorożek",
+      "distanceKm": 23,
+      "ascentM": 1740,
+      "typicalHours": "7.5-10",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,420 m over 11.7 km from Postój dorożek to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -167,16 +186,17 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Tatranská Javorina",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Mi%C4%99guszowiecki%20Szczyt%20Czarny%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mi%C4%99guszowiecki_Szczyt_Czarny"
       },
       {
         "label": "OpenStreetMap peak",
@@ -189,6 +209,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Postój dorożek, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -202,16 +228,16 @@
     "lat": 49.1878013,
     "lon": 20.0536809,
     "region": "High Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Cubryna is a 2,376 m peak in the High Tatras, with about 121 m of prominence.",
+    "difficulty": "serious",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Cubryna is a 2,376 m peak in the High Tatras, with about 121 m of prominence. The nearest village to the start of its shortest mapped route is Tatranská Javorina.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Postój dorożek",
+      "parking": "Postój dorożek",
+      "distanceKm": 24,
+      "ascentM": 1720,
+      "typicalHours": "7.5-10",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,390 m over 12.1 km from Postój dorożek to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -232,16 +258,17 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Tatranská Javorina",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Cubryna%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cubryna"
       },
       {
         "label": "OpenStreetMap peak",
@@ -254,6 +281,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Postój dorożek, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -267,16 +300,16 @@
     "lat": 49.2194211,
     "lon": 20.0093063,
     "region": "Western Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Świnica is a 2,302 m peak in the Western Tatras, with about 385 m of prominence.",
+    "difficulty": "serious",
+    "difficultyReason": "Marked trail with chains (T4) from Kasprowy Wierch or Zawrat; part of the Orla Perć area.",
+    "summary": "Świnica is a rocky peak on the Polish-Slovak border, the start of the famous Orla Perć.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Kasprowy Wierch cable car (from Kuźnice)",
+      "parking": "Kuźnice (Zakopane)",
+      "distanceKm": 5.9,
+      "ascentM": 570,
+      "typicalHours": "4-5 from the cable car",
+      "description": "From Kasprowy Wierch follow the red ridge trail to Świnicka Przełęcz and the chained rocky summit."
     },
     "gear": {
       "summer": [
@@ -295,18 +328,19 @@
       "Jun",
       "Jul",
       "Aug",
-      "Sep"
+      "Sep",
+      "Oct"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Summer; dangerous with snow or ice.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Chains and exposure",
+      "Lightning on the ridge: many accidents"
     ],
-    "nearestTown": "",
+    "nearestTown": "Zakopane",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=%C5%9Awinica%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/%C5%9Awinica"
       },
       {
         "label": "OpenStreetMap peak",
@@ -315,10 +349,19 @@
       {
         "label": "Mountain forecast (TOPR Tatra conditions and avalanche bulletin)",
         "url": "https://lawiny.topr.pl/"
+      },
+      {
+        "label": "Routes on Camptocamp (1)",
+        "url": "https://www.camptocamp.org/waypoints/39689"
       }
     ],
-    "contentSource": "generated",
+    "contentSource": "ai-drafted",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Kolej krzesełkowa Gąsienicowa lift station, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -332,16 +375,16 @@
     "lat": 49.2183172,
     "lon": 20.0287051,
     "region": "Western Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Kozi Wierch is a 2,291 m peak in the Western Tatras, with about 229 m of prominence.",
+    "difficulty": "serious",
+    "difficultyReason": "Marked trail (T3-T4) from the Dolina Pięciu Stawów; the highest peak entirely in Poland.",
+    "summary": "Kozi Wierch is the highest peak lying wholly in Poland, on the Orla Perć ridge.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Palenica Białczańska, via Dolina Pięciu Stawów Polskich",
+      "parking": "Palenica Białczańska",
+      "distanceKm": 11,
+      "ascentM": 930,
+      "typicalHours": "9-10",
+      "description": "From the Five Lakes valley hut climb the black trail to the summit; the Orla Perć traverse along the ridge is very exposed and one-way in places."
     },
     "gear": {
       "summer": [
@@ -360,18 +403,19 @@
       "Jun",
       "Jul",
       "Aug",
-      "Sep"
+      "Sep",
+      "Oct"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Summer; dangerous with snow or ice.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Exposed terrain near the Orla Perć",
+      "Storms"
     ],
-    "nearestTown": "",
+    "nearestTown": "Zakopane",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Kozi%20Wierch%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kozi_Wierch"
       },
       {
         "label": "OpenStreetMap peak",
@@ -380,10 +424,19 @@
       {
         "label": "Mountain forecast (TOPR Tatra conditions and avalanche bulletin)",
         "url": "https://lawiny.topr.pl/"
+      },
+      {
+        "label": "Routes on Camptocamp (4)",
+        "url": "https://www.camptocamp.org/waypoints/272476"
       }
     ],
-    "contentSource": "generated",
+    "contentSource": "ai-drafted",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Kolej krzesełkowa Gąsienicowa lift station, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -397,16 +450,16 @@
     "lat": 49.2010232,
     "lon": 20.0473711,
     "region": "Western Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Miedziane is a 2,233 m peak in the Western Tatras, with about 220 m of prominence.",
+    "difficulty": "serious",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T5 (demanding alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Miedziane is a 2,233 m peak in the Western Tatras, with about 220 m of prominence. The nearest village to the start of its shortest mapped route is Zakopane.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Kolej krzesełkowa Gąsienicowa lift station",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 18,
+      "ascentM": 1770,
+      "typicalHours": "6.5-8.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 620 m over 8.8 km from Kolej krzesełkowa Gąsienicowa lift station to the summit; the last 300 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -427,16 +480,17 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Zakopane",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Miedziane%20mountain"
+        "label": "Wikipedia (Polish)",
+        "url": "https://pl.wikipedia.org/wiki/Miedziane_(Tatry)"
       },
       {
         "label": "OpenStreetMap peak",
@@ -449,6 +503,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Kolej krzesełkowa Gąsienicowa lift station, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -462,16 +522,16 @@
     "lat": 49.2353625,
     "lon": 20.0495127,
     "region": "Western Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Wielka Koszysta is a 2,193 m peak in the Western Tatras, with about 117 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 700 m are pathless, rough ground.",
+    "summary": "Wielka Koszysta is a 2,193 m peak in the Western Tatras, with about 117 m of prominence. The nearest village to the start of its shortest mapped route is Zakopane.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Kolej krzesełkowa Gąsienicowa lift station",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 11,
+      "ascentM": 1020,
+      "typicalHours": "4-5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 580 m over 5.7 km from Kolej krzesełkowa Gąsienicowa lift station to the summit; the last 700 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -492,16 +552,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Zakopane",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Wielka%20Koszysta%20mountain"
+        "label": "Wikipedia (Polish)",
+        "url": "https://pl.wikipedia.org/wiki/Wielka_Koszysta"
       },
       {
         "label": "OpenStreetMap peak",
@@ -514,6 +574,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Kolej krzesełkowa Gąsienicowa lift station, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -527,16 +593,16 @@
     "lat": 49.1995255,
     "lon": 19.8198353,
     "region": "Western Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Starorobociański Wierch is a 2,176 m peak in the Western Tatras, with about 264 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "summary": "Starorobociański Wierch is a 2,176 m peak in the Western Tatras, with about 264 m of prominence. The nearest village to the start of its shortest mapped route is Kościelisko.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Kościelisko",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 14,
+      "ascentM": 1370,
+      "typicalHours": "5-6.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,070 m over 7 km from the road end near Kościelisko to the summit. Return the same way. Camptocamp lists 3 routes on this summit; the easiest is \"Du Sivý vrch au Blyšť par les crêtes\" (T4). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -557,16 +623,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Kościelisko",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Starorobocia%C5%84ski%20Wierch%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Klin_(mountain)"
       },
       {
         "label": "OpenStreetMap peak",
@@ -575,10 +641,20 @@
       {
         "label": "Mountain forecast (TOPR Tatra conditions and avalanche bulletin)",
         "url": "https://lawiny.topr.pl/"
+      },
+      {
+        "label": "Routes on Camptocamp (3)",
+        "url": "https://www.camptocamp.org/waypoints/272468"
       }
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Kościelisko, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -592,16 +668,16 @@
     "lat": 49.1953437,
     "lon": 19.8705692,
     "region": "Western Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Kamienista is a 2,127 m peak in the Western Tatras, with about 349 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Kamienista is a 2,127 m peak in the Western Tatras, with about 349 m of prominence. The nearest village to the start of its shortest mapped route is Liptovská Kokava.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Liptovská Kokava",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 18,
+      "ascentM": 1200,
+      "typicalHours": "5.5-7.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,170 m over 8.9 km from the road end near Liptovská Kokava to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -622,16 +698,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Liptovská Kokava",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Kamienista%20mountain"
+        "label": "Wikipedia (Polish)",
+        "url": "https://pl.wikipedia.org/wiki/Kamienista_(Tatry)"
       },
       {
         "label": "OpenStreetMap peak",
@@ -644,6 +720,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Liptovská Kokava, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -657,16 +739,16 @@
     "lat": 49.2316647,
     "lon": 19.9094918,
     "region": "Western Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Krzesanica is a 2,122 m peak in the Western Tatras, with about 346 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Krzesanica is a 2,122 m peak in the Western Tatras, with about 346 m of prominence. The nearest village to the start of its shortest mapped route is Kościelisko.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Parking TPN Dolina Kościeliska - Kiry",
+      "parking": "Parking TPN Dolina Kościeliska - Kiry",
+      "distanceKm": 14,
+      "ascentM": 1350,
+      "typicalHours": "5-6.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,200 m over 6.8 km from Parking TPN Dolina Kościeliska - Kiry to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -687,16 +769,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Kościelisko",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Krzesanica%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Krzesanica"
       },
       {
         "label": "OpenStreetMap peak",
@@ -709,6 +791,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Parking TPN Dolina Kościeliska - Kiry, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -722,16 +810,16 @@
     "lat": 49.2041744,
     "lon": 19.8839454,
     "region": "Western Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Smreczyński Wierch is a 2,068 m peak in the Western Tatras, with about 171 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Smreczyński Wierch is a 2,068 m peak in the Western Tatras, with about 171 m of prominence. The nearest village to the start of its shortest mapped route is Kościelisko.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Parking TPN Dolina Kościeliska - Kiry",
+      "parking": "Parking TPN Dolina Kościeliska - Kiry",
+      "distanceKm": 21,
+      "ascentM": 2350,
+      "typicalHours": "8-10.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,140 m over 10.7 km from Parking TPN Dolina Kościeliska - Kiry to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -752,16 +840,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Kościelisko",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Smreczy%C5%84ski%20Wierch%20mountain"
+        "label": "Wikipedia (Polish)",
+        "url": "https://pl.wikipedia.org/wiki/Smreczy%C5%84ski_Wierch"
       },
       {
         "label": "OpenStreetMap peak",
@@ -774,6 +862,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Parking TPN Dolina Kościeliska - Kiry, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -787,16 +881,16 @@
     "lat": 49.2075694,
     "lon": 19.7631281,
     "region": "Western Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Wołowiec is a 2,064 m peak in the Western Tatras, with about 162 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Wołowiec is a 2,064 m peak in the Western Tatras, with about 162 m of prominence. The nearest village to the start of its shortest mapped route is Zuberec.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Zuberec",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 11,
+      "ascentM": 930,
+      "typicalHours": "3.5-4.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 870 m over 5.3 km from the road end near Zuberec to the summit. Return the same way. Camptocamp lists 1 route on this summit; the easiest is \"Du Sivý vrch au Blyšť par les crêtes\" (T4). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -817,16 +911,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Zuberec",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Wo%C5%82owiec%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Volovec_(Tatra)"
       },
       {
         "label": "OpenStreetMap peak",
@@ -835,10 +929,20 @@
       {
         "label": "Mountain forecast (TOPR Tatra conditions and avalanche bulletin)",
         "url": "https://lawiny.topr.pl/"
+      },
+      {
+        "label": "Routes on Camptocamp (1)",
+        "url": "https://www.camptocamp.org/waypoints/182923"
       }
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Zuberec, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -852,16 +956,16 @@
     "lat": 49.2133146,
     "lon": 19.9023403,
     "region": "Western Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Tomanowy Wierch Polski is a 1,977 m peak in the Western Tatras, with about 190 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Tomanowy Wierch Polski is a 1,977 m peak in the Western Tatras, with about 190 m of prominence. The nearest village to the start of its shortest mapped route is Kościelisko.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Parking TPN Dolina Kościeliska - Kiry",
+      "parking": "Parking TPN Dolina Kościeliska - Kiry",
+      "distanceKm": 18,
+      "ascentM": 1900,
+      "typicalHours": "6.5-8.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,050 m over 8.8 km from Parking TPN Dolina Kościeliska - Kiry to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -882,16 +986,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Kościelisko",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Tomanowy%20Wierch%20Polski%20mountain"
+        "label": "Wikipedia (Polish)",
+        "url": "https://pl.wikipedia.org/wiki/Tomanowy_Wierch_Polski"
       },
       {
         "label": "OpenStreetMap peak",
@@ -904,6 +1008,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Parking TPN Dolina Kościeliska - Kiry, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -917,16 +1027,16 @@
     "lat": 49.2050038,
     "lon": 19.7785794,
     "region": "Western Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Łopata is a 1,958 m peak in the Western Tatras, with about 141 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Łopata is a 1,958 m peak in the Western Tatras, with about 141 m of prominence. The nearest village to the start of its shortest mapped route is Zuberec.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Zuberec",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 13,
+      "ascentM": 1270,
+      "typicalHours": "4.5-6",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 770 m over 6.5 km from the road end near Zuberec to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -947,16 +1057,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Zuberec",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=%C5%81opata%20mountain"
+        "label": "Wikipedia (Polish)",
+        "url": "https://pl.wikipedia.org/wiki/%C5%81opata_(Tatry)"
       },
       {
         "label": "OpenStreetMap peak",
@@ -969,6 +1079,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Zuberec, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -982,16 +1098,16 @@
     "lat": 49.2322686,
     "lon": 19.9576008,
     "region": "Western Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Goryczkowa Czuba is a 1,912 m peak in the Western Tatras, with about 127 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Goryczkowa Czuba is a 1,912 m peak in the Western Tatras, with about 127 m of prominence. The nearest village to the start of its shortest mapped route is Zakopane.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Kolej linowa Kasprowy Wierch - odcinek II lift station",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 9.9,
+      "ascentM": 980,
+      "typicalHours": "3.5-4.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 580 m over 4.9 km from Kolej linowa Kasprowy Wierch - odcinek II lift station to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1012,16 +1128,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Zakopane",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Goryczkowa%20Czuba%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Goryczkowa_Czuba"
       },
       {
         "label": "OpenStreetMap peak",
@@ -1034,6 +1150,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Kolej linowa Kasprowy Wierch - odcinek II lift station, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -1047,16 +1169,16 @@
     "lat": 49.2509538,
     "lon": 19.9341016,
     "region": "Western Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Wielki Giewont is a 1,895 m peak in the Western Tatras, with about 186 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "Marked trail with chains on the summit dome (T3); very busy, with one-way traffic on the chains.",
+    "summary": "Giewont, the 'sleeping knight', is the iconic limestone peak above Zakopane, with a large iron cross on its summit.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Kuźnice (Zakopane), via Hala Kondratowa",
+      "parking": "Kuźnice (Zakopane)",
+      "distanceKm": 11,
+      "ascentM": 1030,
+      "typicalHours": "5-6",
+      "description": "From Kuźnice walk up to Hala Kondratowa and the Kondracka Przełęcz, then climb the chained summit rocks (one-way up and down routes)."
     },
     "gear": {
       "summer": [
@@ -1075,18 +1197,19 @@
       "Jun",
       "Jul",
       "Aug",
-      "Sep"
+      "Sep",
+      "Oct"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Summer; avoid in storms, as the cross attracts lightning.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Lightning: fatal strikes at the cross",
+      "Queues on the chains"
     ],
-    "nearestTown": "",
+    "nearestTown": "Zakopane",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Wielki%20Giewont%20mountain"
+        "label": "Wikipedia (Polish)",
+        "url": "https://pl.wikipedia.org/wiki/Wielki_Giewont"
       },
       {
         "label": "OpenStreetMap peak",
@@ -1095,10 +1218,19 @@
       {
         "label": "Mountain forecast (TOPR Tatra conditions and avalanche bulletin)",
         "url": "https://lawiny.topr.pl/"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/39688"
       }
     ],
-    "contentSource": "generated",
+    "contentSource": "ai-drafted",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Zakopane, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -1112,16 +1244,16 @@
     "lat": 49.240814,
     "lon": 19.8355407,
     "region": "Western Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Kominiarski Wierch is a 1,829 m peak in the Western Tatras, with about 364 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 800 m are pathless, rough ground.",
+    "summary": "Kominiarski Wierch is a 1,829 m peak in the Western Tatras, with about 364 m of prominence. The nearest village to the start of its shortest mapped route is Kościelisko.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Kościelisko",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 7.2,
+      "ascentM": 980,
+      "typicalHours": "3-4",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 720 m over 3.6 km from the road end near Kościelisko to the summit; the last 800 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1142,16 +1274,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Kościelisko",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Kominiarski%20Wierch%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kominiarski_Wierch"
       },
       {
         "label": "OpenStreetMap peak",
@@ -1164,6 +1296,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Kościelisko, out and back",
     "gearNeeded": [
       "helmet"
     ]

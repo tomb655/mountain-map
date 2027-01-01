@@ -4,23 +4,24 @@
     "name": "Gerlachovský štít",
     "heightM": 2655,
     "heightFt": 8711,
-    "prominenceM": null,
+    "prominenceM": 2349,
     "lat": 49.1640319,
     "lon": 20.1340595,
     "region": "High Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Gerlachovský štít is a 2,655 m peak in the High Tatras.",
+    "difficulty": "technical",
+    "difficultyReason": "No marked trail: climbing it needs a licensed mountain guide by law; the normal routes have chains and II-III scrambling.",
+    "summary": "Gerlachovský štít is the highest mountain in the Tatras, Slovakia and the whole Carpathians.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Tatranská Polianka, via the Sliezsky dom (Batizovská or Velická route)",
+      "parking": "Tatranská Polianka",
+      "distanceKm": 7.6,
+      "ascentM": 1030,
+      "typicalHours": "9-11",
+      "description": "There is no marked path to the summit, and the law requires a licensed Tatra mountain guide. Guided parties usually climb the Velická route (chains) and descend the Batizovská route."
     },
     "gear": {
       "summer": [
+        "Helmet; your guide provides harness and rope",
         "Sturdy mountain boots with a good grip",
         "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
         "Hiking map at 1:25,000 (e.g. VKÚ Harmanec or Shocart) or a map app with offline maps",
@@ -37,16 +38,17 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "July to September.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Guide required by law",
+      "Exposed scrambling with chains",
+      "Stonefall from parties above"
     ],
-    "nearestTown": "",
+    "nearestTown": "Vysoké Tatry",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Gerlachovsk%C3%BD%20%C5%A1t%C3%ADt%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gerlachovsk%C3%BD_%C5%A1t%C3%ADt"
       },
       {
         "label": "OpenStreetMap peak",
@@ -55,12 +57,22 @@
       {
         "label": "Mountain forecast (SHMÚ mountain forecast)",
         "url": "https://www.shmu.sk/sk/?page=1&id=meteo_hory"
+      },
+      {
+        "label": "Routes on Camptocamp (2)",
+        "url": "https://www.camptocamp.org/waypoints/43759"
       }
     ],
-    "contentSource": "generated",
+    "contentSource": "ai-drafted",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Vysoké Tatry, out and back",
     "gearNeeded": [
-      "helmet"
+      "helmet",
+      "rope"
     ]
   },
   {
@@ -72,16 +84,16 @@
     "lat": 49.1951431,
     "lon": 20.2130329,
     "region": "High Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Lomnický štít is a 2,633 m peak in the High Tatras, with about 481 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "The summit is reached by cable car from Skalnaté pleso; on foot it needs a licensed guide (no marked trail to the top).",
+    "summary": "Lomnický štít is the second-highest Tatra peak, reached by a cable car to its summit observatory above Tatranská Lomnica.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Tatranská Lomnica (cable car via Skalnaté pleso)",
+      "parking": "Tatranská Lomnica",
+      "distanceKm": 1.8,
+      "ascentM": 460,
+      "typicalHours": "The cable car takes about 40 minutes with changes",
+      "description": "Most visitors take the cable cars via Skalnaté pleso to the summit station (tickets limited, book ahead). Climbing on foot means unmarked terrain where a licensed guide is required."
     },
     "gear": {
       "summer": [
@@ -101,16 +113,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "The cable car runs most of the year, weather permitting.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Altitude and cold wind",
+      "Limited summit time with cable-car tickets"
     ],
-    "nearestTown": "",
+    "nearestTown": "Tatranská Lomnica",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Lomnick%C3%BD%20%C5%A1t%C3%ADt%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lomnick%C3%BD_%C5%A1t%C3%ADt"
       },
       {
         "label": "OpenStreetMap peak",
@@ -119,10 +131,19 @@
       {
         "label": "Mountain forecast (SHMÚ mountain forecast)",
         "url": "https://www.shmu.sk/sk/?page=1&id=meteo_hory"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1678626"
       }
     ],
-    "contentSource": "generated",
+    "contentSource": "ai-drafted",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Lomnické sedlo lift station, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -136,16 +157,16 @@
     "lat": 49.1985452,
     "lon": 20.1827652,
     "region": "High Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Ľadový štít is a 2,628 m peak in the High Tatras, with about 319 m of prominence.",
+    "difficulty": "serious",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T5 (demanding alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Ľadový štít is a 2,628 m peak in the High Tatras, with about 319 m of prominence. The nearest village to the start of its shortest mapped route is Vysoké Tatry.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Hrebienok railway station",
+      "parking": "Not needed: the route starts at a railway station",
+      "distanceKm": 18,
+      "ascentM": 1500,
+      "typicalHours": "6-8",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,350 m over 9 km from Hrebienok railway station to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -165,16 +186,17 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Vysoké Tatry",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=%C4%BDadov%C3%BD%20%C5%A1t%C3%ADt%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/%C4%BDadov%C3%BD_%C5%A1t%C3%ADt"
       },
       {
         "label": "OpenStreetMap peak",
@@ -183,10 +205,20 @@
       {
         "label": "Mountain forecast (SHMÚ mountain forecast)",
         "url": "https://www.shmu.sk/sk/?page=1&id=meteo_hory"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1678629"
       }
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Hrebienok railway station, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -200,16 +232,16 @@
     "lat": 49.1975923,
     "lon": 20.207996,
     "region": "High Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Pyšný štít is a 2,621 m peak in the High Tatras, with about 146 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "summary": "Pyšný štít is a 2,621 m peak in the High Tatras, with about 146 m of prominence. The nearest village to the start of its shortest mapped route is Vysoké Tatry.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Lomnické sedlo lift station",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 2.7,
+      "ascentM": 450,
+      "typicalHours": "1.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 430 m over 1.4 km from Lomnické sedlo lift station to the summit; the last 400 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -229,16 +261,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Vysoké Tatry",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Py%C5%A1n%C3%BD%20%C5%A1t%C3%ADt%20mountain"
+        "label": "Wikipedia (Slovak)",
+        "url": "https://sk.wikipedia.org/wiki/Py%C5%A1n%C3%BD_%C5%A1t%C3%ADt"
       },
       {
         "label": "OpenStreetMap peak",
@@ -251,6 +283,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Lomnické sedlo lift station, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -264,16 +302,16 @@
     "lat": 49.1726908,
     "lon": 20.0941846,
     "region": "High Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Vysoká is a 2,559 m peak in the High Tatras, with about 358 m of prominence.",
+    "difficulty": "serious",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T5 (demanding alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Vysoká is a 2,559 m peak in the High Tatras, with about 358 m of prominence. The nearest village to the start of its shortest mapped route is Štôla.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Štôla",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 18,
+      "ascentM": 1440,
+      "typicalHours": "6-8",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,290 m over 9 km from the road end near Štôla to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -293,12 +331,13 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Štôla",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -311,10 +350,20 @@
       {
         "label": "Mountain forecast (SHMÚ mountain forecast)",
         "url": "https://www.shmu.sk/sk/?page=1&id=meteo_hory"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/417088"
       }
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Štôla, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -328,16 +377,16 @@
     "lat": 49.1992348,
     "lon": 20.2194606,
     "region": "High Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Kežmarský štít is a 2,556 m peak in the High Tatras, with about 170 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "summary": "Kežmarský štít is a 2,556 m peak in the High Tatras, with about 170 m of prominence. The nearest village to the start of its shortest mapped route is Vysoké Tatry.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Lomnické sedlo lift station",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 3,
+      "ascentM": 590,
+      "typicalHours": "1.5-2",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 360 m over 1.5 km from Lomnické sedlo lift station to the summit; the last 650 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -357,16 +406,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Vysoké Tatry",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Ke%C5%BEmarsk%C3%BD%20%C5%A1t%C3%ADt%20mountain"
+        "label": "Wikipedia (Slovak)",
+        "url": "https://sk.wikipedia.org/wiki/Ke%C5%BEmarsk%C3%BD_%C5%A1t%C3%ADt"
       },
       {
         "label": "OpenStreetMap peak",
@@ -375,10 +424,20 @@
       {
         "label": "Mountain forecast (SHMÚ mountain forecast)",
         "url": "https://www.shmu.sk/sk/?page=1&id=meteo_hory"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1678632"
       }
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Lomnické sedlo lift station, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -392,16 +451,16 @@
     "lat": 49.1573111,
     "lon": 20.1140729,
     "region": "High Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Končistá is a 2,536 m peak in the High Tatras, with about 291 m of prominence.",
+    "difficulty": "serious",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Končistá is a 2,536 m peak in the High Tatras, with about 291 m of prominence. The nearest village to the start of its shortest mapped route is Vysoké Tatry.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Vysoké Tatry",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 10,
+      "ascentM": 950,
+      "typicalHours": "3.5-4.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 870 m over 5.2 km from the road end near Vysoké Tatry to the summit; the last 650 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -421,16 +480,17 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Vysoké Tatry",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Kon%C4%8Dist%C3%A1%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kon%C4%8Dist%C3%A1"
       },
       {
         "label": "OpenStreetMap peak",
@@ -443,6 +503,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Vysoké Tatry, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -456,16 +522,16 @@
     "lat": 49.2016399,
     "lon": 20.1971608,
     "region": "High Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Baranie rohy is a 2,526 m peak in the High Tatras, with about 159 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 650 m are pathless, rough ground.",
+    "summary": "Baranie rohy is a 2,526 m peak in the High Tatras, with about 159 m of prominence. The nearest village to the start of its shortest mapped route is Vysoké Tatry.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Hrebienok railway station",
+      "parking": "Not needed: the route starts at a railway station",
+      "distanceKm": 17,
+      "ascentM": 1380,
+      "typicalHours": "5.5-7.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,250 m over 8.4 km from Hrebienok railway station to the summit; the last 650 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -485,16 +551,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Vysoké Tatry",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Baranie%20rohy%20mountain"
+        "label": "Wikipedia (Slovak)",
+        "url": "https://sk.wikipedia.org/wiki/Baranie_rohy"
       },
       {
         "label": "OpenStreetMap peak",
@@ -503,10 +569,20 @@
       {
         "label": "Mountain forecast (SHMÚ mountain forecast)",
         "url": "https://www.shmu.sk/sk/?page=1&id=meteo_hory"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/417094"
       }
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Hrebienok railway station, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -520,16 +596,16 @@
     "lat": 49.1793186,
     "lon": 20.0884638,
     "region": "High Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Rysy is a 2,503 m peak in the High Tatras, with about 192 m of prominence.",
+    "difficulty": "serious",
+    "difficultyReason": "Marked trail with chains and steps (T4) from Štrbské Pleso via Chata pod Rysmi; the Polish approach has long chain sections.",
+    "summary": "Rysy is the highest summit on the Polish-Slovak border and the highest point of Poland, with the highest hut in the Tatras just below it.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Štrbské Pleso, via Popradské pleso and Chata pod Rysmi",
+      "parking": "Štrbské Pleso or Popradské pleso (Lieskovec car park)",
+      "distanceKm": 17,
+      "ascentM": 1310,
+      "typicalHours": "8-10",
+      "description": "From Popradské pleso climb the Mengusovská dolina, then the chains and steel steps to Chata pod Rysmi and the summit."
     },
     "gear": {
       "summer": [
@@ -545,20 +621,23 @@
       ]
     },
     "bestMonths": [
+      "Jun",
       "Jul",
       "Aug",
-      "Sep"
+      "Sep",
+      "Oct"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "16 June to 31 October, when the trail is open.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Chains and steel steps",
+      "Crowded in summer",
+      "Old snow early in the season"
     ],
-    "nearestTown": "",
+    "nearestTown": "Štrbské Pleso",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Rysy%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rysy"
       },
       {
         "label": "OpenStreetMap peak",
@@ -567,10 +646,19 @@
       {
         "label": "Mountain forecast (SHMÚ mountain forecast)",
         "url": "https://www.shmu.sk/sk/?page=1&id=meteo_hory"
+      },
+      {
+        "label": "Routes on Camptocamp (3)",
+        "url": "https://www.camptocamp.org/waypoints/417003"
       }
     ],
-    "contentSource": "generated",
+    "contentSource": "ai-drafted",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Štôla, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -584,16 +672,16 @@
     "lat": 49.1628335,
     "lon": 20.0000452,
     "region": "Western Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Kriváň is a 2,494 m peak in the Western Tatras, with about 406 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "Marked trail (T3) with rocky sections and some easy scrambling near the summit; Slovakia's national symbol.",
+    "summary": "Kriváň is Slovakia's national symbol, a distinctive bent peak in the western High Tatras.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Štrbské Pleso or Tri studničky, via Jamské pleso",
+      "parking": "Tri studničky",
+      "distanceKm": 12,
+      "ascentM": 1400,
+      "typicalHours": "7-8",
+      "description": "From Tri studničky climb through forest to Jamské pleso, then up the rocky ridge past the Malý Kriváň junction to the summit."
     },
     "gear": {
       "summer": [
@@ -612,18 +700,19 @@
       "Jun",
       "Jul",
       "Aug",
-      "Sep"
+      "Sep",
+      "Oct"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "16 June to 31 October, when the trail is open.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Rocky, exposed summit ridge",
+      "Afternoon storms"
     ],
-    "nearestTown": "",
+    "nearestTown": "Štrbské Pleso",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Kriv%C3%A1%C5%88%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kriv%C3%A1%C5%88_(peak)"
       },
       {
         "label": "OpenStreetMap peak",
@@ -632,10 +721,19 @@
       {
         "label": "Mountain forecast (SHMÚ mountain forecast)",
         "url": "https://www.shmu.sk/sk/?page=1&id=meteo_hory"
+      },
+      {
+        "label": "Routes on Camptocamp (2)",
+        "url": "https://www.camptocamp.org/waypoints/787740"
       }
     ],
-    "contentSource": "generated",
+    "contentSource": "ai-drafted",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Cesta slobody, near Važec, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -649,16 +747,16 @@
     "lat": 49.1713376,
     "lon": 20.1556776,
     "region": "High Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Bradavica is a 2,489 m peak in the High Tatras, with about 320 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Bradavica is a 2,489 m peak in the High Tatras, with about 320 m of prominence. The nearest village to the start of its shortest mapped route is Vysoké Tatry.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Vysoké Tatry",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 5.1,
+      "ascentM": 840,
+      "typicalHours": "2.5-3",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 820 m over 2.6 km from the road end near Vysoké Tatry to the summit; the last 300 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -679,16 +777,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Vysoké Tatry",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Bradavica%20mountain"
+        "label": "Wikipedia (Slovak)",
+        "url": "https://sk.wikipedia.org/wiki/Bradavica_(vrch_vo_Vysok%C3%BDch_Tatr%C3%A1ch)"
       },
       {
         "label": "OpenStreetMap peak",
@@ -697,10 +795,20 @@
       {
         "label": "Mountain forecast (SHMÚ mountain forecast)",
         "url": "https://www.shmu.sk/sk/?page=1&id=meteo_hory"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1677891"
       }
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Vysoké Tatry, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -714,16 +822,16 @@
     "lat": 49.1742559,
     "lon": 20.1039921,
     "region": "High Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Gánok is a 2,462 m peak in the High Tatras, with about 220 m of prominence.",
+    "difficulty": "serious",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T5 (demanding alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Gánok is a 2,462 m peak in the High Tatras, with about 220 m of prominence. The nearest village to the start of its shortest mapped route is Štôla.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Štôla",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 20,
+      "ascentM": 2290,
+      "typicalHours": "8-10",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,190 m over 10.2 km from the road end near Štôla to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -744,16 +852,17 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Štôla",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=G%C3%A1nok%20mountain"
+        "label": "Wikipedia (Slovak)",
+        "url": "https://sk.wikipedia.org/wiki/G%C3%A1nok_(vrch)"
       },
       {
         "label": "OpenStreetMap peak",
@@ -766,6 +875,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Štôla, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -779,19 +894,20 @@
     "lat": 49.1899604,
     "lon": 20.1827776,
     "region": "High Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Široká veža is a 2,461 m peak in the High Tatras, with about 124 m of prominence.",
+    "difficulty": "serious",
+    "difficultyReason": "The shortest mapped route includes a via ferrata (fixed cables and ladders).",
+    "summary": "Široká veža is a 2,461 m peak in the High Tatras, with about 124 m of prominence. The nearest village to the start of its shortest mapped route is Vysoké Tatry.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Hrebienok railway station",
+      "parking": "Not needed: the route starts at a railway station",
+      "distanceKm": 17,
+      "ascentM": 1360,
+      "typicalHours": "5.5-7.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,180 m over 8.4 km from Hrebienok railway station to the summit; the last 200 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
+        "Via ferrata set (harness, lanyard with energy absorbers) and helmet",
         "Sturdy mountain boots with a good grip",
         "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
         "Hiking map at 1:25,000 (e.g. VKÚ Harmanec or Shocart) or a map app with offline maps",
@@ -809,16 +925,18 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious",
+      "Via ferrata: needs a via ferrata set and helmet"
     ],
-    "nearestTown": "",
+    "nearestTown": "Vysoké Tatry",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=%C5%A0irok%C3%A1%20ve%C5%BEa%20mountain"
+        "label": "Wikipedia (Slovak)",
+        "url": "https://sk.wikipedia.org/wiki/%C5%A0irok%C3%A1_ve%C5%BEa"
       },
       {
         "label": "OpenStreetMap peak",
@@ -831,8 +949,15 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Hrebienok railway station, out and back",
     "gearNeeded": [
-      "helmet"
+      "helmet",
+      "viaFerrata"
     ]
   },
   {
@@ -844,16 +969,16 @@
     "lat": 49.1660785,
     "lon": 20.1845921,
     "region": "High Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Slavkovský štít is a 2,452 m peak in the High Tatras, with about 214 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "Long marked trail (T3) from Starý Smokovec; big height gain.",
+    "summary": "Slavkovský štít is a massive High Tatras peak above Starý Smokovec, with a long but straightforward trail.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Starý Smokovec (or the Hrebienok funicular)",
+      "parking": "Starý Smokovec",
+      "distanceKm": 12,
+      "ascentM": 1480,
+      "typicalHours": "8-9",
+      "description": "From Hrebienok climb the long ridge of Slavkovský chrbát, over rocky ground, to the summit."
     },
     "gear": {
       "summer": [
@@ -872,18 +997,19 @@
       "Jun",
       "Jul",
       "Aug",
-      "Sep"
+      "Sep",
+      "Oct"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "16 June to 31 October, when the trail is open.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Long, steep ascent",
+      "Storms on the open ridge"
     ],
-    "nearestTown": "",
+    "nearestTown": "Starý Smokovec",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Slavkovsk%C3%BD%20%C5%A1t%C3%ADt%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Slavkovsk%C3%BD_%C5%A1t%C3%ADt"
       },
       {
         "label": "OpenStreetMap peak",
@@ -892,10 +1018,19 @@
       {
         "label": "Mountain forecast (SHMÚ mountain forecast)",
         "url": "https://www.shmu.sk/sk/?page=1&id=meteo_hory"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1677874"
       }
     ],
-    "contentSource": "generated",
+    "contentSource": "ai-drafted",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Hrebienok railway station, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -909,16 +1044,16 @@
     "lat": 49.1849785,
     "lon": 20.1943573,
     "region": "High Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Prostredný hrot is a 2,441 m peak in the High Tatras, with about 239 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Prostredný hrot is a 2,441 m peak in the High Tatras, with about 239 m of prominence. The nearest village to the start of its shortest mapped route is Vysoké Tatry.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Hrebienok railway station",
+      "parking": "Not needed: the route starts at a railway station",
+      "distanceKm": 12,
+      "ascentM": 1290,
+      "typicalHours": "4.5-6",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,160 m over 6 km from Hrebienok railway station to the summit; the last 250 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -939,16 +1074,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Vysoké Tatry",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Prostredn%C3%BD%20hrot%20mountain"
+        "label": "Wikipedia (Slovak)",
+        "url": "https://sk.wikipedia.org/wiki/Prostredn%C3%BD_hrot"
       },
       {
         "label": "OpenStreetMap peak",
@@ -957,10 +1092,20 @@
       {
         "label": "Mountain forecast (SHMÚ mountain forecast)",
         "url": "https://www.shmu.sk/sk/?page=1&id=meteo_hory"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1678562"
       }
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Hrebienok railway station, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -974,16 +1119,16 @@
     "lat": 49.18703,
     "lon": 20.0592982,
     "region": "High Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Veľký Mengusovský štít is a 2,438 m peak in the High Tatras, with about 280 m of prominence.",
+    "difficulty": "serious",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T5 (demanding alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Veľký Mengusovský štít is a 2,438 m peak in the High Tatras, with about 280 m of prominence. The nearest village to the start of its shortest mapped route is Tatranská Javorina.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Postój dorożek",
+      "parking": "Postój dorożek",
+      "distanceKm": 25,
+      "ascentM": 1830,
+      "typicalHours": "8-10.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,450 m over 12.4 km from Postój dorożek to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1004,16 +1149,17 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Tatranská Javorina",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Ve%C4%BEk%C3%BD%20Mengusovsk%C3%BD%20%C5%A1t%C3%ADt%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mi%C4%99guszowiecki_Szczyt_Wielki"
       },
       {
         "label": "OpenStreetMap peak",
@@ -1026,6 +1172,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Postój dorożek, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -1039,16 +1191,16 @@
     "lat": 49.1752787,
     "lon": 20.1454588,
     "region": "High Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Východná Vysoká is a 2,429 m peak in the High Tatras, with about 113 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "summary": "Východná Vysoká is a 2,429 m peak in the High Tatras, with about 113 m of prominence. The nearest village to the start of its shortest mapped route is Vysoké Tatry.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Vysoké Tatry",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 7.1,
+      "ascentM": 870,
+      "typicalHours": "3-3.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 760 m over 3.6 km from the road end near Vysoké Tatry to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1069,16 +1221,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Vysoké Tatry",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=V%C3%BDchodn%C3%A1%20Vysok%C3%A1%20mountain"
+        "label": "Wikipedia (Slovak)",
+        "url": "https://sk.wikipedia.org/wiki/V%C3%BDchodn%C3%A1_Vysok%C3%A1"
       },
       {
         "label": "OpenStreetMap peak",
@@ -1087,10 +1239,20 @@
       {
         "label": "Mountain forecast (SHMÚ mountain forecast)",
         "url": "https://www.shmu.sk/sk/?page=1&id=meteo_hory"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1677625"
       }
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Vysoké Tatry, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -1104,16 +1266,16 @@
     "lat": 49.1707496,
     "lon": 20.0270107,
     "region": "Western Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Hrubý vrch is a 2,428 m peak in the Western Tatras, with about 317 m of prominence.",
+    "difficulty": "serious",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T5 (demanding alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Hrubý vrch is a 2,428 m peak in the Western Tatras, with about 317 m of prominence. The nearest village to the start of its shortest mapped route is Štôla.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Furkota lift station",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 8.3,
+      "ascentM": 820,
+      "typicalHours": "3-4",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 590 m over 4.1 km from Furkota lift station to the summit; the last 300 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1134,16 +1296,17 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Štôla",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Hrub%C3%BD%20vrch%20mountain"
+        "label": "Wikipedia (Slovak)",
+        "url": "https://sk.wikipedia.org/wiki/Hrub%C3%BD_vrch_(Vysok%C3%A9_Tatry)"
       },
       {
         "label": "OpenStreetMap peak",
@@ -1152,10 +1315,20 @@
       {
         "label": "Mountain forecast (SHMÚ mountain forecast)",
         "url": "https://www.shmu.sk/sk/?page=1&id=meteo_hory"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1691604"
       }
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Furkota lift station, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -1169,16 +1342,16 @@
     "lat": 49.1631527,
     "lon": 20.0528304,
     "region": "High Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Satan is a 2,421 m peak in the High Tatras, with about 268 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "summary": "Satan is a 2,421 m peak in the High Tatras, with about 268 m of prominence. The nearest village to the start of its shortest mapped route is Štôla.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Lyžiarsky areál Štrbské Pleso",
+      "parking": "Lyžiarsky areál Štrbské Pleso",
+      "distanceKm": 10,
+      "ascentM": 1050,
+      "typicalHours": "3.5-5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,030 m over 5 km from Lyžiarsky areál Štrbské Pleso to the summit; the last 750 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1199,16 +1372,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Štôla",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Satan%20mountain"
+        "label": "Wikipedia (Slovak)",
+        "url": "https://sk.wikipedia.org/wiki/Satan_(vrch)"
       },
       {
         "label": "OpenStreetMap peak",
@@ -1217,10 +1390,20 @@
       {
         "label": "Mountain forecast (SHMÚ mountain forecast)",
         "url": "https://www.shmu.sk/sk/?page=1&id=meteo_hory"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1677638"
       }
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Lyžiarsky areál Štrbské Pleso, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -1234,16 +1417,16 @@
     "lat": 49.1850157,
     "lon": 20.1932355,
     "region": "High Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Malý hrot is a 2,420 m peak in the High Tatras, with about 155 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 350 m are pathless, rough ground.",
+    "summary": "Malý hrot is a 2,420 m peak in the High Tatras, with about 155 m of prominence. The nearest village to the start of its shortest mapped route is Vysoké Tatry.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Hrebienok railway station",
+      "parking": "Not needed: the route starts at a railway station",
+      "distanceKm": 12,
+      "ascentM": 1330,
+      "typicalHours": "4.5-6",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,140 m over 6.1 km from Hrebienok railway station to the summit; the last 350 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1264,12 +1447,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Vysoké Tatry",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -1282,10 +1465,20 @@
       {
         "label": "Mountain forecast (SHMÚ mountain forecast)",
         "url": "https://www.shmu.sk/sk/?page=1&id=meteo_hory"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1678562"
       }
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Hrebienok railway station, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -1299,16 +1492,16 @@
     "lat": 49.1876347,
     "lon": 20.1682871,
     "region": "High Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Javorový štít is a 2,418 m peak in the High Tatras, with about 266 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Javorový štít is a 2,418 m peak in the High Tatras, with about 266 m of prominence. The nearest village to the start of its shortest mapped route is Vysoké Tatry.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Hrebienok railway station",
+      "parking": "Not needed: the route starts at a railway station",
+      "distanceKm": 17,
+      "ascentM": 1400,
+      "typicalHours": "6-7.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,140 m over 8.6 km from Hrebienok railway station to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1329,16 +1522,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Vysoké Tatry",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Javorov%C3%BD%20%C5%A1t%C3%ADt%20mountain"
+        "label": "Wikipedia (Slovak)",
+        "url": "https://sk.wikipedia.org/wiki/Javorov%C3%BD_%C5%A1t%C3%ADt"
       },
       {
         "label": "OpenStreetMap peak",
@@ -1351,6 +1544,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Hrebienok railway station, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -1364,16 +1563,16 @@
     "lat": 49.2108001,
     "lon": 20.1989402,
     "region": "High Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Kolový štít is a 2,418 m peak in the High Tatras, with about 213 m of prominence.",
+    "difficulty": "serious",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Kolový štít is a 2,418 m peak in the High Tatras, with about 213 m of prominence. The nearest village to the start of its shortest mapped route is Vysoké Tatry.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Skalnaté pleso lift station",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 17,
+      "ascentM": 1840,
+      "typicalHours": "6.5-8.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 660 m over 8.3 km from Skalnaté pleso lift station to the summit; the last 350 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1394,16 +1593,17 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Vysoké Tatry",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Kolov%C3%BD%20%C5%A1t%C3%ADt%20mountain"
+        "label": "Wikipedia (Slovak)",
+        "url": "https://sk.wikipedia.org/wiki/Kolov%C3%BD_%C5%A1t%C3%ADt"
       },
       {
         "label": "OpenStreetMap peak",
@@ -1416,6 +1616,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Skalnaté pleso lift station, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -1429,16 +1635,16 @@
     "lat": 49.1626741,
     "lon": 20.0319763,
     "region": "Western Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Veľké Solisko is a 2,412 m peak in the Western Tatras, with about 128 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Veľké Solisko is a 2,412 m peak in the Western Tatras, with about 128 m of prominence. The nearest village to the start of its shortest mapped route is Štôla.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Furkota lift station",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 6.3,
+      "ascentM": 680,
+      "typicalHours": "2.5-3",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 570 m over 3.1 km from Furkota lift station to the summit; the last 300 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1459,16 +1665,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Štôla",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Ve%C4%BEk%C3%A9%20Solisko%20mountain"
+        "label": "Wikipedia (Slovak)",
+        "url": "https://sk.wikipedia.org/wiki/Ve%C4%BEk%C3%A9_Solisko"
       },
       {
         "label": "OpenStreetMap peak",
@@ -1481,6 +1687,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Furkota lift station, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -1494,16 +1706,16 @@
     "lat": 49.1828242,
     "lon": 20.0674662,
     "region": "High Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Východný Mengusovský štít is a 2,410 m peak in the High Tatras, with about 152 m of prominence.",
+    "difficulty": "serious",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Východný Mengusovský štít is a 2,410 m peak in the High Tatras, with about 152 m of prominence. The nearest village to the start of its shortest mapped route is Tatranská Javorina.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Postój dorożek",
+      "parking": "Postój dorożek",
+      "distanceKm": 23,
+      "ascentM": 1740,
+      "typicalHours": "7.5-10",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,420 m over 11.7 km from Postój dorożek to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1524,16 +1736,17 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Tatranská Javorina",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=V%C3%BDchodn%C3%BD%20Mengusovsk%C3%BD%20%C5%A1t%C3%ADt%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mi%C4%99guszowiecki_Szczyt_Czarny"
       },
       {
         "label": "OpenStreetMap peak",
@@ -1546,6 +1759,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Postój dorożek, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -1559,16 +1778,16 @@
     "lat": 49.1659777,
     "lon": 20.1202341,
     "region": "High Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Kačací štít is a 2,401 m peak in the High Tatras, with about 131 m of prominence.",
+    "difficulty": "serious",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Kačací štít is a 2,401 m peak in the High Tatras, with about 131 m of prominence. The nearest village to the start of its shortest mapped route is Vysoké Tatry.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Vysoké Tatry",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 11,
+      "ascentM": 800,
+      "typicalHours": "3.5-4.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 730 m over 5.7 km from the road end near Vysoké Tatry to the summit; the last 250 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1589,16 +1808,17 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Vysoké Tatry",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Ka%C4%8Dac%C3%AD%20%C5%A1t%C3%ADt%20mountain"
+        "label": "Wikipedia (Slovak)",
+        "url": "https://sk.wikipedia.org/wiki/Ka%C4%8Dac%C3%AD_%C5%A1t%C3%ADt"
       },
       {
         "label": "OpenStreetMap peak",
@@ -1611,6 +1831,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Vysoké Tatry, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -1624,16 +1850,16 @@
     "lat": 49.1828585,
     "lon": 20.147385,
     "region": "High Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Svišťový štít is a 2,382 m peak in the High Tatras, with about 141 m of prominence.",
+    "difficulty": "serious",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T5 (demanding alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Svišťový štít is a 2,382 m peak in the High Tatras, with about 141 m of prominence. The nearest village to the start of its shortest mapped route is Vysoké Tatry.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Vysoké Tatry",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 9.4,
+      "ascentM": 1160,
+      "typicalHours": "4-5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 710 m over 4.7 km from the road end near Vysoké Tatry to the summit; the last 600 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1654,16 +1880,17 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Vysoké Tatry",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Svi%C5%A1%C5%A5ov%C3%BD%20%C5%A1t%C3%ADt%20mountain"
+        "label": "Wikipedia (Slovak)",
+        "url": "https://sk.wikipedia.org/wiki/Svi%C5%A1%C5%A5ov%C3%BD_%C5%A1t%C3%ADt"
       },
       {
         "label": "OpenStreetMap peak",
@@ -1676,6 +1903,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Vysoké Tatry, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -1689,16 +1922,16 @@
     "lat": 49.1707076,
     "lon": 20.041321,
     "region": "Western Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Štrbský štít is a 2,381 m peak in the Western Tatras, with about 170 m of prominence.",
+    "difficulty": "serious",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T5 (demanding alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Štrbský štít is a 2,381 m peak in the Western Tatras, with about 170 m of prominence. The nearest village to the start of its shortest mapped route is Štôla.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Furkota lift station",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 9.6,
+      "ascentM": 1160,
+      "typicalHours": "4-5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 540 m over 4.8 km from Furkota lift station to the summit; the last 500 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1719,16 +1952,17 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Štôla",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=%C5%A0trbsk%C3%BD%20%C5%A1t%C3%ADt%20mountain"
+        "label": "Wikipedia (Slovak)",
+        "url": "https://sk.wikipedia.org/wiki/%C5%A0trbsk%C3%BD_%C5%A1t%C3%ADt"
       },
       {
         "label": "OpenStreetMap peak",
@@ -1741,6 +1975,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Furkota lift station, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -1754,16 +1994,16 @@
     "lat": 49.1878013,
     "lon": 20.0536809,
     "region": "High Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Čubrina is a 2,376 m peak in the High Tatras, with about 121 m of prominence.",
+    "difficulty": "serious",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Čubrina is a 2,376 m peak in the High Tatras, with about 121 m of prominence. The nearest village to the start of its shortest mapped route is Tatranská Javorina.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Postój dorożek",
+      "parking": "Postój dorożek",
+      "distanceKm": 24,
+      "ascentM": 1720,
+      "typicalHours": "7.5-10",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,390 m over 12.1 km from Postój dorożek to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1784,16 +2024,17 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Tatranská Javorina",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=%C4%8Cubrina%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cubryna"
       },
       {
         "label": "OpenStreetMap peak",
@@ -1806,6 +2047,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Postój dorożek, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -1819,16 +2066,16 @@
     "lat": 49.1633052,
     "lon": 20.0134093,
     "region": "Western Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Krátka is a 2,375 m peak in the Western Tatras, with about 135 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 900 m are pathless, rough ground.",
+    "summary": "Krátka is a 2,375 m peak in the Western Tatras, with about 135 m of prominence. The nearest village to the start of its shortest mapped route is Štôla.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Furkota lift station",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 8.8,
+      "ascentM": 950,
+      "typicalHours": "3.5-4.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 540 m over 4.4 km from Furkota lift station to the summit; the last 900 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1849,16 +2096,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Štôla",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Kr%C3%A1tka%20mountain"
+        "label": "Wikipedia (Slovak)",
+        "url": "https://sk.wikipedia.org/wiki/Kr%C3%A1tka_(vrch_vo_Vysok%C3%BDch_Tatr%C3%A1ch)"
       },
       {
         "label": "OpenStreetMap peak",
@@ -1871,6 +2118,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Furkota lift station, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -1884,16 +2137,16 @@
     "lat": 49.182374,
     "lon": 20.0482464,
     "region": "Western Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Kôprovský štít is a 2,367 m peak in the Western Tatras, with about 181 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "The easiest route listed on Camptocamp, \"Par le lac de Popradské\", is graded T3 on the SAC hiking scale: a demanding mountain path.",
+    "summary": "Kôprovský štít is a 2,367 m peak in the Western Tatras, with about 181 m of prominence. The nearest village to the start of its shortest mapped route is Štôla.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Štôla",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 16,
+      "ascentM": 1120,
+      "typicalHours": "5-6.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,100 m over 8.2 km from the road end near Štôla to the summit. Return the same way. Camptocamp lists 1 route on this summit; the easiest is \"Par le lac de Popradské\" (T3, 1,008 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1914,16 +2167,17 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Štôla",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=K%C3%B4provsk%C3%BD%20%C5%A1t%C3%ADt%20mountain"
+        "label": "Wikipedia (Slovak)",
+        "url": "https://sk.wikipedia.org/wiki/K%C3%B4provsk%C3%BD_%C5%A1t%C3%ADt"
       },
       {
         "label": "OpenStreetMap peak",
@@ -1932,10 +2186,20 @@
       {
         "label": "Mountain forecast (SHMÚ mountain forecast)",
         "url": "https://www.shmu.sk/sk/?page=1&id=meteo_hory"
+      },
+      {
+        "label": "Routes on Camptocamp (1)",
+        "url": "https://www.camptocamp.org/waypoints/182931"
       }
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Štôla, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -1949,16 +2213,16 @@
     "lat": 49.167778,
     "lon": 20.083889,
     "region": "High Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Kôpky is a 2,354 m peak in the High Tatras, with about 123 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 550 m are pathless, rough ground.",
+    "summary": "Kôpky is a 2,354 m peak in the High Tatras, with about 123 m of prominence. The nearest village to the start of its shortest mapped route is Štôla.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Štôla",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 14,
+      "ascentM": 1100,
+      "typicalHours": "4.5-6",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,090 m over 6.9 km from the road end near Štôla to the summit; the last 550 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1979,16 +2243,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Štôla",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=K%C3%B4pky%20mountain"
+        "label": "Wikipedia (Slovak)",
+        "url": "https://sk.wikipedia.org/wiki/K%C3%B4pky"
       },
       {
         "label": "OpenStreetMap peak",
@@ -2001,6 +2265,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Štôla, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -2014,16 +2284,16 @@
     "lat": 49.16385,
     "lon": 20.0218067,
     "region": "Western Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Ostrá is a 2,351 m peak in the Western Tatras, with about 100 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 350 m are pathless, rough ground.",
+    "summary": "Ostrá is a 2,351 m peak in the Western Tatras, with about 100 m of prominence. The nearest village to the start of its shortest mapped route is Štôla.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Furkota lift station",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 7.7,
+      "ascentM": 660,
+      "typicalHours": "2.5-3.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 510 m over 3.9 km from Furkota lift station to the summit; the last 350 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -2044,16 +2314,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Štôla",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Ostr%C3%A1%20mountain"
+        "label": "Wikipedia (Slovak)",
+        "url": "https://sk.wikipedia.org/wiki/Ostr%C3%A1_(vrch_vo_Vysok%C3%BDch_Tatr%C3%A1ch)"
       },
       {
         "label": "OpenStreetMap peak",
@@ -2066,6 +2336,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Furkota lift station, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -2079,19 +2355,20 @@
     "lat": 49.2194211,
     "lon": 20.0093063,
     "region": "Western Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Svinica is a 2,302 m peak in the Western Tatras, with about 385 m of prominence.",
+    "difficulty": "serious",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T5 (demanding alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Svinica is a 2,302 m peak in the Western Tatras, with about 385 m of prominence. The nearest village to the start of its shortest mapped route is Zakopane.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Kolej krzesełkowa Gąsienicowa lift station",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 5.9,
+      "ascentM": 570,
+      "typicalHours": "2-3",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 360 m over 2.9 km from Kolej krzesełkowa Gąsienicowa lift station to the summit. Return the same way. Camptocamp lists 1 route on this summit; the easiest is \"En passant par Kasprowy Wierch\" (1,500 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
+        "Via ferrata set (harness, lanyard with energy absorbers) and helmet",
         "Sturdy mountain boots with a good grip",
         "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
         "Hiking map at 1:25,000 (e.g. VKÚ Harmanec or Shocart) or a map app with offline maps",
@@ -2109,16 +2386,17 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Zakopane",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Svinica%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/%C5%9Awinica"
       },
       {
         "label": "OpenStreetMap peak",
@@ -2127,12 +2405,23 @@
       {
         "label": "Mountain forecast (SHMÚ mountain forecast)",
         "url": "https://www.shmu.sk/sk/?page=1&id=meteo_hory"
+      },
+      {
+        "label": "Routes on Camptocamp (1)",
+        "url": "https://www.camptocamp.org/waypoints/39689"
       }
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Kolej krzesełkowa Gąsienicowa lift station, out and back",
     "gearNeeded": [
-      "helmet"
+      "helmet",
+      "viaFerrata"
     ]
   },
   {
@@ -2144,16 +2433,16 @@
     "lat": 49.1535074,
     "lon": 20.1017938,
     "region": "High Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Tupá is a 2,284 m peak in the High Tatras, with about 104 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Tupá is a 2,284 m peak in the High Tatras, with about 104 m of prominence. The nearest village to the start of its shortest mapped route is Vysoké Tatry.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Vysoké Tatry",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 14,
+      "ascentM": 850,
+      "typicalHours": "4-5.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 620 m over 7 km from the road end near Vysoké Tatry to the summit; the last 300 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -2174,16 +2463,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Vysoké Tatry",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Tup%C3%A1%20mountain"
+        "label": "Wikipedia (Slovak)",
+        "url": "https://sk.wikipedia.org/wiki/Tup%C3%A1_(vrch_vo_Vysok%C3%BDch_Tatr%C3%A1ch)"
       },
       {
         "label": "OpenStreetMap peak",
@@ -2196,6 +2485,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Vysoké Tatry, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -2209,16 +2504,16 @@
     "lat": 49.2123715,
     "lon": 20.2044079,
     "region": "High Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Malý Kolový štít is a 2,276 m peak in the High Tatras, with about 122 m of prominence.",
+    "difficulty": "serious",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Malý Kolový štít is a 2,276 m peak in the High Tatras, with about 122 m of prominence. The nearest village to the start of its shortest mapped route is Vysoké Tatry.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Skalnaté pleso lift station",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 16,
+      "ascentM": 1700,
+      "typicalHours": "6-8",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 520 m over 8 km from Skalnaté pleso lift station to the summit; the last 100 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -2239,12 +2534,13 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Vysoké Tatry",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -2261,6 +2557,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Skalnaté pleso lift station, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -2274,16 +2576,16 @@
     "lat": 49.1663872,
     "lon": 20.0000426,
     "region": "Western Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Veža nad Kotlinami is a 2,254 m peak in the Western Tatras, with about 107 m of prominence.",
+    "difficulty": "serious",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Veža nad Kotlinami is a 2,254 m peak in the Western Tatras, with about 107 m of prominence. The nearest village to the start of its shortest mapped route is Važec.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Cesta slobody, near Važec",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 13,
+      "ascentM": 1670,
+      "typicalHours": "5.5-7",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,120 m over 6.3 km from Cesta slobody, near Važec to the summit; the last 400 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -2304,12 +2606,13 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Važec",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -2326,6 +2629,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Cesta slobody, near Važec, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -2339,16 +2648,16 @@
     "lat": 49.1886176,
     "lon": 19.8425872,
     "region": "Western Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Bystrá is a 2,248 m peak in the Western Tatras, with about 563 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Marked trail (T2) through the Bystrá valley; the highest peak of the Western Tatras.",
+    "summary": "Bystrá is the highest summit of the Western Tatras.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Pribylina (Podbanské), via the Bystrá valley",
+      "parking": "Podbanské",
+      "distanceKm": 16,
+      "ascentM": 1440,
+      "typicalHours": "6-7",
+      "description": "From Podbanské follow the Bystrá valley to the lakes and climb to the summit."
     },
     "gear": {
       "summer": [
@@ -2367,18 +2676,18 @@
       "Jun",
       "Jul",
       "Aug",
-      "Sep"
+      "Sep",
+      "Oct"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "16 June to 31 October.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Long day"
     ],
-    "nearestTown": "",
+    "nearestTown": "Pribylina",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Bystr%C3%A1%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bystr%C3%A1_(mountain)"
       },
       {
         "label": "OpenStreetMap peak",
@@ -2389,8 +2698,13 @@
         "url": "https://www.shmu.sk/sk/?page=1&id=meteo_hory"
       }
     ],
-    "contentSource": "generated",
+    "contentSource": "ai-drafted",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Kościelisko, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -2404,16 +2718,16 @@
     "lat": 49.2196942,
     "lon": 20.2081025,
     "region": "High Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Jahňací štít is a 2,229 m peak in the High Tatras, with about 173 m of prominence.",
+    "difficulty": "serious",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Jahňací štít is a 2,229 m peak in the High Tatras, with about 173 m of prominence. The nearest village to the start of its shortest mapped route is Vysoké Tatry.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Skalnaté pleso lift station",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 16,
+      "ascentM": 1640,
+      "typicalHours": "6-7.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 470 m over 7.8 km from Skalnaté pleso lift station to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -2434,16 +2748,17 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Vysoké Tatry",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Jah%C5%88ac%C3%AD%20%C5%A1t%C3%ADt%20mountain"
+        "label": "Wikipedia (Slovak)",
+        "url": "https://sk.wikipedia.org/wiki/Jah%C5%88ac%C3%AD_%C5%A1t%C3%ADt"
       },
       {
         "label": "OpenStreetMap peak",
@@ -2456,6 +2771,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Skalnaté pleso lift station, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -2469,16 +2790,16 @@
     "lat": 49.2090171,
     "lon": 20.1371475,
     "region": "High Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Široká is a 2,210 m peak in the High Tatras, with about 191 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Široká is a 2,210 m peak in the High Tatras, with about 191 m of prominence. The nearest village to the start of its shortest mapped route is Tatranská Javorina.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Tatranská Javorina",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 18,
+      "ascentM": 1280,
+      "typicalHours": "5.5-7.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,180 m over 9 km from the road end near Tatranská Javorina to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -2499,16 +2820,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Tatranská Javorina",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=%C5%A0irok%C3%A1%20mountain"
+        "label": "Wikipedia (Slovak)",
+        "url": "https://sk.wikipedia.org/wiki/%C5%A0irok%C3%A1_(vrch_vo_Vysok%C3%BDch_Tatr%C3%A1ch)"
       },
       {
         "label": "OpenStreetMap peak",
@@ -2521,6 +2842,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Tatranská Javorina, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -2534,16 +2861,16 @@
     "lat": 49.1932511,
     "lon": 19.8012755,
     "region": "Western Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Jakubina is a 2,194 m peak in the Western Tatras, with about 282 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "The paths on this route have no SAC grade in OpenStreetMap, so the difficulty is uncertain: treat it as demanding.",
+    "summary": "Jakubina is a 2,194 m peak in the Western Tatras, with about 282 m of prominence. The nearest village to the start of its shortest mapped route is Pribylina.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Pribylina",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 15,
+      "ascentM": 1420,
+      "typicalHours": "5.5-7",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,280 m over 7.7 km from the road end near Pribylina to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -2564,16 +2891,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Pribylina",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Jakubina%20mountain"
+        "label": "Wikipedia (Slovak)",
+        "url": "https://sk.wikipedia.org/wiki/Jakubina"
       },
       {
         "label": "OpenStreetMap peak",
@@ -2586,6 +2913,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Pribylina, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -2599,16 +2932,16 @@
     "lat": 49.1735213,
     "lon": 19.7408265,
     "region": "Western Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Baranec is a 2,182 m peak in the Western Tatras, with about 377 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Baranec is a 2,182 m peak in the Western Tatras, with about 377 m of prominence. The nearest village to the start of its shortest mapped route is Konská.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Konská",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 11,
+      "ascentM": 1330,
+      "typicalHours": "4.5-5.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,290 m over 5.4 km from the road end near Konská to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -2629,16 +2962,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Konská",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Baranec%20mountain"
+        "label": "Wikipedia (Slovak)",
+        "url": "https://sk.wikipedia.org/wiki/Baranec_(vrch_v_Z%C3%A1padn%C3%BDch_Tatr%C3%A1ch)"
       },
       {
         "label": "OpenStreetMap peak",
@@ -2651,6 +2984,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Konská, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -2664,16 +3003,16 @@
     "lat": 49.1980554,
     "lon": 19.7103471,
     "region": "Western Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Baníkov is a 2,178 m peak in the Western Tatras, with about 272 m of prominence.",
+    "difficulty": "serious",
+    "difficultyReason": "The easiest route listed on Camptocamp, \"Du Sivý vrch au Blyšť par les crêtes\", is graded T4 on the SAC hiking scale: an alpine route with scrambling.",
+    "summary": "Baníkov is a 2,178 m peak in the Western Tatras, with about 272 m of prominence. The nearest village to the start of its shortest mapped route is Zuberec.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Zuberec",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 8.8,
+      "ascentM": 1000,
+      "typicalHours": "3.5-4.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 980 m over 4.4 km from the road end near Zuberec to the summit. Return the same way. Camptocamp lists 1 route on this summit; the easiest is \"Du Sivý vrch au Blyšť par les crêtes\" (T4). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -2694,16 +3033,17 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Zuberec",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Ban%C3%ADkov%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ban%C3%ADkov"
       },
       {
         "label": "OpenStreetMap peak",
@@ -2712,10 +3052,20 @@
       {
         "label": "Mountain forecast (SHMÚ mountain forecast)",
         "url": "https://www.shmu.sk/sk/?page=1&id=meteo_hory"
+      },
+      {
+        "label": "Routes on Camptocamp (1)",
+        "url": "https://www.camptocamp.org/waypoints/182898"
       }
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Zuberec, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -2729,16 +3079,16 @@
     "lat": 49.1995255,
     "lon": 19.8198353,
     "region": "Western Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Klin is a 2,176 m peak in the Western Tatras, with about 239 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "summary": "Klin is a 2,176 m peak in the Western Tatras, with about 239 m of prominence. The nearest village to the start of its shortest mapped route is Kościelisko.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Kościelisko",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 14,
+      "ascentM": 1370,
+      "typicalHours": "5-6.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,070 m over 7 km from the road end near Kościelisko to the summit. Return the same way. Camptocamp lists 3 routes on this summit; the easiest is \"Du Sivý vrch au Blyšť par les crêtes\" (T4). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -2759,16 +3109,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Kościelisko",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Klin%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Klin_(mountain)"
       },
       {
         "label": "OpenStreetMap peak",
@@ -2777,10 +3127,20 @@
       {
         "label": "Mountain forecast (SHMÚ mountain forecast)",
         "url": "https://www.shmu.sk/sk/?page=1&id=meteo_hory"
+      },
+      {
+        "label": "Routes on Camptocamp (3)",
+        "url": "https://www.camptocamp.org/waypoints/272468"
       }
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Kościelisko, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -2794,16 +3154,16 @@
     "lat": 49.1934157,
     "lon": 20.1026067,
     "region": "High Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Mlynár is a 2,170 m peak in the High Tatras, with about 183 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 950 m are pathless, rough ground.",
+    "summary": "Mlynár is a 2,170 m peak in the High Tatras, with about 183 m of prominence. The nearest village to the start of its shortest mapped route is Tatranská Javorina.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Łysa Polana",
+      "parking": "Łysa Polana",
+      "distanceKm": 19,
+      "ascentM": 1220,
+      "typicalHours": "6-7.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,190 m over 9.5 km from Łysa Polana to the summit; the last 950 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -2824,16 +3184,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Tatranská Javorina",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Mlyn%C3%A1r%20mountain"
+        "label": "Wikipedia (Slovak)",
+        "url": "https://sk.wikipedia.org/wiki/Mlyn%C3%A1r_(vrch)"
       },
       {
         "label": "OpenStreetMap peak",
@@ -2846,6 +3206,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Łysa Polana, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -2859,16 +3225,16 @@
     "lat": 49.2014218,
     "lon": 19.7026587,
     "region": "Western Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Pachoľa is a 2,167 m peak in the Western Tatras, with about 130 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "summary": "Pachoľa is a 2,167 m peak in the Western Tatras, with about 130 m of prominence. The nearest village to the start of its shortest mapped route is Zuberec.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Zuberec",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 8.6,
+      "ascentM": 1030,
+      "typicalHours": "3.5-4.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 970 m over 4.3 km from the road end near Zuberec to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -2889,16 +3255,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Zuberec",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pacho%C4%BEa%20mountain"
+        "label": "Wikipedia (Slovak)",
+        "url": "https://sk.wikipedia.org/wiki/Pacho%C4%BEa"
       },
       {
         "label": "OpenStreetMap peak",
@@ -2907,10 +3273,20 @@
       {
         "label": "Mountain forecast (SHMÚ mountain forecast)",
         "url": "https://www.shmu.sk/sk/?page=1&id=meteo_hory"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1392090"
       }
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Zuberec, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -2924,16 +3300,16 @@
     "lat": 49.2001232,
     "lon": 19.722981,
     "region": "Western Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Hrubá kopa is a 2,166 m peak in the Western Tatras, with about 110 m of prominence.",
+    "difficulty": "serious",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Hrubá kopa is a 2,166 m peak in the Western Tatras, with about 110 m of prominence. The nearest village to the start of its shortest mapped route is Zuberec.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Zuberec",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 9.1,
+      "ascentM": 1130,
+      "typicalHours": "3.5-5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 970 m over 4.6 km from the road end near Zuberec to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -2954,16 +3330,17 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Zuberec",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Hrub%C3%A1%20kopa%20mountain"
+        "label": "Wikipedia (Slovak)",
+        "url": "https://sk.wikipedia.org/wiki/Hrub%C3%A1_kopa"
       },
       {
         "label": "OpenStreetMap peak",
@@ -2976,6 +3353,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Zuberec, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -2989,16 +3372,16 @@
     "lat": 49.1785822,
     "lon": 19.8306649,
     "region": "Western Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Nižná Bystrá is a 2,162 m peak in the Western Tatras, with about 155 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 1,000 m are pathless, rough ground.",
+    "summary": "Nižná Bystrá is a 2,162 m peak in the Western Tatras, with about 155 m of prominence. The nearest village to the start of its shortest mapped route is Liptovská Kokava.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "537, near Liptovská Kokava",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 18,
+      "ascentM": 1500,
+      "typicalHours": "6-8",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,310 m over 8.8 km from 537, near Liptovská Kokava to the summit; the last 1,000 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -3019,16 +3402,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Liptovská Kokava",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Ni%C5%BEn%C3%A1%20Bystr%C3%A1%20mountain"
+        "label": "Wikipedia (Slovak)",
+        "url": "https://sk.wikipedia.org/wiki/Ni%C5%BEn%C3%A1_Bystr%C3%A1"
       },
       {
         "label": "OpenStreetMap peak",
@@ -3041,6 +3424,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from 537, near Liptovská Kokava, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -3054,16 +3443,16 @@
     "lat": 49.2484692,
     "lon": 20.1976871,
     "region": "High Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Havran is a 2,152 m peak in the High Tatras, with about 396 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 700 m are pathless, rough ground.",
+    "summary": "Havran is a 2,152 m peak in the High Tatras, with about 396 m of prominence. The nearest village to the start of its shortest mapped route is Tatranská Javorina.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Cesta slobody, near Tatranská Javorina",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 9.3,
+      "ascentM": 1120,
+      "typicalHours": "3.5-5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,070 m over 4.6 km from Cesta slobody, near Tatranská Javorina to the summit; the last 700 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -3084,16 +3473,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Tatranská Javorina",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Havran%20mountain"
+        "label": "Wikipedia (Slovak)",
+        "url": "https://sk.wikipedia.org/wiki/Havran_(vrch_v_Tatr%C3%A1ch)"
       },
       {
         "label": "OpenStreetMap peak",
@@ -3106,6 +3495,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Cesta slobody, near Tatranská Javorina, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -3119,16 +3514,16 @@
     "lat": 49.2448029,
     "lon": 20.2070795,
     "region": "High Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Ždiarska vidla is a 2,142 m peak in the High Tatras, with about 185 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 650 m are pathless, rough ground.",
+    "summary": "Ždiarska vidla is a 2,142 m peak in the High Tatras, with about 185 m of prominence. The nearest village to the start of its shortest mapped route is Ždiar.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Ždiar",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 13,
+      "ascentM": 1570,
+      "typicalHours": "5.5-7",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,220 m over 6.6 km from the road end near Ždiar to the summit; the last 650 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -3149,16 +3544,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Ždiar",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=%C5%BDdiarska%20vidla%20mountain"
+        "label": "Wikipedia (Slovak)",
+        "url": "https://sk.wikipedia.org/wiki/%C5%BDdiarska_vidla"
       },
       {
         "label": "OpenStreetMap peak",
@@ -3171,6 +3566,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Ždiar, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -3184,16 +3585,16 @@
     "lat": 49.2037994,
     "lon": 20.1357662,
     "region": "High Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "štít Nad Zeleným is a 2,130 m peak in the High Tatras, with about 110 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 300 m are pathless, rough ground.",
+    "summary": "štít Nad Zeleným is a 2,130 m peak in the High Tatras, with about 110 m of prominence. The nearest village to the start of its shortest mapped route is Tatranská Javorina.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Tatranská Javorina",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 18,
+      "ascentM": 1250,
+      "typicalHours": "5.5-7.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,100 m over 9.1 km from the road end near Tatranská Javorina to the summit; the last 300 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -3214,12 +3615,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Tatranská Javorina",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -3236,6 +3637,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Tatranská Javorina, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -3249,16 +3656,16 @@
     "lat": 49.1953437,
     "lon": 19.8705692,
     "region": "Western Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Veľká Kamenistá is a 2,127 m peak in the Western Tatras, with about 349 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Veľká Kamenistá is a 2,127 m peak in the Western Tatras, with about 349 m of prominence. The nearest village to the start of its shortest mapped route is Liptovská Kokava.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Liptovská Kokava",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 18,
+      "ascentM": 1200,
+      "typicalHours": "5.5-7.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,170 m over 8.9 km from the road end near Liptovská Kokava to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -3279,16 +3686,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Liptovská Kokava",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Ve%C4%BEk%C3%A1%20Kamenist%C3%A1%20mountain"
+        "label": "Wikipedia (Slovak)",
+        "url": "https://sk.wikipedia.org/wiki/Ve%C4%BEk%C3%A1_Kamenist%C3%A1"
       },
       {
         "label": "OpenStreetMap peak",
@@ -3301,6 +3708,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Liptovská Kokava, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -3314,16 +3727,16 @@
     "lat": 49.1971207,
     "lon": 19.748123,
     "region": "Western Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Plačlivé is a 2,125 m peak in the Western Tatras, with about 177 m of prominence.",
+    "difficulty": "serious",
+    "difficultyReason": "The easiest route listed on Camptocamp, \"Du Sivý vrch au Blyšť par les crêtes\", is graded T4 on the SAC hiking scale: an alpine route with scrambling.",
+    "summary": "Plačlivé is a 2,125 m peak in the Western Tatras, with about 177 m of prominence. The nearest village to the start of its shortest mapped route is Zuberec.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Zuberec",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 11,
+      "ascentM": 1400,
+      "typicalHours": "4.5-6",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 930 m over 5.5 km from the road end near Zuberec to the summit. Return the same way. Camptocamp lists 1 route on this summit; the easiest is \"Du Sivý vrch au Blyšť par les crêtes\" (T4). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -3344,16 +3757,17 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Zuberec",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pla%C4%8Dliv%C3%A9%20mountain"
+        "label": "Wikipedia (Slovak)",
+        "url": "https://sk.wikipedia.org/wiki/Pla%C4%8Dliv%C3%A9"
       },
       {
         "label": "OpenStreetMap peak",
@@ -3362,10 +3776,20 @@
       {
         "label": "Mountain forecast (SHMÚ mountain forecast)",
         "url": "https://www.shmu.sk/sk/?page=1&id=meteo_hory"
+      },
+      {
+        "label": "Routes on Camptocamp (1)",
+        "url": "https://www.camptocamp.org/waypoints/182900"
       }
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Zuberec, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -3379,16 +3803,16 @@
     "lat": 49.2316647,
     "lon": 19.9094918,
     "region": "Western Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Kresanica is a 2,122 m peak in the Western Tatras, with about 346 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Kresanica is a 2,122 m peak in the Western Tatras, with about 346 m of prominence. The nearest village to the start of its shortest mapped route is Kościelisko.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Parking TPN Dolina Kościeliska - Kiry",
+      "parking": "Parking TPN Dolina Kościeliska - Kiry",
+      "distanceKm": 14,
+      "ascentM": 1350,
+      "typicalHours": "5-6.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,200 m over 6.8 km from Parking TPN Dolina Kościeliska - Kiry to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -3409,16 +3833,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Kościelisko",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Kresanica%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Krzesanica"
       },
       {
         "label": "OpenStreetMap peak",
@@ -3431,6 +3855,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Parking TPN Dolina Kościeliska - Kiry, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -3444,16 +3874,16 @@
     "lat": 49.2002302,
     "lon": 19.757448,
     "region": "Western Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Ostrý Roháč is a 2,088 m peak in the Western Tatras, with about 160 m of prominence.",
+    "difficulty": "serious",
+    "difficultyReason": "The easiest route listed on Camptocamp, \"Du Sivý vrch au Blyšť par les crêtes\", is graded T4 on the SAC hiking scale: an alpine route with scrambling.",
+    "summary": "Ostrý Roháč is a 2,088 m peak in the Western Tatras, with about 160 m of prominence. The nearest village to the start of its shortest mapped route is Zuberec.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Zuberec",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 12,
+      "ascentM": 1170,
+      "typicalHours": "4.5-6",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 900 m over 6.2 km from the road end near Zuberec to the summit. Return the same way. Camptocamp lists 1 route on this summit; the easiest is \"Du Sivý vrch au Blyšť par les crêtes\" (T4). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -3474,16 +3904,17 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Zuberec",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Ostr%C3%BD%20Roh%C3%A1%C4%8D%20mountain"
+        "label": "Wikipedia (Slovak)",
+        "url": "https://sk.wikipedia.org/wiki/Ostr%C3%BD_Roh%C3%A1%C4%8D"
       },
       {
         "label": "OpenStreetMap peak",
@@ -3492,10 +3923,20 @@
       {
         "label": "Mountain forecast (SHMÚ mountain forecast)",
         "url": "https://www.shmu.sk/sk/?page=1&id=meteo_hory"
+      },
+      {
+        "label": "Routes on Camptocamp (1)",
+        "url": "https://www.camptocamp.org/waypoints/182922"
       }
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Zuberec, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -3509,16 +3950,16 @@
     "lat": 49.1686926,
     "lon": 19.9965561,
     "region": "Western Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Prostredná krivánska veža is a 2,084 m peak in the Western Tatras, with about 113 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Prostredná krivánska veža is a 2,084 m peak in the Western Tatras, with about 113 m of prominence. The nearest village to the start of its shortest mapped route is Važec.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Cesta slobody, near Važec",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 15,
+      "ascentM": 2080,
+      "typicalHours": "6.5-8.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 950 m over 7.6 km from Cesta slobody, near Važec to the summit; the last 200 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -3539,12 +3980,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Važec",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -3561,6 +4002,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Cesta slobody, near Važec, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -3574,16 +4021,16 @@
     "lat": 49.1825778,
     "lon": 19.7479755,
     "region": "Western Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Smrek is a 2,074 m peak in the Western Tatras, with about 117 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "summary": "Smrek is a 2,074 m peak in the Western Tatras, with about 117 m of prominence. The nearest village to the start of its shortest mapped route is Konská.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Konská",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 13,
+      "ascentM": 1670,
+      "typicalHours": "5.5-7",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,190 m over 6.7 km from the road end near Konská to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -3604,16 +4051,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Konská",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Smrek%20mountain"
+        "label": "Wikipedia (Slovak)",
+        "url": "https://sk.wikipedia.org/wiki/Smrek_(vrch_v_Z%C3%A1padn%C3%BDch_Tatr%C3%A1ch)"
       },
       {
         "label": "OpenStreetMap peak",
@@ -3626,6 +4073,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Konská, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -3639,16 +4092,16 @@
     "lat": 49.2041744,
     "lon": 19.8839454,
     "region": "Western Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Smrečiny is a 2,068 m peak in the Western Tatras, with about 171 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Smrečiny is a 2,068 m peak in the Western Tatras, with about 171 m of prominence. The nearest village to the start of its shortest mapped route is Kościelisko.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Parking TPN Dolina Kościeliska - Kiry",
+      "parking": "Parking TPN Dolina Kościeliska - Kiry",
+      "distanceKm": 21,
+      "ascentM": 2350,
+      "typicalHours": "8-10.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,140 m over 10.7 km from Parking TPN Dolina Kościeliska - Kiry to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -3669,16 +4122,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Kościelisko",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Smre%C4%8Diny%20mountain"
+        "label": "Wikipedia (Slovak)",
+        "url": "https://sk.wikipedia.org/wiki/Smre%C4%8Diny_(vrch_v_Z%C3%A1padn%C3%BDch_Tatr%C3%A1ch)"
       },
       {
         "label": "OpenStreetMap peak",
@@ -3691,6 +4144,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Parking TPN Dolina Kościeliska - Kiry, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -3704,16 +4163,16 @@
     "lat": 49.2075694,
     "lon": 19.7631281,
     "region": "Western Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Volovec is a 2,064 m peak in the Western Tatras, with about 162 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Volovec is a 2,064 m peak in the Western Tatras, with about 162 m of prominence. The nearest village to the start of its shortest mapped route is Zuberec.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Zuberec",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 11,
+      "ascentM": 930,
+      "typicalHours": "3.5-4.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 870 m over 5.3 km from the road end near Zuberec to the summit. Return the same way. Camptocamp lists 1 route on this summit; the easiest is \"Du Sivý vrch au Blyšť par les crêtes\" (T4). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -3734,16 +4193,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Zuberec",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Volovec%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Volovec_(Tatra)"
       },
       {
         "label": "OpenStreetMap peak",
@@ -3752,10 +4211,20 @@
       {
         "label": "Mountain forecast (SHMÚ mountain forecast)",
         "url": "https://www.shmu.sk/sk/?page=1&id=meteo_hory"
+      },
+      {
+        "label": "Routes on Camptocamp (1)",
+        "url": "https://www.camptocamp.org/waypoints/182923"
       }
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Zuberec, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -3769,16 +4238,16 @@
     "lat": 49.2368435,
     "lon": 20.2203458,
     "region": "High Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Hlúpy is a 2,061 m peak in the High Tatras, with about 241 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Hlúpy is a 2,061 m peak in the High Tatras, with about 241 m of prominence. The nearest village to the start of its shortest mapped route is Ždiar.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Ždiar",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 13,
+      "ascentM": 1410,
+      "typicalHours": "5-6.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,140 m over 6.3 km from the road end near Ždiar to the summit; the last 250 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -3799,16 +4268,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Ždiar",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Hl%C3%BApy%20mountain"
+        "label": "Wikipedia (Slovak)",
+        "url": "https://sk.wikipedia.org/wiki/Hl%C3%BApy_(vrch_v_Tatr%C3%A1ch)"
       },
       {
         "label": "OpenStreetMap peak",
@@ -3821,6 +4290,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Ždiar, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -3834,16 +4309,16 @@
     "lat": 49.2006483,
     "lon": 19.9738804,
     "region": "Western Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Veľká kopa is a 2,052 m peak in the Western Tatras, with about 184 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "The paths on this route have no SAC grade in OpenStreetMap, so the difficulty is uncertain: treat it as demanding.",
+    "summary": "Veľká kopa is a 2,052 m peak in the Western Tatras, with about 184 m of prominence. The nearest village to the start of its shortest mapped route is Zakopane.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Cesta slobody, near Zakopane",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 21,
+      "ascentM": 1250,
+      "typicalHours": "6-8",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 920 m over 10.3 km from Cesta slobody, near Zakopane to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -3864,16 +4339,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Zakopane",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Ve%C4%BEk%C3%A1%20kopa%20mountain"
+        "label": "Wikipedia (Slovak)",
+        "url": "https://sk.wikipedia.org/wiki/Ve%C4%BEk%C3%A1_kopa_(vrch_v_Z%C3%A1padn%C3%BDch_Tatr%C3%A1ch;_2052_m)"
       },
       {
         "label": "OpenStreetMap peak",
@@ -3886,6 +4361,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Cesta slobody, near Zakopane, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -3899,16 +4380,16 @@
     "lat": 49.2136376,
     "lon": 19.6861653,
     "region": "Western Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Salatín is a 2,048 m peak in the Western Tatras, with about 181 m of prominence.",
+    "difficulty": "serious",
+    "difficultyReason": "The easiest route listed on Camptocamp, \"Du Sivý vrch au Blyšť par les crêtes\", is graded T4 on the SAC hiking scale: an alpine route with scrambling.",
+    "summary": "Salatín is a 2,048 m peak in the Western Tatras, with about 181 m of prominence. The nearest village to the start of its shortest mapped route is Zuberec.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Sedačka Leitner CD6 lift station",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 7.2,
+      "ascentM": 800,
+      "typicalHours": "3-3.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 550 m over 3.6 km from Sedačka Leitner CD6 lift station to the summit. Return the same way. Camptocamp lists 2 routes on this summit; the easiest is \"Du Sivý vrch au Blyšť par les crêtes\" (T4). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -3929,16 +4410,17 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "",
+    "nearestTown": "Zuberec",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Salat%C3%ADn%20mountain"
+        "label": "Wikipedia (Slovak)",
+        "url": "https://sk.wikipedia.org/wiki/Salat%C3%ADn_(Roh%C3%A1%C4%8De)"
       },
       {
         "label": "OpenStreetMap peak",
@@ -3947,10 +4429,20 @@
       {
         "label": "Mountain forecast (SHMÚ mountain forecast)",
         "url": "https://www.shmu.sk/sk/?page=1&id=meteo_hory"
+      },
+      {
+        "label": "Routes on Camptocamp (2)",
+        "url": "https://www.camptocamp.org/waypoints/182895"
       }
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Sedačka Leitner CD6 lift station, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -3964,16 +4456,16 @@
     "lat": 48.9363995,
     "lon": 19.6402664,
     "region": "Low Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Ďumbier is a 2,046 m peak in the Low Tatras, with about 1,178 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Marked trail (T2) along the Low Tatras ridge from Chopok, or from Trangoška via Štefánikova chata.",
+    "summary": "Ďumbier is the highest peak of the Low Tatras in central Slovakia.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Trangoška (Bystrá dolina), via Štefánikova chata, or Chopok cable car",
+      "parking": "Trangoška",
+      "distanceKm": 7.9,
+      "ascentM": 630,
+      "typicalHours": "5-6",
+      "description": "From Trangoška climb to Štefánikova chata and the summit ridge. The ridge walk from Chopok is a popular alternative."
     },
     "gear": {
       "summer": [
@@ -3992,18 +4484,18 @@
       "Jun",
       "Jul",
       "Aug",
-      "Sep"
+      "Sep",
+      "Oct"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "June to October.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Open ridge exposed to storms and wind"
     ],
-    "nearestTown": "",
+    "nearestTown": "Brezno",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=%C4%8Eumbier%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/%C4%8Eumbier"
       },
       {
         "label": "OpenStreetMap peak",
@@ -4012,10 +4504,19 @@
       {
         "label": "Mountain forecast (SHMÚ mountain forecast)",
         "url": "https://www.shmu.sk/sk/?page=1&id=meteo_hory"
+      },
+      {
+        "label": "Routes on Camptocamp (1)",
+        "url": "https://www.camptocamp.org/waypoints/182980"
       }
     ],
-    "contentSource": "generated",
+    "contentSource": "ai-drafted",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Kosodrevina lift station, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -4029,16 +4530,16 @@
     "lat": 49.1815233,
     "lon": 19.9608864,
     "region": "Western Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Krížna is a 2,039 m peak in the Western Tatras, with about 130 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 300 m are pathless, rough ground.",
+    "summary": "Krížna is a 2,039 m peak in the Western Tatras, with about 130 m of prominence. The nearest village to the start of its shortest mapped route is Važec.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Cesta slobody, near Važec",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 17,
+      "ascentM": 1560,
+      "typicalHours": "6-7.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 910 m over 8.3 km from Cesta slobody, near Važec to the summit; the last 300 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -4059,16 +4560,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Važec",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Kr%C3%AD%C5%BEna%20mountain"
+        "label": "Wikipedia (Slovak)",
+        "url": "https://sk.wikipedia.org/wiki/Kr%C3%AD%C5%BEna_(vrch_v_Z%C3%A1padn%C3%BDch_Tatr%C3%A1ch)"
       },
       {
         "label": "OpenStreetMap peak",
@@ -4077,10 +4578,20 @@
       {
         "label": "Mountain forecast (SHMÚ mountain forecast)",
         "url": "https://www.shmu.sk/sk/?page=1&id=meteo_hory"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1427639"
       }
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Cesta slobody, near Važec, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -4094,16 +4605,16 @@
     "lat": 48.9430096,
     "lon": 19.5927162,
     "region": "Low Tatras",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Chopok is a 2,024 m peak in the Low Tatras, with about 270 m of prominence.",
+    "difficulty": "easy",
+    "difficultyReason": "The Jasná cable car reaches the summit area; the path is short and easy (T1-T2).",
+    "summary": "Chopok is the Low Tatras summit above the Jasná ski resort, reached by cable car from both sides of the range.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Jasná (Záhradky or Krupová cable cars), or Srdiečko from the south",
+      "parking": "Jasná or Srdiečko",
+      "distanceKm": 3.5,
+      "ascentM": 400,
+      "typicalHours": "The cable car takes about 20 minutes",
+      "description": "Take the cable car to Chopok and walk the last few minutes to the summit; longer walks follow the ridge to Ďumbier."
     },
     "gear": {
       "summer": [
@@ -4122,18 +4633,18 @@
       "Jun",
       "Jul",
       "Aug",
-      "Sep"
+      "Sep",
+      "Oct"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "June to October for walking.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Wind and fog on the ridge"
     ],
-    "nearestTown": "",
+    "nearestTown": "Demänovská Dolina",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Chopok%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chopok"
       },
       {
         "label": "OpenStreetMap peak",
@@ -4144,8 +4655,13 @@
         "url": "https://www.shmu.sk/sk/?page=1&id=meteo_hory"
       }
     ],
-    "contentSource": "generated",
+    "contentSource": "ai-drafted",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Luková lift station, out and back",
     "gearNeeded": [
       "helmet"
     ]

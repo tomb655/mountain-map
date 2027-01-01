@@ -832,7 +832,7 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 2,000 m with at least 100 m prominence in the Bavarian Alps, computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Border summits on the Austrian frontier (Zugspitze, Mädelegabel) are included.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 3
+    "borderToleranceKm": 5
   },
   {
     "iso": "LI",
@@ -895,7 +895,7 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 2,000 m with at least 100 m prominence (the High, Western and Low Tatras), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Peaks are split from Poland using OpenStreetMap's national border; summits on the border (Rysy) appear in both.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 1.5
+    "borderToleranceKm": 3
   },
   {
     "iso": "PL",
@@ -924,6 +924,208 @@
     },
     "notes": "Named OpenStreetMap peaks of at least 1,800 m (to include Giewont and Kasprowy Wierch) with at least 100 m prominence in the Polish Tatras, computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Peaks are split from Slovakia using OpenStreetMap's national border; summits on the border (Rysy) appear in both.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
-    "borderToleranceKm": 1.5
+    "borderToleranceKm": 3
+  },
+  {
+    "iso": "SE",
+    "name": "Sweden",
+    "minHeightFt": null,
+    "minHeightM": 1500,
+    "minProminenceM": 150,
+    "source": "overpass",
+    "sourceOptions": {
+      "prominence": "dem",
+      "demResolution": 90,
+      "nameTags": [
+        "name:sv",
+        "name"
+      ],
+      "regions": [
+        {
+          "name": "Kebnekaise massif",
+          "minLat": 67.8,
+          "maxLat": 68.05,
+          "minLon": 18.2,
+          "maxLon": 18.9
+        },
+        {
+          "name": "Sarek and Padjelanta",
+          "minLat": 66.9,
+          "maxLat": 67.6,
+          "minLon": 16.5,
+          "maxLon": 18.3
+        },
+        {
+          "name": "Abisko and the far north",
+          "minLat": 68.0
+        },
+        {
+          "name": "Jämtland and Härjedalen",
+          "maxLat": 64.5
+        },
+        {
+          "name": "Swedish Lapland"
+        }
+      ],
+      "wikiFallback": "sv"
+    },
+    "notes": "Named OpenStreetMap peaks of at least 1,500 m with at least 150 m prominence in the Scandinavian mountains (Kebnekaise, Sarek, Jämtland), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
+    "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
+    "borderToleranceKm": 3
+  },
+  {
+    "iso": "BG",
+    "name": "Bulgaria",
+    "minHeightFt": null,
+    "minHeightM": 2000,
+    "minProminenceM": 150,
+    "source": "overpass",
+    "sourceOptions": {
+      "prominence": "dem",
+      "demResolution": 90,
+      "nameTags": [
+        "name:bg",
+        "name:en",
+        "name"
+      ],
+      "regions": [
+        {
+          "name": "Vitosha",
+          "minLat": 42.5,
+          "maxLat": 42.65,
+          "minLon": 23.1,
+          "maxLon": 23.4
+        },
+        {
+          "name": "Pirin",
+          "maxLat": 41.9,
+          "minLon": 23.2,
+          "maxLon": 23.75
+        },
+        {
+          "name": "Rila",
+          "minLat": 41.9,
+          "maxLat": 42.35,
+          "maxLon": 23.9
+        },
+        {
+          "name": "Balkan Mountains (Stara Planina)",
+          "minLat": 42.5
+        },
+        {
+          "name": "Rhodopes",
+          "maxLat": 42.0
+        },
+        {
+          "name": "Bulgarian mountains"
+        }
+      ],
+      "wikiFallback": "bg"
+    },
+    "notes": "Named OpenStreetMap peaks of at least 2,000 m with at least 150 m prominence (Rila, Pirin, Stara Planina, Rhodopes and Vitosha), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
+    "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
+    "borderToleranceKm": 3
+  },
+  {
+    "iso": "GR",
+    "name": "Greece",
+    "minHeightFt": null,
+    "minHeightM": 2000,
+    "minProminenceM": 150,
+    "source": "overpass",
+    "sourceOptions": {
+      "prominence": "dem",
+      "demResolution": 90,
+      "nameTags": [
+        "name:en",
+        "name",
+        "name:el"
+      ],
+      "regions": [
+        {
+          "name": "Crete",
+          "maxLat": 35.8
+        },
+        {
+          "name": "Peloponnese",
+          "maxLat": 38.3,
+          "maxLon": 23.3
+        },
+        {
+          "name": "Mount Olympus",
+          "minLat": 40.0,
+          "maxLat": 40.2,
+          "minLon": 22.2,
+          "maxLon": 22.5
+        },
+        {
+          "name": "Pindus",
+          "minLon": 20.5,
+          "maxLon": 21.9
+        },
+        {
+          "name": "Central Greece",
+          "maxLat": 39.5
+        },
+        {
+          "name": "Northern Greece"
+        }
+      ],
+      "wikiFallback": "el"
+    },
+    "notes": "Named OpenStreetMap peaks of at least 2,000 m with at least 150 m prominence (Olympus, the Pindus, Peloponnese and Crete), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
+    "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
+    "borderToleranceKm": 3
+  },
+  {
+    "iso": "RO",
+    "name": "Romania",
+    "minHeightFt": null,
+    "minHeightM": 2000,
+    "minProminenceM": 100,
+    "source": "overpass",
+    "sourceOptions": {
+      "prominence": "dem",
+      "demResolution": 90,
+      "nameTags": [
+        "name:ro",
+        "name"
+      ],
+      "regions": [
+        {
+          "name": "Rodna Mountains",
+          "minLat": 47.4
+        },
+        {
+          "name": "Bucegi and Piatra Craiului",
+          "minLat": 45.3,
+          "maxLat": 45.6,
+          "minLon": 25.1,
+          "maxLon": 25.6
+        },
+        {
+          "name": "Făgăraș Mountains",
+          "minLat": 45.5,
+          "maxLat": 45.7,
+          "minLon": 24.2,
+          "maxLon": 25.1
+        },
+        {
+          "name": "Retezat and Godeanu",
+          "maxLon": 23.2
+        },
+        {
+          "name": "Parâng and Lotru",
+          "maxLon": 24.2
+        },
+        {
+          "name": "Romanian Carpathians"
+        }
+      ],
+      "wikiFallback": "ro"
+    },
+    "notes": "Named OpenStreetMap peaks of at least 2,000 m with at least 100 m prominence in the Carpathians (Făgăraș, Retezat, Bucegi, Rodna, Parâng), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
+    "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
+    "borderToleranceKm": 3
   }
 ]
