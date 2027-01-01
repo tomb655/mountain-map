@@ -9,7 +9,7 @@ import { peakIcon, peakSvg, DIFFICULTY_DOTS, DIFFICULTY_LABEL, DIFFICULTY_NAME, 
 import { initFilters, passes, setCountry, resetFilters, closeFilters, toParams, fromParams } from "./filters";
 import { openPanel, closePanel, setPanelHandlers } from "./panel";
 import { parseHash, buildHash, urlFor, type Route } from "./router";
-import { initList, setListData, refreshList, setActive, orderedPeaks } from "./list";
+import { initList, setListData, refreshList, setActive, orderedPeaks, focusNearest } from "./list";
 import { esc, normalise, distanceKm } from "./util";
 import { forecastSection, loadForecast } from "./forecast";
 import { areaOf, AREA_ORDER } from "./continents";
@@ -52,6 +52,9 @@ let currentIso: string | null = null;
 let currentPeak: Mountain | null = null;
 const mountainsByIso = new Map<string, Mountain[]>();
 const markerById = new Map<string, L.Marker>();
+// Markers and cluster bubbles stay out of the Tab order: with hundreds on screen, Tab would step through
+// them in no useful order. The list is the keyboard route; Enter on the map jumps into it (see below).
+L.Marker.prototype.options.keyboard = false;
 
 type DiffKey = (typeof DIFFICULTIES)[number] | "none";
 const DIFF_KEYS: DiffKey[] = [...DIFFICULTIES, "none"];
@@ -672,6 +675,19 @@ window.addEventListener("unitschange", () => {
   refreshList();
 });
 
+// Enter on the focused map: into the list at the peak nearest the centre, or to the country finder.
+document.getElementById("map")!.addEventListener("keydown", (e) => {
+  if (e.key !== "Enter" || e.target !== e.currentTarget) return;
+  e.preventDefault();
+  if (currentIso) {
+    const c = map.getCenter();
+    if (!focusNearest({ lat: c.lat, lon: c.lng })) flashStatus("No peaks in the list. Loosen the filters to see more.");
+  } else {
+    if (document.getElementById("countries")!.classList.contains("collapsed")) document.getElementById("countries-toggle")!.click();
+    (document.getElementById("countries-q") as HTMLInputElement).focus();
+  }
+});
+
 // ← / → step through peaks while the panel is open (not while typing, or while the map has focus for panning).
 document.addEventListener("keydown", (e) => {
   if (!currentPeak || (e.key !== "ArrowLeft" && e.key !== "ArrowRight") || e.altKey || e.ctrlKey || e.metaKey) return;
@@ -686,7 +702,9 @@ function updateTitle() {
   document.title = [currentPeak?.name, country, "Mountain Map"].filter(Boolean).join(" – ");
   document.getElementById("map")!.setAttribute(
     "aria-label",
-    country ? `Map of ${country}'s peaks. The List button gives the same peaks in order.` : "World map. Countries with mountain data are listed beside it.",
+    country
+      ? `Map of ${country}'s peaks. Arrow keys pan, plus and minus zoom. Press Enter to go to the peak nearest the centre in the list.`
+      : "World map. Arrow keys pan, plus and minus zoom. Press Enter to go to the list of countries with mountain data.",
   );
 }
 
