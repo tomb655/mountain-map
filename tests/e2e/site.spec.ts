@@ -302,6 +302,13 @@ test("climb and distance filters hide long routes and go in the link", async ({ 
 });
 
 test("climb and distance hide nothing where the country's data has neither", async ({ page }) => {
+  // Serve the UK's light file with the climb and distance figures taken out.
+  await page.route(/\/data\/GB\.lite\.json$/, async (r) => {
+    const j = await (await r.fetch()).json();
+    const rows = Array.isArray(j) ? j : j.mountains;
+    for (const m of rows) if (m.normalRoute) { delete m.normalRoute.ascentM; delete m.normalRoute.distanceKm; }
+    await r.fulfill({ json: j });
+  });
   await page.goto("/#/GB?climb=800&dist=10");
   await expect(page.locator("#status")).toContainText("303 peaks");
   await page.locator("#filters-btn").click();
