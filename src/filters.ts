@@ -162,9 +162,16 @@ function buildHeights() {
   maxSel.innerHTML = opt(0, "highest", !state.maxM) + steps.map((h) => opt(h, `${fmt(h)} m (${ft(h)} ft)`, state.maxM === h)).join("");
 }
 
+const isPhone = () => window.matchMedia("(max-width: 720px)").matches;
+
 function refresh() {
   const shown = list.filter(passes).length;
   summary.textContent = `Showing ${fmt(shown)} of ${fmt(list.length)}`;
+  document.getElementById("filters-done")!.textContent = list.length
+    ? shown === 0
+      ? "No peaks match"
+      : `Show ${fmt(shown)} peak${shown === 1 ? "" : "s"}`
+    : "Done";
   const n = activeCount();
   countBadge.hidden = n === 0;
   countBadge.textContent = String(n);
@@ -238,7 +245,18 @@ export function initFilters(cb: () => void) {
     const open = form.hidden;
     form.hidden = !open;
     btn.setAttribute("aria-expanded", String(open));
+    // On phones the filters fill the screen: start at the top, with focus inside.
+    if (open && isPhone()) {
+      form.scrollTop = 0;
+      (document.getElementById("filters-close") as HTMLButtonElement).focus();
+    }
   });
+  const closeAndReturn = () => {
+    closeFilters();
+    btn.focus();
+  };
+  document.getElementById("filters-close")!.addEventListener("click", closeAndReturn);
+  document.getElementById("filters-done")!.addEventListener("click", closeAndReturn);
   document.addEventListener("click", (e) => {
     if (!form.hidden && !form.contains(e.target as Node) && !btn.contains(e.target as Node)) {
       form.hidden = true;

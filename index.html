@@ -20,6 +20,10 @@
       <div class="filters-wrap">
         <button id="filters-btn" type="button" aria-expanded="false" aria-controls="filters">Filters<span id="filters-count" class="count" hidden></span></button>
         <form id="filters" hidden aria-label="Filter mountains">
+          <div class="filters-head">
+            <h2>Filters</h2>
+            <button id="filters-close" type="button" aria-label="Close filters">✕</button>
+          </div>
           <fieldset>
             <legend>Difficulty (summer)</legend>
             <div id="f-difficulty" class="opts"></div>
@@ -70,6 +74,7 @@
           <div class="filters-foot">
             <span id="filters-summary"></span>
             <button id="filters-reset" type="button">Reset</button>
+            <button id="filters-done" type="button">Show peaks</button>
           </div>
         </form>
       </div>
