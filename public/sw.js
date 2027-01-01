@@ -3,7 +3,7 @@
 // - country and peak data: saved copy straight away, refreshed in the background;
 // - map tiles you've looked at: saved copy first (at most MAX_TILES, oldest dropped first).
 // Nothing is downloaded in advance, and the forecast is never cached.
-const VERSION = "v3";
+const VERSION = "v4";
 const SHELL = `shell-${VERSION}`;
 const DATA = `data-${VERSION}`;
 const TILES = `tiles-${VERSION}`;
@@ -23,7 +23,7 @@ self.addEventListener("install", (event) => {
       const assets = [...html.matchAll(/(?:src|href)="([^"]+\.(?:js|css|webmanifest|png|svg))"/g)].map((m) => new URL(m[1], root).href);
       await shell.addAll([...new Set(assets)].filter((u) => u.startsWith(self.location.origin)));
       const data = await caches.open(DATA);
-      await data.add(new URL("geo/countries.geojson", root).href).catch(() => undefined);
+      await data.add(new URL("geo/countries.web.geojson", root).href).catch(() => undefined);
       await self.skipWaiting();
     })(),
   );

@@ -126,7 +126,8 @@ function hoverStyle(iso: string): L.PathOptions {
 let countriesLayer: L.GeoJSON | null = null;
 
 async function loadCountries() {
-  const res = await fetch(`${import.meta.env.BASE_URL}geo/countries.geojson`);
+  // The light copy of the outlines (deploy/simplify-geo.mjs): the world map waits for this file.
+  const res = await fetch(`${import.meta.env.BASE_URL}geo/countries.web.geojson`);
   const geo = (await res.json()) as GeoJSON.FeatureCollection;
   countriesLayer = L.geoJSON(geo, {
     style: baseStyle,
