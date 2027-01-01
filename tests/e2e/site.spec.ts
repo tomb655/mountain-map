@@ -149,3 +149,97 @@ test("trip: add peaks, reorder, share the link, and open it elsewhere", async ({
   await other.locator(".trip-list .trip-open", { hasText: "Breithorn Westgipfel" }).click();
   await expect(other.locator("#panel-title")).toHaveText("Breithorn Westgipfel");
 });
+
+test("weather filter: hides peaks with a bad summit forecast that day", async ({ page }) => {
+  // Alternate squares of peaks get a fine or a stormy week.
+  await page.route(/api\.open-meteo\.com/, (r) => {
+    const lats = new URL(r.request().url()).searchParams.get("latitude")!.split(",");
+    const today = new Date();
+    const time = Array.from({ length: 8 }, (_, i) => {
+      const d = new Date(today.getFullYear(), today.getMonth(), today.getDate() + i, 12);
+      return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+    });
+    const body = lats.map((_, i) => ({
+      daily: {
+        time,
+        weather_code: time.map(() => (i % 2 ? 85 : 1)),
+        precipitation_probability_max: time.map(() => (i % 2 ? 90 : 5)),
+        wind_gusts_10m_max: time.map(() => (i % 2 ? 120 : 20)),
+      },
+    }));
+    return r.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify(lats.length === 1 ? body[0] : body) });
+  });
+  await page.goto("/#/CH?wx=tomorrow");
+  await expect(page.locator("#f-wx-note")).toContainText("hidden for bad weather");
+  const status = (await page.locator("#status").textContent())!;
+  const [, shown] = status.match(/([\d,]+) of 1,793 peaks/)!;
+  const n = Number(shown.replace(/,/g, ""));
+  expect(n).toBeGreaterThan(0);
+  expect(n).toBeLessThan(1793);
+  await expect(page.locator("#f-wx")).toHaveValue("tomorrow");
+});
+
+test("Download GPX saves the peak as a waypoint", async ({ page }) => {
+  await page.goto("/#/CH/CH-osm365064161");
+  const [download] = await Promise.all([page.waitForEvent("download"), page.getByRole("button", { name: "Download GPX" }).click()]);
+  expect(download.suggestedFilename()).toBe("breithorn-westgipfel.gpx");
+  const text = await (await download.createReadStream())!.toArray().then((c) => Buffer.concat(c).toString());
+  expect(text).toContain('<wpt lat="45.941013" lon="7.747732">');
+  expect(text).toContain("<name>Breithorn Westgipfel</name>");
+});
+
+test("a peak with a route line shows it on the map with an elevation profile", async ({ page }) => {
+  const line = [
+    [45.9384, 7.7302, 3820],
+    [45.9372, 7.7371, 3790],
+    [45.9381, 7.7432, 3860],
+    [45.9398, 7.7466, 4010],
+    [45.941013, 7.747732, 4164],
+  ];
+  await page.route(/\/data\/CH\.details-\d+\.json/, async (r) => {
+    const res = await r.fetch();
+    const json = await res.json();
+    if (json["CH-osm365064161"]) json["CH-osm365064161"].route = { line };
+    await r.fulfill({ response: res, json });
+  });
+  await page.goto("/#/CH/CH-osm365064161");
+  const profile = page.getByRole("img", { name: /Elevation profile of the estimated route: from 3,820 m at the start to 4,164 m at the summit/ });
+  await expect(profile).toBeVisible();
+  await expect(page.locator(".profile figcaption")).toContainText("↑ 374 m");
+  await expect(page.locator(".leaflet-overlay-pane path[stroke='#ea580c']")).toHaveCount(1);
+  await page.getByRole("button", { name: "Show route on map" }).click();
+  await page.getByRole("button", { name: "Close details" }).click();
+  await expect(page.locator(".leaflet-overlay-pane path[stroke='#ea580c']")).toHaveCount(0);
+});
+
+test("your climbs: totals, progress by country, recent climbs and a picture", async ({ page }) => {
+  await page.goto("/#/SI");
+  await page.getByRole("button", { name: "List" }).click();
+  for (const i of [0, 1]) {
+    await page.locator("#list-items button").nth(i).click();
+    await page.getByRole("button", { name: "Mark as climbed" }).click();
+  }
+  await page.goto("/#/climbs");
+  await expect(page.locator(".climbs-big")).toContainText("2 peaks climbed in 1 country");
+  await expect(page.getByRole("progressbar", { name: /Slovenia: 2 of 71 peaks/ })).toBeVisible();
+  await expect(page.locator(".climbs-recent .trip-open")).toHaveCount(2);
+  await expect(page.locator(".climbed-marker")).toHaveCount(2);
+  const [download] = await Promise.all([page.waitForEvent("download"), page.getByRole("button", { name: "Share as picture" }).click()]);
+  expect(download.suggestedFilename()).toBe("my-climbs.png");
+});
+
+test("the interface can be switched to German; route text stays English", async ({ page }) => {
+  await page.goto("/");
+  await page.locator("#lang").selectOption("de");
+  await expect(page.locator("#back")).toHaveText(/Zurück zur Welt/);
+  await expect(page.locator("html")).toHaveAttribute("lang", "de");
+  await expect(page.locator("#lang-note")).toBeVisible();
+  await expect(page.locator("#search")).toHaveAttribute("placeholder", "Berge suchen…");
+  await page.goto("/#/CH/CH-osm365064161");
+  await expect(page.getByRole("heading", { name: "Normalweg" })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Link kopieren" })).toBeVisible();
+  await expect(page.locator("#panel p[lang=en]").first()).toContainText(/the/);
+  await page.locator("#filters-btn").click();
+  await expect(page.locator("#filters legend").first()).toHaveText("Schwierigkeit (Sommer)");
+  await expect(page.locator("#filters-done")).toHaveText(/Gipfel zeigen/);
+});

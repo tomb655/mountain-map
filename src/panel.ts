@@ -3,6 +3,7 @@ import { DIFFICULTY_LABEL, DIFFICULTY_NAME, GEAR_NAME } from "./icons";
 import { esc } from "./util";
 import { getUnits, setUnits, heightBoth, distance, climb } from "./units";
 import { makeSheet } from "./sheet";
+import { profileHtml } from "./profile";
 
 const panel = document.getElementById("panel") as HTMLElement;
 const body = document.getElementById("panel-body") as HTMLElement;
@@ -81,7 +82,7 @@ function list(items: string[] | undefined) {
 }
 
 function para(text: string | undefined) {
-  return text ? `<p>${esc(text)}</p>` : `<p>${NOT_DRAFTED}</p>`;
+  return text ? `<p lang="en">${esc(text)}</p>` : `<p>${NOT_DRAFTED}</p>`;
 }
 
 function fact(label: string, value: string | number | null | undefined, suffix = "") {
@@ -145,6 +146,7 @@ export function openPanel(m: Mountain, ctx: PanelContext, opts: { focus?: boolea
       <button type="button" class="act" data-copy="${esc(coords)}" title="Copy ${esc(coords)}">Copy coordinates</button>
       <button type="button" class="act" data-copy="${esc(ctx.shareUrl)}" data-share="1">Copy link</button>
       <button type="button" class="act" data-print="1">Print route card</button>
+      <button type="button" class="act" data-gpx="1" title="For GPS watches and map apps">Download GPX</button>
     </div>
     <p class="print-only print-link"><span class="print-qr" data-qr="${esc(ctx.shareUrl)}" role="img" aria-label="QR code for this page"></span>Online: ${esc(ctx.shareUrl)}<br>Printed ${esc(new Date().toLocaleDateString(undefined, { day: "numeric", month: "long", year: "numeric" }))} from Mountain Map. Check conditions and a mountain forecast before you go.</p>
 
@@ -187,6 +189,7 @@ export function openPanel(m: Mountain, ctx: PanelContext, opts: { focus?: boolea
       </dl>
       ${est.size && m.contentSource !== "generated" ? `<p class="estimate-note">≈ Estimated: ${esc(m.estimateBasis)}, from OpenStreetMap paths and Copernicus elevation data. The written route below may differ.</p>` : ""}
       ${est.size && m.contentSource === "generated" ? `<p class="estimate-note">≈ Estimated: ${esc(m.estimateBasis)}, from OpenStreetMap paths and Copernicus elevation data.</p>` : ""}
+      ${profileHtml(m.route?.line)}
       ${para(r.description)}
     </section>
 

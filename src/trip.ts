@@ -142,6 +142,7 @@ export function renderTrip(el: HTMLElement, view: TripView) {
         `<button type="button" data-trip="show">Show on map</button>` +
         `<button type="button" data-trip="copy">Copy trip link</button>` +
         `<button type="button" data-trip="print">Print trip</button>` +
+        `<button type="button" data-trip="gpx">Download GPX</button>` +
         (view.shared ? "" : `<button type="button" data-trip="clear">Clear trip</button>`) +
         `</div>` +
         `<p class="print-only print-link"><span class="print-qr" data-qr="${esc(location.origin + import.meta.env.BASE_URL + tripHash(peaks.map((p) => p.id)))}" role="img" aria-label="QR code for this trip"></span>Online: ${esc(location.origin + import.meta.env.BASE_URL + tripHash(peaks.map((p) => p.id)))}<br>Printed ${esc(new Date().toLocaleDateString(undefined, { day: "numeric", month: "long", year: "numeric" }))} from Mountain Map. Check each route, conditions and a mountain forecast before you go.</p>`

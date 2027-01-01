@@ -121,7 +121,17 @@ Still to do:
 - [ ] A listen-through with a real screen reader. The names are checked from the accessibility tree, but VoiceOver itself couldn't be driven here
 - [ ] Switch on the workflows in `deploy/github-workflows/` (tests on every PR, publish on every merge): needs `gh auth refresh -h github.com -s workflow`
 - [ ] Submit `https://tomb655.github.io/mountain-map/sitemap.xml` in Google Search Console (needs the owner's Google account); a project site can't have its own robots.txt
-- [ ] Route line and elevation profile, link kinds, photos: asked of the data build (below)
+- [ ] Link kinds and photos: asked of the data build (below)
+
+Sixth batch (branch `claude/round-six`):
+
+- [x] Weather filter: peaks with a good summit forecast today, tomorrow or at the weekend (Open-Meteo, grouped into ~20 km cells, cached for an hour)
+- [x] Download GPX for a peak or a trip (summit waypoints, plus the route as a track where `route.line` exists)
+- [x] Route line on the map and an elevation profile in the panel, when the record has `route.line`; nothing changes without it
+- [x] Your climbs (`#/climbs`): totals, progress per country, recent climbs, green dots on the map, a picture to share
+- [x] Faster first load: `public/geo/countries.web.geojson` (made by `node deploy/simplify-geo.mjs`; rerun when the outlines or the country list change) is 194 KB compressed instead of 684 KB, and is preloaded. World map on a slow 4G phone: about 5.9 s → 3.5 s
+- [x] Interface in German, French and Italian (`src/i18n.ts`; machine-drafted, peak names and routes stay English)
+- [x] A weekly scheduled task (Mondays, on the owner's computer) drafts proposed fixes for new "peak data" issues into the shared notes folder, `peak-reports/`. It posts and changes nothing
 
 ## Requests for the data build
 
@@ -141,6 +151,7 @@ Still to do:
 - Peak pages: `deploy/pages.mjs` copies the built `index.html` for each peak (`/p/<id>/`) and country (`/c/<ISO>/`), so chat apps and search engines (which don't run the app or read the `#` part) see that peak. `src/router.ts` `adoptPathRoute` turns such an address back into the usual hash route.
 - Publishing: `npm run deploy` builds with the `/mountain-map/` base and force-pushes `dist/` as the only commit on `gh-pages`. Run it after merging to main; GitHub updates the site a minute or two later.
 - The service worker only registers in the built site. After changing `public/sw.js`, bump its `VERSION` so old caches are cleared.
-- localStorage keys: `mountain-map-filters-v1`, `mountain-map-list-v1`, `mountain-map-units-v1`, `mountain-map-climbed-v1`, `mountain-map-climbed-filter-v1`, `mountain-map-countries-hidden-v1`.
+- localStorage keys: `mountain-map-filters-v1`, `mountain-map-list-v1`, `mountain-map-units-v1`, `mountain-map-climbed-v1`, `mountain-map-climbed-filter-v1`, `mountain-map-countries-hidden-v1`, `mountain-map-trip-v1`, `mountain-map-lang-v1`. sessionStorage: `mountain-map-weather-v1`.
 - The climbed filter is deliberately kept out of the URL: it's personal, so a shared link shouldn't depend on the sharer's list.
+- Translations: add a row to `WORDS` in `src/i18n.ts` when you add interface text (or a regex to `PATTERNS` when it has numbers in it). Text inside `[lang=en]` and the map panes is never touched.
 - A shared link's filters apply without being saved, so opening someone's link doesn't overwrite your own saved filters until you change one.
