@@ -332,7 +332,8 @@
     "notes": "Named OpenStreetMap peaks of at least 2,000 m with at least 100 m prominence, computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Summits on the borders (e.g. Monte Rosa, Matterhorn) are included; duplicate OSM nodes on one summit are merged. Regions are assigned by simple boxes and polygons and are approximate near range boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
     "borderToleranceKm": 5,
-    "peakCount": 1793
+    "peakCount": 1793,
+    "split": true
   },
   {
     "iso": "AT",
@@ -429,7 +430,8 @@
     "notes": "Named OpenStreetMap peaks of at least 2,000 m with at least 100 m prominence, computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Border summits (e.g. Großglockner's neighbours on the Italian border, the Silvretta crest) are included. Regions follow the main Alpine groups using simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
     "borderToleranceKm": 5,
-    "peakCount": 2278
+    "peakCount": 2278,
+    "split": true
   },
   {
     "iso": "NO",
@@ -631,7 +633,8 @@
     "notes": "Named OpenStreetMap peaks of at least 2,500 m with at least 100 m prominence in the French Alps, Pyrenees and Corsica, computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Border summits (Mont Blanc, the Pyrenean crest) are included. Regions are simple boxes around the main massifs.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
     "borderToleranceKm": 5,
-    "peakCount": 1338
+    "peakCount": 1338,
+    "split": true
   },
   {
     "iso": "IT",
@@ -745,7 +748,8 @@
     "notes": "Named OpenStreetMap peaks of at least 2,500 m with at least 100 m prominence, computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Border summits (Mont Blanc, Monte Rosa, the Matterhorn, Ortler) are included. Regions are simple boxes around the main groups.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
     "borderToleranceKm": 5,
-    "peakCount": 2429
+    "peakCount": 2429,
+    "split": true
   },
   {
     "iso": "ES",

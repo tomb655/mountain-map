@@ -268,6 +268,8 @@ Keep the rule from the original brief: **ask before adding any paid service or A
   4. Run `fetch-wikipedia-links.js`, `fetch-wikidata-prominence.js` and `fetch-camptocamp.js`.
   5. Rebuild and validate.
   6. Run `node scripts/build-index.js` to refresh `public/data/index.json` (site-wide search) and each country's `peakCount`.
+  7. Run `node scripts/split-country.js` for countries marked `"split": true` (IT, AT, CH, FR): it writes `<ISO>.lite.json` and `<ISO>.details-<n>.json` for faster first loads.
+  8. Run `npm test` on the result.
 - **Still to do:**
   - Tanzania was downloading when this was written.
   - Candidate next countries: Kenya, Iran, Kyrgyzstan, Pakistan, India, the Andes, North America. Each needs a config and presets.
