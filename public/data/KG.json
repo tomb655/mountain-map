@@ -48,23 +48,28 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Jengish_Chokusu"
+        "url": "https://en.wikipedia.org/wiki/Jengish_Chokusu",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/274275911"
+        "url": "https://www.openstreetmap.org/node/274275911",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/535351"
+        "url": "https://www.camptocamp.org/waypoints/535351",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "ai-drafted",
@@ -123,19 +128,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Obelisk%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Obelisk%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/2117818681"
+        "url": "https://www.openstreetmap.org/node/2117818681",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -195,23 +204,173 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Lenin_Peak"
+        "url": "https://en.wikipedia.org/wiki/Lenin_Peak",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/349008747"
+        "url": "https://www.openstreetmap.org/node/349008747",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [39.47666, 72.91262, 3622],
+        [39.47486, 72.91342, 3629],
+        [39.47299, 72.91349, 3638],
+        [39.47096, 72.914, 3651],
+        [39.46697, 72.91391, 3665],
+        [39.46655, 72.91409, 3670],
+        [39.46394, 72.91341, 3690],
+        [39.46095, 72.91391, 3718],
+        [39.4594, 72.91338, 3742],
+        [39.45796, 72.91235, 3743],
+        [39.45529, 72.91106, 3778],
+        [39.45172, 72.90776, 3791],
+        [39.45106, 72.90755, 3808],
+        [39.45028, 72.90765, 3831],
+        [39.44998, 72.90747, 3841],
+        [39.4496, 72.90765, 3855],
+        [39.44892, 72.90762, 3870],
+        [39.44642, 72.90596, 3902],
+        [39.44564, 72.90564, 3907],
+        [39.44475, 72.90451, 3915],
+        [39.44415, 72.90418, 3924],
+        [39.44387, 72.90381, 3925],
+        [39.4435, 72.90269, 3932],
+        [39.44262, 72.9015, 3943],
+        [39.44181, 72.89988, 3964],
+        [39.44113, 72.89981, 3981],
+        [39.43858, 72.8986, 4029],
+        [39.43861, 72.8988, 4027],
+        [39.43843, 72.89889, 4036],
+        [39.43857, 72.89921, 4041],
+        [39.43791, 72.89902, 4061],
+        [39.4372, 72.89935, 4109],
+        [39.43707, 72.90011, 4132],
+        [39.43649, 72.90141, 4112],
+        [39.43666, 72.90187, 4112],
+        [39.43609, 72.90185, 4088],
+        [39.43555, 72.90139, 4084],
+        [39.43474, 72.90153, 4058],
+        [39.43329, 72.89942, 4090],
+        [39.43282, 72.8982, 4114],
+        [39.43223, 72.89763, 4093],
+        [39.43166, 72.89669, 4093],
+        [39.43142, 72.89657, 4085],
+        [39.4311, 72.89567, 4099],
+        [39.43063, 72.895, 4111],
+        [39.42939, 72.89439, 4153],
+        [39.42924, 72.89412, 4173],
+        [39.42868, 72.89467, 4148],
+        [39.42827, 72.89455, 4158],
+        [39.42802, 72.89409, 4176],
+        [39.42788, 72.89326, 4211],
+        [39.42742, 72.89265, 4207],
+        [39.42679, 72.89219, 4191],
+        [39.42611, 72.89082, 4205],
+        [39.42569, 72.89051, 4193],
+        [39.42549, 72.88927, 4212],
+        [39.42475, 72.88872, 4210],
+        [39.42413, 72.88782, 4213],
+        [39.42382, 72.88716, 4215],
+        [39.42371, 72.88644, 4223],
+        [39.42309, 72.8846, 4243],
+        [39.42316, 72.88274, 4250],
+        [39.42348, 72.88077, 4258],
+        [39.42321, 72.879, 4257],
+        [39.42292, 72.87841, 4248],
+        [39.42208, 72.87774, 4231],
+        [39.42133, 72.8775, 4241],
+        [39.42092, 72.87709, 4246],
+        [39.42043, 72.87709, 4261],
+        [39.42005, 72.87637, 4282],
+        [39.41941, 72.87567, 4299],
+        [39.41901, 72.8756, 4309],
+        [39.41747, 72.87442, 4332],
+        [39.4169, 72.87376, 4340],
+        [39.41613, 72.87357, 4344],
+        [39.41476, 72.87285, 4358],
+        [39.41402, 72.87183, 4383],
+        [39.41294, 72.8708, 4379],
+        [39.41241, 72.86979, 4377],
+        [39.41221, 72.86873, 4380],
+        [39.41183, 72.86938, 4370],
+        [39.41174, 72.86996, 4368],
+        [39.41139, 72.87021, 4366],
+        [39.41034, 72.86948, 4382],
+        [39.40974, 72.86855, 4390],
+        [39.40916, 72.8681, 4394],
+        [39.40813, 72.86821, 4388],
+        [39.40804, 72.86846, 4384],
+        [39.40747, 72.86877, 4383],
+        [39.40562, 72.86768, 4393],
+        [39.4053, 72.86791, 4389],
+        [39.40494, 72.86789, 4384],
+        [39.40429, 72.86721, 4384],
+        [39.40352, 72.86719, 4384],
+        [39.4029, 72.86746, 4386],
+        [39.40258, 72.8677, 4392],
+        [39.40215, 72.86848, 4400],
+        [39.40168, 72.86852, 4410],
+        [39.40007, 72.86712, 4427],
+        [39.3993, 72.86685, 4432],
+        [39.39843, 72.86743, 4427],
+        [39.39653, 72.86767, 4428],
+        [39.39365, 72.86691, 4440],
+        [39.3915, 72.86528, 4445],
+        [39.39079, 72.865, 4444],
+        [39.38869, 72.86493, 4456],
+        [39.38445, 72.86606, 4575],
+        [39.38334, 72.86527, 4623],
+        [39.3829, 72.86512, 4639],
+        [39.38238, 72.86522, 4657],
+        [39.38183, 72.86498, 4679],
+        [39.38115, 72.8653, 4705],
+        [39.38125, 72.86551, 4697],
+        [39.38102, 72.86561, 4714],
+        [39.38108, 72.86601, 4709],
+        [39.38088, 72.86649, 4726],
+        [39.38091, 72.86687, 4724],
+        [39.38072, 72.86694, 4742],
+        [39.38067, 72.86619, 4743],
+        [39.38024, 72.86605, 4774],
+        [39.38018, 72.86511, 4771],
+        [39.38011, 72.86525, 4777],
+        [39.37969, 72.86509, 4806],
+        [39.37861, 72.86624, 4875],
+        [39.37801, 72.86584, 4914],
+        [39.37768, 72.86595, 4933],
+        [39.37692, 72.86566, 4974],
+        [39.37538, 72.86608, 5056],
+        [39.37198, 72.86381, 5191],
+        [39.37164, 72.87037, 5249],
+        [39.37154, 72.87577, 5300],
+        [39.37187, 72.8801, 5449],
+        [39.37115, 72.88116, 5523],
+        [39.37028, 72.88096, 5560],
+        [39.36671, 72.88164, 5779],
+        [39.3626, 72.88185, 6029],
+        [39.35813, 72.88147, 6293],
+        [39.35586, 72.88184, 6463],
+        [39.35427, 72.88256, 6613],
+        [39.35308, 72.88375, 6747],
+        [39.34993, 72.88211, 6942],
+        [39.34698, 72.87918, 7128]
+      ]
+    },
     "estimated": [
       "distanceKm",
       "ascentM"
@@ -272,27 +431,39 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Khan_Tengri"
+        "url": "https://en.wikipedia.org/wiki/Khan_Tengri",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/2117690354"
+        "url": "https://www.openstreetmap.org/node/2117690354",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Routes on Camptocamp (4)",
-        "url": "https://www.camptocamp.org/waypoints/183429"
+        "url": "https://www.camptocamp.org/waypoints/183429",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2027-01-01",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Peak_of_Khan_Tengri_at_sunset.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/11/Peak_of_Khan_Tengri_at_sunset.jpg",
+      "author": "No machine-readable author provided. SiGarb assumed (based on copyright claims).",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Peak_of_Khan_Tengri_at_sunset.jpg"
+    },
     "gearNeeded": [
       "helmet",
       "crampons",
@@ -343,23 +514,27 @@
       "Glaciers, crevasses, avalanches and serac fall",
       "Climbing permits and a licensed agency are usually required"
     ],
-    "nearestTown": "",
+    "nearestTown": "Achyk-Suu",
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Dzerzhinskogo%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Dzerzhinskogo%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/349008762"
+        "url": "https://www.openstreetmap.org/node/349008762",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -418,19 +593,23 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Kurumdy_Mountain"
+        "url": "https://en.wikipedia.org/wiki/Kurumdy_Mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/349008657"
+        "url": "https://www.openstreetmap.org/node/349008657",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -489,19 +668,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pamyati%20ekipazha%20%C2%ABSoyuza-10%C2%BB%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Pamyati%20ekipazha%20%C2%ABSoyuza-10%C2%BB%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/2117818840"
+        "url": "https://www.openstreetmap.org/node/2117818840",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -560,19 +743,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Korumdu%20East%20I%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Korumdu%20East%20I%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/349019516"
+        "url": "https://www.openstreetmap.org/node/349019516",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -631,19 +818,23 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Chapaev_Peak"
+        "url": "https://en.wikipedia.org/wiki/Chapaev_Peak",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/10218619992"
+        "url": "https://www.openstreetmap.org/node/10218619992",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -702,19 +893,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Zarya-Vostoka%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Zarya-Vostoka%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/2117848611"
+        "url": "https://www.openstreetmap.org/node/2117848611",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -773,19 +968,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Turk%20VO%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Turk%20VO%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/349008663"
+        "url": "https://www.openstreetmap.org/node/349008663",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -844,19 +1043,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Shipilov%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Shipilov%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/2117819287"
+        "url": "https://www.openstreetmap.org/node/2117819287",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -915,19 +1118,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Aktau%20peak%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Aktau%20peak%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/2117819488"
+        "url": "https://www.openstreetmap.org/node/2117819488",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -986,19 +1193,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Kirova%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Kirova%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/2117818364"
+        "url": "https://www.openstreetmap.org/node/2117818364",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -1057,19 +1268,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Maksima%20Gorykogo%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Maksima%20Gorykogo%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/10218619965"
+        "url": "https://www.openstreetmap.org/node/10218619965",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -1128,19 +1343,23 @@
     "links": [
       {
         "label": "Wikipedia (ru)",
-        "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D0%BA_%D0%AD%D0%B9%D0%BB%D0%B5%D1%80%D0%B0"
+        "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D0%BA_%D0%AD%D0%B9%D0%BB%D0%B5%D1%80%D0%B0",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5607882249"
+        "url": "https://www.openstreetmap.org/node/5607882249",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -1200,19 +1419,23 @@
     "links": [
       {
         "label": "Wikipedia (ru)",
-        "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D0%BA_%D0%94%D0%B0%D0%BD%D0%BA%D0%BE%D0%B2%D0%B0"
+        "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D0%BA_%D0%94%D0%B0%D0%BD%D0%BA%D0%BE%D0%B2%D0%B0",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/8926032546"
+        "url": "https://www.openstreetmap.org/node/8926032546",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -1272,23 +1495,28 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Kosmos%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Kosmos%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5604553748"
+        "url": "https://www.openstreetmap.org/node/5604553748",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Camptocamp",
-        "url": "https://www.camptocamp.org/waypoints/1365944"
+        "url": "https://www.camptocamp.org/waypoints/1365944",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -1348,19 +1576,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20XIX%20saezda%20Kpss%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20XIX%20saezda%20Kpss%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/2439758751"
+        "url": "https://www.openstreetmap.org/node/2439758751",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -1420,19 +1652,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Petrovskogo%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Petrovskogo%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/10223837925"
+        "url": "https://www.openstreetmap.org/node/10223837925",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -1492,19 +1728,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Tsuryupy%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Tsuryupy%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/3676271134"
+        "url": "https://www.openstreetmap.org/node/3676271134",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -1564,19 +1804,23 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Semyonov_Peak"
+        "url": "https://en.wikipedia.org/wiki/Semyonov_Peak",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/349005227"
+        "url": "https://www.openstreetmap.org/node/349005227",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -1636,19 +1880,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Leibniz%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Leibniz%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/2117848928"
+        "url": "https://www.openstreetmap.org/node/2117848928",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -1708,19 +1956,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Krasnoy%20Armii%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Krasnoy%20Armii%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5605661250"
+        "url": "https://www.openstreetmap.org/node/5605661250",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -1780,19 +2032,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Leipzig%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Leipzig%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/7077078687"
+        "url": "https://www.openstreetmap.org/node/7077078687",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -1852,19 +2108,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Shokalyskogo%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Shokalyskogo%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/3292066658"
+        "url": "https://www.openstreetmap.org/node/3292066658",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -1924,19 +2184,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Nansen%20peak%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Nansen%20peak%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/3299276604"
+        "url": "https://www.openstreetmap.org/node/3299276604",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -1996,19 +2260,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Volynka%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Volynka%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/12388655427"
+        "url": "https://www.openstreetmap.org/node/12388655427",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -2068,19 +2336,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Skalistyy%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Skalistyy%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5620399589"
+        "url": "https://www.openstreetmap.org/node/5620399589",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -2140,19 +2412,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pik%201000-letia%20Kazani%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Pik%201000-letia%20Kazani%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/10223838133"
+        "url": "https://www.openstreetmap.org/node/10223838133",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -2212,19 +2488,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Sovetskoy%20Kirgizii%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Sovetskoy%20Kirgizii%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/10223837942"
+        "url": "https://www.openstreetmap.org/node/10223837942",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -2284,19 +2564,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Krylyya%20Sovetov%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Krylyya%20Sovetov%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5604553757"
+        "url": "https://www.openstreetmap.org/node/5604553757",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -2356,19 +2640,23 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Pik_Tandykul"
+        "url": "https://en.wikipedia.org/wiki/Pik_Tandykul",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5509179557"
+        "url": "https://www.openstreetmap.org/node/5509179557",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -2428,19 +2716,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Snezhnyy%20Shatyor%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Snezhnyy%20Shatyor%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5767976387"
+        "url": "https://www.openstreetmap.org/node/5767976387",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -2500,19 +2792,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Amundsena%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Amundsena%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/10218666341"
+        "url": "https://www.openstreetmap.org/node/10218666341",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -2572,19 +2868,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pyramid%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Pyramid%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/366138164"
+        "url": "https://www.openstreetmap.org/node/366138164",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -2644,19 +2944,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Kyzkurgan%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Kyzkurgan%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5607882247"
+        "url": "https://www.openstreetmap.org/node/5607882247",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -2716,19 +3020,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Snezhnyy%20Bars%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Snezhnyy%20Bars%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5528660779"
+        "url": "https://www.openstreetmap.org/node/5528660779",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -2788,19 +3096,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Gezely%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Gezely%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/349008858"
+        "url": "https://www.openstreetmap.org/node/349008858",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -2860,19 +3172,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Minteke%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Minteke%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/349009792"
+        "url": "https://www.openstreetmap.org/node/349009792",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -2932,19 +3248,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Tyurina%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Tyurina%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/10223837920"
+        "url": "https://www.openstreetmap.org/node/10223837920",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -3004,19 +3324,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Spartakiada%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Spartakiada%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/3795767675"
+        "url": "https://www.openstreetmap.org/node/3795767675",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -3076,19 +3400,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Letaveta%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Letaveta%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5604553755"
+        "url": "https://www.openstreetmap.org/node/5604553755",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -3148,19 +3476,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Ignatyeva%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Ignatyeva%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/10223838340"
+        "url": "https://www.openstreetmap.org/node/10223838340",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -3220,19 +3552,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Obrucheva%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Obrucheva%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/2440392911"
+        "url": "https://www.openstreetmap.org/node/2440392911",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -3292,19 +3628,23 @@
     "links": [
       {
         "label": "Wikipedia (ru)",
-        "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D0%BA_%D0%9E%D0%B4%D0%B8%D0%BD%D0%BD%D0%B0%D0%B4%D1%86%D0%B0%D1%82%D0%B8"
+        "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D0%BA_%D0%9E%D0%B4%D0%B8%D0%BD%D0%BD%D0%B0%D0%B4%D1%86%D0%B0%D1%82%D0%B8",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/2147900801"
+        "url": "https://www.openstreetmap.org/node/2147900801",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -3364,19 +3704,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Pogranichnikov%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Pogranichnikov%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5607881894"
+        "url": "https://www.openstreetmap.org/node/5607881894",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -3436,19 +3780,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Aylama%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Aylama%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/3073821756"
+        "url": "https://www.openstreetmap.org/node/3073821756",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -3508,19 +3856,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Boets%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Boets%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5620398279"
+        "url": "https://www.openstreetmap.org/node/5620398279",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -3580,19 +3932,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Krupskoy%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Krupskoy%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/10223837934"
+        "url": "https://www.openstreetmap.org/node/10223837934",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -3652,19 +4008,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Gubaeva%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Gubaeva%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/8863222883"
+        "url": "https://www.openstreetmap.org/node/8863222883",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -3724,19 +4084,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Maybash%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Maybash%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/2117817531"
+        "url": "https://www.openstreetmap.org/node/2117817531",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -3796,19 +4160,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Ak-suu%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Ak-suu%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/349009947"
+        "url": "https://www.openstreetmap.org/node/349009947",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -3868,19 +4236,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Ledyanoy%20Mys%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Ledyanoy%20Mys%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/3791434742"
+        "url": "https://www.openstreetmap.org/node/3791434742",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -3940,19 +4312,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Snezhnaya%20lestnitsa%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Snezhnaya%20lestnitsa%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/13515923935"
+        "url": "https://www.openstreetmap.org/node/13515923935",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -4012,19 +4388,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Kara-suu%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Kara-suu%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/2576005853"
+        "url": "https://www.openstreetmap.org/node/2576005853",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -4084,19 +4464,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Arhar%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Arhar%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5607881895"
+        "url": "https://www.openstreetmap.org/node/5607881895",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -4156,19 +4540,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Aleksandra%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Aleksandra%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5605660233"
+        "url": "https://www.openstreetmap.org/node/5605660233",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -4228,19 +4616,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Kshemysh-Bashi%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Kshemysh-Bashi%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/349009747"
+        "url": "https://www.openstreetmap.org/node/349009747",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -4300,19 +4692,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Letaveta%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Letaveta%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5605660268"
+        "url": "https://www.openstreetmap.org/node/5605660268",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -4372,19 +4768,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Sabakh%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Sabakh%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/1995173694"
+        "url": "https://www.openstreetmap.org/node/1995173694",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -4444,19 +4844,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Karakol%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Karakol%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5605660899"
+        "url": "https://www.openstreetmap.org/node/5605660899",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -4516,19 +4920,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Sovetskoy%20Konstitutsii%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Sovetskoy%20Konstitutsii%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/1867556461"
+        "url": "https://www.openstreetmap.org/node/1867556461",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -4588,19 +4996,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Trapetsia%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Trapetsia%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5604553749"
+        "url": "https://www.openstreetmap.org/node/5604553749",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -4660,19 +5072,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Granitnyy%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Granitnyy%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/9863706966"
+        "url": "https://www.openstreetmap.org/node/9863706966",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -4732,19 +5148,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Djanghorn%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Djanghorn%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/7614932738"
+        "url": "https://www.openstreetmap.org/node/7614932738",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -4804,19 +5224,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pioner%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Pioner%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/10223838175"
+        "url": "https://www.openstreetmap.org/node/10223838175",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -4877,23 +5301,148 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Tashkent%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Tashkent%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/3363499003"
+        "url": "https://www.openstreetmap.org/node/3363499003",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [39.80449, 71.62008, 3033],
+        [39.80527, 71.62077, 3089],
+        [39.80765, 71.62455, 3268],
+        [39.80893, 71.6294, 3391],
+        [39.80913, 71.63172, 3479],
+        [39.8088, 71.63373, 3548],
+        [39.80873, 71.63579, 3640],
+        [39.80844, 71.63717, 3715],
+        [39.8084, 71.63998, 3868],
+        [39.80873, 71.64079, 3880],
+        [39.80976, 71.64193, 3750],
+        [39.80972, 71.64222, 3735],
+        [39.80811, 71.64234, 3790],
+        [39.808, 71.64254, 3788],
+        [39.80873, 71.64564, 3799],
+        [39.80896, 71.64634, 3797],
+        [39.80952, 71.64722, 3810],
+        [39.80938, 71.64892, 3879],
+        [39.80919, 71.64961, 3919],
+        [39.8092, 71.65046, 3954],
+        [39.80946, 71.65057, 3952],
+        [39.80991, 71.65035, 3948],
+        [39.81013, 71.65065, 3966],
+        [39.80996, 71.65159, 4002],
+        [39.8105, 71.6537, 4097],
+        [39.81019, 71.65496, 4158],
+        [39.8094, 71.65561, 4206],
+        [39.80928, 71.65737, 4177],
+        [39.80891, 71.6577, 4149],
+        [39.80842, 71.65783, 4131],
+        [39.8084, 71.65895, 4098],
+        [39.80861, 71.66012, 4075],
+        [39.80925, 71.66109, 4043],
+        [39.81041, 71.66186, 4016],
+        [39.81171, 71.66354, 3976],
+        [39.81182, 71.66513, 3929],
+        [39.81281, 71.66747, 3883],
+        [39.81333, 71.67017, 3826],
+        [39.8144, 71.67289, 3776],
+        [39.81463, 71.67583, 3721],
+        [39.81543, 71.67914, 3646],
+        [39.81564, 71.68141, 3608],
+        [39.81597, 71.68287, 3573],
+        [39.81661, 71.68422, 3537],
+        [39.81734, 71.6853, 3499],
+        [39.81773, 71.68616, 3471],
+        [39.81791, 71.68706, 3454],
+        [39.81928, 71.68884, 3425],
+        [39.81974, 71.69, 3432],
+        [39.82067, 71.69154, 3426],
+        [39.81991, 71.69291, 3444],
+        [39.81976, 71.6941, 3465],
+        [39.81965, 71.69382, 3457],
+        [39.81936, 71.69377, 3458],
+        [39.81887, 71.69399, 3465],
+        [39.81714, 71.69403, 3497],
+        [39.81549, 71.69375, 3522],
+        [39.81358, 71.69253, 3538],
+        [39.81154, 71.69227, 3562],
+        [39.80865, 71.69075, 3604],
+        [39.80695, 71.69064, 3655],
+        [39.80664, 71.69034, 3657],
+        [39.80559, 71.69004, 3667],
+        [39.80562, 71.68965, 3665],
+        [39.80473, 71.68886, 3689],
+        [39.80385, 71.68875, 3707],
+        [39.80296, 71.68815, 3720],
+        [39.80242, 71.68809, 3731],
+        [39.80204, 71.68753, 3745],
+        [39.80137, 71.68706, 3764],
+        [39.80097, 71.68605, 3779],
+        [39.80013, 71.68502, 3799],
+        [39.79853, 71.68367, 3838],
+        [39.79281, 71.68122, 3933],
+        [39.79078, 71.68126, 3959],
+        [39.78842, 71.68079, 4000],
+        [39.78631, 71.68148, 4024],
+        [39.78544, 71.68126, 4035],
+        [39.78318, 71.68015, 4074],
+        [39.78281, 71.68024, 4078],
+        [39.7813, 71.67903, 4102],
+        [39.78066, 71.67802, 4108],
+        [39.78024, 71.67723, 4122],
+        [39.77921, 71.67371, 4249],
+        [39.77772, 71.67108, 4400],
+        [39.77762, 71.67236, 4278],
+        [39.77834, 71.67459, 4188],
+        [39.77824, 71.67617, 4153],
+        [39.77891, 71.68045, 4140],
+        [39.78003, 71.68436, 4152],
+        [39.78057, 71.68546, 4172],
+        [39.78049, 71.68868, 4221],
+        [39.78064, 71.69016, 4259],
+        [39.78137, 71.69185, 4292],
+        [39.78151, 71.69317, 4310],
+        [39.78172, 71.69388, 4332],
+        [39.78148, 71.69635, 4365],
+        [39.77997, 71.6998, 4372],
+        [39.77993, 71.70058, 4384],
+        [39.78351, 71.70188, 4525],
+        [39.78443, 71.70274, 4595],
+        [39.78546, 71.703, 4631],
+        [39.78707, 71.70566, 4755],
+        [39.78773, 71.70738, 4819],
+        [39.78796, 71.70952, 4891],
+        [39.78793, 71.71098, 4950],
+        [39.78826, 71.71171, 4981],
+        [39.78793, 71.71287, 5038],
+        [39.78773, 71.7145, 5136],
+        [39.78908, 71.71523, 5145],
+        [39.78984, 71.71587, 5161],
+        [39.79047, 71.71596, 5161],
+        [39.79119, 71.71665, 5172],
+        [39.79165, 71.71755, 5155],
+        [39.79151, 71.71921, 5202],
+        [39.79177, 71.72038, 5216],
+        [39.79168, 71.72039, 5248]
+      ]
+    },
     "estimated": [
       "distanceKm",
       "ascentM",
@@ -4955,19 +5504,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Bloka%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Bloka%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/1995173704"
+        "url": "https://www.openstreetmap.org/node/1995173704",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -5027,19 +5580,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Sauk-Dzhaylyau%20Tsentralynyy%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Sauk-Dzhaylyau%20Tsentralynyy%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/9164779322"
+        "url": "https://www.openstreetmap.org/node/9164779322",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -5095,23 +5652,27 @@
       "Afternoon thunderstorms in summer: start early",
       "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
-    "nearestTown": "",
+    "nearestTown": "Tash-Kyya",
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Karakol_Peak"
+        "url": "https://en.wikipedia.org/wiki/Karakol_Peak",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/301101558"
+        "url": "https://www.openstreetmap.org/node/301101558",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -5171,19 +5732,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Obrucheva%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Obrucheva%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5605661079"
+        "url": "https://www.openstreetmap.org/node/5605661079",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -5243,19 +5808,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pernille%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Pernille%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5605660236"
+        "url": "https://www.openstreetmap.org/node/5605660236",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -5315,19 +5884,23 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Boris_Yeltsin_Peak"
+        "url": "https://en.wikipedia.org/wiki/Boris_Yeltsin_Peak",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/1867556488"
+        "url": "https://www.openstreetmap.org/node/1867556488",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -5387,19 +5960,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Petrogradets%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Petrogradets%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/3667603562"
+        "url": "https://www.openstreetmap.org/node/3667603562",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -5459,19 +6036,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Varshava%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Varshava%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/2568788473"
+        "url": "https://www.openstreetmap.org/node/2568788473",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -5531,19 +6112,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Kolytsova%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Kolytsova%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/7341716024"
+        "url": "https://www.openstreetmap.org/node/7341716024",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -5603,19 +6188,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Rakhmat%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Rakhmat%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5605660235"
+        "url": "https://www.openstreetmap.org/node/5605660235",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -5676,23 +6265,147 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Aydarbek%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Aydarbek%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5767351232"
+        "url": "https://www.openstreetmap.org/node/5767351232",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [39.70223, 71.71538, 3255],
+        [39.69984, 71.71506, 3241],
+        [39.69935, 71.71551, 3247],
+        [39.69834, 71.71547, 3278],
+        [39.69741, 71.71615, 3305],
+        [39.69466, 71.71579, 3410],
+        [39.69296, 71.71577, 3484],
+        [39.69206, 71.71628, 3507],
+        [39.69056, 71.71637, 3536],
+        [39.68897, 71.71685, 3553],
+        [39.68763, 71.71687, 3579],
+        [39.68691, 71.71769, 3594],
+        [39.6841, 71.71701, 3626],
+        [39.68181, 71.71738, 3648],
+        [39.68102, 71.71707, 3655],
+        [39.67976, 71.71785, 3661],
+        [39.6783, 71.718, 3675],
+        [39.67496, 71.71773, 3701],
+        [39.67335, 71.71876, 3718],
+        [39.67253, 71.71818, 3714],
+        [39.67169, 71.71719, 3711],
+        [39.67148, 71.71772, 3714],
+        [39.67032, 71.71836, 3729],
+        [39.66994, 71.71903, 3745],
+        [39.66893, 71.72002, 3766],
+        [39.66775, 71.72076, 3785],
+        [39.66718, 71.72076, 3793],
+        [39.6665, 71.72159, 3796],
+        [39.66619, 71.72231, 3802],
+        [39.66536, 71.72237, 3808],
+        [39.66326, 71.72185, 3842],
+        [39.66219, 71.72179, 3857],
+        [39.66167, 71.72195, 3864],
+        [39.66098, 71.72285, 3883],
+        [39.66078, 71.724, 3920],
+        [39.66083, 71.72593, 3974],
+        [39.66053, 71.72725, 4004],
+        [39.65932, 71.72983, 4043],
+        [39.65876, 71.7302, 4049],
+        [39.65888, 71.73058, 4056],
+        [39.65918, 71.73074, 4061],
+        [39.65926, 71.73127, 4074],
+        [39.65901, 71.732, 4101],
+        [39.65902, 71.73242, 4124],
+        [39.65838, 71.73354, 4197],
+        [39.65757, 71.73323, 4211],
+        [39.65687, 71.7349, 4126],
+        [39.65664, 71.73513, 4106],
+        [39.65491, 71.73517, 4046],
+        [39.65437, 71.73534, 4027],
+        [39.65357, 71.73584, 3992],
+        [39.65288, 71.73659, 3953],
+        [39.65115, 71.73726, 3901],
+        [39.65002, 71.73843, 3863],
+        [39.64891, 71.73926, 3796],
+        [39.64753, 71.73951, 3728],
+        [39.6467, 71.73991, 3691],
+        [39.64618, 71.73967, 3661],
+        [39.64486, 71.73843, 3583],
+        [39.64413, 71.73715, 3557],
+        [39.64378, 71.73517, 3558],
+        [39.64314, 71.7333, 3578],
+        [39.64268, 71.73358, 3570],
+        [39.64192, 71.73085, 3613],
+        [39.63956, 71.7251, 3790],
+        [39.63889, 71.72403, 3807],
+        [39.63771, 71.7239, 3807],
+        [39.63717, 71.72179, 3848],
+        [39.63715, 71.72061, 3865],
+        [39.63668, 71.71887, 3890],
+        [39.63705, 71.71796, 3899],
+        [39.63794, 71.71665, 3933],
+        [39.63761, 71.71304, 3961],
+        [39.63725, 71.71181, 3949],
+        [39.63733, 71.71156, 3951],
+        [39.63557, 71.70884, 3988],
+        [39.63365, 71.70769, 4035],
+        [39.63232, 71.70609, 4079],
+        [39.63254, 71.70254, 4132],
+        [39.63222, 71.70014, 4134],
+        [39.63184, 71.6995, 4135],
+        [39.63142, 71.69946, 4137],
+        [39.63115, 71.69919, 4145],
+        [39.63055, 71.6981, 4188],
+        [39.63011, 71.69662, 4223],
+        [39.6301, 71.69565, 4243],
+        [39.63076, 71.69499, 4272],
+        [39.63103, 71.69376, 4311],
+        [39.63087, 71.69346, 4326],
+        [39.63033, 71.6932, 4346],
+        [39.63023, 71.69283, 4361],
+        [39.63034, 71.69229, 4381],
+        [39.63115, 71.69141, 4410],
+        [39.63145, 71.69057, 4432],
+        [39.63169, 71.69021, 4416],
+        [39.63372, 71.69053, 4398],
+        [39.6344, 71.69004, 4403],
+        [39.6337, 71.68817, 4258],
+        [39.63372, 71.68678, 4174],
+        [39.63408, 71.68429, 4097],
+        [39.63418, 71.68081, 4107],
+        [39.63346, 71.67468, 4147],
+        [39.63316, 71.67026, 4203],
+        [39.63418, 71.66596, 4247],
+        [39.63468, 71.6627, 4289],
+        [39.63564, 71.65987, 4310],
+        [39.63627, 71.65618, 4338],
+        [39.63703, 71.65463, 4352],
+        [39.63696, 71.65099, 4384],
+        [39.63653, 71.64884, 4398],
+        [39.63643, 71.64588, 4450],
+        [39.63694, 71.6418, 4474],
+        [39.6365, 71.6397, 4486],
+        [39.63547, 71.63641, 4517],
+        [39.63538, 71.63502, 4539],
+        [39.64177, 71.63206, 5127]
+      ]
+    },
     "estimated": [
       "distanceKm",
       "ascentM",
@@ -5754,19 +6467,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Leytenantov%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Leytenantov%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5607881688"
+        "url": "https://www.openstreetmap.org/node/5607881688",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -5826,19 +6543,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Shahtyorov%20Ukrainy%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Shahtyorov%20Ukrainy%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/10218666692"
+        "url": "https://www.openstreetmap.org/node/10218666692",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -5898,19 +6619,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Mystyr%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Mystyr%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5604552012"
+        "url": "https://www.openstreetmap.org/node/5604552012",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -5970,19 +6695,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Aygyuly%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Aygyuly%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5605661126"
+        "url": "https://www.openstreetmap.org/node/5605661126",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -6042,19 +6771,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Karpinskogo%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Karpinskogo%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5605661080"
+        "url": "https://www.openstreetmap.org/node/5605661080",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -6114,19 +6847,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Parhomenko%20chokusu%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Parhomenko%20chokusu%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5605661078"
+        "url": "https://www.openstreetmap.org/node/5605661078",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -6186,19 +6923,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Tekelik%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Tekelik%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5760494014"
+        "url": "https://www.openstreetmap.org/node/5760494014",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -6258,19 +6999,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Tushunbodum%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Tushunbodum%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5605660234"
+        "url": "https://www.openstreetmap.org/node/5605660234",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -6330,19 +7075,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Bogatyri%20chokusu%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Bogatyri%20chokusu%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5605661082"
+        "url": "https://www.openstreetmap.org/node/5605661082",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -6402,19 +7151,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Hoturtau%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Hoturtau%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/3398537782"
+        "url": "https://www.openstreetmap.org/node/3398537782",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -6474,19 +7227,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Djigit%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Djigit%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5588966373"
+        "url": "https://www.openstreetmap.org/node/5588966373",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -6546,19 +7303,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Kommuna%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Kommuna%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5767351224"
+        "url": "https://www.openstreetmap.org/node/5767351224",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -6618,19 +7379,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Muztok%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Muztok%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/2621685411"
+        "url": "https://www.openstreetmap.org/node/2621685411",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -6690,19 +7455,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Dzhamansuu%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Dzhamansuu%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/10215578409"
+        "url": "https://www.openstreetmap.org/node/10215578409",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -6762,19 +7531,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Nochnaya%20babochka%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Nochnaya%20babochka%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5604553165"
+        "url": "https://www.openstreetmap.org/node/5604553165",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -6834,19 +7607,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Skobelev%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Skobelev%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/7249263223"
+        "url": "https://www.openstreetmap.org/node/7249263223",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -6906,19 +7683,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Kichik-Aylama%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Kichik-Aylama%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5760392688"
+        "url": "https://www.openstreetmap.org/node/5760392688",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -6978,19 +7759,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Amundsen%20peak%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Amundsen%20peak%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/1867556465"
+        "url": "https://www.openstreetmap.org/node/1867556465",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -7050,19 +7835,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Mur%20Samir%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Mur%20Samir%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5604552013"
+        "url": "https://www.openstreetmap.org/node/5604552013",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -7122,19 +7911,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Oroy%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Oroy%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5605661127"
+        "url": "https://www.openstreetmap.org/node/5605661127",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -7194,19 +7987,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Meridian%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Meridian%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5605661125"
+        "url": "https://www.openstreetmap.org/node/5605661125",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -7266,19 +8063,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Belyy%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Belyy%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/9014307126"
+        "url": "https://www.openstreetmap.org/node/9014307126",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -7338,19 +8139,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Alexander%20von%20Humboldt%20peak%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Alexander%20von%20Humboldt%20peak%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/3299235107"
+        "url": "https://www.openstreetmap.org/node/3299235107",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -7410,19 +8215,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Aksakal%20chokusu%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Aksakal%20chokusu%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5605661081"
+        "url": "https://www.openstreetmap.org/node/5605661081",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -7482,19 +8291,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Ushbinka%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Ushbinka%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/9198874219"
+        "url": "https://www.openstreetmap.org/node/9198874219",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -7554,19 +8367,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Turkluba%20Mgu%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Turkluba%20Mgu%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5604555953"
+        "url": "https://www.openstreetmap.org/node/5604555953",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -7626,19 +8443,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Sovetskih%20shkolynikov%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Sovetskih%20shkolynikov%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/3417331103"
+        "url": "https://www.openstreetmap.org/node/3417331103",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -7698,19 +8519,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Dostoevskogo%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Dostoevskogo%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/3667603862"
+        "url": "https://www.openstreetmap.org/node/3667603862",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -7770,19 +8595,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Sauk-Dzhaylyau%20Vostochnyy%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Sauk-Dzhaylyau%20Vostochnyy%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/9164779335"
+        "url": "https://www.openstreetmap.org/node/9164779335",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -7842,19 +8671,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Uzlovoy%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Uzlovoy%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/1995173698"
+        "url": "https://www.openstreetmap.org/node/1995173698",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -7914,19 +8747,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Ostrokonechnaya%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Ostrokonechnaya%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5765349765"
+        "url": "https://www.openstreetmap.org/node/5765349765",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -7986,19 +8823,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Snk%20Kirgizii%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Snk%20Kirgizii%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5604555955"
+        "url": "https://www.openstreetmap.org/node/5604555955",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -8057,23 +8898,149 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Aktash%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Aktash%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/3363501887"
+        "url": "https://www.openstreetmap.org/node/3363501887",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [39.9171, 71.76018, 2319],
+        [39.91531, 71.76077, 2350],
+        [39.91498, 71.76193, 2375],
+        [39.91336, 71.76382, 2401],
+        [39.91306, 71.7646, 2406],
+        [39.91232, 71.76569, 2430],
+        [39.91189, 71.76706, 2447],
+        [39.9113, 71.76762, 2459],
+        [39.9103, 71.76753, 2504],
+        [39.91024, 71.768, 2494],
+        [39.91006, 71.76801, 2499],
+        [39.90992, 71.76834, 2502],
+        [39.90908, 71.76902, 2527],
+        [39.90809, 71.76954, 2540],
+        [39.90677, 71.76982, 2559],
+        [39.90507, 71.77069, 2572],
+        [39.90407, 71.77153, 2581],
+        [39.90395, 71.77181, 2579],
+        [39.90317, 71.77214, 2596],
+        [39.90165, 71.77334, 2623],
+        [39.90034, 71.77331, 2657],
+        [39.90008, 71.77401, 2652],
+        [39.89959, 71.77386, 2664],
+        [39.89893, 71.77457, 2682],
+        [39.89727, 71.77547, 2718],
+        [39.89687, 71.77602, 2726],
+        [39.8957, 71.77658, 2751],
+        [39.89524, 71.77778, 2760],
+        [39.89431, 71.77908, 2774],
+        [39.89345, 71.77941, 2777],
+        [39.89318, 71.77993, 2781],
+        [39.89203, 71.78066, 2796],
+        [39.88972, 71.78081, 2831],
+        [39.88932, 71.78051, 2843],
+        [39.88785, 71.78097, 2850],
+        [39.88636, 71.78088, 2879],
+        [39.88468, 71.77972, 2942],
+        [39.88402, 71.77905, 2962],
+        [39.88229, 71.77834, 2982],
+        [39.88137, 71.77759, 3004],
+        [39.8796, 71.77679, 3018],
+        [39.87853, 71.77667, 3023],
+        [39.87715, 71.7769, 3039],
+        [39.87661, 71.77664, 3051],
+        [39.87625, 71.77674, 3046],
+        [39.87531, 71.77604, 3090],
+        [39.87491, 71.77517, 3112],
+        [39.8742, 71.77457, 3099],
+        [39.87333, 71.77342, 3112],
+        [39.8731, 71.77264, 3129],
+        [39.87256, 71.7728, 3114],
+        [39.87222, 71.7722, 3133],
+        [39.87144, 71.77269, 3135],
+        [39.87169, 71.77443, 3121],
+        [39.87119, 71.77488, 3148],
+        [39.8708, 71.77555, 3151],
+        [39.86977, 71.77604, 3179],
+        [39.86939, 71.77592, 3202],
+        [39.86915, 71.77608, 3207],
+        [39.86886, 71.77663, 3209],
+        [39.86878, 71.77733, 3201],
+        [39.86767, 71.77755, 3246],
+        [39.86741, 71.77786, 3251],
+        [39.86683, 71.7781, 3269],
+        [39.86665, 71.77887, 3255],
+        [39.86639, 71.77917, 3267],
+        [39.8658, 71.77913, 3289],
+        [39.86557, 71.77943, 3301],
+        [39.86511, 71.77959, 3325],
+        [39.86473, 71.77942, 3346],
+        [39.86441, 71.77874, 3369],
+        [39.86299, 71.77873, 3403],
+        [39.86223, 71.77897, 3413],
+        [39.8591, 71.77711, 3463],
+        [39.85817, 71.77694, 3485],
+        [39.85727, 71.77703, 3499],
+        [39.85526, 71.77627, 3524],
+        [39.85476, 71.77649, 3539],
+        [39.85211, 71.77575, 3601],
+        [39.85136, 71.77611, 3614],
+        [39.85057, 71.77578, 3617],
+        [39.84983, 71.77583, 3626],
+        [39.84902, 71.77538, 3629],
+        [39.84828, 71.77521, 3638],
+        [39.84763, 71.77538, 3644],
+        [39.8471, 71.77588, 3657],
+        [39.84581, 71.77604, 3664],
+        [39.84416, 71.77603, 3691],
+        [39.84222, 71.77557, 3730],
+        [39.84143, 71.77558, 3750],
+        [39.84057, 71.77482, 3781],
+        [39.84018, 71.77415, 3803],
+        [39.83973, 71.77396, 3810],
+        [39.838, 71.77503, 3827],
+        [39.83468, 71.77616, 3859],
+        [39.83454, 71.77781, 3877],
+        [39.8336, 71.77855, 3890],
+        [39.83199, 71.77905, 3909],
+        [39.83158, 71.77888, 3916],
+        [39.83044, 71.77902, 3937],
+        [39.82948, 71.77978, 3962],
+        [39.82874, 71.77943, 3992],
+        [39.82571, 71.78057, 4064],
+        [39.82296, 71.78098, 4062],
+        [39.82212, 71.78074, 4073],
+        [39.81714, 71.7804, 4264],
+        [39.81613, 71.78013, 4316],
+        [39.81367, 71.77988, 4426],
+        [39.81218, 71.77824, 4350],
+        [39.81244, 71.77774, 4362],
+        [39.81276, 71.77596, 4375],
+        [39.81135, 71.76952, 4375],
+        [39.81162, 71.76857, 4416],
+        [39.81346, 71.76686, 4591],
+        [39.81421, 71.76699, 4650],
+        [39.81581, 71.76592, 4813],
+        [39.81671, 71.76602, 4801],
+        [39.81669, 71.76422, 4950]
+      ]
+    },
     "estimated": [
       "distanceKm",
       "ascentM",
@@ -8131,19 +9098,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Laetitia%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Laetitia%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5605660237"
+        "url": "https://www.openstreetmap.org/node/5605660237",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -8203,19 +9174,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Sovetskaya%20Rossia%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Sovetskaya%20Rossia%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5605660735"
+        "url": "https://www.openstreetmap.org/node/5605660735",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -8275,23 +9250,28 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Gezart%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Gezart%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/349009586"
+        "url": "https://www.openstreetmap.org/node/349009586",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Routes on Camptocamp (1)",
-        "url": "https://www.camptocamp.org/waypoints/1601228"
+        "url": "https://www.camptocamp.org/waypoints/1601228",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -8351,19 +9331,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Vilynyusskogo%20universiteta%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Vilynyusskogo%20universiteta%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5605660736"
+        "url": "https://www.openstreetmap.org/node/5605660736",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -8423,19 +9407,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Ak-suu%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Ak-suu%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/3663348924"
+        "url": "https://www.openstreetmap.org/node/3663348924",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -8495,19 +9483,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Shumkar%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Shumkar%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5604552010"
+        "url": "https://www.openstreetmap.org/node/5604552010",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -8567,19 +9559,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Sibirskih%20Universitetov%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Sibirskih%20Universitetov%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/1867556519"
+        "url": "https://www.openstreetmap.org/node/1867556519",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -8639,19 +9635,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Uch-zeid%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Uch-zeid%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5604556495"
+        "url": "https://www.openstreetmap.org/node/5604556495",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -8711,19 +9711,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Zmeya%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Zmeya%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5604555990"
+        "url": "https://www.openstreetmap.org/node/5604555990",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -8783,19 +9787,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Marona%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Marona%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/8925821379"
+        "url": "https://www.openstreetmap.org/node/8925821379",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -8855,19 +9863,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Leningradets%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Leningradets%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5767976408"
+        "url": "https://www.openstreetmap.org/node/5767976408",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -8927,27 +9939,103 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Semenov-Tian-Shansky_Peak"
+        "url": "https://en.wikipedia.org/wiki/Semenov-Tian-Shansky_Peak",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/3345999243"
+        "url": "https://www.openstreetmap.org/node/3345999243",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Routes on Camptocamp (1)",
-        "url": "https://www.camptocamp.org/waypoints/947477"
+        "url": "https://www.camptocamp.org/waypoints/947477",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [42.55676, 74.49726, 2519],
+        [42.55678, 74.4974, 2521],
+        [42.55638, 74.49761, 2518],
+        [42.5562, 74.49845, 2526],
+        [42.55605, 74.49991, 2550],
+        [42.55611, 74.50101, 2576],
+        [42.55572, 74.50236, 2602],
+        [42.55494, 74.50399, 2615],
+        [42.55342, 74.50589, 2608],
+        [42.55285, 74.50714, 2628],
+        [42.55241, 74.50771, 2628],
+        [42.5527, 74.50883, 2656],
+        [42.55268, 74.50933, 2648],
+        [42.55237, 74.50945, 2629],
+        [42.55184, 74.50923, 2608],
+        [42.55148, 74.51041, 2638],
+        [42.55074, 74.51087, 2634],
+        [42.55021, 74.51153, 2648],
+        [42.54948, 74.51365, 2686],
+        [42.54827, 74.51495, 2718],
+        [42.54744, 74.51539, 2725],
+        [42.54696, 74.516, 2744],
+        [42.54532, 74.51671, 2816],
+        [42.54488, 74.51657, 2832],
+        [42.54381, 74.5172, 2901],
+        [42.54351, 74.51758, 2924],
+        [42.54329, 74.51758, 2929],
+        [42.54269, 74.51822, 2973],
+        [42.54097, 74.51873, 3023],
+        [42.53915, 74.52039, 3139],
+        [42.53888, 74.52045, 3141],
+        [42.53874, 74.5203, 3130],
+        [42.53832, 74.52104, 3182],
+        [42.53794, 74.52107, 3188],
+        [42.53766, 74.52168, 3229],
+        [42.5369, 74.52242, 3276],
+        [42.53662, 74.52293, 3297],
+        [42.53631, 74.52546, 3361],
+        [42.53513, 74.52858, 3381],
+        [42.53508, 74.52927, 3400],
+        [42.53478, 74.52965, 3392],
+        [42.53465, 74.53016, 3395],
+        [42.53313, 74.53195, 3402],
+        [42.53299, 74.5327, 3419],
+        [42.53263, 74.53329, 3440],
+        [42.53266, 74.5339, 3466],
+        [42.5328, 74.5341, 3477],
+        [42.53268, 74.5349, 3507],
+        [42.53241, 74.53528, 3512],
+        [42.5325, 74.53631, 3531],
+        [42.5322, 74.53725, 3543],
+        [42.53231, 74.53749, 3552],
+        [42.53205, 74.53815, 3555],
+        [42.53195, 74.53916, 3569],
+        [42.53086, 74.54114, 3616],
+        [42.53033, 74.54287, 3663],
+        [42.52906, 74.54375, 3672],
+        [42.52901, 74.54428, 3693],
+        [42.52839, 74.54537, 3738],
+        [42.5269, 74.54656, 3773],
+        [42.52321, 74.55065, 3902],
+        [42.52384, 74.55504, 4138],
+        [42.52414, 74.55583, 4180],
+        [42.52547, 74.55778, 4208],
+        [42.52617, 74.55833, 4239],
+        [42.52744, 74.56102, 4305],
+        [42.52089, 74.57155, 4895]
+      ]
+    },
     "estimated": [
       "distanceKm",
       "ascentM",
@@ -9009,19 +10097,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Parus%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Parus%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/3700494182"
+        "url": "https://www.openstreetmap.org/node/3700494182",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -9081,19 +10173,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Saharova%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Saharova%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/2956454570"
+        "url": "https://www.openstreetmap.org/node/2956454570",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -9153,23 +10249,145 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Fergana%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Fergana%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/3364599681"
+        "url": "https://www.openstreetmap.org/node/3364599681",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [39.9171, 71.76018, 2319],
+        [39.91531, 71.76077, 2350],
+        [39.91498, 71.76193, 2375],
+        [39.91336, 71.76382, 2401],
+        [39.91306, 71.7646, 2406],
+        [39.91232, 71.76569, 2430],
+        [39.91189, 71.76706, 2447],
+        [39.9113, 71.76762, 2459],
+        [39.9103, 71.76753, 2504],
+        [39.91024, 71.768, 2494],
+        [39.91006, 71.76801, 2499],
+        [39.90992, 71.76834, 2502],
+        [39.90908, 71.76902, 2527],
+        [39.90809, 71.76954, 2540],
+        [39.90677, 71.76982, 2559],
+        [39.90507, 71.77069, 2572],
+        [39.90407, 71.77153, 2581],
+        [39.90395, 71.77181, 2579],
+        [39.90317, 71.77214, 2596],
+        [39.90165, 71.77334, 2623],
+        [39.90034, 71.77331, 2657],
+        [39.90008, 71.77401, 2652],
+        [39.89959, 71.77386, 2664],
+        [39.89893, 71.77457, 2682],
+        [39.89727, 71.77547, 2718],
+        [39.89687, 71.77602, 2726],
+        [39.8957, 71.77658, 2751],
+        [39.89524, 71.77778, 2760],
+        [39.89431, 71.77908, 2774],
+        [39.89345, 71.77941, 2777],
+        [39.89318, 71.77993, 2781],
+        [39.89203, 71.78066, 2796],
+        [39.88933, 71.78073, 2836],
+        [39.88896, 71.7808, 2835],
+        [39.88889, 71.78104, 2830],
+        [39.88851, 71.78118, 2832],
+        [39.88842, 71.78183, 2832],
+        [39.88795, 71.78306, 2851],
+        [39.88791, 71.78407, 2865],
+        [39.88817, 71.78444, 2894],
+        [39.88828, 71.78552, 2918],
+        [39.88809, 71.78722, 2943],
+        [39.88777, 71.78831, 2951],
+        [39.88793, 71.78884, 2966],
+        [39.88791, 71.79012, 2989],
+        [39.88773, 71.79098, 2999],
+        [39.8878, 71.79151, 3015],
+        [39.88725, 71.79382, 3031],
+        [39.88715, 71.79597, 3061],
+        [39.88653, 71.79868, 3087],
+        [39.88656, 71.80061, 3112],
+        [39.88692, 71.8028, 3126],
+        [39.88634, 71.80783, 3150],
+        [39.88604, 71.80926, 3163],
+        [39.8851, 71.81073, 3168],
+        [39.88461, 71.81101, 3167],
+        [39.88299, 71.81297, 3190],
+        [39.88019, 71.81492, 3223],
+        [39.88042, 71.81532, 3233],
+        [39.88027, 71.81551, 3237],
+        [39.87898, 71.81643, 3254],
+        [39.87814, 71.81665, 3260],
+        [39.87701, 71.81787, 3297],
+        [39.87521, 71.81821, 3298],
+        [39.87479, 71.8185, 3317],
+        [39.87429, 71.81843, 3324],
+        [39.87378, 71.81802, 3329],
+        [39.87249, 71.81818, 3346],
+        [39.87197, 71.81787, 3348],
+        [39.87159, 71.81834, 3373],
+        [39.87037, 71.81858, 3410],
+        [39.86775, 71.81765, 3438],
+        [39.86602, 71.81788, 3453],
+        [39.86587, 71.81757, 3462],
+        [39.86445, 71.8175, 3486],
+        [39.8616, 71.81831, 3582],
+        [39.86059, 71.81908, 3595],
+        [39.85957, 71.81908, 3609],
+        [39.85836, 71.81939, 3608],
+        [39.85554, 71.81854, 3663],
+        [39.85465, 71.81865, 3670],
+        [39.85431, 71.81889, 3670],
+        [39.85167, 71.81967, 3695],
+        [39.85046, 71.81974, 3715],
+        [39.84871, 71.82077, 3726],
+        [39.84676, 71.82015, 3746],
+        [39.84509, 71.82011, 3753],
+        [39.84397, 71.82139, 3771],
+        [39.84178, 71.82125, 3810],
+        [39.83875, 71.8184, 3859],
+        [39.83804, 71.8174, 3871],
+        [39.83752, 71.81624, 3883],
+        [39.83663, 71.81537, 3903],
+        [39.83399, 71.81401, 3957],
+        [39.83345, 71.81334, 3978],
+        [39.83307, 71.81252, 3998],
+        [39.83288, 71.81118, 4040],
+        [39.83287, 71.80976, 4087],
+        [39.83269, 71.80912, 4102],
+        [39.83187, 71.80984, 4077],
+        [39.83108, 71.81003, 4092],
+        [39.82972, 71.80967, 4116],
+        [39.82826, 71.80828, 4136],
+        [39.82719, 71.80775, 4151],
+        [39.82677, 71.80724, 4158],
+        [39.82548, 71.80643, 4152],
+        [39.82456, 71.80524, 4176],
+        [39.82385, 71.80475, 4199],
+        [39.82233, 71.80423, 4237],
+        [39.82174, 71.80382, 4249],
+        [39.82032, 71.80176, 4295],
+        [39.8179, 71.8011, 4304],
+        [39.81366, 71.79891, 4398],
+        [39.80918, 71.81009, 4870]
+      ]
+    },
     "estimated": [
       "distanceKm",
       "ascentM",
@@ -9231,19 +10449,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Karatau%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Karatau%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/349008994"
+        "url": "https://www.openstreetmap.org/node/349008994",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -9303,19 +10525,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pastuhova%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Pastuhova%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/3336726226"
+        "url": "https://www.openstreetmap.org/node/3336726226",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -9375,19 +10601,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Haokan%20Severnyy%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Haokan%20Severnyy%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5604556494"
+        "url": "https://www.openstreetmap.org/node/5604556494",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -9447,19 +10677,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Kumay%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Kumay%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5604552016"
+        "url": "https://www.openstreetmap.org/node/5604552016",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -9519,19 +10753,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Dzhukuchak%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Dzhukuchak%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5604554298"
+        "url": "https://www.openstreetmap.org/node/5604554298",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -9591,19 +10829,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Engelygardta%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Engelygardta%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5605660267"
+        "url": "https://www.openstreetmap.org/node/5605660267",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -9664,27 +10906,69 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Petrovsky%20Peak%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Petrovsky%20Peak%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/2439696849"
+        "url": "https://www.openstreetmap.org/node/2439696849",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Routes on Camptocamp (1)",
-        "url": "https://www.camptocamp.org/waypoints/291357"
+        "url": "https://www.camptocamp.org/waypoints/291357",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [39.47745, 72.91208, 3621],
+        [39.47749, 72.91149, 3623],
+        [39.47681, 72.91038, 3629],
+        [39.47601, 72.90785, 3631],
+        [39.47575, 72.90755, 3632],
+        [39.47472, 72.90708, 3639],
+        [39.47436, 72.90615, 3659],
+        [39.47448, 72.90528, 3684],
+        [39.47415, 72.90259, 3826],
+        [39.4744, 72.90089, 3921],
+        [39.47409, 72.89862, 4006],
+        [39.47383, 72.89854, 4004],
+        [39.47234, 72.89904, 4041],
+        [39.46969, 72.89876, 4084],
+        [39.46949, 72.8988, 4093],
+        [39.46943, 72.89906, 4107],
+        [39.46802, 72.89874, 4152],
+        [39.46601, 72.89876, 4260],
+        [39.46532, 72.89841, 4278],
+        [39.46478, 72.89786, 4290],
+        [39.46401, 72.8975, 4328],
+        [39.46381, 72.89758, 4343],
+        [39.46266, 72.8968, 4436],
+        [39.46217, 72.89585, 4479],
+        [39.46187, 72.89474, 4493],
+        [39.46033, 72.89295, 4600],
+        [39.46019, 72.8915, 4624],
+        [39.45986, 72.89095, 4659],
+        [39.45946, 72.88961, 4678],
+        [39.45939, 72.88794, 4661],
+        [39.45894, 72.88704, 4668],
+        [39.45869, 72.88592, 4677],
+        [39.45854, 72.88402, 4825]
+      ]
+    },
     "estimated": [
       "distanceKm",
       "ascentM",
@@ -9746,19 +11030,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Odessa%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Odessa%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5742773372"
+        "url": "https://www.openstreetmap.org/node/5742773372",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -9818,19 +11106,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Ittish%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Ittish%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5604554296"
+        "url": "https://www.openstreetmap.org/node/5604554296",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -9890,19 +11182,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Synovey%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Synovey%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/7315161547"
+        "url": "https://www.openstreetmap.org/node/7315161547",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -9962,19 +11258,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Sigitov%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Sigitov%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/2147900832"
+        "url": "https://www.openstreetmap.org/node/2147900832",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -10034,19 +11334,23 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Free_Korea_Peak"
+        "url": "https://en.wikipedia.org/wiki/Free_Korea_Peak",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/3346060493"
+        "url": "https://www.openstreetmap.org/node/3346060493",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -10106,19 +11410,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Bird%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Bird%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/3667603561"
+        "url": "https://www.openstreetmap.org/node/3667603561",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -10178,19 +11486,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Bayaman%20Uzlovaya%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Bayaman%20Uzlovaya%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5604556498"
+        "url": "https://www.openstreetmap.org/node/5604556498",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -10250,19 +11562,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Choktal%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Choktal%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5578960584"
+        "url": "https://www.openstreetmap.org/node/5578960584",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -10322,19 +11638,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Kalashnikova%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Kalashnikova%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/11198182869"
+        "url": "https://www.openstreetmap.org/node/11198182869",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -10394,19 +11714,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Kara-Kungey%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Kara-Kungey%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/2145680101"
+        "url": "https://www.openstreetmap.org/node/2145680101",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -10466,19 +11790,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Kensu%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Kensu%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5604556422"
+        "url": "https://www.openstreetmap.org/node/5604556422",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -10538,23 +11866,34 @@
     "links": [
       {
         "label": "Wikipedia (ru)",
-        "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%B1%D0%B4%D1%80%D0%B0%D1%85%D0%BC%D0%B0%D0%BD%D0%BE%D0%B2,_%D0%AE%D1%81%D1%83%D0%BF_%D0%90%D0%B1%D0%B4%D1%80%D0%B0%D1%85%D0%BC%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87"
+        "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%B1%D0%B4%D1%80%D0%B0%D1%85%D0%BC%D0%B0%D0%BD%D0%BE%D0%B2,_%D0%AE%D1%81%D1%83%D0%BF_%D0%90%D0%B1%D0%B4%D1%80%D0%B0%D1%85%D0%BC%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/13823974264"
+        "url": "https://www.openstreetmap.org/node/13823974264",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Portrait_of_Jusup_Abdrakhmanov.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Portrait_of_Jusup_Abdrakhmanov.jpg",
+      "author": "Unknown",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Jusup_Abdrakhmanov.jpg"
+    },
     "gearNeeded": [
       "helmet",
       "crampons",
@@ -10610,19 +11949,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Tuhachevskogo%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Tuhachevskogo%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5605660831"
+        "url": "https://www.openstreetmap.org/node/5605660831",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -10682,19 +12025,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Bar-Tau%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Bar-Tau%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5604556453"
+        "url": "https://www.openstreetmap.org/node/5604556453",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -10754,23 +12101,28 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Alybatros%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Alybatros%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5605660902"
+        "url": "https://www.openstreetmap.org/node/5605660902",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       },
       {
         "label": "Routes on Camptocamp (1)",
-        "url": "https://www.camptocamp.org/waypoints/470891"
+        "url": "https://www.camptocamp.org/waypoints/470891",
+        "kind": "guidebook"
       }
     ],
     "contentSource": "generated",
@@ -10830,19 +12182,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Jumar-Too%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Jumar-Too%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/9875873146"
+        "url": "https://www.openstreetmap.org/node/9875873146",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -10902,19 +12258,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Palatka%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Palatka%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/11649241172"
+        "url": "https://www.openstreetmap.org/node/11649241172",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -10974,19 +12334,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Blyuhera%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Blyuhera%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5605660847"
+        "url": "https://www.openstreetmap.org/node/5605660847",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -11046,19 +12410,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Muzbulak%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Muzbulak%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5604555989"
+        "url": "https://www.openstreetmap.org/node/5604555989",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -11118,19 +12486,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Tashtambektor-Bashi%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Tashtambektor-Bashi%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5605660827"
+        "url": "https://www.openstreetmap.org/node/5605660827",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -11190,19 +12562,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Sibiryakov%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Sibiryakov%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/2117849223"
+        "url": "https://www.openstreetmap.org/node/2117849223",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -11262,19 +12638,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Moskvich%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Moskvich%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5767976406"
+        "url": "https://www.openstreetmap.org/node/5767976406",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -11334,19 +12714,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Karbysheva%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Karbysheva%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5605660841"
+        "url": "https://www.openstreetmap.org/node/5605660841",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -11406,19 +12790,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Sugut%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Sugut%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/10076719993"
+        "url": "https://www.openstreetmap.org/node/10076719993",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -11478,19 +12866,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Mustak%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Mustak%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/2117852203"
+        "url": "https://www.openstreetmap.org/node/2117852203",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -11550,19 +12942,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Bashnya%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Bashnya%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5604556436"
+        "url": "https://www.openstreetmap.org/node/5604556436",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -11622,19 +13018,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Angela%20Davis%20peak%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Angela%20Davis%20peak%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/3336576829"
+        "url": "https://www.openstreetmap.org/node/3336576829",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -11694,19 +13094,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Chaykovskiy%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Chaykovskiy%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/11155837757"
+        "url": "https://www.openstreetmap.org/node/11155837757",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -11766,19 +13170,23 @@
     "links": [
       {
         "label": "Wikipedia (ru)",
-        "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D0%BA_%D0%90%D0%B9%D1%82%D0%BC%D0%B0%D1%82%D0%BE%D0%B2%D0%B0"
+        "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D0%BA_%D0%90%D0%B9%D1%82%D0%BC%D0%B0%D1%82%D0%BE%D0%B2%D0%B0",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5604556493"
+        "url": "https://www.openstreetmap.org/node/5604556493",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -11838,19 +13246,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Ishanbulak%20-%20Ishenbulak%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Ishanbulak%20-%20Ishenbulak%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/12241649625"
+        "url": "https://www.openstreetmap.org/node/12241649625",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -11910,19 +13322,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Kirgizii%20Yuzhnaya%20vershina%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Kirgizii%20Yuzhnaya%20vershina%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/9626351187"
+        "url": "https://www.openstreetmap.org/node/9626351187",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -11982,19 +13398,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Kemin%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Kemin%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/349004946"
+        "url": "https://www.openstreetmap.org/node/349004946",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -12054,19 +13474,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Iskra%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Iskra%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/3336576809"
+        "url": "https://www.openstreetmap.org/node/3336576809",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -12126,19 +13550,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Hochmisha%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Hochmisha%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5604555314"
+        "url": "https://www.openstreetmap.org/node/5604555314",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -12198,19 +13626,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Moldo-Bashi%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Moldo-Bashi%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/3998101934"
+        "url": "https://www.openstreetmap.org/node/3998101934",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -12270,19 +13702,23 @@
     "links": [
       {
         "label": "Wikipedia (ru)",
-        "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D1%80%D1%8B%D0%BD%D1%82%D0%B0%D1%83"
+        "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D1%80%D1%8B%D0%BD%D1%82%D0%B0%D1%83",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5604555808"
+        "url": "https://www.openstreetmap.org/node/5604555808",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -12342,19 +13778,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Snezhnaya%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Snezhnaya%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/11987843844"
+        "url": "https://www.openstreetmap.org/node/11987843844",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -12414,19 +13854,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Tavria%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Tavria%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5610389644"
+        "url": "https://www.openstreetmap.org/node/5610389644",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -12486,19 +13930,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Lesgafta%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Pik%20Lesgafta%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/3336726184"
+        "url": "https://www.openstreetmap.org/node/3336726184",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -12558,19 +14006,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Salyk-Bashi%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Salyk-Bashi%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/3336576802"
+        "url": "https://www.openstreetmap.org/node/3336576802",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -12630,19 +14082,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Shankol%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Shankol%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/6187403488"
+        "url": "https://www.openstreetmap.org/node/6187403488",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -12702,19 +14158,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Kyzyl-Suu%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Kyzyl-Suu%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/1867556445"
+        "url": "https://www.openstreetmap.org/node/1867556445",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -12774,19 +14234,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Kantbastau%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Kantbastau%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/11137546877"
+        "url": "https://www.openstreetmap.org/node/11137546877",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -12846,19 +14310,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=28%20Panfilovtsev%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=28%20Panfilovtsev%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5604554269"
+        "url": "https://www.openstreetmap.org/node/5604554269",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -12918,19 +14386,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Kaliningrad%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Kaliningrad%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/6854463945"
+        "url": "https://www.openstreetmap.org/node/6854463945",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -12990,23 +14462,34 @@
     "links": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Iskhak_Razzakov"
+        "url": "https://en.wikipedia.org/wiki/Iskhak_Razzakov",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/10297463105"
+        "url": "https://www.openstreetmap.org/node/10297463105",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Iskhak_Razzakov.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/73/Iskhak_Razzakov.jpg",
+      "author": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Iskhak_Razzakov.jpg"
+    },
     "gearNeeded": [
       "helmet",
       "crampons",
@@ -13062,19 +14545,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Chontash%20Vostochnyy%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Chontash%20Vostochnyy%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5604555742"
+        "url": "https://www.openstreetmap.org/node/5604555742",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -13134,19 +14621,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Glavnyy%20Kurgan%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Glavnyy%20Kurgan%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/9592100184"
+        "url": "https://www.openstreetmap.org/node/9592100184",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -13206,19 +14697,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Kotin%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Kotin%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/5742772086"
+        "url": "https://www.openstreetmap.org/node/5742772086",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",
@@ -13278,19 +14773,23 @@
     "links": [
       {
         "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Amantoo%20mountain"
+        "url": "https://en.wikipedia.org/w/index.php?search=Amantoo%20mountain",
+        "kind": "wiki"
       },
       {
         "label": "OpenStreetMap peak",
-        "url": "https://www.openstreetmap.org/node/3345999025"
+        "url": "https://www.openstreetmap.org/node/3345999025",
+        "kind": "other"
       },
       {
         "label": "Mountain forecast (Kyrgyzhydromet)",
-        "url": "https://www.meteo.kg/"
+        "url": "https://www.meteo.kg/",
+        "kind": "forecast"
       },
       {
         "label": "Mountain forecast (Yr point forecast)",
-        "url": "https://www.yr.no/"
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
       }
     ],
     "contentSource": "generated",

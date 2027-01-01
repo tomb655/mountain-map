@@ -3019,7 +3019,11 @@
     "gapsM": 0,
     "maxSac": 4,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Fanlo",
+      "place": "village",
+      "km": 13.3
+    }
   },
   "ES-osm1250032444": {
     "status": "ok",
@@ -3038,7 +3042,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Bielsa",
+      "place": "village",
+      "km": 14.7
+    }
   },
   "ES-osm1250023524": {
     "status": "ok",
@@ -3057,7 +3065,11 @@
     "gapsM": 0,
     "maxSac": 3,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Bielsa",
+      "place": "village",
+      "km": 14.4
+    }
   },
   "ES-osm9292087344": {
     "status": "ok",
@@ -3076,7 +3088,11 @@
     "gapsM": 0,
     "maxSac": 2,
     "viaFerrata": false,
-    "nearestPlace": null
+    "nearestPlace": {
+      "name": "Bielsa",
+      "place": "village",
+      "km": 14.6
+    }
   },
   "ES-osm1250040083": {
     "status": "ok",

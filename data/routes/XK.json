@@ -510,52 +510,6 @@
       "km": 4.3
     }
   },
-  "XK-osm5736388713": {
-    "status": "ok",
-    "oneWayKm": 4.45,
-    "distanceKm": 8.9,
-    "ascentM": 881,
-    "startElevationM": 2051,
-    "start": {
-      "kind": "road",
-      "name": "Hridsko jezero",
-      "parking": "",
-      "lat": 42.5687,
-      "lon": 20.03017
-    },
-    "offPathM": 276,
-    "gapsM": 0,
-    "maxSac": 0,
-    "viaFerrata": false,
-    "nearestPlace": {
-      "name": "Dobërdol",
-      "place": "village",
-      "km": 3.9
-    }
-  },
-  "XK-osm3642833703": {
-    "status": "ok",
-    "oneWayKm": 6.6,
-    "distanceKm": 13.2,
-    "ascentM": 1151,
-    "startElevationM": 1651,
-    "start": {
-      "kind": "road",
-      "name": "",
-      "parking": "",
-      "lat": 42.51218,
-      "lon": 19.98352
-    },
-    "offPathM": 9,
-    "gapsM": 0,
-    "maxSac": 2,
-    "viaFerrata": false,
-    "nearestPlace": {
-      "name": "Çerem",
-      "place": "village",
-      "km": 2.6
-    }
-  },
   "XK-osm4058742320": {
     "status": "ok",
     "oneWayKm": 3.73,
@@ -671,52 +625,6 @@
       "km": 4.7
     }
   },
-  "XK-osm5046248833": {
-    "status": "ok",
-    "oneWayKm": 9.58,
-    "distanceKm": 19.2,
-    "ascentM": 1148,
-    "startElevationM": 1484,
-    "start": {
-      "kind": "road",
-      "name": "",
-      "parking": "",
-      "lat": 41.87864,
-      "lon": 20.52163
-    },
-    "offPathM": 6,
-    "gapsM": 0,
-    "maxSac": 0,
-    "viaFerrata": false,
-    "nearestPlace": {
-      "name": "Cajë",
-      "place": "village",
-      "km": 0.3
-    }
-  },
-  "XK-osm5387110181": {
-    "status": "ok",
-    "oneWayKm": 7.93,
-    "distanceKm": 15.9,
-    "ascentM": 633,
-    "startElevationM": 1763,
-    "start": {
-      "kind": "road",
-      "name": "Jezerće",
-      "parking": "",
-      "lat": 41.90095,
-      "lon": 20.62963
-    },
-    "offPathM": 55,
-    "gapsM": 0,
-    "maxSac": 0,
-    "viaFerrata": false,
-    "nearestPlace": {
-      "name": "Restelica - Restelicë",
-      "place": "village",
-      "km": 5.8
-    }
-  },
   "XK-osm26864156": {
     "status": "ok",
     "oneWayKm": 5.75,
@@ -807,6 +715,29 @@
       "name": "Studenicë",
       "place": "village",
       "km": 5.9
+    }
+  },
+  "XK-osm5387110181": {
+    "status": "ok",
+    "oneWayKm": 7.93,
+    "distanceKm": 15.9,
+    "ascentM": 633,
+    "startElevationM": 1763,
+    "start": {
+      "kind": "road",
+      "name": "Jezerće",
+      "parking": "",
+      "lat": 41.90095,
+      "lon": 20.62963
+    },
+    "offPathM": 55,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Restelica - Restelicë",
+      "place": "village",
+      "km": 5.8
     }
   },
   "XK-osm4556086139": {

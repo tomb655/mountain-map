@@ -19,7 +19,8 @@
     },
     "notes": "Munros (DoBIH class M, all in Scotland) plus the Furths of England and Wales (DoBIH class F, 3,000 ft summits outside Scotland; Irish Furths excluded as they are not in the UK). Munro Tops (class MT) are left out. Source: Database of British and Irish Hills, CC BY 4.0.",
     "attribution": "Database of British and Irish Hills v18.6 (CC BY 4.0)",
-    "peakCount": 303
+    "peakCount": 303,
+    "split": true
   },
   {
     "iso": "IE",
@@ -523,7 +524,8 @@
     "notes": "Named OpenStreetMap peaks of at least 1,500 m with at least 150 m prominence, computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes around the main mountain areas and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
     "borderToleranceKm": 5,
-    "peakCount": 631
+    "peakCount": 631,
+    "split": true
   },
   {
     "iso": "FR",
@@ -783,7 +785,8 @@
     "notes": "Named OpenStreetMap peaks of at least 2,500 m with at least 100 m prominence (the Pyrenees and Sierra Nevada), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Border summits on the Pyrenean crest are included.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
     "borderToleranceKm": 5,
-    "peakCount": 416
+    "peakCount": 416,
+    "split": true
   },
   {
     "iso": "AD",
@@ -847,7 +850,8 @@
     "notes": "Named OpenStreetMap peaks of at least 2,000 m with at least 100 m prominence in the Bavarian Alps, computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Border summits on the Austrian frontier (Zugspitze, Mädelegabel) are included.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
     "borderToleranceKm": 5,
-    "peakCount": 131
+    "peakCount": 131,
+    "split": true
   },
   {
     "iso": "LI",
@@ -1481,7 +1485,8 @@
     "notes": "Named OpenStreetMap peaks of at least 3,000 m with at least 150 m prominence in the Greater and Lesser Caucasus (Shkhara, Kazbek, Ushba, Tetnuldi), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
     "borderToleranceKm": 5,
-    "peakCount": 310
+    "peakCount": 310,
+    "split": true
   },
   {
     "iso": "CZ",
@@ -1645,7 +1650,8 @@
     "notes": "Named OpenStreetMap peaks of at least 3,000 m with at least 150 m prominence (Ararat, Kaçkar, Aladağlar, Erciyes, the Taurus and eastern Anatolia), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
     "borderToleranceKm": 5,
-    "peakCount": 210
+    "peakCount": 210,
+    "split": true
   },
   {
     "iso": "RU",
@@ -1687,7 +1693,8 @@
     "notes": "Named OpenStreetMap peaks of at least 3,000 m with at least 150 m prominence in the Russian Caucasus only (Elbrus, Bezengi, Dombay). Other Russian mountains are not included, computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
     "borderToleranceKm": 5,
-    "peakCount": 636
+    "peakCount": 636,
+    "split": true
   },
   {
     "iso": "AM",

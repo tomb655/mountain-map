@@ -993,6 +993,190 @@
       "km": 4.2
     }
   },
+  "DE-osm530747888": {
+    "status": "ok",
+    "oneWayKm": 6.49,
+    "distanceKm": 13,
+    "ascentM": 1720,
+    "startElevationM": 965,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 47.33012,
+      "lon": 10.26743
+    },
+    "offPathM": 145,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Faistenoy",
+      "place": "village",
+      "km": 2.4
+    }
+  },
+  "DE-osm285972358": {
+    "status": "ok",
+    "oneWayKm": 4.96,
+    "distanceKm": 9.9,
+    "ascentM": 1027,
+    "startElevationM": 1414,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 47.33489,
+      "lon": 10.23024
+    },
+    "offPathM": 55,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": true,
+    "nearestPlace": {
+      "name": "Faistenoy",
+      "place": "village",
+      "km": 3.2
+    }
+  },
+  "DE-osm285972359": {
+    "status": "ok",
+    "oneWayKm": 5.83,
+    "distanceKm": 11.7,
+    "ascentM": 1163,
+    "startElevationM": 1414,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 47.33489,
+      "lon": 10.23024
+    },
+    "offPathM": 1,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": true,
+    "nearestPlace": {
+      "name": "Faistenoy",
+      "place": "village",
+      "km": 3.2
+    }
+  },
+  "DE-osm285972360": {
+    "status": "ok",
+    "oneWayKm": 6.63,
+    "distanceKm": 13.3,
+    "ascentM": 1410,
+    "startElevationM": 1205,
+    "start": {
+      "kind": "road",
+      "name": "Schwendlestraße",
+      "parking": "",
+      "lat": 47.32199,
+      "lon": 10.1701
+    },
+    "offPathM": 13,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": true,
+    "nearestPlace": {
+      "name": "Mittelberg",
+      "place": "village",
+      "km": 1.2
+    }
+  },
+  "DE-osm259966061": {
+    "status": "ok",
+    "oneWayKm": 2.89,
+    "distanceKm": 5.8,
+    "ascentM": 736,
+    "startElevationM": 1715,
+    "start": {
+      "kind": "lift",
+      "name": "Zwerenalpbahn",
+      "parking": "",
+      "lat": 47.33402,
+      "lon": 10.19709
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Hirschegg",
+      "place": "village",
+      "km": 2.4
+    }
+  },
+  "DE-osm535311211": {
+    "status": "ok",
+    "oneWayKm": 5.4,
+    "distanceKm": 10.8,
+    "ascentM": 1428,
+    "startElevationM": 953,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 47.33452,
+      "lon": 10.26657
+    },
+    "offPathM": 581,
+    "gapsM": 239,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Faistenoy",
+      "place": "village",
+      "km": 2
+    }
+  },
+  "DE-osm480760326": {
+    "status": "ok",
+    "oneWayKm": 2.63,
+    "distanceKm": 5.3,
+    "ascentM": 401,
+    "startElevationM": 1733,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 47.34331,
+      "lon": 10.21959
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Riezlern",
+      "place": "village",
+      "km": 3
+    }
+  },
+  "DE-osm1136559130": {
+    "status": "ok",
+    "oneWayKm": 2.33,
+    "distanceKm": 4.7,
+    "ascentM": 515,
+    "startElevationM": 1744,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 47.34387,
+      "lon": 10.21984
+    },
+    "offPathM": 5,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Riezlern",
+      "place": "village",
+      "km": 2.9
+    }
+  },
   "DE-osm2622553312": {
     "status": "ok",
     "oneWayKm": 7.56,
@@ -2141,167 +2325,6 @@
       "name": "Tenneck",
       "place": "village",
       "km": 5
-    }
-  },
-  "DE-osm285972358": {
-    "status": "ok",
-    "oneWayKm": 4.96,
-    "distanceKm": 9.9,
-    "ascentM": 1027,
-    "startElevationM": 1414,
-    "start": {
-      "kind": "road",
-      "name": "",
-      "parking": "",
-      "lat": 47.33489,
-      "lon": 10.23024
-    },
-    "offPathM": 55,
-    "gapsM": 0,
-    "maxSac": 5,
-    "viaFerrata": true,
-    "nearestPlace": {
-      "name": "Faistenoy",
-      "place": "village",
-      "km": 3.2
-    }
-  },
-  "DE-osm285972359": {
-    "status": "ok",
-    "oneWayKm": 5.83,
-    "distanceKm": 11.7,
-    "ascentM": 1163,
-    "startElevationM": 1414,
-    "start": {
-      "kind": "road",
-      "name": "",
-      "parking": "",
-      "lat": 47.33489,
-      "lon": 10.23024
-    },
-    "offPathM": 1,
-    "gapsM": 0,
-    "maxSac": 5,
-    "viaFerrata": true,
-    "nearestPlace": {
-      "name": "Faistenoy",
-      "place": "village",
-      "km": 3.2
-    }
-  },
-  "DE-osm285972360": {
-    "status": "ok",
-    "oneWayKm": 6.63,
-    "distanceKm": 13.3,
-    "ascentM": 1410,
-    "startElevationM": 1205,
-    "start": {
-      "kind": "road",
-      "name": "Schwendlestraße",
-      "parking": "",
-      "lat": 47.32199,
-      "lon": 10.1701
-    },
-    "offPathM": 13,
-    "gapsM": 0,
-    "maxSac": 5,
-    "viaFerrata": true,
-    "nearestPlace": {
-      "name": "Mittelberg",
-      "place": "village",
-      "km": 1.2
-    }
-  },
-  "DE-osm259966061": {
-    "status": "ok",
-    "oneWayKm": 2.89,
-    "distanceKm": 5.8,
-    "ascentM": 736,
-    "startElevationM": 1715,
-    "start": {
-      "kind": "lift",
-      "name": "Zwerenalpbahn",
-      "parking": "",
-      "lat": 47.33402,
-      "lon": 10.19709
-    },
-    "offPathM": 2,
-    "gapsM": 0,
-    "maxSac": 5,
-    "viaFerrata": false,
-    "nearestPlace": {
-      "name": "Hirschegg",
-      "place": "village",
-      "km": 2.4
-    }
-  },
-  "DE-osm535311211": {
-    "status": "ok",
-    "oneWayKm": 5.4,
-    "distanceKm": 10.8,
-    "ascentM": 1428,
-    "startElevationM": 953,
-    "start": {
-      "kind": "road",
-      "name": "",
-      "parking": "",
-      "lat": 47.33452,
-      "lon": 10.26657
-    },
-    "offPathM": 581,
-    "gapsM": 239,
-    "maxSac": 0,
-    "viaFerrata": false,
-    "nearestPlace": {
-      "name": "Faistenoy",
-      "place": "village",
-      "km": 2
-    }
-  },
-  "DE-osm480760326": {
-    "status": "ok",
-    "oneWayKm": 2.63,
-    "distanceKm": 5.3,
-    "ascentM": 401,
-    "startElevationM": 1733,
-    "start": {
-      "kind": "road",
-      "name": "",
-      "parking": "",
-      "lat": 47.34331,
-      "lon": 10.21959
-    },
-    "offPathM": 0,
-    "gapsM": 0,
-    "maxSac": 2,
-    "viaFerrata": false,
-    "nearestPlace": {
-      "name": "Riezlern",
-      "place": "village",
-      "km": 3
-    }
-  },
-  "DE-osm1136559130": {
-    "status": "ok",
-    "oneWayKm": 2.33,
-    "distanceKm": 4.7,
-    "ascentM": 515,
-    "startElevationM": 1744,
-    "start": {
-      "kind": "road",
-      "name": "",
-      "parking": "",
-      "lat": 47.34387,
-      "lon": 10.21984
-    },
-    "offPathM": 5,
-    "gapsM": 0,
-    "maxSac": 2,
-    "viaFerrata": false,
-    "nearestPlace": {
-      "name": "Riezlern",
-      "place": "village",
-      "km": 2.9
     }
   },
   "DE-osm3237548037": {

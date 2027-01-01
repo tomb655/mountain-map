@@ -6,7 +6,9 @@ export const p = (...parts) => path.join(ROOT, ...parts);
 export const readJson = (file, fallback) => (fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf8")) : fallback);
 export const writeJson = (file, data) => {
   fs.mkdirSync(path.dirname(file), { recursive: true });
-  fs.writeFileSync(file, JSON.stringify(data, null, 2) + "\n");
+  // Indented for readable diffs, but arrays of plain numbers (route points) stay on one line.
+  const text = JSON.stringify(data, null, 2).replace(/\[\s+(-?[\d.eE+-]+(?:,\s+-?[\d.eE+-]+)*)\s+\]/g, (_, nums) => `[${nums.split(/,\s+/).join(", ")}]`);
+  fs.writeFileSync(file, text + "\n");
 };
 export function loadCountryConfig(iso) {
   const all = readJson(p("data/countries.json"), []);

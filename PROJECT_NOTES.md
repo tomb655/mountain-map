@@ -270,6 +270,23 @@ Keep the rule from the original brief: **ask before adding any paid service or A
   6. Run `node scripts/build-index.js` to refresh `public/data/index.json` (site-wide search) and each country's `peakCount`.
   7. Run `node scripts/split-country.js` for countries marked `"split": true` (IT, AT, CH, FR): it writes `<ISO>.lite.json` and `<ISO>.details-<n>.json` for faster first loads.
   8. Run `npm test` on the result.
+  - Photos: run `node scripts/fetch-commons-photos.js <ISO>` after a build, then build again.
 - **Still to do:**
   - Tanzania was downloading when this was written.
   - Candidate next countries: Kenya, Iran, Kyrgyzstan, Pakistan, India, the Andes, North America. Each needs a config and presets.
+
+## Peak record fields added for the front end (1 Jan 2027)
+
+- **`route.line`**: the estimated shortest route, start to summit, as `[[lat, lon, eleM], ...]`.
+  - Simplified to about 10 m (Douglas-Peucker), with 5-decimal coordinates and whole metres.
+  - Elevations come from the Copernicus DEM; the last point is the summit at its surveyed height.
+  - Written by `estimate-routes.js` into `data/routes/<ISO>.json` (`line`), and copied into the peak record when the estimate is used.
+  - Only present when the estimate is used (status ok, under 20 km each way). It is in the full record, not in `<ISO>.lite.json`.
+- **`links[].kind`**: one of `guidebook | hut | webcam | forecast | wiki | other`.
+  - Set by `linkKind()` in `build-country.js`, from the label and URL.
+  - A content file can set `kind` itself on an `extraLinks` entry.
+- **`photo`**: `{url, thumb, author, license, page}`, one Wikimedia Commons photo per peak.
+  - The photo is the Wikidata image (P18) of the peak's item, found from the OSM `wikidata` tag or the peak's Wikipedia article.
+  - `url` and `thumb` (about 640 px wide) are upload.wikimedia.org links, and `page` is the Commons file page.
+  - Only public domain, CC0 and CC BY photos are kept: no share-alike (BY-SA), ND, NC or GFDL.
+  - Fetched by `scripts/fetch-commons-photos.js <ISO>` into `data/links/<ISO>.photos.json`.
