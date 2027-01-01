@@ -29,6 +29,8 @@ Four countries are covered so far:
 | North Macedonia | Named peaks of 2,000 m+ with 150 m+ prominence (Korab, Šar, Pelister, Jakupica) | 64 | OpenStreetMap (names transliterated), prominence from the Copernicus DEM | 4 drafted (Korab, Titov Vrv, Pelister, Solunska Glava); the rest outlined |
 | Kosovo | Named peaks of 2,000 m+ with 150 m+ prominence (Bjeshkët e Nemuna, Sharr) | 35 | OpenStreetMap, prominence from the Copernicus DEM | 1 drafted (Gjeravica); the rest outlined |
 | Bosnia and Herzegovina | Named peaks of 1,800 m+ with 100 m+ prominence (Maglić, Prenj, Čvrsnica, Bjelašnica) | 109 | OpenStreetMap, prominence from the Copernicus DEM | 4 drafted (Maglić, Bjelašnica, Pločno, Zelena Glava); the rest outlined. Landmine warning in the gear notes |
+| Serbia | Named peaks of 1,600 m+ with 100 m+ prominence (Stara Planina, Kopaonik, Suva Planina) | 57 | OpenStreetMap (names transliterated), prominence from the Copernicus DEM | 2 drafted (Midžor, Pančićev vrh); the rest outlined |
+| Iceland | Named peaks of 1,200 m+ with 150 m+ prominence (Vatnajökull, Tröllaskagi, the highlands) | 84 | OpenStreetMap, prominence from the Copernicus DEM | 3 drafted (Hvannadalshnúkur, Herðubreið, Snæfell); the rest outlined. Many peaks are glaciated or trackless, so few have route estimates |
 
 Wherever a drafted entry has no distance, ascent or time, the panel shows an estimate, marked "≈". Mountains with no drafted entry get an outline worked out from map data, with an "Estimated from map data" badge. See "Route estimates" below.
 

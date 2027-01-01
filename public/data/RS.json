@@ -8,16 +8,16 @@
     "lat": 43.3952461,
     "lon": 22.6775705,
     "region": "Stara Planina",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Midžor is a 2,169 m peak in the Stara Planina, with about 1,482 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Marked trail (T2) from Babin Zub in Stara Planina Nature Park, on the Bulgarian border.",
+    "summary": "Midžor is the highest peak of Serbia outside Kosovo, on the Bulgarian border in the Stara Planina range.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Babin Zub (road from Knjaževac)",
+      "parking": "Babin Zub",
+      "distanceKm": 7.7,
+      "ascentM": 740,
+      "typicalHours": "6-7",
+      "description": "From the Babin Zub area follow the marked ridge trail east over open grassland to Midžor on the border."
     },
     "gear": {
       "summer": [
@@ -36,18 +36,19 @@
       "Jun",
       "Jul",
       "Aug",
-      "Sep"
+      "Sep",
+      "Oct"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "June to October.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Fog on the open ridge",
+      "Border area: carry ID"
     ],
-    "nearestTown": "",
+    "nearestTown": "Knjaževac",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Mid%C5%BEor%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mid%C5%BEor"
       },
       {
         "label": "OpenStreetMap peak",
@@ -62,8 +63,13 @@
         "url": "https://www.yr.no/"
       }
     ],
-    "contentSource": "generated",
+    "contentSource": "ai-drafted",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Crni Vrh, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -77,16 +83,16 @@
     "lat": 42.8322797,
     "lon": 20.3636462,
     "region": "Serbian mountains",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Pogled is a 2,154 m peak in the Serbian mountains, with about 380 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Pogled is a 2,154 m peak in the Serbian mountains, with about 380 m of prominence. The nearest village to the start of its shortest mapped route is Vrba.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Vrba",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 15,
+      "ascentM": 1090,
+      "typicalHours": "5-6",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 860 m over 7.3 km from the road end near Vrba to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -107,16 +113,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Vrba",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pogled%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pogled_(mountain_peak)"
       },
       {
         "label": "OpenStreetMap peak",
@@ -133,6 +139,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Vrba, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -146,16 +158,16 @@
     "lat": 43.4260121,
     "lon": 22.6612464,
     "region": "Stara Planina",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Dupljak is a 2,033 m peak in the Stara Planina, with about 268 m of prominence.",
+    "difficulty": "easy",
+    "difficultyReason": "Mapped paths graded T1 (hiking) lead to the summit.",
+    "summary": "Dupljak is a 2,033 m peak in the Stara Planina, with about 268 m of prominence. The nearest village to the start of its shortest mapped route is Crni Vrh.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Crni Vrh",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 6,
+      "ascentM": 580,
+      "typicalHours": "2-3",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 560 m over 3 km from the road end near Crni Vrh to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -176,16 +188,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Crni Vrh",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Dupljak%20mountain"
+        "label": "Wikipedia (sr)",
+        "url": "https://sr.wikipedia.org/wiki/%D0%94%D1%83%D0%BF%D1%99%D0%B0%D0%BA"
       },
       {
         "label": "OpenStreetMap peak",
@@ -202,6 +214,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Crni Vrh, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -215,16 +233,16 @@
     "lat": 43.2692547,
     "lon": 20.8236633,
     "region": "Kopaonik",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Pančićev vrh is a 2,017 m peak in the Kopaonik, with about 1,477 m of prominence.",
+    "difficulty": "easy",
+    "difficultyReason": "Road and ski slopes to the summit area of Kopaonik (T1); a mausoleum of the botanist Josif Pančić stands on top.",
+    "summary": "Pančićev vrh is the highest point of Kopaonik, Serbia's biggest ski resort, with Josif Pančić's mausoleum on its summit.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Kopaonik resort (Suvo Rudište)",
+      "parking": "Kopaonik resort",
+      "distanceKm": 4.9,
+      "ascentM": 290,
+      "typicalHours": "2-3",
+      "description": "From the Kopaonik resort walk up the ski slopes or the road to the summit area."
     },
     "gear": {
       "summer": [
@@ -243,18 +261,18 @@
       "Jun",
       "Jul",
       "Aug",
-      "Sep"
+      "Sep",
+      "Oct"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "June to October for walking; the summit holds a military installation with restricted areas.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Restricted military area on the summit"
     ],
-    "nearestTown": "",
+    "nearestTown": "Brus",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pan%C4%8Di%C4%87ev%20vrh%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pan%C4%8Di%C4%87%27s_Peak"
       },
       {
         "label": "OpenStreetMap peak",
@@ -269,8 +287,13 @@
         "url": "https://www.yr.no/"
       }
     ],
-    "contentSource": "generated",
+    "contentSource": "ai-drafted",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Garaža Kopaonik, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -284,16 +307,16 @@
     "lat": 43.3874001,
     "lon": 22.7464817,
     "region": "Stara Planina",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Martinova čuka is a 2,011 m peak in the Stara Planina, with about 104 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Martinova čuka is a 2,011 m peak in the Stara Planina, with about 104 m of prominence. The nearest village to the start of its shortest mapped route is Topli Do.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Topli Do",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 17,
+      "ascentM": 820,
+      "typicalHours": "5-6",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 320 m over 8.5 km from the road end near Topli Do to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -314,12 +337,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Topli Do",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -340,6 +363,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Topli Do, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -353,16 +382,16 @@
     "lat": 43.4334241,
     "lon": 22.6388122,
     "region": "Stara Planina",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Golemi Kamen is a 1,969 m peak in the Stara Planina, with about 103 m of prominence.",
+    "difficulty": "easy",
+    "difficultyReason": "Mapped paths graded T1 (hiking) lead to the summit.",
+    "summary": "Golemi Kamen is a 1,969 m peak in the Stara Planina, with about 103 m of prominence. The nearest village to the start of its shortest mapped route is Crni Vrh.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Crni Vrh",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 10,
+      "ascentM": 810,
+      "typicalHours": "3.5-4.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 500 m over 5 km from the road end near Crni Vrh to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -383,12 +412,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Crni Vrh",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -409,6 +438,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Crni Vrh, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -422,16 +457,16 @@
     "lat": 43.3763811,
     "lon": 22.7682814,
     "region": "Stara Planina",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Golema Čuka is a 1,967 m peak in the Stara Planina, with about 119 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Golema Čuka is a 1,967 m peak in the Stara Planina, with about 119 m of prominence. The nearest village to the start of its shortest mapped route is Topli Do.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Topli Do",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 12,
+      "ascentM": 560,
+      "typicalHours": "3.5-4.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 270 m over 6.1 km from the road end near Topli Do to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -452,12 +487,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Topli Do",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -478,6 +513,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Topli Do, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -491,16 +532,16 @@
     "lat": 43.3042935,
     "lon": 22.838299,
     "region": "Stara Planina",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Kopren is a 1,965 m peak in the Stara Planina, with about 202 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "summary": "Kopren is a 1,965 m peak in the Stara Planina, with about 202 m of prominence. The nearest village to the start of its shortest mapped route is Dojkinci.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Dojkinci",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 14,
+      "ascentM": 740,
+      "typicalHours": "4-5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 270 m over 6.9 km from the road end near Dojkinci to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -521,16 +562,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Dojkinci",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Kopren%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kopren"
       },
       {
         "label": "OpenStreetMap peak",
@@ -547,6 +588,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Dojkinci, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -595,7 +642,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Topli Do",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -629,16 +676,16 @@
     "lat": 43.332222,
     "lon": 22.823333,
     "region": "Stara Planina",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Tri čuke is a 1,937 m peak in the Stara Planina, with about 105 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Tri čuke is a 1,937 m peak in the Stara Planina, with about 105 m of prominence. The nearest village to the start of its shortest mapped route is Dojkinci.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Dojkinci",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 7.6,
+      "ascentM": 330,
+      "typicalHours": "2-2.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 240 m over 3.8 km from the road end near Dojkinci to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -659,16 +706,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Dojkinci",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Tri%20%C4%8Duke%20mountain"
+        "label": "Wikipedia (sr)",
+        "url": "https://sr.wikipedia.org/wiki/%D0%A2%D1%80%D0%B8_%D1%87%D1%83%D0%BA%D0%B5"
       },
       {
         "label": "OpenStreetMap peak",
@@ -685,6 +732,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Dojkinci, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -698,16 +751,16 @@
     "lat": 43.2968745,
     "lon": 20.8295541,
     "region": "Kopaonik",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Vučak is a 1,936 m peak in the Kopaonik, with about 133 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Vučak is a 1,936 m peak in the Kopaonik, with about 133 m of prominence. The nearest village to the start of its shortest mapped route is Kopaonik.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Zaselak Jaram, near Kopaonik",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 2.2,
+      "ascentM": 150,
+      "typicalHours": "0.5-1",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 150 m over 1.1 km from Zaselak Jaram, near Kopaonik to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -728,12 +781,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Kopaonik",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -754,6 +807,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Zaselak Jaram, near Kopaonik, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -767,16 +826,16 @@
     "lat": 43.3178167,
     "lon": 20.82345,
     "region": "Kopaonik",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Velika gobelja is a 1,934 m peak in the Kopaonik, with about 144 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Velika gobelja is a 1,934 m peak in the Kopaonik, with about 144 m of prominence. The nearest village to the start of its shortest mapped route is Kopaonik.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Srebrnac, near Kopaonik",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 2.8,
+      "ascentM": 170,
+      "typicalHours": "1",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 170 m over 1.4 km from Srebrnac, near Kopaonik to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -797,12 +856,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Kopaonik",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -823,6 +882,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Srebrnac, near Kopaonik, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -836,16 +901,16 @@
     "lat": 43.1928885,
     "lon": 23.0062766,
     "region": "Stara Planina",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Srebrna glava is a 1,933 m peak in the Stara Planina, with about 175 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Srebrna glava is a 1,933 m peak in the Stara Planina, with about 175 m of prominence. The nearest village to the start of its shortest mapped route is Donji Krivodol.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Senokos, near Donji Krivodol",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 23,
+      "ascentM": 1170,
+      "typicalHours": "6.5-8.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,030 m over 11.7 km from Senokos, near Donji Krivodol to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -866,12 +931,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Donji Krivodol",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -892,6 +957,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Senokos, near Donji Krivodol, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -905,16 +976,16 @@
     "lat": 42.5295008,
     "lon": 22.2305074,
     "region": "Suva Planina and the south-east",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Besna kobila is a 1,922 m peak in the Suva Planina and the south-east, with about 810 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Besna kobila is a 1,922 m peak in the Suva Planina and the south-east, with about 810 m of prominence. The nearest village to the start of its shortest mapped route is Ploča.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "442, near Ploča",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 6.9,
+      "ascentM": 350,
+      "typicalHours": "2-2.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 310 m over 3.5 km from 442, near Ploča to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -935,16 +1006,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Ploča",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Besna%20kobila%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Besna_Kobila"
       },
       {
         "label": "OpenStreetMap peak",
@@ -961,6 +1032,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from 442, near Ploča, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -974,16 +1051,16 @@
     "lat": 42.4253359,
     "lon": 22.3907144,
     "region": "Suva Planina and the south-east",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Crnook is a 1,881 m peak in the Suva Planina and the south-east, with about 395 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Crnook is a 1,881 m peak in the Suva Planina and the south-east, with about 395 m of prominence. The nearest village to the start of its shortest mapped route is Nazarica.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Nazarica",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 3.8,
+      "ascentM": 300,
+      "typicalHours": "1.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 300 m over 1.9 km from the road end near Nazarica to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1004,12 +1081,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Nazarica",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -1030,6 +1107,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Nazarica, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -1043,16 +1126,16 @@
     "lat": 42.6265849,
     "lon": 22.26745,
     "region": "Suva Planina and the south-east",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Veliki Strešer is a 1,876 m peak in the Suva Planina and the south-east, with about 300 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Veliki Strešer is a 1,876 m peak in the Suva Planina and the south-east, with about 300 m of prominence. The nearest village to the start of its shortest mapped route is Ploča.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Ploča",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 6,
+      "ascentM": 340,
+      "typicalHours": "2-2.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 280 m over 3 km from the road end near Ploča to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1073,12 +1156,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Ploča",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -1099,6 +1182,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Ploča, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -1112,16 +1201,16 @@
     "lat": 42.5056486,
     "lon": 22.2361254,
     "region": "Suva Planina and the south-east",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Šuplja padina is a 1,862 m peak in the Suva Planina and the south-east, with about 236 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 1,200 m are pathless, rough ground.",
+    "summary": "Šuplja padina is a 1,862 m peak in the Suva Planina and the south-east, with about 236 m of prominence. The nearest village to the start of its shortest mapped route is Musulj.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Musulj",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 2.4,
+      "ascentM": 420,
+      "typicalHours": "1-1.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 420 m over 1.2 km from the road end near Musulj to the summit; the last 1,200 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1142,12 +1231,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Musulj",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -1168,6 +1257,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Musulj, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -1216,7 +1311,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Istočni Mojstir",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -1285,11 +1380,11 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Lijeva Reka",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Jankov%20kamen%20mountain"
+        "label": "Wikipedia (sr)",
+        "url": "https://sr.wikipedia.org/wiki/%D0%88%D0%B0%D0%BD%D0%BA%D0%BE%D0%B2_%D0%BA%D0%B0%D0%BC%D0%B5%D0%BD"
       },
       {
         "label": "OpenStreetMap peak",
@@ -1319,16 +1414,16 @@
     "lat": 42.4257833,
     "lon": 22.3564833,
     "region": "Suva Planina and the south-east",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Merčit is a 1,829 m peak in the Suva Planina and the south-east, with about 296 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Merčit is a 1,829 m peak in the Suva Planina and the south-east, with about 296 m of prominence. The nearest village to the start of its shortest mapped route is Nazarica.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Nazarica",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 1.2,
+      "ascentM": 270,
+      "typicalHours": "0.5-1",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 270 m over 0.6 km from the road end near Nazarica to the summit; the last 150 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1349,12 +1444,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Nazarica",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -1375,6 +1470,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Nazarica, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -1423,7 +1524,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Ploča",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -1457,16 +1558,16 @@
     "lat": 42.3735602,
     "lon": 22.3143895,
     "region": "Suva Planina and the south-east",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Golemi vrh is a 1,828 m peak in the Suva Planina and the south-east, with about 293 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Golemi vrh is a 1,828 m peak in the Suva Planina and the south-east, with about 293 m of prominence. The nearest village to the start of its shortest mapped route is Crna Reka.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Crna Reka",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 6.8,
+      "ascentM": 230,
+      "typicalHours": "1.5-2.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 160 m over 3.4 km from the road end near Crna Reka to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1487,12 +1588,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Crna Reka",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -1513,6 +1614,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Crna Reka, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -1526,16 +1633,16 @@
     "lat": 43.183438,
     "lon": 22.1713247,
     "region": "Suva Planina and the south-east",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Trem is a 1,810 m peak in the Suva Planina and the south-east, with about 1,213 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Trem is a 1,810 m peak in the Suva Planina and the south-east, with about 1,213 m of prominence. The nearest village to the start of its shortest mapped route is Veta.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Kraljev put, near Veta",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 9.9,
+      "ascentM": 880,
+      "typicalHours": "3.5-4.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 770 m over 5 km from Kraljev put, near Veta to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1556,16 +1663,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Veta",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Trem%20mountain"
+        "label": "Wikipedia (sr)",
+        "url": "https://sr.wikipedia.org/wiki/%D0%A2%D1%80%D0%B5%D0%BC_(%D0%B2%D1%80%D1%85)"
       },
       {
         "label": "OpenStreetMap peak",
@@ -1582,6 +1689,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Kraljev put, near Veta, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -1595,16 +1708,16 @@
     "lat": 43.2963922,
     "lon": 20.3435464,
     "region": "Serbian mountains",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Vrhovi is a 1,801 m peak in the Serbian mountains, with about 242 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 300 m are pathless, rough ground.",
+    "summary": "Vrhovi is a 1,801 m peak in the Serbian mountains, with about 242 m of prominence. The nearest village to the start of its shortest mapped route is Odvraćenica.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Koritnik, near Odvraćenica",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 5,
+      "ascentM": 200,
+      "typicalHours": "1.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 140 m over 2.5 km from Koritnik, near Odvraćenica to the summit; the last 300 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1625,12 +1738,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Odvraćenica",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -1651,6 +1764,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Koritnik, near Odvraćenica, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -1699,7 +1818,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Plešin",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -1733,16 +1852,16 @@
     "lat": 43.4782157,
     "lon": 20.8054318,
     "region": "Serbian mountains",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Željin is a 1,784 m peak in the Serbian mountains, with about 708 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Željin is a 1,784 m peak in the Serbian mountains, with about 708 m of prominence. The nearest village to the start of its shortest mapped route is Rogavčina.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Rogavčina",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 2.4,
+      "ascentM": 260,
+      "typicalHours": "1",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 260 m over 1.2 km from the road end near Rogavčina to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1763,16 +1882,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Rogavčina",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=%C5%BDeljin%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/%C5%BDeljin"
       },
       {
         "label": "OpenStreetMap peak",
@@ -1789,6 +1908,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Rogavčina, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -1802,16 +1927,16 @@
     "lat": 43.3694303,
     "lon": 22.6090016,
     "region": "Stara Planina",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Babin zub is a 1,758 m peak in the Stara Planina, with about 216 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Babin zub is a 1,758 m peak in the Stara Planina, with about 216 m of prominence. The nearest village to the start of its shortest mapped route is Crni Vrh.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Crni Vrh",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 2.9,
+      "ascentM": 190,
+      "typicalHours": "1",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 190 m over 1.5 km from the road end near Crni Vrh to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1832,16 +1957,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Crni Vrh",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Babin%20zub%20mountain"
+        "label": "Wikipedia (sr)",
+        "url": "https://sr.wikipedia.org/wiki/%D0%91%D0%B0%D0%B1%D0%B8%D0%BD_%D0%B7%D1%83%D0%B1"
       },
       {
         "label": "OpenStreetMap peak",
@@ -1858,6 +1983,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Crni Vrh, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -1871,16 +2002,16 @@
     "lat": 42.9638076,
     "lon": 20.121532,
     "region": "Serbian mountains",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Krstača is a 1,758 m peak in the Serbian mountains, with about 414 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 400 m are pathless, rough ground.",
+    "summary": "Krstača is a 1,758 m peak in the Serbian mountains, with about 414 m of prominence. The nearest village to the start of its shortest mapped route is Haništa.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Haništa",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 7.4,
+      "ascentM": 390,
+      "typicalHours": "2-3",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 220 m over 3.7 km from the road end near Haništa to the summit; the last 400 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1901,16 +2032,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Haništa",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Krsta%C4%8Da%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Krsta%C4%8Da"
       },
       {
         "label": "OpenStreetMap peak",
@@ -1927,6 +2058,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Haništa, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -1940,16 +2077,16 @@
     "lat": 42.5280213,
     "lon": 22.3751592,
     "region": "Suva Planina and the south-east",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Mečit is a 1,756 m peak in the Suva Planina and the south-east, with about 365 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 1,400 m are pathless, rough ground.",
+    "summary": "Mečit is a 1,756 m peak in the Suva Planina and the south-east, with about 365 m of prominence. The nearest village to the start of its shortest mapped route is Gložje.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Gložje",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 2.8,
+      "ascentM": 330,
+      "typicalHours": "1-1.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 330 m over 1.4 km from the road end near Gložje to the summit; the last 1,400 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1970,12 +2107,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Gložje",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -1996,6 +2133,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Gložje, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -2009,16 +2152,16 @@
     "lat": 42.6000973,
     "lon": 22.3141858,
     "region": "Suva Planina and the south-east",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Golemi vrh is a 1,753 m peak in the Suva Planina and the south-east, with about 171 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 950 m are pathless, rough ground.",
+    "summary": "Golemi vrh is a 1,753 m peak in the Suva Planina and the south-east, with about 171 m of prominence. The nearest village to the start of its shortest mapped route is Ploča.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Ploča",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 5.8,
+      "ascentM": 340,
+      "typicalHours": "1.5-2",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 170 m over 2.9 km from the road end near Ploča to the summit; the last 950 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -2039,12 +2182,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Ploča",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -2065,6 +2208,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Ploča, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -2078,16 +2227,16 @@
     "lat": 43.3437029,
     "lon": 20.2312613,
     "region": "Serbian mountains",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Pašina česma is a 1,752 m peak in the Serbian mountains, with about 177 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Pašina česma is a 1,752 m peak in the Serbian mountains, with about 177 m of prominence. The nearest village to the start of its shortest mapped route is Medovine.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "197, near Medovine",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 4.7,
+      "ascentM": 190,
+      "typicalHours": "1.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 180 m over 2.4 km from 197, near Medovine to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -2108,12 +2257,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Medovine",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -2134,6 +2283,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from 197, near Medovine, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -2147,16 +2302,16 @@
     "lat": 42.58445,
     "lon": 22.2594333,
     "region": "Suva Planina and the south-east",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Golema ravnica is a 1,744 m peak in the Suva Planina and the south-east, with about 132 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Golema ravnica is a 1,744 m peak in the Suva Planina and the south-east, with about 132 m of prominence. The nearest village to the start of its shortest mapped route is Ploča.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Ploča",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 1.9,
+      "ascentM": 90,
+      "typicalHours": "0.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 90 m over 0.9 km from the road end near Ploča to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -2177,12 +2332,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Ploča",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -2203,6 +2358,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Ploča, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -2216,16 +2377,16 @@
     "lat": 43.4617781,
     "lon": 22.5540058,
     "region": "Stara Planina",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Orlov kamen is a 1,737 m peak in the Stara Planina, with about 361 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Orlov kamen is a 1,737 m peak in the Stara Planina, with about 361 m of prominence. The nearest village to the start of its shortest mapped route is Ravno Bučje.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Timočka, near Ravno Bučje",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 13,
+      "ascentM": 930,
+      "typicalHours": "4-5.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 730 m over 6.6 km from Timočka, near Ravno Bučje to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -2246,12 +2407,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Ravno Bučje",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -2272,6 +2433,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Timočka, near Ravno Bučje, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -2285,16 +2452,16 @@
     "lat": 42.6823514,
     "lon": 22.4656427,
     "region": "Suva Planina and the south-east",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Krvavi kamen is a 1,737 m peak in the Suva Planina and the south-east, with about 391 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Krvavi kamen is a 1,737 m peak in the Suva Planina and the south-east, with about 391 m of prominence. The nearest village to the start of its shortest mapped route is Pobit kamak.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Pobit kamak",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 26,
+      "ascentM": 740,
+      "typicalHours": "6.5-8.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 330 m over 13.1 km from the road end near Pobit kamak to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -2315,12 +2482,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Pobit kamak",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -2341,6 +2508,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Pobit kamak, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -2354,16 +2527,16 @@
     "lat": 42.5652505,
     "lon": 22.4392854,
     "region": "Suva Planina and the south-east",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Bandera is a 1,736 m peak in the Suva Planina and the south-east, with about 311 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Bandera is a 1,736 m peak in the Suva Planina and the south-east, with about 311 m of prominence. The nearest village to the start of its shortest mapped route is Grujinci.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Grujinci",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 12,
+      "ascentM": 570,
+      "typicalHours": "3.5-4.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 550 m over 6 km from the road end near Grujinci to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -2384,12 +2557,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Grujinci",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -2410,6 +2583,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Grujinci, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -2458,7 +2637,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Božov Potok",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -2492,16 +2671,16 @@
     "lat": 42.8940043,
     "lon": 20.4788094,
     "region": "Serbian mountains",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Oklačka glava is a 1,729 m peak in the Serbian mountains, with about 329 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 650 m are pathless, rough ground.",
+    "summary": "Oklačka glava is a 1,729 m peak in the Serbian mountains, with about 329 m of prominence. The nearest village to the start of its shortest mapped route is Istočni Mojstir.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Istočni Mojstir",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 1.3,
+      "ascentM": 330,
+      "typicalHours": "1",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 330 m over 0.6 km from the road end near Istočni Mojstir to the summit; the last 650 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -2522,12 +2701,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Istočni Mojstir",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -2548,6 +2727,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Istočni Mojstir, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -2561,16 +2746,16 @@
     "lat": 43.2127751,
     "lon": 22.9280607,
     "region": "Stara Planina",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Muči baba is a 1,727 m peak in the Stara Planina, with about 177 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Muči baba is a 1,727 m peak in the Stara Planina, with about 177 m of prominence. The nearest village to the start of its shortest mapped route is Izatovci.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Senokos, near Izatovci",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 20,
+      "ascentM": 990,
+      "typicalHours": "5.5-7.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 820 m over 9.8 km from Senokos, near Izatovci to the summit; the last 100 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -2591,12 +2776,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Izatovci",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -2617,6 +2802,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Senokos, near Izatovci, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -2630,16 +2821,16 @@
     "lat": 43.3293816,
     "lon": 20.7433058,
     "region": "Kopaonik",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Kukavica is a 1,726 m peak in the Kopaonik, with about 219 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Kukavica is a 1,726 m peak in the Kopaonik, with about 219 m of prominence. The nearest village to the start of its shortest mapped route is Semeteš.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "210, near Semeteš",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 4.9,
+      "ascentM": 290,
+      "typicalHours": "1.5-2",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 290 m over 2.4 km from 210, near Semeteš to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -2660,12 +2851,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Semeteš",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -2686,6 +2877,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from 210, near Semeteš, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -2734,7 +2931,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Groznatovci",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -2768,16 +2965,16 @@
     "lat": 43.144182,
     "lon": 22.2152993,
     "region": "Suva Planina and the south-east",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Golemo stražište is a 1,714 m peak in the Suva Planina and the south-east, with about 122 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Golemo stražište is a 1,714 m peak in the Suva Planina and the south-east, with about 122 m of prominence. The nearest village to the start of its shortest mapped route is Veliki Vrtop.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Majke Jugovića, near Veliki Vrtop",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 11,
+      "ascentM": 1080,
+      "typicalHours": "4-5.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,080 m over 5.6 km from Majke Jugovića, near Veliki Vrtop to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -2798,12 +2995,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Veliki Vrtop",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -2824,6 +3021,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Majke Jugovića, near Veliki Vrtop, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -2837,16 +3040,16 @@
     "lat": 43.3489,
     "lon": 20.7851666,
     "region": "Kopaonik",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Vučak is a 1,714 m peak in the Kopaonik, with about 132 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 650 m are pathless, rough ground.",
+    "summary": "Vučak is a 1,714 m peak in the Kopaonik, with about 132 m of prominence. The nearest village to the start of its shortest mapped route is Jošanička Banja.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Arsenija Aca Gajevića, near Jošanička Banja",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 9.9,
+      "ascentM": 490,
+      "typicalHours": "3-3.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 430 m over 4.9 km from Arsenija Aca Gajevića, near Jošanička Banja to the summit; the last 650 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -2867,12 +3070,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Jošanička Banja",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -2893,6 +3096,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Arsenija Aca Gajevića, near Jošanička Banja, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -2906,16 +3115,16 @@
     "lat": 42.3548995,
     "lon": 22.2535846,
     "region": "Suva Planina and the south-east",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Čupino brdo is a 1,710 m peak in the Suva Planina and the south-east, with about 346 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Čupino brdo is a 1,710 m peak in the Suva Planina and the south-east, with about 346 m of prominence. The nearest village to the start of its shortest mapped route is Prolesje.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Prolesje",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 5.8,
+      "ascentM": 410,
+      "typicalHours": "2-2.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 370 m over 2.9 km from the road end near Prolesje to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -2936,12 +3145,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Prolesje",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -2962,6 +3171,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Prolesje, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -2975,16 +3190,16 @@
     "lat": 42.8238833,
     "lon": 22.3565834,
     "region": "Suva Planina and the south-east",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Orlovac is a 1,707 m peak in the Suva Planina and the south-east, with about 116 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Orlovac is a 1,707 m peak in the Suva Planina and the south-east, with about 116 m of prominence. The nearest village to the start of its shortest mapped route is Zlatance.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Zlatance",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 1.6,
+      "ascentM": 50,
+      "typicalHours": "0.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 50 m over 0.8 km from the road end near Zlatance to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -3005,12 +3220,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Zlatance",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -3031,6 +3246,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Zlatance, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -3044,16 +3265,16 @@
     "lat": 42.8629089,
     "lon": 22.5754274,
     "region": "Suva Planina and the south-east",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Ruj is a 1,706 m peak in the Suva Planina and the south-east, with about 611 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Ruj is a 1,706 m peak in the Suva Planina and the south-east, with about 611 m of prominence. The nearest village to the start of its shortest mapped route is Vuči Del.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Kamik, near Vuči Del",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 10,
+      "ascentM": 560,
+      "typicalHours": "3-4",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 510 m over 5.1 km from Kamik, near Vuči Del to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -3074,16 +3295,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Vuči Del",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Ruj%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ruy_(mountain)"
       },
       {
         "label": "OpenStreetMap peak",
@@ -3100,6 +3321,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Kamik, near Vuči Del, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -3113,16 +3340,16 @@
     "lat": 43.1308532,
     "lon": 20.968156,
     "region": "Kopaonik",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Pilatovica is a 1,703 m peak in the Kopaonik, with about 120 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 350 m are pathless, rough ground.",
+    "summary": "Pilatovica is a 1,703 m peak in the Kopaonik, with about 120 m of prominence. The nearest village to the start of its shortest mapped route is Bellasicë.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Abaz Sinani, near Bellasicë",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 7.4,
+      "ascentM": 560,
+      "typicalHours": "2.5-3",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 530 m over 3.7 km from Abaz Sinani, near Bellasicë to the summit; the last 350 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -3143,16 +3370,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Bellasicë",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pilatovica%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pilatovica"
       },
       {
         "label": "OpenStreetMap peak",
@@ -3169,6 +3396,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Abaz Sinani, near Bellasicë, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -3217,7 +3450,7 @@
       "Pathless, possibly loose or exposed ground",
       "Afternoon thunderstorms in summer: start early"
     ],
-    "nearestTown": "",
+    "nearestTown": "Dukat",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -3251,16 +3484,16 @@
     "lat": 43.2448264,
     "lon": 19.8461199,
     "region": "Serbian mountains",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Orlovača is a 1,693 m peak in the Serbian mountains, with about 202 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Orlovača is a 1,693 m peak in the Serbian mountains, with about 202 m of prominence. The nearest village to the start of its shortest mapped route is Milakovići.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Mahalska, near Milakovići",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 8.2,
+      "ascentM": 530,
+      "typicalHours": "2.5-3.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 410 m over 4.1 km from Mahalska, near Milakovići to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -3281,12 +3514,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Milakovići",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -3307,6 +3540,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Mahalska, near Milakovići, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -3320,16 +3559,16 @@
     "lat": 43.1183849,
     "lon": 22.2529814,
     "region": "Suva Planina and the south-east",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Litica is a 1,683 m peak in the Suva Planina and the south-east, with about 279 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Litica is a 1,683 m peak in the Suva Planina and the south-east, with about 279 m of prominence. The nearest village to the start of its shortest mapped route is Veliki Krčimir.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Stojana Čavdara, near Veliki Krčimir",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 11,
+      "ascentM": 1100,
+      "typicalHours": "4-5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,080 m over 5.4 km from Stojana Čavdara, near Veliki Krčimir to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -3350,12 +3589,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Veliki Krčimir",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -3376,6 +3615,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Stojana Čavdara, near Veliki Krčimir, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -3389,16 +3634,16 @@
     "lat": 42.8680167,
     "lon": 20.43545,
     "region": "Serbian mountains",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Prijate is a 1,666 m peak in the Serbian mountains, with about 102 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 600 m are pathless, rough ground.",
+    "summary": "Prijate is a 1,666 m peak in the Serbian mountains, with about 102 m of prominence. The nearest village to the start of its shortest mapped route is Zapadni Mojstir.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Zapadni Mojstir",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 6,
+      "ascentM": 300,
+      "typicalHours": "1.5-2",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 180 m over 3 km from the road end near Zapadni Mojstir to the summit; the last 600 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -3419,12 +3664,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Zapadni Mojstir",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -3445,6 +3690,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Zapadni Mojstir, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -3458,16 +3709,16 @@
     "lat": 42.6381267,
     "lon": 22.3355194,
     "region": "Suva Planina and the south-east",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Pandžin grob is a 1,664 m peak in the Suva Planina and the south-east, with about 161 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 300 m are pathless, rough ground.",
+    "summary": "Pandžin grob is a 1,664 m peak in the Suva Planina and the south-east, with about 161 m of prominence. The nearest village to the start of its shortest mapped route is Vlasina Okruglica.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Vlasina Okruglica",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 8.3,
+      "ascentM": 420,
+      "typicalHours": "2.5-3",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 330 m over 4.1 km from the road end near Vlasina Okruglica to the summit; the last 300 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -3488,12 +3739,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Vlasina Okruglica",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -3514,6 +3765,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Vlasina Okruglica, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -3527,16 +3784,16 @@
     "lat": 43.4743444,
     "lon": 20.473404,
     "region": "Serbian mountains",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Krivača is a 1,643 m peak in the Serbian mountains, with about 450 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Krivača is a 1,643 m peak in the Serbian mountains, with about 450 m of prominence. The nearest village to the start of its shortest mapped route is Miliće.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Miliće",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 5.1,
+      "ascentM": 290,
+      "typicalHours": "1.5-2",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 230 m over 2.6 km from the road end near Miliće to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -3557,12 +3814,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Miliće",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -3583,6 +3840,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Miliće, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -3596,16 +3859,16 @@
     "lat": 42.735137,
     "lon": 22.2775004,
     "region": "Suva Planina and the south-east",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Vrlo osoje is a 1,638 m peak in the Suva Planina and the south-east, with about 396 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Vrlo osoje is a 1,638 m peak in the Suva Planina and the south-east, with about 396 m of prominence. The nearest village to the start of its shortest mapped route is Vlasina Rid.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Vlasina Rid",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 1.2,
+      "ascentM": 60,
+      "typicalHours": "0.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 60 m over 0.6 km from the road end near Vlasina Rid to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -3626,12 +3889,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Vlasina Rid",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -3652,6 +3915,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Vlasina Rid, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -3665,16 +3934,16 @@
     "lat": 43.4100185,
     "lon": 19.7902537,
     "region": "Serbian mountains",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Velika krševa is a 1,625 m peak in the Serbian mountains, with about 419 m of prominence.",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Velika krševa is a 1,625 m peak in the Serbian mountains, with about 419 m of prominence. The nearest village to the start of its shortest mapped route is Pravoševo.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Pravoševo",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 1.2,
+      "ascentM": 140,
+      "typicalHours": "0.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 140 m over 0.6 km from the road end near Pravoševo to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -3695,12 +3964,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Pravoševo",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -3721,6 +3990,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Pravoševo, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -3734,16 +4009,16 @@
     "lat": 43.179345,
     "lon": 19.9075438,
     "region": "Serbian mountains",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Jelenak is a 1,617 m peak in the Serbian mountains, with about 225 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 350 m are pathless, rough ground.",
+    "summary": "Jelenak is a 1,617 m peak in the Serbian mountains, with about 225 m of prominence. The nearest village to the start of its shortest mapped route is Višnjeva.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Kumanička, near Višnjeva",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 4.9,
+      "ascentM": 300,
+      "typicalHours": "1.5-2",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 300 m over 2.4 km from Kumanička, near Višnjeva to the summit; the last 350 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -3764,12 +4039,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Višnjeva",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -3790,6 +4065,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Kumanička, near Višnjeva, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -3803,16 +4084,16 @@
     "lat": 43.0425931,
     "lon": 20.0122058,
     "region": "Serbian mountains",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Žilindar is a 1,616 m peak in the Serbian mountains, with about 185 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 900 m are pathless, rough ground.",
+    "summary": "Žilindar is a 1,616 m peak in the Serbian mountains, with about 185 m of prominence. The nearest village to the start of its shortest mapped route is Boljare.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "Donjokučanska, near Boljare",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 9.7,
+      "ascentM": 400,
+      "typicalHours": "2.5-3.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 330 m over 4.8 km from Donjokučanska, near Boljare to the summit; the last 900 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -3833,16 +4114,16 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Boljare",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=%C5%BDilindar%20mountain"
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/%C5%BDilindar"
       },
       {
         "label": "OpenStreetMap peak",
@@ -3859,6 +4140,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Donjokučanska, near Boljare, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -3872,16 +4159,16 @@
     "lat": 43.24335,
     "lon": 19.8061,
     "region": "Serbian mountains",
-    "difficulty": null,
-    "difficultyReason": "",
-    "summary": "Čir is a 1,600 m peak in the Serbian mountains, with about 136 m of prominence.",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 350 m are pathless, rough ground.",
+    "summary": "Čir is a 1,600 m peak in the Serbian mountains, with about 136 m of prominence. The nearest village to the start of its shortest mapped route is Mrčkovina.",
     "normalRoute": {
-      "start": "",
-      "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
-      "typicalHours": "",
-      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+      "start": "The road end near Mrčkovina",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 12,
+      "ascentM": 810,
+      "typicalHours": "3.5-5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 440 m over 6 km from the road end near Mrčkovina to the summit; the last 350 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -3902,12 +4189,12 @@
       "Aug",
       "Sep"
     ],
-    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
-      "Pathless, possibly loose or exposed ground",
-      "Afternoon thunderstorms in summer: start early"
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "",
+    "nearestTown": "Mrčkovina",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -3928,6 +4215,12 @@
     ],
     "contentSource": "generated",
     "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Mrčkovina, out and back",
     "gearNeeded": [
       "helmet"
     ]

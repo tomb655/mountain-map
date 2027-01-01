@@ -174,11 +174,13 @@ function basicsOnly(m, presets) {
 }
 
 // Above about 3,300 m in the Alps a route graded "serious" (T4-T5) usually crosses glaciers or
-// permanent snow, which needs rope, crampons and crevasse skills: treat it as technical.
-const ALPS = new Set(["CH", "AT", "IT", "FR", "SI", "DE", "LI"]);
+// permanent snow, which needs rope, crampons and crevasse skills: treat it as technical. The line is
+// higher in the Caucasus (about 3,600 m) and on Ararat's ice cap (about 4,500 m).
+const GLACIER_M = { CH: 3300, AT: 3300, IT: 3300, FR: 3300, SI: 3300, DE: 3300, LI: 3300, GE: 3600, TR: 4500 };
 function glacierCheck(m, difficulty, reason) {
-  if (difficulty === "serious" && m.heightM >= 3300 && ALPS.has(m.id.split("-")[0])) {
-    return ["technical", `${reason} Above 3,300 m, routes usually cross glaciers or permanent snow: expect to need rope, crampons and crevasse-rescue skills.`];
+  const line = GLACIER_M[m.id.split("-")[0]];
+  if (difficulty === "serious" && line && m.heightM >= line) {
+    return ["technical", `${reason} Above ${line.toLocaleString("en-GB")} m, routes usually cross glaciers or permanent snow: expect to need rope, crampons and crevasse-rescue skills.`];
   }
   return [difficulty, reason];
 }

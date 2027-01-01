@@ -6,6 +6,8 @@ const BG = {
   а: "a", б: "b", в: "v", г: "g", д: "d", е: "e", ж: "zh", з: "z", и: "i", й: "y", к: "k", л: "l", м: "m",
   н: "n", о: "o", п: "p", р: "r", с: "s", т: "t", у: "u", ф: "f", х: "h", ц: "ts", ч: "ch", ш: "sh",
   щ: "sht", ъ: "a", ь: "y", ю: "yu", я: "ya",
+  // Russian letters, for border summits named in Russian.
+  ы: "y", э: "e", ё: "yo",
   // Macedonian and Serbian letters, for border summits named in those languages.
   ј: "j", ќ: "kj", ѓ: "gj", љ: "lj", њ: "nj", ѕ: "dz", џ: "dzh", ћ: "c", ђ: "dj",
 };
@@ -27,6 +29,21 @@ const SR = {
   ц: "c", ч: "č", џ: "dž", ш: "š", ќ: "kj", ѓ: "gj", ѕ: "dz",
 };
 
+// Ukrainian (national system of 2010; word-initial є ї й ю я are ye yi y yu ya).
+const UK = {
+  а: "a", б: "b", в: "v", г: "h", ґ: "g", д: "d", е: "e", є: "ie", ж: "zh", з: "z", и: "y", і: "i", ї: "i",
+  й: "i", к: "k", л: "l", м: "m", н: "n", о: "o", п: "p", р: "r", с: "s", т: "t", у: "u", ф: "f", х: "kh",
+  ц: "ts", ч: "ch", ш: "sh", щ: "shch", ь: "", ю: "iu", я: "ia",
+};
+const UK_INITIAL = { є: "ye", ї: "yi", й: "y", ю: "yu", я: "ya" };
+
+// Georgian (national system of 2002, without the apostrophes that mark ejectives, as maps usually write it).
+const KA = {
+  ა: "a", ბ: "b", გ: "g", დ: "d", ე: "e", ვ: "v", ზ: "z", თ: "t", ი: "i", კ: "k", ლ: "l", მ: "m", ნ: "n",
+  ო: "o", პ: "p", ჟ: "zh", რ: "r", ს: "s", ტ: "t", უ: "u", ფ: "p", ქ: "k", ღ: "gh", ყ: "q", შ: "sh", ჩ: "ch",
+  ც: "ts", ძ: "dz", წ: "ts", ჭ: "ch", ხ: "kh", ჯ: "j", ჰ: "h",
+};
+
 function capitalise(out, src) {
   return src === src.toLowerCase() ? out : out.charAt(0).toUpperCase() + out.slice(1);
 }
@@ -36,6 +53,11 @@ export function transliterate(name, lang) {
   if (lang && /[\u0400-\u04FF]/.test(name)) {
     // "-ия" at the end of a word is "-ia" in the Streamlined System (София -> Sofia).
     name = name.replace(/[\u0400-\u04FF]+/g, (word) => {
+      if (lang === "uk") {
+        let out = "";
+        [...word.toLowerCase()].forEach((ch, i) => (out += (i === 0 && UK_INITIAL[ch]) || (UK[ch] ?? BG[ch] ?? ch)));
+        return capitalise(out, word);
+      }
       const south = lang === "sr" || lang === "mk";
       const lower = south ? word.toLowerCase() : word.toLowerCase().replace(/ия$/, "\u0001");
       let out = "";
@@ -54,6 +76,14 @@ export function transliterate(name, lang) {
       let out = "";
       for (const ch of lower) out += EL[ch] ?? ch;
       return capitalise(out, word);
+    });
+  }
+  if (lang && /[\u10A0-\u10FF]/.test(name)) {
+    // Georgian script has no capitals: capitalise each transliterated word.
+    name = name.replace(/[\u10A0-\u10FF]+/g, (word) => {
+      let out = "";
+      for (const ch of word) out += KA[ch] ?? ch;
+      return out.charAt(0).toUpperCase() + out.slice(1);
     });
   }
   return name;

@@ -1,0 +1,87 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "sections": "Famous Icelandic peaks: standard routes from general guidebook knowledge. Glaciated peaks need glacier travel skills or a guide."
+  },
+  "IS-osm438645423": {
+    "difficulty": "technical",
+    "difficultyReason": "Long glacier ascent (about 2,000 m of height gain) on the Öræfajökull ice cap with crevasses; usually climbed with a guide.",
+    "summary": "Hvannadalshnúkur is the highest peak in Iceland, on the rim of the Öræfajökull volcano at the south of Vatnajökull.",
+    "normalRoute": {
+      "start": "Sandfellsheiði or Virkisjökull trailhead (Route 1 near Skaftafell)",
+      "parking": "Sandfell trailhead",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "12-15",
+      "description": "From the Sandfell trailhead climb a long moraine path onto the Öræfajökull glacier, then rope up and cross the crater plateau to the final steep ice slope. Most parties go with a guide in April to June, when crevasses are better bridged."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Apr",
+      "May",
+      "Jun"
+    ],
+    "seasonNotes": "April to early June: later in summer crevasses open up.",
+    "hazards": [
+      "Crevasses",
+      "Whiteout and sudden storms",
+      "Very long day"
+    ],
+    "nearestTown": "Skaftafell"
+  },
+  "IS-osm6889158088": {
+    "difficulty": "serious",
+    "difficultyReason": "Steep scree and rock band (grade I-II) up a tuya in the remote north-east highlands; rockfall is a serious hazard.",
+    "summary": "Herðubreið, the 'queen of Icelandic mountains', is a flat-topped table volcano rising from the Ódáðahraun lava desert.",
+    "normalRoute": {
+      "start": "Herðubreiðarlindir hut (highland track F88, 4x4 only)",
+      "parking": "Herðubreiðarlindir",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-8",
+      "description": "From Herðubreiðarlindir drive or walk to the western foot, then climb a steep scree gully through the summit cliffs to the ice-capped plateau."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug"
+    ],
+    "seasonNotes": "July and August, when the highland tracks are open.",
+    "hazards": [
+      "Rockfall in the gully: helmets essential",
+      "Remote 4x4-only access",
+      "Sudden weather changes"
+    ],
+    "nearestTown": "Mývatn",
+    "gearExtra": {
+      "summer": [
+        "Helmet"
+      ]
+    }
+  },
+  "IS-osm4369410929": {
+    "difficulty": "challenging",
+    "difficultyReason": "Marked route (T3) from the Snæfell hut; the highest mountain in Iceland outside the glaciers.",
+    "summary": "Snæfell is a dormant volcano east of Vatnajökull and the highest free-standing mountain in Iceland away from the ice caps.",
+    "normalRoute": {
+      "start": "Snæfell hut (highland road F909)",
+      "parking": "Snæfell hut",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-7",
+      "description": "From the Snæfell hut climb the south-west ridge over scree and snowfields to the summit. Snow lies on the upper slopes all summer."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug"
+    ],
+    "seasonNotes": "July and August, when road F909 is open.",
+    "hazards": [
+      "Snowfields and fog",
+      "Remote highland access"
+    ],
+    "nearestTown": "Egilsstaðir"
+  }
+}

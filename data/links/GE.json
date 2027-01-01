@@ -1,0 +1,21 @@
+{
+  "_comment": "OSM peaks have no curated hill page, so the source page is the OSM node. The National Environmental Agency (NEA) publishes Georgian forecasts; Yr gives point forecasts for summits.",
+  "sourcePage": {
+    "label": "OpenStreetMap peak",
+    "urlTemplate": "https://www.openstreetmap.org/node/{osmNodeId}"
+  },
+  "weatherAreas": {
+    "nea": {
+      "label": "Georgia forecast (NEA)",
+      "url": "https://nea.gov.ge/"
+    },
+    "yr": {
+      "label": "Yr point forecast",
+      "url": "https://www.yr.no/"
+    }
+  },
+  "weatherDefault": [
+    "nea",
+    "yr"
+  ]
+}

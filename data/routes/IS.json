@@ -1,0 +1,991 @@
+{
+  "_meta": {
+    "generated": "2027-01-01",
+    "method": "Cheapest route on OpenStreetMap paths (weighted for SAC grade) from the summit to the nearest road open to cars, lift station or railway station; out and back. Ascent from Copernicus DEM GLO-90 with the surveyed summit height.",
+    "attribution": "© OpenStreetMap contributors (ODbL); Copernicus DEM GLO-90 (© DLR, Airbus; EU/ESA)"
+  },
+  "IS-osm438645423": {
+    "status": "ok",
+    "oneWayKm": 11.39,
+    "distanceKm": 22.8,
+    "ascentM": 2093,
+    "startElevationM": 98,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 63.94475,
+      "lon": -16.79325
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Hof",
+      "place": "hamlet",
+      "km": 6
+    }
+  },
+  "IS-osm5825944487": {
+    "status": "ok",
+    "oneWayKm": 12.64,
+    "distanceKm": 25.3,
+    "ascentM": 2011,
+    "startElevationM": 98,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 63.94475,
+      "lon": -16.79325
+    },
+    "offPathM": 2839,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Hof",
+      "place": "hamlet",
+      "km": 6
+    }
+  },
+  "IS-osm5825944478": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "IS-osm5383641949": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "IS-osm4369410929": {
+    "status": "ok",
+    "oneWayKm": 5.95,
+    "distanceKm": 11.9,
+    "ascentM": 1045,
+    "startElevationM": 788,
+    "start": {
+      "kind": "road",
+      "name": "Snæfellsleið",
+      "parking": "",
+      "lat": 64.79087,
+      "lon": -15.64628
+    },
+    "offPathM": 853,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": null
+  },
+  "IS-osm2281309674": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "IS-osm1800827227": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "IS-osm6889158088": {
+    "status": "ok",
+    "oneWayKm": 13.63,
+    "distanceKm": 27.3,
+    "ascentM": 1243,
+    "startElevationM": 542,
+    "start": {
+      "kind": "road",
+      "name": "Öskjuleið",
+      "parking": "",
+      "lat": 65.10971,
+      "lon": -16.32419
+    },
+    "offPathM": 929,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Reykjahlíð",
+      "place": "village",
+      "km": 58.1
+    }
+  },
+  "IS-osm5825685550": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Bifröst",
+      "place": "village",
+      "km": 54.7
+    }
+  },
+  "IS-osm6889158085": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Skógar",
+      "place": "hamlet",
+      "km": 11.9
+    }
+  },
+  "IS-osm5825944480": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kirkjubæjarklaustur",
+      "place": "village",
+      "km": 58.9
+    }
+  },
+  "IS-osm5825944483": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Höfn",
+      "place": "town",
+      "km": 45.7
+    }
+  },
+  "IS-osm4352826375": {
+    "status": "ok",
+    "oneWayKm": 4.38,
+    "distanceKm": 8.8,
+    "ascentM": 748,
+    "startElevationM": 791,
+    "start": {
+      "kind": "road",
+      "name": "Sprengisandsleið",
+      "parking": "",
+      "lat": 64.73821,
+      "lon": -18.07165
+    },
+    "offPathM": 29,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": null
+  },
+  "IS-osm334637844": {
+    "status": "ok",
+    "oneWayKm": 6.69,
+    "distanceKm": 13.4,
+    "ascentM": 1448,
+    "startElevationM": 107,
+    "start": {
+      "kind": "road",
+      "name": "Finnastaðavegur",
+      "parking": "",
+      "lat": 65.51885,
+      "lon": -18.18414
+    },
+    "offPathM": 1,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Hrafnagil",
+      "place": "village",
+      "km": 7.6
+    }
+  },
+  "IS-osm3052447734": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "IS-osm697312035": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Sólheimaskáli",
+      "place": "hamlet",
+      "km": 13.1
+    }
+  },
+  "IS-osm5825944475": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Vík",
+      "place": "village",
+      "km": 17.7
+    }
+  },
+  "IS-osm1799416472": {
+    "status": "ok",
+    "oneWayKm": 9.16,
+    "distanceKm": 18.3,
+    "ascentM": 1130,
+    "startElevationM": 419,
+    "start": {
+      "kind": "road",
+      "name": "Hekla",
+      "parking": "",
+      "lat": 64.04892,
+      "lon": -19.56452
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Flúðir",
+      "place": "village",
+      "km": 35.4
+    }
+  },
+  "IS-osm476674056": {
+    "status": "ok",
+    "oneWayKm": 2.57,
+    "distanceKm": 5.1,
+    "ascentM": 502,
+    "startElevationM": 1062,
+    "start": {
+      "kind": "road",
+      "name": "Keisvegur",
+      "parking": "",
+      "lat": 64.65096,
+      "lon": -19.25578
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": null
+  },
+  "IS-osm4352842909": {
+    "status": "ok",
+    "oneWayKm": 4.93,
+    "distanceKm": 9.9,
+    "ascentM": 735,
+    "startElevationM": 727,
+    "start": {
+      "kind": "road",
+      "name": "Gljúfurleit",
+      "parking": "",
+      "lat": 64.67944,
+      "lon": -19.2468
+    },
+    "offPathM": 1134,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": null
+  },
+  "IS-osm4358656592": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Hrafnagil",
+      "place": "village",
+      "km": 11.6
+    }
+  },
+  "IS-osm334637843": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Hrafnagil",
+      "place": "village",
+      "km": 12.6
+    }
+  },
+  "IS-osm334637839": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Hrafnagil",
+      "place": "village",
+      "km": 13.3
+    }
+  },
+  "IS-osm334637842": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Hrafnagil",
+      "place": "village",
+      "km": 11
+    }
+  },
+  "IS-osm4358656251": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Akureyri",
+      "place": "city",
+      "km": 11.5
+    }
+  },
+  "IS-osm4358656286": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Akureyri",
+      "place": "city",
+      "km": 10.8
+    }
+  },
+  "IS-osm1437809455": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "IS-osm307878504": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Hvolsvöllur",
+      "place": "town",
+      "km": 32.6
+    }
+  },
+  "IS-osm3052446911": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "IS-osm3700248399": {
+    "status": "ok",
+    "oneWayKm": 4.66,
+    "distanceKm": 9.3,
+    "ascentM": 843,
+    "startElevationM": 637,
+    "start": {
+      "kind": "road",
+      "name": "Jökulhálsleið",
+      "parking": "",
+      "lat": 64.8257,
+      "lon": -23.71467
+    },
+    "offPathM": 13,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ólafsvík",
+      "place": "town",
+      "km": 7.8
+    }
+  },
+  "IS-osm4358656215": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Svalbarðseyri",
+      "place": "village",
+      "km": 20.2
+    }
+  },
+  "IS-osm5335534046": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Akureyri",
+      "place": "city",
+      "km": 22.8
+    }
+  },
+  "IS-osm4358656232": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Svalbarðseyri",
+      "place": "village",
+      "km": 22.9
+    }
+  },
+  "IS-osm5825944471": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "IS-osm5664503318": {
+    "status": "ok",
+    "oneWayKm": 15.05,
+    "distanceKm": 30.1,
+    "ascentM": 1402,
+    "startElevationM": 100,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 64.01943,
+      "lon": -16.99118
+    },
+    "offPathM": 950,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Hof",
+      "place": "hamlet",
+      "km": 26.7
+    }
+  },
+  "IS-osm5825944476": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Hólar",
+      "place": "hamlet",
+      "km": 16.4
+    }
+  },
+  "IS-osm4358656271": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Hólar",
+      "place": "hamlet",
+      "km": 14.3
+    }
+  },
+  "IS-osm5794085273": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Höfn",
+      "place": "town",
+      "km": 36.6
+    }
+  },
+  "IS-osm4358656284": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Akureyri",
+      "place": "city",
+      "km": 27.9
+    }
+  },
+  "IS-osm4353040489": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "IS-osm4352830091": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "IS-osm4352826379": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "IS-osm5366928585": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "IS-osm4158257299": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Laugarvatn",
+      "place": "village",
+      "km": 42.6
+    }
+  },
+  "IS-osm4377818562": {
+    "status": "ok",
+    "oneWayKm": 10.25,
+    "distanceKm": 20.5,
+    "ascentM": 679,
+    "startElevationM": 630,
+    "start": {
+      "kind": "road",
+      "name": "Kaldadalsvegur",
+      "parking": "",
+      "lat": 64.55421,
+      "lon": -20.83699
+    },
+    "offPathM": 1573,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Laugarvatn",
+      "place": "village",
+      "km": 41.2
+    }
+  },
+  "IS-osm5793681339": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Hof",
+      "place": "hamlet",
+      "km": 21.7
+    }
+  },
+  "IS-osm4358656254": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Dalvík",
+      "place": "town",
+      "km": 24.4
+    }
+  },
+  "IS-osm4358656209": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Hólar",
+      "place": "hamlet",
+      "km": 17.8
+    }
+  },
+  "IS-osm4358656262": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Hólar",
+      "place": "hamlet",
+      "km": 15.8
+    }
+  },
+  "IS-osm4358656231": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Akureyri",
+      "place": "city",
+      "km": 28.5
+    }
+  },
+  "IS-osm4358656237": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Hrafnagil",
+      "place": "village",
+      "km": 16
+    }
+  },
+  "IS-osm4358656285": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Hólar",
+      "place": "hamlet",
+      "km": 14.1
+    }
+  },
+  "IS-osm6083710765": {
+    "status": "ok",
+    "oneWayKm": 3.14,
+    "distanceKm": 6.3,
+    "ascentM": 478,
+    "startElevationM": 969,
+    "start": {
+      "kind": "road",
+      "name": "Hveradalavegur",
+      "parking": "",
+      "lat": 64.6464,
+      "lon": -19.27909
+    },
+    "offPathM": 8,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": null
+  },
+  "IS-osm4352842917": {
+    "status": "ok",
+    "oneWayKm": 6.64,
+    "distanceKm": 13.3,
+    "ascentM": 1109,
+    "startElevationM": 969,
+    "start": {
+      "kind": "road",
+      "name": "Hveradalavegur",
+      "parking": "",
+      "lat": 64.6464,
+      "lon": -19.27909
+    },
+    "offPathM": 579,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": null
+  },
+  "IS-osm4352842901": {
+    "status": "ok",
+    "oneWayKm": 6.35,
+    "distanceKm": 12.7,
+    "ascentM": 1064,
+    "startElevationM": 969,
+    "start": {
+      "kind": "road",
+      "name": "Hveradalavegur",
+      "parking": "",
+      "lat": 64.6464,
+      "lon": -19.27909
+    },
+    "offPathM": 379,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": null
+  },
+  "IS-osm4680198467": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Höfn",
+      "place": "town",
+      "km": 31.4
+    }
+  },
+  "IS-osm4358712991": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Dalvík",
+      "place": "town",
+      "km": 16.6
+    }
+  },
+  "IS-osm4352826385": {
+    "status": "ok",
+    "oneWayKm": 14.89,
+    "distanceKm": 29.8,
+    "ascentM": 1077,
+    "startElevationM": 808,
+    "start": {
+      "kind": "road",
+      "name": "Sprengisandsleið",
+      "parking": "",
+      "lat": 64.72647,
+      "lon": -18.0683
+    },
+    "offPathM": 678,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": null
+  },
+  "IS-osm4352826377": {
+    "status": "ok",
+    "oneWayKm": 16.67,
+    "distanceKm": 33.3,
+    "ascentM": 1029,
+    "startElevationM": 808,
+    "start": {
+      "kind": "road",
+      "name": "Sprengisandsleið",
+      "parking": "",
+      "lat": 64.72647,
+      "lon": -18.0683
+    },
+    "offPathM": 726,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": null
+  },
+  "IS-osm4680198694": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Höfn",
+      "place": "town",
+      "km": 31.6
+    }
+  },
+  "IS-osm4680198695": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Höfn",
+      "place": "town",
+      "km": 33.3
+    }
+  },
+  "IS-osm4358712995": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Dalvík",
+      "place": "town",
+      "km": 19.6
+    }
+  },
+  "IS-osm5336809161": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Dalvík",
+      "place": "town",
+      "km": 13.2
+    }
+  },
+  "IS-osm3700398178": {
+    "status": "ok",
+    "oneWayKm": 16.99,
+    "distanceKm": 34,
+    "ascentM": 1540,
+    "startElevationM": 100,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 64.01943,
+      "lon": -16.99118
+    },
+    "offPathM": 1762,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Hof",
+      "place": "hamlet",
+      "km": 28.4
+    }
+  },
+  "IS-osm4358711616": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Dalvík",
+      "place": "town",
+      "km": 18.7
+    }
+  },
+  "IS-osm4212125610": {
+    "status": "ok",
+    "oneWayKm": 8.75,
+    "distanceKm": 17.5,
+    "ascentM": 1072,
+    "startElevationM": 549,
+    "start": {
+      "kind": "road",
+      "name": "Fjallabaksleið syðri",
+      "parking": "",
+      "lat": 63.86454,
+      "lon": -19.21964
+    },
+    "offPathM": 1561,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Vík",
+      "place": "village",
+      "km": 53.1
+    }
+  },
+  "IS-osm4351745324": {
+    "status": "ok",
+    "oneWayKm": 11.81,
+    "distanceKm": 23.6,
+    "ascentM": 925,
+    "startElevationM": 650,
+    "start": {
+      "kind": "road",
+      "name": "Sprengisandsleið",
+      "parking": "",
+      "lat": 64.54601,
+      "lon": -18.41558
+    },
+    "offPathM": 2171,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": null
+  },
+  "IS-osm4351745151": {
+    "status": "ok",
+    "oneWayKm": 14.68,
+    "distanceKm": 29.4,
+    "ascentM": 898,
+    "startElevationM": 650,
+    "start": {
+      "kind": "road",
+      "name": "Sprengisandsleið",
+      "parking": "",
+      "lat": 64.54601,
+      "lon": -18.41558
+    },
+    "offPathM": 1702,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": null
+  },
+  "IS-osm4352826386": {
+    "status": "no-path",
+    "nearestPlace": null
+  },
+  "IS-osm4680198696": {
+    "status": "ok",
+    "oneWayKm": 16.83,
+    "distanceKm": 33.7,
+    "ascentM": 1394,
+    "startElevationM": 9,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 64.39518,
+      "lon": -15.3194
+    },
+    "offPathM": 1905,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Nesjahverfi",
+      "place": "hamlet",
+      "km": 10.1
+    }
+  },
+  "IS-osm4358656225": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Hólar",
+      "place": "hamlet",
+      "km": 12.1
+    }
+  },
+  "IS-osm4829408806": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Vopnafjörður",
+      "place": "town",
+      "km": 20
+    }
+  },
+  "IS-osm4356548356": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Hrafnagil",
+      "place": "village",
+      "km": 34.3
+    }
+  },
+  "IS-osm4816557904": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Reyðarfjörður",
+      "place": "town",
+      "km": 10.2
+    }
+  },
+  "IS-osm5387025704": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Reykjahlíð",
+      "place": "village",
+      "km": 48.2
+    }
+  },
+  "IS-osm4359326367": {
+    "status": "ok",
+    "oneWayKm": 9.93,
+    "distanceKm": 19.9,
+    "ascentM": 1134,
+    "startElevationM": 226,
+    "start": {
+      "kind": "road",
+      "name": "Flateyjardalsvegur",
+      "parking": "",
+      "lat": 65.93432,
+      "lon": -17.87051
+    },
+    "offPathM": 1203,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Grenivík",
+      "place": "village",
+      "km": 8.4
+    }
+  },
+  "IS-osm4680198477": {
+    "status": "ok",
+    "oneWayKm": 4.11,
+    "distanceKm": 8.2,
+    "ascentM": 1373,
+    "startElevationM": 328,
+    "start": {
+      "kind": "road",
+      "name": "Kollumúlavegur",
+      "parking": "",
+      "lat": 64.54353,
+      "lon": -15.13096
+    },
+    "offPathM": 2687,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Höfn",
+      "place": "town",
+      "km": 32.5
+    }
+  },
+  "IS-osm4359326377": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Grenivík",
+      "place": "village",
+      "km": 18.4
+    }
+  },
+  "IS-osm4369410565": {
+    "status": "ok",
+    "oneWayKm": 5.65,
+    "distanceKm": 11.3,
+    "ascentM": 541,
+    "startElevationM": 793,
+    "start": {
+      "kind": "road",
+      "name": "Snæfellsleið",
+      "parking": "",
+      "lat": 64.87403,
+      "lon": -15.53666
+    },
+    "offPathM": 1067,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": null
+  },
+  "IS-osm4386208839": {
+    "status": "ok",
+    "oneWayKm": 2.52,
+    "distanceKm": 5,
+    "ascentM": 1052,
+    "startElevationM": 155,
+    "start": {
+      "kind": "road",
+      "name": "Hvassafell",
+      "parking": "",
+      "lat": 65.47533,
+      "lon": -18.23877
+    },
+    "offPathM": 2525,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Hrafnagil",
+      "place": "village",
+      "km": 13.6
+    }
+  },
+  "IS-osm5387025696": {
+    "status": "ok",
+    "oneWayKm": 27.6,
+    "distanceKm": 55.2,
+    "ascentM": 1023,
+    "startElevationM": 279,
+    "start": {
+      "kind": "road",
+      "name": "Mývatnssveitarvegur",
+      "parking": "",
+      "lat": 65.55872,
+      "lon": -16.95405
+    },
+    "offPathM": 1981,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Reykjahlíð",
+      "place": "village",
+      "km": 23.5
+    }
+  },
+  "IS-osm4353151405": {
+    "status": "ok",
+    "oneWayKm": 3.46,
+    "distanceKm": 6.9,
+    "ascentM": 645,
+    "startElevationM": 559,
+    "start": {
+      "kind": "road",
+      "name": "Kjalvegur",
+      "parking": "",
+      "lat": 64.49694,
+      "lon": -19.92384
+    },
+    "offPathM": 1993,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Reykholt",
+      "place": "village",
+      "km": 44.6
+    }
+  },
+  "IS-osm4680198405": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Reyðarfjörður",
+      "place": "town",
+      "km": 12.1
+    }
+  }
+}

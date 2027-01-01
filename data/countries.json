@@ -1409,5 +1409,209 @@
     "notes": "Named OpenStreetMap peaks of at least 1,200 m with at least 150 m prominence (Vatnajökull, Tröllaskagi and the highlands), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
     "borderToleranceKm": 3
+  },
+  {
+    "iso": "GE",
+    "name": "Georgia",
+    "minHeightFt": null,
+    "minHeightM": 3000,
+    "minProminenceM": 150,
+    "source": "overpass",
+    "sourceOptions": {
+      "prominence": "dem",
+      "demResolution": 90,
+      "nameTags": [
+        "name:en",
+        "name:ka-Latn",
+        "name"
+      ],
+      "regions": [
+        {
+          "name": "Lesser Caucasus",
+          "maxLat": 42.2
+        },
+        {
+          "name": "Svaneti",
+          "maxLon": 43.2
+        },
+        {
+          "name": "Racha and Upper Imereti",
+          "maxLon": 44.2
+        },
+        {
+          "name": "Kazbegi (Khevi)",
+          "maxLon": 44.75
+        },
+        {
+          "name": "Khevsureti and Tusheti"
+        }
+      ],
+      "wikiFallback": "ka",
+      "transliterate": "ka"
+    },
+    "notes": "Named OpenStreetMap peaks of at least 3,000 m with at least 150 m prominence in the Greater and Lesser Caucasus (Shkhara, Kazbek, Ushba, Tetnuldi), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
+    "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
+    "borderToleranceKm": 5
+  },
+  {
+    "iso": "CZ",
+    "name": "Czechia",
+    "minHeightFt": null,
+    "minHeightM": 1200,
+    "minProminenceM": 100,
+    "source": "overpass",
+    "sourceOptions": {
+      "prominence": "dem",
+      "demResolution": 90,
+      "nameTags": [
+        "name:cs",
+        "name"
+      ],
+      "regions": [
+        {
+          "name": "Krkonoše",
+          "minLat": 50.55,
+          "minLon": 15.4,
+          "maxLon": 16.0
+        },
+        {
+          "name": "Jizera Mountains",
+          "minLat": 50.7,
+          "maxLon": 15.4
+        },
+        {
+          "name": "Hrubý Jeseník and Králický Sněžník",
+          "minLat": 49.9,
+          "minLon": 16.6,
+          "maxLon": 17.6
+        },
+        {
+          "name": "Beskids",
+          "minLon": 17.9
+        },
+        {
+          "name": "Šumava",
+          "maxLat": 49.3
+        },
+        {
+          "name": "Czech mountains"
+        }
+      ],
+      "wikiFallback": "cs"
+    },
+    "notes": "Named OpenStreetMap peaks of at least 1,200 m with at least 100 m prominence (Krkonoše, Jeseníky, Šumava and the Beskids), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
+    "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
+    "borderToleranceKm": 3
+  },
+  {
+    "iso": "UA",
+    "name": "Ukraine",
+    "minHeightFt": null,
+    "minHeightM": 1700,
+    "minProminenceM": 100,
+    "source": "overpass",
+    "sourceOptions": {
+      "prominence": "dem",
+      "demResolution": 90,
+      "nameTags": [
+        "name:en",
+        "name:uk-Latn",
+        "name"
+      ],
+      "regions": [
+        {
+          "name": "Chornohora",
+          "minLat": 47.95,
+          "maxLat": 48.25,
+          "minLon": 24.3,
+          "maxLon": 24.8
+        },
+        {
+          "name": "Svydovets",
+          "minLat": 48.15,
+          "maxLat": 48.4,
+          "minLon": 23.8,
+          "maxLon": 24.35
+        },
+        {
+          "name": "Gorgany",
+          "minLat": 48.3
+        },
+        {
+          "name": "Ukrainian Carpathians"
+        }
+      ],
+      "wikiFallback": "uk",
+      "transliterate": "uk"
+    },
+    "notes": "Named OpenStreetMap peaks of at least 1,700 m with at least 100 m prominence in the Ukrainian Carpathians (Hoverla, Chornohora, Svydovets, Gorgany), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
+    "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
+    "borderToleranceKm": 5
+  },
+  {
+    "iso": "TR",
+    "name": "Turkey",
+    "minHeightFt": null,
+    "minHeightM": 3000,
+    "minProminenceM": 150,
+    "source": "overpass",
+    "sourceOptions": {
+      "prominence": "dem",
+      "demResolution": 90,
+      "nameTags": [
+        "name:tr",
+        "name"
+      ],
+      "regions": [
+        {
+          "name": "Ararat",
+          "minLat": 39.5,
+          "maxLat": 39.9,
+          "minLon": 44.0,
+          "maxLon": 44.6
+        },
+        {
+          "name": "Kaçkar Mountains",
+          "minLat": 40.6,
+          "minLon": 40.5,
+          "maxLon": 41.8
+        },
+        {
+          "name": "Aladağlar",
+          "minLat": 37.6,
+          "maxLat": 38.0,
+          "minLon": 34.9,
+          "maxLon": 35.5
+        },
+        {
+          "name": "Erciyes",
+          "minLat": 38.4,
+          "maxLat": 38.7,
+          "minLon": 35.3,
+          "maxLon": 35.7
+        },
+        {
+          "name": "Cilo-Sat Mountains",
+          "maxLat": 37.7,
+          "minLon": 43.3
+        },
+        {
+          "name": "Taurus Mountains",
+          "maxLat": 38.3,
+          "maxLon": 38.5
+        },
+        {
+          "name": "Eastern Anatolia",
+          "minLon": 38.5
+        },
+        {
+          "name": "Anatolian mountains"
+        }
+      ],
+      "wikiFallback": "tr"
+    },
+    "notes": "Named OpenStreetMap peaks of at least 3,000 m with at least 150 m prominence (Ararat, Kaçkar, Aladağlar, Erciyes, the Taurus and eastern Anatolia), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
+    "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
+    "borderToleranceKm": 5
   }
 ]

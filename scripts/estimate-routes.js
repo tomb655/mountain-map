@@ -9,7 +9,7 @@
 //      public road open to cars, a lift station or a railway station. Path cost is length, weighted
 //      up for harder SAC grades (sac_scale) and via ferratas, so the route prefers the easier way up,
 //      as normal routes usually do. If no path reaches the summit, the last part is a straight line
-//      (recorded as offPathM); summits more than 1.5 km (3 km in Norway and Sweden) from any path get no estimate.
+//      (recorded as offPathM); summits more than 1.5 km (3 km in Norway, Sweden and Iceland) from any path get no estimate.
 //   3. Sample the Copernicus DEM (90 m) along the route for the ascent. The summit uses its surveyed
 //      height. Distance and ascent are for the round trip, out and back by the same route.
 //   4. Record the hardest SAC grade on the route, any via ferrata, the start's name and the nearest
@@ -39,7 +39,7 @@ const RING = 1;
 const PAUSE_MS = 8000; // between Overpass requests, to stay within the public servers' fair use
 // Summits further than this from any path get no estimate. Norway's fells are often climbed over
 // open, pathless ground, so allow a longer off-path finish there.
-const MAX_SNAP_M = iso === "NO" || iso === "SE" ? 3000 : 1500;
+const MAX_SNAP_M = ["NO", "SE", "IS"].includes(iso) ? 3000 : 1500;
 // Public Overpass servers, tried in turn when one is busy or throttling.
 const ENDPOINTS = [
   "https://overpass.private.coffee/api/interpreter",
