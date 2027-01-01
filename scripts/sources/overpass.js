@@ -16,6 +16,12 @@
 //            first match gives the region
 import { transliterate } from "../lib/translit.js";
 
+// Where OSM names drop a generic word that the Wikipedia title keeps ("Ruivo" for "Pico Ruivo"), use the
+// title (sourceOptions.nameFromWikipedia; only when the title is the name with words in front).
+const wikiName = (tags, n) => {
+  const title = (tags.wikipedia ?? "").replace(/^[a-z-]+:/, "").replace(/_/g, " ");
+  return title.length > n.length && title.endsWith(" " + n) && !/[()]/.test(title) ? title : n;
+};
 const titleIfLower = (n) => (n === n.toLowerCase() ? n.replace(/(^|[\s-])(\p{L})/gu, (_, a, b) => a + b.toUpperCase()) : n);
 import fs from "node:fs";
 import { p } from "../lib/paths.js";
@@ -83,9 +89,9 @@ export async function fetchPoints(cfg) {
         sourceId: `osm${el.id}`,
         // Some mappers append the height to the name ("Profitis Ilias 2299m"); the height has its own field.
         // OSM multi-values ("A;B") keep the first; all-lowercase names are capitalised.
-        name: titleIfLower(transliterate((nameTags.map((t) => el.tags[t]).find(Boolean) ?? el.tags.name).split(";")[0].trim(), opts.transliterate)).replace(/\s*\(?\d{3,4}(?:[.,]\d+)?\s?m?\)?$/, "").replace(/\s*\(B\d+(?:\/[IVXL]+)?\)$/, "")
+        name: (opts.nameFromWikipedia ? wikiName : (_t, n) => n)(el.tags, titleIfLower(transliterate((nameTags.map((t) => el.tags[t]).find(Boolean) ?? el.tags.name).split(";")[0].trim(), opts.transliterate)).replace(/\s*\(?\d{3,4}(?:[.,]\d+)?\s?m?\)?$/, "").replace(/\s*\(B\d+(?:\/[IVXL]+)?\)$/, "")
           // Bilingual names become "Rudoka / Rudoka" once transliterated: keep one copy.
-          .replace(/^(.+?)(?:\s*\/\s*|\s+)\1$/iu, "$1"),
+          .replace(/^(.+?)(?:\s*\/\s*|\s+)\1$/iu, "$1")),
         heightM: heightM == null ? null : Math.round(heightM * 10) / 10,
         heightFt: heightM == null ? null : Math.round(heightM / 0.3048),
         prominenceM: prom,
@@ -97,8 +103,9 @@ export async function fetchPoints(cfg) {
       };
     })
     .filter((pt) => pt.heightM != null)
-    // Border stones ("B6/XII", "B26") are sometimes tagged as peaks; they are not summits.
-    .filter((pt) => !/^B\d+(\/[IVXL]+)?$/.test(pt.name));
+    // Border stones ("B6/XII", "B26") are sometimes tagged as peaks; they are not summits. Names that
+    // were only a height ("3115") are empty after cleaning.
+    .filter((pt) => pt.name && !/^B\d+(\/[IVXL]+)?$/.test(pt.name));
 
   if (opts.prominence === "dem") {
     // Only peaks that pass the height rule need a prominence; this keeps the DEM area small.

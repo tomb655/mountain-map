@@ -1758,8 +1758,8 @@
       "prominence": "dem",
       "demResolution": 90,
       "nameTags": [
-        "name:pt",
-        "name"
+        "name",
+        "name:pt"
       ],
       "regions": [
         {
@@ -1778,7 +1778,8 @@
           "name": "Peneda-Gerês and the north"
         }
       ],
-      "wikiFallback": "pt"
+      "wikiFallback": "pt",
+      "nameFromWikipedia": true
     },
     "notes": "Named OpenStreetMap peaks of at least 1,500 m with at least 100 m prominence (Pico in the Azores, Madeira, Serra da Estrela, Peneda-Gerês), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",

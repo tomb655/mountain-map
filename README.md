@@ -36,6 +36,7 @@ Four countries are covered so far:
 | Turkey | Named peaks of 3,000 m+ with 150 m+ prominence (Ararat, Kaçkar, Aladağlar, Erciyes, eastern Anatolia) | 219 | OpenStreetMap, prominence from the Copernicus DEM | 5 drafted (Ararat, Kaçkar, Erciyes, Demirkazık, Süphan); the rest outlined |
 | Ukraine | Named peaks of 1,700 m+ with 100 m+ prominence (Chornohora, Svydovets, Gorgany) | 36 | OpenStreetMap (names transliterated), prominence from the Copernicus DEM | 4 drafted (Hoverla, Pip Ivan, Petros, Blyznytsia); the rest outlined |
 | Armenia | Named peaks of 2,500 m+ with 150 m+ prominence (Aragats, Zangezur, Geghama) | 119 | OpenStreetMap (names transliterated from Armenian), prominence from the Copernicus DEM | 2 drafted (Aragats, Azhdahak); the rest outlined |
+| Russia (Caucasus only) | Named peaks of 3,000 m+ with 150 m+ prominence (Elbrus, Bezengi, Dombay, Dagestan) | 636 | OpenStreetMap, prominence from the Copernicus DEM, Camptocamp grades for 215 | 5 drafted (Elbrus west and east, Dykhtau, Koshtantau, Bazardüzü); the rest outlined. Other Russian mountains are not included |
 
 Wherever a drafted entry has no distance, ascent or time, the panel shows an estimate, marked "≈". Mountains with no drafted entry get an outline worked out from map data, with an "Estimated from map data" badge. See "Route estimates" below.
 

@@ -100,7 +100,7 @@ function check(iso) {
       need("start", isStr, "a string", r, "normalRoute.");
       need("parking", isStr, "a string", r, "normalRoute.");
       need("distanceKm", (v) => v === null || (isNum(v) && v > 0 && v < 100), "a number of km or null", r, "normalRoute.");
-      need("ascentM", (v) => v === null || (isNum(v) && v > 0 && v < 5000), "a number of metres or null", r, "normalRoute.");
+      need("ascentM", (v) => v === null || (isNum(v) && v > 0 && v < 8000), "a number of metres or null", r, "normalRoute.");
       need("typicalHours", isStr, 'a string like "6-8"', r, "normalRoute.");
       need("description", isStr, "a string", r, "normalRoute.");
       if (drafted) for (const k of ["start", "parking", "distanceKm", "ascentM", "typicalHours", "description"]) empty(`normalRoute.${k}`, r[k]);
