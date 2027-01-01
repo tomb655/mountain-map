@@ -479,3 +479,24 @@ test("a peak with no mapped route says so in one line instead of a column of Unk
   await expect(page.locator(".facts.route")).toBeVisible();
   await expect(page.locator(".no-route")).toHaveCount(0);
 });
+
+test.describe(() => {
+  test.use({ serviceWorkers: "block" }); // the data file is changed as it loads
+  test("peaks checked by the site owner show a Checked label and can be filtered to", async ({ page }) => {
+    await page.route(/\/data\/SI\.json$/, async (r) => {
+      const res = await r.fetch();
+      const json = await res.json();
+      for (const m of json) if (m.name === "Triglav") m.checkedOn = "2027-01-05";
+      await r.fulfill({ response: res, json });
+    });
+    await page.goto("/#/SI?checked=1");
+    await page.locator("#filters-btn").click();
+    await expect(page.locator("#filters-summary")).toHaveText(/^Showing 1 of /);
+    await expect(page.locator("#f-checked-note")).toHaveText("1 route in this country checked so far.");
+    await page.locator("#list-btn").click();
+    await page.locator("#list-items button").first().click();
+    await expect(page.locator("#panel-title")).toHaveText("Triglav");
+    await expect(page.locator(".source.verified")).toHaveText("✓ Checked");
+    await expect(page.locator(".source.verified")).toHaveAttribute("title", /5 January 2027/);
+  });
+});

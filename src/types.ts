@@ -54,6 +54,8 @@ export interface Mountain {
   nearestTown: string;
   links: Link[];
   contentSource: "ai-drafted" | "verified" | "generated" | "none";
+  /** Optional: the date (YYYY-MM-DD) the site owner checked this peak's route and found it right (from review mode). */
+  checkedOn?: string;
   /** Route fields filled from the automatic route estimate rather than drafted content. */
   estimated?: ("distanceKm" | "ascentM" | "typicalHours")[];
   /** What the estimate is, e.g. "Shortest mapped route from Lisleibane, out and back". */

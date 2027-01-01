@@ -1,7 +1,7 @@
 import { startByText } from "./daylight";
 import type { Mountain, Link } from "./types";
 import { DIFFICULTY_LABEL, DIFFICULTY_NAME, GEAR_NAME } from "./icons";
-import { esc, thumbUrl } from "./util";
+import { esc, thumbUrl, isChecked } from "./util";
 import { getUnits, setUnits, heightBoth, distance, climb } from "./units";
 import { makeSheet } from "./sheet";
 import { profileHtml } from "./profile";
@@ -140,8 +140,8 @@ export function openPanel(m: Mountain, ctx: PanelContext, opts: { focus?: boolea
     ? `<span class="badge ${diff}" title="${esc(DIFFICULTY_LABEL[diff])}">${DIFFICULTY_NAME[diff]}</span>`
     : `<span class="badge none">not rated</span>`;
   const source =
-    m.contentSource === "verified"
-      ? `<span class="source verified">Verified</span>`
+    isChecked(m)
+      ? `<span class="source verified" title="${esc(m.checkedOn ? `Route checked by the site owner on ${new Date(m.checkedOn).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}` : "Route checked by the site owner")}">✓ Checked</span>`
       : m.contentSource === "ai-drafted"
         ? ""
         : m.contentSource === "generated"

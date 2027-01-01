@@ -208,6 +208,9 @@ export const WORDS: [string, string, string, string][] = [
   ["Print trip", "Tour drucken", "Imprimer la sortie", "Stampa la gita"],
   ["Start by today", "Aufbruch heute bis", "Départ aujourd'hui avant", "Partenza oggi entro"],
   ["Any time: the sun doesn't set today", "Jederzeit: die Sonne geht heute nicht unter", "À toute heure : le soleil ne se couche pas aujourd'hui", "A qualsiasi ora: oggi il sole non tramonta"],
+  ["Only routes checked by the site owner", "Nur vom Betreiber geprüfte Routen", "Seulement les itinéraires vérifiés par le responsable du site", "Solo itinerari verificati dal gestore del sito"],
+  ["No routes in this country have been checked yet.", "In diesem Land wurden noch keine Routen geprüft.", "Aucun itinéraire de ce pays n'a encore été vérifié.", "Nessun itinerario di questo paese è stato ancora verificato."],
+  ["✓ Checked", "✓ Geprüft", "✓ Vérifié", "✓ Verificato"],
   ["Satellite view", "Satellitenbild", "Vue satellite", "Vista satellite"],
   ["Map view", "Kartenansicht", "Vue carte", "Vista mappa"],
   ["Switch to satellite imagery", "Zum Satellitenbild wechseln", "Passer à l'image satellite", "Passa alle immagini satellitari"],
@@ -231,6 +234,7 @@ export const WORDS: [string, string, string, string][] = [
 
 /** Sentences with numbers or names in them. */
 export const PATTERNS: [RegExp, Record<Exclude<Lang, "en">, string>][] = [
+  [/^([\d,]+) routes? in this country checked so far\.$/, { de: "$1 Routen in diesem Land bisher geprüft.", fr: "$1 itinéraire(s) de ce pays vérifié(s) à ce jour.", it: "$1 itinerari di questo paese verificati finora." }],
   [/^([\d,]+) peaks$/, { de: "$1 Gipfel", fr: "$1 sommets", it: "$1 cime" }],
   [/^([\d,]+) of ([\d,]+) peaks$/, { de: "$1 von $2 Gipfeln", fr: "$1 sur $2 sommets", it: "$1 di $2 cime" }],
   [/^Showing ([\d,]+) of ([\d,]+)$/, { de: "$1 von $2 sichtbar", fr: "$1 sur $2 affichés", it: "$1 di $2 mostrate" }],

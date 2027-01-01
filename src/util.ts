@@ -72,3 +72,6 @@ export function ruleText(cfg: Pick<CountryConfig, "minHeightFt" | "minHeightM" |
     .filter(Boolean)
     .join(", ");
 }
+
+/** Checked by the site owner: marked "Looks right" in review mode (checkedOn), or verified content. */
+export const isChecked = (m: { checkedOn?: string; contentSource?: string }) => !!m.checkedOn || m.contentSource === "verified";
