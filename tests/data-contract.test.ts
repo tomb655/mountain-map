@@ -84,3 +84,24 @@ for (const c of countries.filter((x) => x.split)) {
     assert.deepEqual(problems, []);
   });
 }
+
+// index.v2.json: the compact search index. Same peaks as index.json, in columns, with a region lookup.
+test("index.v2.json matches index.json", { skip: !existsSync(new URL("index.v2.json", dir)) && "no index.v2.json" }, () => {
+  const v2 = JSON.parse(readFileSync(new URL("index.v2.json", dir), "utf8"));
+  const v1 = JSON.parse(readFileSync(new URL("index.json", dir), "utf8")) as Record<string, any>[];
+  assert.equal(v2.v, 2);
+  assert.deepEqual(v2.cols, ["id", "name", "region", "iso", "heightM", "heightFt", "difficulty", "thumb"]);
+  assert.equal(v2.rows.length, v1.length);
+  const problems: string[] = [];
+  v2.rows.forEach((r: unknown[], i: number) => {
+    const p = (msg: string) => problems.length < 10 && problems.push(`${r[0]}: ${msg}`);
+    const o = v1[i];
+    if (r.length !== 8) p(`row has ${r.length} values, not 8`);
+    if (!Number.isInteger(r[2]) || v2.regions[r[2] as number] === undefined) p("region is not an index into regions");
+    else if (v2.regions[r[2] as number] !== (o.region ?? "")) p("region differs from index.json");
+    if (r[0] !== o.id || r[1] !== o.name || r[3] !== o.iso || r[4] !== o.heightM || r[6] !== (o.difficulty ?? null)) p("differs from index.json");
+    if (r[7] !== (o.photo?.thumb ?? null)) p("thumb differs from index.json");
+    if (r[7] !== null && !String(r[7]).startsWith("https://")) p("thumb is not https");
+  });
+  assert.deepEqual(problems, []);
+});
