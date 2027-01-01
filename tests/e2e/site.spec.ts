@@ -207,6 +207,15 @@ test("a peak with a route line shows it on the map with an elevation profile", a
   await expect(profile).toBeVisible();
   await expect(page.locator(".profile figcaption")).toContainText("↑ 374 m");
   await expect(page.locator(".leaflet-overlay-pane path[stroke='#ea580c']")).toHaveCount(1);
+  // The printed card gets a small map of the route, whose tiles load only when printing.
+  const mapTiles = page.locator(".route-map img");
+  expect(await mapTiles.count()).toBeGreaterThan(0);
+  await expect(mapTiles.first()).not.toHaveAttribute("src", /./);
+  await page.evaluate(() => (window.print = () => ((window as unknown as { printed: boolean }).printed = true)));
+  await page.getByRole("button", { name: "Print route card" }).click();
+  await page.waitForFunction(() => (window as unknown as { printed: boolean }).printed);
+  await expect(mapTiles.first()).toHaveAttribute("src", /tile\.opentopomap\.org\/\d+\/\d+\/\d+\.png/);
+  await expect(page.locator(".route-map polyline")).toHaveCount(2);
   await page.getByRole("button", { name: "Show route on map" }).click();
   await page.getByRole("button", { name: "Close details" }).click();
   await expect(page.locator(".leaflet-overlay-pane path[stroke='#ea580c']")).toHaveCount(0);

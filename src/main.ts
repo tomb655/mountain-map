@@ -11,6 +11,7 @@ import { openPanel, closePanel, setPanelHandlers } from "./panel";
 import { parseHash, buildHash, shareUrlFor, adoptPathRoute, type Route } from "./router";
 import { fillQr } from "./qr";
 import { gpxFor, downloadFile, fileSafe } from "./gpx";
+import { fillRouteMap } from "./routemap";
 import { renderClimbs, climbsPicture, type ClimbsView } from "./climbs";
 import { tripEntries, inTrip, toggleTrip, removeFromTrip, moveInTrip, clearTrip, setTrip, entriesFor, tripHash, renderTrip, type TripEntry } from "./trip";
 import { initList, setListData, refreshList, setActive, orderedPeaks, focusNearest } from "./list";
@@ -704,6 +705,9 @@ document.getElementById("panel-body")!.addEventListener(
   },
   true,
 );
+
+// Ctrl+P / Cmd+P: start the printed route map's tiles (best effort; the Print button waits for them).
+window.addEventListener("beforeprint", () => void fillRouteMap(document.getElementById("panel-body")!, 0));
 
 const pageUrlOf = (m: Mountain) => shareUrlFor({ iso: m.id.split("-")[0], peakId: m.id, params: new URLSearchParams() });
 document.getElementById("panel-body")!.addEventListener("click", (e) => {

@@ -4,6 +4,7 @@ import { esc, thumbUrl } from "./util";
 import { getUnits, setUnits, heightBoth, distance, climb } from "./units";
 import { makeSheet } from "./sheet";
 import { profileHtml } from "./profile";
+import { routeMapHtml, fillRouteMap } from "./routemap";
 
 const panel = document.getElementById("panel") as HTMLElement;
 const body = document.getElementById("panel-body") as HTMLElement;
@@ -42,7 +43,7 @@ nav.addEventListener("click", (e) => {
 body.addEventListener("click", async (e) => {
   const t = e.target as HTMLElement;
   if (t.closest("button[data-print]")) {
-    window.print();
+    void fillRouteMap(body).then(() => window.print()); // the printed route map's tiles first
     return;
   }
   const copy = t.closest<HTMLButtonElement>("button[data-copy]");
@@ -224,6 +225,7 @@ export function openPanel(m: Mountain, ctx: PanelContext, opts: { focus?: boolea
       </dl>
       ${est.size && m.contentSource !== "generated" ? `<p class="estimate-note">≈ Estimated: ${esc(m.estimateBasis)}, from OpenStreetMap paths and Copernicus elevation data. The written route below may differ.</p>` : ""}
       ${est.size && m.contentSource === "generated" ? `<p class="estimate-note">≈ Estimated: ${esc(m.estimateBasis)}, from OpenStreetMap paths and Copernicus elevation data.</p>` : ""}
+      ${routeMapHtml(m.route?.line)}
       ${profileHtml(m.route?.line)}
       ${para(r.description)}
     </section>
