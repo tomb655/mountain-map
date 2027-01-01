@@ -5,7 +5,7 @@ import "leaflet.markercluster/dist/MarkerCluster.Default.css";
 import "./style.css";
 import countryConfigs from "../data/countries.json";
 import { DIFFICULTIES, type CountryConfig, type Mountain } from "./types";
-import { peakIcon, DIFFICULTY_LABEL, DIFFICULTY_NAME } from "./icons";
+import { peakIcon, DIFFICULTY_LABEL, DIFFICULTY_NAME, DIFFICULTY_COLOUR } from "./icons";
 import { initFilters, passes, setCountry, resetFilters, closeFilters, toParams, fromParams } from "./filters";
 import { openPanel, closePanel, setOnUserClose } from "./panel";
 import { parseHash, buildHash, type Route } from "./router";
@@ -48,11 +48,42 @@ let currentPeak: Mountain | null = null;
 const mountainsByIso = new Map<string, Mountain[]>();
 const markerById = new Map<string, L.Marker>();
 
+type DiffKey = (typeof DIFFICULTIES)[number] | "none";
+const DIFF_KEYS: DiffKey[] = [...DIFFICULTIES, "none"];
+const diffOfMarker = new WeakMap<L.Marker, DiffKey>();
+
+/** Cluster bubble with a ring showing the mix of difficulties inside it, easiest first. */
+function clusterIcon(c: { getChildCount(): number; getAllChildMarkers(): L.Marker[] }): L.DivIcon {
+  const n = c.getChildCount();
+  const counts = new Map<DiffKey, number>();
+  for (const m of c.getAllChildMarkers()) {
+    const d = diffOfMarker.get(m) ?? "none";
+    counts.set(d, (counts.get(d) ?? 0) + 1);
+  }
+  let acc = 0;
+  const stops = DIFF_KEYS.filter((d) => counts.get(d)).map((d) => {
+    const from = (acc / n) * 360;
+    acc += counts.get(d)!;
+    return `${DIFFICULTY_COLOUR[d]} ${from.toFixed(1)}deg ${((acc / n) * 360).toFixed(1)}deg`;
+  });
+  const size = n < 10 ? 34 : n < 100 ? 40 : 46;
+  const mix = DIFF_KEYS.filter((d) => counts.get(d))
+    .map((d) => `${counts.get(d)} ${d === "none" ? "not rated" : DIFFICULTY_NAME[d].toLowerCase()}`)
+    .join(", ");
+  return L.divIcon({
+    html: `<div class="ring" style="background:conic-gradient(${stops.join(",")})" title="${n} peaks: ${mix}"><span>${n}</span></div>`,
+    className: "peak-cluster",
+    iconSize: [size, size],
+  });
+}
+
 const cluster = new MarkerClusterGroup({
   showCoverageOnHover: false,
   maxClusterRadius: 40,
   disableClusteringAtZoom: 12,
   spiderfyOnMaxZoom: true,
+  chunkedLoading: true,
+  iconCreateFunction: clusterIcon as never,
 });
 // The plugin ships its own Leaflet typings, which don't line up with @types/leaflet; at runtime it is a normal layer.
 const clusterLayer = cluster as unknown as L.Layer;
@@ -143,15 +174,13 @@ async function enterCountry(iso: string, bounds?: L.LatLngBounds | null, opts: {
   currentIso = iso;
   countriesLayer?.setStyle(baseStyle);
   const b = bounds ?? boundsFor(iso);
-  if (opts.fit !== false && b) map.fitBounds(b, { padding: [20, 20] });
+  if (opts.fit !== false && b) map.fitBounds(b, viewPadding());
   setCountry(list);
   renderMarkers(list);
   setListData(list);
   if (!map.hasLayer(clusterLayer)) map.addLayer(clusterLayer);
   document.body.classList.add("in-country");
-  const cfg = configByIso.get(iso)!;
-  const rule = [cfg.minHeightFt ? `${cfg.minHeightFt.toLocaleString()} ft+` : cfg.minHeightM ? `${cfg.minHeightM.toLocaleString()} m+` : "", cfg.minProminenceM ? `${cfg.minProminenceM} m prominence` : ""].filter(Boolean).join(", ");
-  setStatus(`${cfg.name}: ${list.length} mountains${rule ? ` (${rule})` : ""}. Click a peak for details.`);
+  renderStatus();
 }
 
 function backToWorld() {
@@ -175,12 +204,14 @@ function renderMarkers(list: Mountain[]) {
     const diff = m.difficulty;
     const est = m.contentSource === "generated";
     const marker = L.marker([m.lat, m.lon], { icon: peakIcon(diff, est), title: m.name, riseOnHover: true });
+    diffOfMarker.set(marker, diff ?? "none");
     marker.bindTooltip(`${m.name} · ${m.heightM} m${est ? " · estimated" : ""}`, { direction: "top", offset: [0, -14] });
     marker.on("click", () => showPeak(m));
     markerById.set(m.id, marker);
     markers.push(marker);
   }
   cluster.addLayers(markers);
+  renderStatus();
 }
 
 // ---------- Controls ----------
@@ -257,14 +288,48 @@ async function selectMountain(m: Mountain, iso: string) {
 function focusPeak(m: Mountain) {
   if (!passes(m)) {
     resetFilters();
-    setStatus(`Filters cleared to show ${m.name}.`);
+    flashStatus(`Filters cleared to show ${m.name}.`);
   }
-  map.flyTo([m.lat, m.lon], Math.max(map.getZoom(), 13), { duration: 1 });
+  showPeak(m, { push: false });
+  flyToVisible(L.latLng(m.lat, m.lon), Math.max(map.getZoom(), 13));
   const marker = markerById.get(m.id);
   map.once("moveend", () => {
     if (marker) cluster.zoomToShowLayer(marker, () => undefined);
   });
-  showPeak(m, { push: false });
+}
+
+// ---------- Framing the map around the list and panel ----------
+const isPhone = () => window.matchMedia("(max-width: 720px)").matches;
+const panelEl = document.getElementById("panel")!;
+const listEl = document.getElementById("list")!;
+
+/** Space taken by the toolbar, list and panel, so fits and flights land in the part of the map you can see. */
+function viewPadding(): { paddingTopLeft: L.PointTuple; paddingBottomRight: L.PointTuple } {
+  let top = (document.getElementById("toolbar")?.offsetHeight ?? 0) + 24;
+  const listOpen = !listEl.hidden && currentIso !== null;
+  const panelOpen = panelEl.classList.contains("open");
+  if (isPhone()) {
+    top += statusEl.offsetHeight + 8;
+    const sheet = Math.max(panelOpen ? panelEl.offsetHeight : 0, listOpen ? listEl.offsetHeight : 0);
+    return { paddingTopLeft: [16, top], paddingBottomRight: [16, (sheet || 40) + 16] };
+  }
+  return {
+    paddingTopLeft: [(listOpen ? listEl.offsetWidth + 12 : 0) + 24, top],
+    paddingBottomRight: [(panelOpen ? panelEl.offsetWidth : 0) + 24, 48],
+  };
+}
+
+function flyToVisible(target: L.LatLng, zoom: number) {
+  const { paddingTopLeft: [l, t], paddingBottomRight: [r, b] } = viewPadding();
+  const p = map.project(target, zoom).add([(r - l) / 2, (b - t) / 2]);
+  map.flyTo(map.unproject(p, zoom), zoom, { duration: 1 });
+}
+
+function zoomToResults() {
+  const list = (currentIso && mountainsByIso.get(currentIso)?.filter(passes)) || [];
+  if (!list.length) return;
+  const b = L.latLngBounds(list.map((m) => [m.lat, m.lon] as L.LatLngTuple));
+  map.fitBounds(b, { ...viewPadding(), maxZoom: 13 });
 }
 
 initList({
@@ -373,6 +438,42 @@ const statusEl = document.getElementById("status")!;
 function setStatus(text: string) {
   statusEl.textContent = text;
 }
+
+let flash: { text: string; until: number } | null = null;
+function flashStatus(text: string) {
+  flash = { text, until: Date.now() + 6000 };
+  renderStatus();
+  setTimeout(renderStatus, 6100);
+}
+
+/** In a country: the rule, how many peaks pass the filters, a count per difficulty and "Zoom to these". */
+function renderStatus() {
+  if (!currentIso) return;
+  const cfg = configByIso.get(currentIso)!;
+  const all = mountainsByIso.get(currentIso) ?? [];
+  const shown = all.filter(passes);
+  const rule = [
+    cfg.minHeightFt ? `${cfg.minHeightFt.toLocaleString("en-GB")} ft+` : cfg.minHeightM ? `${cfg.minHeightM.toLocaleString("en-GB")} m+` : "",
+    cfg.minProminenceM ? `${cfg.minProminenceM} m prominence` : "",
+  ]
+    .filter(Boolean)
+    .join(", ");
+  const n = (x: number) => x.toLocaleString("en-GB");
+  const counts = DIFF_KEYS.map((d) => [d, shown.filter((m) => (m.difficulty ?? "none") === d).length] as const).filter(([, c]) => c);
+  const note = flash && flash.until > Date.now() ? `<span class="note">${esc(flash.text)}</span> ` : "";
+  statusEl.innerHTML =
+    note +
+    `<span class="where" title="${esc(rule)}"><strong>${esc(cfg.name)}</strong>: ` +
+    (shown.length === all.length ? `${n(all.length)} peaks` : `${n(shown.length)} of ${n(all.length)} peaks`) +
+    `${rule ? ` <span class="rule">(${esc(rule)})</span>` : ""}</span>` +
+    `<span class="mix">${counts
+      .map(([d, c]) => `<span title="${d === "none" ? "Not rated" : DIFFICULTY_NAME[d]}"><span class="swatch ${d}"></span>${n(c)}</span>`)
+      .join("")}</span>` +
+    (shown.length ? `<button type="button" id="zoom-results">Zoom to these</button>` : "");
+}
+statusEl.addEventListener("click", (e) => {
+  if ((e.target as HTMLElement).id === "zoom-results") zoomToResults();
+});
 
 document.getElementById("legend")!.innerHTML =
   DIFFICULTIES.map((d) => `<span class="item" title="${DIFFICULTY_LABEL[d]}"><span class="swatch ${d}"></span>${DIFFICULTY_NAME[d]}</span>`).join("") +

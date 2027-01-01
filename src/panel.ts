@@ -133,12 +133,14 @@ export function openPanel(m: Mountain, attribution = "") {
     </footer>
   `;
   panel.classList.add("open");
+  document.body.classList.add("panel-open");
   panel.setAttribute("aria-hidden", "false");
   body.scrollTop = 0;
 }
 
 export function closePanel() {
   panel.classList.remove("open");
+  document.body.classList.remove("panel-open");
   panel.setAttribute("aria-hidden", "true");
 }
 

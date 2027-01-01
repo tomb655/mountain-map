@@ -113,9 +113,21 @@ body.in-country #legend { display: flex; flex-wrap: wrap; }
 #legend .est-item { color: var(--muted); }
 
 #status {
-  position: fixed; bottom: 22px; left: 60px; z-index: 900; max-width: min(560px, calc(100vw - 80px));
-  background: rgba(255,255,255,.92); padding: 6px 10px; border-radius: 6px; font-size: 13px; color: #334155;
-  box-shadow: 0 1px 3px rgba(0,0,0,.15);
+  position: fixed; bottom: 22px; left: 60px; z-index: 900; max-width: min(640px, calc(100vw - 80px));
+  background: rgba(255,255,255,.95); padding: 6px 10px; border-radius: 6px; font-size: 13px; color: #334155;
+  box-shadow: 0 1px 3px rgba(0,0,0,.15); display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px;
+}
+#status .rule { color: var(--muted); }
+#status .note { color: #1d4ed8; font-weight: 600; }
+#status .mix { display: inline-flex; gap: 9px; font-variant-numeric: tabular-nums; }
+#status .mix > span { display: inline-flex; align-items: center; gap: 3px; }
+#status .mix .swatch { border-left-width: 5px; border-right-width: 5px; border-bottom-width: 9px; }
+#zoom-results { font: inherit; font-size: 12px; padding: 3px 9px; border: 1px solid #cbd5e1; border-radius: 6px; background: #f8fafc; cursor: pointer; }
+#zoom-results:hover { background: #eff6ff; }
+@media (min-width: 721px) {
+  body.panel-open #toolbar { right: calc(var(--panel-w) + 12px); }
+  body.panel-open #status { max-width: calc(100vw - var(--panel-w) - 80px); }
+  body.panel-open.list-open #status { max-width: calc(100vw - var(--panel-w) - 80px - 342px); }
 }
 
 /* ---------- Map bits ---------- */
@@ -124,11 +136,17 @@ body.in-country #legend { display: flex; flex-wrap: wrap; }
 .peak-icon:hover svg { transform: scale(1.45); }
 .country-tip { font-size: 13px; }
 .coming-soon .leaflet-popup-content { font-size: 14px; }
-.marker-cluster-small, .marker-cluster-medium, .marker-cluster-large { background-color: rgba(30, 64, 175, .25); }
-.marker-cluster-small div, .marker-cluster-medium div, .marker-cluster-large div { background-color: rgba(30, 64, 175, .75); color: #fff; font-weight: 600; }
-.marker-cluster { background-clip: padding-box; border-radius: 20px; }
-.marker-cluster div { width: 30px; height: 30px; margin-left: 5px; margin-top: 5px; text-align: center; border-radius: 15px; font: 12px system-ui, sans-serif; }
-.marker-cluster span { line-height: 30px; }
+/* Cluster: a ring split by the difficulties inside, around the count. */
+.peak-cluster { background: none; border: none; }
+.peak-cluster .ring {
+  width: 100%; height: 100%; border-radius: 50%; padding: 5px; box-shadow: 0 1px 3px rgba(0,0,0,.45), 0 0 0 1.5px #fff;
+  transition: transform .12s ease;
+}
+.peak-cluster:hover .ring { transform: scale(1.12); }
+.peak-cluster .ring span {
+  display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; border-radius: 50%;
+  background: #fff; color: var(--ink); font: 700 12px system-ui, sans-serif; font-variant-numeric: tabular-nums;
+}
 
 /* ---------- Detail panel ---------- */
 #panel {
@@ -186,12 +204,13 @@ body.in-country #legend { display: flex; flex-wrap: wrap; }
   #filters { left: 0; right: 0; width: auto; max-height: 70vh; }
   #legend { display: none !important; }
   #back { padding: 6px 10px; font-size: 13px; }
-  #status { left: 8px; right: 8px; bottom: 8px; max-width: none; font-size: 12px; }
-  .leaflet-bottom.leaflet-left { bottom: 40px; }
+  #status { left: 8px; right: 8px; bottom: auto; top: calc(var(--toolbar-h, 90px) + 14px); max-width: none; font-size: 12px; padding: 5px 8px; }
+  #status .rule { display: none; }
+  .leaflet-control-zoom { display: none; } /* pinch to zoom; the buttons sat under the attribution */
+  .leaflet-control-attribution { font-size: 10px; }
   #list-btn { padding: 6px 10px; font-size: 13px; }
   #list { left: 0; right: 0; bottom: 0; top: auto; width: 100%; height: 55vh; border-radius: 14px 14px 0 0; border: none; }
   body.in-country.list-open .leaflet-bottom.leaflet-left, body.in-country.list-open #status { margin-left: 0; }
-  body.in-country.list-open #status { display: none; }
   #list-items button { padding: 10px 14px; }
   #panel {
     top: auto; left: 0; right: 0; bottom: 0; width: 100%; height: 72vh;
