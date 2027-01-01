@@ -81,7 +81,9 @@ body.in-country .filters-wrap { display: block; }
 #filters .opts .n { margin-left: auto; color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
 #filters .hint { clear: both; margin: 0 0 6px; font-size: 12px; color: var(--muted); }
 #filters .height-row { clear: both; display: flex; gap: 10px; }
-#filters select { font: inherit; font-size: 13px; padding: 3px 4px; margin-left: 4px; }
+#filters .trip-row { flex-wrap: wrap; }
+#f-hours-note:empty { display: none; }
+#filters select { font: inherit; font-size: 13px; padding: 3px 4px; margin-left: 4px; max-width: 128px; }
 .filters-foot { display: flex; justify-content: space-between; align-items: center; padding-top: 10px; font-size: 13px; color: #334155; }
 #filters-reset { font: inherit; font-size: 13px; padding: 4px 10px; border: 1px solid #cbd5e1; border-radius: 6px; background: #f8fafc; cursor: pointer; }
 #filters-reset:hover { background: #eff6ff; }
