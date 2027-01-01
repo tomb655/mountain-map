@@ -14,7 +14,7 @@ for (const c of countries) {
   }
   const peaks = JSON.parse(readFileSync(file, "utf8"));
   for (const m of peaks) {
-    rows.push({ id: m.id, name: m.name, region: m.region, iso: c.iso, heightM: m.heightM, heightFt: m.heightFt, difficulty: m.difficulty ?? null });
+    rows.push({ id: m.id, name: m.name, region: m.region, iso: c.iso, heightM: m.heightM, heightFt: m.heightFt, difficulty: m.difficulty ?? null, ...(m.photo ? { photo: { url: m.photo.url, thumb: m.photo.thumb } } : {}) });
   }
   c.peakCount = peaks.length;
 }

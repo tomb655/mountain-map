@@ -72,6 +72,9 @@ for (const c of countries.filter((x) => x.split)) {
       if (!chunks.has(m.detail)) chunks.set(m.detail, JSON.parse(readFileSync(new URL(`${c.iso}.details-${m.detail}.json`, dir), "utf8")));
       const full = chunks.get(m.detail)![m.id] as { normalRoute?: Record<string, unknown> } | undefined;
       if (!full) p(`not in ${c.iso}.details-${m.detail}.json`);
+      const fp = (full as { photo?: { url: string; thumb: string } } | undefined)?.photo;
+      if (full && (fp?.url ?? null) !== (m.photo?.url ?? null)) p("lite photo.url differs from the full record");
+      if (full && (fp?.thumb ?? null) !== (m.photo?.thumb ?? null)) p("lite photo.thumb differs from the full record");
       // The Climb and Distance filters run on the light rows, so they must match the full record.
       for (const k of ["typicalHours", "ascentM", "distanceKm"]) {
         if (!m.normalRoute || !(k in m.normalRoute)) p(`lite row has no normalRoute.${k}`);
