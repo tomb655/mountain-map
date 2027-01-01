@@ -7,6 +7,7 @@ set -e
 REPO_URL=$(git remote get-url origin)
 SHA=$(git rev-parse --short HEAD)
 npm run build -- --base=/mountain-map/
+node deploy/pages.mjs dist https://tomb655.github.io/mountain-map/ # a page per peak and country, and sitemap.xml
 touch dist/.nojekyll # serve files as they are, without Jekyll
 cd dist
 rm -rf .git

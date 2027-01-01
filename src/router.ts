@@ -28,7 +28,44 @@ export function buildHash(r: Route): string {
   return h;
 }
 
-/** The full shareable URL for a route. */
+// "/mountain-map/" on GitHub Pages, "/" in development. (No Vite env in the Node unit tests.)
+const BASE: string = import.meta.env?.BASE_URL ?? "/";
+
+/** The full URL for a route, on the map itself. */
 export function urlFor(r: Route): string {
-  return `${location.origin}${location.pathname}${location.search}${buildHash(r)}`;
+  return `${location.origin}${BASE}${location.search}${buildHash(r)}`;
+}
+
+/**
+ * The link to share for a peak: its own page (deploy/pages.mjs writes one per peak, so chat apps show a
+ * preview and search engines can find it). Filters, if any, ride along in the hash.
+ */
+export function shareUrlFor(r: Route): string {
+  if (!r.peakId) return urlFor(r);
+  const page = `${location.origin}${BASE}p/${encodeURIComponent(r.peakId)}/`;
+  return r.params.toString() ? page + buildHash(r) : page;
+}
+
+/** A peak page ("/p/CH-osm123/") or country page ("/c/CH/") as a route, or null for anything else. */
+export function routeFromPath(pathname = location.pathname): Route | null {
+  if (!pathname.startsWith(BASE)) return null;
+  const rest = pathname.slice(BASE.length);
+  const peak = rest.match(/^p\/([^/]+)\/?(?:index\.html)?$/);
+  if (peak) {
+    const id = decodeURIComponent(peak[1]);
+    return { iso: id.split("-")[0].toUpperCase(), peakId: id, params: new URLSearchParams() };
+  }
+  const country = rest.match(/^c\/([A-Za-z]{2,3})\/?(?:index\.html)?$/);
+  if (country) return { iso: country[1].toUpperCase(), peakId: null, params: new URLSearchParams() };
+  return null;
+}
+
+/**
+ * Opened from a peak or country page: move to the map's own address, keeping any hash (which wins),
+ * so Back, reloads and the rest of the app work as usual.
+ */
+export function adoptPathRoute() {
+  const r = routeFromPath();
+  if (!r) return;
+  history.replaceState(null, "", `${BASE}${location.search}${location.hash || buildHash(r)}`);
 }

@@ -1,0 +1,33 @@
+name: Problem with a peak
+description: A wrong height, route, grade, gear list, link or location for one mountain.
+title: "Peak: "
+labels: ["peak data"]
+body:
+  - type: input
+    id: peak
+    attributes:
+      label: Peak
+      description: Name and link. Filled in for you when you use "Report a problem" on the site.
+    validations:
+      required: true
+  - type: dropdown
+    id: what
+    attributes:
+      label: What's wrong?
+      options:
+        - Difficulty or grade
+        - Route, time or distance
+        - Gear
+        - Height, name or location
+        - Links
+        - Forecast
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What's wrong, and what it should say. A source (guidebook, hut website, your own trip and when) helps a lot.
+    validations:
+      required: true

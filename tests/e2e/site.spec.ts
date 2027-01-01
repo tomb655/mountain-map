@@ -109,3 +109,11 @@ test("offline: a country opened before still opens with no connection", async ({
   await expect(page.locator("#status")).toContainText("Slovenia", { timeout: 15_000 });
   await context.setOffline(false);
 });
+
+test("a peak's own page opens it on the map, and Copy link shares that page", async ({ page }) => {
+  await page.goto("/p/CH-osm365064161/");
+  await expect(page.locator("#panel-title")).toHaveText("Breithorn Westgipfel");
+  await expect(page).toHaveURL(/\/#\/CH\/CH-osm365064161$/);
+  await expect(page.getByRole("button", { name: "Copy link" })).toHaveAttribute("data-copy", /\/p\/CH-osm365064161\/$/);
+  await expect(page.getByRole("link", { name: /Report a problem/ })).toHaveAttribute("href", /template=peak-problem\.yml.*Breithorn/);
+});

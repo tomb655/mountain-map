@@ -8,7 +8,7 @@ import { DIFFICULTIES, type CountryConfig, type Mountain } from "./types";
 import { peakIcon, peakSvg, DIFFICULTY_DOTS, DIFFICULTY_LABEL, DIFFICULTY_NAME, DIFFICULTY_COLOUR } from "./icons";
 import { initFilters, passes, setCountry, resetFilters, closeFilters, toParams, fromParams } from "./filters";
 import { openPanel, closePanel, setPanelHandlers } from "./panel";
-import { parseHash, buildHash, urlFor, type Route } from "./router";
+import { parseHash, buildHash, shareUrlFor, adoptPathRoute, type Route } from "./router";
 import { initList, setListData, refreshList, setActive, orderedPeaks, focusNearest } from "./list";
 import { esc, normalise, distanceKm } from "./util";
 import { forecastSection, loadForecast } from "./forecast";
@@ -591,7 +591,8 @@ function showPeak(m: Mountain, opts: { push?: boolean; focus?: boolean; keepScro
     {
       attribution: attributionFor(m.id),
       position: index >= 0 ? { index, total: order.length } : undefined,
-      shareUrl: urlFor({ iso: currentIso, peakId: m.id, params: toParams() }),
+      shareUrl: shareUrlFor({ iso: currentIso, peakId: m.id, params: toParams() }),
+      reportUrl: reportUrlFor(m),
       headerExtra: climbedControl(m),
       extraSection: forecastSection(m) + nearbySection(m),
     },
@@ -600,6 +601,16 @@ function showPeak(m: Mountain, opts: { push?: boolean; focus?: boolean; keepScro
   loadForecast(m, m.links?.find((l) => /forecast|weather/i.test(l.label))?.url);
   updateTitle();
   if (opts.push !== false) syncUrl("push");
+}
+
+/** A GitHub issue form with this peak filled in (.github/ISSUE_TEMPLATE/peak-problem.yml). */
+function reportUrlFor(m: Mountain): string {
+  const q = new URLSearchParams({
+    template: "peak-problem.yml",
+    title: `Peak: ${m.name}`,
+    peak: `${m.name} (${m.id}) ${shareUrlFor({ iso: currentIso, peakId: m.id, params: new URLSearchParams() })}`,
+  });
+  return `https://github.com/tomb655/mountain-map/issues/new?${q}`;
 }
 
 /** The closest summits in any loaded country, to link peaks into a day or find an easier neighbour. */
@@ -990,6 +1001,7 @@ document.getElementById("legend")!.innerHTML =
 // Expose a tiny hook for automated checks.
 (window as unknown as { mountainMap: unknown }).mountainMap = { map, enterCountry, backToWorld, markerById, configByIso };
 
+adoptPathRoute(); // opened from a peak or country page (/p/<id>/, /c/<ISO>/)
 updateTitle();
 void loadCountries().then(() => {
   if (!parseHash().iso) worldView(false);

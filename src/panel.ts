@@ -14,6 +14,8 @@ export interface PanelContext {
   position?: { index: number; total: number };
   /** Shareable link to this peak. */
   shareUrl: string;
+  /** Where "Report a problem" goes. */
+  reportUrl?: string;
   /** Extra HTML for the header (e.g. the climbed toggle). */
   headerExtra?: string;
   /** Extra HTML section after the hazards (e.g. nearby peaks). */
@@ -148,6 +150,9 @@ export function openPanel(m: Mountain, ctx: PanelContext, opts: { focus?: boolea
 
     <div class="disclaimer" role="note">
       ${disclaimer}
+      <p class="disclaimer-links">
+        ${ctx.reportUrl ? `<a href="${esc(ctx.reportUrl)}" target="_blank" rel="noopener">Report a problem<span class="sr-only"> with ${esc(m.name)} (opens GitHub)</span></a> · ` : ""}<a href="${import.meta.env.BASE_URL}about.html">About this data</a>
+      </p>
     </div>
 
     <div class="units" role="group" aria-label="Units">

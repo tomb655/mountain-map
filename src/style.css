@@ -265,6 +265,8 @@ body.in-country #legend { display: flex; flex-wrap: wrap; }
 .source.verified { background: #dbeafe; color: #1e40af; }
 .source.generated { background: #ede9fe; color: #5b21b6; }
 .estimate-note { font-size: 12px; color: #64748b; margin: 6px 0 10px; }
+.disclaimer-links { margin: 6px 0 0; font-size: 13px; }
+.disclaimer-links a { color: inherit; font-weight: 600; }
 .disclaimer {
   margin: 14px 0; padding: 10px 12px; border-left: 4px solid #f59e0b; background: #fffbeb; color: #78350f;
   font-size: 13px; border-radius: 4px;
