@@ -3,6 +3,7 @@
 import { DIFFICULTIES, GEAR_KEYS, type Difficulty, type GearKey, type Mountain } from "./types";
 import { DIFFICULTY_LABEL, DIFFICULTY_NAME, GEAR_NAME } from "./icons";
 import { maxHoursOf } from "./util";
+import { WEATHER_DAYS, GOOD, dateOf, weatherChoices, weatherGood, loadWeather, type WeatherDay } from "./weather";
 export { maxHoursOf };
 import {
   passesClimbed, getClimbedFilter, setClimbedFilter, climbedCount, exportCsv, exportJson, importText, totalClimbed,
@@ -22,6 +23,7 @@ interface State {
   maxM: number; // 0 = no upper limit
   hours: number; // longest typical time there and back, 0 = any
   month: number; // 1-12: only peaks whose best months include it; 0 = any
+  wx: WeatherDay | ""; // only peaks with a good summit forecast that day; "" = any weather
 }
 
 export const HOUR_LIMITS = [3, 5, 7, 9, 12];
@@ -42,6 +44,7 @@ function defaults(): State {
     maxM: 0,
     hours: 0,
     month: 0,
+    wx: "",
   };
 }
 
@@ -55,6 +58,7 @@ function load(): State {
     if (typeof saved.estimated === "boolean") s.estimated = saved.estimated;
     if (HOUR_LIMITS.includes(saved.hours)) s.hours = saved.hours;
     if (Number.isInteger(saved.month) && saved.month >= 1 && saved.month <= 12) s.month = saved.month;
+    if (WEATHER_DAYS.includes(saved.wx)) s.wx = saved.wx;
   } catch {
     /* ignore a corrupt or blocked store */
   }
@@ -64,8 +68,8 @@ function load(): State {
 const state = load();
 const save = () => {
   try {
-    const { diff, gear, written, estimated, hours, month } = state;
-    localStorage.setItem(STORE_KEY, JSON.stringify({ diff, gear, written, estimated, hours, month }));
+    const { diff, gear, written, estimated, hours, month, wx } = state;
+    localStorage.setItem(STORE_KEY, JSON.stringify({ diff, gear, written, estimated, hours, month, wx }));
   } catch {
     /* private mode */
   }
@@ -81,6 +85,8 @@ export function passes(m: Mountain): boolean {
   }
   if (state.month && !(m.bestMonths ?? []).some((x) => x.slice(0, 3).toLowerCase() === MONTHS[state.month - 1].toLowerCase())) return false;
   for (const g of m.gearNeeded ?? []) if (!state.gear[g]) return false;
+  // Until the forecast is in (or if it can't be had), peaks aren't hidden for the weather.
+  if (state.wx && weatherGood(m, dateOf(state.wx)) === false) return false;
   const estimated = m.contentSource === "generated" || m.contentSource === "none";
   if (estimated ? !state.estimated : !state.written) return false;
   return passesClimbed(m);
@@ -97,6 +103,7 @@ function activeCount(): number {
     (state.maxM ? 1 : 0) +
     (state.hours ? 1 : 0) +
     (state.month ? 1 : 0) +
+    (state.wx ? 1 : 0) +
     (getClimbedFilter() === "all" ? 0 : 1)
   );
 }
@@ -113,6 +120,9 @@ const writtenCb = document.getElementById("f-written") as HTMLInputElement;
 const estimatedCb = document.getElementById("f-estimated") as HTMLInputElement;
 const hoursSel = document.getElementById("f-hours") as HTMLSelectElement;
 const monthSel = document.getElementById("f-month") as HTMLSelectElement;
+const wxSel = document.getElementById("f-wx") as HTMLSelectElement;
+const wxNote = document.getElementById("f-wx-note") as HTMLElement;
+let wxStatus: "idle" | "loading" | "failed" = "idle";
 
 let list: Mountain[] = [];
 let onChange: () => void = () => undefined;
@@ -140,6 +150,15 @@ function buildStatic() {
     `<option value="0">Any month</option>` +
     `<option value="${thisMonth}"${state.month === thisMonth ? " selected" : ""}>This month (${MONTH_NAMES[thisMonth - 1]})</option>` +
     MONTH_NAMES.map((name, i) => (i + 1 === thisMonth ? "" : `<option value="${i + 1}"${state.month === i + 1 ? " selected" : ""}>${name}</option>`)).join("");
+  const choices = weatherChoices();
+  // A day offered under another name (on a Friday, Saturday is "tomorrow") is kept as that choice.
+  if (state.wx && !choices.some((c) => c.day === state.wx)) {
+    const want = dateOf(state.wx);
+    state.wx = choices.find((c) => dateOf(c.day) === want)?.day ?? "";
+  }
+  wxSel.innerHTML =
+    `<option value="">Any weather</option>` +
+    choices.map((c) => `<option value="${c.day}"${state.wx === c.day ? " selected" : ""}>${c.label}</option>`).join("");
   for (const r of form.querySelectorAll<HTMLInputElement>('input[name="climbed"]')) r.checked = r.value === getClimbedFilter();
 }
 
@@ -183,6 +202,13 @@ function refresh() {
   document.getElementById("f-hours-note")!.textContent = state.hours && noTime
     ? `${fmt(noTime)} peaks with no time worked out yet are hidden.`
     : "";
+  wxNote.textContent = !state.wx
+    ? `Dry and not too windy at the summit: no rain, snow, fog or storms forecast, at most a ${GOOD.maxRainChance}% chance of any, and gusts under ${GOOD.maxGustKmh} km/h. A computer forecast, not a mountain forecast.`
+    : wxStatus === "loading"
+      ? "Checking the forecast…"
+      : wxStatus === "failed"
+        ? "Couldn't get the forecast, so no peaks are hidden for the weather. Check your connection and try again."
+        : `${fmt(list.filter((m) => weatherGood(m, dateOf(state.wx as WeatherDay)) === false).length)} peaks hidden for bad weather. A computer forecast: check a mountain forecast before you go.`;
   const done = climbedCount(list);
   form.querySelector('[data-n-climbed="climbed"]')!.textContent = fmt(done);
   form.querySelector('[data-n-climbed="todo"]')!.textContent = fmt(list.length - done);
@@ -228,6 +254,7 @@ function changed() {
   save();
   refresh();
   onChange();
+  checkWeather();
 }
 
 export function initFilters(cb: () => void) {
@@ -264,6 +291,7 @@ export function initFilters(cb: () => void) {
     else if (t === writtenCb) state.written = writtenCb.checked;
     else if (t === hoursSel) state.hours = Number(hoursSel.value);
     else if (t === monthSel) state.month = Number(monthSel.value);
+    else if (t === wxSel) state.wx = wxSel.value as WeatherDay | "";
     else if (t === estimatedCb) state.estimated = estimatedCb.checked;
     else if (t === minSel || t === maxSel) {
       state.minM = Number(minSel.value);
@@ -295,6 +323,27 @@ export function setCountry(mountains: Mountain[]) {
   state.maxM = 0;
   buildHeights();
   refresh();
+  checkWeather();
+}
+
+/** With a weather filter on, fetch the forecast for this country's peaks, then re-filter. */
+function checkWeather() {
+  if (!state.wx || !list.length) return;
+  const forList = list;
+  wxStatus = "loading";
+  refresh();
+  loadWeather(list).then(
+    () => {
+      wxStatus = "idle";
+    },
+    () => {
+      wxStatus = "failed";
+    },
+  ).finally(() => {
+    if (forList !== list) return;
+    refresh();
+    onChange();
+  });
 }
 
 export function resetFilters() {
@@ -322,6 +371,7 @@ export function toParams(): URLSearchParams {
   if (state.maxM) p.set("max", String(state.maxM));
   if (state.hours) p.set("hours", String(state.hours));
   if (state.month) p.set("month", MONTHS[state.month - 1].toLowerCase());
+  if (state.wx) p.set("wx", state.wx);
   if (state.written !== state.estimated) p.set("routes", state.written ? "written" : state.estimated ? "estimated" : "none");
   else if (!state.written) p.set("routes", "none");
   return p;
@@ -348,6 +398,8 @@ export function fromParams(p: URLSearchParams) {
   if (HOUR_LIMITS.includes(hours)) next.hours = hours;
   const month = MONTHS.findIndex((x) => x.toLowerCase() === (p.get("month") ?? "").slice(0, 3).toLowerCase());
   if (month >= 0) next.month = month + 1;
+  const wx = p.get("wx") as WeatherDay;
+  if (WEATHER_DAYS.includes(wx)) next.wx = wx;
   const routes = p.get("routes");
   if (routes === "written") next.estimated = false;
   else if (routes === "estimated") next.written = false;
@@ -358,6 +410,7 @@ export function fromParams(p: URLSearchParams) {
   if (list.length) buildHeights();
   refresh();
   onChange();
+  checkWeather();
 }
 
 export function closeFilters() {

@@ -149,3 +149,32 @@ test("trip: add peaks, reorder, share the link, and open it elsewhere", async ({
   await other.locator(".trip-list .trip-open", { hasText: "Breithorn Westgipfel" }).click();
   await expect(other.locator("#panel-title")).toHaveText("Breithorn Westgipfel");
 });
+
+test("weather filter: hides peaks with a bad summit forecast that day", async ({ page }) => {
+  // Alternate squares of peaks get a fine or a stormy week.
+  await page.route(/api\.open-meteo\.com/, (r) => {
+    const lats = new URL(r.request().url()).searchParams.get("latitude")!.split(",");
+    const today = new Date();
+    const time = Array.from({ length: 8 }, (_, i) => {
+      const d = new Date(today.getFullYear(), today.getMonth(), today.getDate() + i, 12);
+      return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+    });
+    const body = lats.map((_, i) => ({
+      daily: {
+        time,
+        weather_code: time.map(() => (i % 2 ? 85 : 1)),
+        precipitation_probability_max: time.map(() => (i % 2 ? 90 : 5)),
+        wind_gusts_10m_max: time.map(() => (i % 2 ? 120 : 20)),
+      },
+    }));
+    return r.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify(lats.length === 1 ? body[0] : body) });
+  });
+  await page.goto("/#/CH?wx=tomorrow");
+  await expect(page.locator("#f-wx-note")).toContainText("hidden for bad weather");
+  const status = (await page.locator("#status").textContent())!;
+  const [, shown] = status.match(/([\d,]+) of 1,793 peaks/)!;
+  const n = Number(shown.replace(/,/g, ""));
+  expect(n).toBeGreaterThan(0);
+  expect(n).toBeLessThan(1793);
+  await expect(page.locator("#f-wx")).toHaveValue("tomorrow");
+});
