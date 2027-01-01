@@ -287,6 +287,6 @@ Keep the rule from the original brief: **ask before adding any paid service or A
   - A content file can set `kind` itself on an `extraLinks` entry.
 - **`photo`**: `{url, thumb, author, license, page}`, one Wikimedia Commons photo per peak.
   - The photo is the Wikidata image (P18) of the peak's item, found from the OSM `wikidata` tag or the peak's Wikipedia article.
-  - `url` and `thumb` (about 640 px wide) are upload.wikimedia.org links, and `page` is the Commons file page.
+  - `url` and `thumb` (500 px wide, a standard Commons thumbnail size; 640 px is refused) are upload.wikimedia.org links, and `page` is the Commons file page.
   - Only public domain, CC0 and CC BY photos are kept: no share-alike (BY-SA), ND, NC or GFDL.
   - Fetched by `scripts/fetch-commons-photos.js <ISO>` into `data/links/<ISO>.photos.json`.
