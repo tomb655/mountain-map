@@ -1,0 +1,16 @@
+{
+  "_comment": "OSM peaks have no curated hill page, so the source page is the OSM node. The Slovak Hydrometeorological Institute (SHMÚ) publishes mountain forecasts; the Mountain Rescue Service (HZS) publishes avalanche warnings.",
+  "sourcePage": {
+    "label": "OpenStreetMap peak",
+    "urlTemplate": "https://www.openstreetmap.org/node/{osmNodeId}"
+  },
+  "weatherAreas": {
+    "shmu": {
+      "label": "SHMÚ mountain forecast",
+      "url": "https://www.shmu.sk/sk/?page=1&id=meteo_hory"
+    }
+  },
+  "weatherDefault": [
+    "shmu"
+  ]
+}

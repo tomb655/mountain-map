@@ -99,6 +99,9 @@ export async function fetchPoints(cfg) {
     // Every named OSM peak's surveyed height is burned into the DEM, not just the candidates, so that
     // lower peaks on the way to a key col are not under-read either.
     const prom = await computeProminence(points, { demResolution: opts.demResolution ?? 30, burnIn: allPeaks });
+    const bad = points.filter((pt) => prom.get(pt.sourceId)?.badEle);
+    if (bad.length) console.log(`  dropped ${bad.length} peaks whose OSM height is far above the terrain (likely typos): ${bad.map((pt) => `${pt.name} ${pt.heightM} m`).slice(0, 5).join(", ")}`);
+    points = points.filter((pt) => !prom.get(pt.sourceId)?.badEle);
     for (const pt of points) {
       const r = prom.get(pt.sourceId);
       // An "unreliable" value is no bigger than the DEM's under-reading of the summit (a top right

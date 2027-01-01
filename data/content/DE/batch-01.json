@@ -1,0 +1,251 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "sections": "Famous German (Bavarian Alps) peaks: standard routes from general guidebook knowledge"
+  },
+  "DE-osm27384190": {
+    "difficulty": "challenging",
+    "difficultyReason": "Cable cars and a rack railway reach the summit; the walking routes are long (Reintal, T3) or have glacier and via ferrata sections (Höllental, C).",
+    "summary": "The Zugspitze is Germany's highest mountain, on the Austrian border above Garmisch-Partenkirchen, with cable cars and a rack railway to the summit.",
+    "normalRoute": {
+      "start": "Garmisch-Partenkirchen (Partnachklamm) for the Reintal route, or Hammersbach for the Höllental",
+      "parking": "Olympia-Skistadion car park, Garmisch-Partenkirchen",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "Reintal: 2 days with a hut night; the cable car takes 10 minutes",
+      "description": "The Reintal route follows the Partnach gorge and the long Reintal valley to the Reintalangerhütte and Knorrhütte, then crosses the Zugspitzplatt to the summit (T3, with a short cable section at the top). The Höllental route crosses a small glacier and climbs a via ferrata (C). Many walkers go up and take the Eibsee cable car down."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October; snow lingers in north-facing gullies into July.",
+    "hazards": [
+      "Very long day or hut night",
+      "Crowded summit",
+      "Glacier and via ferrata on the Höllental route"
+    ],
+    "nearestTown": "Garmisch-Partenkirchen",
+    "gearExtra": {
+      "summer": [
+        "Via ferrata set (harness, lanyard with energy absorbers) and helmet"
+      ]
+    }
+  },
+  "DE-osm364134323": {
+    "difficulty": "serious",
+    "difficultyReason": "The Watzmann traverse is a long, exposed ridge with cable protection (grade I-II, via ferrata A-B); the Hocheck summit alone is a T3 path.",
+    "summary": "The Watzmann is the landmark of Berchtesgaden, a three-summited limestone ridge above the Königssee, with Germany's highest rock face on its east side.",
+    "normalRoute": {
+      "start": "Wimbachbrücke (Ramsau), via the Watzmannhaus",
+      "parking": "Wimbachbrücke car park, Ramsau",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2 days (hut night); the traverse needs 12-14 hours in total",
+      "description": "From Wimbachbrücke climb to the Watzmannhaus and the Hocheck (2,651 m). The traverse over the Mittelspitze (2,713 m) to the Südspitze is exposed, cable-protected and very long, with a steep, tiring descent into the Wimbachgries."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September; the ridge holds snow into early summer.",
+    "hazards": [
+      "Exposed ridge: no easy escape once past the Mittelspitze",
+      "Very long descent",
+      "Thunderstorms"
+    ],
+    "nearestTown": "Berchtesgaden",
+    "gearExtra": {
+      "summer": [
+        "Via ferrata set (harness, lanyard with energy absorbers) and helmet"
+      ]
+    }
+  },
+  "DE-osm26863176": {
+    "difficulty": "serious",
+    "difficultyReason": "Scrambling route (II) with the Blaueis glacier remnant nearby; Germany's northernmost glacier lies beneath it.",
+    "summary": "The Hochkalter is a rugged limestone peak above Ramsau, with the Blaueis, Germany's northernmost glacier, in its cirque.",
+    "normalRoute": {
+      "start": "Ramsau (Hintersee), via the Blaueishütte",
+      "parking": "Seeklause car park (Hintersee)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "9-10",
+      "description": "From the Blaueishütte climb the Schönwand ridge with easy scrambling and route-finding to the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September.",
+    "hazards": [
+      "Loose rock and route-finding",
+      "Old snow"
+    ],
+    "nearestTown": "Ramsau",
+    "gearExtra": {
+      "summer": [
+        "Helmet"
+      ]
+    }
+  },
+  "DE-osm259486622": {
+    "difficulty": "serious",
+    "difficultyReason": "Via ferrata (Alpspitz-Ferrata, grade B) from the Osterfelderkopf cable car, or a rough path from the Kreuzeck.",
+    "summary": "The Alpspitze is the pyramid-shaped peak above Garmisch-Partenkirchen, a classic via ferrata summit reached from the Alpspitzbahn.",
+    "normalRoute": {
+      "start": "Osterfelderkopf (Alpspitzbahn top station)",
+      "parking": "Alpspitzbahn valley station, Garmisch-Partenkirchen",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "4-5 from the top station",
+      "description": "From the Osterfelderkopf follow the Alpspitz-Ferrata, with steel cables and rungs, up the north face to the summit; descend via the Ostgrat and the Grieskar."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "June to October; snow lingers in north-facing gullies into July.",
+    "hazards": [
+      "Exposed via ferrata with queues",
+      "Stonefall"
+    ],
+    "nearestTown": "Garmisch-Partenkirchen",
+    "gearExtra": {
+      "summer": [
+        "Via ferrata set (harness, lanyard with energy absorbers) and helmet"
+      ]
+    }
+  },
+  "DE-osm2622553312": {
+    "difficulty": "serious",
+    "difficultyReason": "Rough mountain route (T4) with a cable-protected section and scree; the Bäumenheimer Weg is closed at times because of rockfall.",
+    "summary": "The Hochvogel is a striking limestone peak in the Allgäu Alps on the Austrian border; a widening crack near its summit is closely monitored.",
+    "normalRoute": {
+      "start": "Hinterstein (Giebelhaus bus), via the Prinz-Luitpold-Haus",
+      "parking": "Hinterstein (bus to the Giebelhaus)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2 days (hut night), or a long day",
+      "description": "From the Prinz-Luitpold-Haus climb through the Balkenscharte area and the Kalter Winkel (old snow) to the summit. Check current closures: parts of the summit are unstable."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September; check closures for rockfall.",
+    "hazards": [
+      "Rockfall: parts of the summit are unstable and monitored",
+      "Old snow in the Kalter Winkel"
+    ],
+    "nearestTown": "Bad Hindelang",
+    "gearExtra": {
+      "summer": [
+        "Helmet"
+      ]
+    }
+  },
+  "DE-osm2061799676": {
+    "difficulty": "serious",
+    "difficultyReason": "Long, rough route (T4-T5) from the Reintal or Leutasch side; Germany's highest peak entirely in Germany is sometimes said to be the Hochwanner.",
+    "summary": "The Hochwanner is a huge limestone peak in the Wetterstein between the Reintal and the Gaistal, with one of the tallest walls in the Eastern Alps.",
+    "normalRoute": {
+      "start": "Leutasch (Gaistal) or the Reintal",
+      "parking": "Leutasch (Gaistal car park, Austria)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "9-11",
+      "description": "The usual route climbs from the Gaistal over grass and scree, with some scrambling, to the summit. Long and remote."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September.",
+    "hazards": [
+      "Long, remote ascent",
+      "Loose scree"
+    ],
+    "nearestTown": "Garmisch-Partenkirchen",
+    "gearExtra": {
+      "summer": [
+        "Helmet"
+      ]
+    }
+  },
+  "DE-osm3186071317": {
+    "difficulty": "serious",
+    "difficultyReason": "Cable-protected route (Schustersteig, via ferrata A-B) from the Purtschellerhaus, or scrambling.",
+    "summary": "The Hoher Göll is a bold limestone summit on the German-Austrian border above Berchtesgaden and the Kehlstein (Eagle's Nest).",
+    "normalRoute": {
+      "start": "Eckersattel (Roßfeldstraße), via the Purtschellerhaus",
+      "parking": "Eckersattel car park",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-7",
+      "description": "From the Purtschellerhaus follow the Schustersteig with cables, then the rocky ridge to the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October; snow lingers in north-facing gullies into July.",
+    "hazards": [
+      "Exposed cable sections",
+      "Karst terrain in cloud"
+    ],
+    "nearestTown": "Berchtesgaden",
+    "gearExtra": {
+      "summer": [
+        "Via ferrata set (harness, lanyard with energy absorbers) and helmet"
+      ]
+    }
+  },
+  "DE-osm1868477930": {
+    "difficulty": "moderate",
+    "difficultyReason": "Marked mountain path (T2-T3) from the Jenner cable car via the Stahlhaus.",
+    "summary": "The Schneibstein is a broad summit on the German-Austrian border above the Königssee, a popular walk from the Jenner cable car.",
+    "normalRoute": {
+      "start": "Jenner cable car top station (Schönau am Königssee)",
+      "parking": "Jennerbahn valley station",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "4-5 from the top station",
+      "description": "From the Jenner top station walk to the Stahlhaus and up the marked path over limestone slabs to the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October; snow lingers in north-facing gullies into July.",
+    "hazards": [
+      "Slippery limestone in the wet",
+      "Fog on the plateau"
+    ],
+    "nearestTown": "Schönau am Königssee"
+  }
+}

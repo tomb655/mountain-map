@@ -7,7 +7,7 @@ Peaks are kept if they are inside the country's outline in public/geo/countries.
 --border-km of it (default 2; border summits often sit on the line).
 
 Needs pyosmium (pip install osmium) and a Geofabrik extract (https://download.geofabrik.de/).
-Usage: python3 scripts/osm-peaks.py <ISO> <extract.osm.pbf> [more.osm.pbf ...] [--border-km N]
+Usage: python3 scripts/osm-peaks.py <ISO> <extract.osm.pbf> [more.osm.pbf ...] [--border-km N] [--side LAT,LON]
 """
 import json
 import math
@@ -22,6 +22,14 @@ border_km = 2.0
 if "--border-km" in argv:
     i = argv.index("--border-km")
     border_km = float(argv[i + 1])
+    del argv[i : i + 2]
+side_ref = None
+if "--side" in argv:
+    # --side LAT,LON: keep only peaks on the same side of OSM's national borders (admin_level=2)
+    # as this reference point, or within 100 m of a border. For countries whose extracts overlap
+    # a neighbour and whose Natural Earth outline is too coarse (Poland and Slovakia in the Tatras).
+    i = argv.index("--side")
+    side_ref = tuple(float(v) for v in argv[i + 1].split(","))
     del argv[i : i + 2]
 if len(argv) < 2:
     sys.exit(__doc__)
@@ -77,11 +85,55 @@ class Handler(osmium.SimpleHandler):
         peaks[n.id] = {"type": "node", "id": n.id, "lat": n.location.lat, "lon": n.location.lon, "tags": dict(t)}
 
 
+border_ways = {}  # way id -> national border segments (lon1, lat1, lon2, lat2); ids dedupe overlapping extracts
+
+
+class BorderHandler(osmium.SimpleHandler):
+    def way(self, w):
+        t = w.tags
+        if t.get("boundary") != "administrative" or t.get("admin_level") != "2":
+            return
+        pts = [(n.lon, n.lat) for n in w.nodes if n.location.valid()]
+        border_ways[w.id] = [(a[0], a[1], b[0], b[1]) for a, b in zip(pts, pts[1:])]
+
+
 for ex in extracts:
     print(f"  reading {ex} ...", flush=True)
     Handler().apply_file(ex)
+    if side_ref:
+        BorderHandler().apply_file(ex, locations=True, idx="flex_mem")
 
+
+def crosses(p, q, a, b):
+    def orient(o, u, v):
+        return (u[0] - o[0]) * (v[1] - o[1]) - (u[1] - o[1]) * (v[0] - o[0])
+    d1, d2 = orient(a, b, p), orient(a, b, q)
+    d3, d4 = orient(p, q, a), orient(p, q, b)
+    return (d1 > 0) != (d2 > 0) and (d3 > 0) != (d4 > 0)
+
+
+def same_side(el):
+    """Even number of border crossings on the straight line to the reference point, or on the border."""
+    p = (el["lon"], el["lat"])
+    q = (side_ref[1], side_ref[0])
+    k = math.cos(math.radians(el["lat"]))
+    n = 0
+    for x1, y1, x2, y2 in border:
+        ax, ay, bx, by = (x1 - p[0]) * k, y1 - p[1], (x2 - p[0]) * k, y2 - p[1]
+        dx, dy = bx - ax, by - ay
+        t = max(0.0, min(1.0, -(ax * dx + ay * dy) / (dx * dx + dy * dy or 1e-12)))
+        if math.hypot(ax + t * dx, ay + t * dy) * 111.32 < 0.1:
+            return True
+        if crosses(p, q, (x1, y1), (x2, y2)):
+            n += 1
+    return n % 2 == 0
+
+
+border = [seg for segs in border_ways.values() for seg in segs]
 kept = [el for el in peaks.values() if inside(el["lon"], el["lat"]) or dist_km(el["lon"], el["lat"]) <= border_km]
+if side_ref:
+    print(f"  {len(border)} border segments; keeping peaks on the side of {side_ref}")
+    kept = [el for el in kept if same_side(el)]
 out = {"version": 0.6, "generator": f"osm-peaks.py from {', '.join(os.path.basename(e) for e in extracts)}", "elements": kept}
 path = os.path.join(ROOT, "data", "cache", f"overpass-{iso}.json")
 os.makedirs(os.path.dirname(path), exist_ok=True)
