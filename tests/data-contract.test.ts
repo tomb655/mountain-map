@@ -54,6 +54,17 @@ for (const f of files) {
   });
 }
 
+// checkedOn: the date the owner marked a peak "Looks right" in review mode (scripts/import-checks.js).
+const isDay = (s: unknown) => typeof s === "string" && /^\d{4}-\d{2}-\d{2}$/.test(s) && new Date(s + "T00:00:00Z").toISOString().slice(0, 10) === s;
+for (const f of files) {
+  test(`${f}: checkedOn is a valid date`, () => {
+    const bad = (JSON.parse(readFileSync(new URL(f, dir), "utf8")) as { id: string; checkedOn?: unknown }[])
+      .filter((m) => m.checkedOn !== undefined && !isDay(m.checkedOn))
+      .map((m) => `${m.id}: ${JSON.stringify(m.checkedOn)}`);
+    assert.deepEqual(bad.slice(0, 10), []);
+  });
+}
+
 // Split countries (countries.json "split": true): the light file must carry what the map needs and point
 // at details files that hold every peak's full record.
 const countries = JSON.parse(readFileSync(new URL("../../data/countries.json", dir), "utf8")) as { iso: string; split?: boolean }[];
@@ -86,13 +97,3 @@ for (const c of countries.filter((x) => x.split)) {
   });
 }
 
-// checkedOn: the date the owner marked a peak "Looks right" in review mode (scripts/import-checks.js).
-const isDay = (s: unknown) => typeof s === "string" && /^\d{4}-\d{2}-\d{2}$/.test(s) && new Date(s + "T00:00:00Z").toISOString().slice(0, 10) === s;
-for (const f of files) {
-  test(`${f}: checkedOn is a valid date`, () => {
-    const bad = (JSON.parse(readFileSync(new URL(f, dir), "utf8")) as { id: string; checkedOn?: unknown }[])
-      .filter((m) => m.checkedOn !== undefined && !isDay(m.checkedOn))
-      .map((m) => `${m.id}: ${JSON.stringify(m.checkedOn)}`);
-    assert.deepEqual(bad.slice(0, 10), []);
-  });
-}
