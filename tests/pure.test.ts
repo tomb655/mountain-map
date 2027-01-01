@@ -94,3 +94,12 @@ test("gpx: a waypoint per summit, a track where there's a route line, text escap
   assert.equal((xml.match(/<trk>/g) ?? []).length, 1);
   assert.match(xml, /<trkpt lat="45.93" lon="7.72"><ele>3820<\/ele><\/trkpt>/);
 });
+
+test("thumbUrl: a Commons file becomes a 500px thumbnail; anything else is left alone", async () => {
+  const { thumbUrl } = await import("../src/util.ts");
+  const full = "https://upload.wikimedia.org/wikipedia/commons/e/e1/Montvallier_i_Port_d%27Aul%C3%A0_Extracted_02.jpg";
+  assert.equal(thumbUrl({ url: full, thumb: full }), "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Montvallier_i_Port_d%27Aul%C3%A0_Extracted_02.jpg/500px-Montvallier_i_Port_d%27Aul%C3%A0_Extracted_02.jpg");
+  const already = "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/X.jpg/320px-X.jpg";
+  assert.equal(thumbUrl({ url: full, thumb: already }), already);
+  assert.equal(thumbUrl({ url: "https://upload.wikimedia.org/wikipedia/commons/a/ab/Map.svg" }), "https://upload.wikimedia.org/wikipedia/commons/a/ab/Map.svg");
+});

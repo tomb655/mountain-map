@@ -690,6 +690,21 @@ document.getElementById("panel-body")!.addEventListener("click", (e) => {
   showPeak(currentPeak, { push: false, keepScroll: true });
   document.getElementById("climb-toggle")?.focus();
 });
+// A photo whose thumbnail fails falls back to the full file once, then is dropped.
+document.getElementById("panel-body")!.addEventListener(
+  "error",
+  (e) => {
+    const img = e.target as HTMLImageElement;
+    if (!(img instanceof HTMLImageElement) || !img.closest(".peak-photo")) return;
+    const full = img.dataset.full;
+    if (full && img.src !== full) {
+      img.removeAttribute("srcset");
+      img.src = full;
+    } else img.closest("figure")?.remove();
+  },
+  true,
+);
+
 const pageUrlOf = (m: Mountain) => shareUrlFor({ iso: m.id.split("-")[0], peakId: m.id, params: new URLSearchParams() });
 document.getElementById("panel-body")!.addEventListener("click", (e) => {
   if (!currentPeak || !(e.target as HTMLElement).closest("button[data-gpx]")) return;

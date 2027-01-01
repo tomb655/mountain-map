@@ -1,6 +1,6 @@
-import type { Mountain } from "./types";
+import type { Mountain, Link } from "./types";
 import { DIFFICULTY_LABEL, DIFFICULTY_NAME, GEAR_NAME } from "./icons";
-import { esc } from "./util";
+import { esc, thumbUrl } from "./util";
 import { getUnits, setUnits, heightBoth, distance, climb } from "./units";
 import { makeSheet } from "./sheet";
 import { profileHtml } from "./profile";
@@ -67,9 +67,43 @@ body.addEventListener("click", async (e) => {
   if (u) setUnits(u.dataset.units as "metric" | "imperial");
 });
 
-/** The first link whose label matches, e.g. "Wikipedia" or the mountain forecast. */
-function findLink(m: Mountain, re: RegExp) {
-  return m.links?.find((l) => re.test(l.label));
+/** The first link of a kind, or (in older data without kinds) whose label matches. */
+function findLink(m: Mountain, kind: Link["kind"], re: RegExp) {
+  return m.links?.find((l) => l.kind === kind) ?? m.links?.find((l) => !l.kind && re.test(l.label));
+}
+
+const LINK_GROUPS: [NonNullable<Link["kind"]>, string][] = [
+  ["guidebook", "Guidebooks and route reports"],
+  ["forecast", "Weather"],
+  ["hut", "Huts"],
+  ["webcam", "Webcams"],
+  ["wiki", "Encyclopedia"],
+  ["other", "Other"],
+];
+
+function linkItem(l: Link) {
+  return `<li><a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.label)}</a></li>`;
+}
+
+/** Links grouped by kind when the data has kinds, else one plain list. */
+function linksHtml(links: Link[]) {
+  if (!links.some((l) => l.kind)) return `<ul class="links">${links.map(linkItem).join("")}</ul>`;
+  return LINK_GROUPS.map(([k, title]) => {
+    const of = links.filter((l) => (l.kind ?? "other") === k);
+    return of.length ? `<h4 class="link-group">${title}</h4><ul class="links">${of.map(linkItem).join("")}</ul>` : "";
+  }).join("");
+}
+
+function photoHtml(m: Mountain) {
+  const p = m.photo;
+  if (!p?.url || !/^https:\/\//.test(p.url)) return "";
+  const credit = [p.author ? `Photo: ${esc(p.author.replace(/\.\s*$/, ""))}` : "Photo", p.license ? esc(p.license) : ""].filter(Boolean).join(", ");
+  return (
+    `<figure class="peak-photo">` +
+    `<img src="${esc(thumbUrl(p))}"${thumbUrl(p) !== thumbUrl(p, 960) ? ` srcset="${esc(thumbUrl(p))} 500w, ${esc(thumbUrl(p, 960))} 960w" sizes="(max-width: 720px) 100vw, 380px"` : ""} data-full="${esc(p.url)}" alt="" loading="lazy" decoding="async" width="500" height="312" />` +
+    `<figcaption>${p.page ? `<a href="${esc(p.page)}" target="_blank" rel="noopener noreferrer">${credit}</a>` : credit}, via Wikimedia Commons</figcaption>` +
+    `</figure>`
+  );
 }
 
 
@@ -114,8 +148,8 @@ export function openPanel(m: Mountain, ctx: PanelContext, opts: { focus?: boolea
       ? "No one has written up this mountain yet. Its route, time and difficulty are worked out automatically from OpenStreetMap paths, elevation data and route grades listed on Camptocamp, and may be badly wrong. Check a current guidebook, map and mountain forecast before you go."
       : "Route and gear info is AI-drafted and may be wrong. Check a current guidebook, map and mountain forecast before you go.";
 
-  const wiki = findLink(m, /^wikipedia$/i) ?? findLink(m, /wikipedia/i);
-  const forecast = findLink(m, /forecast|weather/i);
+  const wiki = findLink(m, "wiki", /wikipedia/i);
+  const forecast = findLink(m, "forecast", /forecast|weather/i);
   const coords = `${m.lat.toFixed(5)}, ${m.lon.toFixed(5)}`;
   const osm = `https://www.openstreetmap.org/?mlat=${m.lat}&mlon=${m.lon}#map=15/${m.lat}/${m.lon}`;
   const gmaps = `https://www.google.com/maps/search/?api=1&query=${m.lat},${m.lon}`;
@@ -148,6 +182,7 @@ export function openPanel(m: Mountain, ctx: PanelContext, opts: { focus?: boolea
       <button type="button" class="act" data-print="1">Print route card</button>
       <button type="button" class="act" data-gpx="1" title="For GPS watches and map apps">Download GPX</button>
     </div>
+    ${photoHtml(m)}
     <p class="print-only print-link"><span class="print-qr" data-qr="${esc(ctx.shareUrl)}" role="img" aria-label="QR code for this page"></span>Online: ${esc(ctx.shareUrl)}<br>Printed ${esc(new Date().toLocaleDateString(undefined, { day: "numeric", month: "long", year: "numeric" }))} from Mountain Map. Check conditions and a mountain forecast before you go.</p>
 
     <div class="disclaimer" role="note">
@@ -225,7 +260,7 @@ export function openPanel(m: Mountain, ctx: PanelContext, opts: { focus?: boolea
       <h3>Links</h3>
       ${
         m.links?.length
-          ? `<ul class="links">${m.links.map((l) => `<li><a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.label)}</a></li>`).join("")}</ul>`
+          ? linksHtml(m.links)
           : `<p>${NOT_DRAFTED}</p>`
       }
     </section>

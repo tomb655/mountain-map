@@ -1,3 +1,4 @@
+import type { Photo } from "./types";
 export const esc = (s: unknown) =>
   String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
 
@@ -27,3 +28,15 @@ export function maxHoursOf(v: string | number | null | undefined): number | null
   const nums = s.match(/\d+(?:\.\d+)?/g);
   return nums ? Math.max(...nums.map(Number)) : null;
 }
+
+/**
+ * A Commons thumbnail when the data's thumb is the full-size file. Commons only serves its standard
+ * widths (e.g. 500 and 960; 640 is refused), so stick to those.
+ */
+export function thumbUrl(p: Photo, width: 500 | 960 = 500): string {
+  const src = p.thumb || p.url;
+  const m = src.match(/^(https:\/\/upload\.wikimedia\.org\/wikipedia\/commons)\/([0-9a-f])\/([0-9a-f]{2})\/([^/?#]+)$/);
+  if (!m || /\.(svg|tiff?)$/i.test(m[4])) return src;
+  return `${m[1]}/thumb/${m[2]}/${m[3]}/${m[4]}/${width}px-${m[4]}`;
+}
+
