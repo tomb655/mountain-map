@@ -36,6 +36,7 @@ L.control.zoom({ position: "bottomleft" }).addTo(map);
 
 L.tileLayer("https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png", {
   subdomains: "abc",
+  crossOrigin: true, // so the offline cache can keep tiles you've viewed (the server allows it)
   maxZoom: 17,
   noWrap: true,
   attribution:
@@ -994,3 +995,15 @@ void loadCountries().then(() => {
   if (!parseHash().iso) worldView(false);
   if (location.hash) void applyRoute(parseHash());
 });
+
+// ---------- Offline ----------
+// The service worker keeps the page, the countries you've opened and the map tiles you've looked at.
+// Only in the built site: in development it would serve stale code.
+if (import.meta.env.PROD && "serviceWorker" in navigator) {
+  window.addEventListener("load", () => void navigator.serviceWorker.register(`${import.meta.env.BASE_URL}sw.js`));
+}
+const connectionNote = (text: string) => (currentIso ? flashStatus(text) : (setStatus(text), announce(text)));
+window.addEventListener("offline", () =>
+  connectionNote("You're offline. Countries you've opened before, and map areas you've looked at, still work."),
+);
+window.addEventListener("online", () => connectionNote("Back online."));
