@@ -198,37 +198,41 @@ test("Download GPX saves the peak as a waypoint", async ({ page }) => {
   expect(text).toContain("<name>Breithorn Westgipfel</name>");
 });
 
-test("a peak with a route line shows it on the map with an elevation profile", async ({ page }) => {
-  const line = [
-    [45.9384, 7.7302, 3820],
-    [45.9372, 7.7371, 3790],
-    [45.9381, 7.7432, 3860],
-    [45.9398, 7.7466, 4010],
-    [45.941013, 7.747732, 4164],
-  ];
-  await page.route(/\/data\/CH\.details-\d+\.json/, async (r) => {
-    const res = await r.fetch();
-    const json = await res.json();
-    if (json["CH-osm365064161"]) json["CH-osm365064161"].route = { line };
-    await r.fulfill({ response: res, json });
+test.describe(() => {
+  // These tests change data files as they load: keep the offline cache from answering first.
+  test.use({ serviceWorkers: "block" });
+  test("a peak with a route line shows it on the map with an elevation profile", async ({ page }) => {
+    const line = [
+      [45.9384, 7.7302, 3820],
+      [45.9372, 7.7371, 3790],
+      [45.9381, 7.7432, 3860],
+      [45.9398, 7.7466, 4010],
+      [45.941013, 7.747732, 4164],
+    ];
+    await page.route(/\/data\/CH\.details-\d+\.json/, async (r) => {
+      const res = await r.fetch();
+      const json = await res.json();
+      if (json["CH-osm365064161"]) json["CH-osm365064161"].route = { line };
+      await r.fulfill({ response: res, json });
+    });
+    await page.goto("/#/CH/CH-osm365064161");
+    const profile = page.getByRole("img", { name: /Elevation profile of the estimated route: from 3,820 m at the start to 4,164 m at the summit/ });
+    await expect(profile).toBeVisible();
+    await expect(page.locator(".profile figcaption")).toContainText("↑ 374 m");
+    await expect(page.locator(".leaflet-overlay-pane path[stroke='#ea580c']")).toHaveCount(1);
+    // The printed card gets a small map of the route, whose tiles load only when printing.
+    const mapTiles = page.locator(".route-map img");
+    expect(await mapTiles.count()).toBeGreaterThan(0);
+    await expect(mapTiles.first()).not.toHaveAttribute("src", /./);
+    await page.evaluate(() => (window.print = () => ((window as unknown as { printed: boolean }).printed = true)));
+    await page.getByRole("button", { name: "Print route card" }).click();
+    await page.waitForFunction(() => (window as unknown as { printed: boolean }).printed);
+    await expect(mapTiles.first()).toHaveAttribute("src", /tile\.opentopomap\.org\/\d+\/\d+\/\d+\.png/);
+    await expect(page.locator(".route-map polyline")).toHaveCount(2);
+    await page.getByRole("button", { name: "Show route on map" }).click();
+    await page.getByRole("button", { name: "Close details" }).click();
+    await expect(page.locator(".leaflet-overlay-pane path[stroke='#ea580c']")).toHaveCount(0);
   });
-  await page.goto("/#/CH/CH-osm365064161");
-  const profile = page.getByRole("img", { name: /Elevation profile of the estimated route: from 3,820 m at the start to 4,164 m at the summit/ });
-  await expect(profile).toBeVisible();
-  await expect(page.locator(".profile figcaption")).toContainText("↑ 374 m");
-  await expect(page.locator(".leaflet-overlay-pane path[stroke='#ea580c']")).toHaveCount(1);
-  // The printed card gets a small map of the route, whose tiles load only when printing.
-  const mapTiles = page.locator(".route-map img");
-  expect(await mapTiles.count()).toBeGreaterThan(0);
-  await expect(mapTiles.first()).not.toHaveAttribute("src", /./);
-  await page.evaluate(() => (window.print = () => ((window as unknown as { printed: boolean }).printed = true)));
-  await page.getByRole("button", { name: "Print route card" }).click();
-  await page.waitForFunction(() => (window as unknown as { printed: boolean }).printed);
-  await expect(mapTiles.first()).toHaveAttribute("src", /tile\.opentopomap\.org\/\d+\/\d+\/\d+\.png/);
-  await expect(page.locator(".route-map polyline")).toHaveCount(2);
-  await page.getByRole("button", { name: "Show route on map" }).click();
-  await page.getByRole("button", { name: "Close details" }).click();
-  await expect(page.locator(".leaflet-overlay-pane path[stroke='#ea580c']")).toHaveCount(0);
 });
 
 test("your climbs: totals, progress by country, recent climbs and a picture", async ({ page }) => {
@@ -268,26 +272,30 @@ test("the interface can be switched to German; route text stays English", async 
   await expect(page.locator("#filters-done")).toHaveText(/Gipfel zeigen/);
 });
 
-test("a peak photo shows with its credit; links are grouped by kind", async ({ page }) => {
-  await page.route(/\/data\/CH\.details-\d+\.json/, async (r) => {
-    const res = await r.fetch();
-    const json = await res.json();
-    const m = json["CH-osm365064161"];
-    if (m) {
-      m.photo = { url: "https://upload.wikimedia.org/wikipedia/commons/8/89/Breithorn.jpg", author: "A. Climber.", license: "CC BY 4.0", page: "https://commons.wikimedia.org/wiki/File:Breithorn.jpg" };
-      m.links = [
-        { label: "Routes on Camptocamp", url: "https://www.camptocamp.org/", kind: "guidebook" },
-        { label: "Mountain forecast (MeteoSwiss)", url: "https://www.meteoswiss.admin.ch/", kind: "forecast" },
-      ];
-    }
-    await r.fulfill({ response: res, json });
+test.describe(() => {
+  // These tests change data files as they load: keep the offline cache from answering first.
+  test.use({ serviceWorkers: "block" });
+  test("a peak photo shows with its credit; links are grouped by kind", async ({ page }) => {
+    await page.route(/\/data\/CH\.details-\d+\.json/, async (r) => {
+      const res = await r.fetch();
+      const json = await res.json();
+      const m = json["CH-osm365064161"];
+      if (m) {
+        m.photo = { url: "https://upload.wikimedia.org/wikipedia/commons/8/89/Breithorn.jpg", author: "A. Climber.", license: "CC BY 4.0", page: "https://commons.wikimedia.org/wiki/File:Breithorn.jpg" };
+        m.links = [
+          { label: "Routes on Camptocamp", url: "https://www.camptocamp.org/", kind: "guidebook" },
+          { label: "Mountain forecast (MeteoSwiss)", url: "https://www.meteoswiss.admin.ch/", kind: "forecast" },
+        ];
+      }
+      await r.fulfill({ response: res, json });
+    });
+    await page.route("https://upload.wikimedia.org/**", (r) => r.fulfill({ status: 200, contentType: "image/svg+xml", body: '<svg xmlns="http://www.w3.org/2000/svg" width="500" height="300"><rect width="500" height="300" fill="#8ab"/></svg>' }));
+    await page.goto("/#/CH/CH-osm365064161");
+    await expect(page.locator(".peak-photo img")).toHaveAttribute("src", /\/thumb\/8\/89\/Breithorn\.jpg\/500px-Breithorn\.jpg$/);
+    await expect(page.getByRole("link", { name: "Photo: A. Climber, CC BY 4.0" })).toHaveAttribute("href", /File:Breithorn\.jpg/);
+    await expect(page.getByRole("link", { name: "Mountain forecast", exact: true })).toHaveAttribute("href", /meteoswiss/);
+    await expect(page.locator(".link-group")).toHaveText(["Guidebooks and route reports", "Weather"]);
   });
-  await page.route("https://upload.wikimedia.org/**", (r) => r.fulfill({ status: 200, contentType: "image/svg+xml", body: '<svg xmlns="http://www.w3.org/2000/svg" width="500" height="300"><rect width="500" height="300" fill="#8ab"/></svg>' }));
-  await page.goto("/#/CH/CH-osm365064161");
-  await expect(page.locator(".peak-photo img")).toHaveAttribute("src", /\/thumb\/8\/89\/Breithorn\.jpg\/500px-Breithorn\.jpg$/);
-  await expect(page.getByRole("link", { name: "Photo: A. Climber, CC BY 4.0" })).toHaveAttribute("href", /File:Breithorn\.jpg/);
-  await expect(page.getByRole("link", { name: "Mountain forecast", exact: true })).toHaveAttribute("href", /meteoswiss/);
-  await expect(page.locator(".link-group")).toHaveText(["Guidebooks and route reports", "Weather"]);
 });
 
 test("climb and distance filters hide long routes and go in the link", async ({ page }) => {
@@ -302,19 +310,22 @@ test("climb and distance filters hide long routes and go in the link", async ({ 
   await expect(page).toHaveURL(/dist=10/);
 });
 
-test("climb and distance hide nothing where the country's data has neither", async ({ page }) => {
-  // Serve the UK's light file with the climb and distance figures taken out.
-  await page.route(/\/data\/GB\.lite\.json$/, async (r) => {
-    const j = await (await r.fetch()).json();
-    const rows = Array.isArray(j) ? j : j.mountains;
-    for (const m of rows) if (m.normalRoute) { delete m.normalRoute.ascentM; delete m.normalRoute.distanceKm; }
-    await r.fulfill({ json: j });
+test.describe(() => {
+  test.use({ serviceWorkers: "block" }); // the data file is changed as it loads
+  test("climb and distance hide nothing where the country's data has neither", async ({ page }) => {
+    // Serve the UK's light file with the climb and distance figures taken out.
+    await page.route(/\/data\/GB\.lite\.json$/, async (r) => {
+      const j = await (await r.fetch()).json();
+      const rows = Array.isArray(j) ? j : j.mountains;
+      for (const m of rows) if (m.normalRoute) { delete m.normalRoute.ascentM; delete m.normalRoute.distanceKm; }
+      await r.fulfill({ json: j });
+    });
+    await page.goto("/#/GB?climb=800&dist=10");
+    await expect(page.locator("#status")).toContainText("303 peaks");
+    await page.locator("#filters-btn").click();
+    await expect(page.locator("#filters-summary")).toHaveText("Showing 303 of 303");
+    await expect(page.locator("#f-hours-note")).toContainText("Climb and Distance aren't in this country's data yet");
   });
-  await page.goto("/#/GB?climb=800&dist=10");
-  await expect(page.locator("#status")).toContainText("303 peaks");
-  await page.locator("#filters-btn").click();
-  await expect(page.locator("#filters-summary")).toHaveText("Showing 303 of 303");
-  await expect(page.locator("#f-hours-note")).toContainText("Climb and Distance aren't in this country's data yet");
 });
 
 test("a trip draws each peak's route and totals the walking", async ({ page }) => {
