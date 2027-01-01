@@ -156,7 +156,8 @@ let peaks = 0;
 for (const c of withData) {
   const all = JSON.parse(fs.readFileSync(path.join(DIST, "data", `${c.iso}.json`), "utf8"));
   const list = [...all].sort((a, b) => b.heightM - a.heightM);
-  const rule = c.minHeightFt ? `${n(c.minHeightFt)} ft` : c.minHeightM ? `${n(c.minHeightM)} m` : "";
+  // "over 3,000 ft" reads well only for a single height; a country with a mixed rule (ruleLabel) leaves it out.
+  const rule = c.ruleLabel ? "" : c.minHeightFt ? `${n(c.minHeightFt)} ft` : c.minHeightM ? `${n(c.minHeightM)} m` : "";
   const group = c.groupName ?? "peaks";
 
   const sameTitle = new Map();

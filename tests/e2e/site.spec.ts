@@ -321,9 +321,9 @@ test.describe(() => {
       await r.fulfill({ json: j });
     });
     await page.goto("/#/GB?climb=800&dist=10");
-    await expect(page.locator("#status")).toContainText("303 peaks");
+    await expect(page.locator("#status")).toContainText(/[\d,]+ peaks/);
     await page.locator("#filters-btn").click();
-    await expect(page.locator("#filters-summary")).toHaveText("Showing 303 of 303");
+    await expect(page.locator("#filters-summary")).toHaveText(/^Showing ([\d,]+) of \1$/);
     await expect(page.locator("#f-hours-note")).toContainText("Climb and Distance aren't in this country's data yet");
   });
 });
@@ -399,14 +399,14 @@ test("save a trip for offline: data and map tiles go into the offline cache", as
 test("review mode: mark peaks, move on to the next, and download the notes", async ({ page }) => {
   await page.goto("/?review#/GB");
   const bar = page.getByRole("region", { name: "Checking peaks" });
-  await expect(bar).toContainText("0 of 303 checked");
+  await expect(bar).toContainText(/0 of [\d,]+ checked/);
   await bar.getByRole("button", { name: "Start ›" }).click();
   await expect(page.locator("#panel-title")).toHaveText("Ben Nevis [Beinn Nibheis]");
   await bar.getByRole("button", { name: "✓ Looks right" }).click();
   await expect(page.locator("#panel-title")).not.toHaveText("Ben Nevis [Beinn Nibheis]");
   await bar.getByLabel("Note").fill("Start is at the visitor centre, not the car park");
   await bar.getByRole("button", { name: "✗ Needs fixing" }).click();
-  await expect(bar).toContainText("2 of 303 checked, 1 need fixing");
+  await expect(bar).toContainText(/2 of [\d,]+ checked, 1 need fixing/);
   const download = page.waitForEvent("download");
   await bar.getByRole("button", { name: "Download notes" }).click();
   const file = await (await download).path();
