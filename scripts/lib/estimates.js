@@ -159,10 +159,19 @@ function outlineFromCamptocamp(m, pick, presets) {
 
 // Himalayan heights: the seasons fall either side of the monsoon, altitude is the main hazard, and any
 // summit over 7,000 m is a high-altitude expedition whatever the route.
+// The Nepal Himalaya is climbed either side of the monsoon; the Karakoram, Pamir and Tian Shan,
+// north of the monsoon's reach, in summer.
+const HIGH_SEASON = {
+  NP: { months: ["Apr", "May", "Oct", "Nov"], notes: "Climbing seasons are spring (April-May) and autumn (October-November), either side of the monsoon; winter is extremely cold." },
+  PK: { months: ["Jun", "Jul", "Aug"], notes: "Climbing season is June to August; the rest of the year is stormy and extremely cold." },
+  KG: { months: ["Jul", "Aug"], notes: "Climbing season is July and August, when base camps are open." },
+  TJ: { months: ["Jul", "Aug"], notes: "Climbing season is July and August, when base camps are open." },
+};
 function highAltitude(m) {
   if (m.heightM < 6000) return;
-  m.bestMonths = ["Apr", "May", "Oct", "Nov"];
-  m.seasonNotes = "Climbing seasons are spring (April-May) and autumn (October-November), either side of the monsoon; winter is extremely cold.";
+  const season = HIGH_SEASON[m.id.slice(0, 2)] ?? HIGH_SEASON.NP;
+  m.bestMonths = [...season.months];
+  m.seasonNotes = season.notes;
   m.hazards = ["Extreme altitude: acclimatise slowly and descend at the first signs of altitude sickness", "Glaciers, crevasses, avalanches and serac fall", "Climbing permits and a licensed agency are usually required"];
   if (m.heightM >= 7000) {
     m.difficulty = "technical";
