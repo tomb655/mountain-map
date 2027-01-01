@@ -1,3 +1,4 @@
+import { startByText } from "./daylight";
 import type { Mountain, Link } from "./types";
 import { DIFFICULTY_LABEL, DIFFICULTY_NAME, GEAR_NAME } from "./icons";
 import { esc, thumbUrl } from "./util";
@@ -143,6 +144,7 @@ export function openPanel(m: Mountain, ctx: PanelContext, opts: { focus?: boolea
           ? `<span class="source generated">Estimated from map data</span>`
           : `<span class="source none">No description yet</span>`;
   const est = new Set<string>(m.estimated ?? []);
+  const startBy = startByText(m);
   const approx = (key: string, text: string | null) => (text != null && est.has(key) ? `≈ ${text}` : text);
   const disclaimer =
     m.contentSource === "generated"
@@ -222,6 +224,7 @@ export function openPanel(m: Mountain, ctx: PanelContext, opts: { focus?: boolea
         ${fact("Distance", approx("distanceKm", r.distanceKm != null ? distance(r.distanceKm) : null))}
         ${fact("Ascent", approx("ascentM", r.ascentM != null ? climb(r.ascentM) : null))}
         ${fact("Typical time", approx("typicalHours", formatHours(r.typicalHours)))}
+        ${startBy ? fact("Start by today", startBy) : ""}
       </dl>
       ${est.size && m.contentSource !== "generated" ? `<p class="estimate-note">≈ Estimated: ${esc(m.estimateBasis)}, from OpenStreetMap paths and Copernicus elevation data. The written route below may differ.</p>` : ""}
       ${est.size && m.contentSource === "generated" ? `<p class="estimate-note">≈ Estimated: ${esc(m.estimateBasis)}, from OpenStreetMap paths and Copernicus elevation data.</p>` : ""}

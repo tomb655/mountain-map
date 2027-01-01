@@ -406,3 +406,10 @@ test("review mode: mark peaks, move on to the next, and download the notes", asy
   await expect(bar).toHaveCount(0);
   await expect(page).not.toHaveURL(/review/);
 });
+
+test("a peak says when to start today to be down before dark", async ({ page }) => {
+  await page.clock.setFixedTime(new Date("2026-06-21T08:00:00Z"));
+  await page.goto("/#/GB/GB-278");
+  const row = page.locator(".fact").filter({ hasText: "Start by today" });
+  await expect(row).toContainText(/12:1\d to be down an hour before sunset \(22:1\d\)/);
+});

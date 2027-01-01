@@ -119,3 +119,18 @@ test("offline tiles: cover the route at walking zooms, capped", async () => {
   const small = tilesFor([peak] as never, 30);
   assert.ok(small.length <= 30 && small.some((u) => /\/10\//.test(u)), "drops the highest zooms first");
 });
+
+test("daylight: sunset and start-by times", async () => {
+  const { sunTimes, startByText, zoneFor } = await import("../src/daylight.ts");
+  // Ben Nevis on 21 June: sunset about 22:15 BST (21:15 UTC).
+  const s = sunTimes(56.797, -5.004, new Date("2026-06-21T12:00:00Z"));
+  assert.ok("set" in s);
+  const setUtc = (s as { set: Date }).set;
+  assert.ok(Math.abs(setUtc.getUTCHours() * 60 + setUtc.getUTCMinutes() - (21 * 60 + 15)) < 6, setUtc.toISOString());
+  const m = { id: "GB-278", lat: 56.797, lon: -5.004, normalRoute: { typicalHours: "7-9" } };
+  assert.match(startByText(m as never, new Date("2026-06-21T12:00:00Z"))!, /^12:1\d to be down an hour before sunset \(22:1\d\)$/);
+  // Northern Norway at midsummer: the sun doesn't set.
+  assert.deepEqual(sunTimes(69.6, 19.0, new Date("2026-06-21T12:00:00Z")), { polar: "day" });
+  assert.equal(zoneFor({ id: "ES-1", lon: -16.6 }), "Atlantic/Canary");
+  assert.equal(startByText({ ...m, normalRoute: { typicalHours: "2 days" } } as never), null);
+});
