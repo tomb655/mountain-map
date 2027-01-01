@@ -1,0 +1,21 @@
+{
+  "_comment": "OSM peaks have no curated hill page, so the source page is the OSM node. The Hydrometcentre of Russia (meteoinfo.ru) publishes forecasts; Yr gives point forecasts for summits.",
+  "sourcePage": {
+    "label": "OpenStreetMap peak",
+    "urlTemplate": "https://www.openstreetmap.org/node/{osmNodeId}"
+  },
+  "weatherAreas": {
+    "meteoinfo": {
+      "label": "Hydrometcentre of Russia",
+      "url": "https://meteoinfo.ru/"
+    },
+    "yr": {
+      "label": "Yr point forecast",
+      "url": "https://www.yr.no/"
+    }
+  },
+  "weatherDefault": [
+    "meteoinfo",
+    "yr"
+  ]
+}

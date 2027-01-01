@@ -1613,5 +1613,175 @@
     "notes": "Named OpenStreetMap peaks of at least 3,000 m with at least 150 m prominence (Ararat, Kaçkar, Aladağlar, Erciyes, the Taurus and eastern Anatolia), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
     "borderToleranceKm": 5
+  },
+  {
+    "iso": "RU",
+    "name": "Russia (Caucasus)",
+    "minHeightFt": null,
+    "minHeightM": 3000,
+    "minProminenceM": 150,
+    "source": "overpass",
+    "sourceOptions": {
+      "prominence": "dem",
+      "demResolution": 90,
+      "nameTags": [
+        "name:en",
+        "name"
+      ],
+      "regions": [
+        {
+          "name": "Elbrus",
+          "minLat": 43.25,
+          "maxLat": 43.45,
+          "minLon": 42.3,
+          "maxLon": 42.6
+        },
+        {
+          "name": "Western Caucasus (Dombay, Arkhyz)",
+          "maxLon": 42.3
+        },
+        {
+          "name": "Central Caucasus (Bezengi, Digoria)",
+          "maxLon": 44.3
+        },
+        {
+          "name": "Eastern Caucasus (Dagestan, Chechnya)"
+        }
+      ],
+      "wikiFallback": "ru",
+      "transliterate": "ru"
+    },
+    "notes": "Named OpenStreetMap peaks of at least 3,000 m with at least 150 m prominence in the Russian Caucasus only (Elbrus, Bezengi, Dombay). Other Russian mountains are not included, computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
+    "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
+    "borderToleranceKm": 5
+  },
+  {
+    "iso": "AM",
+    "name": "Armenia",
+    "minHeightFt": null,
+    "minHeightM": 2500,
+    "minProminenceM": 150,
+    "source": "overpass",
+    "sourceOptions": {
+      "prominence": "dem",
+      "demResolution": 90,
+      "nameTags": [
+        "name:en",
+        "name:hy-Latn",
+        "name"
+      ],
+      "regions": [
+        {
+          "name": "Aragats",
+          "minLat": 40.35,
+          "maxLat": 40.65,
+          "minLon": 44.0,
+          "maxLon": 44.4
+        },
+        {
+          "name": "Zangezur (Syunik)",
+          "maxLat": 39.7
+        },
+        {
+          "name": "Geghama Mountains",
+          "minLat": 39.9,
+          "maxLat": 40.4,
+          "minLon": 44.6,
+          "maxLon": 45.3
+        },
+        {
+          "name": "Armenian highlands"
+        }
+      ],
+      "wikiFallback": "hy",
+      "transliterate": "hy"
+    },
+    "notes": "Named OpenStreetMap peaks of at least 2,500 m with at least 150 m prominence (Aragats, Zangezur, Geghama), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
+    "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
+    "borderToleranceKm": 5
+  },
+  {
+    "iso": "HR",
+    "name": "Croatia",
+    "minHeightFt": null,
+    "minHeightM": 1500,
+    "minProminenceM": 100,
+    "source": "overpass",
+    "sourceOptions": {
+      "prominence": "dem",
+      "demResolution": 90,
+      "nameTags": [
+        "name:hr",
+        "name"
+      ],
+      "regions": [
+        {
+          "name": "Velebit",
+          "minLat": 44.2,
+          "maxLat": 44.95,
+          "minLon": 14.8,
+          "maxLon": 15.8
+        },
+        {
+          "name": "Dinara",
+          "minLat": 43.7,
+          "maxLat": 44.2,
+          "minLon": 16.1,
+          "maxLon": 16.6
+        },
+        {
+          "name": "Biokovo",
+          "maxLat": 43.5
+        },
+        {
+          "name": "Gorski Kotar",
+          "minLat": 45.0
+        },
+        {
+          "name": "Dinaric Alps"
+        }
+      ],
+      "wikiFallback": "hr"
+    },
+    "notes": "Named OpenStreetMap peaks of at least 1,500 m with at least 100 m prominence (Velebit, Dinara, Biokovo, Gorski Kotar), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
+    "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
+    "borderToleranceKm": 5
+  },
+  {
+    "iso": "PT",
+    "name": "Portugal",
+    "minHeightFt": null,
+    "minHeightM": 1500,
+    "minProminenceM": 100,
+    "source": "overpass",
+    "sourceOptions": {
+      "prominence": "dem",
+      "demResolution": 90,
+      "nameTags": [
+        "name:pt",
+        "name"
+      ],
+      "regions": [
+        {
+          "name": "Azores",
+          "maxLon": -20.0
+        },
+        {
+          "name": "Madeira",
+          "maxLat": 33.5
+        },
+        {
+          "name": "Serra da Estrela",
+          "maxLat": 40.6
+        },
+        {
+          "name": "Peneda-Gerês and the north"
+        }
+      ],
+      "wikiFallback": "pt"
+    },
+    "notes": "Named OpenStreetMap peaks of at least 1,500 m with at least 100 m prominence (Pico in the Azores, Madeira, Serra da Estrela, Peneda-Gerês), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
+    "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
+    "borderToleranceKm": 3
   }
 ]

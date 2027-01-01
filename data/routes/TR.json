@@ -1,0 +1,3251 @@
+{
+  "_meta": {
+    "generated": "2027-01-01",
+    "method": "Cheapest route on OpenStreetMap paths (weighted for SAC grade) from the summit to the nearest road open to cars, lift station or railway station; out and back. Ascent from Copernicus DEM GLO-90 with the surveyed summit height.",
+    "attribution": "© OpenStreetMap contributors (ODbL); Copernicus DEM GLO-90 (© DLR, Airbus; EU/ESA)"
+  },
+  "TR-osm130065410": {
+    "status": "ok",
+    "oneWayKm": 14.14,
+    "distanceKm": 28.3,
+    "ascentM": 3283,
+    "startElevationM": 1854,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.62579,
+      "lon": 44.23024
+    },
+    "offPathM": 5,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Örtülü",
+      "place": "village",
+      "km": 9
+    }
+  },
+  "TR-osm497547264": {
+    "status": "ok",
+    "oneWayKm": 15.49,
+    "distanceKm": 31,
+    "ascentM": 3236,
+    "startElevationM": 1327,
+    "start": {
+      "kind": "road",
+      "name": "Yüksekova - Doski Vadisi Yolu",
+      "parking": "",
+      "lat": 37.42045,
+      "lon": 44.10316
+    },
+    "offPathM": 39,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Yeşiltaş",
+      "place": "village",
+      "km": 0.3
+    }
+  },
+  "TR-osm4994621117": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Büyükçiftlik",
+      "place": "village",
+      "km": 14
+    }
+  },
+  "TR-osm14028747017": {
+    "status": "ok",
+    "oneWayKm": 17.08,
+    "distanceKm": 34.2,
+    "ascentM": 4017,
+    "startElevationM": 1320,
+    "start": {
+      "kind": "road",
+      "name": "Doski Vadisi Yolu",
+      "parking": "",
+      "lat": 37.42013,
+      "lon": 44.10298
+    },
+    "offPathM": 1443,
+    "gapsM": 38,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Oremar Koyu",
+      "place": "village",
+      "km": 5.4
+    }
+  },
+  "TR-osm161859493": {
+    "status": "ok",
+    "oneWayKm": 8.72,
+    "distanceKm": 17.4,
+    "ascentM": 1749,
+    "startElevationM": 2325,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 38.91908,
+      "lon": 42.91252
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Aydınlar",
+      "place": "village",
+      "km": 4
+    }
+  },
+  "TR-osm320969687": {
+    "status": "ok",
+    "oneWayKm": 6.94,
+    "distanceKm": 13.9,
+    "ascentM": 1709,
+    "startElevationM": 2313,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.87622,
+      "lon": 41.1312
+    },
+    "offPathM": 5,
+    "gapsM": 0,
+    "maxSac": 6,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Yaylaköy",
+      "place": "village",
+      "km": 10.2
+    }
+  },
+  "TR-osm7310788067": {
+    "status": "ok",
+    "oneWayKm": 11.43,
+    "distanceKm": 22.9,
+    "ascentM": 1803,
+    "startElevationM": 2132,
+    "start": {
+      "kind": "road",
+      "name": "Altiparmak - Olgunlar Yolu",
+      "parking": "",
+      "lat": 40.85937,
+      "lon": 41.24103
+    },
+    "offPathM": 712,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Yaylalar",
+      "place": "village",
+      "km": 2.8
+    }
+  },
+  "TR-osm7310788068": {
+    "status": "ok",
+    "oneWayKm": 10.87,
+    "distanceKm": 21.7,
+    "ascentM": 1769,
+    "startElevationM": 2132,
+    "start": {
+      "kind": "road",
+      "name": "Altiparmak - Olgunlar Yolu",
+      "parking": "",
+      "lat": 40.85937,
+      "lon": 41.24103
+    },
+    "offPathM": 754,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Yaylalar",
+      "place": "village",
+      "km": 2.8
+    }
+  },
+  "TR-osm7310788070": {
+    "status": "ok",
+    "oneWayKm": 10.1,
+    "distanceKm": 20.2,
+    "ascentM": 1685,
+    "startElevationM": 2132,
+    "start": {
+      "kind": "road",
+      "name": "Altiparmak - Olgunlar Yolu",
+      "parking": "",
+      "lat": 40.85937,
+      "lon": 41.24103
+    },
+    "offPathM": 502,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Yaylalar",
+      "place": "village",
+      "km": 2.8
+    }
+  },
+  "TR-osm14028747018": {
+    "status": "ok",
+    "oneWayKm": 8.13,
+    "distanceKm": 16.3,
+    "ascentM": 1938,
+    "startElevationM": 2052,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 37.55435,
+      "lon": 43.95061
+    },
+    "offPathM": 1318,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Aşağı Derecik",
+      "place": "village",
+      "km": 8.9
+    }
+  },
+  "TR-osm8672746313": {
+    "status": "ok",
+    "oneWayKm": 8.42,
+    "distanceKm": 16.8,
+    "ascentM": 1637,
+    "startElevationM": 2048,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 37.55395,
+      "lon": 43.95071
+    },
+    "offPathM": 1370,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Aşağı Derecik",
+      "place": "village",
+      "km": 8.9
+    }
+  },
+  "TR-osm299924787": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Aşağı Derecik",
+      "place": "village",
+      "km": 7.9
+    }
+  },
+  "TR-osm100778739": {
+    "status": "ok",
+    "oneWayKm": 5.57,
+    "distanceKm": 11.1,
+    "ascentM": 1443,
+    "startElevationM": 2773,
+    "start": {
+      "kind": "lift",
+      "name": "11 - Zumrut tesisi",
+      "parking": "",
+      "lat": 38.53317,
+      "lon": 35.49347
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Çomaklı",
+      "place": "village",
+      "km": 10.6
+    }
+  },
+  "TR-osm6364348149": {
+    "status": "ok",
+    "oneWayKm": 3.63,
+    "distanceKm": 7.3,
+    "ascentM": 1101,
+    "startElevationM": 2669,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 38.55589,
+      "lon": 35.41715
+    },
+    "offPathM": 335,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Sakarçiftliği",
+      "place": "village",
+      "km": 8.1
+    }
+  },
+  "TR-osm8671065931": {
+    "status": "ok",
+    "oneWayKm": 8.78,
+    "distanceKm": 17.6,
+    "ascentM": 1926,
+    "startElevationM": 2052,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 37.55435,
+      "lon": 43.95061
+    },
+    "offPathM": 1431,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Büyükçiftlik",
+      "place": "village",
+      "km": 11.4
+    }
+  },
+  "TR-osm973785588": {
+    "status": "ok",
+    "oneWayKm": 15.15,
+    "distanceKm": 30.3,
+    "ascentM": 2219,
+    "startElevationM": 1721,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.58144,
+      "lon": 44.41523
+    },
+    "offPathM": 227,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "گریک",
+      "place": "village",
+      "km": 5.3
+    }
+  },
+  "TR-osm2307245932": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Oğulveren",
+      "place": "village",
+      "km": 8.4
+    }
+  },
+  "TR-osm8667962354": {
+    "status": "ok",
+    "oneWayKm": 11.02,
+    "distanceKm": 22,
+    "ascentM": 1694,
+    "startElevationM": 2175,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 37.37719,
+      "lon": 44.22697
+    },
+    "offPathM": 86,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Tokağaç",
+      "place": "village",
+      "km": 5.7
+    }
+  },
+  "TR-osm2307245917": {
+    "status": "ok",
+    "oneWayKm": 0.06,
+    "distanceKm": 0.1,
+    "ascentM": 33,
+    "startElevationM": 3356,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 37.34753,
+      "lon": 44.20961
+    },
+    "offPathM": 62,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ayranlı",
+      "place": "village",
+      "km": 8.8
+    }
+  },
+  "TR-osm833213364": {
+    "status": "ok",
+    "oneWayKm": 7.34,
+    "distanceKm": 14.7,
+    "ascentM": 1930,
+    "startElevationM": 2264,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 37.8256,
+      "lon": 35.12607
+    },
+    "offPathM": 393,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Demirkazık",
+      "place": "village",
+      "km": 4.7
+    }
+  },
+  "TR-osm5430939882": {
+    "status": "ok",
+    "oneWayKm": 14.41,
+    "distanceKm": 28.8,
+    "ascentM": 2662,
+    "startElevationM": 2290,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 37.69607,
+      "lon": 35.1227
+    },
+    "offPathM": 365,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Yelatan",
+      "place": "village",
+      "km": 9.4
+    }
+  },
+  "TR-osm6077121793": {
+    "status": "ok",
+    "oneWayKm": 11.62,
+    "distanceKm": 23.2,
+    "ascentM": 3160,
+    "startElevationM": 1769,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 37.81003,
+      "lon": 35.25765
+    },
+    "offPathM": 776,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Demirkazık",
+      "place": "village",
+      "km": 15.4
+    }
+  },
+  "TR-osm8578886151": {
+    "status": "ok",
+    "oneWayKm": 7.67,
+    "distanceKm": 15.3,
+    "ascentM": 1845,
+    "startElevationM": 2276,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 37.69579,
+      "lon": 35.12058
+    },
+    "offPathM": 6,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Yelatan",
+      "place": "village",
+      "km": 9.3
+    }
+  },
+  "TR-osm8617888397": {
+    "status": "ok",
+    "oneWayKm": 14.54,
+    "distanceKm": 29.1,
+    "ascentM": 2530,
+    "startElevationM": 2290,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 37.69607,
+      "lon": 35.1227
+    },
+    "offPathM": 708,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Yelatan",
+      "place": "village",
+      "km": 9.4
+    }
+  },
+  "TR-osm7572172083": {
+    "status": "ok",
+    "oneWayKm": 13.38,
+    "distanceKm": 26.8,
+    "ascentM": 3463,
+    "startElevationM": 1769,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 37.81003,
+      "lon": 35.25765
+    },
+    "offPathM": 394,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Demirkazık",
+      "place": "village",
+      "km": 15.4
+    }
+  },
+  "TR-osm833213374": {
+    "status": "ok",
+    "oneWayKm": 8.5,
+    "distanceKm": 17,
+    "ascentM": 2361,
+    "startElevationM": 1769,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 37.81003,
+      "lon": 35.25765
+    },
+    "offPathM": 367,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Demirkazık",
+      "place": "village",
+      "km": 15.4
+    }
+  },
+  "TR-osm9913176626": {
+    "status": "ok",
+    "oneWayKm": 14.19,
+    "distanceKm": 28.4,
+    "ascentM": 3680,
+    "startElevationM": 1769,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 37.81003,
+      "lon": 35.25765
+    },
+    "offPathM": 659,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Demirkazık",
+      "place": "village",
+      "km": 15.4
+    }
+  },
+  "TR-osm9867018174": {
+    "status": "ok",
+    "oneWayKm": 13.35,
+    "distanceKm": 26.7,
+    "ascentM": 2229,
+    "startElevationM": 2290,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 37.69607,
+      "lon": 35.1227
+    },
+    "offPathM": 818,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Yelatan",
+      "place": "village",
+      "km": 9.4
+    }
+  },
+  "TR-osm3074110785": {
+    "status": "ok",
+    "oneWayKm": 14.25,
+    "distanceKm": 28.5,
+    "ascentM": 1897,
+    "startElevationM": 1617,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 37.79252,
+      "lon": 35.06838
+    },
+    "offPathM": 538,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Çukurbağ",
+      "place": "village",
+      "km": 5.2
+    }
+  },
+  "TR-osm8578886142": {
+    "status": "ok",
+    "oneWayKm": 11.88,
+    "distanceKm": 23.8,
+    "ascentM": 3130,
+    "startElevationM": 2276,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 37.69579,
+      "lon": 35.12058
+    },
+    "offPathM": 603,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Yelatan",
+      "place": "village",
+      "km": 9.3
+    }
+  },
+  "TR-osm7572172081": {
+    "status": "ok",
+    "oneWayKm": 11.76,
+    "distanceKm": 23.5,
+    "ascentM": 2076,
+    "startElevationM": 2290,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 37.69607,
+      "lon": 35.1227
+    },
+    "offPathM": 1282,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Yelatan",
+      "place": "village",
+      "km": 9.4
+    }
+  },
+  "TR-osm6017431752": {
+    "status": "ok",
+    "oneWayKm": 4.29,
+    "distanceKm": 8.6,
+    "ascentM": 1884,
+    "startElevationM": 2264,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 37.8256,
+      "lon": 35.12607
+    },
+    "offPathM": 518,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Demirkazık",
+      "place": "village",
+      "km": 4.7
+    }
+  },
+  "TR-osm295416869": {
+    "status": "ok",
+    "oneWayKm": 7.85,
+    "distanceKm": 15.7,
+    "ascentM": 1934,
+    "startElevationM": 2264,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 37.8256,
+      "lon": 35.12607
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Demirkazık",
+      "place": "village",
+      "km": 4.7
+    }
+  },
+  "TR-osm833213357": {
+    "status": "ok",
+    "oneWayKm": 4.35,
+    "distanceKm": 8.7,
+    "ascentM": 1520,
+    "startElevationM": 2264,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 37.8256,
+      "lon": 35.12607
+    },
+    "offPathM": 1479,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Demirkazık",
+      "place": "village",
+      "km": 4.7
+    }
+  },
+  "TR-osm833213367": {
+    "status": "ok",
+    "oneWayKm": 14.17,
+    "distanceKm": 28.3,
+    "ascentM": 3135,
+    "startElevationM": 1769,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 37.81003,
+      "lon": 35.25765
+    },
+    "offPathM": 960,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Demirkazık",
+      "place": "village",
+      "km": 15.4
+    }
+  },
+  "TR-osm4895689688": {
+    "status": "ok",
+    "oneWayKm": 6.26,
+    "distanceKm": 12.5,
+    "ascentM": 1876,
+    "startElevationM": 1606,
+    "start": {
+      "kind": "road",
+      "name": "Çevre Yolu",
+      "parking": "",
+      "lat": 37.86195,
+      "lon": 35.1022
+    },
+    "offPathM": 677,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Demirkazık",
+      "place": "village",
+      "km": 0.8
+    }
+  },
+  "TR-osm878421232": {
+    "status": "ok",
+    "oneWayKm": 8.55,
+    "distanceKm": 17.1,
+    "ascentM": 1801,
+    "startElevationM": 2200,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.66254,
+      "lon": 40.93812
+    },
+    "offPathM": 15,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Yedigöl",
+      "place": "village",
+      "km": 3.5
+    }
+  },
+  "TR-osm7310833488": {
+    "status": "ok",
+    "oneWayKm": 8.49,
+    "distanceKm": 17,
+    "ascentM": 1861,
+    "startElevationM": 2242,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.78776,
+      "lon": 40.9611
+    },
+    "offPathM": 1278,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Yazlık",
+      "place": "village",
+      "km": 3.2
+    }
+  },
+  "TR-osm7310833487": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Yazlık",
+      "place": "village",
+      "km": 7
+    }
+  },
+  "TR-osm7310833486": {
+    "status": "ok",
+    "oneWayKm": 7.64,
+    "distanceKm": 15.3,
+    "ascentM": 1443,
+    "startElevationM": 2242,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.78776,
+      "lon": 40.9611
+    },
+    "offPathM": 961,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Yazlık",
+      "place": "village",
+      "km": 3.2
+    }
+  },
+  "TR-osm2387134231": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ördekli",
+      "place": "village",
+      "km": 7.5
+    }
+  },
+  "TR-osm8670984878": {
+    "status": "ok",
+    "oneWayKm": 11.41,
+    "distanceKm": 22.8,
+    "ascentM": 1379,
+    "startElevationM": 2287,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 37.56417,
+      "lon": 43.65571
+    },
+    "offPathM": 784,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Durankaya",
+      "place": "village",
+      "km": 4
+    }
+  },
+  "TR-osm8671004069": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ağaçdibi",
+      "place": "village",
+      "km": 7
+    }
+  },
+  "TR-osm8679916092": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ağaçdibi",
+      "place": "village",
+      "km": 3.2
+    }
+  },
+  "TR-osm2042644946": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Aşağı Derecik",
+      "place": "village",
+      "km": 5.1
+    }
+  },
+  "TR-osm2307245905": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ağaçdibi",
+      "place": "village",
+      "km": 5.4
+    }
+  },
+  "TR-osm1860375410": {
+    "status": "ok",
+    "oneWayKm": 0.5,
+    "distanceKm": 1,
+    "ascentM": 190,
+    "startElevationM": 3476,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 38.20297,
+      "lon": 43.65035
+    },
+    "offPathM": 501,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Sapakonak",
+      "place": "village",
+      "km": 3.7
+    }
+  },
+  "TR-osm7310833490": {
+    "status": "ok",
+    "oneWayKm": 9.88,
+    "distanceKm": 19.8,
+    "ascentM": 1969,
+    "startElevationM": 2207,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.78849,
+      "lon": 40.96526
+    },
+    "offPathM": 1232,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Yazlık",
+      "place": "village",
+      "km": 3.2
+    }
+  },
+  "TR-osm1970540779": {
+    "status": "ok",
+    "oneWayKm": 9.24,
+    "distanceKm": 18.5,
+    "ascentM": 1857,
+    "startElevationM": 2207,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.78849,
+      "lon": 40.96526
+    },
+    "offPathM": 591,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Yazlık",
+      "place": "village",
+      "km": 3.2
+    }
+  },
+  "TR-osm2387134226": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Başkale",
+      "place": "town",
+      "km": 7.2
+    }
+  },
+  "TR-osm2517617158": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Çılga",
+      "place": "village",
+      "km": 4.4
+    }
+  },
+  "TR-osm9863615748": {
+    "status": "ok",
+    "oneWayKm": 9.28,
+    "distanceKm": 18.6,
+    "ascentM": 2591,
+    "startElevationM": 1769,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 37.81003,
+      "lon": 35.25765
+    },
+    "offPathM": 1142,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kapuzbaşı",
+      "place": "village",
+      "km": 12
+    }
+  },
+  "TR-osm6077121799": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kapuzbaşı",
+      "place": "village",
+      "km": 15.4
+    }
+  },
+  "TR-osm6077121796": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kapuzbaşı",
+      "place": "village",
+      "km": 14.1
+    }
+  },
+  "TR-osm6077121791": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kapuzbaşı",
+      "place": "village",
+      "km": 11.6
+    }
+  },
+  "TR-osm7572172082": {
+    "status": "ok",
+    "oneWayKm": 14.41,
+    "distanceKm": 28.8,
+    "ascentM": 3705,
+    "startElevationM": 1769,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 37.81003,
+      "lon": 35.25765
+    },
+    "offPathM": 1425,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kapuzbaşı",
+      "place": "village",
+      "km": 12
+    }
+  },
+  "TR-osm7570021402": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kapuzbaşı",
+      "place": "village",
+      "km": 13.6
+    }
+  },
+  "TR-osm6077121785": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kapuzbaşı",
+      "place": "village",
+      "km": 10.5
+    }
+  },
+  "TR-osm2387134228": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kaymaklı",
+      "place": "village",
+      "km": 6.2
+    }
+  },
+  "TR-osm883963518": {
+    "status": "ok",
+    "oneWayKm": 16.73,
+    "distanceKm": 33.5,
+    "ascentM": 2013,
+    "startElevationM": 2401,
+    "start": {
+      "kind": "road",
+      "name": "Van-Iğdır yolu",
+      "parking": "",
+      "lat": 39.3938,
+      "lon": 43.98485
+    },
+    "offPathM": 507,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Somkaya",
+      "place": "village",
+      "km": 1
+    }
+  },
+  "TR-osm7310788057": {
+    "status": "ok",
+    "oneWayKm": 4.43,
+    "distanceKm": 8.9,
+    "ascentM": 1224,
+    "startElevationM": 2338,
+    "start": {
+      "kind": "road",
+      "name": "Avusor Yaylası Yolu",
+      "parking": "",
+      "lat": 40.95321,
+      "lon": 41.19065
+    },
+    "offPathM": 105,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Yaylalar",
+      "place": "village",
+      "km": 11.6
+    }
+  },
+  "TR-osm1410857893": {
+    "status": "ok",
+    "oneWayKm": 6.32,
+    "distanceKm": 12.6,
+    "ascentM": 1949,
+    "startElevationM": 2338,
+    "start": {
+      "kind": "road",
+      "name": "Avusor Yaylası Yolu",
+      "parking": "",
+      "lat": 40.95321,
+      "lon": 41.19065
+    },
+    "offPathM": 15,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Yaylalar",
+      "place": "village",
+      "km": 11.6
+    }
+  },
+  "TR-osm7310788072": {
+    "status": "ok",
+    "oneWayKm": 8.47,
+    "distanceKm": 16.9,
+    "ascentM": 2858,
+    "startElevationM": 2074,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.98697,
+      "lon": 41.33167
+    },
+    "offPathM": 912,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Altıparmak",
+      "place": "village",
+      "km": 5.6
+    }
+  },
+  "TR-osm7310788061": {
+    "status": "ok",
+    "oneWayKm": 4.11,
+    "distanceKm": 8.2,
+    "ascentM": 1055,
+    "startElevationM": 2338,
+    "start": {
+      "kind": "road",
+      "name": "Avusor Yaylası Yolu",
+      "parking": "",
+      "lat": 40.95321,
+      "lon": 41.19065
+    },
+    "offPathM": 308,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Yaylalar",
+      "place": "village",
+      "km": 11.6
+    }
+  },
+  "TR-osm2387071453": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Tahıl",
+      "place": "village",
+      "km": 6.7
+    }
+  },
+  "TR-osm3510372055": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kaşıkçılar",
+      "place": "village",
+      "km": 4.9
+    }
+  },
+  "TR-osm497545416": {
+    "status": "ok",
+    "oneWayKm": 7.17,
+    "distanceKm": 14.3,
+    "ascentM": 1781,
+    "startElevationM": 1756,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 38.29103,
+      "lon": 43.12303
+    },
+    "offPathM": 37,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Gevaş",
+      "place": "town",
+      "km": 1.4
+    }
+  },
+  "TR-osm1860375453": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ağaçlık",
+      "place": "village",
+      "km": 5.6
+    }
+  },
+  "TR-osm318640826": {
+    "status": "ok",
+    "oneWayKm": 6.82,
+    "distanceKm": 13.6,
+    "ascentM": 1669,
+    "startElevationM": 1951,
+    "start": {
+      "kind": "road",
+      "name": "Karboğazı Mesire Alanı Yolu",
+      "parking": "",
+      "lat": 37.37379,
+      "lon": 34.67425
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Maden",
+      "place": "village",
+      "km": 9.5
+    }
+  },
+  "TR-osm332172064": {
+    "status": "ok",
+    "oneWayKm": 6.94,
+    "distanceKm": 13.9,
+    "ascentM": 1844,
+    "startElevationM": 1714,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.86388,
+      "lon": 41.33569
+    },
+    "offPathM": 831,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Yaylalar",
+      "place": "village",
+      "km": 5.4
+    }
+  },
+  "TR-osm2292610141": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Gergili",
+      "place": "village",
+      "km": 5.9
+    }
+  },
+  "TR-osm2041723292": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Sözveren",
+      "place": "village",
+      "km": 7.6
+    }
+  },
+  "TR-osm2041723293": {
+    "status": "ok",
+    "oneWayKm": 12.32,
+    "distanceKm": 24.6,
+    "ascentM": 1878,
+    "startElevationM": 1743,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 38.00224,
+      "lon": 43.08454
+    },
+    "offPathM": 1428,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Sözveren",
+      "place": "village",
+      "km": 1.4
+    }
+  },
+  "TR-osm2041723298": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Töreli",
+      "place": "village",
+      "km": 6.7
+    }
+  },
+  "TR-osm7310788082": {
+    "status": "ok",
+    "oneWayKm": 5.93,
+    "distanceKm": 11.9,
+    "ascentM": 1302,
+    "startElevationM": 2200,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.66254,
+      "lon": 40.93812
+    },
+    "offPathM": 685,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Yedigöl",
+      "place": "village",
+      "km": 3.5
+    }
+  },
+  "TR-osm7310788081": {
+    "status": "ok",
+    "oneWayKm": 8.64,
+    "distanceKm": 17.3,
+    "ascentM": 1300,
+    "startElevationM": 2200,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.66254,
+      "lon": 40.93812
+    },
+    "offPathM": 797,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Yedigöl",
+      "place": "village",
+      "km": 3.5
+    }
+  },
+  "TR-osm7310788083": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Yedigöl",
+      "place": "village",
+      "km": 3.9
+    }
+  },
+  "TR-osm2307247010": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Konur",
+      "place": "village",
+      "km": 8.2
+    }
+  },
+  "TR-osm8661458959": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Yankaya",
+      "place": "village",
+      "km": 7
+    }
+  },
+  "TR-osm7177461376": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Yanıkçay",
+      "place": "village",
+      "km": 7.9
+    }
+  },
+  "TR-osm7177461381": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Yukarı Narlıca",
+      "place": "village",
+      "km": 9.6
+    }
+  },
+  "TR-osm7177468102": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Yukarı Narlıca",
+      "place": "village",
+      "km": 5
+    }
+  },
+  "TR-osm7177468099": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Yukarı Narlıca",
+      "place": "village",
+      "km": 6.9
+    }
+  },
+  "TR-osm10658871775": {
+    "status": "ok",
+    "oneWayKm": 0.99,
+    "distanceKm": 2,
+    "ascentM": 221,
+    "startElevationM": 3322,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 38.24045,
+      "lon": 44.39031
+    },
+    "offPathM": 360,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Özpınar",
+      "place": "village",
+      "km": 7.1
+    }
+  },
+  "TR-osm3207462720": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Yazlık",
+      "place": "village",
+      "km": 3.3
+    }
+  },
+  "TR-osm2307245924": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Oğul",
+      "place": "village",
+      "km": 11
+    }
+  },
+  "TR-osm8671075752": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ertis",
+      "place": "village",
+      "km": 10.6
+    }
+  },
+  "TR-osm2307245918": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Oğul",
+      "place": "village",
+      "km": 10.7
+    }
+  },
+  "TR-osm4833228560": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Maden",
+      "place": "village",
+      "km": 5.9
+    }
+  },
+  "TR-osm2293222212": {
+    "status": "ok",
+    "oneWayKm": 5.05,
+    "distanceKm": 10.1,
+    "ascentM": 1234,
+    "startElevationM": 2211,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.8665,
+      "lon": 42.62582
+    },
+    "offPathM": 9,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Gözaydın",
+      "place": "village",
+      "km": 0.1
+    }
+  },
+  "TR-osm2041723299": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Daldere",
+      "place": "village",
+      "km": 6.7
+    }
+  },
+  "TR-osm588008432": {
+    "status": "ok",
+    "oneWayKm": 12.38,
+    "distanceKm": 24.8,
+    "ascentM": 2173,
+    "startElevationM": 1454,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 37.40123,
+      "lon": 34.30842
+    },
+    "offPathM": 4,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Çakıllar",
+      "place": "village",
+      "km": 0.6
+    }
+  },
+  "TR-osm2214397559": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Alabalık",
+      "place": "village",
+      "km": 8.9
+    }
+  },
+  "TR-osm7310788075": {
+    "status": "ok",
+    "oneWayKm": 11.33,
+    "distanceKm": 22.7,
+    "ascentM": 1436,
+    "startElevationM": 2093,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.73323,
+      "lon": 40.78992
+    },
+    "offPathM": 1045,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Başköy",
+      "place": "village",
+      "km": 0.1
+    }
+  },
+  "TR-osm1410822955": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Başköy",
+      "place": "village",
+      "km": 5.7
+    }
+  },
+  "TR-osm7310788079": {
+    "status": "ok",
+    "oneWayKm": 8.31,
+    "distanceKm": 16.6,
+    "ascentM": 1140,
+    "startElevationM": 2200,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.66254,
+      "lon": 40.93812
+    },
+    "offPathM": 670,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Yedigöl",
+      "place": "village",
+      "km": 3.5
+    }
+  },
+  "TR-osm2041901970": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Boyunpınar",
+      "place": "village",
+      "km": 7.2
+    }
+  },
+  "TR-osm7642837668": {
+    "status": "ok",
+    "oneWayKm": 13.86,
+    "distanceKm": 27.7,
+    "ascentM": 2043,
+    "startElevationM": 1626,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 37.9057,
+      "lon": 35.11578
+    },
+    "offPathM": 906,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Pınarbaşı",
+      "place": "village",
+      "km": 2.6
+    }
+  },
+  "TR-osm6364382524": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kapuzbaşı",
+      "place": "village",
+      "km": 12.7
+    }
+  },
+  "TR-osm7572172080": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Pınarbaşı",
+      "place": "village",
+      "km": 14.2
+    }
+  },
+  "TR-osm7325517929": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Yedigöl",
+      "place": "village",
+      "km": 8.2
+    }
+  },
+  "TR-osm1946239928": {
+    "status": "ok",
+    "oneWayKm": 0.42,
+    "distanceKm": 0.8,
+    "ascentM": 250,
+    "startElevationM": 3081,
+    "start": {
+      "kind": "road",
+      "name": "Yedigöller Yolu",
+      "parking": "",
+      "lat": 40.6362,
+      "lon": 40.89599
+    },
+    "offPathM": 417,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Moryayla",
+      "place": "village",
+      "km": 4.9
+    }
+  },
+  "TR-osm2292610173": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Taşkapı",
+      "place": "village",
+      "km": 9.5
+    }
+  },
+  "TR-osm2517614070": {
+    "status": "ok",
+    "oneWayKm": 1.12,
+    "distanceKm": 2.2,
+    "ascentM": 460,
+    "startElevationM": 2993,
+    "start": {
+      "kind": "road",
+      "name": "65-51",
+      "parking": "",
+      "lat": 38.15087,
+      "lon": 42.89686
+    },
+    "offPathM": 1123,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ünlüce",
+      "place": "village",
+      "km": 6.8
+    }
+  },
+  "TR-osm7177468088": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Yanıkçay",
+      "place": "village",
+      "km": 8.7
+    }
+  },
+  "TR-osm884205745": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Uzungedik",
+      "place": "village",
+      "km": 4
+    }
+  },
+  "TR-osm7310788073": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Özgüven",
+      "place": "village",
+      "km": 5.7
+    }
+  },
+  "TR-osm7312123648": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Özgüven",
+      "place": "village",
+      "km": 3.7
+    }
+  },
+  "TR-osm7312123654": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Özgüven",
+      "place": "village",
+      "km": 4.7
+    }
+  },
+  "TR-osm7312123653": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Özgüven",
+      "place": "village",
+      "km": 6.3
+    }
+  },
+  "TR-osm7312123656": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Özgüven",
+      "place": "village",
+      "km": 4
+    }
+  },
+  "TR-osm7312123651": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Özgüven",
+      "place": "village",
+      "km": 6.3
+    }
+  },
+  "TR-osm7312123641": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Özgüven",
+      "place": "village",
+      "km": 6.6
+    }
+  },
+  "TR-osm7312123642": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Özgüven",
+      "place": "village",
+      "km": 9.4
+    }
+  },
+  "TR-osm7312123644": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Özgüven",
+      "place": "village",
+      "km": 6.6
+    }
+  },
+  "TR-osm7312123635": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Yüksekoba",
+      "place": "village",
+      "km": 6.3
+    }
+  },
+  "TR-osm8046760832": {
+    "status": "ok",
+    "oneWayKm": 10.59,
+    "distanceKm": 21.2,
+    "ascentM": 2287,
+    "startElevationM": 1951,
+    "start": {
+      "kind": "road",
+      "name": "Karboğazı Mesire Alanı Yolu",
+      "parking": "",
+      "lat": 37.37379,
+      "lon": 34.67425
+    },
+    "offPathM": 276,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Maden",
+      "place": "village",
+      "km": 9.5
+    }
+  },
+  "TR-osm7310833492": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ambaralan",
+      "place": "village",
+      "km": 5.3
+    }
+  },
+  "TR-osm1410823040": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ambaralan",
+      "place": "village",
+      "km": 5.4
+    }
+  },
+  "TR-osm2302300766": {
+    "status": "ok",
+    "oneWayKm": 9.32,
+    "distanceKm": 18.6,
+    "ascentM": 1233,
+    "startElevationM": 2039,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.55047,
+      "lon": 40.74408
+    },
+    "offPathM": 793,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ambaralan",
+      "place": "village",
+      "km": 0.2
+    }
+  },
+  "TR-osm8679922527": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "کوران",
+      "place": "village",
+      "km": 5.4
+    }
+  },
+  "TR-osm7312123628": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Yüksekoba",
+      "place": "village",
+      "km": 8.7
+    }
+  },
+  "TR-osm7312123629": {
+    "status": "ok",
+    "oneWayKm": 0.68,
+    "distanceKm": 1.4,
+    "ascentM": 486,
+    "startElevationM": 2765,
+    "start": {
+      "kind": "road",
+      "name": "Arhavi-Yusufeli Yolu",
+      "parking": "",
+      "lat": 41.11932,
+      "lon": 41.44389
+    },
+    "offPathM": 678,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Yüksekoba",
+      "place": "village",
+      "km": 6
+    }
+  },
+  "TR-osm1410823037": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ballıköy",
+      "place": "village",
+      "km": 4.3
+    }
+  },
+  "TR-osm1410823056": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ballıköy",
+      "place": "village",
+      "km": 5.4
+    }
+  },
+  "TR-osm2302300764": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Yoncalı",
+      "place": "village",
+      "km": 5
+    }
+  },
+  "TR-osm7325517939": {
+    "status": "ok",
+    "oneWayKm": 8.18,
+    "distanceKm": 16.4,
+    "ascentM": 777,
+    "startElevationM": 2936,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.79878,
+      "lon": 40.83372
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ortaklar",
+      "place": "village",
+      "km": 5.3
+    }
+  },
+  "TR-osm7312123638": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Yüksekoba",
+      "place": "village",
+      "km": 3.9
+    }
+  },
+  "TR-osm319438587": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Dağdibi",
+      "place": "village",
+      "km": 7.2
+    }
+  },
+  "TR-osm1848562170": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Karagöz",
+      "place": "village",
+      "km": 5.6
+    }
+  },
+  "TR-osm2293932429": {
+    "status": "ok",
+    "oneWayKm": 4.92,
+    "distanceKm": 9.8,
+    "ascentM": 856,
+    "startElevationM": 2675,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.59233,
+      "lon": 39.4918
+    },
+    "offPathM": 1423,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Caferli",
+      "place": "village",
+      "km": 5.7
+    }
+  },
+  "TR-osm2309684506": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Koyungölü",
+      "place": "village",
+      "km": 10.1
+    }
+  },
+  "TR-osm1860458723": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Tutak",
+      "place": "village",
+      "km": 4.3
+    }
+  },
+  "TR-osm7570021387": {
+    "status": "ok",
+    "oneWayKm": 12.6,
+    "distanceKm": 25.2,
+    "ascentM": 1622,
+    "startElevationM": 1829,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 38.00938,
+      "lon": 35.14695
+    },
+    "offPathM": 885,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Sulucaova",
+      "place": "village",
+      "km": 0.3
+    }
+  },
+  "TR-osm7570021388": {
+    "status": "ok",
+    "oneWayKm": 17.17,
+    "distanceKm": 34.3,
+    "ascentM": 1697,
+    "startElevationM": 1829,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 38.00938,
+      "lon": 35.14695
+    },
+    "offPathM": 836,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Sulucaova",
+      "place": "village",
+      "km": 0.3
+    }
+  },
+  "TR-osm7642837660": {
+    "status": "ok",
+    "oneWayKm": 15.55,
+    "distanceKm": 31.1,
+    "ascentM": 1930,
+    "startElevationM": 1626,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 37.9057,
+      "lon": 35.11578
+    },
+    "offPathM": 202,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Pınarbaşı",
+      "place": "village",
+      "km": 2.6
+    }
+  },
+  "TR-osm3758613626": {
+    "status": "ok",
+    "oneWayKm": 20.27,
+    "distanceKm": 40.5,
+    "ascentM": 2297,
+    "startElevationM": 1829,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 38.00938,
+      "lon": 35.14695
+    },
+    "offPathM": 295,
+    "gapsM": 49,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Sulucaova",
+      "place": "village",
+      "km": 0.3
+    }
+  },
+  "TR-osm1860375466": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Örmeli",
+      "place": "village",
+      "km": 6.3
+    }
+  },
+  "TR-osm1860380262": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Örmeli",
+      "place": "village",
+      "km": 5.6
+    }
+  },
+  "TR-osm2307245923": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Tütünlü",
+      "place": "village",
+      "km": 5.8
+    }
+  },
+  "TR-osm8667824067": {
+    "status": "ok",
+    "oneWayKm": 1.09,
+    "distanceKm": 2.2,
+    "ascentM": 572,
+    "startElevationM": 2710,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 37.2299,
+      "lon": 44.77156
+    },
+    "offPathM": 1091,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Alan",
+      "place": "village",
+      "km": 8
+    }
+  },
+  "TR-osm2309684477": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Yenikonak",
+      "place": "village",
+      "km": 6
+    }
+  },
+  "TR-osm244313497": {
+    "status": "ok",
+    "oneWayKm": 6.13,
+    "distanceKm": 12.3,
+    "ascentM": 1619,
+    "startElevationM": 1863,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 38.16117,
+      "lon": 34.17588
+    },
+    "offPathM": 1,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Helvadere",
+      "place": "village",
+      "km": 4.3
+    }
+  },
+  "TR-osm2293222203": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Dibekkaya",
+      "place": "village",
+      "km": 6.4
+    }
+  },
+  "TR-osm8424848677": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Alan",
+      "place": "village",
+      "km": 4.4
+    }
+  },
+  "TR-osm2041723303": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Konalga",
+      "place": "village",
+      "km": 7.9
+    }
+  },
+  "TR-osm8667962255": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Oremar Koyu",
+      "place": "village",
+      "km": 4.9
+    }
+  },
+  "TR-osm847525181": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Yaylacık",
+      "place": "village",
+      "km": 9.1
+    }
+  },
+  "TR-osm347327814": {
+    "status": "ok",
+    "oneWayKm": 10.18,
+    "distanceKm": 20.4,
+    "ascentM": 1612,
+    "startElevationM": 1960,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.08738,
+      "lon": 41.43285
+    },
+    "offPathM": 20,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Köşkköy",
+      "place": "village",
+      "km": 0.4
+    }
+  },
+  "TR-osm1921992668": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Mezraa",
+      "place": "village",
+      "km": 7.3
+    }
+  },
+  "TR-osm1097868865": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Çığlıca",
+      "place": "village",
+      "km": 3.9
+    }
+  },
+  "TR-osm2517617127": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Atlıhan",
+      "place": "village",
+      "km": 4.5
+    }
+  },
+  "TR-osm8661598044": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Çığlı",
+      "place": "village",
+      "km": 6.2
+    }
+  },
+  "TR-osm7310788074": {
+    "status": "ok",
+    "oneWayKm": 4.65,
+    "distanceKm": 9.3,
+    "ascentM": 1191,
+    "startElevationM": 2074,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.98697,
+      "lon": 41.33167
+    },
+    "offPathM": 537,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Altıparmak",
+      "place": "village",
+      "km": 5.6
+    }
+  },
+  "TR-osm3506860807": {
+    "status": "ok",
+    "oneWayKm": 0.56,
+    "distanceKm": 1.1,
+    "ascentM": 148,
+    "startElevationM": 3094,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 38.36652,
+      "lon": 44.46344
+    },
+    "offPathM": 565,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kaşkol",
+      "place": "village",
+      "km": 3.8
+    }
+  },
+  "TR-osm10658871773": {
+    "status": "ok",
+    "oneWayKm": 0.49,
+    "distanceKm": 1,
+    "ascentM": 146,
+    "startElevationM": 3109,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 37.32908,
+      "lon": 44.77076
+    },
+    "offPathM": 487,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Alan",
+      "place": "village",
+      "km": 3.5
+    }
+  },
+  "TR-osm2517613906": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Eliaçık",
+      "place": "village",
+      "km": 4.3
+    }
+  },
+  "TR-osm838804482": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Mezraa",
+      "place": "village",
+      "km": 10.8
+    }
+  },
+  "TR-osm838799245": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Bademkaya",
+      "place": "village",
+      "km": 6.3
+    }
+  },
+  "TR-osm2041723308": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Konalga",
+      "place": "village",
+      "km": 5.5
+    }
+  },
+  "TR-osm1852501653": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Taşlıyayla",
+      "place": "village",
+      "km": 9.6
+    }
+  },
+  "TR-osm1860375465": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Örmeli",
+      "place": "village",
+      "km": 3.2
+    }
+  },
+  "TR-osm2302687240": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Sütlüce",
+      "place": "village",
+      "km": 4.2
+    }
+  },
+  "TR-osm2478858517": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Bakraçlı",
+      "place": "village",
+      "km": 3
+    }
+  },
+  "TR-osm2214397565": {
+    "status": "ok",
+    "oneWayKm": 4.6,
+    "distanceKm": 9.2,
+    "ascentM": 1033,
+    "startElevationM": 2663,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.36537,
+      "lon": 42.00425
+    },
+    "offPathM": 445,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Alabalık",
+      "place": "village",
+      "km": 10.1
+    }
+  },
+  "TR-osm2617856375": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Sandıklı",
+      "place": "village",
+      "km": 3.3
+    }
+  },
+  "TR-osm1410822909": {
+    "status": "ok",
+    "oneWayKm": 1.04,
+    "distanceKm": 2.1,
+    "ascentM": 237,
+    "startElevationM": 2933,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.57207,
+      "lon": 40.46818
+    },
+    "offPathM": 607,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ballıköy",
+      "place": "village",
+      "km": 4.7
+    }
+  },
+  "TR-osm162564591": {
+    "status": "ok",
+    "oneWayKm": 1.22,
+    "distanceKm": 2.4,
+    "ascentM": 434,
+    "startElevationM": 2752,
+    "start": {
+      "kind": "lift",
+      "name": "",
+      "parking": "",
+      "lat": 39.77155,
+      "lon": 41.19163
+    },
+    "offPathM": 951,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Konaklı",
+      "place": "village",
+      "km": 3.5
+    }
+  },
+  "TR-osm2517614077": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Yukarı Ayvacık",
+      "place": "village",
+      "km": 4.4
+    }
+  },
+  "TR-osm347323356": {
+    "status": "ok",
+    "oneWayKm": 0.41,
+    "distanceKm": 0.8,
+    "ascentM": 35,
+    "startElevationM": 3125,
+    "start": {
+      "kind": "road",
+      "name": "Doğu Anadolu Gözlemevi Yolu",
+      "parking": "",
+      "lat": 39.7805,
+      "lon": 41.22813
+    },
+    "offPathM": 411,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Konaklı",
+      "place": "village",
+      "km": 4.1
+    }
+  },
+  "TR-osm1851529454": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Peynirli",
+      "place": "village",
+      "km": 9.9
+    }
+  },
+  "TR-osm1971616332": {
+    "status": "ok",
+    "oneWayKm": 0.01,
+    "distanceKm": 0,
+    "ascentM": 14,
+    "startElevationM": 3140,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.8331,
+      "lon": 41.30262
+    },
+    "offPathM": 9,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Palandöken",
+      "place": "town",
+      "km": 6.6
+    }
+  },
+  "TR-osm1410823067": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Sivrikaya",
+      "place": "village",
+      "km": 5.7
+    }
+  },
+  "TR-osm1833797469": {
+    "status": "ok",
+    "oneWayKm": 0.37,
+    "distanceKm": 0.7,
+    "ascentM": 82,
+    "startElevationM": 3063,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.15458,
+      "lon": 41.55357
+    },
+    "offPathM": 369,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Şenyurt",
+      "place": "village",
+      "km": 6.9
+    }
+  },
+  "TR-osm2042412480": {
+    "status": "ok",
+    "oneWayKm": 12.16,
+    "distanceKm": 24.3,
+    "ascentM": 1023,
+    "startElevationM": 2378,
+    "start": {
+      "kind": "road",
+      "name": "Yalınca yolu",
+      "parking": "",
+      "lat": 37.86777,
+      "lon": 43.5351
+    },
+    "offPathM": 1160,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Yalınca",
+      "place": "village",
+      "km": 0.7
+    }
+  },
+  "TR-osm2042492224": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Geziyurt",
+      "place": "village",
+      "km": 2.9
+    }
+  },
+  "TR-osm10942517177": {
+    "status": "ok",
+    "oneWayKm": 6.71,
+    "distanceKm": 13.4,
+    "ascentM": 815,
+    "startElevationM": 2326,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 37.14913,
+      "lon": 34.25207
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Tırtar",
+      "place": "village",
+      "km": 13.3
+    }
+  },
+  "TR-osm2307245933": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ulaşan",
+      "place": "village",
+      "km": 4.4
+    }
+  },
+  "TR-osm2387071456": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Doluçıkın",
+      "place": "village",
+      "km": 6.2
+    }
+  },
+  "TR-osm1860380260": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Bölmeçalı",
+      "place": "village",
+      "km": 5.4
+    }
+  },
+  "TR-osm2617856307": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Karlı",
+      "place": "village",
+      "km": 7.1
+    }
+  },
+  "TR-osm2293222191": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Odalar",
+      "place": "village",
+      "km": 4.8
+    }
+  },
+  "TR-osm8741291195": {
+    "status": "ok",
+    "oneWayKm": 0.35,
+    "distanceKm": 0.7,
+    "ascentM": 150,
+    "startElevationM": 2978,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 37.88137,
+      "lon": 44.23673
+    },
+    "offPathM": 353,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "قلعه رش بالا",
+      "place": "village",
+      "km": 4.5
+    }
+  },
+  "TR-osm2309684581": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Yeşilyayla",
+      "place": "village",
+      "km": 4.2
+    }
+  },
+  "TR-osm1265299513": {
+    "status": "ok",
+    "oneWayKm": 4.89,
+    "distanceKm": 9.8,
+    "ascentM": 522,
+    "startElevationM": 2682,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.57421,
+      "lon": 42.51035
+    },
+    "offPathM": 11,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Esence",
+      "place": "village",
+      "km": 3.9
+    }
+  },
+  "TR-osm2322190118": {
+    "status": "ok",
+    "oneWayKm": 15.63,
+    "distanceKm": 31.3,
+    "ascentM": 1135,
+    "startElevationM": 2561,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 37.26452,
+      "lon": 34.52046
+    },
+    "offPathM": 830,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Delimahmutlu",
+      "place": "village",
+      "km": 20.9
+    }
+  },
+  "TR-osm2296675535": {
+    "status": "ok",
+    "oneWayKm": 0.01,
+    "distanceKm": 0,
+    "ascentM": 14,
+    "startElevationM": 3095,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 38.92452,
+      "lon": 43.86999
+    },
+    "offPathM": 8,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Adaklı",
+      "place": "village",
+      "km": 2.9
+    }
+  },
+  "TR-osm1097867081": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Yukarı Çalı",
+      "place": "village",
+      "km": 2.4
+    }
+  },
+  "TR-osm2309993585": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Sarıgül",
+      "place": "village",
+      "km": 5.2
+    }
+  },
+  "TR-osm4825346020": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Özgüven",
+      "place": "village",
+      "km": 10.5
+    }
+  },
+  "TR-osm3731524660": {
+    "status": "ok",
+    "oneWayKm": 8.58,
+    "distanceKm": 17.2,
+    "ascentM": 1041,
+    "startElevationM": 2068,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.55471,
+      "lon": 38.12337
+    },
+    "offPathM": 1461,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Aksu",
+      "place": "village",
+      "km": 7.9
+    }
+  },
+  "TR-osm2302687254": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Koçköy",
+      "place": "village",
+      "km": 4
+    }
+  },
+  "TR-osm13511779918": {
+    "status": "ok",
+    "oneWayKm": 0.04,
+    "distanceKm": 0.1,
+    "ascentM": 18,
+    "startElevationM": 3067,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.09416,
+      "lon": 44.22411
+    },
+    "offPathM": 41,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "سگریک",
+      "place": "village",
+      "km": 3.3
+    }
+  },
+  "TR-osm2451265656": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Şaphane",
+      "place": "village",
+      "km": 7.3
+    }
+  },
+  "TR-osm2617856197": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Peynirli",
+      "place": "village",
+      "km": 4.7
+    }
+  },
+  "TR-osm2433634427": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Koçcağız",
+      "place": "village",
+      "km": 6.5
+    }
+  },
+  "TR-osm1851529541": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Yamaçüstü",
+      "place": "village",
+      "km": 4.4
+    }
+  },
+  "TR-osm2455152622": {
+    "status": "ok",
+    "oneWayKm": 9.1,
+    "distanceKm": 18.2,
+    "ascentM": 1713,
+    "startElevationM": 1527,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 37.97366,
+      "lon": 37.45168
+    },
+    "offPathM": 19,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Nurhak",
+      "place": "town",
+      "km": 1.2
+    }
+  },
+  "TR-osm1529190391": {
+    "status": "ok",
+    "oneWayKm": 6.57,
+    "distanceKm": 13.1,
+    "ascentM": 1401,
+    "startElevationM": 1748,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 36.60026,
+      "lon": 30.06235
+    },
+    "offPathM": 23,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Arif",
+      "place": "village",
+      "km": 10
+    }
+  },
+  "TR-osm1493179384": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Eskipolat",
+      "place": "village",
+      "km": 4
+    }
+  },
+  "TR-osm7569990184": {
+    "status": "ok",
+    "oneWayKm": 11.59,
+    "distanceKm": 23.2,
+    "ascentM": 1367,
+    "startElevationM": 1829,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 38.00938,
+      "lon": 35.14695
+    },
+    "offPathM": 1187,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Sulucaova",
+      "place": "village",
+      "km": 0.3
+    }
+  },
+  "TR-osm2292610113": {
+    "status": "ok",
+    "oneWayKm": 0.18,
+    "distanceKm": 0.4,
+    "ascentM": 9,
+    "startElevationM": 3044,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.15357,
+      "lon": 44.18356
+    },
+    "offPathM": 184,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Sarıçimen",
+      "place": "village",
+      "km": 6.8
+    }
+  },
+  "TR-osm1348509629": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Toptaş",
+      "place": "village",
+      "km": 5.5
+    }
+  },
+  "TR-osm2214759592": {
+    "status": "ok",
+    "oneWayKm": 11.51,
+    "distanceKm": 23,
+    "ascentM": 918,
+    "startElevationM": 2554,
+    "start": {
+      "kind": "road",
+      "name": "Ardahan - Ardanuç Yolu",
+      "parking": "",
+      "lat": 41.06182,
+      "lon": 42.30752
+    },
+    "offPathM": 1058,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Geçitli",
+      "place": "village",
+      "km": 6
+    }
+  },
+  "TR-osm2197537636": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Yiğitler",
+      "place": "village",
+      "km": 5.9
+    }
+  },
+  "TR-osm295431655": {
+    "status": "ok",
+    "oneWayKm": 9.31,
+    "distanceKm": 18.6,
+    "ascentM": 1520,
+    "startElevationM": 1863,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 38.16117,
+      "lon": 34.17588
+    },
+    "offPathM": 23,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Helvadere",
+      "place": "village",
+      "km": 4.3
+    }
+  },
+  "TR-osm2632549014": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "İnciköy",
+      "place": "village",
+      "km": 5.3
+    }
+  },
+  "TR-osm1930458617": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Yukarı Cihanbey",
+      "place": "village",
+      "km": 4.4
+    }
+  },
+  "TR-osm8661700815": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Yeşilova",
+      "place": "village",
+      "km": 4
+    }
+  },
+  "TR-osm7176564678": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Yoldöndü",
+      "place": "village",
+      "km": 3
+    }
+  },
+  "TR-osm1349236462": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Dirsekkaya",
+      "place": "village",
+      "km": 5.2
+    }
+  },
+  "TR-osm1848562174": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Sarıyazı",
+      "place": "village",
+      "km": 5.8
+    }
+  },
+  "TR-osm8420053924": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Dağdibi",
+      "place": "village",
+      "km": 5.8
+    }
+  },
+  "TR-osm838795550": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Doğanyol",
+      "place": "village",
+      "km": 4
+    }
+  },
+  "TR-osm2758955522": {
+    "status": "ok",
+    "oneWayKm": 11.47,
+    "distanceKm": 22.9,
+    "ascentM": 1490,
+    "startElevationM": 1654,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 36.56235,
+      "lon": 29.629
+    },
+    "offPathM": 6,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Gömbe",
+      "place": "village",
+      "km": 3.9
+    }
+  },
+  "TR-osm2727373102": {
+    "status": "ok",
+    "oneWayKm": 10.67,
+    "distanceKm": 21.3,
+    "ascentM": 1376,
+    "startElevationM": 1983,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.8966,
+      "lon": 38.30247
+    },
+    "offPathM": 561,
+    "gapsM": 148,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kızılmezraa",
+      "place": "village",
+      "km": 0.1
+    }
+  },
+  "TR-osm8668932400": {
+    "status": "ok",
+    "oneWayKm": 5.44,
+    "distanceKm": 10.9,
+    "ascentM": 509,
+    "startElevationM": 2559,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.11784,
+      "lon": 43.51004
+    },
+    "offPathM": 641,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ոսկեհասկ",
+      "place": "village",
+      "km": 10.3
+    }
+  },
+  "TR-osm2322750896": {
+    "status": "ok",
+    "oneWayKm": 7.85,
+    "distanceKm": 15.7,
+    "ascentM": 1548,
+    "startElevationM": 2022,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 37.97268,
+      "lon": 36.89224
+    },
+    "offPathM": 1301,
+    "gapsM": 515,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Hacıbudak",
+      "place": "village",
+      "km": 4.3
+    }
+  }
+}

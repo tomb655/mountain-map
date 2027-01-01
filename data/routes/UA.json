@@ -1,0 +1,820 @@
+{
+  "_meta": {
+    "generated": "2027-01-01",
+    "method": "Cheapest route on OpenStreetMap paths (weighted for SAC grade) from the summit to the nearest road open to cars, lift station or railway station; out and back. Ascent from Copernicus DEM GLO-90 with the surveyed summit height.",
+    "attribution": "© OpenStreetMap contributors (ODbL); Copernicus DEM GLO-90 (© DLR, Airbus; EU/ESA)"
+  },
+  "UA-osm703286388": {
+    "status": "ok",
+    "oneWayKm": 3.22,
+    "distanceKm": 6.4,
+    "ascentM": 779,
+    "startElevationM": 1282,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 48.16419,
+      "lon": 24.5359
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Говерла",
+      "place": "village",
+      "km": 11.6
+    }
+  },
+  "UA-osm918903014": {
+    "status": "ok",
+    "oneWayKm": 7.7,
+    "distanceKm": 15.4,
+    "ascentM": 1208,
+    "startElevationM": 871,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 48.21107,
+      "lon": 24.47905
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Вороненка",
+      "place": "village",
+      "km": 8.3
+    }
+  },
+  "UA-osm1239733996": {
+    "status": "ok",
+    "oneWayKm": 6.91,
+    "distanceKm": 13.8,
+    "ascentM": 1200,
+    "startElevationM": 890,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 48.13433,
+      "lon": 24.63028
+    },
+    "offPathM": 10,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Бистрець",
+      "place": "village",
+      "km": 2.7
+    }
+  },
+  "UA-osm262306915": {
+    "status": "ok",
+    "oneWayKm": 8.93,
+    "distanceKm": 17.9,
+    "ascentM": 1404,
+    "startElevationM": 848,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 48.09461,
+      "lon": 24.69073
+    },
+    "offPathM": 17,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Дземброня",
+      "place": "village",
+      "km": 0.6
+    }
+  },
+  "UA-osm262307452": {
+    "status": "ok",
+    "oneWayKm": 5.04,
+    "distanceKm": 10.1,
+    "ascentM": 1068,
+    "startElevationM": 848,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 48.09461,
+      "lon": 24.69073
+    },
+    "offPathM": 4,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Дземброня",
+      "place": "village",
+      "km": 0.6
+    }
+  },
+  "UA-osm1760691696": {
+    "status": "ok",
+    "oneWayKm": 7.2,
+    "distanceKm": 14.4,
+    "ascentM": 1055,
+    "startElevationM": 848,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 48.09461,
+      "lon": 24.69073
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Дземброня",
+      "place": "village",
+      "km": 0.6
+    }
+  },
+  "UA-osm907806511": {
+    "status": "ok",
+    "oneWayKm": 9.21,
+    "distanceKm": 18.4,
+    "ascentM": 1390,
+    "startElevationM": 675,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 47.98506,
+      "lon": 24.35727
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Богдан",
+      "place": "village",
+      "km": 6.2
+    }
+  },
+  "UA-osm1761964063": {
+    "status": "ok",
+    "oneWayKm": 10.75,
+    "distanceKm": 21.5,
+    "ascentM": 1403,
+    "startElevationM": 675,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 47.98506,
+      "lon": 24.35727
+    },
+    "offPathM": 7,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Богдан",
+      "place": "village",
+      "km": 6.2
+    }
+  },
+  "UA-osm1761965354": {
+    "status": "ok",
+    "oneWayKm": 10.85,
+    "distanceKm": 21.7,
+    "ascentM": 1495,
+    "startElevationM": 451,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 47.92851,
+      "lon": 24.20975
+    },
+    "offPathM": 19,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Костилівка",
+      "place": "village",
+      "km": 7.3
+    }
+  },
+  "UA-osm1239733986": {
+    "status": "ok",
+    "oneWayKm": 5.56,
+    "distanceKm": 11.1,
+    "ascentM": 835,
+    "startElevationM": 1282,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 48.1641,
+      "lon": 24.53593
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Бистрець",
+      "place": "village",
+      "km": 10.4
+    }
+  },
+  "UA-osm26863220": {
+    "status": "ok",
+    "oneWayKm": 2.51,
+    "distanceKm": 5,
+    "ascentM": 499,
+    "startElevationM": 1400,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 48.24129,
+      "lon": 24.23979
+    },
+    "offPathM": 6,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Тростянець",
+      "place": "village",
+      "km": 8.6
+    }
+  },
+  "UA-osm2259900144": {
+    "status": "ok",
+    "oneWayKm": 4.75,
+    "distanceKm": 9.5,
+    "ascentM": 680,
+    "startElevationM": 1343,
+    "start": {
+      "kind": "lift",
+      "name": "Двокрісельний підйомник \"Вершина Карпат\"",
+      "parking": "",
+      "lat": 48.24945,
+      "lon": 24.23941
+    },
+    "offPathM": 26,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Чорна Тиса",
+      "place": "village",
+      "km": 9.3
+    }
+  },
+  "UA-osm943670018": {
+    "status": "ok",
+    "oneWayKm": 1.35,
+    "distanceKm": 2.7,
+    "ascentM": 385,
+    "startElevationM": 1343,
+    "start": {
+      "kind": "lift",
+      "name": "Двокрісельний підйомник \"Вершина Карпат\"",
+      "parking": "",
+      "lat": 48.24945,
+      "lon": 24.23941
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Чорна Тиса",
+      "place": "village",
+      "km": 9.3
+    }
+  },
+  "UA-osm703286396": {
+    "status": "ok",
+    "oneWayKm": 11.19,
+    "distanceKm": 22.4,
+    "ascentM": 1263,
+    "startElevationM": 818,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 48.58877,
+      "lon": 24.02885
+    },
+    "offPathM": 7,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Осмолода",
+      "place": "village",
+      "km": 6.9
+    }
+  },
+  "UA-osm1757327134": {
+    "status": "ok",
+    "oneWayKm": 10.8,
+    "distanceKm": 21.6,
+    "ascentM": 1498,
+    "startElevationM": 923,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 47.99834,
+      "lon": 24.53036
+    },
+    "offPathM": 17,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Луги",
+      "place": "village",
+      "km": 10
+    }
+  },
+  "UA-osm1239733960": {
+    "status": "ok",
+    "oneWayKm": 8.84,
+    "distanceKm": 17.7,
+    "ascentM": 1311,
+    "startElevationM": 718,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 48.61265,
+      "lon": 24.19414
+    },
+    "offPathM": 8,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Гриньків",
+      "place": "village",
+      "km": 10.8
+    }
+  },
+  "UA-osm1760680611": {
+    "status": "ok",
+    "oneWayKm": 8.22,
+    "distanceKm": 16.4,
+    "ascentM": 1415,
+    "startElevationM": 451,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 47.92851,
+      "lon": 24.20975
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ділове",
+      "place": "village",
+      "km": 2.8
+    }
+  },
+  "UA-osm26862965": {
+    "status": "ok",
+    "oneWayKm": 9.7,
+    "distanceKm": 19.4,
+    "ascentM": 1173,
+    "startElevationM": 826,
+    "start": {
+      "kind": "road",
+      "name": "вулиця Климпуші",
+      "parking": "",
+      "lat": 48.42926,
+      "lon": 24.21657
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Климпуші",
+      "place": "village",
+      "km": 0.6
+    }
+  },
+  "UA-osm1761078904": {
+    "status": "ok",
+    "oneWayKm": 11.28,
+    "distanceKm": 22.6,
+    "ascentM": 1150,
+    "startElevationM": 1343,
+    "start": {
+      "kind": "lift",
+      "name": "Двокрісельний підйомник \"Вершина Карпат\"",
+      "parking": "",
+      "lat": 48.24945,
+      "lon": 24.23941
+    },
+    "offPathM": 27,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Климпуші",
+      "place": "village",
+      "km": 20.4
+    }
+  },
+  "UA-osm1761123936": {
+    "status": "ok",
+    "oneWayKm": 8.44,
+    "distanceKm": 16.9,
+    "ascentM": 1047,
+    "startElevationM": 918,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 48.42644,
+      "lon": 24.1725
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Згари",
+      "place": "village",
+      "km": 2.4
+    }
+  },
+  "UA-osm1757295846": {
+    "status": "ok",
+    "oneWayKm": 8.7,
+    "distanceKm": 17.4,
+    "ascentM": 710,
+    "startElevationM": 1517,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 47.83789,
+      "lon": 24.76996
+    },
+    "offPathM": 29,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Грамотне",
+      "place": "village",
+      "km": 14.8
+    }
+  },
+  "UA-osm1022847408": {
+    "status": "ok",
+    "oneWayKm": 0.97,
+    "distanceKm": 1.9,
+    "ascentM": 53,
+    "startElevationM": 1713,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 47.75358,
+      "lon": 24.87983
+    },
+    "offPathM": 809,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Нижній Яловець",
+      "place": "village",
+      "km": 14.2
+    }
+  },
+  "UA-osm1757287782": {
+    "status": "ok",
+    "oneWayKm": 0.28,
+    "distanceKm": 0.6,
+    "ascentM": 53,
+    "startElevationM": 1670,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 47.78085,
+      "lon": 24.83994
+    },
+    "offPathM": 276,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Нижній Яловець",
+      "place": "village",
+      "km": 14.3
+    }
+  },
+  "UA-osm943552660": {
+    "status": "ok",
+    "oneWayKm": 7.6,
+    "distanceKm": 15.2,
+    "ascentM": 814,
+    "startElevationM": 1343,
+    "start": {
+      "kind": "lift",
+      "name": "Двокрісельний підйомник \"Вершина Карпат\"",
+      "parking": "",
+      "lat": 48.24945,
+      "lon": 24.23941
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Тростянець",
+      "place": "village",
+      "km": 9.5
+    }
+  },
+  "UA-osm1761069859": {
+    "status": "ok",
+    "oneWayKm": 10.69,
+    "distanceKm": 21.4,
+    "ascentM": 1036,
+    "startElevationM": 1351,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 48.3498,
+      "lon": 24.04814
+    },
+    "offPathM": 21,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Тростянець",
+      "place": "village",
+      "km": 26.2
+    }
+  },
+  "UA-osm3005389871": {
+    "status": "ok",
+    "oneWayKm": 12.42,
+    "distanceKm": 24.8,
+    "ascentM": 1803,
+    "startElevationM": 977,
+    "start": {
+      "kind": "lift",
+      "name": "Нижня станція витягу №22",
+      "parking": "",
+      "lat": 48.3755,
+      "lon": 24.41707
+    },
+    "offPathM": 1452,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Поляниця",
+      "place": "village",
+      "km": 3.5
+    }
+  },
+  "UA-osm1761096954": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Бистриця",
+      "place": "village",
+      "km": 8.6
+    }
+  },
+  "UA-osm26862972": {
+    "status": "ok",
+    "oneWayKm": 4.29,
+    "distanceKm": 8.6,
+    "ascentM": 908,
+    "startElevationM": 840,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 48.64424,
+      "lon": 23.91691
+    },
+    "offPathM": 7,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Осмолода",
+      "place": "village",
+      "km": 7.6
+    }
+  },
+  "UA-osm1762254087": {
+    "status": "ok",
+    "oneWayKm": 3.92,
+    "distanceKm": 7.8,
+    "ascentM": 717,
+    "startElevationM": 1023,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 48.57613,
+      "lon": 23.93552
+    },
+    "offPathM": 5,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Осмолода",
+      "place": "village",
+      "km": 10.3
+    }
+  },
+  "UA-osm1760843090": {
+    "status": "ok",
+    "oneWayKm": 6.61,
+    "distanceKm": 13.2,
+    "ascentM": 1164,
+    "startElevationM": 953,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 48.58621,
+      "lon": 23.95818
+    },
+    "offPathM": 5,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Осмолода",
+      "place": "village",
+      "km": 8.4
+    }
+  },
+  "UA-osm5630694035": {
+    "status": "ok",
+    "oneWayKm": 5.63,
+    "distanceKm": 11.3,
+    "ascentM": 815,
+    "startElevationM": 909,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 48.58829,
+      "lon": 23.97844
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Осмолода",
+      "place": "village",
+      "km": 7.5
+    }
+  },
+  "UA-osm1239733970": {
+    "status": "ok",
+    "oneWayKm": 7.89,
+    "distanceKm": 15.8,
+    "ascentM": 1191,
+    "startElevationM": 644,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 48.1196,
+      "lon": 24.29882
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Сітний",
+      "place": "village",
+      "km": 0.6
+    }
+  },
+  "UA-osm26862978": {
+    "status": "ok",
+    "oneWayKm": 4.74,
+    "distanceKm": 9.5,
+    "ascentM": 807,
+    "startElevationM": 917,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 48.62429,
+      "lon": 23.87748
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Свобода",
+      "place": "village",
+      "km": 9.9
+    }
+  },
+  "UA-osm1761117529": {
+    "status": "ok",
+    "oneWayKm": 6.17,
+    "distanceKm": 12.3,
+    "ascentM": 837,
+    "startElevationM": 900,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 48.31514,
+      "lon": 24.30406
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Чорна Тиса",
+      "place": "village",
+      "km": 1.8
+    }
+  },
+  "UA-osm26862985": {
+    "status": "ok",
+    "oneWayKm": 5.02,
+    "distanceKm": 10,
+    "ascentM": 838,
+    "startElevationM": 916,
+    "start": {
+      "kind": "road",
+      "name": "О-070602",
+      "parking": "",
+      "lat": 48.3989,
+      "lon": 23.78967
+    },
+    "offPathM": 10,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Німецька Мокра",
+      "place": "village",
+      "km": 4.4
+    }
+  },
+  "UA-osm1762243357": {
+    "status": "ok",
+    "oneWayKm": 4.6,
+    "distanceKm": 9.2,
+    "ascentM": 461,
+    "startElevationM": 1375,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 48.51033,
+      "lon": 23.67632
+    },
+    "offPathM": 25,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Синевир",
+      "place": "village",
+      "km": 4.5
+    }
+  }
+}

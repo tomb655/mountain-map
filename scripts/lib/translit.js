@@ -37,6 +37,13 @@ const UK = {
 };
 const UK_INITIAL = { є: "ye", ї: "yi", й: "y", ю: "yu", я: "ya" };
 
+// Armenian (BGN/PCGN, simplified): ե is ye and ո is vo at the start of a word; ու is u.
+const HY = {
+  ա: "a", բ: "b", գ: "g", դ: "d", ե: "e", զ: "z", է: "e", ը: "y", թ: "t", ժ: "zh", ի: "i", լ: "l", խ: "kh",
+  ծ: "ts", կ: "k", հ: "h", ձ: "dz", ղ: "gh", ճ: "ch", մ: "m", յ: "y", ն: "n", շ: "sh", ո: "o", չ: "ch", պ: "p",
+  ջ: "j", ռ: "r", ս: "s", վ: "v", տ: "t", ր: "r", ց: "ts", փ: "p", ք: "k", և: "ev", օ: "o", ֆ: "f",
+};
+
 // Georgian (national system of 2002, without the apostrophes that mark ejectives, as maps usually write it).
 const KA = {
   ა: "a", ბ: "b", გ: "g", დ: "d", ე: "e", ვ: "v", ზ: "z", თ: "t", ი: "i", კ: "k", ლ: "l", მ: "m", ნ: "n",
@@ -75,6 +82,19 @@ export function transliterate(name, lang) {
       for (const [g, l] of EL_PAIRS) lower = lower.split(g).join(l);
       let out = "";
       for (const ch of lower) out += EL[ch] ?? ch;
+      return capitalise(out, word);
+    });
+  }
+  if (lang && /[\u0531-\u0587]/.test(name)) {
+    name = name.replace(/[\u0531-\u0587]+/g, (word) => {
+      const lw = word.toLowerCase().split("ու").join("\u0001");
+      let out = "";
+      [...lw].forEach((ch, i) => {
+        if (ch === "\u0001") out += "u";
+        else if (i === 0 && ch === "ե") out += "ye";
+        else if (i === 0 && ch === "ո") out += "vo";
+        else out += HY[ch] ?? ch;
+      });
       return capitalise(out, word);
     });
   }
