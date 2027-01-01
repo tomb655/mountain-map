@@ -43,3 +43,25 @@ for (const f of files) {
     assert.deepEqual(problems, []);
   });
 }
+
+// Split countries (countries.json "split": true): the light file must carry what the map needs and point
+// at details files that hold every peak's full record.
+const countries = JSON.parse(readFileSync(new URL("../../data/countries.json", dir), "utf8")) as { iso: string; split?: boolean }[];
+for (const c of countries.filter((x) => x.split)) {
+  test(`${c.iso}: split files are complete`, () => {
+    const lite = JSON.parse(readFileSync(new URL(`${c.iso}.lite.json`, dir), "utf8"));
+    const chunks = new Map<number, Record<string, unknown>>();
+    const problems: string[] = [];
+    for (const m of lite) {
+      const p = (msg: string) => problems.length < 10 && problems.push(`${m.id}: ${msg}`);
+      for (const k of ["id", "name", "lat", "lon", "heightM"]) if (m[k] == null) p(`lite row has no ${k}`);
+      if (!Number.isInteger(m.detail)) {
+        p("no detail chunk number");
+        continue;
+      }
+      if (!chunks.has(m.detail)) chunks.set(m.detail, JSON.parse(readFileSync(new URL(`${c.iso}.details-${m.detail}.json`, dir), "utf8")));
+      if (!chunks.get(m.detail)![m.id]) p(`not in ${c.iso}.details-${m.detail}.json`);
+    }
+    assert.deepEqual(problems, []);
+  });
+}
