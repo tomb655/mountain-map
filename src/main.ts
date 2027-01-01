@@ -15,7 +15,7 @@ import { renderClimbs, climbsPicture, type ClimbsView } from "./climbs";
 import { tripEntries, inTrip, toggleTrip, removeFromTrip, moveInTrip, clearTrip, setTrip, entriesFor, tripHash, renderTrip, type TripEntry } from "./trip";
 import { initList, setListData, refreshList, setActive, orderedPeaks, focusNearest, showNearest } from "./list";
 import { countryFor } from "./nearme";
-import { esc, normalise, distanceKm, miniPhoto, downloadFile, ruleText } from "./util";
+import { esc, normalise, distanceKm, miniPhoto, downloadFile, ruleText, readIndex } from "./util";
 import { forecastSection, loadForecast } from "./forecast";
 import { areaOf, AREA_ORDER } from "./continents";
 import { height, distance } from "./units";
@@ -439,15 +439,20 @@ const norm = (s: string) => {
 async function ensureSearchIndex() {
   if (indexTried) return;
   indexTried = true;
-  try {
-    const res = await fetch(`${import.meta.env.BASE_URL}data/index.json`);
-    const type = res.headers.get("content-type") ?? "";
-    if (res.ok && type.includes("json")) {
-      const rows = (await res.json()) as IndexRow[];
-      if (Array.isArray(rows) && rows.length) peakIndex = rows.filter((r) => r && r.id && r.name && r.iso);
+  // The compact index (index.v2.json: columns and rows) if the data has it, else the original list of objects.
+  for (const file of ["index.v2.json", "index.json"]) {
+    try {
+      const res = await fetch(`${import.meta.env.BASE_URL}data/${file}`);
+      const type = res.headers.get("content-type") ?? "";
+      if (!res.ok || !type.includes("json")) continue;
+      const rows = readIndex(await res.json());
+      if (rows.length) {
+        peakIndex = rows;
+        return;
+      }
+    } catch {
+      /* try the next, or fall back to loaded countries */
     }
-  } catch {
-    /* no index: fall back to loaded countries */
   }
 }
 

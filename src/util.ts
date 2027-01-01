@@ -1,4 +1,4 @@
-import type { Photo, CountryConfig } from "./types";
+import type { Photo, CountryConfig, Difficulty } from "./types";
 export const esc = (s: unknown) =>
   String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
 
@@ -75,3 +75,36 @@ export function ruleText(cfg: Pick<CountryConfig, "minHeightFt" | "minHeightM" |
 
 /** Checked by the site owner: marked "Looks right" in review mode (checkedOn), or verified content. */
 export const isChecked = (m: { checkedOn?: string; contentSource?: string }) => !!m.checkedOn || m.contentSource === "verified";
+
+/**
+ * Search index rows from either format: the original array of objects, or the compact one,
+ * {v: 2, cols: [...], rows: [[...]], regions?: [...]} where a region may be an index into regions and
+ * "thumb" a photo thumbnail URL.
+ */
+export function readIndex(data: unknown): { id: string; name: string; iso: string; heightM: number; region?: string; heightFt?: number; difficulty?: Difficulty | null; photo?: { url: string; thumb: string } }[] {
+  type Row = ReturnType<typeof readIndex>[number];
+  const ok = (r: Partial<Row> | null | undefined): r is Row => !!(r && r.id && r.name && r.iso);
+  if (Array.isArray(data)) return data.filter(ok);
+  const d = data as { v?: number; cols?: string[]; rows?: unknown[][]; regions?: string[] } | null;
+  if (!d || d.v !== 2 || !Array.isArray(d.cols) || !Array.isArray(d.rows)) return [];
+  const at = (k: string) => d.cols!.indexOf(k);
+  const [iId, iName, iRegion, iIso, iH, iFt, iDiff, iThumb] = ["id", "name", "region", "iso", "heightM", "heightFt", "difficulty", "thumb"].map(at);
+  const out: Row[] = [];
+  for (const r of d.rows) {
+    if (!Array.isArray(r)) continue;
+    const region = iRegion >= 0 ? r[iRegion] : null;
+    const thumb = iThumb >= 0 ? (r[iThumb] as string | null) : null;
+    const row = {
+      id: r[iId] as string,
+      name: r[iName] as string,
+      iso: r[iIso] as string,
+      heightM: r[iH] as number,
+      region: typeof region === "number" ? d.regions?.[region] : ((region as string | null) ?? undefined),
+      heightFt: iFt >= 0 ? ((r[iFt] as number | null) ?? undefined) : undefined,
+      difficulty: iDiff >= 0 ? ((r[iDiff] as Difficulty | null) ?? undefined) : undefined,
+      photo: thumb ? { url: thumb, thumb } : undefined,
+    };
+    if (ok(row)) out.push(row);
+  }
+  return out;
+}
