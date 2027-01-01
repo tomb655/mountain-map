@@ -96,13 +96,23 @@ Third batch (branch `claude/next-round`):
 - [x] The peak list is one Tab stop with arrow-key movement (it was one stop per peak)
 - [x] World view fits the countries with data, beside the card
 
+Fourth batch (branch `claude/round-four`):
+
+- [x] CI (`.github/workflows/ci.yml`): build, unit and data-contract tests, and browser tests on every PR and push to main
+- [x] Browser tests with Playwright (`npm run test:e2e`, `tests/e2e/`), including offline and screen-reader names
+- [x] Markers out of the Tab order; Enter on the map jumps to the nearest peak in the list
+- [x] Printable route card
+- [x] Split country data supported (`split: true`: `<ISO>.lite.json` plus `<ISO>.details-<n>.json`); waiting on the data build
+- [x] Offline and installable (`public/sw.js`, manifest, icons)
+- [x] Screen-reader names reviewed from the accessibility tree and cleaned up
+
 Still to do:
 
-- [ ] Listen through with a real screen reader (VoiceOver/NVDA). Names, roles and focus order are checked by script, not by ear
-- [ ] Browser tests (open a country, filter, open a peak, share a link): needs Playwright, a large dev dependency, so ask first
-- [ ] Markers in a sensible keyboard order (Leaflet tabs through them in DOM order); the list is the keyboard route for now
-- [ ] Split large country files into a light map file plus per-peak details (Italy is 7.2 MB, Austria 6.4 MB); needs the data build
-- [ ] Offline use for the open country; elevation profiles (needs route geometry); photos
+- [ ] A listen-through with a real screen reader. The names are checked from the accessibility tree, but VoiceOver itself couldn't be driven here
+- [ ] Publishing: the repo is private, and GitHub Pages needs a public repo or a paid plan. Decide on a host
+- [ ] Switch big countries to split files once the data build writes them (no front-end change needed)
+- [ ] A QR code on the printed card (needs a small QR encoder)
+- [ ] Elevation profiles (needs route geometry); photos
 
 ## Requests for the data build
 
@@ -113,7 +123,9 @@ Still to do:
 
 ## Notes for whoever picks this up
 
-- `window.mountainMap` exposes `map`, `enterCountry`, `backToWorld` and `markerById` for automated checks.
+- `window.mountainMap` exposes `map`, `enterCountry`, `backToWorld`, `markerById` and `configByIso` for automated checks.
+- Tests: `npm test` (unit and data contract, Node's own runner) and `npm run test:e2e` (Playwright; first run `npx playwright install chromium`).
+- The service worker only registers in the built site. After changing `public/sw.js`, bump its `VERSION` so old caches are cleared.
 - localStorage keys: `mountain-map-filters-v1`, `mountain-map-list-v1`, `mountain-map-units-v1`, `mountain-map-climbed-v1`, `mountain-map-climbed-filter-v1`, `mountain-map-countries-hidden-v1`.
 - The climbed filter is deliberately kept out of the URL: it's personal, so a shared link shouldn't depend on the sharer's list.
 - A shared link's filters apply without being saved, so opening someone's link doesn't overwrite your own saved filters until you change one.
