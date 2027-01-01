@@ -9,6 +9,8 @@ import { peakIcon, DIFFICULTY_LABEL, DIFFICULTY_NAME } from "./icons";
 import { initFilters, passes, setCountry, resetFilters, closeFilters, toParams, fromParams } from "./filters";
 import { openPanel, closePanel, setOnUserClose } from "./panel";
 import { parseHash, buildHash, type Route } from "./router";
+import { initList, setListData, refreshList, setActive } from "./list";
+import { esc, normalise } from "./util";
 
 const configs = countryConfigs as CountryConfig[];
 const configByIso = new Map(configs.map((c) => [c.iso, c]));
@@ -99,7 +101,7 @@ async function loadCountries() {
           if (!hasData(iso)) {
             L.popup({ className: "coming-soon" })
               .setLatLng(e.latlng)
-              .setContent(`<strong>${escapeHtml(name)}</strong><br>Coming soon: no mountain data for this country yet.`)
+              .setContent(`<strong>${esc(name)}</strong><br>Coming soon: no mountain data for this country yet.`)
               .openOn(map);
             return;
           }
@@ -144,6 +146,7 @@ async function enterCountry(iso: string, bounds?: L.LatLngBounds | null, opts: {
   if (opts.fit !== false && b) map.fitBounds(b, { padding: [20, 20] });
   setCountry(list);
   renderMarkers(list);
+  setListData(list);
   if (!map.hasLayer(clusterLayer)) map.addLayer(clusterLayer);
   document.body.classList.add("in-country");
   const cfg = configByIso.get(iso)!;
@@ -186,6 +189,7 @@ backBtn.addEventListener("click", backToWorld);
 
 initFilters(() => {
   if (currentIso) renderMarkers(mountainsByIso.get(currentIso) ?? []);
+  refreshList();
   syncUrl("replace");
 });
 
@@ -207,8 +211,6 @@ async function ensureSearchIndex() {
   }
 }
 
-const normalise = (s: string) =>
-  s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9 ]/g, " ").replace(/\s+/g, " ").trim();
 
 function updateResults() {
   const q = normalise(searchInput.value);
@@ -227,12 +229,12 @@ function updateResults() {
     })
     .slice(0, 12);
   if (!hits.length) {
-    results.innerHTML = `<li class="empty">No mountains match “${escapeHtml(searchInput.value)}”</li>`;
+    results.innerHTML = `<li class="empty">No mountains match “${esc(searchInput.value)}”</li>`;
   }
   for (const { m, iso } of hits) {
     const li = document.createElement("li");
     li.setAttribute("role", "option");
-    li.innerHTML = `<span class="dot ${m.difficulty ?? "none"}"></span><span class="name">${escapeHtml(m.name)}</span><span class="meta">${m.heightM} m</span>`;
+    li.innerHTML = `<span class="dot ${m.difficulty ?? "none"}"></span><span class="name">${esc(m.name)}</span><span class="meta">${m.heightM} m</span>`;
     li.addEventListener("mousedown", (e) => {
       e.preventDefault();
       void selectMountain(m, iso);
@@ -265,9 +267,21 @@ function focusPeak(m: Mountain) {
   showPeak(m, { push: false });
 }
 
+initList({
+  onSelect: (m) => {
+    focusPeak(m);
+    syncUrl("push");
+  },
+  getBounds: () => (currentIso ? map.getBounds() : null),
+});
+map.on("moveend", () => {
+  if (currentIso) refreshList();
+});
+
 // ---------- Peak panel + URL ----------
 function showPeak(m: Mountain, opts: { push?: boolean } = {}) {
   currentPeak = m;
+  setActive(m.id);
   openPanel(m, attributionFor(m.id));
   updateTitle();
   if (opts.push !== false) syncUrl("push");
@@ -276,6 +290,7 @@ function showPeak(m: Mountain, opts: { push?: boolean } = {}) {
 function hidePeak(opts: { sync?: boolean } = {}) {
   if (!currentPeak) return closePanel();
   currentPeak = null;
+  setActive(null);
   closePanel();
   updateTitle();
   if (opts.sync !== false) syncUrl("push");
@@ -349,6 +364,10 @@ document.addEventListener("keydown", (e) => {
   if (e.key === "Escape" && document.activeElement !== searchInput) hidePeak();
 });
 
+// The list sits under the toolbar, whose height changes as it wraps.
+const toolbar = document.getElementById("toolbar")!;
+new ResizeObserver(() => document.documentElement.style.setProperty("--toolbar-h", `${toolbar.offsetHeight}px`)).observe(toolbar);
+
 // ---------- Legend + status ----------
 const statusEl = document.getElementById("status")!;
 function setStatus(text: string) {
@@ -359,9 +378,6 @@ document.getElementById("legend")!.innerHTML =
   DIFFICULTIES.map((d) => `<span class="item" title="${DIFFICULTY_LABEL[d]}"><span class="swatch ${d}"></span>${DIFFICULTY_NAME[d]}</span>`).join("") +
   `<span class="item est-item" title="Pale, dashed peaks have no written route: difficulty and route are estimated from map data"><span class="swatch est"></span>Estimated</span>`;
 
-function escapeHtml(s: string) {
-  return s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
-}
 
 // Expose a tiny hook for automated checks.
 (window as unknown as { mountainMap: unknown }).mountainMap = { map, enterCountry, backToWorld, markerById };

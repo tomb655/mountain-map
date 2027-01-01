@@ -1,5 +1,6 @@
 import type { Mountain } from "./types";
 import { DIFFICULTY_LABEL, DIFFICULTY_NAME, GEAR_NAME } from "./icons";
+import { esc } from "./util";
 
 const panel = document.getElementById("panel") as HTMLElement;
 const body = document.getElementById("panel-body") as HTMLElement;
@@ -10,8 +11,6 @@ export function setOnUserClose(cb: () => void) {
 }
 document.getElementById("panel-close")!.addEventListener("click", () => onUserClose());
 
-const esc = (s: unknown) =>
-  String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
 
 const NOT_DRAFTED = `<span class="missing">Not drafted yet</span>`;
 const UNKNOWN = `<span class="missing">Unknown</span>`;

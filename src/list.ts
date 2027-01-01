@@ -1,0 +1,169 @@
+// Peak list: the current country's peaks that pass the filters, sortable, with a text filter and an
+// "only what's on the map" option. Its order also drives previous/next in the detail panel.
+import type L from "leaflet";
+import { DIFFICULTIES, type Mountain } from "./types";
+import { DIFFICULTY_NAME } from "./icons";
+import { passes } from "./filters";
+import { esc, normalise } from "./util";
+
+type SortKey = "height" | "name" | "prominence" | "difficulty";
+const SORTS: Record<SortKey, { label: string; cmp: (a: Mountain, b: Mountain) => number }> = {
+  height: { label: "Height", cmp: (a, b) => b.heightM - a.heightM },
+  name: { label: "Name", cmp: (a, b) => a.name.localeCompare(b.name) },
+  prominence: { label: "Prominence", cmp: (a, b) => (b.prominenceM ?? -1) - (a.prominenceM ?? -1) || b.heightM - a.heightM },
+  difficulty: {
+    label: "Difficulty",
+    cmp: (a, b) => rank(a) - rank(b) || b.heightM - a.heightM,
+  },
+};
+const rank = (m: Mountain) => (m.difficulty ? DIFFICULTIES.indexOf(m.difficulty) : DIFFICULTIES.length);
+
+const STORE_KEY = "mountain-map-list-v1";
+interface Prefs {
+  open: boolean;
+  sort: SortKey;
+  inView: boolean;
+}
+const prefs: Prefs = { open: false, sort: "height", inView: false };
+try {
+  Object.assign(prefs, JSON.parse(localStorage.getItem(STORE_KEY) ?? "{}"));
+  if (!(prefs.sort in SORTS)) prefs.sort = "height";
+} catch {
+  /* ignore */
+}
+const save = () => {
+  try {
+    localStorage.setItem(STORE_KEY, JSON.stringify(prefs));
+  } catch {
+    /* private mode */
+  }
+};
+
+const toggleBtn = document.getElementById("list-btn") as HTMLButtonElement;
+const box = document.getElementById("list") as HTMLElement;
+const q = document.getElementById("list-q") as HTMLInputElement;
+const sortSel = document.getElementById("list-sort") as HTMLSelectElement;
+const inViewCb = document.getElementById("list-inview") as HTMLInputElement;
+const countEl = document.getElementById("list-count") as HTMLElement;
+const ul = document.getElementById("list-items") as HTMLUListElement;
+
+let all: Mountain[] = [];
+let shown: Mountain[] = [];
+let byId = new Map<string, Mountain>();
+let activeId: string | null = null;
+let getBounds: () => L.LatLngBounds | null = () => null;
+let onSelect: (m: Mountain) => void = () => undefined;
+let extraRow: (m: Mountain) => string = () => "";
+
+export function initList(opts: {
+  onSelect: (m: Mountain) => void;
+  getBounds: () => L.LatLngBounds | null;
+  /** Extra HTML at the end of each row (e.g. a climbed tick). */
+  extraRow?: (m: Mountain) => string;
+}) {
+  onSelect = opts.onSelect;
+  getBounds = opts.getBounds;
+  if (opts.extraRow) extraRow = opts.extraRow;
+  sortSel.innerHTML = (Object.keys(SORTS) as SortKey[])
+    .map((k) => `<option value="${k}"${k === prefs.sort ? " selected" : ""}>${SORTS[k].label}</option>`)
+    .join("");
+  inViewCb.checked = prefs.inView;
+  setOpen(prefs.open);
+  toggleBtn.addEventListener("click", () => setOpen(!prefs.open, true));
+  document.getElementById("list-close")!.addEventListener("click", () => setOpen(false, true));
+  q.addEventListener("input", refreshList);
+  sortSel.addEventListener("change", () => {
+    prefs.sort = sortSel.value as SortKey;
+    save();
+    refreshList();
+  });
+  inViewCb.addEventListener("change", () => {
+    prefs.inView = inViewCb.checked;
+    save();
+    refreshList();
+  });
+  ul.addEventListener("click", (e) => {
+    const b = (e.target as HTMLElement).closest<HTMLButtonElement>("button[data-id]");
+    const m = b && byId.get(b.dataset.id!);
+    if (m) onSelect(m);
+  });
+  // Arrow keys move between rows.
+  ul.addEventListener("keydown", (e) => {
+    if (e.key !== "ArrowDown" && e.key !== "ArrowUp") return;
+    const buttons = [...ul.querySelectorAll<HTMLButtonElement>("button[data-id]")];
+    const i = buttons.indexOf(document.activeElement as HTMLButtonElement);
+    const next = buttons[i + (e.key === "ArrowDown" ? 1 : -1)];
+    if (next) {
+      e.preventDefault();
+      next.focus();
+    }
+  });
+}
+
+function setOpen(open: boolean, remember = false) {
+  prefs.open = open;
+  if (remember) save();
+  box.hidden = !open;
+  toggleBtn.setAttribute("aria-expanded", String(open));
+  document.body.classList.toggle("list-open", open);
+  if (open) refreshList();
+}
+
+export function setListData(list: Mountain[]) {
+  all = list;
+  byId = new Map(list.map((m) => [m.id, m]));
+  q.value = "";
+  refreshList();
+}
+
+/** The filtered, sorted peaks (ignoring "on the map" and the text box); used for previous/next. */
+export function orderedPeaks(): Mountain[] {
+  return all.filter(passes).sort(SORTS[prefs.sort].cmp);
+}
+
+export function refreshList() {
+  if (box.hidden) return;
+  const text = normalise(q.value);
+  const bounds = prefs.inView ? getBounds() : null;
+  const base = orderedPeaks();
+  shown = base.filter(
+    (m) =>
+      (!text || normalise(`${m.name} ${m.region}`).includes(text)) && (!bounds || bounds.contains([m.lat, m.lon])),
+  );
+  countEl.textContent =
+    shown.length === base.length ? `${base.length.toLocaleString("en-GB")} peaks` : `${shown.length.toLocaleString("en-GB")} of ${base.length.toLocaleString("en-GB")} peaks`;
+  if (!shown.length) {
+    ul.innerHTML = `<li class="empty">${
+      !base.length
+        ? "No peaks match the filters. Loosen them to see more."
+        : prefs.inView && !text
+          ? "No peaks in this part of the map. Zoom out or untick “On the map only”."
+          : "No peaks match that name."
+    }</li>`;
+    return;
+  }
+  ul.innerHTML = shown
+    .map((m) => {
+      const d = m.difficulty ?? "none";
+      const est = m.contentSource === "generated" || m.contentSource === "none";
+      return (
+        `<li><button type="button" data-id="${esc(m.id)}"${m.id === activeId ? ' aria-current="true"' : ""}>` +
+        `<span class="swatch ${d}${est ? " est-swatch" : ""}" title="${m.difficulty ? DIFFICULTY_NAME[m.difficulty] : "Not rated"}"></span>` +
+        `<span class="nm"><span class="name">${esc(m.name)}</span><span class="rg">${esc(m.region)}</span></span>` +
+        extraRow(m) +
+        `<span class="ht">${m.heightM.toLocaleString("en-GB")} m</span></button></li>`
+      );
+    })
+    .join("");
+}
+
+export function setActive(id: string | null) {
+  activeId = id;
+  ul.querySelector('[aria-current="true"]')?.removeAttribute("aria-current");
+  if (!id) return;
+  const b = ul.querySelector<HTMLButtonElement>(`button[data-id="${CSS.escape(id)}"]`);
+  if (b) {
+    b.setAttribute("aria-current", "true");
+    b.scrollIntoView({ block: "nearest" });
+  }
+}
