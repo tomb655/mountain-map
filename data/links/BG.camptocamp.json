@@ -1,0 +1,345 @@
+{
+ "_meta": {
+  "source": "Camptocamp.org (CC BY-SA)",
+  "generated": "2027-01-01"
+ },
+ "BG-osm274078231": {
+  "waypoint": 42054,
+  "url": "https://www.camptocamp.org/waypoints/42054",
+  "matchedBy": "name",
+  "offsetM": 84,
+  "routes": [
+   {
+    "id": 51527,
+    "title": "Voie normale",
+    "titlePrefix": "Musala",
+    "lang": "fr",
+    "activities": [
+     "skitouring",
+     "hiking"
+    ],
+    "hiking": "T1",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 900,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "BG-osm274078063": {
+  "waypoint": 38351,
+  "url": "https://www.camptocamp.org/waypoints/38351",
+  "matchedBy": "name",
+  "offsetM": 2,
+  "routes": [
+   {
+    "id": 465361,
+    "title": "Traversée N-S par la crête du Pirin",
+    "titlePrefix": "Vihren (Вихрен)",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1250,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 465353,
+    "title": "Col de Predel (Предел) → Melnik (Мелник)",
+    "titlePrefix": "Traversée du Pirin",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "4"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 263108,
+    "title": "Face S (voie normale)",
+    "titlePrefix": "Vihren (Вихрен)",
+    "lang": "fr",
+    "activities": [
+     "skitouring",
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1400,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "BG-osm298782423": {
+  "waypoint": 465399,
+  "url": "https://www.camptocamp.org/waypoints/465399",
+  "matchedBy": "name",
+  "offsetM": 515,
+  "routes": [
+   {
+    "id": 465361,
+    "title": "Traversée N-S par la crête du Pirin",
+    "titlePrefix": "Vihren (Вихрен)",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1250,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "BG-osm274078333": {
+  "waypoint": 38352,
+  "url": "https://www.camptocamp.org/waypoints/38352",
+  "matchedBy": "name",
+  "offsetM": 77,
+  "routes": [
+   {
+    "id": 279392,
+    "title": "Razlog >> Dobrinichte",
+    "titlePrefix": "Traversée du Pirin",
+    "lang": "fr",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "6"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 46537,
+    "title": "depuis Bezbog",
+    "titlePrefix": "Polezhan",
+    "lang": "fr",
+    "activities": [
+     "skitouring",
+     "hiking"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 700,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 45405,
+    "title": "Refuge du Lac Tevno >> Dobrinichte",
+    "titlePrefix": "Polezhan",
+    "lang": "fr",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1200,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "BG-osm274078291": {
+  "waypoint": 38348,
+  "url": "https://www.camptocamp.org/waypoints/38348",
+  "matchedBy": "name",
+  "offsetM": 174,
+  "routes": [
+   {
+    "id": 263015,
+    "title": "Traversée de Rilski Ezera à Malyovitsa",
+    "titlePrefix": "Malyovitsa",
+    "lang": "fr",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1250,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 46533,
+    "title": "depuis Malyovitsa",
+    "titlePrefix": "Malyovitsa",
+    "lang": "fr",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1000,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "BG-osm3723248125": {
+  "waypoint": 262926,
+  "url": "https://www.camptocamp.org/waypoints/262926",
+  "matchedBy": "position",
+  "offsetM": 68,
+  "routes": [
+   {
+    "id": 456396,
+    "title": "depuis Malyovitsa ",
+    "titlePrefix": "Tour des 7 Lacs",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "4"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 262937,
+    "title": "Versant NE",
+    "titlePrefix": "Otovitshki Vrah",
+    "lang": "fr",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1150,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "BG-osm274078245": {
+  "waypoint": 1090099,
+  "url": "https://www.camptocamp.org/waypoints/1090099",
+  "matchedBy": "name",
+  "offsetM": 1423,
+  "routes": []
+ },
+ "BG-osm599351772": {
+  "waypoint": 1090098,
+  "url": "https://www.camptocamp.org/waypoints/1090098",
+  "matchedBy": "name",
+  "offsetM": 77,
+  "routes": [
+   {
+    "id": 1090101,
+    "title": "par le refuge du Belmeken (voie normale)",
+    "titlePrefix": "Belmeken",
+    "lang": "fr",
+    "activities": [
+     "hiking",
+     "snowshoeing",
+     "mountain_biking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1600,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 1090100,
+    "title": "Versant N depuis Gurgulitsa (Kostenetz)",
+    "titlePrefix": "Belmeken",
+    "lang": "fr",
+    "activities": [
+     "hiking",
+     "snowshoeing",
+     "mountain_biking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1600,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "BG-osm10550666926": {
+  "waypoint": 42053,
+  "url": "https://www.camptocamp.org/waypoints/42053",
+  "matchedBy": "name",
+  "offsetM": 18,
+  "routes": [
+   {
+    "id": 51526,
+    "title": "Depuis le monastère de Rila",
+    "titlePrefix": "Varla / Върла",
+    "lang": "fr",
+    "activities": [
+     "skitouring",
+     "hiking"
+    ],
+    "hiking": "T1",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1453,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "BG-osm1969931435": {
+  "waypoint": 1002124,
+  "url": "https://www.camptocamp.org/waypoints/1002124",
+  "matchedBy": "position",
+  "offsetM": 31,
+  "routes": []
+ }
+}

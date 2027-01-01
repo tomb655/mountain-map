@@ -1,0 +1,16 @@
+{
+  "_comment": "OSM peaks have no curated hill page, so the source page is the OSM node. AEMET publishes mountain forecasts for the Pyrenees and Sierra Nevada.",
+  "sourcePage": {
+    "label": "OpenStreetMap peak",
+    "urlTemplate": "https://www.openstreetmap.org/node/{osmNodeId}"
+  },
+  "weatherAreas": {
+    "aemet": {
+      "label": "AEMET mountain forecast",
+      "url": "https://www.aemet.es/en/eltiempo/prediccion/montana"
+    }
+  },
+  "weatherDefault": [
+    "aemet"
+  ]
+}

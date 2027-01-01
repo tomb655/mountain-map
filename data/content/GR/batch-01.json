@@ -1,0 +1,177 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "sections": "Famous Greek peaks (Olympus, Pindus, Peloponnese, Crete): standard routes from general guidebook knowledge"
+  },
+  "GR-osm354099249": {
+    "difficulty": "serious",
+    "difficultyReason": "Marked path to Refuge A then the exposed 'Kakoskala' scramble (grade I-II) to the summit; helmets recommended.",
+    "summary": "Mytikas is the highest summit of Mount Olympus and of Greece, the mythical home of the gods.",
+    "normalRoute": {
+      "start": "Prionia (road end above Litochoro), via Refuge A (Spilios Agapitos)",
+      "parking": "Prionia",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2 days (refuge night)",
+      "description": "From Prionia climb the E4 path through forest to Refuge A, then up to Skala and the Kakoskala gully, an exposed scramble on loose rock to the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October; the refuges are staffed mid-May to October.",
+    "hazards": [
+      "Exposed scrambling and stonefall in the Kakoskala",
+      "Afternoon storms",
+      "Crowds in summer"
+    ],
+    "nearestTown": "Litochoro",
+    "gearExtra": {
+      "summer": [
+        "Helmet"
+      ]
+    }
+  },
+  "GR-osm26864716": {
+    "difficulty": "moderate",
+    "difficultyReason": "Long marked trail (T2) from Agia Paraskevi (Samarina side) via the Drakolimni lake.",
+    "summary": "Smolikas is the second-highest mountain in Greece, in the northern Pindus, with the Drakolimni 'dragon lake' below its summit.",
+    "normalRoute": {
+      "start": "Agia Paraskevi (Kerasovo), or Samarina",
+      "parking": "Agia Paraskevi",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "7-8",
+      "description": "From Agia Paraskevi climb through beech and pine forest to the Smolikas refuge and the Drakolimni, then up the open ridge to the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October.",
+    "hazards": [
+      "Long day",
+      "Storms on open ground"
+    ],
+    "nearestTown": "Konitsa"
+  },
+  "GR-osm305712711": {
+    "difficulty": "moderate",
+    "difficultyReason": "Marked path (T2) from the Astraka refuge above Papigo; the Drakolimni of Tymfi lies on the way.",
+    "summary": "Gamila is the highest summit of Tymfi, above the Vikos gorge and the Zagori villages.",
+    "normalRoute": {
+      "start": "Mikro Papigo, via the Astraka refuge",
+      "parking": "Mikro Papigo",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2 days (refuge night), or a long day",
+      "description": "From Mikro Papigo climb to the Astraka refuge, cross the Lakka Tsoumani to the Drakolimni lake, and climb the ridge to Gamila."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October.",
+    "hazards": [
+      "Long ascent from Papigo",
+      "Karst terrain in fog"
+    ],
+    "nearestTown": "Papigo"
+  },
+  "GR-osm26863232": {
+    "difficulty": "moderate",
+    "difficultyReason": "Long marked path (E4, T2) from the Nida plateau.",
+    "summary": "Psiloritis (Mount Ida) is the highest mountain of Crete, where legend says Zeus was born.",
+    "normalRoute": {
+      "start": "Nida plateau (road from Anogia)",
+      "parking": "Nida plateau",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-7",
+      "description": "From the Nida plateau follow the E4 path up the rocky slopes past the Kolita col to the summit chapel."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "May to October; very hot in midsummer, with little water.",
+    "hazards": [
+      "Heat and no water",
+      "Strong winds"
+    ],
+    "nearestTown": "Anogia"
+  },
+  "GR-osm26863541": {
+    "difficulty": "moderate",
+    "difficultyReason": "Marked paths (T2) from the Parnassos ski area; Delphi lies below.",
+    "summary": "Liakoura is the highest summit of Mount Parnassus, above Delphi and Arachova.",
+    "normalRoute": {
+      "start": "Parnassos ski centre (Fterolakka or Kelaria)",
+      "parking": "Kelaria ski area",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "4-5",
+      "description": "From the ski area climb the open slopes to the summit ridge."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "May to October.",
+    "hazards": [
+      "Fog and wind"
+    ],
+    "nearestTown": "Arachova"
+  },
+  "GR-osm26864359": {
+    "difficulty": "moderate",
+    "difficultyReason": "Marked path (T2) from the Taygetos refuge; the summit has a chapel and dramatic views over the Peloponnese.",
+    "summary": "Profitis Ilias is the highest summit of Taygetos, the long ridge above Sparta and Kalamata.",
+    "normalRoute": {
+      "start": "Taygetos refuge (Vardhounia), via forest roads from Sparta",
+      "parking": "Taygetos refuge",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "3-4 from the refuge",
+      "description": "From the Taygetos refuge climb the steep path to the summit chapel."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "May to October.",
+    "hazards": [
+      "Heat",
+      "Steep path"
+    ],
+    "nearestTown": "Sparta"
+  }
+}

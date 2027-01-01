@@ -87,8 +87,8 @@
     "normalRoute": {
       "start": "Cairngorm ski centre (Coire Cas car park)",
       "parking": "Coire Cas car park, Cairngorm Mountain (charge)",
-      "distanceKm": 14,
-      "ascentM": 620,
+      "distanceKm": 16,
+      "ascentM": 740,
       "typicalHours": "6-8",
       "description": "Climb the path up the Fiacaill a' Choire Chais ridge or skirt the rim of Coire an t-Sneachda onto the plateau. Head south past Lochan Buidhe and climb the gentle stony slopes to the summit and its view indicator. Return the same way."
     },
@@ -146,7 +146,7 @@
       "distanceKm",
       "ascentM"
     ],
-    "estimateBasis": "Shortest mapped route from a lift station lift station, out and back",
+    "estimateBasis": "Shortest mapped route from Coire Cas Car Park, out and back",
     "gearNeeded": []
   },
   {
@@ -394,8 +394,8 @@
     "normalRoute": {
       "start": "Cairngorm ski centre (Coire Cas car park)",
       "parking": "Coire Cas car park, Cairngorm Mountain (charge)",
-      "distanceKm": 1.5,
-      "ascentM": 110,
+      "distanceKm": 6.8,
+      "ascentM": 610,
       "typicalHours": "3-4",
       "description": "Follow the path up the Fiacaill a' Choire Chais (Windy Ridge) to the Ptarmigan top station area, then climb the stony path to the summit. Return the same way, or continue round the northern corries."
     },
@@ -453,7 +453,7 @@
       "distanceKm",
       "ascentM"
     ],
-    "estimateBasis": "Shortest mapped route from a lift station lift station, out and back",
+    "estimateBasis": "Shortest mapped route from Coire Cas Car Park, out and back",
     "gearNeeded": []
   },
   {
@@ -471,8 +471,8 @@
     "normalRoute": {
       "start": "Nevis Range gondola, Torlundy (or Glen Nevis via Steall)",
       "parking": "Nevis Range car park",
-      "distanceKm": 5.7,
-      "ascentM": 320,
+      "distanceKm": 16,
+      "ascentM": 1420,
       "typicalHours": "5-7 (with Aonach Mor, using the gondola)",
       "description": "From the top gondola station, climb the ski area to Aonach Mor's summit plateau, then follow its edge south to the bealach and up to Aonach Beag. Return the same way."
     },
@@ -529,7 +529,7 @@
       "distanceKm",
       "ascentM"
     ],
-    "estimateBasis": "Shortest mapped route from a lift station lift station, out and back",
+    "estimateBasis": "Shortest mapped route from Nevis Range Car Park, out and back",
     "gearNeeded": []
   },
   {
@@ -547,8 +547,8 @@
     "normalRoute": {
       "start": "North Face car park, Torlundy",
       "parking": "Forestry 'North Face' car park at Torlundy",
-      "distanceKm": 7.2,
-      "ascentM": 790,
+      "distanceKm": 13,
+      "ascentM": 1180,
       "typicalHours": "9-11 (with Ben Nevis)",
       "description": "Walk up the Allt a' Mhuilinn path, then climb east onto Carn Beag Dearg and follow the ridge over Carn Dearg Meadhonach to Carn Mor Dearg. Cross the CMD Arete to Ben Nevis and descend the Mountain Track to Glen Nevis."
     },
@@ -606,7 +606,7 @@
       "distanceKm",
       "ascentM"
     ],
-    "estimateBasis": "Shortest mapped route from a lift station lift station, out and back",
+    "estimateBasis": "Shortest mapped route from North Face Car Park, out and back",
     "gearNeeded": []
   },
   {
@@ -624,8 +624,8 @@
     "normalRoute": {
       "start": "Nevis Range gondola, Torlundy",
       "parking": "Nevis Range car park",
-      "distanceKm": 2.1,
-      "ascentM": 40,
+      "distanceKm": 12,
+      "ascentM": 1140,
       "typicalHours": "3-4 (from the gondola)",
       "description": "Take the gondola, then walk up beside the ski tows and onto the summit plateau. Follow the plateau south to the cairn. Return the same way."
     },
@@ -682,7 +682,7 @@
       "distanceKm",
       "ascentM"
     ],
-    "estimateBasis": "Shortest mapped route from a lift station lift station, out and back",
+    "estimateBasis": "Shortest mapped route from Nevis Range Car Park, out and back",
     "gearNeeded": []
   },
   {
@@ -849,8 +849,8 @@
     "normalRoute": {
       "start": "Cairngorm ski centre (Coire Cas car park)",
       "parking": "Coire Cas car park, Cairngorm Mountain (charge)",
-      "distanceKm": 16,
-      "ascentM": 1100,
+      "distanceKm": 19,
+      "ascentM": 1400,
       "typicalHours": "8-10",
       "description": "Cross the plateau and descend Coire Raibeirt to the head of Loch Avon. Cross the outflow (difficult in spate) and climb to Loch Etchachan, then north-east to the summit tor. Return the same way."
     },
@@ -908,7 +908,7 @@
       "distanceKm",
       "ascentM"
     ],
-    "estimateBasis": "Shortest mapped route from a lift station lift station, out and back",
+    "estimateBasis": "Shortest mapped route from Coire Cas Car Park, out and back",
     "gearNeeded": []
   },
   {
@@ -1389,8 +1389,8 @@
     "normalRoute": {
       "start": "Linn of Dee, Braemar",
       "parking": "Linn of Dee car park (National Trust for Scotland)",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 26,
+      "ascentM": 910,
       "typicalHours": "9-11 (with Monadh Mor, bike helps)",
       "description": "Cycle or walk west to White Bridge and up the Dee to Glen Geusachan. Climb Beinn Bhrotain's south-east slopes, cross to Monadh Mor and return the same way."
     },
@@ -1444,6 +1444,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Linn of Dee, out and back",
     "gearNeeded": []
   },
   {
@@ -1461,8 +1466,8 @@
     "normalRoute": {
       "start": "Linn of Dee, Braemar",
       "parking": "Linn of Dee car park (National Trust for Scotland)",
-      "distanceKm": 17,
-      "ascentM": 1130,
+      "distanceKm": 21,
+      "ascentM": 810,
       "typicalHours": "7-9 (bike to Derry Lodge helps)",
       "description": "Walk or cycle to Derry Lodge, then climb the path up Carn Crom's ridge and on over boulders to the summit. Return the same way or continue to Ben Macdui."
     },
@@ -1518,7 +1523,7 @@
       "distanceKm",
       "ascentM"
     ],
-    "estimateBasis": "Shortest mapped route from a lift station lift station, out and back",
+    "estimateBasis": "Shortest mapped route from Linn of Dee, out and back",
     "gearNeeded": []
   },
   {
@@ -1613,8 +1618,8 @@
     "normalRoute": {
       "start": "Loch Mullardoch dam, Glen Cannich",
       "parking": "Car park at the Loch Mullardoch dam",
-      "distanceKm": 51,
-      "ascentM": 2730,
+      "distanceKm": null,
+      "ascentM": null,
       "typicalHours": "6-7 (alone), 11-13 (round of four)",
       "description": "Follow the north shore of the loch, then climb the path up the Allt Mullardoch and onto Sgurr na Lapaich's east ridge. Return the same way, or continue west to An Riabhachan and An Socach."
     },
@@ -1668,11 +1673,6 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
-    "estimated": [
-      "distanceKm",
-      "ascentM"
-    ],
-    "estimateBasis": "Shortest mapped route from the road end near Tomich, out and back",
     "gearNeeded": []
   },
   {
@@ -1845,8 +1845,8 @@
     "normalRoute": {
       "start": "Dalwhinnie (or Corrour station)",
       "parking": "Parking near Dalwhinnie station",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 36,
+      "ascentM": 1200,
       "typicalHours": "10-12 (less with a bike to Loch Pattack)",
       "description": "Walk or cycle the track along Loch Ericht to Loch Pattack, then continue to the Culra area. Climb the Long Leachas ridge onto the plateau and walk to the summit, then descend via the Bealach Breabag or over Beinn Bheoil. Many people split the trip with a night out."
     },
@@ -1901,6 +1901,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from B846, near Dalwhinnie, out and back",
     "gearNeeded": []
   },
   {
@@ -2221,8 +2226,8 @@
     "normalRoute": {
       "start": "Loch Mullardoch dam, Glen Cannich",
       "parking": "Car park at the Loch Mullardoch dam",
-      "distanceKm": 44,
-      "ascentM": 2050,
+      "distanceKm": null,
+      "ascentM": null,
       "typicalHours": "11-13 (round of four)",
       "description": "From Sgurr na Lapaich descend to the bealach and walk along the broad ridge to An Riabhachan. Continue west to An Socach."
     },
@@ -2276,11 +2281,6 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
-    "estimated": [
-      "distanceKm",
-      "ascentM"
-    ],
-    "estimateBasis": "Shortest mapped route from the road end near Tomich, out and back",
     "gearNeeded": []
   },
   {
@@ -2981,8 +2981,8 @@
     "normalRoute": {
       "start": "Linn of Dee, Braemar",
       "parking": "Linn of Dee car park (National Trust for Scotland)",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 31,
+      "ascentM": 1230,
       "typicalHours": "9-11 (with Beinn Bhrotain)",
       "description": "From Beinn Bhrotain descend north to the bealach and climb the broad slopes to Monadh Mor's plateau, then walk to the summit."
     },
@@ -3035,6 +3035,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Linn of Dee, out and back",
     "gearNeeded": []
   },
   {
@@ -3280,8 +3285,8 @@
     "normalRoute": {
       "start": "Loch a' Bhraoin, A832",
       "parking": "Parking at the start of the Loch a' Bhraoin track on the A832",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 28,
+      "ascentM": 1010,
       "typicalHours": "8-10 (with neighbours)",
       "description": "Follow the track to Loch a' Bhraoin, then climb onto Meall a' Chrasgaidh and continue over Carn na Criche to Sgurr Mor. Many add Beinn Liath Mhor Fannaich and Meall Gorm, returning the same way."
     },
@@ -3335,6 +3340,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Achnasheen, out and back",
     "gearNeeded": []
   },
   {
@@ -3352,8 +3362,8 @@
     "normalRoute": {
       "start": "Glencoe Mountain Resort (White Corries), off the A82",
       "parking": "Glencoe Mountain Resort car park",
-      "distanceKm": 4.5,
-      "ascentM": 430,
+      "distanceKm": 6.2,
+      "ascentM": 730,
       "typicalHours": "4-5",
       "description": "Walk up beside the ski tows (or take the chairlift when running) and climb the upper slopes to the summit. Return the same way, or continue to Creise."
     },
@@ -3411,7 +3421,7 @@
       "distanceKm",
       "ascentM"
     ],
-    "estimateBasis": "Shortest mapped route from a lift station lift station, out and back",
+    "estimateBasis": "Shortest mapped route from the road end near Kinlochleven, out and back",
     "gearNeeded": []
   },
   {
@@ -3725,8 +3735,8 @@
     "normalRoute": {
       "start": "Glencoe Mountain Resort (White Corries)",
       "parking": "Glencoe Mountain Resort car park",
-      "distanceKm": 8.5,
-      "ascentM": 780,
+      "distanceKm": 10,
+      "ascentM": 1080,
       "typicalHours": "6-7 (with Meall a' Bhuiridh)",
       "description": "Climb Meall a' Bhuiridh, then descend its rocky west ridge to the bealach and climb to Clach Leathad. Follow the ridge north to Creise. Return the same way."
     },
@@ -3784,7 +3794,7 @@
       "distanceKm",
       "ascentM"
     ],
-    "estimateBasis": "Shortest mapped route from a lift station lift station, out and back",
+    "estimateBasis": "Shortest mapped route from the road end near Kinlochleven, out and back",
     "gearNeeded": []
   },
   {
@@ -4487,8 +4497,8 @@
     "normalRoute": {
       "start": "Linn of Dee, Braemar",
       "parking": "Linn of Dee car park (National Trust for Scotland)",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 28,
+      "ascentM": 1440,
       "typicalHours": "8-9 (with Beinn Bhreac)",
       "description": "Walk to Derry Lodge and up Glen Derry, then climb the west slopes of Beinn a' Chaorainn. Walk south over the Moine Bhealaidh to Beinn Bhreac and descend back to Derry Lodge."
     },
@@ -4541,6 +4551,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Coire Cas Car Park, out and back",
     "gearNeeded": []
   },
   {
@@ -5401,8 +5416,8 @@
     "normalRoute": {
       "start": "Llanberis (Llanberis Path) or Pen-y-Pass",
       "parking": "Llanberis car parks, or Pen-y-Pass (pre-book; Sherpa'r Wyddfa bus from Nant Peris or Llanberis)",
-      "distanceKm": 2,
-      "ascentM": 160,
+      "distanceKm": 8,
+      "ascentM": 1000,
       "typicalHours": "5-7 (with Snowdon)",
       "description": "Climb the Llanberis Path to Bwlch Glas, where the trig point of Crib y Ddysgl is a short walk north-east on rocky ground. Continue to Snowdon's summit, or reach it the other way along the Crib Goch ridge, which is a serious scramble."
     },
@@ -5459,7 +5474,7 @@
       "distanceKm",
       "ascentM"
     ],
-    "estimateBasis": "Shortest mapped route from Y Copa railway station, out and back",
+    "estimateBasis": "Shortest mapped route from A4086, near Nant Peris, out and back",
     "gearNeeded": []
   },
   {
@@ -7699,8 +7714,8 @@
     "normalRoute": {
       "start": "Dalwhinnie (via Loch Pattack)",
       "parking": "Parking near Dalwhinnie station",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 35,
+      "ascentM": 1260,
       "typicalHours": "10-12 (group of four)",
       "description": "From Geal-charn's plateau, follow the ridge north-east to Carn Dearg, then descend east towards Culra and the Loch Pattack track."
     },
@@ -7754,6 +7769,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Dalwhinnie, out and back",
     "gearNeeded": []
   },
   {
@@ -7925,8 +7945,8 @@
     "normalRoute": {
       "start": "Dalrigh, south of Tyndrum",
       "parking": "Dalrigh car park off the A82",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 16,
+      "ascentM": 1140,
       "typicalHours": "7-9 (with Beinn Dubhchraig)",
       "description": "Cross the railway and climb through the old pinewood of Coille Coire Chuilc on a boggy path to Beinn Dubhchraig. Descend west to the bealach above Loch Oss and climb the ridge to Ben Oss, then return over or around Beinn Dubhchraig."
     },
@@ -7980,6 +8000,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Tyndrum, out and back",
     "gearNeeded": []
   },
   {
@@ -7997,8 +8022,8 @@
     "normalRoute": {
       "start": "Invervar, Glen Lyon",
       "parking": "Small car park at Invervar",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 9,
+      "ascentM": 820,
       "typicalHours": "7-9 (whole horseshoe)",
       "description": "Follow the path up the Invervar Burn and climb steeply west up grassy slopes to the summit. Continue east along the ridge to the rest of the group."
     },
@@ -8051,6 +8076,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from C448, near Feàrnan, out and back",
     "gearNeeded": []
   },
   {
@@ -8988,8 +9018,8 @@
     "normalRoute": {
       "start": "Corrie Hallie (A832), via Shenavall",
       "parking": "Corrie Hallie lay-by on the A832",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 23,
+      "ascentM": 1110,
       "typicalHours": "Two days, or 13-16 hours for the Fisherfield round",
       "description": "From Sgurr Ban descend south to the bealach and climb the steep, stony slopes to the summit. Continue west to Beinn Tarsuinn."
     },
@@ -9042,6 +9072,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Kinlochewe, out and back",
     "gearNeeded": []
   },
   {
@@ -9368,8 +9403,8 @@
     "normalRoute": {
       "start": "Drumochter Pass, A9 (lay-by near the Allt Coire Dhomhain)",
       "parking": "Lay-by on the A9 at Drumochter",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 16,
+      "ascentM": 780,
       "typicalHours": "6-8 (round of four)",
       "description": "Follow the track up Coire Dhomhain, climb Sgairneach Mhor, then follow the broad ridge west and north along a fence line to Beinn Udlamain, A' Mharconaich and Geal-charn. Descend to Balsporran Cottages and walk back."
     },
@@ -9424,6 +9459,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Layby 84, out and back",
     "gearNeeded": []
   },
   {
@@ -9594,8 +9634,8 @@
     "normalRoute": {
       "start": "Old Bridge of Tilt, Blair Atholl",
       "parking": "Car park at Old Bridge of Tilt",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 17,
+      "ascentM": 640,
       "typicalHours": "7-9 (less with a bike)",
       "description": "Follow estate tracks through Glen Banvie and up the Allt Slanaidh to the Allt Scheicheachan bothy area, then climb the track and path onto the summit ridge. Return the same way."
     },
@@ -9649,6 +9689,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Blair Atholl, out and back",
     "gearNeeded": []
   },
   {
@@ -9818,8 +9863,8 @@
     "normalRoute": {
       "start": "Linn of Dee, Braemar",
       "parking": "Linn of Dee car park (National Trust for Scotland)",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 37,
+      "ascentM": 670,
       "typicalHours": "9-11 (with Carn an Fhidhleir, bike recommended)",
       "description": "Cycle or walk the track west to White Bridge and up Glen Geldie. Climb An Sgarsoch's grassy slopes, cross the bealach to Carn an Fhidhleir and return to the Geldie track."
     },
@@ -9873,6 +9918,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Linn of Dee, out and back",
     "gearNeeded": []
   },
   {
@@ -9966,8 +10016,8 @@
     "normalRoute": {
       "start": "Craig, A890 in Glen Carron",
       "parking": "Car park at Craig on the A890",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 27,
+      "ascentM": 1310,
       "typicalHours": "8-10",
       "description": "Walk or cycle the track to Glenuaig Lodge, then climb onto Carn nam Fiaclan and along the plateau rim to the summit. Return the same way."
     },
@@ -10022,6 +10072,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Achnashellach forest, out and back",
     "gearNeeded": []
   },
   {
@@ -10650,8 +10705,8 @@
     "normalRoute": {
       "start": "Lawers village",
       "parking": "Small parking area near Lawers on the A827",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 8.8,
+      "ascentM": 810,
       "typicalHours": "6-7 (with Meall Garbh)",
       "description": "Climb the path beside the Lawers Burn, then turn east up the grassy slopes to the summit. Continue west to Meall Garbh or return the same way."
     },
@@ -10704,6 +10759,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Walkers Car Park, out and back",
     "gearNeeded": []
   },
   {
@@ -10874,8 +10934,8 @@
     "normalRoute": {
       "start": "Craig, A890 in Glen Carron",
       "parking": "Car park at Craig on the A890",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 21,
+      "ascentM": 1160,
       "typicalHours": "7-9 (with Sgurr a' Chaorachain)",
       "description": "From the Allt a' Chonais track, climb to the Bealach Bhearnais and follow the ridge east to Sgurr Choinnich."
     },
@@ -10928,6 +10988,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Achnashellach forest, out and back",
     "gearNeeded": []
   },
   {
@@ -11097,8 +11162,8 @@
     "normalRoute": {
       "start": "Inchnadamph, A837",
       "parking": "Car park at Inchnadamph",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 16,
+      "ascentM": 1090,
       "typicalHours": "7-9 (with Conival)",
       "description": "From Conival follow the rough, bouldery ridge east to Ben More Assynt. Return the same way."
     },
@@ -11152,6 +11217,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Achfary, out and back",
     "gearNeeded": []
   },
   {
@@ -11397,8 +11467,8 @@
     "normalRoute": {
       "start": "A82 in Glen Falloch, south of Crianlarich",
       "parking": "Lay-by on the A82 near the bridge over the River Falloch (Derrydaroch track)",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 11,
+      "ascentM": 830,
       "typicalHours": "6-8 (with Beinn a' Chroin)",
       "description": "Walk the track up Glen Falloch and climb onto Sron Gharbh, then follow the long ridge of Twistin Hill to the summit. Continue to Beinn a' Chroin over a rocky bealach, or return the same way."
     },
@@ -11451,6 +11521,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Crianlarich, out and back",
     "gearNeeded": []
   },
   {
@@ -11923,8 +11998,8 @@
     "normalRoute": {
       "start": "Loch Mullardoch dam, Glen Cannich",
       "parking": "Car park at the Loch Mullardoch dam",
-      "distanceKm": 56,
-      "ascentM": 3230,
+      "distanceKm": null,
+      "ascentM": null,
       "typicalHours": "5-6 (alone)",
       "description": "Follow the north shore of the loch, then climb north up the slopes to the summit. Continue west to Sgurr na Lapaich or return the same way."
     },
@@ -11977,11 +12052,6 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
-    "estimated": [
-      "distanceKm",
-      "ascentM"
-    ],
-    "estimateBasis": "Shortest mapped route from the road end near Tomich, out and back",
     "gearNeeded": []
   },
   {
@@ -12075,8 +12145,8 @@
     "normalRoute": {
       "start": "Glen Brittle campsite / Coire Lagan path",
       "parking": "Glen Brittle campsite area",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 9,
+      "ascentM": 1030,
       "typicalHours": "6-8",
       "description": "Follow the path into Coire Lagan to the lochan, then climb the Great Stone Chute, a long, steep gully of loose stones and rock, to the ridge. A short, exposed scramble leads to the tiny summit. Return the same way, taking great care on the chute."
     },
@@ -12134,6 +12204,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Carbost, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -12153,8 +12228,8 @@
     "normalRoute": {
       "start": "Drumochter Pass, A9",
       "parking": "Lay-by on the A9 at Drumochter",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 11,
+      "ascentM": 620,
       "typicalHours": "3-4 (alone)",
       "description": "Walk up the track into Coire Dhomhain and climb the grassy slopes north-west to the summit. Continue to Beinn Udlamain or return the same way."
     },
@@ -12208,6 +12283,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Layby 79, out and back",
     "gearNeeded": []
   },
   {
@@ -12301,8 +12381,8 @@
     "normalRoute": {
       "start": "Corrie Hallie (A832), via Shenavall",
       "parking": "Corrie Hallie lay-by on the A832",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 25,
+      "ascentM": 1380,
       "typicalHours": "Two days, or 13-16 hours for the Fisherfield round",
       "description": "From the bealach south of Beinn a' Chlaidheimh, climb the slabby quartzite slopes to Sgurr Ban's summit. Continue south to Mullach Coire Mhic Fhearchair."
     },
@@ -12355,6 +12435,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Kinlochewe, out and back",
     "gearNeeded": []
   },
   {
@@ -12449,8 +12534,8 @@
     "normalRoute": {
       "start": "Inchnadamph, A837",
       "parking": "Car park at Inchnadamph",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 12,
+      "ascentM": 880,
       "typicalHours": "7-9 (with Ben More Assynt)",
       "description": "Follow the track and path up Gleann Dubh towards the bealach between Conival and Beinn an Fhurain, then climb the rough quartzite ridge to Conival. Continue east to Ben More Assynt and return the same way."
     },
@@ -12504,6 +12589,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Achfary, out and back",
     "gearNeeded": []
   },
   {
@@ -12521,8 +12611,8 @@
     "normalRoute": {
       "start": "Craig, A890 in Glen Carron",
       "parking": "Car park at Craig on the A890",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 33,
+      "ascentM": 1530,
       "typicalHours": "10-12 (with Bidein a' Choire Sheasgaich)",
       "description": "Follow the track up the Allt a' Chonais to the Bealach Bhearnais and past Bearneas bothy. Climb Bidein a' Choire Sheasgaich, then continue east to Lurg Mhor and return."
     },
@@ -12576,6 +12666,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Strathcarron, out and back",
     "gearNeeded": []
   },
   {
@@ -12670,8 +12765,8 @@
     "normalRoute": {
       "start": "Glen Brittle (Memorial Hut / campsite area)",
       "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 7.6,
+      "ascentM": 1000,
       "typicalHours": "6-8",
       "description": "Climb the west ridge of Sgurr Dearg from Glen Brittle over steepening rocky ground to the top of Sgurr Dearg. The In Pinn is climbed by its long, exposed east ridge (graded Moderate), and the usual descent is an abseil down the short west side. Return by the same ridge."
     },
@@ -12730,6 +12825,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Carbost, out and back",
     "gearNeeded": [
       "helmet",
       "rope"
@@ -12898,8 +12998,8 @@
     "normalRoute": {
       "start": "Drumsallie, A830 near the head of Loch Eil",
       "parking": "Lay-by near Drumsallie on the A830",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 21,
+      "ascentM": 1280,
       "typicalHours": "7-9",
       "description": "Walk or cycle up the track in Gleann Fionnlighe, then climb the very steep south ridge to the south top and follow the ridge north to the summit. Return the same way."
     },
@@ -12952,6 +13052,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Druim na Saille Road, near Glenfinnan, out and back",
     "gearNeeded": []
   },
   {
@@ -13351,8 +13456,8 @@
     "normalRoute": {
       "start": "Incheril, near Kinlochewe",
       "parking": "Incheril car park",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 18,
+      "ascentM": 1100,
       "typicalHours": "8-9",
       "description": "Follow the path along the Kinlochewe River to the head of Loch Maree, cross the Abhainn an Fhasaigh by the bridge and climb to Coire na Sleaghaich. Climb to the bealach and up the south ridge to the summit, then traverse to Sgurr an Tuill Bhain and return through the corrie."
     },
@@ -13406,6 +13511,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Kinlochewe, out and back",
     "gearNeeded": []
   },
   {
@@ -13651,8 +13761,8 @@
     "normalRoute": {
       "start": "Dalrigh, south of Tyndrum",
       "parking": "Dalrigh car park off the A82",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 12,
+      "ascentM": 800,
       "typicalHours": "5-6 (alone)",
       "description": "Cross the railway and follow the path up the Allt Coire Dubhchraig through the pinewood. Climb the open slopes of the corrie to the summit ridge. Return the same way, or continue to Ben Oss."
     },
@@ -13706,6 +13816,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Tyndrum, out and back",
     "gearNeeded": []
   },
   {
@@ -14099,8 +14214,8 @@
     "normalRoute": {
       "start": "Glenshee ski centre, Cairnwell pass (A93)",
       "parking": "Glenshee ski centre car park",
-      "distanceKm": 7.4,
-      "ascentM": 260,
+      "distanceKm": 8.8,
+      "ascentM": 420,
       "typicalHours": "4-6 (with The Cairnwell)",
       "description": "Climb The Cairnwell beside the ski tows, then follow the broad ridge south-west and west to Carn a' Gheoidh. Return the same way."
     },
@@ -14158,7 +14273,7 @@
       "distanceKm",
       "ascentM"
     ],
-    "estimateBasis": "Shortest mapped route from Cairnwell Upper lift station, out and back",
+    "estimateBasis": "Shortest mapped route from Glenshee Ski Centre Small Car Park, out and back",
     "gearNeeded": []
   },
   {
@@ -14479,8 +14594,8 @@
     "normalRoute": {
       "start": "Balsporran Cottages, A9",
       "parking": "Parking near Balsporran Cottages",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 8.5,
+      "ascentM": 550,
       "typicalHours": "4-5 (with Geal-charn)",
       "description": "Cross the railway at Balsporran and climb to the bealach between Geal-charn and A' Mharconaich, then climb south-west to the summit."
     },
@@ -14534,6 +14649,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Layby 84, out and back",
     "gearNeeded": []
   },
   {
@@ -14551,8 +14671,8 @@
     "normalRoute": {
       "start": "Ardvorlich, south Loch Earn road (via Ben Vorlich)",
       "parking": "Roadside parking near the Ardvorlich estate entrance",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 12,
+      "ascentM": 900,
       "typicalHours": "6-8",
       "description": "Climb Ben Vorlich, then descend south-west along a fence line to the bealach. Either scramble up the buttress directly or take the path that traverses right (north-west) and climbs a stony gully to the ridge, then walk to the summit. Return over the bealach and contour back, or reclimb Ben Vorlich."
     },
@@ -14607,6 +14727,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from A84, near Strathyre, out and back",
     "gearNeeded": []
   },
   {
@@ -14624,8 +14749,8 @@
     "normalRoute": {
       "start": "Glen Brittle youth hostel area",
       "parking": "Parking near the Glen Brittle youth hostel",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 9.4,
+      "ascentM": 960,
       "typicalHours": "7-9",
       "description": "Climb into Coire a' Ghreadaidh and up to An Dorus, a gap in the ridge, then scramble south along the exposed ridge to the summit. Many combine it with Sgurr a' Mhadaidh from An Dorus. Return the same way."
     },
@@ -14683,6 +14808,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Carbost, out and back",
     "gearNeeded": [
       "helmet",
       "rope"
@@ -14787,8 +14917,8 @@
     "normalRoute": {
       "start": "Invervar, Glen Lyon",
       "parking": "Small car park at Invervar",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 14,
+      "ascentM": 1140,
       "typicalHours": "7-9 (whole horseshoe)",
       "description": "From Carn Gorm, follow the broad ridge north-east along a line of fence posts to the summit of Meall Garbh, then continue east to Carn Mairg."
     },
@@ -14841,6 +14971,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from C448, near Feàrnan, out and back",
     "gearNeeded": []
   },
   {
@@ -14858,8 +14993,8 @@
     "normalRoute": {
       "start": "Sligachan",
       "parking": "Sligachan car park (by the hotel and bridge)",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 12,
+      "ascentM": 980,
       "typicalHours": "7-8",
       "description": "Follow the path across the moor towards Coire Riabhach, then climb the stony path into Coire nan Allt Geala. Scramble up the south-east ridge, which becomes narrow and exposed near the top, to the small summit. Return the same way."
     },
@@ -14917,6 +15052,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from A863, near Sconser, out and back",
     "gearNeeded": [
       "helmet",
       "rope"
@@ -14937,8 +15077,8 @@
     "normalRoute": {
       "start": "Dhiseig, Loch na Keal (B8035)",
       "parking": "Roadside parking near Dhiseig on the B8035",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 8.8,
+      "ascentM": 950,
       "typicalHours": "5-6",
       "description": "Follow the path up beside the Abhainn Dhiseig and climb the west ridge on a well-trodden path over stony ground to the summit. Return the same way, or descend via the A' Chioch ridge (easy scrambling)."
     },
@@ -14993,6 +15133,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Pennyghael, out and back",
     "gearNeeded": []
   },
   {
@@ -15083,8 +15228,8 @@
     "normalRoute": {
       "start": "Glen Brittle youth hostel area",
       "parking": "Parking near the Glen Brittle youth hostel",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 7.4,
+      "ascentM": 950,
       "typicalHours": "6-7",
       "description": "Climb into Coir' an Eich and up the scree and rocky slopes onto the west ridge, then follow it to the summit. Return the same way."
     },
@@ -15140,6 +15285,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Carbost, out and back",
     "gearNeeded": []
   },
   {
@@ -15157,8 +15307,8 @@
     "normalRoute": {
       "start": "Wasdale Head",
       "parking": "National Trust car park at Wasdale Head",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 6.4,
+      "ascentM": 900,
       "typicalHours": "5-7",
       "description": "Climb the steep path from Wasdale Head up Green How to the summit, a walking route. From Mickledore, walkers should avoid Broad Stand and use the Foxes Tarn path (steep, loose gully) instead."
     },
@@ -15212,6 +15362,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Lake Head Car Park, out and back",
     "gearNeeded": []
   },
   {
@@ -15380,8 +15535,8 @@
     "normalRoute": {
       "start": "Glenfinnan",
       "parking": "Glenfinnan visitor centre car park (charge)",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 18,
+      "ascentM": 1020,
       "typicalHours": "7-9 (horseshoe)",
       "description": "Follow the track under the viaduct to Corryhully bothy, then climb the long ridge of Druim Coire a' Bheithe to Sgurr Thuilm. Traverse the rough ridge west to Sgurr nan Coireachan and descend its south ridge."
     },
@@ -15434,6 +15589,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Glenfinnan, out and back",
     "gearNeeded": []
   },
   {
@@ -15906,8 +16066,8 @@
     "normalRoute": {
       "start": "Sligachan",
       "parking": "Sligachan car park",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 11,
+      "ascentM": 890,
       "typicalHours": "6-7",
       "description": "Follow the path up the Allt Dearg Mor and into Fionn Choire, then climb the scree to the Bealach nan Lice. Follow the ridge west to the summit. Return the same way."
     },
@@ -15963,6 +16123,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Fairy Pools Parking, out and back",
     "gearNeeded": []
   },
   {
@@ -16056,8 +16221,8 @@
     "normalRoute": {
       "start": "Glenshee ski centre, or Auchallater (Glen Callater) near Braemar",
       "parking": "Glenshee ski centre car park, or Auchallater car park",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 18,
+      "ascentM": 730,
       "typicalHours": "6-8 (with neighbours)",
       "description": "From Tom Buidhe, cross the plateau north to Tolmount. From Glen Callater, follow Jock's Road towards the plateau and climb to the summit."
     },
@@ -16112,6 +16277,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Clova, out and back",
     "gearNeeded": []
   },
   {
@@ -16358,8 +16528,8 @@
     "normalRoute": {
       "start": "Glenfinnan",
       "parking": "Glenfinnan visitor centre car park (charge)",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 18,
+      "ascentM": 1070,
       "typicalHours": "7-9 (horseshoe)",
       "description": "Reached along the rough ridge from Sgurr Thuilm, or directly by the steep south ridge from Corryhully. Descend the south ridge to the glen."
     },
@@ -16413,6 +16583,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Glenfinnan, out and back",
     "gearNeeded": []
   },
   {
@@ -16430,8 +16605,8 @@
     "normalRoute": {
       "start": "Corrour station",
       "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 20,
+      "ascentM": 990,
       "typicalHours": "6-7 (with Carn Dearg)",
       "description": "Climb Carn Dearg from the Road to the Isles path, then follow the ridge north-east over the Mam Ban bealach to Sgor Gaibhre. Descend to Loch Ossian."
     },
@@ -16485,6 +16660,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from The Road to the Isles, near Bridge of Orchy, out and back",
     "gearNeeded": []
   },
   {
@@ -16502,8 +16682,8 @@
     "normalRoute": {
       "start": "Loch Droma, A835 (or with Sgurr Mor)",
       "parking": "Lay-by near Loch Droma on the A835",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 16,
+      "ascentM": 820,
       "typicalHours": "7-9 (with Sgurr Mor)",
       "description": "Follow the hydro track from Loch Droma, then climb the slopes to Beinn Liath Mhor Fannaich and continue to Sgurr Mor."
     },
@@ -16556,6 +16736,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from A835, near Garve, out and back",
     "gearNeeded": []
   },
   {
@@ -16727,8 +16912,8 @@
     "normalRoute": {
       "start": "Loch Glascarnoch, A835 (west end)",
       "parking": "Lay-by on the A835 near the west end of Loch Glascarnoch",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 18,
+      "ascentM": 810,
       "typicalHours": "5-6",
       "description": "Cross the boggy ground north, ford the river, and climb the broad slopes to the summit ridge. Return the same way."
     },
@@ -16782,6 +16967,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Garve, out and back",
     "gearNeeded": []
   },
   {
@@ -16959,8 +17149,8 @@
     "normalRoute": {
       "start": "Cuaich, A9 south of Dalwhinnie",
       "parking": "Lay-by on the A9 near Cuaich",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 14,
+      "ascentM": 610,
       "typicalHours": "4-5",
       "description": "Follow the aqueduct track to Loch Cuaich, then a path up the steep west slopes to the summit cairn. Return the same way."
     },
@@ -17014,6 +17204,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Layby 94, out and back",
     "gearNeeded": []
   },
   {
@@ -17031,8 +17226,8 @@
     "normalRoute": {
       "start": "Swirls car park, Thirlmere (A591)",
       "parking": "Swirls car park (United Utilities, charge) on the A591",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 7.1,
+      "ascentM": 750,
       "typicalHours": "4-5",
       "description": "Climb the steep, pitched path from Swirls up Helvellyn Lower Man's flank to the summit plateau. Return the same way. From Glenridding, the Striding Edge and Swirral Edge horseshoe is a serious exposed scramble."
     },
@@ -17087,6 +17282,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Swirls Car Park, out and back",
     "gearNeeded": []
   },
   {
@@ -17257,8 +17457,8 @@
     "normalRoute": {
       "start": "Glen Brittle campsite / Coire Lagan path",
       "parking": "Glen Brittle campsite area",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 9,
+      "ascentM": 960,
       "typicalHours": "7-9",
       "description": "Climb from Coire Lagan to the Bealach Mhic Choinnich via the loose An Stac screes, then traverse Collie's Ledge across the west face and scramble to the summit. Return the same way, or continue along the ridge."
     },
@@ -17316,6 +17516,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Carbost, out and back",
     "gearNeeded": [
       "helmet",
       "rope"
@@ -17336,8 +17541,8 @@
     "normalRoute": {
       "start": "Glen Doll, head of Glen Clova",
       "parking": "Glen Doll car park (charge)",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 9.8,
+      "ascentM": 770,
       "typicalHours": "5-7 (with Mayar)",
       "description": "Climb through the forest by the Kilbo path to the bealach, then turn east to Driesh. Continue west to Mayar and descend through Corrie Fee."
     },
@@ -17390,6 +17595,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Clova, out and back",
     "gearNeeded": []
   },
   {
@@ -17635,8 +17845,8 @@
     "normalRoute": {
       "start": "Glen Banchor, near Newtonmore",
       "parking": "Car park at the end of the Glen Banchor road",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 19,
+      "ascentM": 660,
       "typicalHours": "7-8 (three Munros)",
       "description": "Walk up Glen Banchor and the Allt Fionndrigh, climb onto Carn Dearg's ridge and follow it to the summit. Cross the plateau to Carn Sgulain and A' Chailleach, then descend to Glen Banchor."
     },
@@ -17689,6 +17899,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Glenbanchor Road, near Newtonmore, out and back",
     "gearNeeded": []
   },
   {
@@ -17935,8 +18150,8 @@
     "normalRoute": {
       "start": "Craig, A890 in Glen Carron",
       "parking": "Car park at Craig on the A890",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 29,
+      "ascentM": 1390,
       "typicalHours": "10-12 (with Lurg Mhor)",
       "description": "From Bearneas bothy climb over Beinn Tharsuinn to the bealach, then climb the north ridge, using hands on a steep rocky step, to the summit."
     },
@@ -17990,6 +18205,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Strathcarron, out and back",
     "gearNeeded": []
   },
   {
@@ -18158,8 +18378,8 @@
     "normalRoute": {
       "start": "Glen Brittle campsite",
       "parking": "Glen Brittle campsite area",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 13,
+      "ascentM": 1040,
       "typicalHours": "8-10",
       "description": "Climb into Coir' a' Ghrunnda over the slabs, reach the main ridge near Sgurr Dubh an Da Bheinn and scramble east along the side ridge to Sgurr Dubh Mor. Return the same way."
     },
@@ -18217,6 +18437,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Carbost, out and back",
     "gearNeeded": [
       "helmet",
       "rope"
@@ -18313,8 +18538,8 @@
     "normalRoute": {
       "start": "Inveruglas (Loch Sloy road) or Ardlui",
       "parking": "Inveruglas visitor centre car park",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 7.3,
+      "ascentM": 800,
       "typicalHours": "5-6",
       "description": "From the Loch Sloy road, climb the steep slopes of the south-east ridge onto the summit ridge and follow it north to the trig point and summit. Return the same way."
     },
@@ -18368,6 +18593,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Succoth, out and back",
     "gearNeeded": []
   },
   {
@@ -18461,8 +18691,8 @@
     "normalRoute": {
       "start": "A82 in Glen Falloch (via An Caisteal)",
       "parking": "Lay-by on the A82 near the bridge over the River Falloch",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 14,
+      "ascentM": 780,
       "typicalHours": "6-8 (with An Caisteal)",
       "description": "From An Caisteal descend to the bealach and climb the rocky west end of the ridge, using hands in places. Follow the undulating ridge east to the summit cairn, then descend north towards the Allt Coire Earb and back down Glen Falloch."
     },
@@ -18516,6 +18746,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Crianlarich, out and back",
     "gearNeeded": []
   },
   {
@@ -18533,8 +18768,8 @@
     "normalRoute": {
       "start": "Corrour station",
       "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 14,
+      "ascentM": 570,
       "typicalHours": "6-7 (with Sgor Gaibhre)",
       "description": "Follow the Road to the Isles path east from Corrour, then climb the grassy south-west ridge to the summit. Continue to Sgor Gaibhre."
     },
@@ -18587,6 +18822,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from The Road to the Isles, near Bridge of Orchy, out and back",
     "gearNeeded": []
   },
   {
@@ -18604,8 +18844,8 @@
     "normalRoute": {
       "start": "A9 near Balsporran / Drumochter (old quarry track)",
       "parking": "Lay-by on the A9 near the quarry track",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 13,
+      "ascentM": 580,
       "typicalHours": "5-6 (with A' Bhuidheanach Bheag)",
       "description": "Climb the quarry track onto the plateau, then follow the broad ridge north to Carn na Caim. Return south across the plateau to A' Bhuidheanach Bheag."
     },
@@ -18660,6 +18900,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Layby 87, out and back",
     "gearNeeded": []
   },
   {
@@ -18677,8 +18922,8 @@
     "normalRoute": {
       "start": "Invermark, head of Glen Esk",
       "parking": "Invermark car park",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 17,
+      "ascentM": 680,
       "typicalHours": "5-6",
       "description": "Follow the track past Loch Lee and the Queen's Well, then climb the Mounth Road path towards the pass and branch off to the summit. Return the same way."
     },
@@ -18732,6 +18977,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Invermark, out and back",
     "gearNeeded": []
   },
   {
@@ -18902,8 +19152,8 @@
     "normalRoute": {
       "start": "Kilfinnan, near Laggan Locks",
       "parking": "Parking near Kilfinnan",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 16,
+      "ascentM": 970,
       "typicalHours": "6-7 (with Meall na Teanga)",
       "description": "Follow the Great Glen Way forest track, then climb the stalkers' path up Glen Cia-aig's side to the bealach between the two hills. Climb north to Sron a' Choire Ghairbh and south to Meall na Teanga."
     },
@@ -18956,6 +19206,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Invergarry, out and back",
     "gearNeeded": []
   },
   {
@@ -18973,8 +19228,8 @@
     "normalRoute": {
       "start": "A9 near Drumochter (old quarry track)",
       "parking": "Lay-by on the A9 near the quarry track",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 13,
+      "ascentM": 680,
       "typicalHours": "5-6 (with Carn na Caim)",
       "description": "Climb the quarry track onto the plateau and head south over peat hags and a fence line to the summit trig point."
     },
@@ -19029,6 +19284,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Layby 87, out and back",
     "gearNeeded": []
   },
   {
@@ -19046,8 +19306,8 @@
     "normalRoute": {
       "start": "Seathwaite (Borrowdale) or Wasdale Head",
       "parking": "Roadside parking at Seathwaite, Borrowdale",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 8.8,
+      "ascentM": 970,
       "typicalHours": "6-8",
       "description": "Reached from the main path between Esk Hause and Scafell Pike; leave the path at Broad Crag col and cross boulders to the summit."
     },
@@ -19100,6 +19360,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Lake Head Car Park, out and back",
     "gearNeeded": []
   },
   {
@@ -19117,8 +19382,8 @@
     "normalRoute": {
       "start": "Corrour station",
       "parking": "",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 9.4,
+      "ascentM": 540,
       "typicalHours": "4-5",
       "description": "Walk the track towards Loch Ossian, then climb the broad south-west slopes to the summit ridge. Return the same way in time for the train."
     },
@@ -19172,6 +19437,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Roybridge, out and back",
     "gearNeeded": []
   },
   {
@@ -19266,8 +19536,8 @@
     "normalRoute": {
       "start": "Loch a' Bhraoin, A832",
       "parking": "Parking at the start of the Loch a' Bhraoin track",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 16,
+      "ascentM": 720,
       "typicalHours": "8-10 (with neighbours)",
       "description": "Follow the track to Loch a' Bhraoin, cross the river and climb grassy slopes south to the summit. Continue to Sgurr nan Clach Geala or Sgurr Mor."
     },
@@ -19320,6 +19590,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from A835, near Dundonnell, out and back",
     "gearNeeded": []
   },
   {
@@ -19337,8 +19612,8 @@
     "normalRoute": {
       "start": "Sligachan",
       "parking": "Sligachan car park",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 12,
+      "ascentM": 1030,
       "typicalHours": "7-8",
       "description": "Walk up Fionn Choire or Coire a' Bhasteir to the Bealach a' Bhasteir, then scramble up the east ridge, where the Bad Step can be climbed directly or abseiled, to the summit. Return the same way."
     },
@@ -19396,6 +19671,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Fairy Pools Parking, out and back",
     "gearNeeded": [
       "helmet",
       "rope"
@@ -19416,8 +19696,8 @@
     "normalRoute": {
       "start": "Corrie Hallie (A832), via Shenavall",
       "parking": "Corrie Hallie lay-by on the A832",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 22,
+      "ascentM": 990,
       "typicalHours": "Two days, or 13-16 hours for the Fisherfield round",
       "description": "From Mullach Coire Mhic Fhearchair descend west to the bealach and climb the ridge to Beinn Tarsuinn, then continue west and descend towards A' Mhaighdean."
     },
@@ -19470,6 +19750,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Kinlochewe, out and back",
     "gearNeeded": []
   },
   {
@@ -19639,8 +19924,8 @@
     "normalRoute": {
       "start": "Glenshee ski centre, Cairnwell pass (A93)",
       "parking": "Glenshee ski centre car park",
-      "distanceKm": 0.4,
-      "ascentM": 50,
+      "distanceKm": 2.9,
+      "ascentM": 280,
       "typicalHours": "1.5-2.5",
       "description": "Climb the steep slope west of the ski centre beside the tows to the summit, which has a weather station. Return the same way or continue to Carn a' Gheoidh or Carn Aosda."
     },
@@ -19698,7 +19983,7 @@
       "distanceKm",
       "ascentM"
     ],
-    "estimateBasis": "Shortest mapped route from Cairnwell Upper lift station, out and back",
+    "estimateBasis": "Shortest mapped route from Glenshee Ski Centre Small Car Park, out and back",
     "gearNeeded": []
   },
   {
@@ -19716,8 +20001,8 @@
     "normalRoute": {
       "start": "Beinglas Farm, Inverarnan",
       "parking": "Beinglas Farm car park (charge)",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 12,
+      "ascentM": 980,
       "typicalHours": "5-7",
       "description": "Climb past the Beinglas Falls on a boggy path and follow the Ben Glas Burn to Lochan Beinn Chabhair. Climb north-east onto the ridge and follow it over rocky knolls to the summit. Return the same way."
     },
@@ -19771,6 +20056,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Crianlarich, out and back",
     "gearNeeded": []
   },
   {
@@ -19788,8 +20078,8 @@
     "normalRoute": {
       "start": "Loch an Daimh dam, top of the Glen Lyon (Pubil) road",
       "parking": "Parking area by the Loch an Daimh dam",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 8.5,
+      "ascentM": 530,
       "typicalHours": "3-4",
       "description": "Follow the track and boggy path north from the dam, then climb the broad slopes to the south top and on to the summit. Return the same way."
     },
@@ -19843,6 +20133,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Giorra Dam Car Park, out and back",
     "gearNeeded": []
   },
   {
@@ -19860,8 +20155,8 @@
     "normalRoute": {
       "start": "Seathwaite (Borrowdale)",
       "parking": "Roadside parking at Seathwaite, Borrowdale",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 10,
+      "ascentM": 1050,
       "typicalHours": "6-8",
       "description": "Climb via Stockley Bridge and Grains Gill to Esk Hause, follow the path towards Scafell Pike, and branch south-east across rough, bouldery ground to Ill Crag's summit."
     },
@@ -19914,6 +20209,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Lake Head Car Park, out and back",
     "gearNeeded": []
   },
   {
@@ -20003,8 +20303,8 @@
     "normalRoute": {
       "start": "Latrigg car park (Gale Road), above Keswick",
       "parking": "Latrigg car park at the end of Gale Road",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 7,
+      "ascentM": 840,
       "typicalHours": "4-5",
       "description": "Follow the broad path past the Hawell monument up the steep slopes of Jenkin Hill, then continue over Little Man's shoulder to the summit ridge and walk north to the trig point. Return the same way."
     },
@@ -20058,6 +20358,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Applethwaite, out and back",
     "gearNeeded": []
   },
   {
@@ -20075,8 +20380,8 @@
     "normalRoute": {
       "start": "Linn of Dee, Braemar",
       "parking": "Linn of Dee car park (National Trust for Scotland)",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 20,
+      "ascentM": 560,
       "typicalHours": "6-7 (alone)",
       "description": "Walk to Derry Lodge, then climb north-east through old pines and up the slopes to the summit. Return the same way, or continue to Beinn a' Chaorainn."
     },
@@ -20128,6 +20433,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Linn of Dee, out and back",
     "gearNeeded": []
   },
   {
@@ -20145,8 +20455,8 @@
     "normalRoute": {
       "start": "Glen Banchor, near Newtonmore",
       "parking": "Car park at the end of the Glen Banchor road",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 10,
+      "ascentM": 620,
       "typicalHours": "4-5 (alone)",
       "description": "Follow the track up the Allt a' Chaorainn, then climb the slopes to the summit. Return the same way or continue to Carn Sgulain."
     },
@@ -20199,6 +20509,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Glenbanchor Road, near Newtonmore, out and back",
     "gearNeeded": []
   },
   {
@@ -20216,8 +20531,8 @@
     "normalRoute": {
       "start": "Loch Slapin (Allt na Dunaiche car park), B8083",
       "parking": "Car park by the Allt na Dunaiche on the B8083",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 7.7,
+      "ascentM": 920,
       "typicalHours": "6-7",
       "description": "Follow the path up the Allt na Dunaiche into Coire Uaigneich, then climb the steep east ridge on a rough path with occasional easy scrambling to the summit. Return the same way."
     },
@@ -20272,6 +20587,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from B8083, near Torrin, out and back",
     "gearNeeded": []
   },
   {
@@ -20442,8 +20762,8 @@
     "normalRoute": {
       "start": "Strath More (signposted 'Way up Ben Hope')",
       "parking": "Small car park by the Ben Hope path in Strath More",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 7.4,
+      "ascentM": 920,
       "typicalHours": "4-5",
       "description": "Climb beside the Allt na Caillich, then follow the path up the steep slopes south of the cliffs onto the ridge and walk north to the summit. Return the same way."
     },
@@ -20497,6 +20817,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Ben Hope Trail, out and back",
     "gearNeeded": []
   },
   {
@@ -20514,8 +20839,8 @@
     "normalRoute": {
       "start": "Inverlael, A835",
       "parking": "Parking near the Inverlael forest track",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 20,
+      "ascentM": 950,
       "typicalHours": "9-11 (four Munros)",
       "description": "From Meall nan Ceapraichean descend north and climb to the summit, then descend west to Gleann na Sguaib or the stalkers' path back to Inverlael."
     },
@@ -20568,6 +20893,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Inverlael, out and back",
     "gearNeeded": []
   },
   {
@@ -20585,8 +20915,8 @@
     "normalRoute": {
       "start": "Succoth, head of Loch Long, Arrochar",
       "parking": "Succoth car park (pay-and-display) on the A83",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 7.3,
+      "ascentM": 940,
       "typicalHours": "5-7 (with Beinn Ime)",
       "description": "Follow the path up the Allt a' Bhalachain to the Bealach a' Mhaim, then climb the easy north-west slopes to the summit plateau. The direct route up the south-east ridge past Jean's Cave and the Spearhead involves easy scrambling."
     },
@@ -20640,6 +20970,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Succoth Car Park, out and back",
     "gearNeeded": []
   },
   {
@@ -20657,8 +20992,8 @@
     "normalRoute": {
       "start": "Garva Bridge, Corrieyairack road west of Laggan",
       "parking": "Parking near Garva Bridge",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 13,
+      "ascentM": 630,
       "typicalHours": "4-5",
       "description": "Follow the track north from near Garva Bridge, then climb the broad south slopes to the summit plateau. Return the same way."
     },
@@ -20711,6 +21046,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from General Wade's Military Road, near Laggan, out and back",
     "gearNeeded": []
   },
   {
@@ -20728,8 +21068,8 @@
     "normalRoute": {
       "start": "Glen Brittle campsite",
       "parking": "Glen Brittle campsite area",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 13,
+      "ascentM": 1020,
       "typicalHours": "7-8",
       "description": "Follow the path round to Coir' a' Ghrunnda, climb the slabs beside the outflow to the upper corrie and lochan, then climb to the ridge and follow it south-east to the summit. Return the same way."
     },
@@ -20785,6 +21125,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Carbost, out and back",
     "gearNeeded": []
   },
   {
@@ -20879,8 +21224,8 @@
     "normalRoute": {
       "start": "Inverlael, A835",
       "parking": "Parking near the Inverlael forest track",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 28,
+      "ascentM": 1160,
       "typicalHours": "9-11",
       "description": "Climb the stalkers' path north-east from the forest onto the high moorland, cross rough, lochan-strewn ground and climb to the plateau above Luchd Choire, then to the summit. Return the same way."
     },
@@ -20935,6 +21280,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Ullapool, out and back",
     "gearNeeded": []
   },
   {
@@ -21332,8 +21682,8 @@
     "normalRoute": {
       "start": "Grudie bridge, A832 (Loch Fannich hydro road)",
       "parking": "Parking near the Grudie bridge on the A832",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 16,
+      "ascentM": 790,
       "typicalHours": "7-8 (with Meall Gorm)",
       "description": "From the hydro road, cross the Abhainn a' Ghiuthais Li and climb the slopes to An Coileachan's summit. Continue to Meall Gorm."
     },
@@ -21386,6 +21736,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from A835, near Garve, out and back",
     "gearNeeded": []
   },
   {
@@ -21715,8 +22070,8 @@
     "normalRoute": {
       "start": "Glen Banchor, near Newtonmore",
       "parking": "Car park at the end of the Glen Banchor road",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 15,
+      "ascentM": 800,
       "typicalHours": "7-8 (three Munros)",
       "description": "Reached across the plateau from A' Chailleach or Carn Dearg, following old fence posts."
     },
@@ -21769,6 +22124,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Glenbanchor Road, near Newtonmore, out and back",
     "gearNeeded": []
   },
   {
@@ -22015,8 +22375,8 @@
     "normalRoute": {
       "start": "Corrie Hallie (A832), via Shenavall",
       "parking": "Corrie Hallie lay-by on the A832",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 39,
+      "ascentM": 1630,
       "typicalHours": "Two days, or 13-16 hours for the Fisherfield round",
       "description": "From the bealach with A' Mhaighdean, climb the steep, rocky slopes north to the summit trig point, finding a way through small sandstone crags."
     },
@@ -22070,6 +22430,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from A832, near Dundonnell, out and back",
     "gearNeeded": []
   },
   {
@@ -22087,8 +22452,8 @@
     "normalRoute": {
       "start": "Glen Brittle youth hostel area",
       "parking": "Parking near the Glen Brittle youth hostel",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 8.9,
+      "ascentM": 900,
       "typicalHours": "7-9 (with Sgurr a' Ghreadaidh)",
       "description": "Climb into Coire a' Ghreadaidh and up the loose gully to An Dorus, then scramble north-east to the summit. Return to An Dorus and descend the same way."
     },
@@ -22146,6 +22511,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Carbost, out and back",
     "gearNeeded": [
       "helmet",
       "rope"
@@ -22401,8 +22771,8 @@
     "normalRoute": {
       "start": "Balsporran Cottages, A9",
       "parking": "Parking near Balsporran Cottages",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 7.3,
+      "ascentM": 500,
       "typicalHours": "3-4",
       "description": "Cross the railway and follow the path up the Allt Beul an Sporain, then climb the north-east ridge to the summit. Return the same way, or continue to A' Mharconaich."
     },
@@ -22456,6 +22826,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Layby 84, out and back",
     "gearNeeded": []
   },
   {
@@ -22626,8 +23001,8 @@
     "normalRoute": {
       "start": "Inveruglas, A82 on Loch Lomond",
       "parking": "Inveruglas visitor centre car park",
-      "distanceKm": null,
-      "ascentM": null,
+      "distanceKm": 7.9,
+      "ascentM": 780,
       "typicalHours": "5-6",
       "description": "Follow the Loch Sloy hydro road west, then leave it to climb the steep south-east ridge. The path weaves through small crags with some easy hands-on steps to the summit. Return the same way."
     },
@@ -22681,6 +23056,11 @@
     ],
     "contentSource": "ai-drafted",
     "lastUpdated": "2026-12-31",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Succoth, out and back",
     "gearNeeded": []
   },
   {
@@ -22698,8 +23078,8 @@
     "normalRoute": {
       "start": "Glenshee ski centre, Cairnwell pass (A93)",
       "parking": "Glenshee ski centre car park",
-      "distanceKm": 2.3,
-      "ascentM": 220,
+      "distanceKm": 3,
+      "ascentM": 270,
       "typicalHours": "1.5-2.5",
       "description": "Follow the ski area track north-west up the slopes to the summit. Return the same way."
     },
@@ -22757,7 +23137,7 @@
       "distanceKm",
       "ascentM"
     ],
-    "estimateBasis": "Shortest mapped route from Baddoch Upper lift station, out and back",
+    "estimateBasis": "Shortest mapped route from Glenshee Ski Centre Small Car Park, out and back",
     "gearNeeded": []
   },
   {

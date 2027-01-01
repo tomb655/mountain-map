@@ -1,0 +1,62 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "sections": "Liechtenstein's main summits: standard routes from general guidebook knowledge"
+  },
+  "LI-osm1966389671": {
+    "difficulty": "serious",
+    "difficultyReason": "Rough, unmarked alpine route (T4-T5) with scrambling; Liechtenstein's highest point.",
+    "summary": "Vorder Grauspitz is the highest point of Liechtenstein, on the Swiss border in the Rätikon.",
+    "normalRoute": {
+      "start": "Malbun or Steg, via the Lawenatal",
+      "parking": "Steg",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "7-8",
+      "description": "From the Lawena valley climb to the Grauspitz ridge; the final section is exposed scrambling."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September.",
+    "hazards": [
+      "Exposed scrambling",
+      "Loose rock"
+    ],
+    "nearestTown": "Triesenberg",
+    "gearExtra": {
+      "summer": [
+        "Helmet"
+      ]
+    }
+  },
+  "LI-osm333223250": {
+    "difficulty": "challenging",
+    "difficultyReason": "Marked alpine path (T3) from Malbun via the Pfälzerhütte; a tripoint of Liechtenstein, Switzerland and Austria.",
+    "summary": "The Naafkopf is the tripoint of Liechtenstein, Switzerland and Austria in the Rätikon.",
+    "normalRoute": {
+      "start": "Malbun, via the Pfälzerhütte",
+      "parking": "Malbun",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-7",
+      "description": "From Malbun follow the marked path to the Pfälzerhütte and up the rocky ridge to the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September.",
+    "hazards": [
+      "Rocky ridge",
+      "Thunderstorms"
+    ],
+    "nearestTown": "Malbun"
+  }
+}

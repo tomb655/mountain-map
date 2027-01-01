@@ -1,0 +1,295 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "sections": "Famous Spanish peaks (Pyrenees and Sierra Nevada): standard routes"
+  },
+  "ES-osm4252339778": {
+    "difficulty": "technical",
+    "difficultyReason": "Glacier crossing (Aneto glacier, crampons needed even in late summer) and the short, exposed Puente de Mahoma ridge (I-II).",
+    "summary": "Aneto is the highest mountain in the Pyrenees, a granite summit with the largest remaining Pyrenean glacier on its north side, above Benasque in Aragon.",
+    "normalRoute": {
+      "start": "La Besurta (shuttle bus from Benasque in summer), via the Refugio de la Renclusa",
+      "parking": "Llanos del Hospital, Benasque valley (shuttle bus beyond)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2 days (refuge night), or a long day of 10-12",
+      "description": "From the Renclusa refuge climb to the Portillón Superior, cross the Aneto glacier to the Collado de Coronas, then climb to the summit dome and the narrow Puente de Mahoma, a short exposed rocky crest to the summit cross."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Late June to September, when the refuges are staffed. Snow lingers on north faces into July; afternoon storms are common in summer.",
+    "hazards": [
+      "Crevasses and hard ice on the glacier: rope, crampons and ice axe",
+      "Exposed Puente de Mahoma: queues and a serious drop",
+      "Afternoon thunderstorms: start early"
+    ],
+    "nearestTown": "Benasque",
+    "gearExtra": {
+      "summer": [
+        "Crampons and ice axe are essential on the glacier all summer"
+      ]
+    }
+  },
+  "ES-osm26864263": {
+    "difficulty": "serious",
+    "difficultyReason": "Long marked route to the summit ridge with rough scree and easy scrambling (T4); the second-highest Pyrenean peak.",
+    "summary": "Posets (Llardana) is the second-highest peak in the Pyrenees, a massive rock mountain between the Benasque and Gistaín valleys.",
+    "normalRoute": {
+      "start": "Eriste (Benasque valley), via the Refugio Ángel Orús",
+      "parking": "Espigantosa car park, above Eriste",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2 days (refuge night), or a very long day",
+      "description": "From the Ángel Orús refuge climb past the Forqueta and the Diente de Llardana, then up steep scree and broken rock to the summit. No glacier on the normal route in late summer, but old snow is common early."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Late June to September, when the refuges are staffed. Snow lingers on north faces into July; afternoon storms are common in summer.",
+    "hazards": [
+      "Loose scree and stonefall",
+      "Old snow in early summer: crampons may be needed",
+      "Afternoon thunderstorms: start early"
+    ],
+    "nearestTown": "Benasque",
+    "gearExtra": {
+      "summer": [
+        "Helmet",
+        "Light crampons early in the season"
+      ]
+    }
+  },
+  "ES-osm948790896": {
+    "difficulty": "serious",
+    "difficultyReason": "Long ascent through Ordesa to the Goriz refuge, then the steep 'Escupidera' scree slope, often snow-covered and dangerous when icy.",
+    "summary": "Monte Perdido is the highest limestone peak in Europe and the heart of the Ordesa y Monte Perdido National Park, a UNESCO World Heritage site.",
+    "normalRoute": {
+      "start": "Pradera de Ordesa (shuttle bus from Torla in summer), via the Refugio de Goriz",
+      "parking": "Torla (shuttle bus to the Pradera de Ordesa)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2 days (refuge night)",
+      "description": "From the Pradera walk up the Ordesa valley to the Circo de Soaso and the Clavijas de Soaso (chains) to the Goriz refuge. Next day climb the Lago Helado and the Escupidera, a steep slope of scree or snow, to the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Late June to September, when the refuges are staffed. Snow lingers on north faces into July; afternoon storms are common in summer.",
+    "hazards": [
+      "The Escupidera: a slip on hard snow can be fatal; carry crampons and axe when snow lies",
+      "Long day at altitude",
+      "Afternoon thunderstorms: start early"
+    ],
+    "nearestTown": "Torla-Ordesa",
+    "gearExtra": {
+      "summer": [
+        "Crampons and ice axe when the Escupidera holds snow (often into July)",
+        "Helmet"
+      ]
+    }
+  },
+  "ES-osm26864261": {
+    "difficulty": "moderate",
+    "difficultyReason": "Long but straightforward path (T2) from the Hoya del Portillo or the Alto del Chorrillo shuttle stop; the highest peak in mainland Spain.",
+    "summary": "Mulhacén is the highest mountain in mainland Spain and the Iberian Peninsula, in the Sierra Nevada above Granada.",
+    "normalRoute": {
+      "start": "Alto del Chorrillo (national park shuttle bus from Capileira) or Hoya del Portillo",
+      "parking": "Capileira (shuttle bus) or Hoya del Portillo",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-7 from the shuttle stop",
+      "description": "From the Alto del Chorrillo follow the broad path up the south ridge to the summit, with its small chapel ruins and huge views over Andalusia and, on clear days, Morocco. The north face drops steeply: stay well back from the edge."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October. Winter snow makes it a serious mountaineering objective; summer heat and strong sun are the main hazards.",
+    "hazards": [
+      "Sun and heat: carry plenty of water",
+      "Steep north face near the summit",
+      "Strong winds"
+    ],
+    "nearestTown": "Capileira"
+  },
+  "ES-osm132963272": {
+    "difficulty": "moderate",
+    "difficultyReason": "Old road and path (T2) to the summit from the Sierra Nevada ski area; the rough final slopes are easy.",
+    "summary": "Pico del Veleta is the second-highest peak of the Sierra Nevada, easily recognised by its steep north face above the Corral del Veleta.",
+    "normalRoute": {
+      "start": "Hoya de la Mora (Sierra Nevada ski station), or the national park shuttle",
+      "parking": "Hoya de la Mora",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "4-6",
+      "description": "From Hoya de la Mora follow the old road and path past the Virgen de las Nieves to the summit ridge. The old road over the Veleta is closed to traffic."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October; snow and ice make it a winter mountaineering objective.",
+    "hazards": [
+      "Steep north face",
+      "Sun and wind",
+      "Altitude sickness is possible above 3,000 m"
+    ],
+    "nearestTown": "Pradollano"
+  },
+  "ES-osm494395635": {
+    "difficulty": "technical",
+    "difficultyReason": "Rough approach and a loose rock climb up the 'Gran Diagonal' or the Brecha Latour (II), a serious summit with a poor safety record.",
+    "summary": "Balaitús (Balaïtous) is a remote granite peak on the Spanish-French border, the westernmost 3,000 m summit of the Pyrenees.",
+    "normalRoute": {
+      "start": "La Sarra (Sallent de Gállego), via the Respomuso refuge",
+      "parking": "La Sarra reservoir, Sallent de Gállego",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2 days (refuge night)",
+      "description": "From the Respomuso refuge climb to the Brecha Latour and up the broken rock of the south face. Route-finding is tricky and the rock is loose."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Late June to September, when the refuges are staffed. Snow lingers on north faces into July; afternoon storms are common in summer.",
+    "hazards": [
+      "Loose rock and route-finding: many accidents",
+      "Old snow in gullies",
+      "Afternoon thunderstorms: start early"
+    ],
+    "nearestTown": "Sallent de Gállego",
+    "gearExtra": {
+      "summer": [
+        "Helmet, and a rope for the rock steps"
+      ]
+    }
+  },
+  "ES-osm623866300": {
+    "difficulty": "technical",
+    "difficultyReason": "Glacier and a rocky summit crest (PD) from the Renclusa refuge; often combined with Aneto.",
+    "summary": "Maladeta is the second summit of the Maladeta massif above the Benasque valley, with its own glacier on the north side.",
+    "normalRoute": {
+      "start": "La Besurta, via the Refugio de la Renclusa",
+      "parking": "Llanos del Hospital (shuttle bus to La Besurta)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2 days (refuge night), or a long day",
+      "description": "From the Renclusa climb to the Portillón Inferior, cross the Maladeta glacier and scramble the rocky summit crest."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Late June to September, when the refuges are staffed. Snow lingers on north faces into July; afternoon storms are common in summer.",
+    "hazards": [
+      "Crevasses and ice",
+      "Exposed summit crest",
+      "Afternoon thunderstorms: start early"
+    ],
+    "nearestTown": "Benasque"
+  },
+  "ES-osm937910053": {
+    "difficulty": "challenging",
+    "difficultyReason": "Pathless slopes of scree from the Mulhacén path (T3); a quieter neighbour of Mulhacén.",
+    "summary": "La Alcazaba is the third-highest summit of the Sierra Nevada, a rocky peak east of Mulhacén with a steep north face above the Laguna de la Mosca.",
+    "normalRoute": {
+      "start": "Hoya del Portillo or the Alto del Chorrillo (shuttle from Capileira)",
+      "parking": "Capileira (shuttle bus) or Hoya del Portillo",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "7-9",
+      "description": "From the Mulhacén path traverse below the Mulhacén to the Cañada de Siete Lagunas, then climb the rough south-west slopes to the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October.",
+    "hazards": [
+      "Pathless scree",
+      "Sun and heat"
+    ],
+    "nearestTown": "Trevélez"
+  },
+  "ES-osm26863008": {
+    "difficulty": "challenging",
+    "difficultyReason": "Long marked route (T3) from the Viadós refuge with a final rocky ridge.",
+    "summary": "Bachimala (Pic Schrader) is a high peak on the Spanish-French border above the Gistaín valley.",
+    "normalRoute": {
+      "start": "Viadós (Gistaín valley), via the Refugio de Viadós",
+      "parking": "Viadós (track from San Juan de Plan)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "8-10",
+      "description": "From the Viadós refuge climb the Añes Cruces valley to the Collado de la Pez area and follow the ridge to the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Late June to September, when the refuges are staffed. Snow lingers on north faces into July; afternoon storms are common in summer.",
+    "hazards": [
+      "Long day",
+      "Old snow early in summer",
+      "Afternoon thunderstorms: start early"
+    ],
+    "nearestTown": "San Juan de Plan"
+  },
+  "ES-osm652132462": {
+    "difficulty": "challenging",
+    "difficultyReason": "Steep, marked path (T3) with a rocky final section from Villanúa.",
+    "summary": "Collarada is the dominant peak above Villanúa and the Aragón valley (Canfranc), with views across the western Pyrenees.",
+    "normalRoute": {
+      "start": "Villanúa (Fuente de la Tejería)",
+      "parking": "Fuente de la Tejería, above Villanúa",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "7-8",
+      "description": "From Villanúa climb steeply through forest to the Collado de Ip area and the open limestone slopes to the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October.",
+    "hazards": [
+      "Steep, sustained ascent",
+      "Old snow into June"
+    ],
+    "nearestTown": "Villanúa"
+  }
+}

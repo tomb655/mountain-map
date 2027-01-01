@@ -1,0 +1,398 @@
+{
+  "_meta": {
+    "generated": "2027-01-01",
+    "method": "Cheapest route on OpenStreetMap paths (weighted for SAC grade) from the summit to the nearest road open to cars, lift station or railway station; out and back. Ascent from Copernicus DEM GLO-90 with the surveyed summit height.",
+    "attribution": "© OpenStreetMap contributors (ODbL); Copernicus DEM GLO-90 (© DLR, Airbus; EU/ESA)"
+  },
+  "PT-osm1070491938": {
+    "status": "ok",
+    "oneWayKm": 3.64,
+    "distanceKm": 7.3,
+    "ascentM": 1135,
+    "startElevationM": 1216,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 38.47064,
+      "lon": -28.42656
+    },
+    "offPathM": 5,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "São Caetano",
+      "place": "village",
+      "km": 4.4
+    }
+  },
+  "PT-osm5584336748": {
+    "status": "ok",
+    "oneWayKm": 0.03,
+    "distanceKm": 0.1,
+    "ascentM": 0,
+    "startElevationM": 1990,
+    "start": {
+      "kind": "road",
+      "name": "Estrada Nacional 338-1",
+      "parking": "",
+      "lat": 40.32158,
+      "lon": -7.61288
+    },
+    "offPathM": 34,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Alvoco da Serra",
+      "place": "village",
+      "km": 5.6
+    }
+  },
+  "PT-osm975732605": {
+    "status": "ok",
+    "oneWayKm": 0.35,
+    "distanceKm": 0.7,
+    "ascentM": 125,
+    "startElevationM": 1405,
+    "start": {
+      "kind": "road",
+      "name": "ER 338",
+      "parking": "",
+      "lat": 40.35618,
+      "lon": -7.6788
+    },
+    "offPathM": 352,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Lapa dos Dinheiros",
+      "place": "village",
+      "km": 3.4
+    }
+  },
+  "PT-osm1832777814": {
+    "status": "ok",
+    "oneWayKm": 2.69,
+    "distanceKm": 5.4,
+    "ascentM": 474,
+    "startElevationM": 1564,
+    "start": {
+      "kind": "road",
+      "name": "Achada do Teixeira",
+      "parking": "Achada do Teixeira",
+      "lat": 32.76488,
+      "lon": -16.92108
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Achada do Marques",
+      "place": "village",
+      "km": 3.9
+    }
+  },
+  "PT-osm1821463791": {
+    "status": "ok",
+    "oneWayKm": 2.96,
+    "distanceKm": 5.9,
+    "ascentM": 912,
+    "startElevationM": 1777,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 32.73582,
+      "lon": -16.92777
+    },
+    "offPathM": 275,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ribeiro Frio",
+      "place": "village",
+      "km": 3.8
+    }
+  },
+  "PT-osm1832777816": {
+    "status": "ok",
+    "oneWayKm": 0.2,
+    "distanceKm": 0.4,
+    "ascentM": 58,
+    "startElevationM": 1777,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 32.73582,
+      "lon": -16.92777
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ribeiro Frio",
+      "place": "village",
+      "km": 3.8
+    }
+  },
+  "PT-osm3995319056": {
+    "status": "ok",
+    "oneWayKm": 4.86,
+    "distanceKm": 9.7,
+    "ascentM": 1246,
+    "startElevationM": 696,
+    "start": {
+      "kind": "road",
+      "name": "Estrada da Fajã dos Cardos",
+      "parking": "",
+      "lat": 32.74251,
+      "lon": -16.96611
+    },
+    "offPathM": 205,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Curral das Freiras",
+      "place": "village",
+      "km": 2.4
+    }
+  },
+  "PT-osm1821463785": {
+    "status": "ok",
+    "oneWayKm": 4.1,
+    "distanceKm": 8.2,
+    "ascentM": 1315,
+    "startElevationM": 703,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 32.73289,
+      "lon": -16.97251
+    },
+    "offPathM": 7,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Curral das Freiras",
+      "place": "village",
+      "km": 1.5
+    }
+  },
+  "PT-osm3995319461": {
+    "status": "ok",
+    "oneWayKm": 2.66,
+    "distanceKm": 5.3,
+    "ascentM": 746,
+    "startElevationM": 992,
+    "start": {
+      "kind": "road",
+      "name": "Startpoint PR12",
+      "parking": "Startpoint PR12",
+      "lat": 32.75374,
+      "lon": -17.01719
+    },
+    "offPathM": 192,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Rosario",
+      "place": "village",
+      "km": 2.9
+    }
+  },
+  "PT-osm5569748271": {
+    "status": "ok",
+    "oneWayKm": 2.51,
+    "distanceKm": 5,
+    "ascentM": 146,
+    "startElevationM": 1612,
+    "start": {
+      "kind": "road",
+      "name": "Caminho Municipal 1047",
+      "parking": "",
+      "lat": 40.31386,
+      "lon": -7.57516
+    },
+    "offPathM": 34,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Penhas da Saúde",
+      "place": "village",
+      "km": 2.3
+    }
+  },
+  "PT-osm5584336739": {
+    "status": "ok",
+    "oneWayKm": 1.84,
+    "distanceKm": 3.7,
+    "ascentM": 294,
+    "startElevationM": 1426,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.33974,
+      "lon": -7.55602
+    },
+    "offPathM": 4,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Penhas da Saúde",
+      "place": "village",
+      "km": 3.6
+    }
+  },
+  "PT-osm3533928740": {
+    "status": "ok",
+    "oneWayKm": 0.88,
+    "distanceKm": 1.8,
+    "ascentM": 94,
+    "startElevationM": 1579,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 32.77064,
+      "lon": -17.0761
+    },
+    "offPathM": 5,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ginjas",
+      "place": "village",
+      "km": 3.7
+    }
+  },
+  "PT-osm5584336791": {
+    "status": "ok",
+    "oneWayKm": 2.81,
+    "distanceKm": 5.6,
+    "ascentM": 374,
+    "startElevationM": 1221,
+    "start": {
+      "kind": "road",
+      "name": "Caminho Natural",
+      "parking": "",
+      "lat": 40.48753,
+      "lon": -7.52237
+    },
+    "offPathM": 8,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Folgosinho",
+      "place": "village",
+      "km": 2.7
+    }
+  },
+  "PT-osm3744854483": {
+    "status": "ok",
+    "oneWayKm": 7.46,
+    "distanceKm": 14.9,
+    "ascentM": 906,
+    "startElevationM": 734,
+    "start": {
+      "kind": "road",
+      "name": "EM 308",
+      "parking": "",
+      "lat": 41.7796,
+      "lon": -7.99485
+    },
+    "offPathM": 12,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Outeiro",
+      "place": "village",
+      "km": 4.3
+    }
+  },
+  "PT-osm5630356209": {
+    "status": "ok",
+    "oneWayKm": 8.17,
+    "distanceKm": 16.3,
+    "ascentM": 766,
+    "startElevationM": 1195,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.7652,
+      "lon": -8.05185
+    },
+    "offPathM": 75,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Cabril",
+      "place": "village",
+      "km": 5.9
+    }
+  },
+  "PT-osm5584341893": {
+    "status": "ok",
+    "oneWayKm": 0.51,
+    "distanceKm": 1,
+    "ascentM": 46,
+    "startElevationM": 1508,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.88053,
+      "lon": -7.72116
+    },
+    "offPathM": 112,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Padornelos",
+      "place": "village",
+      "km": 3.5
+    }
+  },
+  "PT-osm5584338866": {
+    "status": "ok",
+    "oneWayKm": 5.56,
+    "distanceKm": 11.1,
+    "ascentM": 700,
+    "startElevationM": 1988,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.32111,
+      "lon": -7.61365
+    },
+    "offPathM": 11,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Alvoco da Serra",
+      "place": "village",
+      "km": 5.5
+    }
+  }
+}

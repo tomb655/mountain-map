@@ -1,0 +1,7983 @@
+{
+  "_meta": {
+    "generated": "2027-01-01",
+    "method": "Cheapest route on OpenStreetMap paths (weighted for SAC grade) from the summit to the nearest road open to cars, lift station or railway station; out and back. Ascent from Copernicus DEM GLO-90 with the surveyed summit height.",
+    "attribution": "© OpenStreetMap contributors (ODbL); Copernicus DEM GLO-90 (© DLR, Airbus; EU/ESA)"
+  },
+  "RU-osm281936304": {
+    "status": "ok",
+    "oneWayKm": 6.32,
+    "distanceKm": 12.6,
+    "ascentM": 1800,
+    "startElevationM": 3842,
+    "start": {
+      "kind": "lift",
+      "name": "Гара-Баши",
+      "parking": "",
+      "lat": 43.30423,
+      "lon": 42.4603
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Терскол",
+      "place": "village",
+      "km": 6.9
+    }
+  },
+  "RU-osm281936405": {
+    "status": "ok",
+    "oneWayKm": 6.45,
+    "distanceKm": 12.9,
+    "ascentM": 1779,
+    "startElevationM": 3842,
+    "start": {
+      "kind": "lift",
+      "name": "Гара-Баши",
+      "parking": "",
+      "lat": 43.30423,
+      "lon": 42.4603
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Терскол",
+      "place": "village",
+      "km": 6.9
+    }
+  },
+  "RU-osm287407114": {
+    "status": "ok",
+    "oneWayKm": 17.1,
+    "distanceKm": 34.2,
+    "ascentM": 3176,
+    "startElevationM": 2147,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.11108,
+      "lon": 43.1466
+    },
+    "offPathM": 1095,
+    "gapsM": 11,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "ზესხო",
+      "place": "village",
+      "km": 18.5
+    }
+  },
+  "RU-osm2329447241": {
+    "status": "ok",
+    "oneWayKm": 17.44,
+    "distanceKm": 34.9,
+    "ascentM": 3334,
+    "startElevationM": 2147,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.11108,
+      "lon": 43.1466
+    },
+    "offPathM": 801,
+    "gapsM": 11,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "ზესხო",
+      "place": "village",
+      "km": 17.4
+    }
+  },
+  "RU-osm2631019506": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "ზესხო",
+      "place": "village",
+      "km": 16.7
+    }
+  },
+  "RU-osm2353212789": {
+    "status": "ok",
+    "oneWayKm": 18.51,
+    "distanceKm": 37,
+    "ascentM": 2652,
+    "startElevationM": 2147,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.11108,
+      "lon": 43.1466
+    },
+    "offPathM": 1060,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "ზესხო",
+      "place": "village",
+      "km": 15.5
+    }
+  },
+  "RU-osm2343610054": {
+    "status": "ok",
+    "oneWayKm": 7.49,
+    "distanceKm": 15,
+    "ascentM": 2074,
+    "startElevationM": 2126,
+    "start": {
+      "kind": "road",
+      "name": "83К-124",
+      "parking": "",
+      "lat": 43.11124,
+      "lon": 43.14907
+    },
+    "offPathM": 1471,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Безенги",
+      "place": "village",
+      "km": 18.4
+    }
+  },
+  "RU-osm2329482029": {
+    "status": "ok",
+    "oneWayKm": 7.85,
+    "distanceKm": 15.7,
+    "ascentM": 1986,
+    "startElevationM": 2141,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.11044,
+      "lon": 43.14792
+    },
+    "offPathM": 4,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Булунгу",
+      "place": "village",
+      "km": 17.5
+    }
+  },
+  "RU-osm427961128": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "ზესხო",
+      "place": "village",
+      "km": 13.5
+    }
+  },
+  "RU-osm427961178": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "ზესხო",
+      "place": "village",
+      "km": 7.4
+    }
+  },
+  "RU-osm427961193": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "ზესხო",
+      "place": "village",
+      "km": 5.2
+    }
+  },
+  "RU-osm427961160": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "ზესხო",
+      "place": "village",
+      "km": 9.5
+    }
+  },
+  "RU-osm2329585298": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "ზესხო",
+      "place": "village",
+      "km": 17.8
+    }
+  },
+  "RU-osm2330804974": {
+    "status": "ok",
+    "oneWayKm": 7.85,
+    "distanceKm": 15.7,
+    "ascentM": 2555,
+    "startElevationM": 2126,
+    "start": {
+      "kind": "road",
+      "name": "83К-124",
+      "parking": "",
+      "lat": 43.11124,
+      "lon": 43.14907
+    },
+    "offPathM": 956,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Безенги",
+      "place": "village",
+      "km": 16.1
+    }
+  },
+  "RU-osm2330804981": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Безенги",
+      "place": "village",
+      "km": 17.2
+    }
+  },
+  "RU-osm3603876358": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "ზესხო",
+      "place": "village",
+      "km": 15.6
+    }
+  },
+  "RU-osm3603876393": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "ზესხო",
+      "place": "village",
+      "km": 17.9
+    }
+  },
+  "RU-osm4380126672": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Безенги",
+      "place": "village",
+      "km": 17.8
+    }
+  },
+  "RU-osm3603876577": {
+    "status": "ok",
+    "oneWayKm": 7.59,
+    "distanceKm": 15.2,
+    "ascentM": 2208,
+    "startElevationM": 2126,
+    "start": {
+      "kind": "road",
+      "name": "83К-124",
+      "parking": "",
+      "lat": 43.11124,
+      "lon": 43.14907
+    },
+    "offPathM": 10,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Безенги",
+      "place": "village",
+      "km": 14.5
+    }
+  },
+  "RU-osm2329489850": {
+    "status": "ok",
+    "oneWayKm": 7.19,
+    "distanceKm": 14.4,
+    "ascentM": 2147,
+    "startElevationM": 2126,
+    "start": {
+      "kind": "road",
+      "name": "83К-124",
+      "parking": "",
+      "lat": 43.11124,
+      "lon": 43.14907
+    },
+    "offPathM": 322,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Безенги",
+      "place": "village",
+      "km": 15.8
+    }
+  },
+  "RU-osm4442631929": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Верхняя Балкария",
+      "place": "village",
+      "km": 16.6
+    }
+  },
+  "RU-osm2631019660": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Безенги",
+      "place": "village",
+      "km": 14
+    }
+  },
+  "RU-osm2364348716": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "ზესხო",
+      "place": "village",
+      "km": 17.7
+    }
+  },
+  "RU-osm427961096": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "ზესხო",
+      "place": "village",
+      "km": 19.8
+    }
+  },
+  "RU-osm427961079": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "ზესხო",
+      "place": "village",
+      "km": 21.9
+    }
+  },
+  "RU-osm1468842373": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Булунгу",
+      "place": "village",
+      "km": 17.9
+    }
+  },
+  "RU-osm2337676296": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Булунгу",
+      "place": "village",
+      "km": 21
+    }
+  },
+  "RU-osm427961056": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Булунгу",
+      "place": "village",
+      "km": 18.4
+    }
+  },
+  "RU-osm427961048": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Булунгу",
+      "place": "village",
+      "km": 17.8
+    }
+  },
+  "RU-osm6012735522": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "ზესხო",
+      "place": "village",
+      "km": 19.2
+    }
+  },
+  "RU-osm427961118": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "ზესხო",
+      "place": "village",
+      "km": 14.4
+    }
+  },
+  "RU-osm427975400": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Джимара",
+      "place": "village",
+      "km": 11.2
+    }
+  },
+  "RU-osm1411813165": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Джимара",
+      "place": "village",
+      "km": 8.4
+    }
+  },
+  "RU-osm1411149491": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Джимара",
+      "place": "village",
+      "km": 14.3
+    }
+  },
+  "RU-osm3500954583": {
+    "status": "ok",
+    "oneWayKm": 13.66,
+    "distanceKm": 27.3,
+    "ascentM": 2983,
+    "startElevationM": 1731,
+    "start": {
+      "kind": "road",
+      "name": "Малая улица",
+      "parking": "",
+      "lat": 42.82798,
+      "lon": 44.49349
+    },
+    "offPathM": 1323,
+    "gapsM": 276,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Кармадон",
+      "place": "village",
+      "km": 1.7
+    }
+  },
+  "RU-osm412929760": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Дзинага",
+      "place": "village",
+      "km": 16
+    }
+  },
+  "RU-osm13898264304": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Дзинага",
+      "place": "village",
+      "km": 21.6
+    }
+  },
+  "RU-osm965794616": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Дзинага",
+      "place": "village",
+      "km": 21.3
+    }
+  },
+  "RU-osm13703635544": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Дзинага",
+      "place": "village",
+      "km": 15.8
+    }
+  },
+  "RU-osm13707878986": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Дзинага",
+      "place": "village",
+      "km": 23
+    }
+  },
+  "RU-osm427961034": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Булунгу",
+      "place": "village",
+      "km": 17.7
+    }
+  },
+  "RU-osm427960978": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Булунгу",
+      "place": "village",
+      "km": 19.2
+    }
+  },
+  "RU-osm427960999": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Булунгу",
+      "place": "village",
+      "km": 20.9
+    }
+  },
+  "RU-osm3603876969": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Булунгу",
+      "place": "village",
+      "km": 17.3
+    }
+  },
+  "RU-osm427961016": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Булунгу",
+      "place": "village",
+      "km": 18.7
+    }
+  },
+  "RU-osm13707878988": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Дзинага",
+      "place": "village",
+      "km": 16.5
+    }
+  },
+  "RU-osm13707879004": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Дзинага",
+      "place": "village",
+      "km": 12.6
+    }
+  },
+  "RU-osm427961488": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Дзинага",
+      "place": "village",
+      "km": 18.6
+    }
+  },
+  "RU-osm13707879001": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Дзинага",
+      "place": "village",
+      "km": 13.8
+    }
+  },
+  "RU-osm13707878990": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Дзинага",
+      "place": "village",
+      "km": 16.7
+    }
+  },
+  "RU-osm13707878999": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Дзинага",
+      "place": "village",
+      "km": 14.7
+    }
+  },
+  "RU-osm4953120160": {
+    "status": "ok",
+    "oneWayKm": 9.53,
+    "distanceKm": 19.1,
+    "ascentM": 2690,
+    "startElevationM": 1945,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.56742,
+      "lon": 45.23455
+    },
+    "offPathM": 27,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "ხონე",
+      "place": "village",
+      "km": 0.8
+    }
+  },
+  "RU-osm4411351712": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Верхняя Балкария",
+      "place": "village",
+      "km": 15.5
+    }
+  },
+  "RU-osm4411353268": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Верхняя Балкария",
+      "place": "village",
+      "km": 16.5
+    }
+  },
+  "RU-osm427961261": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "ზესხო",
+      "place": "village",
+      "km": 10.9
+    }
+  },
+  "RU-osm13898407541": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Мадзаска",
+      "place": "village",
+      "km": 16.3
+    }
+  },
+  "RU-osm13898407540": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Мадзаска",
+      "place": "village",
+      "km": 15.2
+    }
+  },
+  "RU-osm13898407542": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Мадзаска",
+      "place": "village",
+      "km": 15.9
+    }
+  },
+  "RU-osm13898407535": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Мадзаска",
+      "place": "village",
+      "km": 12
+    }
+  },
+  "RU-osm13898407539": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Мадзаска",
+      "place": "village",
+      "km": 14.1
+    }
+  },
+  "RU-osm13898407538": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Мадзаска",
+      "place": "village",
+      "km": 13.5
+    }
+  },
+  "RU-osm13898407544": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Верхняя Балкария",
+      "place": "village",
+      "km": 14.8
+    }
+  },
+  "RU-osm427961209": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "ზესხო",
+      "place": "village",
+      "km": 5
+    }
+  },
+  "RU-osm4670927947": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "ზესხო",
+      "place": "village",
+      "km": 8
+    }
+  },
+  "RU-osm3439236709": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "ზესხო",
+      "place": "village",
+      "km": 6
+    }
+  },
+  "RU-osm427961238": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "ზესხო",
+      "place": "village",
+      "km": 7.8
+    }
+  },
+  "RU-osm1912476552": {
+    "status": "ok",
+    "oneWayKm": 9.72,
+    "distanceKm": 19.4,
+    "ascentM": 2192,
+    "startElevationM": 2291,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.27191,
+      "lon": 47.83475
+    },
+    "offPathM": 1,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Куруш",
+      "place": "village",
+      "km": 1.2
+    }
+  },
+  "RU-osm427975393": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Джимара",
+      "place": "village",
+      "km": 12.4
+    }
+  },
+  "RU-osm2665327748": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Джимара",
+      "place": "village",
+      "km": 8.8
+    }
+  },
+  "RU-osm11753871500": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Джимара",
+      "place": "village",
+      "km": 13
+    }
+  },
+  "RU-osm427975383": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Джимара",
+      "place": "village",
+      "km": 11.8
+    }
+  },
+  "RU-osm427975376": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Джимара",
+      "place": "village",
+      "km": 11.7
+    }
+  },
+  "RU-osm427960778": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Терскол",
+      "place": "village",
+      "km": 6.8
+    }
+  },
+  "RU-osm996047072": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Эльбрус",
+      "place": "village",
+      "km": 10.7
+    }
+  },
+  "RU-osm427960800": {
+    "status": "ok",
+    "oneWayKm": 9.22,
+    "distanceKm": 18.4,
+    "ascentM": 1866,
+    "startElevationM": 1891,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.2437,
+      "lon": 42.59274
+    },
+    "offPathM": 1377,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Эльбрус",
+      "place": "village",
+      "km": 4.7
+    }
+  },
+  "RU-osm427975552": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ольгети",
+      "place": "village",
+      "km": 13.8
+    }
+  },
+  "RU-osm427975557": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ольгети",
+      "place": "village",
+      "km": 15.1
+    }
+  },
+  "RU-osm412943500": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Нар",
+      "place": "village",
+      "km": 10.8
+    }
+  },
+  "RU-osm5617741612": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Нижний Унал",
+      "place": "village",
+      "km": 12.6
+    }
+  },
+  "RU-osm2665268612": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Нижний Унал",
+      "place": "village",
+      "km": 13.1
+    }
+  },
+  "RU-osm5617741606": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Нижний Унал",
+      "place": "village",
+      "km": 10.9
+    }
+  },
+  "RU-osm2665268619": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Нар",
+      "place": "village",
+      "km": 9.8
+    }
+  },
+  "RU-osm5617741610": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Нар",
+      "place": "village",
+      "km": 9.8
+    }
+  },
+  "RU-osm13703635567": {
+    "status": "ok",
+    "oneWayKm": 7.04,
+    "distanceKm": 14.1,
+    "ascentM": 1747,
+    "startElevationM": 2088,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.68778,
+      "lon": 44.08092
+    },
+    "offPathM": 846,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Нар",
+      "place": "village",
+      "km": 4.9
+    }
+  },
+  "RU-osm3502988367": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Верхний Баксан",
+      "place": "village",
+      "km": 13.2
+    }
+  },
+  "RU-osm2036034491": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Верхний Баксан",
+      "place": "village",
+      "km": 11.5
+    }
+  },
+  "RU-osm2031416100": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Верхний Баксан",
+      "place": "village",
+      "km": 15
+    }
+  },
+  "RU-osm2036034485": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Верхний Баксан",
+      "place": "village",
+      "km": 15.2
+    }
+  },
+  "RU-osm3502966905": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Верхний Баксан",
+      "place": "village",
+      "km": 8.3
+    }
+  },
+  "RU-osm2036034469": {
+    "status": "ok",
+    "oneWayKm": 5.83,
+    "distanceKm": 11.7,
+    "ascentM": 1831,
+    "startElevationM": 2332,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.22735,
+      "lon": 42.80647
+    },
+    "offPathM": 1159,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Верхний Баксан",
+      "place": "village",
+      "km": 10.3
+    }
+  },
+  "RU-osm3502966936": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Верхний Баксан",
+      "place": "village",
+      "km": 6.8
+    }
+  },
+  "RU-osm996081360": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Эльбрус",
+      "place": "village",
+      "km": 13.7
+    }
+  },
+  "RU-osm996066290": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Эльбрус",
+      "place": "village",
+      "km": 10
+    }
+  },
+  "RU-osm996081350": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Эльбрус",
+      "place": "village",
+      "km": 13.1
+    }
+  },
+  "RU-osm992836421": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Эльбрус",
+      "place": "village",
+      "km": 12.2
+    }
+  },
+  "RU-osm4402349634": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Эльбрус",
+      "place": "village",
+      "km": 12.3
+    }
+  },
+  "RU-osm4446732238": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Эльбрус",
+      "place": "village",
+      "km": 10.4
+    }
+  },
+  "RU-osm427960818": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Эльбрус",
+      "place": "village",
+      "km": 11.3
+    }
+  },
+  "RU-osm996066359": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Эльбрус",
+      "place": "village",
+      "km": 10.8
+    }
+  },
+  "RU-osm13850107336": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Дзинага",
+      "place": "village",
+      "km": 12.8
+    }
+  },
+  "RU-osm2351227399": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Булунгу",
+      "place": "village",
+      "km": 16.1
+    }
+  },
+  "RU-osm1468842390": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Булунгу",
+      "place": "village",
+      "km": 15.1
+    }
+  },
+  "RU-osm2662946846": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Булунгу",
+      "place": "village",
+      "km": 11
+    }
+  },
+  "RU-osm2662946967": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Булунгу",
+      "place": "village",
+      "km": 11.3
+    }
+  },
+  "RU-osm3502988332": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Тырныауз",
+      "place": "town",
+      "km": 18.2
+    }
+  },
+  "RU-osm3502988423": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Тырныауз",
+      "place": "town",
+      "km": 15.3
+    }
+  },
+  "RU-osm1468842458": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Тырныауз",
+      "place": "town",
+      "km": 13.4
+    }
+  },
+  "RU-osm1468842453": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Тырныауз",
+      "place": "town",
+      "km": 14.4
+    }
+  },
+  "RU-osm3718588752": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Тырныауз",
+      "place": "town",
+      "km": 14.3
+    }
+  },
+  "RU-osm413347271": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Мадзаска",
+      "place": "village",
+      "km": 11.6
+    }
+  },
+  "RU-osm4333439055": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Мадзаска",
+      "place": "village",
+      "km": 11.1
+    }
+  },
+  "RU-osm996066332": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Эльбрус",
+      "place": "village",
+      "km": 10.3
+    }
+  },
+  "RU-osm992913423": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Нейтрино",
+      "place": "village",
+      "km": 13.5
+    }
+  },
+  "RU-osm996100029": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Нейтрино",
+      "place": "village",
+      "km": 11.3
+    }
+  },
+  "RU-osm996091635": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Эльбрус",
+      "place": "village",
+      "km": 9
+    }
+  },
+  "RU-osm807155273": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Мадзаска",
+      "place": "village",
+      "km": 10.7
+    }
+  },
+  "RU-osm13850107333": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Мадзаска",
+      "place": "village",
+      "km": 9.7
+    }
+  },
+  "RU-osm7026938342": {
+    "status": "ok",
+    "oneWayKm": 19.59,
+    "distanceKm": 39.2,
+    "ascentM": 5685,
+    "startElevationM": 1832,
+    "start": {
+      "kind": "road",
+      "name": "90К-004",
+      "parking": "",
+      "lat": 42.90018,
+      "lon": 43.5849
+    },
+    "offPathM": 1440,
+    "gapsM": 38,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Мадзаска",
+      "place": "village",
+      "km": 2.8
+    }
+  },
+  "RU-osm3424620091": {
+    "status": "ok",
+    "oneWayKm": 21.31,
+    "distanceKm": 42.6,
+    "ascentM": 5117,
+    "startElevationM": 1832,
+    "start": {
+      "kind": "road",
+      "name": "90К-004",
+      "parking": "",
+      "lat": 42.90018,
+      "lon": 43.5849
+    },
+    "offPathM": 431,
+    "gapsM": 7,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Мадзаска",
+      "place": "village",
+      "km": 2.8
+    }
+  },
+  "RU-osm3424620053": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Мадзаска",
+      "place": "village",
+      "km": 7.7
+    }
+  },
+  "RU-osm807155699": {
+    "status": "ok",
+    "oneWayKm": 9.93,
+    "distanceKm": 19.9,
+    "ascentM": 2799,
+    "startElevationM": 1832,
+    "start": {
+      "kind": "road",
+      "name": "90К-004",
+      "parking": "",
+      "lat": 42.90018,
+      "lon": 43.5849
+    },
+    "offPathM": 905,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Мадзаска",
+      "place": "village",
+      "km": 2.8
+    }
+  },
+  "RU-osm3424620697": {
+    "status": "ok",
+    "oneWayKm": 7.74,
+    "distanceKm": 15.5,
+    "ascentM": 2102,
+    "startElevationM": 1832,
+    "start": {
+      "kind": "road",
+      "name": "90К-004",
+      "parking": "",
+      "lat": 42.90018,
+      "lon": 43.5849
+    },
+    "offPathM": 682,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Мадзаска",
+      "place": "village",
+      "km": 2.8
+    }
+  },
+  "RU-osm427976044": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хуландой",
+      "place": "village",
+      "km": 7.5
+    }
+  },
+  "RU-osm5911604335": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хуландой",
+      "place": "village",
+      "km": 8.4
+    }
+  },
+  "RU-osm11764150283": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хуландой",
+      "place": "village",
+      "km": 9.2
+    }
+  },
+  "RU-osm427976056": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хушет",
+      "place": "village",
+      "km": 6.9
+    }
+  },
+  "RU-osm996178463": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Нейтрино",
+      "place": "village",
+      "km": 16
+    }
+  },
+  "RU-osm2940090393": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Верхний Баксан",
+      "place": "village",
+      "km": 20.4
+    }
+  },
+  "RU-osm996178447": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Верхний Баксан",
+      "place": "village",
+      "km": 17.1
+    }
+  },
+  "RU-osm996178440": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Верхний Баксан",
+      "place": "village",
+      "km": 18.7
+    }
+  },
+  "RU-osm3607661095": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Верхний Баксан",
+      "place": "village",
+      "km": 20.5
+    }
+  },
+  "RU-osm427960949": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Верхний Баксан",
+      "place": "village",
+      "km": 19.2
+    }
+  },
+  "RU-osm427960773": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Терскол",
+      "place": "village",
+      "km": 6.4
+    }
+  },
+  "RU-osm652133298": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Терскол",
+      "place": "village",
+      "km": 5.6
+    }
+  },
+  "RU-osm652133296": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Терскол",
+      "place": "village",
+      "km": 4.1
+    }
+  },
+  "RU-osm427960755": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Терскол",
+      "place": "village",
+      "km": 6.3
+    }
+  },
+  "RU-osm995951135": {
+    "status": "ok",
+    "oneWayKm": 6.64,
+    "distanceKm": 13.3,
+    "ascentM": 1379,
+    "startElevationM": 2370,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.26514,
+      "lon": 42.47659
+    },
+    "offPathM": 1203,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Терскол",
+      "place": "village",
+      "km": 3.1
+    }
+  },
+  "RU-osm427975937": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "გირევი",
+      "place": "village",
+      "km": 10.4
+    }
+  },
+  "RU-osm6959238329": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "გირევი",
+      "place": "village",
+      "km": 7
+    }
+  },
+  "RU-osm9467813559": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "გირევი",
+      "place": "village",
+      "km": 9.9
+    }
+  },
+  "RU-osm6959238293": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "გირევი",
+      "place": "village",
+      "km": 9.8
+    }
+  },
+  "RU-osm6959238534": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ведучи",
+      "place": "village",
+      "km": 9.8
+    }
+  },
+  "RU-osm427975606": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "ჭიმღა",
+      "place": "hamlet",
+      "km": 5.4
+    }
+  },
+  "RU-osm11508166979": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "ჭიმღა",
+      "place": "hamlet",
+      "km": 4.9
+    }
+  },
+  "RU-osm9521597957": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "ჭიმღა",
+      "place": "hamlet",
+      "km": 4.7
+    }
+  },
+  "RU-osm13707879056": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Дзинага",
+      "place": "village",
+      "km": 10.2
+    }
+  },
+  "RU-osm13707879054": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Дзинага",
+      "place": "village",
+      "km": 11.5
+    }
+  },
+  "RU-osm13707879061": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Дзинага",
+      "place": "village",
+      "km": 8.3
+    }
+  },
+  "RU-osm13707879060": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Дзинага",
+      "place": "village",
+      "km": 9.1
+    }
+  },
+  "RU-osm5442183615": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Дзинага",
+      "place": "village",
+      "km": 7.9
+    }
+  },
+  "RU-osm13707879064": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Дзинага",
+      "place": "village",
+      "km": 6.5
+    }
+  },
+  "RU-osm13707879048": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Дзинага",
+      "place": "village",
+      "km": 11.6
+    }
+  },
+  "RU-osm13707879065": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Дзинага",
+      "place": "village",
+      "km": 5
+    }
+  },
+  "RU-osm2329506682": {
+    "status": "ok",
+    "oneWayKm": 6.43,
+    "distanceKm": 12.9,
+    "ascentM": 2058,
+    "startElevationM": 2126,
+    "start": {
+      "kind": "road",
+      "name": "83К-124",
+      "parking": "",
+      "lat": 43.11124,
+      "lon": 43.14907
+    },
+    "offPathM": 26,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Булунгу",
+      "place": "village",
+      "km": 14.3
+    }
+  },
+  "RU-osm3603876778": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Безенги",
+      "place": "village",
+      "km": 11.2
+    }
+  },
+  "RU-osm5911604337": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хуландой",
+      "place": "village",
+      "km": 7.6
+    }
+  },
+  "RU-osm6959239279": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хуландой",
+      "place": "village",
+      "km": 10.9
+    }
+  },
+  "RU-osm5561766035": {
+    "status": "ok",
+    "oneWayKm": 13.43,
+    "distanceKm": 26.9,
+    "ascentM": 2690,
+    "startElevationM": 1691,
+    "start": {
+      "kind": "road",
+      "name": "улица Шейха Нурмагомедгаджи",
+      "parking": "",
+      "lat": 42.40165,
+      "lon": 46.17164
+    },
+    "offPathM": 732,
+    "gapsM": 18,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Тинди",
+      "place": "village",
+      "km": 6.7
+    }
+  },
+  "RU-osm1512998757": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хонох",
+      "place": "village",
+      "km": 6.8
+    }
+  },
+  "RU-osm5564351096": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хонох",
+      "place": "village",
+      "km": 5.9
+    }
+  },
+  "RU-osm9356229287": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Дагбаш",
+      "place": "village",
+      "km": 7.3
+    }
+  },
+  "RU-osm9356459830": {
+    "status": "ok",
+    "oneWayKm": 12.74,
+    "distanceKm": 25.5,
+    "ascentM": 2874,
+    "startElevationM": 1875,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.30523,
+      "lon": 46.3844
+    },
+    "offPathM": 1486,
+    "gapsM": 559,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Хиндах",
+      "place": "village",
+      "km": 1
+    }
+  },
+  "RU-osm5559185678": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Дагбаш",
+      "place": "village",
+      "km": 6.8
+    }
+  },
+  "RU-osm9362438839": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Дагбаш",
+      "place": "village",
+      "km": 8.6
+    }
+  },
+  "RU-osm2662946208": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Верхний Фиагдон",
+      "place": "village",
+      "km": 10.1
+    }
+  },
+  "RU-osm412943501": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Верхний Фиагдон",
+      "place": "village",
+      "km": 16.4
+    }
+  },
+  "RU-osm945074435": {
+    "status": "ok",
+    "oneWayKm": 7.46,
+    "distanceKm": 14.9,
+    "ascentM": 1737,
+    "startElevationM": 2445,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.29542,
+      "lon": 47.84535
+    },
+    "offPathM": 1069,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Куруш",
+      "place": "village",
+      "km": 1.7
+    }
+  },
+  "RU-osm9411245729": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ухул",
+      "place": "village",
+      "km": 3.7
+    }
+  },
+  "RU-osm412929755": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Дзинага",
+      "place": "village",
+      "km": 16.1
+    }
+  },
+  "RU-osm13707879049": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Дзинага",
+      "place": "village",
+      "km": 14.5
+    }
+  },
+  "RU-osm13703635541": {
+    "status": "ok",
+    "oneWayKm": 9.55,
+    "distanceKm": 19.1,
+    "ascentM": 1731,
+    "startElevationM": 2081,
+    "start": {
+      "kind": "road",
+      "name": "90К-023",
+      "parking": "",
+      "lat": 42.8114,
+      "lon": 43.95669
+    },
+    "offPathM": 703,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Махческ",
+      "place": "village",
+      "km": 21.8
+    }
+  },
+  "RU-osm427961405": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Мадзаска",
+      "place": "village",
+      "km": 10.1
+    }
+  },
+  "RU-osm2993634788": {
+    "status": "ok",
+    "oneWayKm": 11.73,
+    "distanceKm": 23.5,
+    "ascentM": 3384,
+    "startElevationM": 1734,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.89282,
+      "lon": 43.605
+    },
+    "offPathM": 1329,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Мадзаска",
+      "place": "village",
+      "km": 1.6
+    }
+  },
+  "RU-osm965793398": {
+    "status": "ok",
+    "oneWayKm": 10.68,
+    "distanceKm": 21.4,
+    "ascentM": 2834,
+    "startElevationM": 1734,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.89282,
+      "lon": 43.605
+    },
+    "offPathM": 760,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Мадзаска",
+      "place": "village",
+      "km": 1.6
+    }
+  },
+  "RU-osm13850107318": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Мадзаска",
+      "place": "village",
+      "km": 4.3
+    }
+  },
+  "RU-osm13850107317": {
+    "status": "ok",
+    "oneWayKm": 8,
+    "distanceKm": 16,
+    "ascentM": 2095,
+    "startElevationM": 1734,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.89282,
+      "lon": 43.605
+    },
+    "offPathM": 1295,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Мадзаска",
+      "place": "village",
+      "km": 1.6
+    }
+  },
+  "RU-osm5553385007": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Арчиб",
+      "place": "village",
+      "km": 12.7
+    }
+  },
+  "RU-osm9370113228": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Арчиб",
+      "place": "village",
+      "km": 9.9
+    }
+  },
+  "RU-osm5553385025": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Бурши",
+      "place": "village",
+      "km": 13.7
+    }
+  },
+  "RU-osm13703635535": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Бурон",
+      "place": "village",
+      "km": 9.4
+    }
+  },
+  "RU-osm13703635538": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Бурон",
+      "place": "village",
+      "km": 8
+    }
+  },
+  "RU-osm13703259296": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Бурон",
+      "place": "village",
+      "km": 6.4
+    }
+  },
+  "RU-osm13707878984": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Бурон",
+      "place": "village",
+      "km": 7.6
+    }
+  },
+  "RU-osm5617741600": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Бурон",
+      "place": "village",
+      "km": 5.9
+    }
+  },
+  "RU-osm13703635551": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Бурон",
+      "place": "village",
+      "km": 4.4
+    }
+  },
+  "RU-osm13703635559": {
+    "status": "ok",
+    "oneWayKm": 14.07,
+    "distanceKm": 28.1,
+    "ascentM": 2663,
+    "startElevationM": 1379,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.82182,
+      "lon": 44.04992
+    },
+    "offPathM": 1038,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Мизур",
+      "place": "village",
+      "km": 3.2
+    }
+  },
+  "RU-osm13703635566": {
+    "status": "ok",
+    "oneWayKm": 6.1,
+    "distanceKm": 12.2,
+    "ascentM": 1728,
+    "startElevationM": 2088,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.68778,
+      "lon": 44.08092
+    },
+    "offPathM": 1420,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Нар",
+      "place": "village",
+      "km": 4.9
+    }
+  },
+  "RU-osm5559996376": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Арчиб",
+      "place": "village",
+      "km": 11.5
+    }
+  },
+  "RU-osm9375571239": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Арчиб",
+      "place": "village",
+      "km": 16.1
+    }
+  },
+  "RU-osm5559999352": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Арчиб",
+      "place": "village",
+      "km": 18.4
+    }
+  },
+  "RU-osm5559998610": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Арчиб",
+      "place": "village",
+      "km": 14.6
+    }
+  },
+  "RU-osm5559999343": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Арчиб",
+      "place": "village",
+      "km": 18.5
+    }
+  },
+  "RU-osm5538390669": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Старая Саниба",
+      "place": "village",
+      "km": 9.2
+    }
+  },
+  "RU-osm427975428": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Старая Саниба",
+      "place": "village",
+      "km": 8.8
+    }
+  },
+  "RU-osm427975426": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Старая Саниба",
+      "place": "village",
+      "km": 9.2
+    }
+  },
+  "RU-osm427975435": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Старая Саниба",
+      "place": "village",
+      "km": 8
+    }
+  },
+  "RU-osm6959307347": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "ხონე",
+      "place": "village",
+      "km": 5.2
+    }
+  },
+  "RU-osm5913456176": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "ხონე",
+      "place": "village",
+      "km": 3.8
+    }
+  },
+  "RU-osm5913456177": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "მიცუ",
+      "place": "village",
+      "km": 4.2
+    }
+  },
+  "RU-osm10172314385": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "ხონე",
+      "place": "village",
+      "km": 4.7
+    }
+  },
+  "RU-osm5490819665": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Куруш",
+      "place": "village",
+      "km": 12.4
+    }
+  },
+  "RU-osm9428312736": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ухул",
+      "place": "village",
+      "km": 11
+    }
+  },
+  "RU-osm5339678960": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Куруш",
+      "place": "village",
+      "km": 12.1
+    }
+  },
+  "RU-osm996119389": {
+    "status": "ok",
+    "oneWayKm": 4.71,
+    "distanceKm": 9.4,
+    "ascentM": 1897,
+    "startElevationM": 2252,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.21905,
+      "lon": 42.6917
+    },
+    "offPathM": 914,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Эльбрус",
+      "place": "village",
+      "km": 5.8
+    }
+  },
+  "RU-osm996119405": {
+    "status": "ok",
+    "oneWayKm": 4.55,
+    "distanceKm": 9.1,
+    "ascentM": 1766,
+    "startElevationM": 2252,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.21905,
+      "lon": 42.6917
+    },
+    "offPathM": 987,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Эльбрус",
+      "place": "village",
+      "km": 5.8
+    }
+  },
+  "RU-osm996119402": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Нейтрино",
+      "place": "village",
+      "km": 7
+    }
+  },
+  "RU-osm996100030": {
+    "status": "ok",
+    "oneWayKm": 8.42,
+    "distanceKm": 16.8,
+    "ascentM": 1639,
+    "startElevationM": 2252,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.21905,
+      "lon": 42.6917
+    },
+    "offPathM": 758,
+    "gapsM": 269,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Эльбрус",
+      "place": "village",
+      "km": 5.8
+    }
+  },
+  "RU-osm996119409": {
+    "status": "ok",
+    "oneWayKm": 4.19,
+    "distanceKm": 8.4,
+    "ascentM": 1608,
+    "startElevationM": 2252,
+    "start": {
+      "kind": "road",
+      "name": "83К-023",
+      "parking": "",
+      "lat": 43.24236,
+      "lon": 42.7891
+    },
+    "offPathM": 1433,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Верхний Баксан",
+      "place": "village",
+      "km": 8.2
+    }
+  },
+  "RU-osm992913426": {
+    "status": "ok",
+    "oneWayKm": 3.88,
+    "distanceKm": 7.8,
+    "ascentM": 1395,
+    "startElevationM": 2358,
+    "start": {
+      "kind": "road",
+      "name": "Парковка на Поляну желаний",
+      "parking": "Парковка на Поляну желаний",
+      "lat": 43.21884,
+      "lon": 42.80771
+    },
+    "offPathM": 1028,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Верхний Баксан",
+      "place": "village",
+      "km": 11.2
+    }
+  },
+  "RU-osm5564351100": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хонох",
+      "place": "village",
+      "km": 4.6
+    }
+  },
+  "RU-osm5564350628": {
+    "status": "ok",
+    "oneWayKm": 8.28,
+    "distanceKm": 16.6,
+    "ascentM": 2561,
+    "startElevationM": 1755,
+    "start": {
+      "kind": "road",
+      "name": "улица Магомеда Багавдинова",
+      "parking": "",
+      "lat": 42.38475,
+      "lon": 46.07542
+    },
+    "offPathM": 1199,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Инхоквари",
+      "place": "village",
+      "km": 4
+    }
+  },
+  "RU-osm995181938": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Домбай",
+      "place": "village",
+      "km": 9.5
+    }
+  },
+  "RU-osm4670927905": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Домбай",
+      "place": "village",
+      "km": 14.6
+    }
+  },
+  "RU-osm2949535491": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Домбай",
+      "place": "village",
+      "km": 8.8
+    }
+  },
+  "RU-osm2949535450": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Домбай",
+      "place": "village",
+      "km": 12.9
+    }
+  },
+  "RU-osm995911884": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Эльбрус",
+      "place": "village",
+      "km": 8.4
+    }
+  },
+  "RU-osm995926651": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Эльбрус",
+      "place": "village",
+      "km": 6.3
+    }
+  },
+  "RU-osm995911882": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Эльбрус",
+      "place": "village",
+      "km": 7.2
+    }
+  },
+  "RU-osm995926641": {
+    "status": "ok",
+    "oneWayKm": 11.74,
+    "distanceKm": 23.5,
+    "ascentM": 2490,
+    "startElevationM": 1590,
+    "start": {
+      "kind": "road",
+      "name": "улица Кыртык",
+      "parking": "",
+      "lat": 43.31246,
+      "lon": 42.74904
+    },
+    "offPathM": 1364,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Верхний Баксан",
+      "place": "village",
+      "km": 0.4
+    }
+  },
+  "RU-osm995932442": {
+    "status": "ok",
+    "oneWayKm": 10.27,
+    "distanceKm": 20.5,
+    "ascentM": 2316,
+    "startElevationM": 1590,
+    "start": {
+      "kind": "road",
+      "name": "улица Кыртык",
+      "parking": "",
+      "lat": 43.31246,
+      "lon": 42.74904
+    },
+    "offPathM": 1477,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Верхний Баксан",
+      "place": "village",
+      "km": 0.4
+    }
+  },
+  "RU-osm996535031": {
+    "status": "ok",
+    "oneWayKm": 16.31,
+    "distanceKm": 32.6,
+    "ascentM": 3054,
+    "startElevationM": 2310,
+    "start": {
+      "kind": "road",
+      "name": "83К-011",
+      "parking": "",
+      "lat": 43.44025,
+      "lon": 42.55541
+    },
+    "offPathM": 796,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Терскол",
+      "place": "village",
+      "km": 20.8
+    }
+  },
+  "RU-osm5490819685": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Куруш",
+      "place": "village",
+      "km": 12.1
+    }
+  },
+  "RU-osm5560402697": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Куфа",
+      "place": "village",
+      "km": 8.5
+    }
+  },
+  "RU-osm9476639969": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хнов",
+      "place": "village",
+      "km": 12.2
+    }
+  },
+  "RU-osm5553385057": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Бурши",
+      "place": "village",
+      "km": 13.7
+    }
+  },
+  "RU-osm8498467809": {
+    "status": "ok",
+    "oneWayKm": 15.76,
+    "distanceKm": 31.5,
+    "ascentM": 1862,
+    "startElevationM": 2243,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.01665,
+      "lon": 47.08327
+    },
+    "offPathM": 7,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Бурши",
+      "place": "village",
+      "km": 2.3
+    }
+  },
+  "RU-osm9370262466": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Бурши",
+      "place": "village",
+      "km": 12.2
+    }
+  },
+  "RU-osm9370262453": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Бурши",
+      "place": "village",
+      "km": 10.2
+    }
+  },
+  "RU-osm5553385938": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Бурши",
+      "place": "village",
+      "km": 5.2
+    }
+  },
+  "RU-osm10882290272": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "შატილი",
+      "place": "village",
+      "km": 9.5
+    }
+  },
+  "RU-osm11506772754": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "შატილი",
+      "place": "village",
+      "km": 10.7
+    }
+  },
+  "RU-osm3620473904": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хурзук",
+      "place": "village",
+      "km": 22.6
+    }
+  },
+  "RU-osm427960631": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хурзук",
+      "place": "village",
+      "km": 23.2
+    }
+  },
+  "RU-osm5737548166": {
+    "status": "ok",
+    "oneWayKm": 10.89,
+    "distanceKm": 21.8,
+    "ascentM": 1828,
+    "startElevationM": 2030,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.28326,
+      "lon": 42.17305
+    },
+    "offPathM": 1316,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Хурзук",
+      "place": "village",
+      "km": 20.9
+    }
+  },
+  "RU-osm427960603": {
+    "status": "ok",
+    "oneWayKm": 11.79,
+    "distanceKm": 23.6,
+    "ascentM": 1968,
+    "startElevationM": 2030,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.28326,
+      "lon": 42.17305
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Хурзук",
+      "place": "village",
+      "km": 23.3
+    }
+  },
+  "RU-osm3438327688": {
+    "status": "ok",
+    "oneWayKm": 8.22,
+    "distanceKm": 16.4,
+    "ascentM": 1770,
+    "startElevationM": 2030,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.28326,
+      "lon": 42.17305
+    },
+    "offPathM": 1386,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Хурзук",
+      "place": "village",
+      "km": 22.4
+    }
+  },
+  "RU-osm3620643811": {
+    "status": "ok",
+    "oneWayKm": 11.07,
+    "distanceKm": 22.1,
+    "ascentM": 2393,
+    "startElevationM": 2030,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.28326,
+      "lon": 42.17305
+    },
+    "offPathM": 183,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Хурзук",
+      "place": "village",
+      "km": 15.4
+    }
+  },
+  "RU-osm2434732284": {
+    "status": "ok",
+    "oneWayKm": 7.71,
+    "distanceKm": 15.4,
+    "ascentM": 1873,
+    "startElevationM": 2030,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.28326,
+      "lon": 42.17305
+    },
+    "offPathM": 393,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Хурзук",
+      "place": "village",
+      "km": 16.4
+    }
+  },
+  "RU-osm3620643809": {
+    "status": "ok",
+    "oneWayKm": 8.07,
+    "distanceKm": 16.1,
+    "ascentM": 1812,
+    "startElevationM": 2030,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.28326,
+      "lon": 42.17305
+    },
+    "offPathM": 329,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Хурзук",
+      "place": "village",
+      "km": 17.3
+    }
+  },
+  "RU-osm4185180391": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хурзук",
+      "place": "village",
+      "km": 19.6
+    }
+  },
+  "RU-osm2441488825": {
+    "status": "ok",
+    "oneWayKm": 3.79,
+    "distanceKm": 7.6,
+    "ascentM": 1530,
+    "startElevationM": 2030,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.28431,
+      "lon": 42.17331
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Хурзук",
+      "place": "village",
+      "km": 15.7
+    }
+  },
+  "RU-osm3620643800": {
+    "status": "ok",
+    "oneWayKm": 4.39,
+    "distanceKm": 8.8,
+    "ascentM": 1601,
+    "startElevationM": 2030,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.28431,
+      "lon": 42.17331
+    },
+    "offPathM": 413,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Хурзук",
+      "place": "village",
+      "km": 14.5
+    }
+  },
+  "RU-osm427960596": {
+    "status": "ok",
+    "oneWayKm": 11.66,
+    "distanceKm": 23.3,
+    "ascentM": 1678,
+    "startElevationM": 2030,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.28326,
+      "lon": 42.17305
+    },
+    "offPathM": 916,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Хурзук",
+      "place": "village",
+      "km": 24.2
+    }
+  },
+  "RU-osm427888538": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хурзук",
+      "place": "village",
+      "km": 25.4
+    }
+  },
+  "RU-osm427960589": {
+    "status": "ok",
+    "oneWayKm": 11.83,
+    "distanceKm": 23.7,
+    "ascentM": 2114,
+    "startElevationM": 2030,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.28326,
+      "lon": 42.17305
+    },
+    "offPathM": 1091,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Хурзук",
+      "place": "village",
+      "km": 24.1
+    }
+  },
+  "RU-osm3615922330": {
+    "status": "ok",
+    "oneWayKm": 14.42,
+    "distanceKm": 28.8,
+    "ascentM": 2050,
+    "startElevationM": 1679,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.31272,
+      "lon": 42.00082
+    },
+    "offPathM": 603,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Хурзук",
+      "place": "village",
+      "km": 20.2
+    }
+  },
+  "RU-osm3615926571": {
+    "status": "ok",
+    "oneWayKm": 15.71,
+    "distanceKm": 31.4,
+    "ascentM": 2086,
+    "startElevationM": 1679,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.31272,
+      "lon": 42.00082
+    },
+    "offPathM": 944,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Хурзук",
+      "place": "village",
+      "km": 21.3
+    }
+  },
+  "RU-osm427888499": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хурзук",
+      "place": "village",
+      "km": 26.8
+    }
+  },
+  "RU-osm427888485": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хурзук",
+      "place": "village",
+      "km": 25.7
+    }
+  },
+  "RU-osm427888489": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хурзук",
+      "place": "village",
+      "km": 26.2
+    }
+  },
+  "RU-osm995911865": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Эльбрус",
+      "place": "village",
+      "km": 9.8
+    }
+  },
+  "RU-osm996534925": {
+    "status": "ok",
+    "oneWayKm": 21.77,
+    "distanceKm": 43.5,
+    "ascentM": 4410,
+    "startElevationM": 2310,
+    "start": {
+      "kind": "road",
+      "name": "83К-011",
+      "parking": "",
+      "lat": 43.44025,
+      "lon": 42.55541
+    },
+    "offPathM": 1227,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Терскол",
+      "place": "village",
+      "km": 20.8
+    }
+  },
+  "RU-osm4670928597": {
+    "status": "ok",
+    "oneWayKm": 23.4,
+    "distanceKm": 46.8,
+    "ascentM": 4688,
+    "startElevationM": 2310,
+    "start": {
+      "kind": "road",
+      "name": "83К-011",
+      "parking": "",
+      "lat": 43.44025,
+      "lon": 42.55541
+    },
+    "offPathM": 896,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Терскол",
+      "place": "village",
+      "km": 20.8
+    }
+  },
+  "RU-osm2113302115": {
+    "status": "ok",
+    "oneWayKm": 22.13,
+    "distanceKm": 44.3,
+    "ascentM": 4276,
+    "startElevationM": 2310,
+    "start": {
+      "kind": "road",
+      "name": "83К-011",
+      "parking": "",
+      "lat": 43.44025,
+      "lon": 42.55541
+    },
+    "offPathM": 675,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Терскол",
+      "place": "village",
+      "km": 20.8
+    }
+  },
+  "RU-osm995945579": {
+    "status": "ok",
+    "oneWayKm": 7.17,
+    "distanceKm": 14.3,
+    "ascentM": 1581,
+    "startElevationM": 2236,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.26107,
+      "lon": 42.51482
+    },
+    "offPathM": 1115,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Терскол",
+      "place": "village",
+      "km": 0.6
+    }
+  },
+  "RU-osm413344798": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ольгети",
+      "place": "village",
+      "km": 8.1
+    }
+  },
+  "RU-osm4488010599": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ольгети",
+      "place": "village",
+      "km": 9.6
+    }
+  },
+  "RU-osm413344796": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ольгети",
+      "place": "village",
+      "km": 7.3
+    }
+  },
+  "RU-osm7021644438": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Верхняя Балкария",
+      "place": "village",
+      "km": 12.7
+    }
+  },
+  "RU-osm7021644432": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Верхняя Балкария",
+      "place": "village",
+      "km": 11.8
+    }
+  },
+  "RU-osm7021644444": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Верхняя Балкария",
+      "place": "village",
+      "km": 13.8
+    }
+  },
+  "RU-osm5906280413": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Згил",
+      "place": "hamlet",
+      "km": 6.6
+    }
+  },
+  "RU-osm5559997526": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Гагар",
+      "place": "village",
+      "km": 5.6
+    }
+  },
+  "RU-osm1512998185": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Гагар",
+      "place": "village",
+      "km": 7.6
+    }
+  },
+  "RU-osm1512998303": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Гилиб",
+      "place": "village",
+      "km": 9.3
+    }
+  },
+  "RU-osm9404452137": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Гагар",
+      "place": "village",
+      "km": 4.5
+    }
+  },
+  "RU-osm9404388615": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Гагар",
+      "place": "village",
+      "km": 9.8
+    }
+  },
+  "RU-osm427888305": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Домбай",
+      "place": "village",
+      "km": 6.4
+    }
+  },
+  "RU-osm2949535490": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Домбай",
+      "place": "village",
+      "km": 7.2
+    }
+  },
+  "RU-osm2946427880": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Домбай",
+      "place": "village",
+      "km": 9.4
+    }
+  },
+  "RU-osm2949535478": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Домбай",
+      "place": "village",
+      "km": 7.7
+    }
+  },
+  "RU-osm11989673426": {
+    "status": "ok",
+    "oneWayKm": 2.83,
+    "distanceKm": 5.7,
+    "ascentM": 732,
+    "startElevationM": 2502,
+    "start": {
+      "kind": "lift",
+      "name": "2-х креселка 2500м",
+      "parking": "",
+      "lat": 43.29359,
+      "lon": 41.65386
+    },
+    "offPathM": 5,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Домбай",
+      "place": "village",
+      "km": 2.2
+    }
+  },
+  "RU-osm1512998631": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Начада",
+      "place": "village",
+      "km": 6.6
+    }
+  },
+  "RU-osm5561763060": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Начада",
+      "place": "village",
+      "km": 5.4
+    }
+  },
+  "RU-osm5559183308": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Начада",
+      "place": "village",
+      "km": 7
+    }
+  },
+  "RU-osm5559183285": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хиндах",
+      "place": "village",
+      "km": 6
+    }
+  },
+  "RU-osm11778801456": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Кардиб",
+      "place": "village",
+      "km": 6.3
+    }
+  },
+  "RU-osm11778847443": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Кардиб",
+      "place": "village",
+      "km": 6.4
+    }
+  },
+  "RU-osm5559183610": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Гочоб",
+      "place": "village",
+      "km": 9.7
+    }
+  },
+  "RU-osm5559998321": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Арчиб",
+      "place": "village",
+      "km": 8.7
+    }
+  },
+  "RU-osm5559998202": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Арчиб",
+      "place": "village",
+      "km": 6.4
+    }
+  },
+  "RU-osm5559998749": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Арчиб",
+      "place": "village",
+      "km": 4.7
+    }
+  },
+  "RU-osm9440299464": {
+    "status": "ok",
+    "oneWayKm": 3.6,
+    "distanceKm": 7.2,
+    "ascentM": 1062,
+    "startElevationM": 2150,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.05791,
+      "lon": 46.87869
+    },
+    "offPathM": 817,
+    "gapsM": 255,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Арчиб",
+      "place": "village",
+      "km": 1.3
+    }
+  },
+  "RU-osm427888208": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Домбай",
+      "place": "village",
+      "km": 14
+    }
+  },
+  "RU-osm4670924331": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Домбай",
+      "place": "village",
+      "km": 18.3
+    }
+  },
+  "RU-osm4465214363": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Домбай",
+      "place": "village",
+      "km": 17.3
+    }
+  },
+  "RU-osm4670926253": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Домбай",
+      "place": "village",
+      "km": 18.5
+    }
+  },
+  "RU-osm3757965636": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Домбай",
+      "place": "village",
+      "km": 18.4
+    }
+  },
+  "RU-osm4465214362": {
+    "status": "ok",
+    "oneWayKm": 15.04,
+    "distanceKm": 30.1,
+    "ascentM": 2691,
+    "startElevationM": 1864,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.36634,
+      "lon": 41.47985
+    },
+    "offPathM": 1472,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Домбай",
+      "place": "village",
+      "km": 18.8
+    }
+  },
+  "RU-osm3757965635": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Домбай",
+      "place": "village",
+      "km": 17.7
+    }
+  },
+  "RU-osm427888196": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Домбай",
+      "place": "village",
+      "km": 16.7
+    }
+  },
+  "RU-osm4465214360": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Домбай",
+      "place": "village",
+      "km": 16.1
+    }
+  },
+  "RU-osm2995667389": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Булунгу",
+      "place": "village",
+      "km": 9.7
+    }
+  },
+  "RU-osm1468842422": {
+    "status": "ok",
+    "oneWayKm": 8.91,
+    "distanceKm": 17.8,
+    "ascentM": 2100,
+    "startElevationM": 1713,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.2345,
+      "lon": 43.13428
+    },
+    "offPathM": 1347,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Булунгу",
+      "place": "village",
+      "km": 0.6
+    }
+  },
+  "RU-osm2961230801": {
+    "status": "ok",
+    "oneWayKm": 7.37,
+    "distanceKm": 14.7,
+    "ascentM": 1736,
+    "startElevationM": 1630,
+    "start": {
+      "kind": "road",
+      "name": "улица Братьев Макитовых",
+      "parking": "",
+      "lat": 43.23425,
+      "lon": 43.1256
+    },
+    "offPathM": 1262,
+    "gapsM": 214,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Булунгу",
+      "place": "village",
+      "km": 0.8
+    }
+  },
+  "RU-osm5560402701": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Куфа",
+      "place": "village",
+      "km": 7.1
+    }
+  },
+  "RU-osm5515874958": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Кусур",
+      "place": "village",
+      "km": 16.8
+    }
+  },
+  "RU-osm9405789489": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Кусур",
+      "place": "village",
+      "km": 8.1
+    }
+  },
+  "RU-osm9350730812": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Гакко",
+      "place": "village",
+      "km": 6
+    }
+  },
+  "RU-osm427975631": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Гули",
+      "place": "village",
+      "km": 11.6
+    }
+  },
+  "RU-osm427975623": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Гули",
+      "place": "village",
+      "km": 13.4
+    }
+  },
+  "RU-osm5560404931": {
+    "status": "ok",
+    "oneWayKm": 14.95,
+    "distanceKm": 29.9,
+    "ascentM": 2490,
+    "startElevationM": 1454,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.60688,
+      "lon": 47.31593
+    },
+    "offPathM": 580,
+    "gapsM": 1066,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Амсар",
+      "place": "village",
+      "km": 1.2
+    }
+  },
+  "RU-osm5560401554": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Куфа",
+      "place": "village",
+      "km": 9.8
+    }
+  },
+  "RU-osm5560401796": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Кина",
+      "place": "village",
+      "km": 8.6
+    }
+  },
+  "RU-osm5560405022": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Кина",
+      "place": "village",
+      "km": 6.8
+    }
+  },
+  "RU-osm5560404950": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Кина",
+      "place": "village",
+      "km": 5.3
+    }
+  },
+  "RU-osm5560401351": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Кина",
+      "place": "village",
+      "km": 11.7
+    }
+  },
+  "RU-osm5560403813": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Кусур",
+      "place": "village",
+      "km": 13.2
+    }
+  },
+  "RU-osm9375483796": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Кусур",
+      "place": "village",
+      "km": 17
+    }
+  },
+  "RU-osm5515875393": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Бурши",
+      "place": "village",
+      "km": 10.6
+    }
+  },
+  "RU-osm9370330901": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Цовкра-2",
+      "place": "village",
+      "km": 12
+    }
+  },
+  "RU-osm427888235": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Домбай",
+      "place": "village",
+      "km": 9.9
+    }
+  },
+  "RU-osm2946427878": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Домбай",
+      "place": "village",
+      "km": 4.6
+    }
+  },
+  "RU-osm4670925303": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Домбай",
+      "place": "village",
+      "km": 6.9
+    }
+  },
+  "RU-osm427888255": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Домбай",
+      "place": "village",
+      "km": 7
+    }
+  },
+  "RU-osm427888257": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Домбай",
+      "place": "village",
+      "km": 7
+    }
+  },
+  "RU-osm2954933180": {
+    "status": "ok",
+    "oneWayKm": 12.04,
+    "distanceKm": 24.1,
+    "ascentM": 2701,
+    "startElevationM": 2030,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.28326,
+      "lon": 42.17305
+    },
+    "offPathM": 0,
+    "gapsM": 11,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Хурзук",
+      "place": "village",
+      "km": 16
+    }
+  },
+  "RU-osm3620643810": {
+    "status": "ok",
+    "oneWayKm": 7.72,
+    "distanceKm": 15.4,
+    "ascentM": 2062,
+    "startElevationM": 1598,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.36364,
+      "lon": 41.99485
+    },
+    "offPathM": 512,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Учкулан",
+      "place": "village",
+      "km": 13
+    }
+  },
+  "RU-osm3620643807": {
+    "status": "ok",
+    "oneWayKm": 11.11,
+    "distanceKm": 22.2,
+    "ascentM": 2359,
+    "startElevationM": 1598,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.36364,
+      "lon": 41.99485
+    },
+    "offPathM": 544,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Учкулан",
+      "place": "village",
+      "km": 13
+    }
+  },
+  "RU-osm1430933377": {
+    "status": "ok",
+    "oneWayKm": 11.32,
+    "distanceKm": 22.6,
+    "ascentM": 2565,
+    "startElevationM": 1516,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.43269,
+      "lon": 42.03363
+    },
+    "offPathM": 584,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Учкулан",
+      "place": "village",
+      "km": 5.6
+    }
+  },
+  "RU-osm2954935145": {
+    "status": "ok",
+    "oneWayKm": 10.36,
+    "distanceKm": 20.7,
+    "ascentM": 1995,
+    "startElevationM": 1516,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.43269,
+      "lon": 42.03363
+    },
+    "offPathM": 756,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Учкулан",
+      "place": "village",
+      "km": 5.6
+    }
+  },
+  "RU-osm5515874982": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Аракул",
+      "place": "village",
+      "km": 13.8
+    }
+  },
+  "RU-osm5515875001": {
+    "status": "ok",
+    "oneWayKm": 15.12,
+    "distanceKm": 30.2,
+    "ascentM": 1803,
+    "startElevationM": 2155,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.95846,
+      "lon": 47.25479
+    },
+    "offPathM": 333,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Хосрех",
+      "place": "village",
+      "km": 4.2
+    }
+  },
+  "RU-osm4333436080": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Мадзаска",
+      "place": "village",
+      "km": 6.1
+    }
+  },
+  "RU-osm13850107314": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Мадзаска",
+      "place": "village",
+      "km": 5.8
+    }
+  },
+  "RU-osm13850107315": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Мадзаска",
+      "place": "village",
+      "km": 6.1
+    }
+  },
+  "RU-osm13850107316": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Мадзаска",
+      "place": "village",
+      "km": 6.3
+    }
+  },
+  "RU-osm5337372478": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Чираг",
+      "place": "village",
+      "km": 8.9
+    }
+  },
+  "RU-osm5337371467": {
+    "status": "ok",
+    "oneWayKm": 17.13,
+    "distanceKm": 34.3,
+    "ascentM": 2029,
+    "startElevationM": 1859,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.64258,
+      "lon": 47.38346
+    },
+    "offPathM": 1413,
+    "gapsM": 33,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Шиназ",
+      "place": "village",
+      "km": 2.7
+    }
+  },
+  "RU-osm5560401217": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Цудик",
+      "place": "village",
+      "km": 7.8
+    }
+  },
+  "RU-osm5337372195": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Чираг",
+      "place": "village",
+      "km": 6.7
+    }
+  },
+  "RU-osm9366202389": {
+    "status": "ok",
+    "oneWayKm": 15.89,
+    "distanceKm": 31.8,
+    "ascentM": 1852,
+    "startElevationM": 1859,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.64258,
+      "lon": 47.38346
+    },
+    "offPathM": 777,
+    "gapsM": 33,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Шиназ",
+      "place": "village",
+      "km": 2.7
+    }
+  },
+  "RU-osm5560402946": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Цудик",
+      "place": "village",
+      "km": 7.6
+    }
+  },
+  "RU-osm5515874953": {
+    "status": "ok",
+    "oneWayKm": 6.44,
+    "distanceKm": 12.9,
+    "ascentM": 1149,
+    "startElevationM": 2776,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.83754,
+      "lon": 47.37702
+    },
+    "offPathM": 1004,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Чираг",
+      "place": "village",
+      "km": 4.5
+    }
+  },
+  "RU-osm5337372466": {
+    "status": "ok",
+    "oneWayKm": 6.39,
+    "distanceKm": 12.8,
+    "ascentM": 1094,
+    "startElevationM": 2776,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.83754,
+      "lon": 47.37702
+    },
+    "offPathM": 844,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Чираг",
+      "place": "village",
+      "km": 4.5
+    }
+  },
+  "RU-osm5337371479": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Рича",
+      "place": "village",
+      "km": 8.2
+    }
+  },
+  "RU-osm5337370594": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Рича",
+      "place": "village",
+      "km": 8.2
+    }
+  },
+  "RU-osm5339679501": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хнов",
+      "place": "village",
+      "km": 9.9
+    }
+  },
+  "RU-osm427961682": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Нар",
+      "place": "village",
+      "km": 14.2
+    }
+  },
+  "RU-osm13711582486": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Нар",
+      "place": "village",
+      "km": 14.1
+    }
+  },
+  "RU-osm13711582485": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Нар",
+      "place": "village",
+      "km": 15.2
+    }
+  },
+  "RU-osm13711582479": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Нар",
+      "place": "village",
+      "km": 14
+    }
+  },
+  "RU-osm391242151": {
+    "status": "ok",
+    "oneWayKm": 9.8,
+    "distanceKm": 19.6,
+    "ascentM": 1996,
+    "startElevationM": 1849,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.45576,
+      "lon": 41.96865
+    },
+    "offPathM": 1265,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Верхняя Теберда",
+      "place": "village",
+      "km": 17.8
+    }
+  },
+  "RU-osm880388241": {
+    "status": "ok",
+    "oneWayKm": 8.91,
+    "distanceKm": 17.8,
+    "ascentM": 1779,
+    "startElevationM": 1844,
+    "start": {
+      "kind": "road",
+      "name": "91Н-023",
+      "parking": "",
+      "lat": 43.46101,
+      "lon": 41.9737
+    },
+    "offPathM": 1222,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Верхняя Теберда",
+      "place": "village",
+      "km": 17.9
+    }
+  },
+  "RU-osm5560403786": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Кусур",
+      "place": "village",
+      "km": 8.2
+    }
+  },
+  "RU-osm995995298": {
+    "status": "ok",
+    "oneWayKm": 5.45,
+    "distanceKm": 10.9,
+    "ascentM": 1956,
+    "startElevationM": 1963,
+    "start": {
+      "kind": "road",
+      "name": "83К-017",
+      "parking": "",
+      "lat": 43.24693,
+      "lon": 42.56312
+    },
+    "offPathM": 1448,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Терскол",
+      "place": "village",
+      "km": 4.2
+    }
+  },
+  "RU-osm991665194": {
+    "status": "ok",
+    "oneWayKm": 7.42,
+    "distanceKm": 14.8,
+    "ascentM": 1580,
+    "startElevationM": 2236,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.26107,
+      "lon": 42.51482
+    },
+    "offPathM": 753,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Терскол",
+      "place": "village",
+      "km": 0.6
+    }
+  },
+  "RU-osm991665427": {
+    "status": "ok",
+    "oneWayKm": 4.43,
+    "distanceKm": 8.9,
+    "ascentM": 1556,
+    "startElevationM": 2236,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.26107,
+      "lon": 42.51482
+    },
+    "offPathM": 882,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Терскол",
+      "place": "village",
+      "km": 0.6
+    }
+  },
+  "RU-osm14014087514": {
+    "status": "ok",
+    "oneWayKm": 3.21,
+    "distanceKm": 6.4,
+    "ascentM": 1398,
+    "startElevationM": 2153,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.25735,
+      "lon": 42.51616
+    },
+    "offPathM": 11,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Терскол",
+      "place": "village",
+      "km": 0.3
+    }
+  },
+  "RU-osm5564351773": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хонох",
+      "place": "village",
+      "km": 6.2
+    }
+  },
+  "RU-osm9394094035": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Инхоквари",
+      "place": "village",
+      "km": 6.2
+    }
+  },
+  "RU-osm5562118038": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хварши",
+      "place": "village",
+      "km": 5.6
+    }
+  },
+  "RU-osm4670929740": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "ზესხო",
+      "place": "village",
+      "km": 11.7
+    }
+  },
+  "RU-osm1334730272": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Тлянада",
+      "place": "village",
+      "km": 4.2
+    }
+  },
+  "RU-osm5561760652": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Шаитли",
+      "place": "village",
+      "km": 7.2
+    }
+  },
+  "RU-osm5561760519": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хонох",
+      "place": "village",
+      "km": 5.1
+    }
+  },
+  "RU-osm1512998538": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Шаитли",
+      "place": "village",
+      "km": 6.1
+    }
+  },
+  "RU-osm1512998675": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хонох",
+      "place": "village",
+      "km": 5.9
+    }
+  },
+  "RU-osm1512998716": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хонох",
+      "place": "village",
+      "km": 4.6
+    }
+  },
+  "RU-osm14349629531": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Верхняя Балкария",
+      "place": "village",
+      "km": 12.1
+    }
+  },
+  "RU-osm413339059": {
+    "status": "ok",
+    "oneWayKm": 18.71,
+    "distanceKm": 37.4,
+    "ascentM": 2523,
+    "startElevationM": 1188,
+    "start": {
+      "kind": "road",
+      "name": "улица Ульбашева",
+      "parking": "",
+      "lat": 43.1246,
+      "lon": 43.46791
+    },
+    "offPathM": 1389,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Верхняя Балкария",
+      "place": "village",
+      "km": 0.8
+    }
+  },
+  "RU-osm4471492574": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Архыз",
+      "place": "village",
+      "km": 19.7
+    }
+  },
+  "RU-osm1334355609": {
+    "status": "ok",
+    "oneWayKm": 17.14,
+    "distanceKm": 34.3,
+    "ascentM": 2225,
+    "startElevationM": 1586,
+    "start": {
+      "kind": "road",
+      "name": "Белая улица",
+      "parking": "",
+      "lat": 43.51134,
+      "lon": 41.20232
+    },
+    "offPathM": 1473,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Архыз",
+      "place": "village",
+      "km": 8.5
+    }
+  },
+  "RU-osm1333308342": {
+    "status": "ok",
+    "oneWayKm": 14.52,
+    "distanceKm": 29,
+    "ascentM": 2206,
+    "startElevationM": 1982,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.53575,
+      "lon": 41.08405
+    },
+    "offPathM": 228,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Архыз",
+      "place": "village",
+      "km": 16.1
+    }
+  },
+  "RU-osm1656363227": {
+    "status": "ok",
+    "oneWayKm": 9.37,
+    "distanceKm": 18.7,
+    "ascentM": 1224,
+    "startElevationM": 1982,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.53575,
+      "lon": 41.08405
+    },
+    "offPathM": 360,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Архыз",
+      "place": "village",
+      "km": 16.1
+    }
+  },
+  "RU-osm7050061293": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Мадзаска",
+      "place": "village",
+      "km": 10.3
+    }
+  },
+  "RU-osm413346801": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Мадзаска",
+      "place": "village",
+      "km": 3.9
+    }
+  },
+  "RU-osm4336539502": {
+    "status": "ok",
+    "oneWayKm": 12.85,
+    "distanceKm": 25.7,
+    "ascentM": 2502,
+    "startElevationM": 1380,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.95644,
+      "lon": 43.7202
+    },
+    "offPathM": 1308,
+    "gapsM": 285,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Махческ",
+      "place": "village",
+      "km": 5.4
+    }
+  },
+  "RU-osm2955037386": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хурзук",
+      "place": "village",
+      "km": 24.8
+    }
+  },
+  "RU-osm2955037388": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Учкулан",
+      "place": "village",
+      "km": 23.7
+    }
+  },
+  "RU-osm4670917518": {
+    "status": "ok",
+    "oneWayKm": 15.51,
+    "distanceKm": 31,
+    "ascentM": 2040,
+    "startElevationM": 1666,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.3194,
+      "lon": 42.00003
+    },
+    "offPathM": 1277,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Домбай",
+      "place": "village",
+      "km": 26.4
+    }
+  },
+  "RU-osm427888456": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Домбай",
+      "place": "village",
+      "km": 28.6
+    }
+  },
+  "RU-osm427888470": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хурзук",
+      "place": "village",
+      "km": 27.2
+    }
+  },
+  "RU-osm2955038579": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хурзук",
+      "place": "village",
+      "km": 21.7
+    }
+  },
+  "RU-osm4670922193": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Учкулан",
+      "place": "village",
+      "km": 20
+    }
+  },
+  "RU-osm1733866643": {
+    "status": "ok",
+    "oneWayKm": 7.04,
+    "distanceKm": 14.1,
+    "ascentM": 1805,
+    "startElevationM": 2030,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.28326,
+      "lon": 42.17305
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Хурзук",
+      "place": "village",
+      "km": 17.8
+    }
+  },
+  "RU-osm1837916697": {
+    "status": "ok",
+    "oneWayKm": 3.38,
+    "distanceKm": 6.8,
+    "ascentM": 1741,
+    "startElevationM": 2025,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.28557,
+      "lon": 42.17445
+    },
+    "offPathM": 0,
+    "gapsM": 100,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Хурзук",
+      "place": "village",
+      "km": 16.3
+    }
+  },
+  "RU-osm3620643812": {
+    "status": "ok",
+    "oneWayKm": 7.82,
+    "distanceKm": 15.6,
+    "ascentM": 1754,
+    "startElevationM": 2030,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.28326,
+      "lon": 42.17305
+    },
+    "offPathM": 637,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Хурзук",
+      "place": "village",
+      "km": 18.7
+    }
+  },
+  "RU-osm427960652": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Терскол",
+      "place": "village",
+      "km": 21.8
+    }
+  },
+  "RU-osm427960668": {
+    "status": "ok",
+    "oneWayKm": 25.75,
+    "distanceKm": 51.5,
+    "ascentM": 2809,
+    "startElevationM": 1622,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.3491,
+      "lon": 42.19649
+    },
+    "offPathM": 1202,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Терскол",
+      "place": "village",
+      "km": 18.4
+    }
+  },
+  "RU-osm4670919380": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Терскол",
+      "place": "village",
+      "km": 18.5
+    }
+  },
+  "RU-osm3620568244": {
+    "status": "ok",
+    "oneWayKm": 9.1,
+    "distanceKm": 18.2,
+    "ascentM": 1516,
+    "startElevationM": 2030,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.28326,
+      "lon": 42.17305
+    },
+    "offPathM": 826,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Хурзук",
+      "place": "village",
+      "km": 21.7
+    }
+  },
+  "RU-osm427960643": {
+    "status": "ok",
+    "oneWayKm": 8.2,
+    "distanceKm": 16.4,
+    "ascentM": 1440,
+    "startElevationM": 2030,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.28326,
+      "lon": 42.17305
+    },
+    "offPathM": 1078,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Хурзук",
+      "place": "village",
+      "km": 22.3
+    }
+  },
+  "RU-osm1855178130": {
+    "status": "ok",
+    "oneWayKm": 11.74,
+    "distanceKm": 23.5,
+    "ascentM": 2849,
+    "startElevationM": 2030,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.28326,
+      "lon": 42.17305
+    },
+    "offPathM": 1464,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Терскол",
+      "place": "village",
+      "km": 20.8
+    }
+  },
+  "RU-osm427960646": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хурзук",
+      "place": "village",
+      "km": 23
+    }
+  },
+  "RU-osm5559996584": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Гилиб",
+      "place": "village",
+      "km": 7.8
+    }
+  },
+  "RU-osm5559998131": {
+    "status": "ok",
+    "oneWayKm": 7.52,
+    "distanceKm": 15,
+    "ascentM": 1699,
+    "startElevationM": 1902,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.2341,
+      "lon": 46.67896
+    },
+    "offPathM": 1125,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Гочоб",
+      "place": "village",
+      "km": 1.3
+    }
+  },
+  "RU-osm2525104672": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Булунгу",
+      "place": "village",
+      "km": 6.9
+    }
+  },
+  "RU-osm3718588748": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Булунгу",
+      "place": "village",
+      "km": 10.5
+    }
+  },
+  "RU-osm3718588849": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Эльтюбю",
+      "place": "village",
+      "km": 9.8
+    }
+  },
+  "RU-osm14386355332": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Эльтюбю",
+      "place": "village",
+      "km": 5.1
+    }
+  },
+  "RU-osm9356229285": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Шидиб",
+      "place": "village",
+      "km": 6.4
+    }
+  },
+  "RU-osm5561761973": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Харада",
+      "place": "village",
+      "km": 8.6
+    }
+  },
+  "RU-osm9444860778": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Харада",
+      "place": "village",
+      "km": 5.6
+    }
+  },
+  "RU-osm391242217": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Теберда",
+      "place": "town",
+      "km": 12.2
+    }
+  },
+  "RU-osm1878795597": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Теберда",
+      "place": "town",
+      "km": 19
+    }
+  },
+  "RU-osm1657757818": {
+    "status": "ok",
+    "oneWayKm": 14.97,
+    "distanceKm": 29.9,
+    "ascentM": 2872,
+    "startElevationM": 1390,
+    "start": {
+      "kind": "road",
+      "name": "А-155",
+      "parking": "",
+      "lat": 43.38898,
+      "lon": 41.71077
+    },
+    "offPathM": 319,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Теберда",
+      "place": "town",
+      "km": 6.4
+    }
+  },
+  "RU-osm1657757821": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Теберда",
+      "place": "town",
+      "km": 16.9
+    }
+  },
+  "RU-osm991866388": {
+    "status": "ok",
+    "oneWayKm": 7.32,
+    "distanceKm": 14.6,
+    "ascentM": 1067,
+    "startElevationM": 2953,
+    "start": {
+      "kind": "lift",
+      "name": "Старый Кругозор",
+      "parking": "",
+      "lat": 43.27432,
+      "lon": 42.46066
+    },
+    "offPathM": 734,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Терскол",
+      "place": "village",
+      "km": 10.1
+    }
+  },
+  "RU-osm427960677": {
+    "status": "ok",
+    "oneWayKm": 27.25,
+    "distanceKm": 54.5,
+    "ascentM": 4018,
+    "startElevationM": 2370,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.26514,
+      "lon": 42.47659
+    },
+    "offPathM": 466,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Терскол",
+      "place": "village",
+      "km": 17.1
+    }
+  },
+  "RU-osm4670928675": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Терскол",
+      "place": "village",
+      "km": 13.3
+    }
+  },
+  "RU-osm3620819726": {
+    "status": "ok",
+    "oneWayKm": 27.39,
+    "distanceKm": 54.8,
+    "ascentM": 3979,
+    "startElevationM": 2370,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.26514,
+      "lon": 42.47659
+    },
+    "offPathM": 1168,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Терскол",
+      "place": "village",
+      "km": 17
+    }
+  },
+  "RU-osm1988011823": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Домбай",
+      "place": "village",
+      "km": 10.8
+    }
+  },
+  "RU-osm1988031283": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Домбай",
+      "place": "village",
+      "km": 14.4
+    }
+  },
+  "RU-osm2901010677": {
+    "status": "ok",
+    "oneWayKm": 6.28,
+    "distanceKm": 12.6,
+    "ascentM": 2059,
+    "startElevationM": 1695,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.29104,
+      "lon": 41.61896
+    },
+    "offPathM": 78,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Домбай",
+      "place": "village",
+      "km": 0.6
+    }
+  },
+  "RU-osm1988011811": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Домбай",
+      "place": "village",
+      "km": 12.8
+    }
+  },
+  "RU-osm1830535056": {
+    "status": "ok",
+    "oneWayKm": 15.04,
+    "distanceKm": 30.1,
+    "ascentM": 2964,
+    "startElevationM": 1393,
+    "start": {
+      "kind": "road",
+      "name": "А-155",
+      "parking": "",
+      "lat": 43.37623,
+      "lon": 41.69676
+    },
+    "offPathM": 83,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Домбай",
+      "place": "village",
+      "km": 11.1
+    }
+  },
+  "RU-osm2887498663": {
+    "status": "ok",
+    "oneWayKm": 14.56,
+    "distanceKm": 29.1,
+    "ascentM": 2586,
+    "startElevationM": 1393,
+    "start": {
+      "kind": "road",
+      "name": "А-155",
+      "parking": "",
+      "lat": 43.37623,
+      "lon": 41.69676
+    },
+    "offPathM": 755,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Домбай",
+      "place": "village",
+      "km": 11.1
+    }
+  },
+  "RU-osm2888766866": {
+    "status": "ok",
+    "oneWayKm": 6.51,
+    "distanceKm": 13,
+    "ascentM": 1634,
+    "startElevationM": 1866,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.29798,
+      "lon": 41.57196
+    },
+    "offPathM": 832,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Домбай",
+      "place": "village",
+      "km": 4.5
+    }
+  },
+  "RU-osm4462075233": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Домбай",
+      "place": "village",
+      "km": 9.3
+    }
+  },
+  "RU-osm2901010696": {
+    "status": "ok",
+    "oneWayKm": 5.19,
+    "distanceKm": 10.4,
+    "ascentM": 1539,
+    "startElevationM": 1695,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.29104,
+      "lon": 41.61896
+    },
+    "offPathM": 248,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Домбай",
+      "place": "village",
+      "km": 0.6
+    }
+  },
+  "RU-osm9411223710": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хнов",
+      "place": "village",
+      "km": 8.3
+    }
+  },
+  "RU-osm5560401187": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хнов",
+      "place": "village",
+      "km": 7.6
+    }
+  },
+  "RU-osm5339680541": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хнов",
+      "place": "village",
+      "km": 5.3
+    }
+  },
+  "RU-osm1668960304": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Теберда",
+      "place": "town",
+      "km": 21.2
+    }
+  },
+  "RU-osm4670923106": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Домбай",
+      "place": "village",
+      "km": 18
+    }
+  },
+  "RU-osm4670920257": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Домбай",
+      "place": "village",
+      "km": 18.5
+    }
+  },
+  "RU-osm4670930827": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Домбай",
+      "place": "village",
+      "km": 20.1
+    }
+  },
+  "RU-osm9043509434": {
+    "status": "ok",
+    "oneWayKm": 13.45,
+    "distanceKm": 26.9,
+    "ascentM": 2368,
+    "startElevationM": 2089,
+    "start": {
+      "kind": "road",
+      "name": "Военно-Сухумская дорога",
+      "parking": "",
+      "lat": 43.25254,
+      "lon": 41.83156
+    },
+    "offPathM": 762,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Домбай",
+      "place": "village",
+      "km": 21
+    }
+  },
+  "RU-osm2888486946": {
+    "status": "ok",
+    "oneWayKm": 10.95,
+    "distanceKm": 21.9,
+    "ascentM": 1493,
+    "startElevationM": 2089,
+    "start": {
+      "kind": "road",
+      "name": "Военно-Сухумская дорога",
+      "parking": "",
+      "lat": 43.25254,
+      "lon": 41.83156
+    },
+    "offPathM": 592,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Домбай",
+      "place": "village",
+      "km": 19.4
+    }
+  },
+  "RU-osm1654097578": {
+    "status": "ok",
+    "oneWayKm": 15.07,
+    "distanceKm": 30.1,
+    "ascentM": 3759,
+    "startElevationM": 1617,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.5032,
+      "lon": 41.53831
+    },
+    "offPathM": 1005,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Теберда",
+      "place": "town",
+      "km": 13.1
+    }
+  },
+  "RU-osm1654097595": {
+    "status": "ok",
+    "oneWayKm": 11.38,
+    "distanceKm": 22.8,
+    "ascentM": 2519,
+    "startElevationM": 1393,
+    "start": {
+      "kind": "road",
+      "name": "А-155",
+      "parking": "",
+      "lat": 43.37623,
+      "lon": 41.69676
+    },
+    "offPathM": 1210,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Теберда",
+      "place": "town",
+      "km": 12.1
+    }
+  },
+  "RU-osm1695968700": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Теберда",
+      "place": "town",
+      "km": 17.7
+    }
+  },
+  "RU-osm9364315465": {
+    "status": "ok",
+    "oneWayKm": 14.34,
+    "distanceKm": 28.7,
+    "ascentM": 1870,
+    "startElevationM": 2155,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.95846,
+      "lon": 47.25479
+    },
+    "offPathM": 1475,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Хосрех",
+      "place": "village",
+      "km": 4.2
+    }
+  },
+  "RU-osm4399522194": {
+    "status": "ok",
+    "oneWayKm": 10.84,
+    "distanceKm": 21.7,
+    "ascentM": 2409,
+    "startElevationM": 1666,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.3194,
+      "lon": 42.00003
+    },
+    "offPathM": 1095,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Учкулан",
+      "place": "village",
+      "km": 16.9
+    }
+  },
+  "RU-osm2952247072": {
+    "status": "ok",
+    "oneWayKm": 8.41,
+    "distanceKm": 16.8,
+    "ascentM": 1688,
+    "startElevationM": 1666,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.3194,
+      "lon": 42.00003
+    },
+    "offPathM": 212,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Учкулан",
+      "place": "village",
+      "km": 16.9
+    }
+  },
+  "RU-osm5559997437": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Камилух",
+      "place": "village",
+      "km": 6.5
+    }
+  },
+  "RU-osm5559997018": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Гагар",
+      "place": "village",
+      "km": 7.8
+    }
+  },
+  "RU-osm5561766091": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Камилух",
+      "place": "village",
+      "km": 4.6
+    }
+  },
+  "RU-osm5561771397": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Генеколоб",
+      "place": "village",
+      "km": 3.9
+    }
+  },
+  "RU-osm5561767458": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Тлянада",
+      "place": "village",
+      "km": 2.8
+    }
+  },
+  "RU-osm5560402280": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Аракул",
+      "place": "village",
+      "km": 5.4
+    }
+  },
+  "RU-osm5906385258": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хъæдысæр",
+      "place": "hamlet",
+      "km": 8.8
+    }
+  },
+  "RU-osm413371678": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хъæдысæр",
+      "place": "hamlet",
+      "km": 5.3
+    }
+  },
+  "RU-osm13188471201": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Згил",
+      "place": "hamlet",
+      "km": 5.5
+    }
+  },
+  "RU-osm5906280411": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хъæдысæр",
+      "place": "hamlet",
+      "km": 4.2
+    }
+  },
+  "RU-osm4431143439": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Домбай",
+      "place": "village",
+      "km": 11.3
+    }
+  },
+  "RU-osm427888221": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Домбай",
+      "place": "village",
+      "km": 12.5
+    }
+  },
+  "RU-osm9366255830": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Шиназ",
+      "place": "village",
+      "km": 9.3
+    }
+  },
+  "RU-osm5560402954": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Шиназ",
+      "place": "village",
+      "km": 8.2
+    }
+  },
+  "RU-osm2954935150": {
+    "status": "ok",
+    "oneWayKm": 11.32,
+    "distanceKm": 22.6,
+    "ascentM": 2423,
+    "startElevationM": 2030,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.28326,
+      "lon": 42.17305
+    },
+    "offPathM": 735,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Хурзук",
+      "place": "village",
+      "km": 16
+    }
+  },
+  "RU-osm1733800839": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хурзук",
+      "place": "village",
+      "km": 13.3
+    }
+  },
+  "RU-osm4670923163": {
+    "status": "ok",
+    "oneWayKm": 22.36,
+    "distanceKm": 44.7,
+    "ascentM": 4567,
+    "startElevationM": 2946,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.42549,
+      "lon": 42.44657
+    },
+    "offPathM": 510,
+    "gapsM": 253,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Хурзук",
+      "place": "village",
+      "km": 15.2
+    }
+  },
+  "RU-osm2870041017": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Гочоб",
+      "place": "village",
+      "km": 7.5
+    }
+  },
+  "RU-osm5562117269": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Терутли",
+      "place": "village",
+      "km": 6.6
+    }
+  },
+  "RU-osm427975857": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "გირევი",
+      "place": "village",
+      "km": 8.5
+    }
+  },
+  "RU-osm5559183200": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Дагбаш",
+      "place": "village",
+      "km": 5.2
+    }
+  },
+  "RU-osm1512998805": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Дагбаш",
+      "place": "village",
+      "km": 4.9
+    }
+  },
+  "RU-osm959262300": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Камилух",
+      "place": "village",
+      "km": 11
+    }
+  },
+  "RU-osm9399446029": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Камилух",
+      "place": "village",
+      "km": 12.3
+    }
+  },
+  "RU-osm9494759583": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Камилух",
+      "place": "village",
+      "km": 16.6
+    }
+  },
+  "RU-osm5562118059": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Инхоквари",
+      "place": "village",
+      "km": 6.1
+    }
+  },
+  "RU-osm2364331668": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Безенги",
+      "place": "village",
+      "km": 6.7
+    }
+  },
+  "RU-osm2344046572": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Безенги",
+      "place": "village",
+      "km": 5.2
+    }
+  },
+  "RU-osm6121065087": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Безенги",
+      "place": "village",
+      "km": 5.8
+    }
+  },
+  "RU-osm996508065": {
+    "status": "ok",
+    "oneWayKm": 8.69,
+    "distanceKm": 17.4,
+    "ascentM": 2067,
+    "startElevationM": 2946,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.42549,
+      "lon": 42.44657
+    },
+    "offPathM": 1314,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Хурзук",
+      "place": "village",
+      "km": 21.2
+    }
+  },
+  "RU-osm760248345": {
+    "status": "ok",
+    "oneWayKm": 7.11,
+    "distanceKm": 14.2,
+    "ascentM": 1981,
+    "startElevationM": 1963,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.45633,
+      "lon": 41.26602
+    },
+    "offPathM": 681,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Архыз",
+      "place": "village",
+      "km": 11.9
+    }
+  },
+  "RU-osm973770633": {
+    "status": "ok",
+    "oneWayKm": 6.37,
+    "distanceKm": 12.7,
+    "ascentM": 1529,
+    "startElevationM": 1963,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.45633,
+      "lon": 41.26602
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Архыз",
+      "place": "village",
+      "km": 11.9
+    }
+  },
+  "RU-osm844397179": {
+    "status": "ok",
+    "oneWayKm": 4.71,
+    "distanceKm": 9.4,
+    "ascentM": 1402,
+    "startElevationM": 1859,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.4693,
+      "lon": 41.25457
+    },
+    "offPathM": 9,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Архыз",
+      "place": "village",
+      "km": 10.6
+    }
+  },
+  "RU-osm1251062541": {
+    "status": "ok",
+    "oneWayKm": 5.72,
+    "distanceKm": 11.4,
+    "ascentM": 1692,
+    "startElevationM": 1859,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.4693,
+      "lon": 41.25457
+    },
+    "offPathM": 367,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Архыз",
+      "place": "village",
+      "km": 10.6
+    }
+  },
+  "RU-osm3891358184": {
+    "status": "ok",
+    "oneWayKm": 4.93,
+    "distanceKm": 9.9,
+    "ascentM": 1536,
+    "startElevationM": 1859,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.4693,
+      "lon": 41.25457
+    },
+    "offPathM": 464,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Архыз",
+      "place": "village",
+      "km": 10.6
+    }
+  },
+  "RU-osm5339679583": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хнов",
+      "place": "village",
+      "km": 15.1
+    }
+  },
+  "RU-osm3629907729": {
+    "status": "ok",
+    "oneWayKm": 12.66,
+    "distanceKm": 25.3,
+    "ascentM": 1759,
+    "startElevationM": 2324,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.38891,
+      "lon": 42.87229
+    },
+    "offPathM": 965,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Тырныауз",
+      "place": "town",
+      "km": 4.2
+    }
+  },
+  "RU-osm9356413684": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Кособ",
+      "place": "village",
+      "km": 4.8
+    }
+  },
+  "RU-osm5561773916": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Кособ",
+      "place": "village",
+      "km": 4.1
+    }
+  },
+  "RU-osm13703635557": {
+    "status": "ok",
+    "oneWayKm": 9.53,
+    "distanceKm": 19.1,
+    "ascentM": 1905,
+    "startElevationM": 2081,
+    "start": {
+      "kind": "road",
+      "name": "90К-023",
+      "parking": "",
+      "lat": 42.8114,
+      "lon": 43.95669
+    },
+    "offPathM": 897,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Бурон",
+      "place": "village",
+      "km": 4.5
+    }
+  },
+  "RU-osm928066809": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Терутли",
+      "place": "village",
+      "km": 14.9
+    }
+  },
+  "RU-osm928066808": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Терутли",
+      "place": "village",
+      "km": 11.6
+    }
+  },
+  "RU-osm6759144421": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Терутли",
+      "place": "village",
+      "km": 8.7
+    }
+  },
+  "RU-osm5559996151": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Камилух",
+      "place": "village",
+      "km": 9.4
+    }
+  },
+  "RU-osm427961827": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Уæллаг Рукъ",
+      "place": "village",
+      "km": 11
+    }
+  },
+  "RU-osm5338918539": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Дагбаш",
+      "place": "village",
+      "km": 7.5
+    }
+  },
+  "RU-osm5338918542": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Лологонитль",
+      "place": "village",
+      "km": 6.3
+    }
+  },
+  "RU-osm10236142055": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Тохота",
+      "place": "village",
+      "km": 8.7
+    }
+  },
+  "RU-osm1512998941": {
+    "status": "ok",
+    "oneWayKm": 5.83,
+    "distanceKm": 11.7,
+    "ascentM": 1392,
+    "startElevationM": 2264,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.44873,
+      "lon": 46.24268
+    },
+    "offPathM": 1464,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Тинди",
+      "place": "village",
+      "km": 8.9
+    }
+  },
+  "RU-osm1512998873": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Дагбаш",
+      "place": "village",
+      "km": 6
+    }
+  },
+  "RU-osm5339678155": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Гдым",
+      "place": "village",
+      "km": 5.3
+    }
+  },
+  "RU-osm9411223708": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Гдым",
+      "place": "village",
+      "km": 4.9
+    }
+  },
+  "RU-osm5339678329": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Гдым",
+      "place": "village",
+      "km": 4
+    }
+  },
+  "RU-osm5339677261": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Гдым",
+      "place": "village",
+      "km": 9.8
+    }
+  },
+  "RU-osm1654111456": {
+    "status": "ok",
+    "oneWayKm": 12.2,
+    "distanceKm": 24.4,
+    "ascentM": 2781,
+    "startElevationM": 1358,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.50121,
+      "lon": 41.74548
+    },
+    "offPathM": 440,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Верхняя Теберда",
+      "place": "village",
+      "km": 5.3
+    }
+  },
+  "RU-osm4463622806": {
+    "status": "ok",
+    "oneWayKm": 8.54,
+    "distanceKm": 17.1,
+    "ascentM": 1699,
+    "startElevationM": 1530,
+    "start": {
+      "kind": "road",
+      "name": "91Н-015",
+      "parking": "",
+      "lat": 43.53971,
+      "lon": 41.57688
+    },
+    "offPathM": 586,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Верхняя Теберда",
+      "place": "village",
+      "km": 16.5
+    }
+  },
+  "RU-osm427888510": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хурзук",
+      "place": "village",
+      "km": 28.2
+    }
+  },
+  "RU-osm13898168799": {
+    "status": "ok",
+    "oneWayKm": 12.06,
+    "distanceKm": 24.1,
+    "ascentM": 2069,
+    "startElevationM": 1724,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.99104,
+      "lon": 43.7518
+    },
+    "offPathM": 759,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Махческ",
+      "place": "village",
+      "km": 4.3
+    }
+  },
+  "RU-osm4428517261": {
+    "status": "ok",
+    "oneWayKm": 14.15,
+    "distanceKm": 28.3,
+    "ascentM": 2335,
+    "startElevationM": 1724,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.99104,
+      "lon": 43.7518
+    },
+    "offPathM": 807,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Махческ",
+      "place": "village",
+      "km": 4.3
+    }
+  },
+  "RU-osm13898407533": {
+    "status": "ok",
+    "oneWayKm": 16.7,
+    "distanceKm": 33.4,
+    "ascentM": 2814,
+    "startElevationM": 1175,
+    "start": {
+      "kind": "road",
+      "name": "улица Ленина",
+      "parking": "",
+      "lat": 43.14209,
+      "lon": 43.68556
+    },
+    "offPathM": 1041,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ташлы-Тала",
+      "place": "village",
+      "km": 0.9
+    }
+  },
+  "RU-osm13898168800": {
+    "status": "ok",
+    "oneWayKm": 9.61,
+    "distanceKm": 19.2,
+    "ascentM": 1499,
+    "startElevationM": 1724,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.99104,
+      "lon": 43.7518
+    },
+    "offPathM": 336,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Махческ",
+      "place": "village",
+      "km": 4.3
+    }
+  },
+  "RU-osm4670923115": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Теберда",
+      "place": "town",
+      "km": 8.4
+    }
+  },
+  "RU-osm1657757837": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Теберда",
+      "place": "town",
+      "km": 5.8
+    }
+  },
+  "RU-osm391242223": {
+    "status": "ok",
+    "oneWayKm": 9.7,
+    "distanceKm": 19.4,
+    "ascentM": 2802,
+    "startElevationM": 1882,
+    "start": {
+      "kind": "road",
+      "name": "Военно-Сухумская дорога",
+      "parking": "",
+      "lat": 43.28415,
+      "lon": 41.79486
+    },
+    "offPathM": 360,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Домбай",
+      "place": "village",
+      "km": 13.6
+    }
+  },
+  "RU-osm760248348": {
+    "status": "ok",
+    "oneWayKm": 10.64,
+    "distanceKm": 21.3,
+    "ascentM": 2870,
+    "startElevationM": 1963,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.45633,
+      "lon": 41.26602
+    },
+    "offPathM": 1075,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Архыз",
+      "place": "village",
+      "km": 19.2
+    }
+  },
+  "RU-osm427888091": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Архыз",
+      "place": "village",
+      "km": 22.4
+    }
+  },
+  "RU-osm2540304657": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Архыз",
+      "place": "village",
+      "km": 20
+    }
+  },
+  "RU-osm996406066": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хурзук",
+      "place": "village",
+      "km": 9.4
+    }
+  },
+  "RU-osm1835385254": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хурзук",
+      "place": "village",
+      "km": 7.2
+    }
+  },
+  "RU-osm302914121": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Гельмец",
+      "place": "village",
+      "km": 15.1
+    }
+  },
+  "RU-osm5560404595": {
+    "status": "ok",
+    "oneWayKm": 7.32,
+    "distanceKm": 14.6,
+    "ascentM": 2432,
+    "startElevationM": 1807,
+    "start": {
+      "kind": "road",
+      "name": "улица О. Омариева",
+      "parking": "",
+      "lat": 41.69428,
+      "lon": 47.20953
+    },
+    "offPathM": 1122,
+    "gapsM": 190,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ихрек",
+      "place": "village",
+      "km": 0
+    }
+  },
+  "RU-osm9411223707": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Фий",
+      "place": "village",
+      "km": 5.5
+    }
+  },
+  "RU-osm5560404801": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Кусур",
+      "place": "village",
+      "km": 5.8
+    }
+  },
+  "RU-osm9405789491": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Кусур",
+      "place": "village",
+      "km": 3
+    }
+  },
+  "RU-osm5573879760": {
+    "status": "ok",
+    "oneWayKm": 5.38,
+    "distanceKm": 10.8,
+    "ascentM": 1765,
+    "startElevationM": 1795,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.14819,
+      "lon": 43.39922
+    },
+    "offPathM": 611,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Верхняя Балкария",
+      "place": "village",
+      "km": 5.4
+    }
+  },
+  "RU-osm4388322556": {
+    "status": "ok",
+    "oneWayKm": 13.15,
+    "distanceKm": 26.3,
+    "ascentM": 2055,
+    "startElevationM": 1721,
+    "start": {
+      "kind": "road",
+      "name": "83К-073",
+      "parking": "",
+      "lat": 43.14352,
+      "lon": 43.39893
+    },
+    "offPathM": 887,
+    "gapsM": 202,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Верхняя Балкария",
+      "place": "village",
+      "km": 5.2
+    }
+  },
+  "RU-osm4450545405": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Безенги",
+      "place": "village",
+      "km": 7.5
+    }
+  },
+  "RU-osm4670925385": {
+    "status": "ok",
+    "oneWayKm": 8.15,
+    "distanceKm": 16.3,
+    "ascentM": 1876,
+    "startElevationM": 1631,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.17305,
+      "lon": 43.24195
+    },
+    "offPathM": 426,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Безенги",
+      "place": "village",
+      "km": 5.9
+    }
+  },
+  "RU-osm5560404188": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Кусур",
+      "place": "village",
+      "km": 9.1
+    }
+  },
+  "RU-osm9405789470": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Кусур",
+      "place": "village",
+      "km": 8.9
+    }
+  },
+  "RU-osm5560404342": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Мишлеш",
+      "place": "village",
+      "km": 5.3
+    }
+  },
+  "RU-osm4422841316": {
+    "status": "ok",
+    "oneWayKm": 17.77,
+    "distanceKm": 35.5,
+    "ascentM": 5079,
+    "startElevationM": 1963,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.45633,
+      "lon": 41.26602
+    },
+    "offPathM": 1279,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Архыз",
+      "place": "village",
+      "km": 21.2
+    }
+  },
+  "RU-osm1252325589": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Архыз",
+      "place": "village",
+      "km": 21.2
+    }
+  },
+  "RU-osm10236142054": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Тохота",
+      "place": "village",
+      "km": 5.4
+    }
+  },
+  "RU-osm302914086": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Гельмец",
+      "place": "village",
+      "km": 6.4
+    }
+  },
+  "RU-osm9419125401": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Гельмец",
+      "place": "village",
+      "km": 10.5
+    }
+  },
+  "RU-osm9419125402": {
+    "status": "ok",
+    "oneWayKm": 6.62,
+    "distanceKm": 13.2,
+    "ascentM": 1729,
+    "startElevationM": 1876,
+    "start": {
+      "kind": "road",
+      "name": "Горная улица",
+      "parking": "",
+      "lat": 41.58048,
+      "lon": 47.17755
+    },
+    "offPathM": 1273,
+    "gapsM": 649,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Гельмец",
+      "place": "village",
+      "km": 4.9
+    }
+  },
+  "RU-osm5560401019": {
+    "status": "ok",
+    "oneWayKm": 7.69,
+    "distanceKm": 15.4,
+    "ascentM": 1945,
+    "startElevationM": 1616,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.52327,
+      "lon": 47.07503
+    },
+    "offPathM": 740,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Гельмец",
+      "place": "village",
+      "km": 14.2
+    }
+  },
+  "RU-osm5553384947": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Шалиб",
+      "place": "village",
+      "km": 4.4
+    }
+  },
+  "RU-osm5339680527": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хнов",
+      "place": "village",
+      "km": 7.2
+    }
+  },
+  "RU-osm11407825450": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хлют",
+      "place": "village",
+      "km": 8.7
+    }
+  },
+  "RU-osm5339678610": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Зрых",
+      "place": "village",
+      "km": 6.4
+    }
+  },
+  "RU-osm11413392720": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хлют",
+      "place": "village",
+      "km": 4.5
+    }
+  },
+  "RU-osm1830535061": {
+    "status": "ok",
+    "oneWayKm": 15.5,
+    "distanceKm": 31,
+    "ascentM": 3052,
+    "startElevationM": 1393,
+    "start": {
+      "kind": "road",
+      "name": "А-155",
+      "parking": "",
+      "lat": 43.37623,
+      "lon": 41.69676
+    },
+    "offPathM": 1018,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Теберда",
+      "place": "town",
+      "km": 8.1
+    }
+  },
+  "RU-osm1781854243": {
+    "status": "ok",
+    "oneWayKm": 11.06,
+    "distanceKm": 22.1,
+    "ascentM": 1947,
+    "startElevationM": 1393,
+    "start": {
+      "kind": "road",
+      "name": "А-155",
+      "parking": "",
+      "lat": 43.37623,
+      "lon": 41.69676
+    },
+    "offPathM": 1014,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Теберда",
+      "place": "town",
+      "km": 8.1
+    }
+  },
+  "RU-osm5562117289": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Терутли",
+      "place": "village",
+      "km": 5.7
+    }
+  },
+  "RU-osm5553384969": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Шалиб",
+      "place": "village",
+      "km": 5.3
+    }
+  },
+  "RU-osm1338524910": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Талсух",
+      "place": "village",
+      "km": 7.4
+    }
+  },
+  "RU-osm10236070524": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Камилух",
+      "place": "village",
+      "km": 6.9
+    }
+  },
+  "RU-osm412944999": {
+    "status": "ok",
+    "oneWayKm": 7.9,
+    "distanceKm": 15.8,
+    "ascentM": 2257,
+    "startElevationM": 1382,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.83445,
+      "lon": 44.28802
+    },
+    "offPathM": 427,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Верхний Фиагдон",
+      "place": "village",
+      "km": 1.7
+    }
+  },
+  "RU-osm10172314386": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "ანატორი",
+      "place": "village",
+      "km": 4
+    }
+  },
+  "RU-osm1334730297": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Кутлаб",
+      "place": "village",
+      "km": 6.7
+    }
+  },
+  "RU-osm1512998253": {
+    "status": "ok",
+    "oneWayKm": 7.33,
+    "distanceKm": 14.7,
+    "ascentM": 1628,
+    "startElevationM": 2179,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.10267,
+      "lon": 46.21722
+    },
+    "offPathM": 820,
+    "gapsM": 18,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Тлядал",
+      "place": "village",
+      "km": 2.6
+    }
+  },
+  "RU-osm4670927903": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Архыз",
+      "place": "village",
+      "km": 24.1
+    }
+  },
+  "RU-osm427888117": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Архыз",
+      "place": "village",
+      "km": 24.8
+    }
+  },
+  "RU-osm3629911325": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Верхний Баксан",
+      "place": "village",
+      "km": 15.7
+    }
+  },
+  "RU-osm1787148166": {
+    "status": "ok",
+    "oneWayKm": 8.7,
+    "distanceKm": 17.4,
+    "ascentM": 2053,
+    "startElevationM": 1641,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.49176,
+      "lon": 41.52339
+    },
+    "offPathM": 1479,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Архыз",
+      "place": "village",
+      "km": 16.8
+    }
+  },
+  "RU-osm412929789": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Садон",
+      "place": "village",
+      "km": 8.3
+    }
+  },
+  "RU-osm4012325905": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Садон",
+      "place": "village",
+      "km": 10.6
+    }
+  },
+  "RU-osm13707879038": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Садон",
+      "place": "village",
+      "km": 11.2
+    }
+  },
+  "RU-osm13707879011": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Садон",
+      "place": "village",
+      "km": 6.5
+    }
+  },
+  "RU-osm5564349855": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Гакко",
+      "place": "village",
+      "km": 4.5
+    }
+  },
+  "RU-osm9335590900": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Згил",
+      "place": "hamlet",
+      "km": 4.3
+    }
+  },
+  "RU-osm9338114209": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Камсхо",
+      "place": "hamlet",
+      "km": 7.3
+    }
+  },
+  "RU-osm5561763086": {
+    "status": "ok",
+    "oneWayKm": 4.1,
+    "distanceKm": 8.2,
+    "ascentM": 1498,
+    "startElevationM": 1980,
+    "start": {
+      "kind": "road",
+      "name": "улица Абдулхамида Ибрагимова",
+      "parking": "",
+      "lat": 41.94522,
+      "lon": 46.55239
+    },
+    "offPathM": 813,
+    "gapsM": 188,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Герель",
+      "place": "village",
+      "km": 0.1
+    }
+  },
+  "RU-osm1334532640": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Гведыш",
+      "place": "village",
+      "km": 3.4
+    }
+  },
+  "RU-osm9416354617": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Сумета",
+      "place": "village",
+      "km": 6.7
+    }
+  },
+  "RU-osm1837934191": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хурзук",
+      "place": "village",
+      "km": 15.2
+    }
+  },
+  "RU-osm2540304656": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Архыз",
+      "place": "village",
+      "km": 21.8
+    }
+  },
+  "RU-osm1333300713": {
+    "status": "ok",
+    "oneWayKm": 10.09,
+    "distanceKm": 20.2,
+    "ascentM": 1374,
+    "startElevationM": 1982,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.53575,
+      "lon": 41.08405
+    },
+    "offPathM": 1019,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Архыз",
+      "place": "village",
+      "km": 18.5
+    }
+  },
+  "RU-osm1333296300": {
+    "status": "ok",
+    "oneWayKm": 10.79,
+    "distanceKm": 21.6,
+    "ascentM": 1598,
+    "startElevationM": 1982,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.53575,
+      "lon": 41.08405
+    },
+    "offPathM": 602,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Архыз",
+      "place": "village",
+      "km": 16.7
+    }
+  },
+  "RU-osm996757190": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Нейтрино",
+      "place": "village",
+      "km": 18
+    }
+  },
+  "RU-osm1658652881": {
+    "status": "ok",
+    "oneWayKm": 24.25,
+    "distanceKm": 48.5,
+    "ascentM": 4713,
+    "startElevationM": 1216,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.61904,
+      "lon": 40.44485
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Загедан",
+      "place": "village",
+      "km": 24.4
+    }
+  },
+  "RU-osm1018709090": {
+    "status": "ok",
+    "oneWayKm": 14.27,
+    "distanceKm": 28.5,
+    "ascentM": 3282,
+    "startElevationM": 1093,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.65294,
+      "lon": 40.40281
+    },
+    "offPathM": 308,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Эстосадок",
+      "place": "village",
+      "km": 20.8
+    }
+  },
+  "RU-osm13898264306": {
+    "status": "ok",
+    "oneWayKm": 10.62,
+    "distanceKm": 21.2,
+    "ascentM": 1685,
+    "startElevationM": 1821,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.90005,
+      "lon": 43.71317
+    },
+    "offPathM": 847,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Дзинага",
+      "place": "village",
+      "km": 0.8
+    }
+  },
+  "RU-osm4336539501": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Махческ",
+      "place": "village",
+      "km": 4.4
+    }
+  },
+  "RU-osm2952242876": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Учкулан",
+      "place": "village",
+      "km": 13.7
+    }
+  },
+  "RU-osm11407461102": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Куфа",
+      "place": "village",
+      "km": 16.8
+    }
+  },
+  "RU-osm1837899046": {
+    "status": "ok",
+    "oneWayKm": 13.6,
+    "distanceKm": 27.2,
+    "ascentM": 1971,
+    "startElevationM": 1540,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.42779,
+      "lon": 42.1675
+    },
+    "offPathM": 1399,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Хурзук",
+      "place": "village",
+      "km": 1
+    }
+  },
+  "RU-osm1837885062": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хурзук",
+      "place": "village",
+      "km": 8.1
+    }
+  },
+  "RU-osm793023589": {
+    "status": "ok",
+    "oneWayKm": 10.11,
+    "distanceKm": 20.2,
+    "ascentM": 1771,
+    "startElevationM": 1979,
+    "start": {
+      "kind": "road",
+      "name": "Мечетьская улица",
+      "parking": "",
+      "lat": 42.54965,
+      "lon": 46.02955
+    },
+    "offPathM": 971,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Верхнее Гаквари",
+      "place": "village",
+      "km": 0.3
+    }
+  },
+  "RU-osm11505905406": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ведучи",
+      "place": "village",
+      "km": 14.1
+    }
+  },
+  "RU-osm5559184644": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Гочоб",
+      "place": "village",
+      "km": 4.1
+    }
+  },
+  "RU-osm5562117806": {
+    "status": "ok",
+    "oneWayKm": 4.88,
+    "distanceKm": 9.8,
+    "ascentM": 1490,
+    "startElevationM": 1792,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.23626,
+      "lon": 46.05808
+    },
+    "offPathM": 821,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Шаитли",
+      "place": "village",
+      "km": 0.5
+    }
+  },
+  "RU-osm5561766410": {
+    "status": "ok",
+    "oneWayKm": 19.25,
+    "distanceKm": 38.5,
+    "ascentM": 2947,
+    "startElevationM": 1767,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.97247,
+      "lon": 46.50625
+    },
+    "offPathM": 503,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Салда",
+      "place": "village",
+      "km": 0.3
+    }
+  },
+  "RU-osm1014750796": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Риҵа",
+      "place": "hamlet",
+      "km": 9.5
+    }
+  },
+  "RU-osm13034056103": {
+    "status": "ok",
+    "oneWayKm": 10.96,
+    "distanceKm": 21.9,
+    "ascentM": 2417,
+    "startElevationM": 1180,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.61512,
+      "lon": 40.43527
+    },
+    "offPathM": 585,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Риҵа",
+      "place": "hamlet",
+      "km": 11.8
+    }
+  },
+  "RU-osm1005878846": {
+    "status": "ok",
+    "oneWayKm": 13.05,
+    "distanceKm": 26.1,
+    "ascentM": 2479,
+    "startElevationM": 1584,
+    "start": {
+      "kind": "road",
+      "name": "G->H",
+      "parking": "",
+      "lat": 43.6942,
+      "lon": 40.35034
+    },
+    "offPathM": 720,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Эстосадок",
+      "place": "village",
+      "km": 16.6
+    }
+  },
+  "RU-osm483422023": {
+    "status": "ok",
+    "oneWayKm": 11.48,
+    "distanceKm": 23,
+    "ascentM": 2284,
+    "startElevationM": 1584,
+    "start": {
+      "kind": "road",
+      "name": "G->H",
+      "parking": "",
+      "lat": 43.6942,
+      "lon": 40.35034
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Эстосадок",
+      "place": "village",
+      "km": 15
+    }
+  },
+  "RU-osm4670921239": {
+    "status": "ok",
+    "oneWayKm": 14.35,
+    "distanceKm": 28.7,
+    "ascentM": 2402,
+    "startElevationM": 1584,
+    "start": {
+      "kind": "road",
+      "name": "G->H",
+      "parking": "",
+      "lat": 43.6942,
+      "lon": 40.35034
+    },
+    "offPathM": 737,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Эстосадок",
+      "place": "village",
+      "km": 17.4
+    }
+  },
+  "RU-osm1020629529": {
+    "status": "ok",
+    "oneWayKm": 15.84,
+    "distanceKm": 31.7,
+    "ascentM": 3246,
+    "startElevationM": 1336,
+    "start": {
+      "kind": "road",
+      "name": "Центральная улица",
+      "parking": "",
+      "lat": 43.7013,
+      "lon": 40.78623
+    },
+    "offPathM": 425,
+    "gapsM": 0,
+    "maxSac": 6,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Загедан",
+      "place": "village",
+      "km": 9.9
+    }
+  },
+  "RU-osm1654061844": {
+    "status": "ok",
+    "oneWayKm": 14,
+    "distanceKm": 28,
+    "ascentM": 2042,
+    "startElevationM": 1336,
+    "start": {
+      "kind": "road",
+      "name": "Центральная улица",
+      "parking": "",
+      "lat": 43.7013,
+      "lon": 40.78623
+    },
+    "offPathM": 430,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Загедан",
+      "place": "village",
+      "km": 9.9
+    }
+  },
+  "RU-osm1020630882": {
+    "status": "ok",
+    "oneWayKm": 14.47,
+    "distanceKm": 28.9,
+    "ascentM": 2115,
+    "startElevationM": 1336,
+    "start": {
+      "kind": "road",
+      "name": "Центральная улица",
+      "parking": "",
+      "lat": 43.7013,
+      "lon": 40.78623
+    },
+    "offPathM": 152,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Загедан",
+      "place": "village",
+      "km": 9.9
+    }
+  },
+  "RU-osm471331310": {
+    "status": "ok",
+    "oneWayKm": 11.17,
+    "distanceKm": 22.3,
+    "ascentM": 2381,
+    "startElevationM": 1336,
+    "start": {
+      "kind": "road",
+      "name": "Центральная улица",
+      "parking": "",
+      "lat": 43.7013,
+      "lon": 40.78623
+    },
+    "offPathM": 1014,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Загедан",
+      "place": "village",
+      "km": 9.9
+    }
+  },
+  "RU-osm1020631466": {
+    "status": "ok",
+    "oneWayKm": 14.22,
+    "distanceKm": 28.4,
+    "ascentM": 2062,
+    "startElevationM": 1336,
+    "start": {
+      "kind": "road",
+      "name": "Центральная улица",
+      "parking": "",
+      "lat": 43.7013,
+      "lon": 40.78623
+    },
+    "offPathM": 304,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Загедан",
+      "place": "village",
+      "km": 9.9
+    }
+  },
+  "RU-osm9368016774": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Оттал",
+      "place": "village",
+      "km": 3.3
+    }
+  },
+  "RU-osm4754803631": {
+    "status": "ok",
+    "oneWayKm": 17.16,
+    "distanceKm": 34.3,
+    "ascentM": 3308,
+    "startElevationM": 572,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.70019,
+      "lon": 40.26672
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Эстосадок",
+      "place": "village",
+      "km": 1.7
+    }
+  },
+  "RU-osm4670924291": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Архыз",
+      "place": "village",
+      "km": 16.3
+    }
+  },
+  "RU-osm1819200902": {
+    "status": "ok",
+    "oneWayKm": 11.65,
+    "distanceKm": 23.3,
+    "ascentM": 3148,
+    "startElevationM": 1880,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.56387,
+      "lon": 41.17151
+    },
+    "offPathM": 1303,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Архыз",
+      "place": "village",
+      "km": 8.8
+    }
+  },
+  "RU-osm1819200859": {
+    "status": "ok",
+    "oneWayKm": 11.07,
+    "distanceKm": 22.1,
+    "ascentM": 2697,
+    "startElevationM": 1880,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.56387,
+      "lon": 41.17151
+    },
+    "offPathM": 650,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Архыз",
+      "place": "village",
+      "km": 8.8
+    }
+  },
+  "RU-osm1658638483": {
+    "status": "ok",
+    "oneWayKm": 24.3,
+    "distanceKm": 48.6,
+    "ascentM": 5469,
+    "startElevationM": 1336,
+    "start": {
+      "kind": "road",
+      "name": "Центральная улица",
+      "parking": "",
+      "lat": 43.7013,
+      "lon": 40.78623
+    },
+    "offPathM": 790,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Загедан",
+      "place": "village",
+      "km": 22.2
+    }
+  },
+  "RU-osm1845930535": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Загедан",
+      "place": "village",
+      "km": 18
+    }
+  },
+  "RU-osm3618983478": {
+    "status": "ok",
+    "oneWayKm": 10.8,
+    "distanceKm": 21.6,
+    "ascentM": 2093,
+    "startElevationM": 1336,
+    "start": {
+      "kind": "road",
+      "name": "Центральная улица",
+      "parking": "",
+      "lat": 43.7013,
+      "lon": 40.78623
+    },
+    "offPathM": 588,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Загедан",
+      "place": "village",
+      "km": 14.5
+    }
+  },
+  "RU-osm481146887": {
+    "status": "ok",
+    "oneWayKm": 16.84,
+    "distanceKm": 33.7,
+    "ascentM": 4015,
+    "startElevationM": 1350,
+    "start": {
+      "kind": "road",
+      "name": "Рожкао — Пхия",
+      "parking": "",
+      "lat": 43.60313,
+      "lon": 40.92259
+    },
+    "offPathM": 295,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Загедан",
+      "place": "village",
+      "km": 5.6
+    }
+  },
+  "RU-osm4670927960": {
+    "status": "ok",
+    "oneWayKm": 11.9,
+    "distanceKm": 23.8,
+    "ascentM": 2697,
+    "startElevationM": 1350,
+    "start": {
+      "kind": "road",
+      "name": "Рожкао — Пхия",
+      "parking": "",
+      "lat": 43.60313,
+      "lon": 40.92259
+    },
+    "offPathM": 483,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Загедан",
+      "place": "village",
+      "km": 5.6
+    }
+  },
+  "RU-osm1780121312": {
+    "status": "ok",
+    "oneWayKm": 11.02,
+    "distanceKm": 22,
+    "ascentM": 2397,
+    "startElevationM": 1277,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.64291,
+      "lon": 40.88145
+    },
+    "offPathM": 740,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Загедан",
+      "place": "village",
+      "km": 0.3
+    }
+  },
+  "RU-osm4670917585": {
+    "status": "ok",
+    "oneWayKm": 9.96,
+    "distanceKm": 19.9,
+    "ascentM": 2177,
+    "startElevationM": 1350,
+    "start": {
+      "kind": "road",
+      "name": "Рожкао — Пхия",
+      "parking": "",
+      "lat": 43.60313,
+      "lon": 40.92259
+    },
+    "offPathM": 291,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Загедан",
+      "place": "village",
+      "km": 5.6
+    }
+  },
+  "RU-osm1785863366": {
+    "status": "ok",
+    "oneWayKm": 14.21,
+    "distanceKm": 28.4,
+    "ascentM": 1907,
+    "startElevationM": 1425,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.46736,
+      "lon": 41.72347
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Теберда",
+      "place": "town",
+      "km": 3.3
+    }
+  },
+  "RU-osm1654097436": {
+    "status": "ok",
+    "oneWayKm": 9.9,
+    "distanceKm": 19.8,
+    "ascentM": 1758,
+    "startElevationM": 1425,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.46736,
+      "lon": 41.72347
+    },
+    "offPathM": 1476,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Теберда",
+      "place": "town",
+      "km": 3.3
+    }
+  },
+  "RU-osm6002555416": {
+    "status": "ok",
+    "oneWayKm": 14.1,
+    "distanceKm": 28.2,
+    "ascentM": 2812,
+    "startElevationM": 1880,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.56387,
+      "lon": 41.17151
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Архыз",
+      "place": "village",
+      "km": 16.7
+    }
+  },
+  "RU-osm4670921282": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Загедан",
+      "place": "village",
+      "km": 14.5
+    }
+  },
+  "RU-osm4670924326": {
+    "status": "ok",
+    "oneWayKm": 8.86,
+    "distanceKm": 17.7,
+    "ascentM": 2056,
+    "startElevationM": 1319,
+    "start": {
+      "kind": "road",
+      "name": "83К-042",
+      "parking": "",
+      "lat": 43.22909,
+      "lon": 43.32128
+    },
+    "offPathM": 1226,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Безенги",
+      "place": "village",
+      "km": 3.2
+    }
+  },
+  "RU-osm6759052214": {
+    "status": "ok",
+    "oneWayKm": 12.33,
+    "distanceKm": 24.7,
+    "ascentM": 1211,
+    "startElevationM": 2201,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.23215,
+      "lon": 45.83051
+    },
+    "offPathM": 474,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ретлоб",
+      "place": "village",
+      "km": 1.2
+    }
+  },
+  "RU-osm4670920192": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Эльтюбю",
+      "place": "village",
+      "km": 9.1
+    }
+  },
+  "RU-osm5564351359": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Нижнее Хваршини",
+      "place": "village",
+      "km": 2.8
+    }
+  },
+  "RU-osm1314753253": {
+    "status": "ok",
+    "oneWayKm": 4.95,
+    "distanceKm": 9.9,
+    "ascentM": 1446,
+    "startElevationM": 1880,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.56387,
+      "lon": 41.17151
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Архыз",
+      "place": "village",
+      "km": 8.8
+    }
+  },
+  "RU-osm2540302158": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Архыз",
+      "place": "village",
+      "km": 13.9
+    }
+  },
+  "RU-osm4486909933": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Гули",
+      "place": "village",
+      "km": 4.9
+    }
+  },
+  "RU-osm413344794": {
+    "status": "ok",
+    "oneWayKm": 2.58,
+    "distanceKm": 5.2,
+    "ascentM": 1227,
+    "startElevationM": 1985,
+    "start": {
+      "kind": "road",
+      "name": "«Кавказ» — Нестеровская — Алкун — Таргим — Чми",
+      "parking": "",
+      "lat": 42.81967,
+      "lon": 44.85556
+    },
+    "offPathM": 586,
+    "gapsM": 226,
+    "maxSac": 6,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Гули",
+      "place": "village",
+      "km": 4
+    }
+  },
+  "RU-osm13707879031": {
+    "status": "ok",
+    "oneWayKm": 3.47,
+    "distanceKm": 6.9,
+    "ascentM": 1120,
+    "startElevationM": 2119,
+    "start": {
+      "kind": "road",
+      "name": "«Кавказ» — Нестеровская — Алкун — Таргим — Чми",
+      "parking": "",
+      "lat": 42.82101,
+      "lon": 44.83387
+    },
+    "offPathM": 534,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Гули",
+      "place": "village",
+      "km": 2.4
+    }
+  },
+  "RU-osm14214164255": {
+    "status": "ok",
+    "oneWayKm": 2.99,
+    "distanceKm": 6,
+    "ascentM": 1276,
+    "startElevationM": 1985,
+    "start": {
+      "kind": "road",
+      "name": "«Кавказ» — Нестеровская — Алкун — Таргим — Чми",
+      "parking": "",
+      "lat": 42.81967,
+      "lon": 44.85556
+    },
+    "offPathM": 1001,
+    "gapsM": 226,
+    "maxSac": 6,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Гули",
+      "place": "village",
+      "km": 4
+    }
+  },
+  "RU-osm1837899002": {
+    "status": "ok",
+    "oneWayKm": 9.64,
+    "distanceKm": 19.3,
+    "ascentM": 1804,
+    "startElevationM": 1540,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.42779,
+      "lon": 42.1675
+    },
+    "offPathM": 30,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Хурзук",
+      "place": "village",
+      "km": 1
+    }
+  },
+  "RU-osm685045276": {
+    "status": "ok",
+    "oneWayKm": 11.17,
+    "distanceKm": 22.3,
+    "ascentM": 2356,
+    "startElevationM": 1336,
+    "start": {
+      "kind": "road",
+      "name": "Центральная улица",
+      "parking": "",
+      "lat": 43.7013,
+      "lon": 40.78623
+    },
+    "offPathM": 1402,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Загедан",
+      "place": "village",
+      "km": 9.9
+    }
+  },
+  "RU-osm1018708935": {
+    "status": "ok",
+    "oneWayKm": 13.04,
+    "distanceKm": 26.1,
+    "ascentM": 2979,
+    "startElevationM": 1093,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.65294,
+      "lon": 40.40281
+    },
+    "offPathM": 1285,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Эстосадок",
+      "place": "village",
+      "km": 19.2
+    }
+  },
+  "RU-osm1658789355": {
+    "status": "ok",
+    "oneWayKm": 14.39,
+    "distanceKm": 28.8,
+    "ascentM": 2483,
+    "startElevationM": 1584,
+    "start": {
+      "kind": "road",
+      "name": "G->H",
+      "parking": "",
+      "lat": 43.6942,
+      "lon": 40.35034
+    },
+    "offPathM": 1274,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Эстосадок",
+      "place": "village",
+      "km": 16.1
+    }
+  },
+  "RU-osm413339058": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Верхняя Балкария",
+      "place": "village",
+      "km": 5.7
+    }
+  },
+  "RU-osm9358085245": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Гарбутль",
+      "place": "village",
+      "km": 4.3
+    }
+  },
+  "RU-osm9354098268": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Гарбутль",
+      "place": "village",
+      "km": 3.1
+    }
+  },
+  "RU-osm5943153076": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Нижний Архыз",
+      "place": "village",
+      "km": 15
+    }
+  },
+  "RU-osm1985857737": {
+    "status": "ok",
+    "oneWayKm": 12.95,
+    "distanceKm": 25.9,
+    "ascentM": 1835,
+    "startElevationM": 1448,
+    "start": {
+      "kind": "road",
+      "name": "улица В.И.Хубиева",
+      "parking": "",
+      "lat": 43.56041,
+      "lon": 41.28513
+    },
+    "offPathM": 986,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Архыз",
+      "place": "village",
+      "km": 0.5
+    }
+  },
+  "RU-osm1020629459": {
+    "status": "ok",
+    "oneWayKm": 13.66,
+    "distanceKm": 27.3,
+    "ascentM": 3083,
+    "startElevationM": 1630,
+    "start": {
+      "kind": "road",
+      "name": "შ 11",
+      "parking": "",
+      "lat": 43.52853,
+      "lon": 40.63235
+    },
+    "offPathM": 609,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Загедан",
+      "place": "village",
+      "km": 18.7
+    }
+  },
+  "RU-osm2023555013": {
+    "status": "ok",
+    "oneWayKm": 12.5,
+    "distanceKm": 25,
+    "ascentM": 2842,
+    "startElevationM": 1630,
+    "start": {
+      "kind": "road",
+      "name": "შ 11",
+      "parking": "",
+      "lat": 43.52853,
+      "lon": 40.63235
+    },
+    "offPathM": 1183,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Загедан",
+      "place": "village",
+      "km": 18.7
+    }
+  },
+  "RU-osm412904881": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Нар",
+      "place": "village",
+      "km": 7
+    }
+  },
+  "RU-osm4012328976": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Махческ",
+      "place": "village",
+      "km": 8.2
+    }
+  },
+  "RU-osm9403805583": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Генух",
+      "place": "village",
+      "km": 9.9
+    }
+  },
+  "RU-osm5402119623": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Кутлаб",
+      "place": "village",
+      "km": 12.6
+    }
+  },
+  "RU-osm936403659": {
+    "status": "ok",
+    "oneWayKm": 0.27,
+    "distanceKm": 0.5,
+    "ascentM": 109,
+    "startElevationM": 2997,
+    "start": {
+      "kind": "road",
+      "name": "Рокский тоннель",
+      "parking": "",
+      "lat": 42.61354,
+      "lon": 44.10314
+    },
+    "offPathM": 275,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Уæллаг Рукъ",
+      "place": "village",
+      "km": 4.5
+    }
+  },
+  "RU-osm4833093311": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хибиятль",
+      "place": "village",
+      "km": 9.8
+    }
+  },
+  "RU-osm9036357306": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хибиятль",
+      "place": "village",
+      "km": 9.2
+    }
+  },
+  "RU-osm5597371954": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хибиятль",
+      "place": "village",
+      "km": 8.2
+    }
+  },
+  "RU-osm5561762225": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Укал",
+      "place": "village",
+      "km": 3.9
+    }
+  },
+  "RU-osm9349302670": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хутрах",
+      "place": "village",
+      "km": 9.4
+    }
+  },
+  "RU-osm427976401": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хутрах",
+      "place": "village",
+      "km": 9.3
+    }
+  },
+  "RU-osm626570866": {
+    "status": "ok",
+    "oneWayKm": 21.14,
+    "distanceKm": 42.3,
+    "ascentM": 4117,
+    "startElevationM": 1093,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.65294,
+      "lon": 40.40281
+    },
+    "offPathM": 585,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Эстосадок",
+      "place": "village",
+      "km": 22.6
+    }
+  },
+  "RU-osm1656377300": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Пхия",
+      "place": "hamlet",
+      "km": 8.7
+    }
+  },
+  "RU-osm5515875914": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Бурши",
+      "place": "village",
+      "km": 2.6
+    }
+  },
+  "RU-osm2830030902": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Мишлеш",
+      "place": "village",
+      "km": 9.3
+    }
+  },
+  "RU-osm302914077": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Мишлеш",
+      "place": "village",
+      "km": 10.4
+    }
+  },
+  "RU-osm5617741613": {
+    "status": "ok",
+    "oneWayKm": 5.44,
+    "distanceKm": 10.9,
+    "ascentM": 948,
+    "startElevationM": 2212,
+    "start": {
+      "kind": "road",
+      "name": "90Н-011",
+      "parking": "",
+      "lat": 42.83095,
+      "lon": 44.21292
+    },
+    "offPathM": 418,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Нижний Унал",
+      "place": "village",
+      "km": 6.2
+    }
+  },
+  "RU-osm13898264302": {
+    "status": "ok",
+    "oneWayKm": 7.17,
+    "distanceKm": 14.3,
+    "ascentM": 1339,
+    "startElevationM": 1724,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.99104,
+      "lon": 43.7518
+    },
+    "offPathM": 954,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Махческ",
+      "place": "village",
+      "km": 4.3
+    }
+  },
+  "RU-osm990415066": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Красная Поляна",
+      "place": "town",
+      "km": 16.3
+    }
+  },
+  "RU-osm9349358679": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Хутрах",
+      "place": "village",
+      "km": 9.5
+    }
+  },
+  "RU-osm427961739": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Уæллаг Рукъ",
+      "place": "village",
+      "km": 8.2
+    }
+  },
+  "RU-osm5968567842": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Алкун",
+      "place": "village",
+      "km": 19.1
+    }
+  },
+  "RU-osm1005878281": {
+    "status": "ok",
+    "oneWayKm": 36.85,
+    "distanceKm": 73.7,
+    "ascentM": 7924,
+    "startElevationM": 572,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 43.70019,
+      "lon": 40.26672
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Эстосадок",
+      "place": "village",
+      "km": 16.3
+    }
+  },
+  "RU-osm5560400927": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Оттал",
+      "place": "village",
+      "km": 3.1
+    }
+  },
+  "RU-osm5337371918": {
+    "status": "ok",
+    "oneWayKm": 6.25,
+    "distanceKm": 12.5,
+    "ascentM": 1011,
+    "startElevationM": 2413,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.92241,
+      "lon": 47.62682
+    },
+    "offPathM": 11,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Буршаг",
+      "place": "village",
+      "km": 3.2
+    }
+  },
+  "RU-osm13707879006": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Даргавс",
+      "place": "village",
+      "km": 5
+    }
+  },
+  "RU-osm5617754076": {
+    "status": "ok",
+    "oneWayKm": 7.6,
+    "distanceKm": 15.2,
+    "ascentM": 1522,
+    "startElevationM": 2017,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.62824,
+      "lon": 44.08398
+    },
+    "offPathM": 748,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Уæллаг Рукъ",
+      "place": "village",
+      "km": 6.6
+    }
+  },
+  "RU-osm4486877230": {
+    "status": "ok",
+    "oneWayKm": 8.55,
+    "distanceKm": 17.1,
+    "ascentM": 1681,
+    "startElevationM": 1520,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.83471,
+      "lon": 44.71947
+    },
+    "offPathM": 11,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Бейни",
+      "place": "village",
+      "km": 0.4
+    }
+  },
+  "RU-osm2540303758": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Аӷәраԥсҭа",
+      "place": "hamlet",
+      "km": 13.1
+    }
+  }
+}

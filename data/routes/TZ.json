@@ -1,0 +1,115 @@
+{
+  "_meta": {
+    "generated": "2027-01-01",
+    "method": "Cheapest route on OpenStreetMap paths (weighted for SAC grade) from the summit to the nearest road open to cars, lift station or railway station; out and back. Ascent from Copernicus DEM GLO-90 with the surveyed summit height.",
+    "attribution": "© OpenStreetMap contributors (ODbL); Copernicus DEM GLO-90 (© DLR, Airbus; EU/ESA)"
+  },
+  "TZ-osm318580515": {
+    "status": "ok",
+    "oneWayKm": 21.2,
+    "distanceKm": 42.4,
+    "ascentM": 2671,
+    "startElevationM": 3397,
+    "start": {
+      "kind": "road",
+      "name": "Shira Service Road",
+      "parking": "",
+      "lat": -2.98629,
+      "lon": 37.2309
+    },
+    "offPathM": 1150,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Nkweseko",
+      "place": "village",
+      "km": 22.7
+    }
+  },
+  "TZ-osm318579794": {
+    "status": "ok",
+    "oneWayKm": 28.07,
+    "distanceKm": 56.1,
+    "ascentM": 3607,
+    "startElevationM": 2004,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -2.95939,
+      "lon": 37.49521
+    },
+    "offPathM": 446,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Kikelelwa",
+      "place": "village",
+      "km": 3.3
+    }
+  },
+  "TZ-osm568971584": {
+    "status": "ok",
+    "oneWayKm": 10.55,
+    "distanceKm": 21.1,
+    "ascentM": 2165,
+    "startElevationM": 2519,
+    "start": {
+      "kind": "road",
+      "name": "Mountain Trail",
+      "parking": "",
+      "lat": -3.22897,
+      "lon": 36.79936
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Mwakeny, Ngarenanyuki",
+      "place": "village",
+      "km": 6.8
+    }
+  },
+  "TZ-osm3946309478": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Bulati",
+      "place": "village",
+      "km": 7.6
+    }
+  },
+  "TZ-osm1093952434": {
+    "status": "ok",
+    "oneWayKm": 4.4,
+    "distanceKm": 8.8,
+    "ascentM": 1399,
+    "startElevationM": 2021,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -4.40005,
+      "lon": 35.41202
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Barjomot",
+      "place": "village",
+      "km": 1.7
+    }
+  },
+  "TZ-osm1843883856": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ormekeke",
+      "place": "village",
+      "km": 9
+    }
+  }
+}

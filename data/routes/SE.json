@@ -1,0 +1,1191 @@
+{
+  "_meta": {
+    "generated": "2027-01-01",
+    "method": "Cheapest route on OpenStreetMap paths (weighted for SAC grade) from the summit to the nearest road open to cars, lift station or railway station; out and back. Ascent from Copernicus DEM GLO-90 with the surveyed summit height.",
+    "attribution": "© OpenStreetMap contributors (ODbL); Copernicus DEM GLO-90 (© DLR, Airbus; EU/ESA)"
+  },
+  "SE-osm510337358": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kebnekaise Fjällstation",
+      "place": "hamlet",
+      "km": 5.5
+    }
+  },
+  "SE-osm26863346": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kebnekaise Fjällstation",
+      "place": "hamlet",
+      "km": 8.3
+    }
+  },
+  "SE-osm2143279229": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ritsem",
+      "place": "village",
+      "km": 33.7
+    }
+  },
+  "SE-osm3462921825": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ritsem",
+      "place": "village",
+      "km": 37.2
+    }
+  },
+  "SE-osm26862466": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Änonjálmme",
+      "place": "hamlet",
+      "km": 9.1
+    }
+  },
+  "SE-osm4624359046": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Änonjálmme",
+      "place": "hamlet",
+      "km": 8.8
+    }
+  },
+  "SE-osm26864191": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kvikkjokk",
+      "place": "village",
+      "km": 24.1
+    }
+  },
+  "SE-osm26864592": {
+    "status": "ok",
+    "oneWayKm": 25.29,
+    "distanceKm": 50.6,
+    "ascentM": 2153,
+    "startElevationM": 792,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 68.15832,
+      "lon": 18.42539
+    },
+    "offPathM": 2405,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Alisjávri",
+      "place": "hamlet",
+      "km": 1.8
+    }
+  },
+  "SE-osm1698342586": {
+    "status": "ok",
+    "oneWayKm": 13.58,
+    "distanceKm": 27.2,
+    "ascentM": 1439,
+    "startElevationM": 792,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 68.15832,
+      "lon": 18.42539
+    },
+    "offPathM": 1221,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Alisjávri",
+      "place": "hamlet",
+      "km": 1.8
+    }
+  },
+  "SE-osm26865106": {
+    "status": "ok",
+    "oneWayKm": 11.63,
+    "distanceKm": 23.3,
+    "ascentM": 1042,
+    "startElevationM": 792,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 68.15832,
+      "lon": 18.42539
+    },
+    "offPathM": 1556,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Alisjávri",
+      "place": "hamlet",
+      "km": 1.8
+    }
+  },
+  "SE-osm342300978": {
+    "status": "ok",
+    "oneWayKm": 25.54,
+    "distanceKm": 51.1,
+    "ascentM": 1716,
+    "startElevationM": 792,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 68.15832,
+      "lon": 18.42539
+    },
+    "offPathM": 684,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Alisjávri",
+      "place": "hamlet",
+      "km": 1.8
+    }
+  },
+  "SE-osm13577903002": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kvikkjokk",
+      "place": "village",
+      "km": 25.5
+    }
+  },
+  "SE-osm26863350": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Alisjávri",
+      "place": "hamlet",
+      "km": 7.4
+    }
+  },
+  "SE-osm3462921824": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ritsem",
+      "place": "village",
+      "km": 37.8
+    }
+  },
+  "SE-osm11291996868": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ritsem",
+      "place": "village",
+      "km": 38.6
+    }
+  },
+  "SE-osm3462921822": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ritsem",
+      "place": "village",
+      "km": 39.9
+    }
+  },
+  "SE-osm26862478": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kvikkjokk",
+      "place": "village",
+      "km": 42.7
+    }
+  },
+  "SE-osm11077645485": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kvikkjokk",
+      "place": "village",
+      "km": 41.1
+    }
+  },
+  "SE-osm11077645482": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Árasluokta",
+      "place": "hamlet",
+      "km": 27.6
+    }
+  },
+  "SE-osm11258359103": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ritsem",
+      "place": "village",
+      "km": 36.4
+    }
+  },
+  "SE-osm11077645408": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Árasluokta",
+      "place": "hamlet",
+      "km": 27.3
+    }
+  },
+  "SE-osm11077645486": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kvikkjokk",
+      "place": "village",
+      "km": 40.6
+    }
+  },
+  "SE-osm13577876101": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ritsem",
+      "place": "village",
+      "km": 42.2
+    }
+  },
+  "SE-osm11077645487": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kvikkjokk",
+      "place": "village",
+      "km": 41.9
+    }
+  },
+  "SE-osm26864499": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ritsem",
+      "place": "village",
+      "km": 35.8
+    }
+  },
+  "SE-osm26864435": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kebnekaise Fjällstation",
+      "place": "hamlet",
+      "km": 15.6
+    }
+  },
+  "SE-osm11347396097": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ritsem",
+      "place": "village",
+      "km": 29.7
+    }
+  },
+  "SE-osm11178644851": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ritsem",
+      "place": "village",
+      "km": 26.8
+    }
+  },
+  "SE-osm3445509974": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ritsem",
+      "place": "village",
+      "km": 27.9
+    }
+  },
+  "SE-osm3445509973": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ritsem",
+      "place": "village",
+      "km": 29.3
+    }
+  },
+  "SE-osm3445509971": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ritsem",
+      "place": "village",
+      "km": 33.1
+    }
+  },
+  "SE-osm26864859": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ritsem",
+      "place": "village",
+      "km": 25
+    }
+  },
+  "SE-osm3413492497": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kebnats",
+      "place": "hamlet",
+      "km": 27.3
+    }
+  },
+  "SE-osm26862496": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kebnats",
+      "place": "hamlet",
+      "km": 25.6
+    }
+  },
+  "SE-osm11396890846": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kebnats",
+      "place": "hamlet",
+      "km": 28.4
+    }
+  },
+  "SE-osm3413486391": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kvikkjokk",
+      "place": "village",
+      "km": 39.9
+    }
+  },
+  "SE-osm26862665": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kebnekaise Fjällstation",
+      "place": "hamlet",
+      "km": 14.6
+    }
+  },
+  "SE-osm4086268144": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kebnekaise Fjällstation",
+      "place": "hamlet",
+      "km": 15.7
+    }
+  },
+  "SE-osm510337436": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kebnekaise Fjällstation",
+      "place": "hamlet",
+      "km": 7.8
+    }
+  },
+  "SE-osm4624360504": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ritsem",
+      "place": "village",
+      "km": 32.4
+    }
+  },
+  "SE-osm3462921819": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ritsem",
+      "place": "village",
+      "km": 34.8
+    }
+  },
+  "SE-osm2593664166": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kebnekaise Fjällstation",
+      "place": "hamlet",
+      "km": 20.7
+    }
+  },
+  "SE-osm26863507": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Árasluokta",
+      "place": "hamlet",
+      "km": 23.8
+    }
+  },
+  "SE-osm11258359088": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ritsem",
+      "place": "village",
+      "km": 37.2
+    }
+  },
+  "SE-osm11077645513": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Árasluokta",
+      "place": "hamlet",
+      "km": 22.1
+    }
+  },
+  "SE-osm26863272": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Stáloluokta",
+      "place": "hamlet",
+      "km": 13.6
+    }
+  },
+  "SE-osm4428210786": {
+    "status": "ok",
+    "oneWayKm": 9.37,
+    "distanceKm": 18.7,
+    "ascentM": 1137,
+    "startElevationM": 792,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 68.15832,
+      "lon": 18.42539
+    },
+    "offPathM": 2272,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Alisjávri",
+      "place": "hamlet",
+      "km": 1.8
+    }
+  },
+  "SE-osm1210479706": {
+    "status": "ok",
+    "oneWayKm": 17.47,
+    "distanceKm": 34.9,
+    "ascentM": 1440,
+    "startElevationM": 792,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 68.15832,
+      "lon": 18.42539
+    },
+    "offPathM": 2541,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Alisjávri",
+      "place": "hamlet",
+      "km": 1.8
+    }
+  },
+  "SE-osm1698328043": {
+    "status": "ok",
+    "oneWayKm": 16.56,
+    "distanceKm": 33.1,
+    "ascentM": 1105,
+    "startElevationM": 792,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 68.15832,
+      "lon": 18.42539
+    },
+    "offPathM": 1632,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Alisjávri",
+      "place": "hamlet",
+      "km": 1.8
+    }
+  },
+  "SE-osm11396891377": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kvikkjokk",
+      "place": "village",
+      "km": 38.8
+    }
+  },
+  "SE-osm26864902": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kvikkjokk",
+      "place": "village",
+      "km": 18.8
+    }
+  },
+  "SE-osm11077645483": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kvikkjokk",
+      "place": "village",
+      "km": 40.4
+    }
+  },
+  "SE-osm26863302": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Árasluokta",
+      "place": "hamlet",
+      "km": 24.9
+    }
+  },
+  "SE-osm26863301": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ritsem",
+      "place": "village",
+      "km": 13.2
+    }
+  },
+  "SE-osm26863367": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Abisko",
+      "place": "village",
+      "km": 17
+    }
+  },
+  "SE-osm26863131": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ljungdalen",
+      "place": "village",
+      "km": 18.1
+    }
+  },
+  "SE-osm2667287066": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ljungdalen",
+      "place": "village",
+      "km": 21
+    }
+  },
+  "SE-osm26864778": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kvikkjokk",
+      "place": "village",
+      "km": 28.8
+    }
+  },
+  "SE-osm4428241427": {
+    "status": "ok",
+    "oneWayKm": 24.04,
+    "distanceKm": 48.1,
+    "ascentM": 1798,
+    "startElevationM": 792,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 68.15832,
+      "lon": 18.42539
+    },
+    "offPathM": 2770,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Alisjávri",
+      "place": "hamlet",
+      "km": 1.8
+    }
+  },
+  "SE-osm3413492494": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kebnats",
+      "place": "hamlet",
+      "km": 29
+    }
+  },
+  "SE-osm3462921817": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kvikkjokk",
+      "place": "village",
+      "km": 41.1
+    }
+  },
+  "SE-osm26864895": {
+    "status": "ok",
+    "oneWayKm": 25.19,
+    "distanceKm": 50.4,
+    "ascentM": 1508,
+    "startElevationM": 574,
+    "start": {
+      "kind": "road",
+      "name": "Solberg",
+      "parking": "",
+      "lat": 65.76021,
+      "lon": 15.33875
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Tärnaby",
+      "place": "village",
+      "km": 6.1
+    }
+  },
+  "SE-osm26864738": {
+    "status": "ok",
+    "oneWayKm": 17.3,
+    "distanceKm": 34.6,
+    "ascentM": 1282,
+    "startElevationM": 574,
+    "start": {
+      "kind": "road",
+      "name": "Solberg",
+      "parking": "",
+      "lat": 65.76021,
+      "lon": 15.33875
+    },
+    "offPathM": 1226,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Tärnaby",
+      "place": "village",
+      "km": 6.1
+    }
+  },
+  "SE-osm10564962552": {
+    "status": "ok",
+    "oneWayKm": 13.81,
+    "distanceKm": 27.6,
+    "ascentM": 1459,
+    "startElevationM": 628,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 65.76884,
+      "lon": 15.16687
+    },
+    "offPathM": 2492,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Tärnaby",
+      "place": "village",
+      "km": 8.1
+    }
+  },
+  "SE-osm26864670": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ritsem",
+      "place": "village",
+      "km": 35.1
+    }
+  },
+  "SE-osm3413486392": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kvikkjokk",
+      "place": "village",
+      "km": 39.6
+    }
+  },
+  "SE-osm26864841": {
+    "status": "ok",
+    "oneWayKm": 23.07,
+    "distanceKm": 46.1,
+    "ascentM": 1736,
+    "startElevationM": 847,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 62.93025,
+      "lon": 12.15302
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Handöl",
+      "place": "village",
+      "km": 28.8
+    }
+  },
+  "SE-osm26862452": {
+    "status": "ok",
+    "oneWayKm": 26.71,
+    "distanceKm": 53.4,
+    "ascentM": 1581,
+    "startElevationM": 383,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 68.35727,
+      "lon": 18.78041
+    },
+    "offPathM": 1613,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Rovvidievvá",
+      "place": "hamlet",
+      "km": 9.2
+    }
+  },
+  "SE-osm510337266": {
+    "status": "ok",
+    "oneWayKm": 13.34,
+    "distanceKm": 26.7,
+    "ascentM": 1219,
+    "startElevationM": 383,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 68.35727,
+      "lon": 18.78041
+    },
+    "offPathM": 2459,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Abisko",
+      "place": "village",
+      "km": 11.2
+    }
+  },
+  "SE-osm6484228089": {
+    "status": "ok",
+    "oneWayKm": 13.06,
+    "distanceKm": 26.1,
+    "ascentM": 1418,
+    "startElevationM": 391,
+    "start": {
+      "kind": "road",
+      "name": "Lapportsvägen",
+      "parking": "",
+      "lat": 68.34645,
+      "lon": 18.8371
+    },
+    "offPathM": 2042,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Abisko",
+      "place": "village",
+      "km": 0.5
+    }
+  },
+  "SE-osm5859257908": {
+    "status": "ok",
+    "oneWayKm": 14.26,
+    "distanceKm": 28.5,
+    "ascentM": 1441,
+    "startElevationM": 408,
+    "start": {
+      "kind": "road",
+      "name": "Lapportsvägen",
+      "parking": "",
+      "lat": 68.34797,
+      "lon": 18.81862
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Abisko",
+      "place": "village",
+      "km": 0.5
+    }
+  },
+  "SE-osm26864923": {
+    "status": "ok",
+    "oneWayKm": 15.57,
+    "distanceKm": 31.1,
+    "ascentM": 1402,
+    "startElevationM": 408,
+    "start": {
+      "kind": "road",
+      "name": "Lapportsvägen",
+      "parking": "",
+      "lat": 68.34797,
+      "lon": 18.81862
+    },
+    "offPathM": 1135,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Abisko",
+      "place": "village",
+      "km": 0.5
+    }
+  },
+  "SE-osm2667287093": {
+    "status": "ok",
+    "oneWayKm": 14.38,
+    "distanceKm": 28.8,
+    "ascentM": 1326,
+    "startElevationM": 847,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 62.93025,
+      "lon": 12.15302
+    },
+    "offPathM": 26,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Handöl",
+      "place": "village",
+      "km": 30.1
+    }
+  },
+  "SE-osm2667287101": {
+    "status": "ok",
+    "oneWayKm": 13.84,
+    "distanceKm": 27.7,
+    "ascentM": 917,
+    "startElevationM": 847,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 62.93025,
+      "lon": 12.15302
+    },
+    "offPathM": 553,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Handöl",
+      "place": "village",
+      "km": 29
+    }
+  },
+  "SE-osm26863343": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Nikkaluokta",
+      "place": "village",
+      "km": 32.4
+    }
+  },
+  "SE-osm883376498": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kebnekaise Fjällstation",
+      "place": "hamlet",
+      "km": 5.3
+    }
+  },
+  "SE-osm510337226": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kebnekaise Fjällstation",
+      "place": "hamlet",
+      "km": 5.8
+    }
+  },
+  "SE-osm4092138393": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kebnekaise Fjällstation",
+      "place": "hamlet",
+      "km": 7.6
+    }
+  },
+  "SE-osm1353507297": {
+    "status": "ok",
+    "oneWayKm": 33.53,
+    "distanceKm": 67.1,
+    "ascentM": 2940,
+    "startElevationM": 723,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 62.72044,
+      "lon": 12.32235
+    },
+    "offPathM": 2335,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ramundberget",
+      "place": "village",
+      "km": 3.8
+    }
+  },
+  "SE-osm26864573": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Änonjálmme",
+      "place": "hamlet",
+      "km": 15.6
+    }
+  },
+  "SE-osm510337416": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kebnekaise Fjällstation",
+      "place": "hamlet",
+      "km": 4.4
+    }
+  },
+  "SE-osm26864675": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kebnekaise Fjällstation",
+      "place": "hamlet",
+      "km": 6.2
+    }
+  },
+  "SE-osm26863360": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Árasluokta",
+      "place": "hamlet",
+      "km": 17.2
+    }
+  },
+  "SE-osm26863103": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ljungdalen",
+      "place": "village",
+      "km": 21
+    }
+  },
+  "SE-osm26862482": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Abisko",
+      "place": "village",
+      "km": 23.5
+    }
+  },
+  "SE-osm26862860": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Vuoggatjålme",
+      "place": "hamlet",
+      "km": 18.9
+    }
+  },
+  "SE-osm26864674": {
+    "status": "ok",
+    "oneWayKm": 13.09,
+    "distanceKm": 26.2,
+    "ascentM": 978,
+    "startElevationM": 723,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 62.72044,
+      "lon": 12.32235
+    },
+    "offPathM": 2357,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ramundberget",
+      "place": "village",
+      "km": 3.8
+    }
+  },
+  "SE-osm10568084331": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Umfors",
+      "place": "village",
+      "km": 6.8
+    }
+  },
+  "SE-osm26863658": {
+    "status": "ok",
+    "oneWayKm": 11.19,
+    "distanceKm": 22.4,
+    "ascentM": 1191,
+    "startElevationM": 582,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 65.02866,
+      "lon": 15.36701
+    },
+    "offPathM": 30,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Marsliden",
+      "place": "hamlet",
+      "km": 0.2
+    }
+  },
+  "SE-osm11398956282": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kvikkjokk",
+      "place": "village",
+      "km": 37.6
+    }
+  },
+  "SE-osm2802097192": {
+    "status": "ok",
+    "oneWayKm": 26.89,
+    "distanceKm": 53.8,
+    "ascentM": 2718,
+    "startElevationM": 542,
+    "start": {
+      "kind": "road",
+      "name": "Fjällforsvägen",
+      "parking": "",
+      "lat": 65.81184,
+      "lon": 15.11534
+    },
+    "offPathM": 129,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Rukkon",
+      "place": "hamlet",
+      "km": 22.3
+    }
+  },
+  "SE-osm26862468": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Árasluokta",
+      "place": "hamlet",
+      "km": 8.8
+    }
+  },
+  "SE-osm26864416": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ritsem",
+      "place": "village",
+      "km": 29.2
+    }
+  },
+  "SE-osm14480841149": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Stáloluokta",
+      "place": "hamlet",
+      "km": 13.7
+    }
+  },
+  "SE-osm26865038": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Handöl",
+      "place": "village",
+      "km": 14.2
+    }
+  },
+  "SE-osm26864929": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Abisko",
+      "place": "village",
+      "km": 12.5
+    }
+  },
+  "SE-osm26864858": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Kebnekaise Fjällstation",
+      "place": "hamlet",
+      "km": 13.6
+    }
+  },
+  "SE-osm12074834780": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Storsjö",
+      "place": "village",
+      "km": 20.1
+    }
+  },
+  "SE-osm12074834781": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Storsjö",
+      "place": "village",
+      "km": 18.5
+    }
+  },
+  "SE-osm8670849003": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Storsjö",
+      "place": "village",
+      "km": 22.1
+    }
+  },
+  "SE-osm26862473": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Abisko",
+      "place": "village",
+      "km": 23.5
+    }
+  },
+  "SE-osm1698342576": {
+    "status": "ok",
+    "oneWayKm": 7.04,
+    "distanceKm": 14.1,
+    "ascentM": 718,
+    "startElevationM": 792,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 68.15832,
+      "lon": 18.42539
+    },
+    "offPathM": 1254,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Alisjávri",
+      "place": "hamlet",
+      "km": 1.8
+    }
+  },
+  "SE-osm26864158": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Handöl",
+      "place": "village",
+      "km": 14.6
+    }
+  }
+}

@@ -1,0 +1,664 @@
+{
+  "_meta": {
+    "generated": "2027-01-01",
+    "method": "Cheapest route on OpenStreetMap paths (weighted for SAC grade) from the summit to the nearest road open to cars, lift station or railway station; out and back. Ascent from Copernicus DEM GLO-90 with the surveyed summit height.",
+    "attribution": "© OpenStreetMap contributors (ODbL); Copernicus DEM GLO-90 (© DLR, Airbus; EU/ESA)"
+  },
+  "IR-osm25944923": {
+    "status": "ok",
+    "oneWayKm": 6.66,
+    "distanceKm": 13.3,
+    "ascentM": 2586,
+    "startElevationM": 3023,
+    "start": {
+      "kind": "road",
+      "name": "STGIS89",
+      "parking": "",
+      "lat": 35.90161,
+      "lon": 52.10959
+    },
+    "offPathM": 7,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "آب اسک",
+      "place": "village",
+      "km": 5.4
+    }
+  },
+  "IR-osm692947979": {
+    "status": "ok",
+    "oneWayKm": 18.65,
+    "distanceKm": 37.3,
+    "ascentM": 2901,
+    "startElevationM": 2214,
+    "start": {
+      "kind": "road",
+      "name": "جاده ونداربن",
+      "parking": "",
+      "lat": 36.42665,
+      "lon": 51.03791
+    },
+    "offPathM": 87,
+    "gapsM": 0,
+    "maxSac": 6,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "دلیر",
+      "place": "village",
+      "km": 12.3
+    }
+  },
+  "IR-osm6673877715": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "درجان",
+      "place": "village",
+      "km": 8.9
+    }
+  },
+  "IR-osm3278082076": {
+    "status": "ok",
+    "oneWayKm": 3.77,
+    "distanceKm": 7.5,
+    "ascentM": 1145,
+    "startElevationM": 3666,
+    "start": {
+      "kind": "road",
+      "name": "مسیر پناهگاه شرقی سبلان",
+      "parking": "",
+      "lat": 38.28292,
+      "lon": 47.86086
+    },
+    "offPathM": 92,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "قوتورسوی",
+      "place": "village",
+      "km": 6.1
+    }
+  },
+  "IR-osm5800665182": {
+    "status": "ok",
+    "oneWayKm": 4.04,
+    "distanceKm": 8.1,
+    "ascentM": 1061,
+    "startElevationM": 3458,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 29.5029,
+      "lon": 57.243
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "اردیگان",
+      "place": "village",
+      "km": 4
+    }
+  },
+  "IR-osm6567079306": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "درجان",
+      "place": "village",
+      "km": 5.7
+    }
+  },
+  "IR-osm860876538": {
+    "status": "ok",
+    "oneWayKm": 6.96,
+    "distanceKm": 13.9,
+    "ascentM": 1949,
+    "startElevationM": 2464,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 30.99604,
+      "lon": 51.45276
+    },
+    "offPathM": 22,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "خفر",
+      "place": "village",
+      "km": 2.9
+    }
+  },
+  "IR-osm4100767773": {
+    "status": "ok",
+    "oneWayKm": 11.65,
+    "distanceKm": 23.3,
+    "ascentM": 1423,
+    "startElevationM": 3024,
+    "start": {
+      "kind": "road",
+      "name": "جاده سد لاله زار",
+      "parking": "",
+      "lat": 29.48708,
+      "lon": 56.81013
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "لاله زار",
+      "place": "town",
+      "km": 4
+    }
+  },
+  "IR-osm6744512101": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "تلخه چار",
+      "place": "village",
+      "km": 5
+    }
+  },
+  "IR-osm3337995119": {
+    "status": "ok",
+    "oneWayKm": 8.71,
+    "distanceKm": 17.4,
+    "ascentM": 1966,
+    "startElevationM": 2562,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 36.00678,
+      "lon": 51.58228
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "لالان",
+      "place": "village",
+      "km": 1.6
+    }
+  },
+  "IR-osm7703534164": {
+    "status": "ok",
+    "oneWayKm": 6.01,
+    "distanceKm": 12,
+    "ascentM": 1952,
+    "startElevationM": 2476,
+    "start": {
+      "kind": "road",
+      "name": "پلک",
+      "parking": "",
+      "lat": 35.99415,
+      "lon": 51.57089
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "لالان",
+      "place": "village",
+      "km": 0.7
+    }
+  },
+  "IR-osm3094920558": {
+    "status": "ok",
+    "oneWayKm": 7.14,
+    "distanceKm": 14.3,
+    "ascentM": 1812,
+    "startElevationM": 2648,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 36.19274,
+      "lon": 51.55095
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "کلاک بالا",
+      "place": "village",
+      "km": 0.1
+    }
+  },
+  "IR-osm6747011157": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "خونگاه",
+      "place": "village",
+      "km": 4.7
+    }
+  },
+  "IR-osm5226427634": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "هتر",
+      "place": "village",
+      "km": 11.1
+    }
+  },
+  "IR-osm8264682754": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "هتر",
+      "place": "village",
+      "km": 8.1
+    }
+  },
+  "IR-osm5226427632": {
+    "status": "ok",
+    "oneWayKm": 13.15,
+    "distanceKm": 26.3,
+    "ascentM": 2042,
+    "startElevationM": 2176,
+    "start": {
+      "kind": "road",
+      "name": "جاده نمار و آبشار دریوک",
+      "parking": "",
+      "lat": 36.09488,
+      "lon": 52.07379
+    },
+    "offPathM": 10,
+    "gapsM": 0,
+    "maxSac": 1,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "نمار",
+      "place": "village",
+      "km": 0.8
+    }
+  },
+  "IR-osm6859884622": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "دلیر",
+      "place": "village",
+      "km": 6.2
+    }
+  },
+  "IR-osm6818009396": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "نقل",
+      "place": "village",
+      "km": 8.8
+    }
+  },
+  "IR-osm3094919874": {
+    "status": "ok",
+    "oneWayKm": 12.53,
+    "distanceKm": 25.1,
+    "ascentM": 2753,
+    "startElevationM": 2648,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 36.19274,
+      "lon": 51.55095
+    },
+    "offPathM": 16,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "کلاک بالا",
+      "place": "village",
+      "km": 0.1
+    }
+  },
+  "IR-osm4100767770": {
+    "status": "ok",
+    "oneWayKm": 20.6,
+    "distanceKm": 41.2,
+    "ascentM": 2446,
+    "startElevationM": 1908,
+    "start": {
+      "kind": "road",
+      "name": "بزرگراه بم - کرمان",
+      "parking": "",
+      "lat": 30.06165,
+      "lon": 57.30331
+    },
+    "offPathM": 8,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "سکنج",
+      "place": "village",
+      "km": 13.7
+    }
+  },
+  "IR-osm1895577280": {
+    "status": "ok",
+    "oneWayKm": 11.44,
+    "distanceKm": 22.9,
+    "ascentM": 2096,
+    "startElevationM": 2453,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 32.41445,
+      "lon": 50.12607
+    },
+    "offPathM": 6,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "احمدآباد",
+      "place": "village",
+      "km": 2.6
+    }
+  },
+  "IR-osm6868469252": {
+    "status": "ok",
+    "oneWayKm": 9.93,
+    "distanceKm": 19.9,
+    "ascentM": 1869,
+    "startElevationM": 2372,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 36.22243,
+      "lon": 51.00064
+    },
+    "offPathM": 9,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "ناریان",
+      "place": "village",
+      "km": 0.3
+    }
+  },
+  "IR-osm3208151124": {
+    "status": "ok",
+    "oneWayKm": 11.44,
+    "distanceKm": 22.9,
+    "ascentM": 2327,
+    "startElevationM": 2246,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 36.46503,
+      "lon": 50.64656
+    },
+    "offPathM": 17,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "هنیز",
+      "place": "village",
+      "km": 0.1
+    }
+  },
+  "IR-osm4100767771": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "کهنوج",
+      "place": "village",
+      "km": 10.2
+    }
+  },
+  "IR-osm5731785136": {
+    "status": "ok",
+    "oneWayKm": 2.85,
+    "distanceKm": 5.7,
+    "ascentM": 772,
+    "startElevationM": 3377,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 36.04222,
+      "lon": 51.44344
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "دیزین",
+      "place": "village",
+      "km": 2.7
+    }
+  },
+  "IR-osm6665992020": {
+    "status": "ok",
+    "oneWayKm": 17.84,
+    "distanceKm": 35.7,
+    "ascentM": 2657,
+    "startElevationM": 1991,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 36.20728,
+      "lon": 50.7552
+    },
+    "offPathM": 5,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "حسنجون",
+      "place": "village",
+      "km": 0.5
+    }
+  },
+  "IR-osm8442326624": {
+    "status": "ok",
+    "oneWayKm": 20.51,
+    "distanceKm": 41,
+    "ascentM": 2703,
+    "startElevationM": 1924,
+    "start": {
+      "kind": "road",
+      "name": "84;91",
+      "parking": "",
+      "lat": 30.05857,
+      "lon": 57.22421
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "قناتغستان",
+      "place": "village",
+      "km": 2.3
+    }
+  },
+  "IR-osm6873347427": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "شیخ علیخان",
+      "place": "village",
+      "km": 10.3
+    }
+  },
+  "IR-osm5137591760": {
+    "status": "ok",
+    "oneWayKm": 9.11,
+    "distanceKm": 18.2,
+    "ascentM": 2218,
+    "startElevationM": 1960,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 33.39884,
+      "lon": 49.27348
+    },
+    "offPathM": 4,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "بیدستانه",
+      "place": "village",
+      "km": 0.2
+    }
+  },
+  "IR-osm4302529075": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "بندر هنزا",
+      "place": "village",
+      "km": 6
+    }
+  },
+  "IR-osm4919135530": {
+    "status": "ok",
+    "oneWayKm": 8.76,
+    "distanceKm": 17.5,
+    "ascentM": 1688,
+    "startElevationM": 2450,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 36.07228,
+      "lon": 51.109
+    },
+    "offPathM": 11,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "کلوان",
+      "place": "village",
+      "km": 0.9
+    }
+  },
+  "IR-osm4702016346": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "لاسم",
+      "place": "village",
+      "km": 5.1
+    }
+  },
+  "IR-osm8047442414": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "گله بردر",
+      "place": "village",
+      "km": 8.4
+    }
+  },
+  "IR-osm4425460409": {
+    "status": "ok",
+    "oneWayKm": 4.7,
+    "distanceKm": 9.4,
+    "ascentM": 1645,
+    "startElevationM": 2585,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 31.61424,
+      "lon": 54.10407
+    },
+    "offPathM": 7,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "شیخ علیشاه",
+      "place": "village",
+      "km": 1.4
+    }
+  },
+  "IR-osm6248701371": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "زمستانه",
+      "place": "village",
+      "km": 5.3
+    }
+  },
+  "IR-osm6221932261": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "هریجان",
+      "place": "village",
+      "km": 6
+    }
+  },
+  "IR-osm6864033510": {
+    "status": "ok",
+    "oneWayKm": 9.4,
+    "distanceKm": 18.8,
+    "ascentM": 1894,
+    "startElevationM": 2167,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 35.97541,
+      "lon": 52.67475
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "چرات",
+      "place": "village",
+      "km": 0.2
+    }
+  },
+  "IR-osm6567079307": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "مازیچال",
+      "place": "village",
+      "km": 9.6
+    }
+  },
+  "IR-osm7319610184": {
+    "status": "ok",
+    "oneWayKm": 5.29,
+    "distanceKm": 10.6,
+    "ascentM": 1616,
+    "startElevationM": 2406,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 31.58048,
+      "lon": 54.16459
+    },
+    "offPathM": 9,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "طرزجان",
+      "place": "town",
+      "km": 3.5
+    }
+  }
+}

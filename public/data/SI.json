@@ -4,7 +4,7 @@
     "name": "Triglav",
     "heightM": 2864,
     "heightFt": 9396,
-    "prominenceM": null,
+    "prominenceM": 2059,
     "lat": 46.3782982,
     "lon": 13.8365822,
     "region": "Julian Alps",
@@ -61,6 +61,10 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (13)",
+        "url": "https://www.camptocamp.org/waypoints/38951"
       }
     ],
     "contentSource": "ai-drafted",
@@ -90,8 +94,8 @@
     "normalRoute": {
       "start": "Vrata valley (Aljažev dom)",
       "parking": "Car park near Aljažev dom in Vrata (road toll in summer)",
-      "distanceKm": 11,
-      "ascentM": 1970,
+      "distanceKm": 13,
+      "ascentM": 2110,
       "typicalHours": "9-11 (or 2 days via Bivak IV)",
       "description": "From Vrata climb towards the Bivak IV shelter below the peak, then follow the marked route up scree and protected rock steps to the summit. Many parties split the climb with a night at the bivouac."
     },
@@ -138,6 +142,10 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (3)",
+        "url": "https://www.camptocamp.org/waypoints/668348"
       }
     ],
     "contentSource": "ai-drafted",
@@ -146,7 +154,7 @@
       "distanceKm",
       "ascentM"
     ],
-    "estimateBasis": "Shortest mapped route from a lift station lift station, out and back",
+    "estimateBasis": "Shortest mapped route from the road end near Gozd Martuljek, out and back",
     "gearNeeded": [
       "helmet",
       "viaFerrata"
@@ -211,6 +219,10 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (8)",
+        "url": "https://www.camptocamp.org/waypoints/38823"
       }
     ],
     "contentSource": "ai-drafted",
@@ -284,6 +296,10 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (5)",
+        "url": "https://www.camptocamp.org/waypoints/38789"
       }
     ],
     "contentSource": "ai-drafted",
@@ -316,7 +332,7 @@
       "distanceKm": 8.2,
       "ascentM": 1850,
       "typicalHours": "4.5-6",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,660 m over 4.1 km from Triglavska cesta, near Belca to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,660 m over 4.1 km from Triglavska cesta, near Belca to the summit. Return the same way. Camptocamp lists 2 routes on this summit; the easiest is \"from Za Ak\" (T5, 1,870 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -357,10 +373,14 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (2)",
+        "url": "https://www.camptocamp.org/waypoints/785321"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
@@ -380,16 +400,16 @@
     "lat": 46.4119028,
     "lon": 13.7914537,
     "region": "Julian Alps",
-    "difficulty": "technical",
-    "difficultyReason": "The hardest path on the shortest mapped route is graded T6 (difficult alpine hiking) on the SAC scale: climbing and glacier skills needed.",
+    "difficulty": "serious",
+    "difficultyReason": "The easiest route listed on Camptocamp, \"from Pogačnikov dom\", is graded T4 on the SAC hiking scale: an alpine route with scrambling.",
     "summary": "Razor is a 2,601 m peak in the Julian Alps, with about 362 m of prominence. The nearest village to the start of its shortest mapped route is Kranjska Gora.",
     "normalRoute": {
-      "start": "A lift station lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 4.2,
-      "ascentM": 620,
-      "typicalHours": "2-2.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 570 m over 2.1 km from a lift station lift station to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "start": "Trenta, near Kranjska Gora",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 11,
+      "ascentM": 1780,
+      "typicalHours": "5.5-7",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,480 m over 5.7 km from Trenta, near Kranjska Gora to the summit. Return the same way. Camptocamp lists 2 routes on this summit; the easiest is \"from Pogačnikov dom\" (T4, 550 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -415,7 +435,6 @@
     "hazards": [
       "Afternoon thunderstorms in summer: start early",
       "Steep ground, and old snow patches into early summer",
-      "Glaciers and crevasses on some approaches above about 3,000 m",
       "Exposed sections where a slip could be serious"
     ],
     "nearestTown": "Kranjska Gora",
@@ -431,16 +450,20 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (2)",
+        "url": "https://www.camptocamp.org/waypoints/38900"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from a lift station lift station, out and back",
+    "estimateBasis": "Shortest mapped route from Trenta, near Kranjska Gora, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -455,15 +478,15 @@
     "lon": 13.8148111,
     "region": "Julian Alps",
     "difficulty": "serious",
-    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
-    "summary": "Dolkova špica is a 2,591 m peak in the Julian Alps, with about 182 m of prominence. The nearest village to the start of its shortest mapped route is Kranjska Gora.",
+    "difficultyReason": "The easiest route listed on Camptocamp, \"Škrlatica et Dolkova Špica en boucle\", is graded T4 on the SAC hiking scale: an alpine route with scrambling.",
+    "summary": "Dolkova špica is a 2,591 m peak in the Julian Alps, with about 182 m of prominence. The nearest village to the start of its shortest mapped route is Gozd Martuljek.",
     "normalRoute": {
-      "start": "A lift station lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 8.1,
-      "ascentM": 1390,
-      "typicalHours": "4-5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 560 m over 4.1 km from a lift station lift station to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "start": "The road end near Gozd Martuljek",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 11,
+      "ascentM": 1930,
+      "typicalHours": "5.5-7",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,580 m over 5.4 km from the road end near Gozd Martuljek to the summit. Return the same way. Camptocamp lists 1 route on this summit; the easiest is \"Škrlatica et Dolkova Špica en boucle\" (T4, 1,730 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -491,11 +514,11 @@
       "Steep ground, and old snow patches into early summer",
       "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "Kranjska Gora",
+    "nearestTown": "Gozd Martuljek",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Dolkova%20%C5%A1pica%20mountain"
+        "label": "Wikipedia (Slovenian)",
+        "url": "https://sl.wikipedia.org/wiki/Dolkova_%C5%A1pica"
       },
       {
         "label": "OpenStreetMap peak",
@@ -504,16 +527,20 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (1)",
+        "url": "https://www.camptocamp.org/waypoints/668346"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from a lift station lift station, out and back",
+    "estimateBasis": "Shortest mapped route from the road end near Gozd Martuljek, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -531,12 +558,12 @@
     "difficultyReason": "The shortest mapped route includes a via ferrata (fixed cables and ladders).",
     "summary": "Mali Kanin is a 2,577 m peak in the Julian Alps, with about 1,387 m of prominence. The nearest village to the start of its shortest mapped route is Plužna.",
     "normalRoute": {
-      "start": "A lift station lift station",
+      "start": "Canin lift station",
       "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 6,
-      "ascentM": 790,
-      "typicalHours": "2.5-3.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 610 m over 3 km from a lift station lift station to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "distanceKm": 7.7,
+      "ascentM": 1000,
+      "typicalHours": "3-4",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 740 m over 3.9 km from Canin lift station to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -582,13 +609,13 @@
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from a lift station lift station, out and back",
+    "estimateBasis": "Shortest mapped route from Canin lift station, out and back",
     "gearNeeded": [
       "helmet",
       "viaFerrata"
@@ -653,6 +680,10 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (7)",
+        "url": "https://www.camptocamp.org/waypoints/38794"
       }
     ],
     "contentSource": "ai-drafted",
@@ -679,8 +710,8 @@
     "normalRoute": {
       "start": "Kamniška Bistrica, or the Kokra valley (via Cojzova koča on Kokrsko sedlo)",
       "parking": "Car park at Kamniška Bistrica, or in the Kokra valley",
-      "distanceKm": 5.3,
-      "ascentM": 860,
+      "distanceKm": 10,
+      "ascentM": 1910,
       "typicalHours": "7-9",
       "description": "Climb to Cojzova koča on Kokrsko sedlo, then follow the marked path up the scree-covered slopes to the summit. Return the same way, taking care on the loose scree."
     },
@@ -723,6 +754,10 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (5)",
+        "url": "https://www.camptocamp.org/waypoints/43017"
       }
     ],
     "contentSource": "ai-drafted",
@@ -731,7 +766,7 @@
       "distanceKm",
       "ascentM"
     ],
-    "estimateBasis": "Shortest mapped route from a lift station lift station, out and back",
+    "estimateBasis": "Shortest mapped route from Parkirišče V Koncu, out and back",
     "gearNeeded": []
   },
   {
@@ -743,8 +778,8 @@
     "lat": 46.4247004,
     "lon": 13.7697143,
     "region": "Julian Alps",
-    "difficulty": "serious",
-    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "difficulty": "challenging",
+    "difficultyReason": "The easiest route listed on Camptocamp, \"Slovenska pot (south)\", is graded T3 on the SAC hiking scale: a demanding mountain path.",
     "summary": "Prisojnik is a 2,547 m peak in the Julian Alps, with about 598 m of prominence. The nearest village to the start of its shortest mapped route is Kranjska Gora.",
     "normalRoute": {
       "start": "Trenta, near Kranjska Gora",
@@ -752,7 +787,7 @@
       "distanceKm": 7.9,
       "ascentM": 1440,
       "typicalHours": "4-5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,190 m over 3.9 km from Trenta, near Kranjska Gora to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,190 m over 3.9 km from Trenta, near Kranjska Gora to the summit. Return the same way. Camptocamp lists 14 routes on this summit; the easiest is \"Slovenska pot (south)\" (T3). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -793,19 +828,21 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (14)",
+        "url": "https://www.camptocamp.org/waypoints/129957"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
       "typicalHours"
     ],
     "estimateBasis": "Shortest mapped route from Trenta, near Kranjska Gora, out and back",
-    "gearNeeded": [
-      "helmet"
-    ]
+    "gearNeeded": []
   },
   {
     "id": "SI-osm2914618216",
@@ -825,7 +862,7 @@
       "distanceKm": 7.5,
       "ascentM": 1610,
       "typicalHours": "4-5.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,580 m over 3.8 km from Triglavska cesta, near Belca to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,580 m over 3.8 km from Triglavska cesta, near Belca to the summit. Return the same way. Camptocamp lists 3 routes on this summit; the easiest is \"običajni pristop mimo bivaka II\" (T5, 1,612 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -856,8 +893,8 @@
     "nearestTown": "Belca",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Dov%C5%A1ki%20kri%C5%BE%20mountain"
+        "label": "Wikipedia (Slovenian)",
+        "url": "https://sl.wikipedia.org/wiki/Dov%C5%A1ki_kri%C5%BE"
       },
       {
         "label": "OpenStreetMap peak",
@@ -866,10 +903,14 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (3)",
+        "url": "https://www.camptocamp.org/waypoints/672236"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
@@ -890,18 +931,19 @@
     "lon": 14.5219669,
     "region": "Kamnik–Savinja Alps",
     "difficulty": "serious",
-    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
-    "summary": "Jezerska Kočna is a 2,540 m peak in the Kamnik–Savinja Alps, with about 318 m of prominence. The nearest village to the start of its shortest mapped route is Kokra.",
+    "difficultyReason": "The easiest route listed on Camptocamp, \"Kremžarjeva pot (S greben)\", is graded T4 on the SAC hiking scale: an alpine route with scrambling.",
+    "summary": "Jezerska Kočna is a 2,540 m peak in the Kamnik–Savinja Alps, with about 318 m of prominence. The nearest village to the start of its shortest mapped route is Zgornje Jezersko.",
     "normalRoute": {
-      "start": "A lift station lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 8.3,
-      "ascentM": 1340,
-      "typicalHours": "4-5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 740 m over 4.1 km from a lift station lift station to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "start": "The road end near Zgornje Jezersko",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 8.2,
+      "ascentM": 1870,
+      "typicalHours": "5-6",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,450 m over 4.1 km from the road end near Zgornje Jezersko to the summit. Return the same way. Camptocamp lists 2 routes on this summit; the easiest is \"Kremžarjeva pot (S greben)\" (T4, 1,660 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
+        "Via ferrata set (harness, lanyard with energy absorbers) and helmet",
         "Sturdy mountain boots with a stiff sole",
         "Waterproof jacket, warm layer, hat and gloves (summits can be near freezing)",
         "Helmet on rocky routes, where stonefall from parties above is common",
@@ -924,9 +966,10 @@
     "hazards": [
       "Afternoon thunderstorms in summer: start early",
       "Steep ground, and old snow patches into early summer",
-      "Exposed sections where a slip could be serious"
+      "Exposed sections where a slip could be serious",
+      "Via ferrata: needs a via ferrata set and helmet"
     ],
-    "nearestTown": "Kokra",
+    "nearestTown": "Zgornje Jezersko",
     "links": [
       {
         "label": "Wikipedia",
@@ -939,18 +982,23 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (2)",
+        "url": "https://www.camptocamp.org/waypoints/1588925"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from a lift station lift station, out and back",
+    "estimateBasis": "Shortest mapped route from the road end near Zgornje Jezersko, out and back",
     "gearNeeded": [
-      "helmet"
+      "helmet",
+      "viaFerrata"
     ]
   },
   {
@@ -962,8 +1010,8 @@
     "lat": 46.3919168,
     "lon": 13.8808316,
     "region": "Julian Alps",
-    "difficulty": "technical",
-    "difficultyReason": "The hardest path on the shortest mapped route is graded T6 (difficult alpine hiking) on the SAC scale: climbing and glacier skills needed.",
+    "difficulty": "challenging",
+    "difficultyReason": "The easiest route listed on Camptocamp, \"from Dom Valentina Staniča\", is graded T3 on the SAC hiking scale: a demanding mountain path.",
     "summary": "Rjavina is a 2,532 m peak in the Julian Alps, with about 277 m of prominence. The nearest village to the start of its shortest mapped route is Mojstrana.",
     "normalRoute": {
       "start": "The road end near Mojstrana",
@@ -971,7 +1019,7 @@
       "distanceKm": 17,
       "ascentM": 1850,
       "typicalHours": "6.5-8.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,570 m over 8.7 km from the road end near Mojstrana to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,570 m over 8.7 km from the road end near Mojstrana to the summit. Return the same way. Camptocamp lists 12 routes on this summit; the easiest is \"from Dom Valentina Staniča\" (T3). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -997,7 +1045,6 @@
     "hazards": [
       "Afternoon thunderstorms in summer: start early",
       "Steep ground, and old snow patches into early summer",
-      "Glaciers and crevasses on some approaches above about 3,000 m",
       "Exposed sections where a slip could be serious"
     ],
     "nearestTown": "Mojstrana",
@@ -1013,19 +1060,21 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (12)",
+        "url": "https://www.camptocamp.org/waypoints/585069"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
       "typicalHours"
     ],
     "estimateBasis": "Shortest mapped route from the road end near Mojstrana, out and back",
-    "gearNeeded": [
-      "helmet"
-    ]
+    "gearNeeded": []
   },
   {
     "id": "SI-osm4491766056",
@@ -1037,15 +1086,15 @@
     "lon": 14.5577388,
     "region": "Kamnik–Savinja Alps",
     "difficulty": "challenging",
-    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "difficultyReason": "The easiest route listed on Camptocamp, \"običajni pristop (čez Velike pode)\", is graded T3 on the SAC hiking scale: a demanding mountain path.",
     "summary": "Skuta is a 2,532 m peak in the Kamnik–Savinja Alps, with about 198 m of prominence. The nearest village to the start of its shortest mapped route is Kokra.",
     "normalRoute": {
-      "start": "A lift station lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 8.3,
-      "ascentM": 1020,
-      "typicalHours": "3.5-4.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 730 m over 4.1 km from a lift station lift station to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "start": "Parkirišče V Koncu",
+      "parking": "Parkirišče V Koncu",
+      "distanceKm": 9.6,
+      "ascentM": 1880,
+      "typicalHours": "5-6.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,610 m over 4.8 km from Parkirišče V Koncu to the summit. Return the same way. Camptocamp lists 6 routes on this summit; the easiest is \"običajni pristop (čez Velike pode)\" (T3, 1,931 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1070,7 +1119,8 @@
     "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
       "Afternoon thunderstorms in summer: start early",
-      "Steep ground, and old snow patches into early summer"
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
     ],
     "nearestTown": "Kokra",
     "links": [
@@ -1085,16 +1135,20 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (6)",
+        "url": "https://www.camptocamp.org/waypoints/684709"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from a lift station lift station, out and back",
+    "estimateBasis": "Shortest mapped route from Parkirišče V Koncu, out and back",
     "gearNeeded": []
   },
   {
@@ -1107,15 +1161,15 @@
     "lon": 13.8185588,
     "region": "Julian Alps",
     "difficulty": "challenging",
-    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
-    "summary": "Stenar is a 2,501 m peak in the Julian Alps, with about 223 m of prominence. The nearest village to the start of its shortest mapped route is Kranjska Gora.",
+    "difficultyReason": "The easiest route listed on Camptocamp, \"Per la Sovatna\", is graded T3 on the SAC hiking scale: a demanding mountain path.",
+    "summary": "Stenar is a 2,501 m peak in the Julian Alps, with about 223 m of prominence. The nearest village to the start of its shortest mapped route is Gozd Martuljek.",
     "normalRoute": {
-      "start": "A lift station lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 4.8,
-      "ascentM": 520,
-      "typicalHours": "2-2.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 470 m over 2.4 km from a lift station lift station to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "start": "The road end near Gozd Martuljek",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 9.5,
+      "ascentM": 1630,
+      "typicalHours": "4.5-6",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,490 m over 4.8 km from the road end near Gozd Martuljek to the summit. Return the same way. Camptocamp lists 4 routes on this summit; the easiest is \"Per la Sovatna\" (T3, 1,486 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1140,9 +1194,10 @@
     "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
       "Afternoon thunderstorms in summer: start early",
-      "Steep ground, and old snow patches into early summer"
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "Kranjska Gora",
+    "nearestTown": "Gozd Martuljek",
     "links": [
       {
         "label": "Wikipedia",
@@ -1155,16 +1210,20 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (4)",
+        "url": "https://www.camptocamp.org/waypoints/38939"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from a lift station lift station, out and back",
+    "estimateBasis": "Shortest mapped route from the road end near Gozd Martuljek, out and back",
     "gearNeeded": []
   },
   {
@@ -1180,12 +1239,12 @@
     "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
     "summary": "Vrh Žlebičev is a 2,486 m peak in the Julian Alps, with about 167 m of prominence. The nearest village to the start of its shortest mapped route is Kranjska Gora.",
     "normalRoute": {
-      "start": "A lift station lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 2.8,
-      "ascentM": 480,
-      "typicalHours": "1.5-2",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 460 m over 1.4 km from a lift station lift station to the summit; the last 200 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "start": "Trenta, near Kranjska Gora",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 11,
+      "ascentM": 1780,
+      "typicalHours": "5-7",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,360 m over 5.7 km from Trenta, near Kranjska Gora to the summit; the last 200 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1229,13 +1288,13 @@
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from a lift station lift station, out and back",
+    "estimateBasis": "Shortest mapped route from Trenta, near Kranjska Gora, out and back",
     "gearNeeded": []
   },
   {
@@ -1247,8 +1306,8 @@
     "lat": 46.4438381,
     "lon": 13.8417104,
     "region": "Julian Alps",
-    "difficulty": "challenging",
-    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "difficulty": "technical",
+    "difficultyReason": "Camptocamp lists no hiking route: the easiest, \"Vzhodni steber (E pillar)\", is a mountaineering route graded AD, needing rope and alpine skills.",
     "summary": "Široka peč is a 2,477 m peak in the Julian Alps, with about 189 m of prominence. The nearest village to the start of its shortest mapped route is Gozd Martuljek.",
     "normalRoute": {
       "start": "The road end near Gozd Martuljek",
@@ -1256,7 +1315,7 @@
       "distanceKm": 11,
       "ascentM": 1850,
       "typicalHours": "5.5-7",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,730 m over 5.6 km from the road end near Gozd Martuljek to the summit; the last 350 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,730 m over 5.6 km from the road end near Gozd Martuljek to the summit; the last 350 m are off any mapped path. Return the same way. Camptocamp lists 4 routes on this summit; the easiest is \"Vzhodni steber (E pillar)\" (AD). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1282,13 +1341,14 @@
     "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
       "Afternoon thunderstorms in summer: start early",
-      "Steep ground, and old snow patches into early summer"
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
     "nearestTown": "Gozd Martuljek",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=%C5%A0iroka%20pe%C4%8D%20mountain"
+        "label": "Wikipedia (Slovenian)",
+        "url": "https://sl.wikipedia.org/wiki/%C5%A0iroka_pe%C4%8D"
       },
       {
         "label": "OpenStreetMap peak",
@@ -1297,17 +1357,23 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (4)",
+        "url": "https://www.camptocamp.org/waypoints/783346"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
       "typicalHours"
     ],
     "estimateBasis": "Shortest mapped route from the road end near Gozd Martuljek, out and back",
-    "gearNeeded": []
+    "gearNeeded": [
+      "helmet"
+    ]
   },
   {
     "id": "SI-osm2376257108",
@@ -1318,8 +1384,8 @@
     "lat": 46.448813,
     "lon": 13.8143473,
     "region": "Julian Alps",
-    "difficulty": "serious",
-    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "difficulty": "challenging",
+    "difficultyReason": "The easiest route listed on Camptocamp, \"Da W\", is graded T3 on the SAC hiking scale: a demanding mountain path.",
     "summary": "Špik is a 2,473 m peak in the Julian Alps, with about 303 m of prominence. The nearest village to the start of its shortest mapped route is Kranjska Gora.",
     "normalRoute": {
       "start": "Vršiška cesta, near Kranjska Gora",
@@ -1327,7 +1393,7 @@
       "distanceKm": 9,
       "ascentM": 1800,
       "typicalHours": "5-6",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,460 m over 4.5 km from Vršiška cesta, near Kranjska Gora to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,460 m over 4.5 km from Vršiška cesta, near Kranjska Gora to the summit. Return the same way. Camptocamp lists 4 routes on this summit; the easiest is \"Da W\" (T3, 1,572 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1369,19 +1435,21 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (4)",
+        "url": "https://www.camptocamp.org/waypoints/38937"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
       "typicalHours"
     ],
     "estimateBasis": "Shortest mapped route from Vršiška cesta, near Kranjska Gora, out and back",
-    "gearNeeded": [
-      "helmet"
-    ]
+    "gearNeeded": []
   },
   {
     "id": "SI-osm1369757759",
@@ -1448,7 +1516,7 @@
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
@@ -1469,16 +1537,16 @@
     "lat": 46.3441175,
     "lon": 13.4442668,
     "region": "Julian Alps",
-    "difficulty": "technical",
-    "difficultyReason": "The hardest path on the shortest mapped route is graded T6 (difficult alpine hiking) on the SAC scale: climbing and glacier skills needed.",
+    "difficulty": "challenging",
+    "difficultyReason": "The easiest route listed on Camptocamp, \"from the Kanin cable car Upper station\", is graded T3 on the SAC hiking scale: a demanding mountain path.",
     "summary": "Vrh Laške Planje is a 2,448 m peak in the Julian Alps, with about 245 m of prominence. The nearest village to the start of its shortest mapped route is Plužna.",
     "normalRoute": {
-      "start": "A lift station lift station",
+      "start": "Skripi lift station",
       "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 8.7,
-      "ascentM": 970,
-      "typicalHours": "3.5-4.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 200 m over 4.3 km from a lift station lift station to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "distanceKm": 11,
+      "ascentM": 1330,
+      "typicalHours": "4.5-6",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 570 m over 5.5 km from Skripi lift station to the summit. Return the same way. Camptocamp lists 2 routes on this summit; the easiest is \"from the Kanin cable car Upper station\" (T3, 550 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1505,7 +1573,6 @@
     "hazards": [
       "Afternoon thunderstorms in summer: start early",
       "Steep ground, and old snow patches into early summer",
-      "Glaciers and crevasses on some approaches above about 3,000 m",
       "Exposed sections where a slip could be serious"
     ],
     "nearestTown": "Plužna",
@@ -1521,19 +1588,21 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (2)",
+        "url": "https://www.camptocamp.org/waypoints/1577101"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from a lift station lift station, out and back",
-    "gearNeeded": [
-      "helmet"
-    ]
+    "estimateBasis": "Shortest mapped route from Skripi lift station, out and back",
+    "gearNeeded": []
   },
   {
     "id": "SI-osm5171115987",
@@ -1544,8 +1613,8 @@
     "lat": 46.4057204,
     "lon": 13.6720607,
     "region": "Julian Alps",
-    "difficulty": "moderate",
-    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "difficulty": "technical",
+    "difficultyReason": "Camptocamp lists no hiking route: the easiest, \"(Z) SZ greben\", is a mountaineering route graded PD, needing rope and alpine skills.",
     "summary": "Pelc nad Klonicami is a 2,443 m peak in the Julian Alps, with about 293 m of prominence. The nearest village to the start of its shortest mapped route is Soča.",
     "normalRoute": {
       "start": "Trenta, near Soča",
@@ -1553,7 +1622,7 @@
       "distanceKm": 9.6,
       "ascentM": 1550,
       "typicalHours": "4.5-6",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,480 m over 4.8 km from Trenta, near Soča to the summit; the last 200 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,480 m over 4.8 km from Trenta, near Soča to the summit; the last 200 m are off any mapped path. Return the same way. Camptocamp lists 1 route on this summit; the easiest is \"(Z) SZ greben\" (PD, 1,558 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1579,13 +1648,14 @@
     "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
       "Afternoon thunderstorms in summer: start early",
-      "Steep ground, and old snow patches into early summer"
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
     "nearestTown": "Soča",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Pelc%20nad%20Klonicami%20mountain"
+        "label": "Wikipedia (Slovenian)",
+        "url": "https://sl.wikipedia.org/wiki/Pelc_nad_Klonicami"
       },
       {
         "label": "OpenStreetMap peak",
@@ -1594,17 +1664,23 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (1)",
+        "url": "https://www.camptocamp.org/waypoints/781256"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
       "typicalHours"
     ],
     "estimateBasis": "Shortest mapped route from Trenta, near Soča, out and back",
-    "gearNeeded": []
+    "gearNeeded": [
+      "helmet"
+    ]
   },
   {
     "id": "SI-osm2418090660",
@@ -1616,7 +1692,7 @@
     "lon": 13.8548087,
     "region": "Julian Alps",
     "difficulty": "serious",
-    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "difficultyReason": "The easiest route listed on Camptocamp, \"običajni pristop\", is graded T4 on the SAC hiking scale: an alpine route with scrambling.",
     "summary": "Kukova špica is a 2,427 m peak in the Julian Alps, with about 186 m of prominence. The nearest village to the start of its shortest mapped route is Belca.",
     "normalRoute": {
       "start": "Parkirišče Plaz Črlovec",
@@ -1624,7 +1700,7 @@
       "distanceKm": 8.7,
       "ascentM": 1660,
       "typicalHours": "4.5-6",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,490 m over 4.4 km from Parkirišče Plaz Črlovec to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,490 m over 4.4 km from Parkirišče Plaz Črlovec to the summit. Return the same way. Camptocamp lists 1 route on this summit; the easiest is \"običajni pristop\" (T4, 1,577 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1656,8 +1732,8 @@
     "nearestTown": "Belca",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Kukova%20%C5%A1pica%20mountain"
+        "label": "Wikipedia (Slovenian)",
+        "url": "https://sl.wikipedia.org/wiki/Kukova_%C5%A1pica"
       },
       {
         "label": "OpenStreetMap peak",
@@ -1666,10 +1742,14 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (1)",
+        "url": "https://www.camptocamp.org/waypoints/672006"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
@@ -1743,7 +1823,7 @@
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
@@ -1763,16 +1843,16 @@
     "lat": 46.3929118,
     "lon": 13.8064705,
     "region": "Julian Alps",
-    "difficulty": "serious",
-    "difficultyReason": "The hardest path on the shortest mapped route is graded T5 (demanding alpine hiking) on the SAC scale: exposed, with hands needed.",
-    "summary": "Pihavec is a 2,417 m peak in the Julian Alps, with about 242 m of prominence. The nearest village to the start of its shortest mapped route is Kranjska Gora.",
+    "difficulty": "moderate",
+    "difficultyReason": "The easiest route listed on Camptocamp, \"Pot k spominski plošči Tinetu Miheliču\", is graded T2 on the SAC hiking scale: a mountain path.",
+    "summary": "Pihavec is a 2,417 m peak in the Julian Alps, with about 242 m of prominence. The nearest village to the start of its shortest mapped route is Gozd Martuljek.",
     "normalRoute": {
-      "start": "A lift station lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 3.8,
-      "ascentM": 610,
-      "typicalHours": "2-2.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 390 m over 1.9 km from a lift station lift station to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "start": "The road end near Gozd Martuljek",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 15,
+      "ascentM": 1930,
+      "typicalHours": "6-8",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,410 m over 7.3 km from the road end near Gozd Martuljek to the summit. Return the same way. Camptocamp lists 2 routes on this summit; the easiest is \"Pot k spominski plošči Tinetu Miheliču\" (T2, 1,115 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1801,7 +1881,7 @@
       "Steep ground, and old snow patches into early summer",
       "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "Kranjska Gora",
+    "nearestTown": "Gozd Martuljek",
     "links": [
       {
         "label": "Search Wikipedia",
@@ -1814,19 +1894,21 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (2)",
+        "url": "https://www.camptocamp.org/waypoints/783351"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from a lift station lift station, out and back",
-    "gearNeeded": [
-      "helmet"
-    ]
+    "estimateBasis": "Shortest mapped route from the road end near Gozd Martuljek, out and back",
+    "gearNeeded": []
   },
   {
     "id": "SI-osm2510809399",
@@ -1841,12 +1923,12 @@
     "difficultyReason": "The hardest path on the shortest mapped route is graded T6 (difficult alpine hiking) on the SAC scale: climbing and glacier skills needed.",
     "summary": "Lopa is a 2,403 m peak in the Julian Alps, with about 337 m of prominence. The nearest village to the start of its shortest mapped route is Plužna.",
     "normalRoute": {
-      "start": "A lift station lift station",
+      "start": "Gilberti lift station",
       "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 4.2,
-      "ascentM": 380,
-      "typicalHours": "1.5-2",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 330 m over 2.1 km from a lift station lift station to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "distanceKm": 6.8,
+      "ascentM": 640,
+      "typicalHours": "2.5-3",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 600 m over 3.4 km from Gilberti lift station to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1879,8 +1961,8 @@
     "nearestTown": "Plužna",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Lopa%20mountain"
+        "label": "Wikipedia (Slovenian)",
+        "url": "https://sl.wikipedia.org/wiki/Lopa,_Kanin"
       },
       {
         "label": "OpenStreetMap peak",
@@ -1889,16 +1971,20 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/38842"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from a lift station lift station, out and back",
+    "estimateBasis": "Shortest mapped route from Gilberti lift station, out and back",
     "gearNeeded": [
       "helmet"
     ]
@@ -1912,8 +1998,8 @@
     "lat": 46.3438701,
     "lon": 13.7669612,
     "region": "Julian Alps",
-    "difficulty": "serious",
-    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "difficulty": "challenging",
+    "difficultyReason": "The easiest route listed on Camptocamp, \"z Zasavske koče\", is graded T3 on the SAC hiking scale: a demanding mountain path.",
     "summary": "Veliko Špičje is a 2,398 m peak in the Julian Alps, with about 376 m of prominence. The nearest village to the start of its shortest mapped route is Soča.",
     "normalRoute": {
       "start": "The road end near Soča",
@@ -1921,7 +2007,7 @@
       "distanceKm": 17,
       "ascentM": 2500,
       "typicalHours": "7.5-10",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,390 m over 8.5 km from the road end near Soča to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,390 m over 8.5 km from the road end near Soča to the summit. Return the same way. Camptocamp lists 2 routes on this summit; the easiest is \"z Zasavske koče\" (T3, 327 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -1963,19 +2049,21 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (2)",
+        "url": "https://www.camptocamp.org/waypoints/793797"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
       "typicalHours"
     ],
     "estimateBasis": "Shortest mapped route from the road end near Soča, out and back",
-    "gearNeeded": [
-      "helmet"
-    ]
+    "gearNeeded": []
   },
   {
     "id": "SI-osm9139683499",
@@ -1987,7 +2075,7 @@
     "lon": 14.6100406,
     "region": "Kamnik–Savinja Alps",
     "difficulty": "challenging",
-    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "difficultyReason": "The easiest route listed on Camptocamp, \"s Korošice in preko Srebrnega sedla\", is graded T3 on the SAC hiking scale: a demanding mountain path.",
     "summary": "Planjava - Zahodni vrh is a 2,397 m peak in the Kamnik–Savinja Alps, with about 528 m of prominence. The nearest village to the start of its shortest mapped route is Klemenčevo.",
     "normalRoute": {
       "start": "The road end near Klemenčevo",
@@ -1995,7 +2083,7 @@
       "distanceKm": 14,
       "ascentM": 1990,
       "typicalHours": "6-8",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,750 m over 6.8 km from the road end near Klemenčevo to the summit; the last 200 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,750 m over 6.8 km from the road end near Klemenčevo to the summit; the last 200 m are off any mapped path. Return the same way. Camptocamp lists 23 routes on this summit; the easiest is \"s Korošice in preko Srebrnega sedla\" (T3, 586 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -2036,10 +2124,14 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (23)",
+        "url": "https://www.camptocamp.org/waypoints/578745"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
@@ -2057,16 +2149,16 @@
     "lat": 46.3982169,
     "lon": 13.8126688,
     "region": "Julian Alps",
-    "difficulty": "serious",
-    "difficultyReason": "The hardest path on the shortest mapped route is graded T5 (demanding alpine hiking) on the SAC scale: exposed, with hands needed.",
-    "summary": "Bovški Gamsovec is a 2,392 m peak in the Julian Alps, with about 163 m of prominence. The nearest village to the start of its shortest mapped route is Kranjska Gora.",
+    "difficulty": "challenging",
+    "difficultyReason": "The easiest route listed on Camptocamp, \"via Sovatna\", is graded T3 on the SAC hiking scale: a demanding mountain path.",
+    "summary": "Bovški Gamsovec is a 2,392 m peak in the Julian Alps, with about 163 m of prominence. The nearest village to the start of its shortest mapped route is Ukanc.",
     "normalRoute": {
-      "start": "A lift station lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 3.7,
-      "ascentM": 400,
-      "typicalHours": "1.5-2",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 360 m over 1.8 km from a lift station lift station to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "start": "The road end near Ukanc",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 9.6,
+      "ascentM": 1560,
+      "typicalHours": "4.5-6",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,430 m over 4.8 km from the road end near Ukanc to the summit. Return the same way. Camptocamp lists 5 routes on this summit; the easiest is \"via Sovatna\" (T3, 1,380 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -2095,11 +2187,11 @@
       "Steep ground, and old snow patches into early summer",
       "Exposed sections where a slip could be serious"
     ],
-    "nearestTown": "Kranjska Gora",
+    "nearestTown": "Ukanc",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Bov%C5%A1ki%20Gamsovec%20mountain"
+        "label": "Wikipedia (Slovenian)",
+        "url": "https://sl.wikipedia.org/wiki/Bov%C5%A1ki_Gamsovec"
       },
       {
         "label": "OpenStreetMap peak",
@@ -2108,19 +2200,21 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (5)",
+        "url": "https://www.camptocamp.org/waypoints/38681"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from a lift station lift station, out and back",
-    "gearNeeded": [
-      "helmet"
-    ]
+    "estimateBasis": "Shortest mapped route from the road end near Ukanc, out and back",
+    "gearNeeded": []
   },
   {
     "id": "SI-osm2418090672",
@@ -2140,7 +2234,7 @@
       "distanceKm": 8.2,
       "ascentM": 1140,
       "typicalHours": "3.5-4.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 740 m over 4.1 km from Prelaz Vršič parkirišče to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 740 m over 4.1 km from Prelaz Vršič parkirišče to the summit. Return the same way. Camptocamp lists 5 routes on this summit; the easiest is \"Gully between Travnik and Šite\" (D). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -2182,10 +2276,14 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (5)",
+        "url": "https://www.camptocamp.org/waypoints/583840"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
@@ -2245,8 +2343,8 @@
     "nearestTown": "Log pod Mangartom",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Kotova%20%C5%A1pica%20mountain"
+        "label": "Wikipedia (Slovenian)",
+        "url": "https://sl.wikipedia.org/wiki/Kotova_%C5%A1pica"
       },
       {
         "label": "OpenStreetMap peak",
@@ -2258,7 +2356,7 @@
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
@@ -2276,8 +2374,8 @@
     "lat": 46.3639212,
     "lon": 14.6372395,
     "region": "Kamnik–Savinja Alps",
-    "difficulty": "serious",
-    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "difficulty": "moderate",
+    "difficultyReason": "The easiest route listed on Camptocamp, \"Voie normale (S)\", is graded T2 on the SAC hiking scale: a mountain path.",
     "summary": "Ojstrica is a 2,350 m peak in the Kamnik–Savinja Alps, with about 246 m of prominence. The nearest village to the start of its shortest mapped route is Podolševa.",
     "normalRoute": {
       "start": "Logarska dolina, near Podolševa",
@@ -2285,7 +2383,7 @@
       "distanceKm": 10,
       "ascentM": 2040,
       "typicalHours": "5.5-7",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,510 m over 5.1 km from Logarska dolina, near Podolševa to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,510 m over 5.1 km from Logarska dolina, near Podolševa to the summit. Return the same way. Camptocamp lists 10 routes on this summit; the easiest is \"Voie normale (S)\" (T2, 1,700 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -2327,19 +2425,21 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (10)",
+        "url": "https://www.camptocamp.org/waypoints/581941"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
       "typicalHours"
     ],
     "estimateBasis": "Shortest mapped route from Logarska dolina, near Podolševa, out and back",
-    "gearNeeded": [
-      "helmet"
-    ]
+    "gearNeeded": []
   },
   {
     "id": "SI-osm1675512681",
@@ -2351,7 +2451,7 @@
     "lon": 13.6708609,
     "region": "Julian Alps",
     "difficulty": "serious",
-    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "difficultyReason": "The easiest route listed on Camptocamp, \"Arête SW\", is graded T4 on the SAC hiking scale: an alpine route with scrambling.",
     "summary": "Bavški Grintavec is a 2,347 m peak in the Julian Alps, with about 372 m of prominence. The nearest village to the start of its shortest mapped route is Soča.",
     "normalRoute": {
       "start": "206, near Soča",
@@ -2359,7 +2459,7 @@
       "distanceKm": 12,
       "ascentM": 2030,
       "typicalHours": "5.5-7.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,840 m over 5.8 km from 206, near Soča to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,840 m over 5.8 km from 206, near Soča to the summit. Return the same way. Camptocamp lists 3 routes on this summit; the easiest is \"Arête SW\" (T4, 1,700 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -2391,8 +2491,8 @@
     "nearestTown": "Soča",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Bav%C5%A1ki%20Grintavec%20mountain"
+        "label": "Wikipedia (Slovenian)",
+        "url": "https://sl.wikipedia.org/wiki/Bav%C5%A1ki_Grintavec"
       },
       {
         "label": "OpenStreetMap peak",
@@ -2401,10 +2501,14 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (3)",
+        "url": "https://www.camptocamp.org/waypoints/783353"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
@@ -2433,7 +2537,7 @@
       "distanceKm": 12,
       "ascentM": 1850,
       "typicalHours": "5.5-7",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,630 m over 6.1 km from the road end near Soča to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,630 m over 6.1 km from the road end near Soča to the summit. Return the same way. Camptocamp lists 5 routes on this summit; the easiest is \"Per via normale\" (T4, 1,646 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -2464,8 +2568,8 @@
     "nearestTown": "Soča",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Briceljk%20mountain"
+        "label": "Wikipedia (Slovenian)",
+        "url": "https://sl.wikipedia.org/wiki/Briceljk"
       },
       {
         "label": "OpenStreetMap peak",
@@ -2474,10 +2578,14 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (5)",
+        "url": "https://www.camptocamp.org/waypoints/43016"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
@@ -2496,15 +2604,15 @@
     "lon": 13.5156618,
     "region": "Julian Alps",
     "difficulty": "challenging",
-    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "difficultyReason": "The easiest route listed on Camptocamp, \"from Prevala\", is graded T3 on the SAC hiking scale: a demanding mountain path.",
     "summary": "Velika Črnelska špica is a 2,334 m peak in the Julian Alps, with about 202 m of prominence. The nearest village to the start of its shortest mapped route is Plužna.",
     "normalRoute": {
-      "start": "A lift station lift station",
-      "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 8.8,
-      "ascentM": 880,
-      "typicalHours": "3-4",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 260 m over 4.4 km from a lift station lift station to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "start": "The road end near Plužna",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 12,
+      "ascentM": 1650,
+      "typicalHours": "5-6.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,320 m over 6 km from the road end near Plužna to the summit. Return the same way. Camptocamp lists 1 route on this summit; the easiest is \"from Prevala\" (T3). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -2545,16 +2653,20 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (1)",
+        "url": "https://www.camptocamp.org/waypoints/1814133"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from a lift station lift station, out and back",
+    "estimateBasis": "Shortest mapped route from the road end near Plužna, out and back",
     "gearNeeded": []
   },
   {
@@ -2606,8 +2718,8 @@
     "nearestTown": "Ukanc",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Zadnji%20Vogel%20mountain"
+        "label": "Wikipedia (Slovenian)",
+        "url": "https://sl.wikipedia.org/wiki/Vogli"
       },
       {
         "label": "OpenStreetMap peak",
@@ -2619,7 +2731,7 @@
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
@@ -2646,7 +2758,7 @@
       "distanceKm": 8.4,
       "ascentM": 1450,
       "typicalHours": "4-5.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,340 m over 4.2 km from Trenta, near Soča to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,340 m over 4.2 km from Trenta, near Soča to the summit. Return the same way. Camptocamp lists 3 routes on this summit; the easiest is \"Herlec - Kočevar\" (D). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -2687,10 +2799,14 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (3)",
+        "url": "https://www.camptocamp.org/waypoints/585276"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
@@ -2761,7 +2877,7 @@
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
@@ -2819,8 +2935,8 @@
     "nearestTown": "Kranjska Gora",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Frdamane%20police%20mountain"
+        "label": "Wikipedia (Slovenian)",
+        "url": "https://sl.wikipedia.org/wiki/Frdamane_police"
       },
       {
         "label": "OpenStreetMap peak",
@@ -2829,10 +2945,14 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/825870"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
@@ -2898,6 +3018,10 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (1)",
+        "url": "https://www.camptocamp.org/waypoints/767570"
       }
     ],
     "contentSource": "ai-drafted",
@@ -2919,7 +3043,7 @@
     "lon": 14.5875496,
     "region": "Kamnik–Savinja Alps",
     "difficulty": "challenging",
-    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "difficultyReason": "The easiest route listed on Camptocamp, \"Voie normale\", is graded T3 on the SAC hiking scale: a demanding mountain path.",
     "summary": "Brana is a 2,253 m peak in the Kamnik–Savinja Alps, with about 328 m of prominence. The nearest village to the start of its shortest mapped route is Podolševa.",
     "normalRoute": {
       "start": "Logarska dolina, near Podolševa",
@@ -2927,7 +3051,7 @@
       "distanceKm": 11,
       "ascentM": 1600,
       "typicalHours": "5-6.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,270 m over 5.5 km from Logarska dolina, near Podolševa to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,270 m over 5.5 km from Logarska dolina, near Podolševa to the summit. Return the same way. Camptocamp lists 12 routes on this summit; the easiest is \"Voie normale\" (T3, 389 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -2968,10 +3092,14 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (12)",
+        "url": "https://www.camptocamp.org/waypoints/589152"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
@@ -3039,6 +3167,10 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (6)",
+        "url": "https://www.camptocamp.org/waypoints/38806"
       }
     ],
     "contentSource": "ai-drafted",
@@ -3109,6 +3241,10 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (9)",
+        "url": "https://www.camptocamp.org/waypoints/39421"
       }
     ],
     "contentSource": "ai-drafted",
@@ -3129,16 +3265,16 @@
     "lat": 46.332239,
     "lon": 14.5385633,
     "region": "Kamnik–Savinja Alps",
-    "difficulty": "serious",
-    "difficultyReason": "The hardest path on the shortest mapped route is graded T5 (demanding alpine hiking) on the SAC scale: exposed, with hands needed.",
-    "summary": "Kalški greben is a 2,225 m peak in the Kamnik–Savinja Alps, with about 433 m of prominence. The nearest village to the start of its shortest mapped route is Kokra.",
+    "difficulty": "challenging",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "summary": "Kalški greben is a 2,225 m peak in the Kamnik–Savinja Alps, with about 433 m of prominence. The nearest village to the start of its shortest mapped route is Ambrož pod Krvavcem.",
     "normalRoute": {
-      "start": "A lift station lift station",
+      "start": "Njivice 2 lift station",
       "parking": "At the lift's valley station (check the lift's timetable)",
-      "distanceKm": 3.5,
-      "ascentM": 560,
-      "typicalHours": "1.5-2",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 430 m over 1.7 km from a lift station lift station to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "distanceKm": 8.8,
+      "ascentM": 890,
+      "typicalHours": "3-4",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 400 m over 4.4 km from Njivice 2 lift station to the summit. Return the same way. Camptocamp lists 2 routes on this summit; the easiest is \"Severni greben\" (T4, 1,663 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -3164,10 +3300,9 @@
     "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
       "Afternoon thunderstorms in summer: start early",
-      "Steep ground, and old snow patches into early summer",
-      "Exposed sections where a slip could be serious"
+      "Steep ground, and old snow patches into early summer"
     ],
-    "nearestTown": "Kokra",
+    "nearestTown": "Ambrož pod Krvavcem",
     "links": [
       {
         "label": "Wikipedia",
@@ -3180,19 +3315,21 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (2)",
+        "url": "https://www.camptocamp.org/waypoints/792205"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
       "typicalHours"
     ],
-    "estimateBasis": "Shortest mapped route from a lift station lift station, out and back",
-    "gearNeeded": [
-      "helmet"
-    ]
+    "estimateBasis": "Shortest mapped route from Njivice 2 lift station, out and back",
+    "gearNeeded": []
   },
   {
     "id": "SI-osm2914618315",
@@ -3204,7 +3341,7 @@
     "lon": 13.8614735,
     "region": "Julian Alps",
     "difficulty": "serious",
-    "difficultyReason": "The hardest path on the shortest mapped route is graded T5 (demanding alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "difficultyReason": "The easiest route listed on Camptocamp, \"običajni pristop\", is graded T4 on the SAC hiking scale: an alpine route with scrambling.",
     "summary": "Vernar is a 2,216 m peak in the Julian Alps, with about 193 m of prominence. The nearest village to the start of its shortest mapped route is Mojstrana.",
     "normalRoute": {
       "start": "The road end near Mojstrana",
@@ -3212,7 +3349,7 @@
       "distanceKm": 12,
       "ascentM": 1350,
       "typicalHours": "4.5-6",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,260 m over 6 km from the road end near Mojstrana to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,260 m over 6 km from the road end near Mojstrana to the summit. Return the same way. Camptocamp lists 1 route on this summit; the easiest is \"običajni pristop\" (T4, 1,275 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -3254,10 +3391,14 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (1)",
+        "url": "https://www.camptocamp.org/waypoints/1050331"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
@@ -3318,8 +3459,8 @@
     "nearestTown": "Bovec",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Rombon%20mountain"
+        "label": "Wikipedia (Slovenian)",
+        "url": "https://sl.wikipedia.org/wiki/Rombon"
       },
       {
         "label": "OpenStreetMap peak",
@@ -3328,6 +3469,10 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (3)",
+        "url": "https://www.camptocamp.org/waypoints/672926"
       }
     ],
     "contentSource": "ai-drafted",
@@ -3349,7 +3494,7 @@
     "lon": 14.5783248,
     "region": "Kamnik–Savinja Alps",
     "difficulty": "serious",
-    "difficultyReason": "The shortest mapped route includes a via ferrata (fixed cables and ladders).",
+    "difficultyReason": "The easiest route listed on Camptocamp, \"Arête W (voie normale)\", is graded T4 on the SAC hiking scale: an alpine route with scrambling.",
     "summary": "Mrzla gora is a 2,203 m peak in the Kamnik–Savinja Alps, with about 212 m of prominence. The nearest village to the start of its shortest mapped route is Podolševa.",
     "normalRoute": {
       "start": "Logarska dolina, near Podolševa",
@@ -3357,7 +3502,7 @@
       "distanceKm": 9.5,
       "ascentM": 1300,
       "typicalHours": "4-5.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,220 m over 4.8 km from Logarska dolina, near Podolševa to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,220 m over 4.8 km from Logarska dolina, near Podolševa to the summit. Return the same way. Camptocamp lists 4 routes on this summit; the easiest is \"Arête W (voie normale)\" (T4, 807 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -3401,10 +3546,14 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (4)",
+        "url": "https://www.camptocamp.org/waypoints/773482"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
@@ -3425,8 +3574,8 @@
     "lat": 46.5073622,
     "lon": 13.9525151,
     "region": "Karawanks",
-    "difficulty": "serious",
-    "difficultyReason": "The hardest path on the shortest mapped route is graded T5 (demanding alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "difficulty": "challenging",
+    "difficultyReason": "The easiest route listed on Camptocamp, \"Hornerweg\", is graded T3 on the SAC hiking scale: a demanding mountain path.",
     "summary": "Kepa is a 2,145 m peak in the Karawanks, with about 709 m of prominence. The nearest village to the start of its shortest mapped route is Untergreuth/Spodnje Rute.",
     "normalRoute": {
       "start": "The road end near Untergreuth/Spodnje Rute",
@@ -3434,7 +3583,7 @@
       "distanceKm": 2.6,
       "ascentM": 660,
       "typicalHours": "1.5-2",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 640 m over 1.3 km from the road end near Untergreuth/Spodnje Rute to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 640 m over 1.3 km from the road end near Untergreuth/Spodnje Rute to the summit. Return the same way. Camptocamp lists 4 routes on this summit; the easiest is \"Hornerweg\" (T3, 1,245 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -3476,19 +3625,21 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (4)",
+        "url": "https://www.camptocamp.org/waypoints/148548"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
       "typicalHours"
     ],
     "estimateBasis": "Shortest mapped route from the road end near Untergreuth/Spodnje Rute, out and back",
-    "gearNeeded": [
-      "helmet"
-    ]
+    "gearNeeded": []
   },
   {
     "id": "SI-osm26863420",
@@ -3499,8 +3650,8 @@
     "lat": 46.4464282,
     "lon": 14.4101188,
     "region": "Karawanks",
-    "difficulty": "serious",
-    "difficultyReason": "The shortest mapped route includes a via ferrata (fixed cables and ladders).",
+    "difficulty": "challenging",
+    "difficultyReason": "The easiest route listed on Camptocamp, \"via Dolga njiva\", is graded T3 on the SAC hiking scale: a demanding mountain path.",
     "summary": "Košutnikov turn is a 2,133 m peak in the Karawanks, with about 757 m of prominence. The nearest village to the start of its shortest mapped route is Zell-Pfarre/Sele-Cerkev.",
     "normalRoute": {
       "start": "Mautstraße Koschutahaus, near Zell-Pfarre/Sele-Cerkev",
@@ -3508,7 +3659,7 @@
       "distanceKm": 4.8,
       "ascentM": 1020,
       "typicalHours": "2.5-3.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 840 m over 2.4 km from Mautstraße Koschutahaus, near Zell-Pfarre/Sele-Cerkev to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 840 m over 2.4 km from Mautstraße Koschutahaus, near Zell-Pfarre/Sele-Cerkev to the summit. Return the same way. Camptocamp lists 2 routes on this summit; the easiest is \"via Dolga njiva\" (T3, 1,054 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -3552,10 +3703,14 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (2)",
+        "url": "https://www.camptocamp.org/waypoints/1349316"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
@@ -3585,7 +3740,7 @@
       "distanceKm": 6,
       "ascentM": 1010,
       "typicalHours": "3-3.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 710 m over 3 km from the road end near Podjelje to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 710 m over 3 km from the road end near Podjelje to the summit. Return the same way. Camptocamp lists 1 route on this summit; the easiest is \"iz Srenjskega prevala\" (T4, 173 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -3626,10 +3781,14 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (1)",
+        "url": "https://www.camptocamp.org/waypoints/688873"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
@@ -3697,6 +3856,10 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (8)",
+        "url": "https://www.camptocamp.org/waypoints/40180"
       }
     ],
     "contentSource": "ai-drafted",
@@ -3717,8 +3880,8 @@
     "lat": 46.3793731,
     "lon": 14.5559588,
     "region": "Kamnik–Savinja Alps",
-    "difficulty": "serious",
-    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "difficulty": "challenging",
+    "difficultyReason": "The easiest route listed on Camptocamp, \"Arête N\", is graded T3 on the SAC hiking scale: a demanding mountain path.",
     "summary": "Velika Baba is a 2,127 m peak in the Kamnik–Savinja Alps, with about 196 m of prominence. The nearest village to the start of its shortest mapped route is Zgornje Jezersko.",
     "normalRoute": {
       "start": "Ravenska kočna",
@@ -3726,7 +3889,7 @@
       "distanceKm": 8.2,
       "ascentM": 1120,
       "typicalHours": "3.5-4.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,120 m over 4.1 km from Ravenska kočna to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,120 m over 4.1 km from Ravenska kočna to the summit. Return the same way. Camptocamp lists 4 routes on this summit; the easiest is \"Arête N\" (T3, 1,200 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -3768,19 +3931,21 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (4)",
+        "url": "https://www.camptocamp.org/waypoints/579204"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
       "typicalHours"
     ],
     "estimateBasis": "Shortest mapped route from Ravenska kočna, out and back",
-    "gearNeeded": [
-      "helmet"
-    ]
+    "gearNeeded": []
   },
   {
     "id": "SI-osm474863256",
@@ -3797,8 +3962,8 @@
     "normalRoute": {
       "start": "Koča na Peci (from Mežica)",
       "parking": "Parking below Koča na Peci",
-      "distanceKm": 4,
-      "ascentM": 450,
+      "distanceKm": 6.4,
+      "ascentM": 510,
       "typicalHours": "2-3",
       "description": "From the parking area walk up to Koča na Peci, then follow the marked path to the summit. Return the same way."
     },
@@ -3841,6 +4006,10 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1078651"
       }
     ],
     "contentSource": "ai-drafted",
@@ -3849,7 +4018,7 @@
       "distanceKm",
       "ascentM"
     ],
-    "estimateBasis": "Shortest mapped route from a lift station lift station, out and back",
+    "estimateBasis": "Shortest mapped route from Bergstation Petzen-Kabinenbahn lift station, out and back",
     "gearNeeded": []
   },
   {
@@ -3902,8 +4071,8 @@
     "nearestTown": "Soča",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Trentski%20Pelc%20mountain"
+        "label": "Wikipedia (Slovenian)",
+        "url": "https://sl.wikipedia.org/wiki/Trentski_Pelc"
       },
       {
         "label": "OpenStreetMap peak",
@@ -3915,7 +4084,7 @@
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
@@ -3935,8 +4104,8 @@
     "lat": 46.3611717,
     "lon": 14.6673557,
     "region": "Kamnik–Savinja Alps",
-    "difficulty": "challenging",
-    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "difficulty": "moderate",
+    "difficultyReason": "The easiest route listed on Camptocamp, \"Veliki vrh and Velika Zelenica from Podvežak\", is graded T2 on the SAC hiking scale: a mountain path.",
     "summary": "Velika Zelenica is a 2,114 m peak in the Kamnik–Savinja Alps, with about 244 m of prominence. The nearest village to the start of its shortest mapped route is Luče.",
     "normalRoute": {
       "start": "The road end near Luče",
@@ -3944,7 +4113,7 @@
       "distanceKm": 7.5,
       "ascentM": 740,
       "typicalHours": "2.5-3.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 520 m over 3.8 km from the road end near Luče to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 520 m over 3.8 km from the road end near Luče to the summit. Return the same way. Camptocamp lists 1 route on this summit; the easiest is \"Veliki vrh and Velika Zelenica from Podvežak\" (T2, 954 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -3985,10 +4154,14 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (1)",
+        "url": "https://www.camptocamp.org/waypoints/1820503"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
@@ -4015,7 +4188,7 @@
       "distanceKm": 3.7,
       "ascentM": 540,
       "typicalHours": "1.5-2",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 520 m over 1.9 km from the road end near Podljubelj to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 520 m over 1.9 km from the road end near Podljubelj to the summit. Return the same way. Camptocamp lists 2 routes on this summit; the easiest is \"from Kofce\" (T3, 1,200 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -4056,10 +4229,14 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (2)",
+        "url": "https://www.camptocamp.org/waypoints/807230"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
@@ -4077,8 +4254,8 @@
     "lat": 46.3787371,
     "lon": 13.6991552,
     "region": "Julian Alps",
-    "difficulty": "challenging",
-    "difficultyReason": "No mapped path reaches the summit: the last 650 m are pathless, rough ground.",
+    "difficulty": "technical",
+    "difficultyReason": "Camptocamp lists no hiking route: the easiest, \"Gully between Ribežni and Srebrnjak\", is a mountaineering route graded D, needing rope and alpine skills.",
     "summary": "Srebrnjak is a 2,092 m peak in the Julian Alps, with about 169 m of prominence. The nearest village to the start of its shortest mapped route is Soča.",
     "normalRoute": {
       "start": "The road end near Soča",
@@ -4086,7 +4263,7 @@
       "distanceKm": 8.8,
       "ascentM": 1590,
       "typicalHours": "4.5-5.5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,500 m over 4.4 km from the road end near Soča to the summit; the last 650 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,500 m over 4.4 km from the road end near Soča to the summit; the last 650 m are off any mapped path. Return the same way. Camptocamp lists 3 routes on this summit; the easiest is \"Gully between Ribežni and Srebrnjak\" (D). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -4112,7 +4289,8 @@
     "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
     "hazards": [
       "Afternoon thunderstorms in summer: start early",
-      "Steep ground, and old snow patches into early summer"
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
     ],
     "nearestTown": "Soča",
     "links": [
@@ -4127,17 +4305,23 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (3)",
+        "url": "https://www.camptocamp.org/waypoints/587308"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
       "typicalHours"
     ],
     "estimateBasis": "Shortest mapped route from the road end near Soča, out and back",
-    "gearNeeded": []
+    "gearNeeded": [
+      "helmet"
+    ]
   },
   {
     "id": "SI-osm1330277050",
@@ -4149,7 +4333,7 @@
     "lon": 14.309553,
     "region": "Karawanks",
     "difficulty": "moderate",
-    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "difficultyReason": "The easiest route listed on Camptocamp, \"depuis Kofce\", is graded T2 on the SAC hiking scale: a mountain path.",
     "summary": "Veliki vrh is a 2,088 m peak in the Karawanks, with about 172 m of prominence. The nearest village to the start of its shortest mapped route is Podljubelj.",
     "normalRoute": {
       "start": "The road end near Podljubelj",
@@ -4157,7 +4341,7 @@
       "distanceKm": 5.4,
       "ascentM": 750,
       "typicalHours": "2.5-3",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 530 m over 2.7 km from the road end near Podljubelj to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 530 m over 2.7 km from the road end near Podljubelj to the summit. Return the same way. Camptocamp lists 2 routes on this summit; the easiest is \"depuis Kofce\" (T2). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -4198,10 +4382,14 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (2)",
+        "url": "https://www.camptocamp.org/waypoints/1161140"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
@@ -4219,8 +4407,8 @@
     "lat": 46.2605885,
     "lon": 13.7569367,
     "region": "Julian Alps",
-    "difficulty": "challenging",
-    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "difficulty": "moderate",
+    "difficultyReason": "The easiest route listed on Camptocamp, \"from Tolminske Ravne\", is graded T2 on the SAC hiking scale: a mountain path.",
     "summary": "Tolminski Kuk is a 2,086 m peak in the Julian Alps, with about 280 m of prominence. The nearest village to the start of its shortest mapped route is Čadrg.",
     "normalRoute": {
       "start": "Tolminske Ravne, near Čadrg",
@@ -4228,7 +4416,7 @@
       "distanceKm": 11,
       "ascentM": 1390,
       "typicalHours": "4.5-6",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,170 m over 5.7 km from Tolminske Ravne, near Čadrg to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,170 m over 5.7 km from Tolminske Ravne, near Čadrg to the summit. Return the same way. Camptocamp lists 2 routes on this summit; the easiest is \"from Tolminske Ravne\" (T2, 1,200 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -4269,10 +4457,14 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (2)",
+        "url": "https://www.camptocamp.org/waypoints/773293"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
@@ -4290,8 +4482,8 @@
     "lat": 46.3745707,
     "lon": 14.6450274,
     "region": "Kamnik–Savinja Alps",
-    "difficulty": "serious",
-    "difficultyReason": "The hardest path on the shortest mapped route is graded T4 (alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "difficulty": "challenging",
+    "difficultyReason": "The easiest route listed on Camptocamp, \"Voie normale\", is graded T3 on the SAC hiking scale: a demanding mountain path.",
     "summary": "Krofička is a 2,083 m peak in the Kamnik–Savinja Alps, with about 308 m of prominence. The nearest village to the start of its shortest mapped route is Podolševa.",
     "normalRoute": {
       "start": "Logarska dolina, near Podolševa",
@@ -4299,7 +4491,7 @@
       "distanceKm": 8.5,
       "ascentM": 1290,
       "typicalHours": "4-5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,240 m over 4.3 km from Logarska dolina, near Podolševa to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,240 m over 4.3 km from Logarska dolina, near Podolševa to the summit. Return the same way. Camptocamp lists 2 routes on this summit; the easiest is \"Voie normale\" (T3, 1,246 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -4341,19 +4533,21 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (2)",
+        "url": "https://www.camptocamp.org/waypoints/790666"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
       "typicalHours"
     ],
     "estimateBasis": "Shortest mapped route from Logarska dolina, near Podolševa, out and back",
-    "gearNeeded": [
-      "helmet"
-    ]
+    "gearNeeded": []
   },
   {
     "id": "SI-osm2418090685",
@@ -4414,10 +4608,14 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/38966"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
@@ -4485,6 +4683,10 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (3)",
+        "url": "https://www.camptocamp.org/waypoints/231343"
       }
     ],
     "contentSource": "ai-drafted",
@@ -4557,6 +4759,10 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (7)",
+        "url": "https://www.camptocamp.org/waypoints/783352"
       }
     ],
     "contentSource": "ai-drafted",
@@ -4577,8 +4783,8 @@
     "lat": 46.2544636,
     "lon": 13.7800602,
     "region": "Julian Alps",
-    "difficulty": "serious",
-    "difficultyReason": "The hardest path on the shortest mapped route is graded T5 (demanding alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "difficulty": "challenging",
+    "difficultyReason": "The easiest route listed on Camptocamp, \"iz Tolminskih Raven\", is graded T3 on the SAC hiking scale: a demanding mountain path.",
     "summary": "Vrh nad Škrbino is a 2,054 m peak in the Julian Alps, with about 165 m of prominence. The nearest village to the start of its shortest mapped route is Čadrg.",
     "normalRoute": {
       "start": "Tolminske Ravne, near Čadrg",
@@ -4586,7 +4792,7 @@
       "distanceKm": 9.2,
       "ascentM": 1240,
       "typicalHours": "4-5",
-      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,140 m over 4.6 km from Tolminske Ravne, near Čadrg to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,140 m over 4.6 km from Tolminske Ravne, near Čadrg to the summit. Return the same way. Camptocamp lists 2 routes on this summit; the easiest is \"iz Tolminskih Raven\" (T3, 1,141 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
     },
     "gear": {
       "summer": [
@@ -4618,8 +4824,8 @@
     "nearestTown": "Čadrg",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Vrh%20nad%20%C5%A0krbino%20mountain"
+        "label": "Wikipedia (Slovenian)",
+        "url": "https://sl.wikipedia.org/wiki/Vrh_nad_%C5%A0krbino"
       },
       {
         "label": "OpenStreetMap peak",
@@ -4628,19 +4834,21 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (2)",
+        "url": "https://www.camptocamp.org/waypoints/41988"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
       "typicalHours"
     ],
     "estimateBasis": "Shortest mapped route from Tolminske Ravne, near Čadrg, out and back",
-    "gearNeeded": [
-      "helmet"
-    ]
+    "gearNeeded": []
   },
   {
     "id": "SI-osm10159978179",
@@ -4705,7 +4913,7 @@
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
@@ -4766,8 +4974,8 @@
     "nearestTown": "Soča",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Veliki%20Leme%C5%BE%20mountain"
+        "label": "Wikipedia (Slovenian)",
+        "url": "https://sl.wikipedia.org/wiki/Veliki_Leme%C5%BE"
       },
       {
         "label": "OpenStreetMap peak",
@@ -4779,7 +4987,7 @@
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
@@ -4853,7 +5061,7 @@
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
@@ -4929,7 +5137,7 @@
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
@@ -4991,8 +5199,8 @@
     "nearestTown": "Bled",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Debela%20pe%C4%8D%20mountain"
+        "label": "Wikipedia (Slovenian)",
+        "url": "https://sl.wikipedia.org/wiki/Debela_pe%C4%8D"
       },
       {
         "label": "OpenStreetMap peak",
@@ -5001,6 +5209,10 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Routes on Camptocamp (5)",
+        "url": "https://www.camptocamp.org/waypoints/41678"
       }
     ],
     "contentSource": "ai-drafted",
@@ -5074,7 +5286,7 @@
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",
@@ -5132,8 +5344,8 @@
     "nearestTown": "Ukanc",
     "links": [
       {
-        "label": "Search Wikipedia",
-        "url": "https://en.wikipedia.org/w/index.php?search=Mahav%C5%A1%C4%8Dek%20mountain"
+        "label": "Wikipedia (Slovenian)",
+        "url": "https://sl.wikipedia.org/wiki/Mahav%C5%A1%C4%8Dek"
       },
       {
         "label": "OpenStreetMap peak",
@@ -5142,10 +5354,14 @@
       {
         "label": "Mountain forecast (ARSO mountain forecast)",
         "url": "https://meteo.arso.gov.si/uploads/probase/www/sproduct/gore/sl/"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1676197"
       }
     ],
     "contentSource": "generated",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "estimated": [
       "distanceKm",
       "ascentM",

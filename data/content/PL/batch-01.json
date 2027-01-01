@@ -1,0 +1,116 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "sections": "Famous Polish Tatra peaks: standard routes from general guidebook knowledge. Walking in the Tatra National Park (TPN) is allowed only on marked trails."
+  },
+  "PL-osm1862536196": {
+    "difficulty": "serious",
+    "difficultyReason": "Marked trail with long chain sections (T4) from Morskie Oko; dangerous with snow or ice.",
+    "summary": "Rysy is the highest point of Poland, on the Polish-Slovak border above the Morskie Oko lake.",
+    "normalRoute": {
+      "start": "Palenica Białczańska, via Morskie Oko and Czarny Staw",
+      "parking": "Palenica Białczańska (book parking in summer)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "10-12",
+      "description": "From Palenica walk the road to Morskie Oko, climb to Czarny Staw pod Rysami, then up the steep, chained rock route to the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "Summer and early autumn; the chains are dangerous under snow or ice, which is common until late June.",
+    "hazards": [
+      "Long chain sections: a fall would be serious",
+      "Crowds and stonefall from people above",
+      "Snow and ice early in the season"
+    ],
+    "nearestTown": "Zakopane"
+  },
+  "PL-osm3343362920": {
+    "difficulty": "serious",
+    "difficultyReason": "Marked trail with chains (T4) from Kasprowy Wierch or Zawrat; part of the Orla Perć area.",
+    "summary": "Świnica is a rocky peak on the Polish-Slovak border, the start of the famous Orla Perć.",
+    "normalRoute": {
+      "start": "Kasprowy Wierch cable car (from Kuźnice)",
+      "parking": "Kuźnice (Zakopane)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "4-5 from the cable car",
+      "description": "From Kasprowy Wierch follow the red ridge trail to Świnicka Przełęcz and the chained rocky summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "Summer; dangerous with snow or ice.",
+    "hazards": [
+      "Chains and exposure",
+      "Lightning on the ridge: many accidents"
+    ],
+    "nearestTown": "Zakopane"
+  },
+  "PL-osm460928401": {
+    "difficulty": "serious",
+    "difficultyReason": "Marked trail (T3-T4) from the Dolina Pięciu Stawów; the highest peak entirely in Poland.",
+    "summary": "Kozi Wierch is the highest peak lying wholly in Poland, on the Orla Perć ridge.",
+    "normalRoute": {
+      "start": "Palenica Białczańska, via Dolina Pięciu Stawów Polskich",
+      "parking": "Palenica Białczańska",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "9-10",
+      "description": "From the Five Lakes valley hut climb the black trail to the summit; the Orla Perć traverse along the ridge is very exposed and one-way in places."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "Summer; dangerous with snow or ice.",
+    "hazards": [
+      "Exposed terrain near the Orla Perć",
+      "Storms"
+    ],
+    "nearestTown": "Zakopane"
+  },
+  "PL-osm1295278143": {
+    "difficulty": "challenging",
+    "difficultyReason": "Marked trail with chains on the summit dome (T3); very busy, with one-way traffic on the chains.",
+    "summary": "Giewont, the 'sleeping knight', is the iconic limestone peak above Zakopane, with a large iron cross on its summit.",
+    "normalRoute": {
+      "start": "Kuźnice (Zakopane), via Hala Kondratowa",
+      "parking": "Kuźnice (Zakopane)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-6",
+      "description": "From Kuźnice walk up to Hala Kondratowa and the Kondracka Przełęcz, then climb the chained summit rocks (one-way up and down routes)."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "Summer; avoid in storms, as the cross attracts lightning.",
+    "hazards": [
+      "Lightning: fatal strikes at the cross",
+      "Queues on the chains"
+    ],
+    "nearestTown": "Zakopane"
+  }
+}

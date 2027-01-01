@@ -1,0 +1,219 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "sections": "Famous Nepal Himalaya peaks: standard routes from general guidebook knowledge. All are serious high-altitude climbs needing permits."
+  },
+  "NP-osm164979149": {
+    "difficulty": "technical",
+    "difficultyReason": "8,000 m expedition: supplementary oxygen, fixed ropes and Sherpa support are standard; weeks of acclimatisation; the south-east ridge crosses the Khumbu Icefall and the Hillary Step area.",
+    "summary": "Mount Everest (Sagarmatha, Chomolungma) is the highest mountain on Earth, on the Nepal-China border.",
+    "normalRoute": {
+      "start": "Everest Base Camp (5,364 m), reached by a 10-day trek from Lukla",
+      "parking": "Lukla airstrip (flight from Kathmandu)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "About 2 months as an expedition",
+      "description": "The south-east ridge route climbs the Khumbu Icefall to the Western Cwm, the Lhotse Face and the South Col (7,900 m), then the south-east ridge past the South Summit and the Hillary Step to the top. The trek to base camp is a classic in its own right."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Apr",
+      "May"
+    ],
+    "seasonNotes": "Spring (late April to May) for climbing; October and November for trekking to base camp.",
+    "hazards": [
+      "Extreme altitude: the 'death zone' above 8,000 m",
+      "Khumbu Icefall collapses",
+      "Crowding and cold",
+      "Expedition permit (Department of Tourism) and licensed agency required"
+    ],
+    "nearestTown": "Namche Bazaar"
+  },
+  "NP-osm335376854": {
+    "difficulty": "technical",
+    "difficultyReason": "8,000 m expedition: supplementary oxygen, fixed ropes and Sherpa support are standard; weeks of acclimatisation; shares the Everest route to Camp 3, then climbs the Lhotse Couloir.",
+    "summary": "Lhotse is the fourth-highest mountain in the world, joined to Everest by the South Col.",
+    "normalRoute": {
+      "start": "Everest Base Camp",
+      "parking": "Lukla airstrip (flight from Kathmandu)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "About 2 months as an expedition",
+      "description": "Follow the Everest route through the Khumbu Icefall and up the Lhotse Face, then climb the narrow Lhotse Couloir to the summit."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Apr",
+      "May"
+    ],
+    "seasonNotes": "Spring.",
+    "hazards": [
+      "Extreme altitude",
+      "Icefall and rockfall in the couloir",
+      "Expedition permit (Department of Tourism) and licensed agency required"
+    ],
+    "nearestTown": "Namche Bazaar"
+  },
+  "NP-osm477904058": {
+    "difficulty": "technical",
+    "difficultyReason": "Steep rock, snow and ice on the south-west ridge (TD-), with fixed ropes; one of the most famous climbs in the Himalaya.",
+    "summary": "Ama Dablam is the striking peak above the Khumbu valley, often called the most beautiful mountain in the world.",
+    "normalRoute": {
+      "start": "Ama Dablam base camp (4,600 m), above Pangboche",
+      "parking": "Lukla airstrip (flight from Kathmandu)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "3-4 weeks as an expedition",
+      "description": "The south-west ridge climbs from base camp through three camps on rock and the famous 'Dablam' hanging glacier to the summit snowfield. Fixed ropes cover most of the route in season."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Apr",
+      "May",
+      "Oct",
+      "Nov"
+    ],
+    "seasonNotes": "Autumn (October-November) is the main season.",
+    "hazards": [
+      "Serac fall from the Dablam",
+      "Exposed technical climbing",
+      "Expedition permit (Department of Tourism) and licensed agency required"
+    ],
+    "nearestTown": "Pangboche"
+  },
+  "NP-osm477904053": {
+    "difficulty": "technical",
+    "difficultyReason": "Trekking peak (PD+) with glacier travel and a steep fixed-rope headwall; popular acclimatisation climb.",
+    "summary": "Imja Tse (Island Peak) is a popular 'trekking peak' in the Everest region, rising from the Imja glacier.",
+    "normalRoute": {
+      "start": "Chhukung (4,730 m), via Island Peak base camp",
+      "parking": "Lukla airstrip (flight from Kathmandu)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2-3 days from Chhukung",
+      "description": "From base camp climb a rocky gully to the glacier, cross it roped, then jumar up the steep headwall to the summit ridge."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Apr",
+      "May",
+      "Oct",
+      "Nov"
+    ],
+    "seasonNotes": "Spring and autumn.",
+    "hazards": [
+      "Crevasses",
+      "Steep fixed-rope headwall",
+      "Altitude",
+      "NMA climbing permit required"
+    ],
+    "nearestTown": "Chhukung"
+  },
+  "NP-osm2689806446": {
+    "difficulty": "technical",
+    "difficultyReason": "Trekking peak (PD) with long glacier slopes; non-technical but very high.",
+    "summary": "Mera Peak is a popular high 'trekking peak' south of Everest, with views of five 8,000 m peaks.",
+    "normalRoute": {
+      "start": "Khare (4,900 m), via the Hinku valley from Lukla",
+      "parking": "Lukla airstrip (flight from Kathmandu)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "3 days from Khare",
+      "description": "From Khare climb to the Mera La and the high camp on a rock band, then up long glacier slopes to the summit. The final short summit cone has a fixed rope."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Apr",
+      "May",
+      "Oct",
+      "Nov"
+    ],
+    "seasonNotes": "Spring and autumn.",
+    "hazards": [
+      "Altitude",
+      "Crevasses",
+      "Cold",
+      "NMA climbing permit required"
+    ],
+    "nearestTown": "Lukla"
+  },
+  "NP-osm4462458037": {
+    "difficulty": "technical",
+    "difficultyReason": "8,000 m expedition: supplementary oxygen, fixed ropes and Sherpa support are standard; weeks of acclimatisation; remote, with long approaches from Taplejung.",
+    "summary": "Kangchenjunga is the third-highest mountain in the world, on the Nepal-Sikkim border in eastern Nepal.",
+    "normalRoute": {
+      "start": "North or south base camp (trek from Taplejung)",
+      "parking": "Suketar airstrip (Taplejung)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "About 2 months as an expedition",
+      "description": "Climbs usually take the south-west face from Yalung glacier base camp. The treks to both base camps are long, remote and need restricted-area permits."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Apr",
+      "May"
+    ],
+    "seasonNotes": "Spring.",
+    "hazards": [
+      "Extreme altitude",
+      "Avalanches",
+      "Remote",
+      "Expedition permit (Department of Tourism) and licensed agency required"
+    ],
+    "nearestTown": "Taplejung"
+  },
+  "NP-osm289923681": {
+    "difficulty": "technical",
+    "difficultyReason": "8,000 m expedition: supplementary oxygen, fixed ropes and Sherpa support are standard; weeks of acclimatisation; statistically one of the most dangerous 8,000 m peaks because of avalanches.",
+    "summary": "Annapurna I is the tenth-highest mountain in the world and the first 8,000 m peak to be climbed (1950).",
+    "normalRoute": {
+      "start": "Annapurna base camp (north side, from Lete)",
+      "parking": "Pokhara airport",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "About 6 weeks as an expedition",
+      "description": "The north face route from base camp crosses avalanche-prone slopes to the summit ridge. The Annapurna Sanctuary trek to the south base camp is a classic trek."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Apr",
+      "May"
+    ],
+    "seasonNotes": "Spring.",
+    "hazards": [
+      "Very high avalanche risk",
+      "Extreme altitude",
+      "Expedition permit (Department of Tourism) and licensed agency required"
+    ],
+    "nearestTown": "Pokhara"
+  },
+  "NP-osm727108156": {
+    "difficulty": "technical",
+    "difficultyReason": "Sacred summit, closed to climbing; seen from the Annapurna Sanctuary trek.",
+    "summary": "Machapuchare ('Fish Tail') is the sacred peak above Pokhara, officially closed to climbing.",
+    "normalRoute": {
+      "start": "Annapurna Sanctuary trek (Machapuchare base camp, 3,700 m)",
+      "parking": "Nayapul (road from Pokhara)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "Closed to climbing",
+      "description": "The summit is closed to climbers. The Annapurna Sanctuary trek passes below its south face to Machapuchare base camp."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Mar",
+      "Apr",
+      "May",
+      "Oct",
+      "Nov"
+    ],
+    "seasonNotes": "Spring and autumn for trekking.",
+    "hazards": [
+      "Closed to climbing",
+      "Avalanches on the trek in spring"
+    ],
+    "nearestTown": "Pokhara"
+  }
+}

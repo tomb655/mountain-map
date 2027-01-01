@@ -1,0 +1,1283 @@
+[
+  {
+    "id": "PT-osm1070491938",
+    "name": "Montanha do Pico",
+    "heightM": 2351,
+    "heightFt": 7713,
+    "prominenceM": 2351,
+    "lat": 38.4687249,
+    "lon": -28.3992767,
+    "region": "Azores",
+    "difficulty": "challenging",
+    "difficultyReason": "Steep volcanic path (T3) marked by numbered posts from Casa da Montanha; registration and a GPS tracker are compulsory.",
+    "summary": "Mount Pico in the Azores is the highest mountain in Portugal, a young volcano rising 2,351 m straight from the Atlantic.",
+    "normalRoute": {
+      "start": "Casa da Montanha (1,200 m, road from Madalena)",
+      "parking": "Casa da Montanha",
+      "distanceKm": 7.3,
+      "ascentM": 1140,
+      "typicalHours": "7-8",
+      "description": "Register at the Casa da Montanha, then follow the 47 numbered posts up steep lava and scree to the crater. The final Piquinho cone needs a short scramble."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Serra da Estrela gets snow in winter; Pico's upper slopes can ice over"
+      ]
+    },
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "May to September; the climb is restricted in bad weather.",
+    "hazards": [
+      "Sudden cloud and wind",
+      "Loose volcanic scree",
+      "Compulsory registration"
+    ],
+    "nearestTown": "Madalena",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mount_Pico"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1070491938"
+      },
+      {
+        "label": "Mountain forecast (IPMA forecast)",
+        "url": "https://www.ipma.pt/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      },
+      {
+        "label": "Routes on Camptocamp (1)",
+        "url": "https://www.camptocamp.org/waypoints/780764"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near São Caetano, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "PT-osm5584336748",
+    "name": "Estrela",
+    "heightM": 1993,
+    "heightFt": 6539,
+    "prominenceM": 1204,
+    "lat": 40.3218828,
+    "lon": -7.6129261,
+    "region": "Serra da Estrela",
+    "difficulty": "easy",
+    "difficultyReason": "A road reaches the summit (Torre); marked paths (T2) climb from Manteigas or the Covão d'Ametade.",
+    "summary": "Torre, the summit of the Serra da Estrela, is the highest point of mainland Portugal, with a road to the top.",
+    "normalRoute": {
+      "start": "Covão d'Ametade or Manteigas (paths), or the summit road",
+      "parking": "Torre summit car park",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "4-5 on foot from Covão d'Ametade",
+      "description": "Marked paths climb from Covão d'Ametade up the glacial Zêzere valley to the plateau and the summit. The road makes it a short stop by car."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Serra da Estrela gets snow in winter; Pico's upper slopes can ice over"
+      ]
+    },
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "May to October; snow in winter.",
+    "hazards": [
+      "Fog on the plateau"
+    ],
+    "nearestTown": "Manteigas",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Torre_(Serra_da_Estrela)"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/5584336748"
+      },
+      {
+        "label": "Mountain forecast (IPMA forecast)",
+        "url": "https://www.ipma.pt/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/1937255"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "PT-osm1832777814",
+    "name": "Pico Ruivo",
+    "heightM": 1862,
+    "heightFt": 6109,
+    "prominenceM": 1862,
+    "lat": 32.7588842,
+    "lon": -16.9427598,
+    "region": "Madeira",
+    "difficulty": "moderate",
+    "difficultyReason": "Famous paved and stepped path (PR1, T2) from Pico do Arieiro, with tunnels and exposed sections protected by railings.",
+    "summary": "Pico Ruivo is the highest peak of Madeira, linked to Pico do Arieiro by one of Europe's most spectacular walking paths.",
+    "normalRoute": {
+      "start": "Pico do Arieiro (road end) via PR1, or Achada do Teixeira via PR1.2",
+      "parking": "Achada do Teixeira or Pico do Arieiro",
+      "distanceKm": 5.4,
+      "ascentM": 470,
+      "typicalHours": "2 from Achada do Teixeira; 6-7 there and back from Arieiro",
+      "description": "The short route from Achada do Teixeira follows a paved path to the Pico Ruivo hut and summit. The classic PR1 from Pico do Arieiro crosses airy ridges, steps and tunnels; parts are sometimes closed after rockfall."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Serra da Estrela gets snow in winter; Pico's upper slopes can ice over"
+      ]
+    },
+    "bestMonths": [
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "All year, but check closures after storms.",
+    "hazards": [
+      "Exposed sections",
+      "Rockfall closures",
+      "Sudden cloud"
+    ],
+    "nearestTown": "Santana",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pico_Ruivo"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1832777814"
+      },
+      {
+        "label": "Mountain forecast (IPMA forecast)",
+        "url": "https://www.ipma.pt/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      },
+      {
+        "label": "Routes on Camptocamp (4)",
+        "url": "https://www.camptocamp.org/waypoints/584281"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Achada do Teixeira, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "PT-osm1821463791",
+    "name": "Pico das Torres",
+    "heightM": 1851,
+    "heightFt": 6073,
+    "prominenceM": 286,
+    "lat": 32.7488694,
+    "lon": -16.9353707,
+    "region": "Madeira",
+    "difficulty": "challenging",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "summary": "Pico das Torres is a 1,851 m peak in the Madeira, with about 286 m of prominence. The nearest village to the start of its shortest mapped route is Ribeiro Frio.",
+    "normalRoute": {
+      "start": "The road end near Ribeiro Frio",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 5.9,
+      "ascentM": 910,
+      "typicalHours": "2.5-3.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 70 m over 3 km from the road end near Ribeiro Frio to the summit; the last 300 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Serra da Estrela gets snow in winter; Pico's upper slopes can ice over"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Ribeiro Frio",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pico_das_Torres"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1821463791"
+      },
+      {
+        "label": "Mountain forecast (IPMA forecast)",
+        "url": "https://www.ipma.pt/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Ribeiro Frio, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "PT-osm1832777816",
+    "name": "Arieiro",
+    "heightM": 1818,
+    "heightFt": 5965,
+    "prominenceM": 268,
+    "lat": 32.7355733,
+    "lon": -16.9286501,
+    "region": "Madeira",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "Arieiro is a 1,818 m peak in the Madeira, with about 268 m of prominence.",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Serra da Estrela gets snow in winter; Pico's upper slopes can ice over"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Pathless, possibly loose or exposed ground",
+      "Afternoon thunderstorms in summer: start early"
+    ],
+    "nearestTown": "Ribeiro Frio",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pico_do_Areeiro"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1832777816"
+      },
+      {
+        "label": "Mountain forecast (IPMA forecast)",
+        "url": "https://www.ipma.pt/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "PT-osm5569748271",
+    "name": "Alto da Pedrice",
+    "heightM": 1758,
+    "heightFt": 5768,
+    "prominenceM": 209,
+    "lat": 40.2946637,
+    "lon": -7.5803447,
+    "region": "Serra da Estrela",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Alto da Pedrice is a 1,758 m peak in the Serra da Estrela, with about 209 m of prominence. The nearest village to the start of its shortest mapped route is Penhas da Saúde.",
+    "normalRoute": {
+      "start": "Caminho Municipal 1047, near Penhas da Saúde",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 5,
+      "ascentM": 150,
+      "typicalHours": "1-1.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 150 m over 2.5 km from Caminho Municipal 1047, near Penhas da Saúde to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Serra da Estrela gets snow in winter; Pico's upper slopes can ice over"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Penhas da Saúde",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Alto%20da%20Pedrice%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/5569748271"
+      },
+      {
+        "label": "Mountain forecast (IPMA forecast)",
+        "url": "https://www.ipma.pt/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Caminho Municipal 1047, near Penhas da Saúde, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "PT-osm3995319056",
+    "name": "Casado",
+    "heightM": 1728,
+    "heightFt": 5669,
+    "prominenceM": 302,
+    "lat": 32.7568408,
+    "lon": -16.9839323,
+    "region": "Madeira",
+    "difficulty": "challenging",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "summary": "Casado is a 1,728 m peak in the Madeira, with about 302 m of prominence. The nearest village to the start of its shortest mapped route is Curral das Freiras.",
+    "normalRoute": {
+      "start": "Estrada da Fajã dos Cardos, near Curral das Freiras",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 9.7,
+      "ascentM": 1250,
+      "typicalHours": "4-5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,030 m over 4.9 km from Estrada da Fajã dos Cardos, near Curral das Freiras to the summit; the last 200 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Serra da Estrela gets snow in winter; Pico's upper slopes can ice over"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Curral das Freiras",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Casado%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/3995319056"
+      },
+      {
+        "label": "Mountain forecast (IPMA forecast)",
+        "url": "https://www.ipma.pt/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Estrada da Fajã dos Cardos, near Curral das Freiras, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "PT-osm5584336739",
+    "name": "Poios Brancos",
+    "heightM": 1704,
+    "heightFt": 5591,
+    "prominenceM": 103,
+    "lat": 40.3318394,
+    "lon": -7.558601,
+    "region": "Serra da Estrela",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Poios Brancos is a 1,704 m peak in the Serra da Estrela, with about 103 m of prominence. The nearest village to the start of its shortest mapped route is Penhas da Saúde.",
+    "normalRoute": {
+      "start": "The road end near Penhas da Saúde",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 3.7,
+      "ascentM": 290,
+      "typicalHours": "1-1.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 280 m over 1.8 km from the road end near Penhas da Saúde to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Serra da Estrela gets snow in winter; Pico's upper slopes can ice over"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Penhas da Saúde",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Poios%20Brancos%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/5584336739"
+      },
+      {
+        "label": "Mountain forecast (IPMA forecast)",
+        "url": "https://www.ipma.pt/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Penhas da Saúde, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "PT-osm1821463785",
+    "name": "Grande",
+    "heightM": 1654,
+    "heightFt": 5427,
+    "prominenceM": 301,
+    "lat": 32.7371492,
+    "lon": -16.9878573,
+    "region": "Madeira",
+    "difficulty": "serious",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T5 (demanding alpine hiking) on the SAC scale: exposed, with hands needed.",
+    "summary": "Grande is a 1,654 m peak in the Madeira, with about 301 m of prominence. The nearest village to the start of its shortest mapped route is Curral das Freiras.",
+    "normalRoute": {
+      "start": "The road end near Curral das Freiras",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 8.2,
+      "ascentM": 1320,
+      "typicalHours": "4-5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 950 m over 4.1 km from the road end near Curral das Freiras to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Serra da Estrela gets snow in winter; Pico's upper slopes can ice over"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Exposed sections where a slip could be serious"
+    ],
+    "nearestTown": "Curral das Freiras",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Grande%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1821463785"
+      },
+      {
+        "label": "Mountain forecast (IPMA forecast)",
+        "url": "https://www.ipma.pt/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Curral das Freiras, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "PT-osm3533928740",
+    "name": "Ruivo do Paul",
+    "heightM": 1640,
+    "heightFt": 5381,
+    "prominenceM": 647,
+    "lat": 32.7769238,
+    "lon": -17.0801511,
+    "region": "Madeira",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Ruivo do Paul is a 1,640 m peak in the Madeira, with about 647 m of prominence. The nearest village to the start of its shortest mapped route is Ginjas.",
+    "normalRoute": {
+      "start": "The road end near Ginjas",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 1.8,
+      "ascentM": 90,
+      "typicalHours": "0.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 60 m over 0.9 km from the road end near Ginjas to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Serra da Estrela gets snow in winter; Pico's upper slopes can ice over"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Ginjas",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Ruivo%20do%20Paul%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/3533928740"
+      },
+      {
+        "label": "Mountain forecast (IPMA forecast)",
+        "url": "https://www.ipma.pt/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Ginjas, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "PT-osm5584336791",
+    "name": "Santinha",
+    "heightM": 1595,
+    "heightFt": 5233,
+    "prominenceM": 200,
+    "lat": 40.4726267,
+    "lon": -7.5392904,
+    "region": "Serra da Estrela",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Santinha is a 1,595 m peak in the Serra da Estrela, with about 200 m of prominence. The nearest village to the start of its shortest mapped route is Folgosinho.",
+    "normalRoute": {
+      "start": "Caminho Natural, near Folgosinho",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 5.6,
+      "ascentM": 370,
+      "typicalHours": "1.5-2.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 370 m over 2.8 km from Caminho Natural, near Folgosinho to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Serra da Estrela gets snow in winter; Pico's upper slopes can ice over"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Folgosinho",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Santinha%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/5584336791"
+      },
+      {
+        "label": "Mountain forecast (IPMA forecast)",
+        "url": "https://www.ipma.pt/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Caminho Natural, near Folgosinho, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "PT-osm3995319461",
+    "name": "Ferreiro",
+    "heightM": 1582,
+    "heightFt": 5190,
+    "prominenceM": 206,
+    "lat": 32.756375,
+    "lon": -16.9988452,
+    "region": "Madeira",
+    "difficulty": "challenging",
+    "difficultyReason": "The hardest path on the shortest mapped route is graded T3 (demanding mountain hiking) on the SAC scale: steep and exposed in places.",
+    "summary": "Ferreiro is a 1,582 m peak in the Madeira, with about 206 m of prominence. The nearest village to the start of its shortest mapped route is Rosario.",
+    "normalRoute": {
+      "start": "Startpoint PR12",
+      "parking": "Startpoint PR12",
+      "distanceKm": 5.3,
+      "ascentM": 750,
+      "typicalHours": "2.5-3",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 590 m over 2.7 km from Startpoint PR12 to the summit; the last 200 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Serra da Estrela gets snow in winter; Pico's upper slopes can ice over"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Rosario",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Ferreiro%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/3995319461"
+      },
+      {
+        "label": "Mountain forecast (IPMA forecast)",
+        "url": "https://www.ipma.pt/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Startpoint PR12, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "PT-osm3744854483",
+    "name": "Pico da Nevosa",
+    "heightM": 1546,
+    "heightFt": 5072,
+    "prominenceM": null,
+    "lat": 41.8248506,
+    "lon": -8.0410709,
+    "region": "Peneda-Gerês and the north",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Pico da Nevosa is a 1,546 m peak in the Peneda-Gerês and the north. The nearest village to the start of its shortest mapped route is Outeiro.",
+    "normalRoute": {
+      "start": "EM 308, near Outeiro",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 15,
+      "ascentM": 910,
+      "typicalHours": "4.5-6",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 810 m over 7.5 km from EM 308, near Outeiro to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Serra da Estrela gets snow in winter; Pico's upper slopes can ice over"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Outeiro",
+    "links": [
+      {
+        "label": "Wikipedia (pt)",
+        "url": "https://pt.wikipedia.org/wiki/Pico_da_Nevosa"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/3744854483"
+      },
+      {
+        "label": "Mountain forecast (IPMA forecast)",
+        "url": "https://www.ipma.pt/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from EM 308, near Outeiro, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "PT-osm5630356209",
+    "name": "O Pico do Sobreiro",
+    "heightM": 1538,
+    "heightFt": 5046,
+    "prominenceM": 126,
+    "lat": 41.820592,
+    "lon": -8.0533522,
+    "region": "Peneda-Gerês and the north",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "O Pico do Sobreiro is a 1,538 m peak in the Peneda-Gerês and the north, with about 126 m of prominence. The nearest village to the start of its shortest mapped route is Cabril.",
+    "normalRoute": {
+      "start": "The road end near Cabril",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 16,
+      "ascentM": 770,
+      "typicalHours": "4.5-6",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 340 m over 8.2 km from the road end near Cabril to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Serra da Estrela gets snow in winter; Pico's upper slopes can ice over"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Cabril",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=O%20Pico%20do%20Sobreiro%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/5630356209"
+      },
+      {
+        "label": "Mountain forecast (IPMA forecast)",
+        "url": "https://www.ipma.pt/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Cabril, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "PT-osm5584341893",
+    "name": "Larouco",
+    "heightM": 1536,
+    "heightFt": 5039,
+    "prominenceM": 419,
+    "lat": 41.8827664,
+    "lon": -7.7249012,
+    "region": "Peneda-Gerês and the north",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Larouco is a 1,536 m peak in the Peneda-Gerês and the north, with about 419 m of prominence. The nearest village to the start of its shortest mapped route is Padornelos.",
+    "normalRoute": {
+      "start": "The road end near Padornelos",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 1,
+      "ascentM": 50,
+      "typicalHours": "0.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 30 m over 0.5 km from the road end near Padornelos to the summit; the last 100 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Serra da Estrela gets snow in winter; Pico's upper slopes can ice over"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Padornelos",
+    "links": [
+      {
+        "label": "Wikipedia (pt)",
+        "url": "https://pt.wikipedia.org/wiki/Serra_do_Larouco"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/5584341893"
+      },
+      {
+        "label": "Mountain forecast (IPMA forecast)",
+        "url": "https://www.ipma.pt/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Padornelos, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "PT-osm975732605",
+    "name": "São Bento",
+    "heightM": 1530,
+    "heightFt": 5020,
+    "prominenceM": 117,
+    "lat": 40.3592583,
+    "lon": -7.6797954,
+    "region": "Serra da Estrela",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 350 m are pathless, rough ground.",
+    "summary": "São Bento is a 1,530 m peak in the Serra da Estrela, with about 117 m of prominence. The nearest village to the start of its shortest mapped route is Lapa dos Dinheiros.",
+    "normalRoute": {
+      "start": "ER 338, near Lapa dos Dinheiros",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 0.7,
+      "ascentM": 130,
+      "typicalHours": "0.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 130 m over 0.3 km from ER 338, near Lapa dos Dinheiros to the summit; the last 350 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Serra da Estrela gets snow in winter; Pico's upper slopes can ice over"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Lapa dos Dinheiros",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=S%C3%A3o%20Bento%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/975732605"
+      },
+      {
+        "label": "Mountain forecast (IPMA forecast)",
+        "url": "https://www.ipma.pt/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from ER 338, near Lapa dos Dinheiros, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "PT-osm5584338866",
+    "name": "Cabeço dos Pinheiros",
+    "heightM": 1517,
+    "heightFt": 4977,
+    "prominenceM": 102,
+    "lat": 40.2851423,
+    "lon": -7.6413414,
+    "region": "Serra da Estrela",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Cabeço dos Pinheiros is a 1,517 m peak in the Serra da Estrela, with about 102 m of prominence. The nearest village to the start of its shortest mapped route is Alvoco da Serra.",
+    "normalRoute": {
+      "start": "The road end near Alvoco da Serra",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 11,
+      "ascentM": 700,
+      "typicalHours": "3.5-4.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 0 m over 5.6 km from the road end near Alvoco da Serra to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Serra da Estrela gets snow in winter; Pico's upper slopes can ice over"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Alvoco da Serra",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Cabe%C3%A7o%20dos%20Pinheiros%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/5584338866"
+      },
+      {
+        "label": "Mountain forecast (IPMA forecast)",
+        "url": "https://www.ipma.pt/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Alvoco da Serra, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  }
+]

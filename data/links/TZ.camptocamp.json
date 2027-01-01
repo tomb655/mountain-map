@@ -1,0 +1,48 @@
+{
+ "_meta": {
+  "source": "Camptocamp.org (CC BY-SA)",
+  "generated": "2027-01-01"
+ },
+ "TZ-osm568971584": {
+  "waypoint": 162882,
+  "url": "https://www.camptocamp.org/waypoints/162882",
+  "matchedBy": "name",
+  "offsetM": 205,
+  "routes": [
+   {
+    "id": 245712,
+    "title": "W shoulder  from Ngaramtoni",
+    "titlePrefix": "Mount Meru",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T5",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 3100,
+    "days": [
+     "1"
+    ],
+    "quality": "great"
+   },
+   {
+    "id": 233129,
+    "title": "Momella Route",
+    "titlePrefix": "Mount Meru",
+    "lang": "en",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "4"
+    ],
+    "quality": "medium"
+   }
+  ]
+ }
+}

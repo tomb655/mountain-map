@@ -1,0 +1,223 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "sections": "Famous Slovak peaks (High, Western and Low Tatras): standard routes from general guidebook knowledge. In TANAP, marked high trails close from 1 November to 15 June."
+  },
+  "SK-osm26862937": {
+    "difficulty": "technical",
+    "difficultyReason": "No marked trail: climbing it needs a licensed mountain guide by law; the normal routes have chains and II-III scrambling.",
+    "summary": "Gerlachovský štít is the highest mountain in the Tatras, Slovakia and the whole Carpathians.",
+    "normalRoute": {
+      "start": "Tatranská Polianka, via the Sliezsky dom (Batizovská or Velická route)",
+      "parking": "Tatranská Polianka",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "9-11",
+      "description": "There is no marked path to the summit, and the law requires a licensed Tatra mountain guide. Guided parties usually climb the Velická route (chains) and descend the Batizovská route."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September.",
+    "hazards": [
+      "Guide required by law",
+      "Exposed scrambling with chains",
+      "Stonefall from parties above"
+    ],
+    "nearestTown": "Vysoké Tatry",
+    "gearExtra": {
+      "summer": [
+        "Helmet; your guide provides harness and rope"
+      ]
+    }
+  },
+  "SK-osm891526548": {
+    "difficulty": "challenging",
+    "difficultyReason": "The summit is reached by cable car from Skalnaté pleso; on foot it needs a licensed guide (no marked trail to the top).",
+    "summary": "Lomnický štít is the second-highest Tatra peak, reached by a cable car to its summit observatory above Tatranská Lomnica.",
+    "normalRoute": {
+      "start": "Tatranská Lomnica (cable car via Skalnaté pleso)",
+      "parking": "Tatranská Lomnica",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "The cable car takes about 40 minutes with changes",
+      "description": "Most visitors take the cable cars via Skalnaté pleso to the summit station (tickets limited, book ahead). Climbing on foot means unmarked terrain where a licensed guide is required."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "The cable car runs most of the year, weather permitting.",
+    "hazards": [
+      "Altitude and cold wind",
+      "Limited summit time with cable-car tickets"
+    ],
+    "nearestTown": "Tatranská Lomnica"
+  },
+  "SK-osm260278694": {
+    "difficulty": "challenging",
+    "difficultyReason": "Marked trail (T3) with rocky sections and some easy scrambling near the summit; Slovakia's national symbol.",
+    "summary": "Kriváň is Slovakia's national symbol, a distinctive bent peak in the western High Tatras.",
+    "normalRoute": {
+      "start": "Štrbské Pleso or Tri studničky, via Jamské pleso",
+      "parking": "Tri studničky",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "7-8",
+      "description": "From Tri studničky climb through forest to Jamské pleso, then up the rocky ridge past the Malý Kriváň junction to the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "16 June to 31 October, when the trail is open.",
+    "hazards": [
+      "Rocky, exposed summit ridge",
+      "Afternoon storms"
+    ],
+    "nearestTown": "Štrbské Pleso"
+  },
+  "SK-osm1862536196": {
+    "difficulty": "serious",
+    "difficultyReason": "Marked trail with chains and steps (T4) from Štrbské Pleso via Chata pod Rysmi; the Polish approach has long chain sections.",
+    "summary": "Rysy is the highest summit on the Polish-Slovak border and the highest point of Poland, with the highest hut in the Tatras just below it.",
+    "normalRoute": {
+      "start": "Štrbské Pleso, via Popradské pleso and Chata pod Rysmi",
+      "parking": "Štrbské Pleso or Popradské pleso (Lieskovec car park)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "8-10",
+      "description": "From Popradské pleso climb the Mengusovská dolina, then the chains and steel steps to Chata pod Rysmi and the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "16 June to 31 October, when the trail is open.",
+    "hazards": [
+      "Chains and steel steps",
+      "Crowded in summer",
+      "Old snow early in the season"
+    ],
+    "nearestTown": "Štrbské Pleso"
+  },
+  "SK-osm380721955": {
+    "difficulty": "challenging",
+    "difficultyReason": "Long marked trail (T3) from Starý Smokovec; big height gain.",
+    "summary": "Slavkovský štít is a massive High Tatras peak above Starý Smokovec, with a long but straightforward trail.",
+    "normalRoute": {
+      "start": "Starý Smokovec (or the Hrebienok funicular)",
+      "parking": "Starý Smokovec",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "8-9",
+      "description": "From Hrebienok climb the long ridge of Slavkovský chrbát, over rocky ground, to the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "16 June to 31 October, when the trail is open.",
+    "hazards": [
+      "Long, steep ascent",
+      "Storms on the open ridge"
+    ],
+    "nearestTown": "Starý Smokovec"
+  },
+  "SK-osm26862807": {
+    "difficulty": "moderate",
+    "difficultyReason": "Marked trail (T2) along the Low Tatras ridge from Chopok, or from Trangoška via Štefánikova chata.",
+    "summary": "Ďumbier is the highest peak of the Low Tatras in central Slovakia.",
+    "normalRoute": {
+      "start": "Trangoška (Bystrá dolina), via Štefánikova chata, or Chopok cable car",
+      "parking": "Trangoška",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-6",
+      "description": "From Trangoška climb to Štefánikova chata and the summit ridge. The ridge walk from Chopok is a popular alternative."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October.",
+    "hazards": [
+      "Open ridge exposed to storms and wind"
+    ],
+    "nearestTown": "Brezno"
+  },
+  "SK-osm245954616": {
+    "difficulty": "easy",
+    "difficultyReason": "The Jasná cable car reaches the summit area; the path is short and easy (T1-T2).",
+    "summary": "Chopok is the Low Tatras summit above the Jasná ski resort, reached by cable car from both sides of the range.",
+    "normalRoute": {
+      "start": "Jasná (Záhradky or Krupová cable cars), or Srdiečko from the south",
+      "parking": "Jasná or Srdiečko",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "The cable car takes about 20 minutes",
+      "description": "Take the cable car to Chopok and walk the last few minutes to the summit; longer walks follow the ridge to Ďumbier."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October for walking.",
+    "hazards": [
+      "Wind and fog on the ridge"
+    ],
+    "nearestTown": "Demänovská Dolina"
+  },
+  "SK-osm495957137": {
+    "difficulty": "moderate",
+    "difficultyReason": "Marked trail (T2) through the Bystrá valley; the highest peak of the Western Tatras.",
+    "summary": "Bystrá is the highest summit of the Western Tatras.",
+    "normalRoute": {
+      "start": "Pribylina (Podbanské), via the Bystrá valley",
+      "parking": "Podbanské",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-7",
+      "description": "From Podbanské follow the Bystrá valley to the lakes and climb to the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "16 June to 31 October.",
+    "hazards": [
+      "Long day"
+    ],
+    "nearestTown": "Pribylina"
+  }
+}

@@ -1,0 +1,563 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "sections": "Famous French peaks (Alps, Pyrenees, Corsica): standard routes from general guidebook knowledge (French alpine grades F/PD/AD)"
+  },
+  "FR-osm281399025": {
+    "difficulty": "technical",
+    "difficultyReason": "Long high-altitude glacier climb (PD) with the Grand Couloir stonefall crossing and the narrow Bosses ridge; altitude sickness is common.",
+    "summary": "Mont Blanc is the highest mountain in the Alps and Western Europe, on the French-Italian border above Chamonix. Its normal routes are glacier climbs that need fitness, acclimatisation and mountaineering skills.",
+    "normalRoute": {
+      "start": "Les Houches (Tramway du Mont-Blanc to Nid d'Aigle), via the Tête Rousse and Goûter huts",
+      "parking": "Les Houches (Bellevue cable car / Tramway)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2-3 days (hut nights; Goûter hut booking required)",
+      "description": "The Goûter route climbs from the Nid d'Aigle to the Tête Rousse hut, crosses the Grand Couloir (notorious stonefall), and climbs the rocky Aiguille du Goûter ridge to the Goûter hut. On summit day follow the Dôme du Goûter, the Vallot refuge and the narrow Bosses ridge to the top. The Trois Monts route from the Aiguille du Midi is an alternative with serac and avalanche risk. Many parties hire a guide."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Mid-June to September. In hot summers the Grand Couloir becomes very dangerous and the authorities sometimes advise against the route; check the PGHM and Chamonix guides' office.",
+    "hazards": [
+      "Grand Couloir: stonefall, one of the deadliest spots in the Alps",
+      "Altitude sickness above 4,000 m",
+      "Narrow, windy Bosses ridge",
+      "Crevasses: rope up on all glacier ground",
+      "Afternoon thunderstorms: start very early"
+    ],
+    "nearestTown": "Chamonix",
+    "gearExtra": {
+      "summer": [
+        "Hut reservation for the Goûter or Tête Rousse hut is compulsory in summer"
+      ]
+    }
+  },
+  "FR-osm26862530": {
+    "difficulty": "technical",
+    "difficultyReason": "Glacier climb with crevasses and a final rocky ridge (PD/AD-); the Dôme de Neige des Écrins is an easier (PD-) alternative summit.",
+    "summary": "The Barre des Écrins is the highest peak of the Écrins massif and the southernmost 4,000 m summit of the Alps.",
+    "normalRoute": {
+      "start": "Pré de Madame Carle (Pelvoux), via the Glacier Blanc and the Refuge des Écrins",
+      "parking": "Pré de Madame Carle, above Ailefroide",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2-3 days (hut nights)",
+      "description": "From the Pré de Madame Carle walk up to the Glacier Blanc and the Refuge des Écrins. Climb the glacier to the bergschrund below the Dôme de Neige, then follow the narrow rocky ridge (PD+/AD-) to the main summit. Many stop at the Dôme de Neige (4,015 m)."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September, when the huts (refuges) are staffed; book ahead. Conditions vary a lot from year to year, and warm spells make some routes dangerous.",
+    "hazards": [
+      "Bergschrund and seracs below the Dôme",
+      "Exposed summit ridge",
+      "Crevasses: rope up on all glacier ground",
+      "Afternoon thunderstorms: start very early"
+    ],
+    "nearestTown": "Pelvoux"
+  },
+  "FR-osm26863479": {
+    "difficulty": "technical",
+    "difficultyReason": "A serious rock and ice climb (AD, with long rock sections of III-IV) from the Refuge du Promontoire; the last great Alpine summit to be climbed.",
+    "summary": "La Meije is the spectacular rock and ice peak above La Grave in the Écrins, famous for its traverse and for its long climbing history.",
+    "normalRoute": {
+      "start": "La Bérarde, via the Refuge du Promontoire",
+      "parking": "La Bérarde (road can close after storms and floods)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2-3 days (hut night)",
+      "description": "From the Promontoire hut climb the south face rock (Dos d'Âne, Pas du Chat) and the Glacier Carré to the Grand Pic. The full traverse to the Doigt de Dieu and the Aigle hut is a long, serious classic, best done with a guide."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September, when the huts (refuges) are staffed; book ahead. Conditions vary a lot from year to year, and warm spells make some routes dangerous.",
+    "hazards": [
+      "Long, sustained rock climbing at altitude",
+      "Stonefall and icy rock on the Glacier Carré",
+      "Crevasses: rope up on all glacier ground",
+      "Afternoon thunderstorms: start very early"
+    ],
+    "nearestTown": "La Grave"
+  },
+  "FR-osm26862462": {
+    "difficulty": "technical",
+    "difficultyReason": "Steep snow and ice couloir (Whymper Couloir, AD) with severe stonefall once the sun is on it; no easy route to the summit.",
+    "summary": "The Aiguille Verte is a steep granite and ice peak above Chamonix, one of the most serious 4,000 m summits in the Alps.",
+    "normalRoute": {
+      "start": "Argentière (Grands Montets lift when open), via the Couvercle hut",
+      "parking": "Chamonix (Montenvers train) or Argentière",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2 days (hut night)",
+      "description": "From the Couvercle hut cross the Talèfre glacier and climb the Whymper Couloir, about 45° of snow and ice, starting in the night to finish before sunrise heats the face."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jun",
+      "Jul"
+    ],
+    "seasonNotes": "Early summer, when the couloir holds good snow; later the couloir becomes icy and stonefall is severe.",
+    "hazards": [
+      "Stonefall and avalanche in the couloir",
+      "Steep, exposed ice",
+      "Crevasses: rope up on all glacier ground",
+      "Afternoon thunderstorms: start very early"
+    ],
+    "nearestTown": "Chamonix"
+  },
+  "FR-osm344715573": {
+    "difficulty": "technical",
+    "difficultyReason": "Steep glacier slopes with serac and avalanche risk (PD) from the Aiguille du Midi.",
+    "summary": "Mont Blanc du Tacul is the first of the three summits on the Trois Monts route to Mont Blanc, reached from the Aiguille du Midi cable car.",
+    "normalRoute": {
+      "start": "Aiguille du Midi top station, via the Cosmiques hut",
+      "parking": "Chamonix (Aiguille du Midi cable car)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-8 from the Cosmiques hut",
+      "description": "From the Aiguille du Midi descend the snow arête to the Col du Midi and climb the steep north face of the Tacul, under seracs, to the shoulder and summit."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September, when the huts (refuges) are staffed; book ahead. Conditions vary a lot from year to year, and warm spells make some routes dangerous.",
+    "hazards": [
+      "Serac fall: there have been several deadly avalanches on this face",
+      "Altitude",
+      "Crevasses: rope up on all glacier ground",
+      "Afternoon thunderstorms: start very early"
+    ],
+    "nearestTown": "Chamonix"
+  },
+  "FR-osm167075493": {
+    "difficulty": "technical",
+    "difficultyReason": "The summit station is reached by cable car; climbing it on foot means serious glacier and rock routes. The exit snow arête is steep and exposed.",
+    "summary": "The Aiguille du Midi is the granite peak above Chamonix crowned by one of the world's highest cable car stations, the gateway to the Vallée Blanche and Mont Blanc du Tacul.",
+    "normalRoute": {
+      "start": "Chamonix (Aiguille du Midi cable car)",
+      "parking": "Chamonix",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "The cable car takes about 20 minutes",
+      "description": "Most visitors take the cable car to the summit terraces. Leaving the station onto the narrow snow arête needs crampons, rope and mountaineering skills; climbers' routes such as the Cosmiques Arête (AD) finish at the terrace."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "The cable car runs most of the year; the arête and glacier routes are summer climbs.",
+    "hazards": [
+      "Altitude: 3,842 m from the valley in 20 minutes",
+      "Exposed snow arête below the station"
+    ],
+    "nearestTown": "Chamonix"
+  },
+  "FR-osm26863476": {
+    "difficulty": "technical",
+    "difficultyReason": "Steep north-face snow and ice (Couloir des Italiens, PD+/AD-) from the Refuge du Col de la Vanoise.",
+    "summary": "La Grande Casse is the highest peak of the Vanoise, above Pralognan-la-Vanoise, with a huge glaciated north face.",
+    "normalRoute": {
+      "start": "Pralognan-la-Vanoise, via the Refuge du Col de la Vanoise",
+      "parking": "Pralognan (Les Fontanettes)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2 days (hut night)",
+      "description": "From the Col de la Vanoise hut climb the Grands Couloirs glacier and the steep snow couloir to the summit ridge."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jun",
+      "Jul"
+    ],
+    "seasonNotes": "Early summer, when the couloir holds snow.",
+    "hazards": [
+      "Steep snow slope: a slip would be fatal",
+      "Stonefall later in summer",
+      "Crevasses: rope up on all glacier ground",
+      "Afternoon thunderstorms: start very early"
+    ],
+    "nearestTown": "Pralognan-la-Vanoise"
+  },
+  "FR-osm392512046": {
+    "difficulty": "technical",
+    "difficultyReason": "Glacier climb (PD) from the Refuge du Mont Pourri.",
+    "summary": "Mont Pourri is a big glaciated peak in the Vanoise above the Tarentaise valley, facing Les Arcs and Tignes.",
+    "normalRoute": {
+      "start": "Peisey-Nancroix or Val d'Isère side, via the Refuge du Mont Pourri",
+      "parking": "Les Lanches (Peisey-Nancroix)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2 days (hut night)",
+      "description": "From the Mont Pourri hut climb the Glacier du Geay and the north-west ridge of snow to the summit."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September, when the huts (refuges) are staffed; book ahead. Conditions vary a lot from year to year, and warm spells make some routes dangerous.",
+    "hazards": [
+      "Crevasses: rope up on all glacier ground",
+      "Afternoon thunderstorms: start very early"
+    ],
+    "nearestTown": "Peisey-Nancroix"
+  },
+  "FR-osm26864244": {
+    "difficulty": "technical",
+    "difficultyReason": "Rock climbing of grade III with exposed chimneys on the normal route from the Col de Suzon; a helmet and rope are needed.",
+    "summary": "The Pic du Midi d'Ossau is the iconic volcanic twin-summited peak of the western French Pyrenees, above the Ossau valley.",
+    "normalRoute": {
+      "start": "Col du Pourtalet or Bious-Artigues, via the Refuge de Pombie",
+      "parking": "Col du Pourtalet or Bious-Artigues",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "8-10 from Pombie and back",
+      "description": "From the Pombie hut climb to the Col de Suzon, then climb three rocky 'cheminées' (chimneys, grade II-III) with bolted belays to the summit plateau. Descend by abseil or carefully down-climb."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "Late June to September. Snow lingers on north faces into July; afternoon storms are common.",
+    "hazards": [
+      "Exposed chimneys and loose rock: stonefall from parties above",
+      "Afternoon storms"
+    ],
+    "nearestTown": "Laruns",
+    "gearExtra": {
+      "summer": [
+        "Helmet, harness and a short rope for the chimneys"
+      ]
+    }
+  },
+  "FR-osm626639517": {
+    "difficulty": "technical",
+    "difficultyReason": "Crossing of the Ossoue glacier (crampons, rope) and a short rock scramble to the summit (PD-).",
+    "summary": "The Vignemale is the highest peak of the French Pyrenees, with the Ossoue glacier on its east side and a famous north face above Gaube.",
+    "normalRoute": {
+      "start": "Barrage d'Ossoue (Gavarnie), via the Refuge de Bayssellance",
+      "parking": "Barrage d'Ossoue (track from Gavarnie)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2 days (hut night)",
+      "description": "From Bayssellance cross the Ossoue glacier to its top, then scramble the rocky summit block of the Pique Longue."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Late June to September. Snow lingers on north faces into July; afternoon storms are common.",
+    "hazards": [
+      "Glacier: crevasses and hard ice in late summer",
+      "Loose rock on the summit block"
+    ],
+    "nearestTown": "Gavarnie"
+  },
+  "FR-osm26864245": {
+    "difficulty": "easy",
+    "difficultyReason": "A road and path (T1-T2) from the Col du Tourmalet, or the cable car from La Mongie to the summit observatory.",
+    "summary": "The Pic du Midi de Bigorre is the Pyrenean peak crowned by a historic observatory, reached by cable car from La Mongie.",
+    "normalRoute": {
+      "start": "Col du Tourmalet or La Mongie (cable car)",
+      "parking": "Col du Tourmalet",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "3-4 up from the Tourmalet",
+      "description": "From the Col du Tourmalet follow the track past the Lac d'Oncet to the Col de Sencours and the path to the summit observatory."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October.",
+    "hazards": [
+      "Steep drops beside the path",
+      "Wind and cold at the summit"
+    ],
+    "nearestTown": "La Mongie"
+  },
+  "FR-osm35308286": {
+    "difficulty": "challenging",
+    "difficultyReason": "Steep marked path (T3) with the rocky 'Cheminée' scramble from the Refuge des Cortalets.",
+    "summary": "The Pic du Canigou is the sacred mountain of the Catalans, rising from the Mediterranean plain in the eastern Pyrenees.",
+    "normalRoute": {
+      "start": "Refuge des Cortalets (4x4 track), or Mariailles",
+      "parking": "Refuge des Cortalets car park or Mariailles",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "4-5",
+      "description": "From the Cortalets refuge follow the path to the Pic Joffre col and the final rocky slope, or climb the 'Cheminée' from Mariailles (T3-T4)."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October.",
+    "hazards": [
+      "Rocky final slope",
+      "Wind on the summit"
+    ],
+    "nearestTown": "Vernet-les-Bains"
+  },
+  "FR-osm26864258": {
+    "difficulty": "challenging",
+    "difficultyReason": "Long mountain route (T3) from the Étang de Soulcem via the Étang de Montcalm; the highest peak of Catalonia.",
+    "summary": "The Pica d'Estats (Pique d'Estats) is the highest summit of Catalonia, on the French-Spanish border in the Ariège Pyrenees.",
+    "normalRoute": {
+      "start": "Étang de Soulcem (Vicdessos), via the Refuge du Pinet",
+      "parking": "Barrage de Soulcem",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2 days (hut night), or a long day",
+      "description": "From the Pinet hut climb past the Étang d'Estats to the Port de Sullo and along the ridge to the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "Late June to September. Snow lingers on north faces into July; afternoon storms are common.",
+    "hazards": [
+      "Long day",
+      "Rough ground and old snow early in summer"
+    ],
+    "nearestTown": "Vicdessos"
+  },
+  "FR-osm1102925427": {
+    "difficulty": "serious",
+    "difficultyReason": "Long, steep rocky ascent (T4) from the Haut-Asco ski station; the highest peak in Corsica.",
+    "summary": "Monte Cinto is the highest mountain in Corsica, a rugged granite summit above the Asco valley.",
+    "normalRoute": {
+      "start": "Haut-Asco (Asco valley)",
+      "parking": "Haut-Asco",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "8-10",
+      "description": "From Haut-Asco climb the long rocky path through the Tighjettu area and up the south-east flank, with boulders and snow patches early in the season."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October; snow lingers into June.",
+    "hazards": [
+      "Boulders and loose rock",
+      "Heat and lack of water",
+      "Storms"
+    ],
+    "nearestTown": "Asco"
+  },
+  "FR-osm26864345": {
+    "difficulty": "serious",
+    "difficultyReason": "Scrambling (II) with fixed cables in the final gullies; the highest peak of the Aravis.",
+    "summary": "Pointe Percée is the highest summit of the Aravis range above La Clusaz and Le Grand-Bornand.",
+    "normalRoute": {
+      "start": "Col des Annes or the Confins, via the Refuge de Gramusset",
+      "parking": "Col des Annes",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-7",
+      "description": "From the Gramusset hut climb the limestone gullies with cables and easy scrambling to the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October.",
+    "hazards": [
+      "Loose rock and stonefall",
+      "Exposed scrambling"
+    ],
+    "nearestTown": "Le Grand-Bornand",
+    "gearExtra": {
+      "summer": [
+        "Helmet"
+      ]
+    }
+  },
+  "FR-osm376785728": {
+    "difficulty": "moderate",
+    "difficultyReason": "Long marked path (T2) from the Vallée Étroite; summit chapel.",
+    "summary": "Mont Thabor is a broad peak in the Cerces with a chapel on its summit, a traditional pilgrimage since the Middle Ages.",
+    "normalRoute": {
+      "start": "Vallée Étroite (Névache), via the Refuge du Mont Thabor",
+      "parking": "Vallée Étroite (Granges de la Vallée Étroite)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "7-8",
+      "description": "From the Vallée Étroite climb past the Col de la Vallée Étroite to the summit chapel."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September.",
+    "hazards": [
+      "Long day",
+      "Old snow into July"
+    ],
+    "nearestTown": "Névache"
+  },
+  "FR-osm26864231": {
+    "difficulty": "challenging",
+    "difficultyReason": "Long mountain path (T3) through limestone karst from the Col du Festre side; the highest summit of the Dévoluy.",
+    "summary": "The Pic de Bure is the highest summit of the Dévoluy, a limestone massif with an IRAM radio observatory on its plateau.",
+    "normalRoute": {
+      "start": "Superdévoluy or the Col du Festre",
+      "parking": "Superdévoluy",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-7",
+      "description": "From Superdévoluy climb through karst and scree to the summit plateau."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October.",
+    "hazards": [
+      "Karst navigation in cloud",
+      "Steep scree"
+    ],
+    "nearestTown": "Superdévoluy"
+  },
+  "FR-osm26864239": {
+    "difficulty": "serious",
+    "difficultyReason": "Rough scrambling route (T4-T5, II) from the Col des Portes; the Queyras' most striking peak.",
+    "summary": "The Pic de Rochebrune is the tallest peak of the Queyras, a sharp pyramid above Cervières and Arvieux.",
+    "normalRoute": {
+      "start": "Le Laus (Cervières)",
+      "parking": "Le Laus",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "7-8",
+      "description": "From Le Laus climb to the Col des Portes, then scramble the rocky south ridge to the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September.",
+    "hazards": [
+      "Loose rock and scrambling",
+      "Thunderstorms"
+    ],
+    "nearestTown": "Cervières",
+    "gearExtra": {
+      "summer": [
+        "Helmet"
+      ]
+    }
+  },
+  "FR-osm580981368": {
+    "difficulty": "serious",
+    "difficultyReason": "Steep rocky route (T4-T5) with a glacier remnant; the highest peak of Belledonne.",
+    "summary": "The Grand Pic de Belledonne is the highest summit of the Belledonne range above Grenoble.",
+    "normalRoute": {
+      "start": "Pré Marcel (Revel), via the Refuge Jean Collet",
+      "parking": "Pré Marcel",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "8-10",
+      "description": "From the Jean Collet hut climb past the Lac Blanc and up rocky slopes to the Croix de Belledonne and the rougher Grand Pic."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September.",
+    "hazards": [
+      "Loose rock",
+      "Old snow"
+    ],
+    "nearestTown": "Revel",
+    "gearExtra": {
+      "summer": [
+        "Helmet"
+      ]
+    }
+  },
+  "FR-osm26864230": {
+    "difficulty": "challenging",
+    "difficultyReason": "Marked path (T3) through limestone karst from Arette-la-Pierre-Saint-Martin; the westernmost peak of the Pyrenees above 2,500 m.",
+    "summary": "The Pic d'Anie is the westernmost high Pyrenean summit, rising from a vast karst plateau above the Aspe and Barétous valleys.",
+    "normalRoute": {
+      "start": "La Pierre Saint-Martin or Lescun",
+      "parking": "La Pierre Saint-Martin",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6",
+      "description": "From La Pierre Saint-Martin follow the marked path across the karst plateau to the summit slopes."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October.",
+    "hazards": [
+      "Karst navigation in cloud",
+      "Sinkholes"
+    ],
+    "nearestTown": "Lescun"
+  }
+}

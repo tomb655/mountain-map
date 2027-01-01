@@ -1,0 +1,646 @@
+{
+ "_meta": {
+  "source": "Camptocamp.org (CC BY-SA)",
+  "generated": "2027-01-01"
+ },
+ "SK-osm26862937": {
+  "waypoint": 43759,
+  "url": "https://www.camptocamp.org/waypoints/43759",
+  "matchedBy": "position",
+  "offsetM": 7,
+  "routes": [
+   {
+    "id": 552764,
+    "title": "the gipsy's route",
+    "titlePrefix": "Gerlach / Gerlachovský štít",
+    "lang": "es",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": 1100,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 57873,
+    "title": "via normal",
+    "titlePrefix": "Gerlach / Gerlachovský štít",
+    "lang": "es",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": 1600,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   }
+  ]
+ },
+ "SK-osm891526548": {
+  "waypoint": 1678626,
+  "url": "https://www.camptocamp.org/waypoints/1678626",
+  "matchedBy": "name",
+  "offsetM": 5,
+  "routes": []
+ },
+ "SK-osm380717332": {
+  "waypoint": 1678629,
+  "url": "https://www.camptocamp.org/waypoints/1678629",
+  "matchedBy": "position",
+  "offsetM": 15,
+  "routes": []
+ },
+ "SK-osm12655996884": {
+  "waypoint": 417088,
+  "url": "https://www.camptocamp.org/waypoints/417088",
+  "matchedBy": "name",
+  "offsetM": 15,
+  "routes": [
+   {
+    "id": 1691586,
+    "title": "da popradské plesco",
+    "titlePrefix": "Vysoka",
+    "lang": "it",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1268,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 417089,
+    "title": "da Majlathova Chata",
+    "titlePrefix": "Vysoka",
+    "lang": "it",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1100,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 417084,
+    "title": "da Majlathova Chata",
+    "titlePrefix": "Vysoka",
+    "lang": "it",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1053,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SK-osm380695970": {
+  "waypoint": 1678632,
+  "url": "https://www.camptocamp.org/waypoints/1678632",
+  "matchedBy": "name",
+  "offsetM": 128,
+  "routes": []
+ },
+ "SK-osm385126469": {
+  "waypoint": 417094,
+  "url": "https://www.camptocamp.org/waypoints/417094",
+  "matchedBy": "name",
+  "offsetM": 26,
+  "routes": [
+   {
+    "id": 1881860,
+    "title": "Par le couloir Flaška et l'Arête SE",
+    "titlePrefix": "Baranie Rohy",
+    "lang": "fr",
+    "activities": [
+     "skitouring",
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 976,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 417095,
+    "title": "da Teryho Chata e traversata a Stary Smokovec",
+    "titlePrefix": "Baranie Rohy",
+    "lang": "it",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1500,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SK-osm1862536196": {
+  "waypoint": 417003,
+  "url": "https://www.camptocamp.org/waypoints/417003",
+  "matchedBy": "name",
+  "offsetM": 33,
+  "routes": [
+   {
+    "id": 1691580,
+    "title": "RYSY - SK",
+    "titlePrefix": "Rysy",
+    "lang": "it",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1100,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 279432,
+    "title": "En traversée de Strbské Pleso à Lysa Polana",
+    "titlePrefix": "Rysy",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1145,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 182927,
+    "title": "Par le lac de Popradské",
+    "titlePrefix": "Rysy",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SK-osm260278694": {
+  "waypoint": 787740,
+  "url": "https://www.camptocamp.org/waypoints/787740",
+  "matchedBy": "name",
+  "offsetM": 34,
+  "routes": [
+   {
+    "id": 1691603,
+    "title": "da Strabske Pleso",
+    "titlePrefix": "Kriváň",
+    "lang": "it",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1786,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 787743,
+    "title": "Depuis Strbské Pleso",
+    "titlePrefix": "Kriváň",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1150,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SK-osm385125633": {
+  "waypoint": 1677891,
+  "url": "https://www.camptocamp.org/waypoints/1677891",
+  "matchedBy": "name",
+  "offsetM": 8,
+  "routes": []
+ },
+ "SK-osm380721955": {
+  "waypoint": 1677874,
+  "url": "https://www.camptocamp.org/waypoints/1677874",
+  "matchedBy": "name",
+  "offsetM": 20,
+  "routes": []
+ },
+ "SK-osm385113132": {
+  "waypoint": 1678562,
+  "url": "https://www.camptocamp.org/waypoints/1678562",
+  "matchedBy": "name",
+  "offsetM": 13,
+  "routes": []
+ },
+ "SK-osm382487001": {
+  "waypoint": 1677625,
+  "url": "https://www.camptocamp.org/waypoints/1677625",
+  "matchedBy": "name",
+  "offsetM": 3,
+  "routes": []
+ },
+ "SK-osm943064021": {
+  "waypoint": 1691604,
+  "url": "https://www.camptocamp.org/waypoints/1691604",
+  "matchedBy": "position",
+  "offsetM": 233,
+  "routes": [
+   {
+    "id": 1691608,
+    "title": "Furkotsky Stit",
+    "titlePrefix": "Furkotsky stit",
+    "lang": "it",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1060,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SK-osm5131055060": {
+  "waypoint": 1677638,
+  "url": "https://www.camptocamp.org/waypoints/1677638",
+  "matchedBy": "name",
+  "offsetM": 14,
+  "routes": []
+ },
+ "SK-osm605040274": {
+  "waypoint": 1678562,
+  "url": "https://www.camptocamp.org/waypoints/1678562",
+  "matchedBy": "position",
+  "offsetM": 94,
+  "routes": []
+ },
+ "SK-osm380745908": {
+  "waypoint": 182931,
+  "url": "https://www.camptocamp.org/waypoints/182931",
+  "matchedBy": "name",
+  "offsetM": 90,
+  "routes": [
+   {
+    "id": 182935,
+    "title": "Par le lac de Popradské",
+    "titlePrefix": "Kôprovský Štít",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1008,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SK-osm3343362920": {
+  "waypoint": 39689,
+  "url": "https://www.camptocamp.org/waypoints/39689",
+  "matchedBy": "position",
+  "offsetM": 50,
+  "routes": [
+   {
+    "id": 54155,
+    "title": "En passant par Kasprowy Wierch",
+    "titlePrefix": "Świnica / Svinica ",
+    "lang": "fr",
+    "activities": [
+     "hiking",
+     "via_ferrata"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1500,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SK-osm2910369166": {
+  "waypoint": 182898,
+  "url": "https://www.camptocamp.org/waypoints/182898",
+  "matchedBy": "name",
+  "offsetM": 198,
+  "routes": [
+   {
+    "id": 182913,
+    "title": "Du Sivý vrch au Blyšť par les crêtes",
+    "titlePrefix": "Baníkov",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "3"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SK-osm1294543835": {
+  "waypoint": 272468,
+  "url": "https://www.camptocamp.org/waypoints/272468",
+  "matchedBy": "position",
+  "offsetM": 73,
+  "routes": [
+   {
+    "id": 272469,
+    "title": "Dolina Chocholowska >> Lysa Polona",
+    "titlePrefix": "Traversée des Tatras",
+    "lang": "fr",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "6"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 182913,
+    "title": "Du Sivý vrch au Blyšť par les crêtes",
+    "titlePrefix": "Baníkov",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "3"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 46531,
+    "title": "J2 - Starorobocianski (par les Crêtes)",
+    "titlePrefix": "Starorobocianski Wierch / Klin",
+    "lang": "fr",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1130,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SK-osm1674619682": {
+  "waypoint": 1392090,
+  "url": "https://www.camptocamp.org/waypoints/1392090",
+  "matchedBy": "name",
+  "offsetM": 28,
+  "routes": [
+   {
+    "id": 1392092,
+    "title": "Couloir N",
+    "titlePrefix": "Pachol'a",
+    "lang": "fr",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 950,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "SK-osm1735156627": {
+  "waypoint": 182900,
+  "url": "https://www.camptocamp.org/waypoints/182900",
+  "matchedBy": "name",
+  "offsetM": 249,
+  "routes": [
+   {
+    "id": 182913,
+    "title": "Du Sivý vrch au Blyšť par les crêtes",
+    "titlePrefix": "Baníkov",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "3"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SK-osm1674619681": {
+  "waypoint": 182922,
+  "url": "https://www.camptocamp.org/waypoints/182922",
+  "matchedBy": "name",
+  "offsetM": 350,
+  "routes": [
+   {
+    "id": 182913,
+    "title": "Du Sivý vrch au Blyšť par les crêtes",
+    "titlePrefix": "Baníkov",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "3"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SK-osm2302916813": {
+  "waypoint": 182923,
+  "url": "https://www.camptocamp.org/waypoints/182923",
+  "matchedBy": "name",
+  "offsetM": 248,
+  "routes": [
+   {
+    "id": 182913,
+    "title": "Du Sivý vrch au Blyšť par les crêtes",
+    "titlePrefix": "Baníkov",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "3"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SK-osm3264150963": {
+  "waypoint": 182895,
+  "url": "https://www.camptocamp.org/waypoints/182895",
+  "matchedBy": "name",
+  "offsetM": 4,
+  "routes": [
+   {
+    "id": 1392096,
+    "title": "Par la combe NE",
+    "titlePrefix": "Salatin",
+    "lang": "fr",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 550,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 182913,
+    "title": "Du Sivý vrch au Blyšť par les crêtes",
+    "titlePrefix": "Baníkov",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "3"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SK-osm26862807": {
+  "waypoint": 182980,
+  "url": "https://www.camptocamp.org/waypoints/182980",
+  "matchedBy": "name",
+  "offsetM": 182,
+  "routes": [
+   {
+    "id": 183084,
+    "title": "Traversée Štiavnica >> Široká",
+    "titlePrefix": "Ďumbier",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "SK-osm5266496787": {
+  "waypoint": 1427639,
+  "url": "https://www.camptocamp.org/waypoints/1427639",
+  "matchedBy": "name",
+  "offsetM": 11,
+  "routes": []
+ }
+}

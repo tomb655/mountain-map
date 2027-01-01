@@ -1,0 +1,26 @@
+{
+  "_comment": "OSM peaks have no curated hill page, so the source page is the OSM node. The Kenya Meteorological Department publishes forecasts; the Kenya Wildlife Service runs the mountain parks.",
+  "sourcePage": {
+    "label": "OpenStreetMap peak",
+    "urlTemplate": "https://www.openstreetmap.org/node/{osmNodeId}"
+  },
+  "weatherAreas": {
+    "kmd": {
+      "label": "Kenya Meteorological Department",
+      "url": "https://meteo.go.ke/"
+    },
+    "kws": {
+      "label": "Kenya Wildlife Service",
+      "url": "https://www.kws.go.ke/"
+    },
+    "yr": {
+      "label": "Yr point forecast",
+      "url": "https://www.yr.no/"
+    }
+  },
+  "weatherDefault": [
+    "kmd",
+    "kws",
+    "yr"
+  ]
+}

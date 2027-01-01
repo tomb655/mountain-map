@@ -1,0 +1,731 @@
+[
+  {
+    "id": "KE-osm294560693",
+    "name": "Mount Kenya",
+    "heightM": 5199,
+    "heightFt": 17057,
+    "prominenceM": 3825,
+    "lat": -0.152707,
+    "lon": 37.3092138,
+    "region": "Mount Kenya",
+    "difficulty": "technical",
+    "difficultyReason": "Batian, the main summit, is a rock climb (Normal Route on the north face, about grade IV / 5.8) at high altitude.",
+    "summary": "Mount Kenya's Batian summit is the highest point in Kenya and the second-highest in Africa, a steep volcanic plug.",
+    "normalRoute": {
+      "start": "Chogoria, Sirimon or Naro Moru gates, via Shipton's or Austrian hut",
+      "parking": "Park gate",
+      "distanceKm": 25,
+      "ascentM": 2040,
+      "typicalHours": "4-6 days round trip",
+      "description": "Approach via the Sirimon or Chogoria route to Shipton's or Austrian hut. The North Face Standard Route climbs around 20 pitches of rock to Batian; Nelion is climbed from the south-east side."
+    },
+    "gear": {
+      "summer": [
+        "Mountaineering boots that take crampons, crampons and an ice axe",
+        "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a certified mountain guide)",
+        "Helmet",
+        "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
+        "Glacier glasses and high-factor sun cream",
+        "Map, altimeter or GPS, head torch; hut reservation"
+      ],
+      "winter": [
+        "Ski-mountaineering or winter alpinism only: full avalanche kit (transceiver, shovel, probe) and training",
+        "Check the avalanche bulletin; most huts are closed or have only a winter room outside summer"
+      ]
+    },
+    "bestMonths": [
+      "Jan",
+      "Feb",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Driest in January-February and August-September.",
+    "hazards": [
+      "Technical rock climbing at altitude",
+      "Rapid weather changes",
+      "Altitude sickness"
+    ],
+    "nearestTown": "Nanyuki",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mount_Kenya"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/294560693"
+      },
+      {
+        "label": "Mountain forecast (Kenya Meteorological Department)",
+        "url": "https://meteo.go.ke/"
+      },
+      {
+        "label": "Mountain forecast (Kenya Wildlife Service)",
+        "url": "https://www.kws.go.ke/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      },
+      {
+        "label": "Routes on Camptocamp (11)",
+        "url": "https://www.camptocamp.org/waypoints/315306"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Oltulili, out and back",
+    "gearNeeded": [
+      "helmet",
+      "crampons",
+      "rope"
+    ]
+  },
+  {
+    "id": "KE-osm612932142",
+    "name": "Point Lenana",
+    "heightM": 4985,
+    "heightFt": 16355,
+    "prominenceM": 133,
+    "lat": -0.1551556,
+    "lon": 37.3177617,
+    "region": "Mount Kenya",
+    "difficulty": "challenging",
+    "difficultyReason": "Trekking summit (T3) of Mount Kenya, reached before dawn on scree and rocky paths.",
+    "summary": "Point Lenana is Mount Kenya's trekking summit, the highest point that walkers can reach.",
+    "normalRoute": {
+      "start": "Sirimon, Chogoria or Naro Moru gates",
+      "parking": "Park gate",
+      "distanceKm": 24,
+      "ascentM": 1790,
+      "typicalHours": "3-5 days round trip",
+      "description": "The Sirimon-Chogoria traverse is the classic: trek to Shipton's camp, then make a pre-dawn climb to Point Lenana and descend the scenic Chogoria route past Lake Michaelson."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Park map or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "The rains (March-May and October-December) make routes muddy and the high rock icy"
+      ]
+    },
+    "bestMonths": [
+      "Jan",
+      "Feb",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Driest in January-February and August-September.",
+    "hazards": [
+      "Altitude sickness",
+      "Cold and icy paths at dawn"
+    ],
+    "nearestTown": "Nanyuki",
+    "links": [
+      {
+        "label": "Wikipedia (sw)",
+        "url": "https://sw.wikipedia.org/wiki/Point_Lenana"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/612932142"
+      },
+      {
+        "label": "Mountain forecast (Kenya Meteorological Department)",
+        "url": "https://meteo.go.ke/"
+      },
+      {
+        "label": "Mountain forecast (Kenya Wildlife Service)",
+        "url": "https://www.kws.go.ke/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      },
+      {
+        "label": "Routes on Camptocamp (5)",
+        "url": "https://www.camptocamp.org/waypoints/42431"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Oltulili, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "KE-osm3055153761",
+    "name": "Point Melhuish",
+    "heightM": 4880,
+    "heightFt": 16010,
+    "prominenceM": 107,
+    "lat": -0.156651,
+    "lon": 37.3095781,
+    "region": "Mount Kenya",
+    "difficulty": "technical",
+    "difficultyReason": "Camptocamp lists no hiking route: the easiest, \"South east Gully (voie normale)\", is a mountaineering route graded PD, needing rope and alpine skills.",
+    "summary": "Point Melhuish is a 4,880 m peak in the Mount Kenya, with about 107 m of prominence. The nearest village to the start of its shortest mapped route is Oltulili.",
+    "normalRoute": {
+      "start": "The road end near Oltulili",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 25,
+      "ascentM": 2080,
+      "typicalHours": "8.5-11",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,690 m over 12.6 km from the road end near Oltulili to the summit; the last 200 m are off any mapped path. Return the same way. Camptocamp lists 1 route on this summit; the easiest is \"South east Gully (voie normale)\" (PD, 1,823 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Mountaineering boots that take crampons, crampons and an ice axe",
+        "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a certified mountain guide)",
+        "Helmet",
+        "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
+        "Glacier glasses and high-factor sun cream",
+        "Map, altimeter or GPS, head torch; hut reservation"
+      ],
+      "winter": [
+        "Ski-mountaineering or winter alpinism only: full avalanche kit (transceiver, shovel, probe) and training",
+        "Check the avalanche bulletin; most huts are closed or have only a winter room outside summer"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "Oltulili",
+    "links": [
+      {
+        "label": "Wikipedia (sw)",
+        "url": "https://sw.wikipedia.org/wiki/Point_Melhuish"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/3055153761"
+      },
+      {
+        "label": "Mountain forecast (Kenya Meteorological Department)",
+        "url": "https://meteo.go.ke/"
+      },
+      {
+        "label": "Mountain forecast (Kenya Wildlife Service)",
+        "url": "https://www.kws.go.ke/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      },
+      {
+        "label": "Routes on Camptocamp (1)",
+        "url": "https://www.camptocamp.org/waypoints/1876277"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Oltulili, out and back",
+    "gearNeeded": [
+      "helmet",
+      "crampons",
+      "rope"
+    ]
+  },
+  {
+    "id": "KE-osm3911610773",
+    "name": "Koitoboss",
+    "heightM": 4222,
+    "heightFt": 13852,
+    "prominenceM": 179,
+    "lat": 1.1239236,
+    "lon": 34.6020386,
+    "region": "Mount Elgon",
+    "difficulty": "challenging",
+    "difficultyReason": "The paths on this route have no SAC grade in OpenStreetMap, so the difficulty is uncertain: treat it as demanding.",
+    "summary": "Koitoboss is a 4,222 m peak in the Mount Elgon, with about 179 m of prominence. The nearest village to the start of its shortest mapped route is Laboot.",
+    "normalRoute": {
+      "start": "Mt. Elgon National Park Road, near Laboot",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 40,
+      "ascentM": 1670,
+      "typicalHours": "10.5-14",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,390 m over 19.8 km from Mt. Elgon National Park Road, near Laboot to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Park map or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "The rains (March-May and October-December) make routes muddy and the high rock icy"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "Laboot",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Koitoboss%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/3911610773"
+      },
+      {
+        "label": "Mountain forecast (Kenya Meteorological Department)",
+        "url": "https://meteo.go.ke/"
+      },
+      {
+        "label": "Mountain forecast (Kenya Wildlife Service)",
+        "url": "https://www.kws.go.ke/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Mt. Elgon National Park Road, near Laboot, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "KE-osm5159549721",
+    "name": "Mount Satima",
+    "heightM": 4001,
+    "heightFt": 13127,
+    "prominenceM": 2079,
+    "lat": -0.3107836,
+    "lon": 36.6158981,
+    "region": "Aberdares",
+    "difficulty": "moderate",
+    "difficultyReason": "Long moorland walk (T2) in the Aberdare National Park; an armed ranger may be required.",
+    "summary": "Ol Donyo Lesatima (Mount Satima) is the highest point of the Aberdare Range.",
+    "normalRoute": {
+      "start": "Aberdare National Park moorland track",
+      "parking": "End of the moorland track",
+      "distanceKm": 16,
+      "ascentM": 650,
+      "typicalHours": "5-6",
+      "description": "From the park road on the moorland, walk over tussocky heath to the summit. Buffalo and elephants roam the area."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Park map or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "The rains (March-May and October-December) make routes muddy and the high rock icy"
+      ]
+    },
+    "bestMonths": [
+      "Jan",
+      "Feb",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Dry seasons.",
+    "hazards": [
+      "Wildlife",
+      "Boggy ground",
+      "Mist"
+    ],
+    "nearestTown": "Nyeri",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Mount%20Satima%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/5159549721"
+      },
+      {
+        "label": "Mountain forecast (Kenya Meteorological Department)",
+        "url": "https://meteo.go.ke/"
+      },
+      {
+        "label": "Mountain forecast (Kenya Wildlife Service)",
+        "url": "https://www.kws.go.ke/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Twin Rocks Parking Area, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "KE-osm2460360739",
+    "name": "Mount Kinangop",
+    "heightM": 3906,
+    "heightFt": 12815,
+    "prominenceM": 835,
+    "lat": -0.6279923,
+    "lon": 36.7084193,
+    "region": "Aberdares",
+    "difficulty": "challenging",
+    "difficultyReason": "The paths on this route have no SAC grade in OpenStreetMap, so the difficulty is uncertain: treat it as demanding.",
+    "summary": "Mount Kinangop is a 3,906 m peak in the Aberdares, with about 835 m of prominence. The nearest village to the start of its shortest mapped route is Mai Maharo.",
+    "normalRoute": {
+      "start": "The road end near Mai Maharo",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 23,
+      "ascentM": 1230,
+      "typicalHours": "6.5-8.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,230 m over 11.6 km from the road end near Mai Maharo to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Park map or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "The rains (March-May and October-December) make routes muddy and the high rock icy"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "Mai Maharo",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mount_Kinangop"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/2460360739"
+      },
+      {
+        "label": "Mountain forecast (Kenya Meteorological Department)",
+        "url": "https://meteo.go.ke/"
+      },
+      {
+        "label": "Mountain forecast (Kenya Wildlife Service)",
+        "url": "https://www.kws.go.ke/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Mai Maharo, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "KE-osm651910487",
+    "name": "Mugi Hill",
+    "heightM": 3541,
+    "heightFt": 11617,
+    "prominenceM": 113,
+    "lat": -0.128127,
+    "lon": 37.416816,
+    "region": "Mount Kenya",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "Mugi Hill is a 3,541 m peak in the Mount Kenya, with about 113 m of prominence.",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+    },
+    "gear": {
+      "summer": [
+        "Mountaineering boots that take crampons, crampons and an ice axe",
+        "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a certified mountain guide)",
+        "Helmet",
+        "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
+        "Glacier glasses and high-factor sun cream",
+        "Map, altimeter or GPS, head torch; hut reservation"
+      ],
+      "winter": [
+        "Ski-mountaineering or winter alpinism only: full avalanche kit (transceiver, shovel, probe) and training",
+        "Check the avalanche bulletin; most huts are closed or have only a winter room outside summer"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Pathless, possibly loose or exposed ground",
+      "Afternoon thunderstorms in summer: start early",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "Upper Kiongone",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Mugi%20Hill%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/651910487"
+      },
+      {
+        "label": "Mountain forecast (Kenya Meteorological Department)",
+        "url": "https://meteo.go.ke/"
+      },
+      {
+        "label": "Mountain forecast (Kenya Wildlife Service)",
+        "url": "https://www.kws.go.ke/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "gearNeeded": [
+      "helmet",
+      "crampons",
+      "rope"
+    ]
+  },
+  {
+    "id": "KE-osm318234824",
+    "name": "Mount Kipipiri",
+    "heightM": 3349,
+    "heightFt": 10988,
+    "prominenceM": 533,
+    "lat": -0.4274162,
+    "lon": 36.5382311,
+    "region": "Aberdares",
+    "difficulty": "challenging",
+    "difficultyReason": "The paths on this route have no SAC grade in OpenStreetMap, so the difficulty is uncertain: treat it as demanding.",
+    "summary": "Mount Kipipiri is a 3,349 m peak in the Aberdares, with about 533 m of prominence. The nearest village to the start of its shortest mapped route is Githioro.",
+    "normalRoute": {
+      "start": "The road end near Githioro",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 7.9,
+      "ascentM": 460,
+      "typicalHours": "2.5-3",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 440 m over 3.9 km from the road end near Githioro to the summit; the last 100 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Park map or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "The rains (March-May and October-December) make routes muddy and the high rock icy"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "Githioro",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mount_Kipipiri"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/318234824"
+      },
+      {
+        "label": "Mountain forecast (Kenya Meteorological Department)",
+        "url": "https://meteo.go.ke/"
+      },
+      {
+        "label": "Mountain forecast (Kenya Wildlife Service)",
+        "url": "https://www.kws.go.ke/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/894555"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Githioro, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "KE-osm2461326602",
+    "name": "Mount Mtelo",
+    "heightM": 3336,
+    "heightFt": 10945,
+    "prominenceM": 1769,
+    "lat": 1.6598368,
+    "lon": 35.3819071,
+    "region": "Kenyan highlands",
+    "difficulty": "challenging",
+    "difficultyReason": "The paths on this route have no SAC grade in OpenStreetMap, so the difficulty is uncertain: treat it as demanding.",
+    "summary": "Mount Mtelo is a 3,336 m peak in the Kenyan highlands, with about 1,769 m of prominence. The nearest village to the start of its shortest mapped route is Mungat.",
+    "normalRoute": {
+      "start": "The road end near Mungat",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 15,
+      "ascentM": 1470,
+      "typicalHours": "5.5-7",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,410 m over 7.4 km from the road end near Mungat to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Park map or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "The rains (March-May and October-December) make routes muddy and the high rock icy"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "Mungat",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mount_Mtelo"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/2461326602"
+      },
+      {
+        "label": "Mountain forecast (Kenya Meteorological Department)",
+        "url": "https://meteo.go.ke/"
+      },
+      {
+        "label": "Mountain forecast (Kenya Wildlife Service)",
+        "url": "https://www.kws.go.ke/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Mungat, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  }
+]

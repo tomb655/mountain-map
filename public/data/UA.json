@@ -1,0 +1,2695 @@
+[
+  {
+    "id": "UA-osm703286388",
+    "name": "Hoverla",
+    "heightM": 2061,
+    "heightFt": 6762,
+    "prominenceM": 722,
+    "lat": 48.1602098,
+    "lon": 24.4999403,
+    "region": "Chornohora",
+    "difficulty": "moderate",
+    "difficultyReason": "Marked trail (T2) from the Zaroslyak base; steep but straightforward. Ukraine's highest mountain.",
+    "summary": "Hoverla is the highest mountain in Ukraine, on the Chornohora ridge in the Carpathian National Nature Park.",
+    "normalRoute": {
+      "start": "Zaroslyak (road from Vorokhta)",
+      "parking": "Zaroslyak",
+      "distanceKm": 6.4,
+      "ascentM": 780,
+      "typicalHours": "4-5",
+      "description": "From Zaroslyak follow the marked trail through forest and dwarf pine, then steeply up the open slopes to the summit. The ridge continues south-east to Brebeneskul and Pip Ivan."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October; busy in summer.",
+    "hazards": [
+      "Fog and storms on the ridge",
+      "Check current government travel advice before visiting Ukraine"
+    ],
+    "nearestTown": "Vorokhta",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hoverla"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/703286388"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      },
+      {
+        "label": "Routes on Camptocamp (1)",
+        "url": "https://www.camptocamp.org/waypoints/1158743"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Hoverla, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "UA-osm1239733996",
+    "name": "Brebeneskul",
+    "heightM": 2038,
+    "heightFt": 6686,
+    "prominenceM": 312,
+    "lat": 48.0976087,
+    "lon": 24.5800005,
+    "region": "Chornohora",
+    "difficulty": "challenging",
+    "difficultyReason": "The paths on this route have no SAC grade in OpenStreetMap, so the difficulty is uncertain: treat it as demanding.",
+    "summary": "Brebeneskul is a 2,038 m peak in the Chornohora, with about 312 m of prominence. The nearest village to the start of its shortest mapped route is Bystrets.",
+    "normalRoute": {
+      "start": "The road end near Bystrets",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 14,
+      "ascentM": 1200,
+      "typicalHours": "5-6",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,150 m over 6.9 km from the road end near Bystrets to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Bystrets",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brebeneskul"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1239733996"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Bystrets, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "UA-osm262306915",
+    "name": "Pip Ivan Chornohirskyi",
+    "heightM": 2028,
+    "heightFt": 6654,
+    "prominenceM": 225,
+    "lat": 48.0469688,
+    "lon": 24.6275136,
+    "region": "Chornohora",
+    "difficulty": "moderate",
+    "difficultyReason": "Long marked ridge walk (T2) along Chornohora; a ruined Polish observatory ('White Elephant') stands on the summit.",
+    "summary": "Pip Ivan Chornohirskyi is a Chornohora summit crowned by the ruins of a 1930s Polish observatory, the 'White Elephant'.",
+    "normalRoute": {
+      "start": "Dzembronia, or along the Chornohora ridge from Hoverla",
+      "parking": "Dzembronia",
+      "distanceKm": 18,
+      "ascentM": 1400,
+      "typicalHours": "8-9",
+      "description": "From Dzembronia climb to the Chornohora ridge and follow it to the summit observatory."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October.",
+    "hazards": [
+      "Long ridge: storms and fog",
+      "Check current government travel advice before visiting Ukraine"
+    ],
+    "nearestTown": "Verkhovyna",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pip_Ivan_(Chornohora)"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/262306915"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Dzembronia, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "UA-osm918903014",
+    "name": "Petros",
+    "heightM": 2020,
+    "heightFt": 6627,
+    "prominenceM": 501,
+    "lat": 48.1720069,
+    "lon": 24.4214656,
+    "region": "Chornohora",
+    "difficulty": "moderate",
+    "difficultyReason": "Marked trail (T2) from Kvasy or Lazeshchyna; a steep, open pyramid.",
+    "summary": "Petros is a pyramid-shaped peak at the north-west end of the Chornohora ridge, with fine views of Hoverla.",
+    "normalRoute": {
+      "start": "Lazeshchyna or Kvasy",
+      "parking": "Lazeshchyna",
+      "distanceKm": 15,
+      "ascentM": 1210,
+      "typicalHours": "6-7",
+      "description": "From Lazeshchyna climb through forest to the open ridge and up the steep summit cone."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October.",
+    "hazards": [
+      "Steep slopes",
+      "Fog",
+      "Check current government travel advice before visiting Ukraine"
+    ],
+    "nearestTown": "Yasinia",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Petros_(Chornohora)"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/918903014"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Voronenka, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "UA-osm907806511",
+    "name": "Pip Ivan Marmaros",
+    "heightM": 1938,
+    "heightFt": 6358,
+    "prominenceM": 545,
+    "lat": 47.9238143,
+    "lon": 24.3279193,
+    "region": "Ukrainian Carpathians",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Pip Ivan Marmaros is a 1,938 m peak in the Ukrainian Carpathians, with about 545 m of prominence. The nearest village to the start of its shortest mapped route is Bohdan.",
+    "normalRoute": {
+      "start": "The road end near Bohdan",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 18,
+      "ascentM": 1390,
+      "typicalHours": "6-8",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,260 m over 9.2 km from the road end near Bohdan to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Bohdan",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pip_Ivan_(Maramure%C8%99)"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/907806511"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Bohdan, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "UA-osm1239733986",
+    "name": "Turkul",
+    "heightM": 1933,
+    "heightFt": 6342,
+    "prominenceM": 157,
+    "lat": 48.1234886,
+    "lon": 24.5305076,
+    "region": "Chornohora",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Turkul is a 1,933 m peak in the Chornohora, with about 157 m of prominence. The nearest village to the start of its shortest mapped route is Bystrets.",
+    "normalRoute": {
+      "start": "The road end near Bystrets",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 11,
+      "ascentM": 840,
+      "typicalHours": "3.5-4.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 650 m over 5.6 km from the road end near Bystrets to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Bystrets",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Turkul"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1239733986"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Bystrets, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "UA-osm262307452",
+    "name": "Smotrych",
+    "heightM": 1898,
+    "heightFt": 6227,
+    "prominenceM": 141,
+    "lat": 48.0692062,
+    "lon": 24.6440549,
+    "region": "Chornohora",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Smotrych is a 1,898 m peak in the Chornohora, with about 141 m of prominence. The nearest village to the start of its shortest mapped route is Dzembronia.",
+    "normalRoute": {
+      "start": "The road end near Dzembronia",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 10,
+      "ascentM": 1070,
+      "typicalHours": "4-5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,050 m over 5 km from the road end near Dzembronia to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Dzembronia",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Smotrych_(mountain)"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/262307452"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Dzembronia, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "UA-osm26863220",
+    "name": "Blyznytsia Velyka",
+    "heightM": 1881,
+    "heightFt": 6171,
+    "prominenceM": 1000,
+    "lat": 48.2224943,
+    "lon": 24.2311852,
+    "region": "Svydovets",
+    "difficulty": "moderate",
+    "difficultyReason": "Marked trail (T2) from the Drahobrat ski resort along the Svydovets ridge.",
+    "summary": "Blyznytsia is the highest peak of the Svydovets range, above the Drahobrat ski area.",
+    "normalRoute": {
+      "start": "Drahobrat (4x4 road from Yasinia)",
+      "parking": "Drahobrat",
+      "distanceKm": 5,
+      "ascentM": 500,
+      "typicalHours": "4-5",
+      "description": "From Drahobrat follow the Svydovets ridge past glacial lakes to the summit."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October.",
+    "hazards": [
+      "Fog and storms",
+      "Check current government travel advice before visiting Ukraine"
+    ],
+    "nearestTown": "Yasinia",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%BB%D0%B8%D0%B7%D0%BD%D0%B8%D1%86%D1%8F"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/26863220"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Trostianets, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "UA-osm703286396",
+    "name": "Syvulia Velyka",
+    "heightM": 1836,
+    "heightFt": 6024,
+    "prominenceM": 769,
+    "lat": 48.5492091,
+    "lon": 24.119314,
+    "region": "Gorgany",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Syvulia Velyka is a 1,836 m peak in the Gorgany, with about 769 m of prominence. The nearest village to the start of its shortest mapped route is Osmoloda.",
+    "normalRoute": {
+      "start": "The road end near Osmoloda",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 22,
+      "ascentM": 1260,
+      "typicalHours": "6.5-8.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,020 m over 11.2 km from the road end near Osmoloda to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Osmoloda",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B0_%D0%A1%D0%B8%D0%B2%D1%83%D0%BB%D1%8F"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/703286396"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Osmoloda, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "UA-osm1757327134",
+    "name": "Micu Mic / Neniska Mala",
+    "heightM": 1815,
+    "heightFt": 5955,
+    "prominenceM": 348,
+    "lat": 47.9617957,
+    "lon": 24.4640328,
+    "region": "Chornohora",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Micu Mic / Neniska Mala is a 1,815 m peak in the Chornohora, with about 348 m of prominence. The nearest village to the start of its shortest mapped route is Luhy.",
+    "normalRoute": {
+      "start": "The road end near Luhy",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 22,
+      "ascentM": 1500,
+      "typicalHours": "7-9",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 890 m over 10.8 km from the road end near Luhy to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Luhy",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%B5%D0%BD%D1%96%D1%81%D0%BA%D0%B0_%D0%9C%D0%B0%D0%BB%D0%B0"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1757327134"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Luhy, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "UA-osm1239733960",
+    "name": "Ihrovets",
+    "heightM": 1804,
+    "heightFt": 5919,
+    "prominenceM": 476,
+    "lat": 48.5975947,
+    "lon": 24.0997355,
+    "region": "Gorgany",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Ihrovets is a 1,804 m peak in the Gorgany, with about 476 m of prominence. The nearest village to the start of its shortest mapped route is Hrynkiv.",
+    "normalRoute": {
+      "start": "The road end near Hrynkiv",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 18,
+      "ascentM": 1310,
+      "typicalHours": "5.5-7.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,090 m over 8.8 km from the road end near Hrynkiv to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Hrynkiv",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%86%D0%B3%D1%80%D0%BE%D0%B2%D0%B5%D1%86%D1%8C"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1239733960"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Hrynkiv, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "UA-osm1760680611",
+    "name": "Șerban / Sherban",
+    "heightM": 1793,
+    "heightFt": 5883,
+    "prominenceM": 117,
+    "lat": 47.9114189,
+    "lon": 24.2981825,
+    "region": "Ukrainian Carpathians",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Șerban / Sherban is a 1,793 m peak in the Ukrainian Carpathians, with about 117 m of prominence. The nearest village to the start of its shortest mapped route is Dilove.",
+    "normalRoute": {
+      "start": "The road end near Dilove",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 16,
+      "ascentM": 1420,
+      "typicalHours": "5.5-7.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,340 m over 8.2 km from the road end near Dilove to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Dilove",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Zherban"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1760680611"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Dilove, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "UA-osm26862965",
+    "name": "Bratkivska Velyka",
+    "heightM": 1788,
+    "heightFt": 5866,
+    "prominenceM": 583,
+    "lat": 48.365317,
+    "lon": 24.1787272,
+    "region": "Svydovets",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Bratkivska Velyka is a 1,788 m peak in the Svydovets, with about 583 m of prominence. The nearest village to the start of its shortest mapped route is Klympushi.",
+    "normalRoute": {
+      "start": "Vulytsia Klympushi, near Klympushi",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 19,
+      "ascentM": 1170,
+      "typicalHours": "6-7.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 960 m over 9.7 km from vulytsia Klympushi, near Klympushi to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Klympushi",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%91%D1%80%D0%B0%D1%82%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/26862965"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from vulytsia Klympushi, near Klympushi, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "UA-osm1761964063",
+    "name": "Petros Marmaroskyi",
+    "heightM": 1781,
+    "heightFt": 5843,
+    "prominenceM": 276,
+    "lat": 47.9623076,
+    "lon": 24.3380393,
+    "region": "Chornohora",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Petros Marmaroskyi is a 1,781 m peak in the Chornohora, with about 276 m of prominence. The nearest village to the start of its shortest mapped route is Bohdan.",
+    "normalRoute": {
+      "start": "The road end near Bohdan",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 22,
+      "ascentM": 1400,
+      "typicalHours": "6.5-8.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,110 m over 10.8 km from the road end near Bohdan to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Bohdan",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D1%81_(%D0%9C%D0%B0%D1%80%D0%BC%D0%B0%D1%80%D0%BE%D1%81%D0%B8)"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1761964063"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Bohdan, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "UA-osm2259900144",
+    "name": "Velykyi Kotel",
+    "heightM": 1770,
+    "heightFt": 5807,
+    "prominenceM": 221,
+    "lat": 48.2710381,
+    "lon": 24.2030114,
+    "region": "Svydovets",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Velykyi Kotel is a 1,770 m peak in the Svydovets, with about 221 m of prominence. The nearest village to the start of its shortest mapped route is Chorna Tysa.",
+    "normalRoute": {
+      "start": "Dvokriselnyi pidiomnyk \"Vershyna Karpat\" lift station",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 9.5,
+      "ascentM": 680,
+      "typicalHours": "3-4",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 430 m over 4.8 km from Dvokriselnyi pidiomnyk \"Vershyna Karpat\" lift station to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Chorna Tysa",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%82%D0%B5%D0%BB_(%D0%B3%D0%BE%D1%80%D0%B0)"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/2259900144"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Dvokriselnyi pidiomnyk \"Vershyna Karpat\" lift station, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "UA-osm1757295846",
+    "name": "Chyvchyn",
+    "heightM": 1766,
+    "heightFt": 5794,
+    "prominenceM": 250,
+    "lat": 47.8646457,
+    "lon": 24.7102769,
+    "region": "Ukrainian Carpathians",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Chyvchyn is a 1,766 m peak in the Ukrainian Carpathians, with about 250 m of prominence. The nearest village to the start of its shortest mapped route is Hramotne.",
+    "normalRoute": {
+      "start": "The road end near Hramotne",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 17,
+      "ascentM": 710,
+      "typicalHours": "4.5-6",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 250 m over 8.7 km from the road end near Hramotne to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Hramotne",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%A7%D0%B8%D0%B2%D1%87%D0%B8%D0%BD"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1757295846"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Hramotne, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "UA-osm1022847408",
+    "name": "Hnatasia",
+    "heightM": 1766,
+    "heightFt": 5794,
+    "prominenceM": 228,
+    "lat": 47.7455365,
+    "lon": 24.8805413,
+    "region": "Ukrainian Carpathians",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 800 m are pathless, rough ground.",
+    "summary": "Hnatasia is a 1,766 m peak in the Ukrainian Carpathians, with about 228 m of prominence. The nearest village to the start of its shortest mapped route is Nyzhnii Yalovets.",
+    "normalRoute": {
+      "start": "The road end near Nyzhnii Yalovets",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 1.9,
+      "ascentM": 50,
+      "typicalHours": "0.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 50 m over 1 km from the road end near Nyzhnii Yalovets to the summit; the last 800 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Nyzhnii Yalovets",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%BD%D0%B0%D1%82%D0%B0%D1%81%D1%8F"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1022847408"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Nyzhnii Yalovets, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "UA-osm943552660",
+    "name": "Heryshaska",
+    "heightM": 1762,
+    "heightFt": 5781,
+    "prominenceM": 116,
+    "lat": 48.2737882,
+    "lon": 24.1621376,
+    "region": "Svydovets",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Heryshaska is a 1,762 m peak in the Svydovets, with about 116 m of prominence. The nearest village to the start of its shortest mapped route is Trostianets.",
+    "normalRoute": {
+      "start": "Dvokriselnyi pidiomnyk \"Vershyna Karpat\" lift station",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 15,
+      "ascentM": 810,
+      "typicalHours": "4.5-5.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 420 m over 7.6 km from Dvokriselnyi pidiomnyk \"Vershyna Karpat\" lift station to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Trostianets",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Heryshaska%20mountain"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/943552660"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Dvokriselnyi pidiomnyk \"Vershyna Karpat\" lift station, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "UA-osm3005389871",
+    "name": "Dovbushanka",
+    "heightM": 1754,
+    "heightFt": 5755,
+    "prominenceM": 678,
+    "lat": 48.4250168,
+    "lon": 24.3744701,
+    "region": "Gorgany",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 1,450 m are pathless, rough ground.",
+    "summary": "Dovbushanka is a 1,754 m peak in the Gorgany, with about 678 m of prominence. The nearest village to the start of its shortest mapped route is Polianytsia.",
+    "normalRoute": {
+      "start": "Nyzhnia stantsiia vytiahu №22 lift station",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 25,
+      "ascentM": 1800,
+      "typicalHours": "8-10.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 780 m over 12.4 km from Nyzhnia stantsiia vytiahu №22 lift station to the summit; the last 1,450 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Polianytsia",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%BE%D0%B2%D0%B1%D1%83%D1%88%D0%B0%D0%BD%D0%BA%D0%B0_(%D0%B3%D0%BE%D1%80%D0%B0)"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/3005389871"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Nyzhnia stantsiia vytiahu №22 lift station, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "UA-osm26862972",
+    "name": "Grofa",
+    "heightM": 1748,
+    "heightFt": 5735,
+    "prominenceM": 608,
+    "lat": 48.6203079,
+    "lon": 23.932408,
+    "region": "Gorgany",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Grofa is a 1,748 m peak in the Gorgany, with about 608 m of prominence. The nearest village to the start of its shortest mapped route is Osmoloda.",
+    "normalRoute": {
+      "start": "The road end near Osmoloda",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 8.6,
+      "ascentM": 910,
+      "typicalHours": "3-4",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 910 m over 4.3 km from the road end near Osmoloda to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Osmoloda",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%93%D1%80%D0%BE%D1%84%D0%B0"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/26862972"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Osmoloda, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "UA-osm1760691696",
+    "name": "Staiky",
+    "heightM": 1743,
+    "heightFt": 5719,
+    "prominenceM": 143,
+    "lat": 48.0542489,
+    "lon": 24.678972,
+    "region": "Chornohora",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Staiky is a 1,743 m peak in the Chornohora, with about 143 m of prominence. The nearest village to the start of its shortest mapped route is Dzembronia.",
+    "normalRoute": {
+      "start": "The road end near Dzembronia",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 14,
+      "ascentM": 1060,
+      "typicalHours": "4.5-6",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 900 m over 7.2 km from the road end near Dzembronia to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Dzembronia",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%A1%D1%82%D0%B0%D0%B9%D0%BA%D0%B8_(%D0%B3%D0%BE%D1%80%D0%B0)"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1760691696"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Dzembronia, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "UA-osm1762254087",
+    "name": "Popadia",
+    "heightM": 1740,
+    "heightFt": 5709,
+    "prominenceM": 308,
+    "lat": 48.5631962,
+    "lon": 23.9071259,
+    "region": "Gorgany",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Popadia is a 1,740 m peak in the Gorgany, with about 308 m of prominence. The nearest village to the start of its shortest mapped route is Osmoloda.",
+    "normalRoute": {
+      "start": "The road end near Osmoloda",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 7.8,
+      "ascentM": 720,
+      "typicalHours": "3-3.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 720 m over 3.9 km from the road end near Osmoloda to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Osmoloda",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BF%D0%B0%D0%B4%D1%8F"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1762254087"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Osmoloda, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "UA-osm1760843090",
+    "name": "Parenky",
+    "heightM": 1736,
+    "heightFt": 5696,
+    "prominenceM": 292,
+    "lat": 48.5987008,
+    "lon": 23.9110297,
+    "region": "Gorgany",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Parenky is a 1,736 m peak in the Gorgany, with about 292 m of prominence. The nearest village to the start of its shortest mapped route is Osmoloda.",
+    "normalRoute": {
+      "start": "The road end near Osmoloda",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 13,
+      "ascentM": 1160,
+      "typicalHours": "4.5-6",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 780 m over 6.6 km from the road end near Osmoloda to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Osmoloda",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D0%B5%D0%BD%D0%BA%D0%B8"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1760843090"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Osmoloda, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "UA-osm1761096954",
+    "name": "Vedmezhyk",
+    "heightM": 1736,
+    "heightFt": 5696,
+    "prominenceM": 108,
+    "lat": 48.4324861,
+    "lon": 24.3588375,
+    "region": "Gorgany",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "Vedmezhyk is a 1,736 m peak in the Gorgany, with about 108 m of prominence.",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Pathless, possibly loose or exposed ground",
+      "Afternoon thunderstorms in summer: start early"
+    ],
+    "nearestTown": "Bystrytsia",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%B5%D0%B4%D0%BC%D0%B5%D0%B6%D0%B8%D0%BA"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1761096954"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "UA-osm1761965354",
+    "name": "Berlebashka",
+    "heightM": 1734,
+    "heightFt": 5689,
+    "prominenceM": 185,
+    "lat": 47.9532697,
+    "lon": 24.3159382,
+    "region": "Chornohora",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Berlebashka is a 1,734 m peak in the Chornohora, with about 185 m of prominence. The nearest village to the start of its shortest mapped route is Kostylivka.",
+    "normalRoute": {
+      "start": "The road end near Kostylivka",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 22,
+      "ascentM": 1500,
+      "typicalHours": "7-9",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,280 m over 10.8 km from the road end near Kostylivka to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Kostylivka",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%B5%D1%80%D0%BB%D0%B5%D0%B1%D0%B0%D1%88%D0%BA%D0%B0"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1761965354"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Kostylivka, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "UA-osm1239733970",
+    "name": "Sheshul",
+    "heightM": 1728,
+    "heightFt": 5669,
+    "prominenceM": 149,
+    "lat": 48.1502492,
+    "lon": 24.3671177,
+    "region": "Chornohora",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Sheshul is a 1,728 m peak in the Chornohora, with about 149 m of prominence. The nearest village to the start of its shortest mapped route is Sitnyi.",
+    "normalRoute": {
+      "start": "The road end near Sitnyi",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 16,
+      "ascentM": 1190,
+      "typicalHours": "5-6.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,080 m over 7.9 km from the road end near Sitnyi to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Sitnyi",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%A8%D0%B5%D1%88%D1%83%D0%BB"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1239733970"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Sitnyi, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "UA-osm26862978",
+    "name": "Moloda",
+    "heightM": 1724,
+    "heightFt": 5656,
+    "prominenceM": 630,
+    "lat": 48.6564545,
+    "lon": 23.869828,
+    "region": "Gorgany",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Moloda is a 1,724 m peak in the Gorgany, with about 630 m of prominence. The nearest village to the start of its shortest mapped route is Svoboda.",
+    "normalRoute": {
+      "start": "The road end near Svoboda",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 9.5,
+      "ascentM": 810,
+      "typicalHours": "3-4",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 810 m over 4.7 km from the road end near Svoboda to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Svoboda",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%BE%D0%BB%D0%BE%D0%B4%D0%B0"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/26862978"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Svoboda, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "UA-osm1757287782",
+    "name": "Koman",
+    "heightM": 1723,
+    "heightFt": 5653,
+    "prominenceM": 129,
+    "lat": 47.7803801,
+    "lon": 24.8363138,
+    "region": "Ukrainian Carpathians",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "Koman is a 1,723 m peak in the Ukrainian Carpathians, with about 129 m of prominence.",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Pathless, possibly loose or exposed ground",
+      "Afternoon thunderstorms in summer: start early"
+    ],
+    "nearestTown": "Nyzhnii Yalovets",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD_(%D0%B3%D0%BE%D1%80%D0%B0)"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1757287782"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "UA-osm1761117529",
+    "name": "Chorna Klyva",
+    "heightM": 1719,
+    "heightFt": 5640,
+    "prominenceM": 206,
+    "lat": 48.3501656,
+    "lon": 24.2564699,
+    "region": "Svydovets",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Chorna Klyva is a 1,719 m peak in the Svydovets, with about 206 m of prominence. The nearest village to the start of its shortest mapped route is Chorna Tysa.",
+    "normalRoute": {
+      "start": "The road end near Chorna Tysa",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 12,
+      "ascentM": 840,
+      "typicalHours": "4-5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 820 m over 6.2 km from the road end near Chorna Tysa to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Chorna Tysa",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%A7%D0%BE%D1%80%D0%BD%D0%B0_%D0%9A%D0%BB%D0%B5%D0%B2%D0%B0"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1761117529"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Chorna Tysa, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "UA-osm26862985",
+    "name": "Strymba",
+    "heightM": 1719,
+    "heightFt": 5640,
+    "prominenceM": 544,
+    "lat": 48.4381252,
+    "lon": 23.8005815,
+    "region": "Gorgany",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Strymba is a 1,719 m peak in the Gorgany, with about 544 m of prominence. The nearest village to the start of its shortest mapped route is Nimetska Mokra.",
+    "normalRoute": {
+      "start": "O-070602, near Nimetska Mokra",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 10,
+      "ascentM": 840,
+      "typicalHours": "3.5-4.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 800 m over 5 km from O-070602, near Nimetska Mokra to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Nimetska Mokra",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%A1%D1%82%D1%80%D0%B8%D0%BC%D0%B1%D0%B0_(%D0%B3%D0%BE%D1%80%D0%B0)"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/26862985"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from O-070602, near Nimetska Mokra, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "UA-osm1762243357",
+    "name": "Nehrovets",
+    "heightM": 1709,
+    "heightFt": 5607,
+    "prominenceM": 503,
+    "lat": 48.4982875,
+    "lon": 23.7151667,
+    "region": "Gorgany",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Nehrovets is a 1,709 m peak in the Gorgany, with about 503 m of prominence. The nearest village to the start of its shortest mapped route is Synevyr.",
+    "normalRoute": {
+      "start": "The road end near Synevyr",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 9.2,
+      "ascentM": 460,
+      "typicalHours": "2.5-3.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 330 m over 4.6 km from the road end near Synevyr to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Synevyr",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B3%D1%80%D0%BE%D0%B2%D0%B5%D1%86%D1%8C_(%D0%B3%D0%BE%D1%80%D0%B0)"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1762243357"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Synevyr, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "UA-osm1761078904",
+    "name": "Tataruka",
+    "heightM": 1707,
+    "heightFt": 5600,
+    "prominenceM": 136,
+    "lat": 48.3015249,
+    "lon": 24.1442275,
+    "region": "Svydovets",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Tataruka is a 1,707 m peak in the Svydovets, with about 136 m of prominence. The nearest village to the start of its shortest mapped route is Klympushi.",
+    "normalRoute": {
+      "start": "Dvokriselnyi pidiomnyk \"Vershyna Karpat\" lift station",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 23,
+      "ascentM": 1150,
+      "typicalHours": "6.5-8.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 360 m over 11.3 km from Dvokriselnyi pidiomnyk \"Vershyna Karpat\" lift station to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Klympushi",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%A2%D0%B0%D1%82%D0%B0%D1%80%D1%83%D0%BA%D0%B0"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1761078904"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Dvokriselnyi pidiomnyk \"Vershyna Karpat\" lift station, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "UA-osm1761069859",
+    "name": "Unhariaska",
+    "heightM": 1707,
+    "heightFt": 5600,
+    "prominenceM": 111,
+    "lat": 48.2835651,
+    "lon": 24.1163462,
+    "region": "Svydovets",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Unhariaska is a 1,707 m peak in the Svydovets, with about 111 m of prominence. The nearest village to the start of its shortest mapped route is Trostianets.",
+    "normalRoute": {
+      "start": "The road end near Trostianets",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 21,
+      "ascentM": 1040,
+      "typicalHours": "6-8",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 360 m over 10.7 km from the road end near Trostianets to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Trostianets",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%A3%D0%BD%D0%B3%D0%B0%D1%80%D1%8F%D1%81%D0%BA%D0%B0"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1761069859"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Trostianets, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "UA-osm1761123936",
+    "name": "Durnia",
+    "heightM": 1705,
+    "heightFt": 5594,
+    "prominenceM": 128,
+    "lat": 48.389412,
+    "lon": 24.1484868,
+    "region": "Svydovets",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Durnia is a 1,705 m peak in the Svydovets, with about 128 m of prominence. The nearest village to the start of its shortest mapped route is Zhary.",
+    "normalRoute": {
+      "start": "The road end near Zhary",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 17,
+      "ascentM": 1050,
+      "typicalHours": "5-6.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 790 m over 8.4 km from the road end near Zhary to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Zhary",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%94%D1%83%D1%80%D0%BD%D1%8F"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1761123936"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Zhary, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "UA-osm943670018",
+    "name": "Stih",
+    "heightM": 1704,
+    "heightFt": 5591,
+    "prominenceM": 115,
+    "lat": 48.2508932,
+    "lon": 24.2241052,
+    "region": "Svydovets",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Stih is a 1,704 m peak in the Svydovets, with about 115 m of prominence. The nearest village to the start of its shortest mapped route is Chorna Tysa.",
+    "normalRoute": {
+      "start": "Dvokriselnyi pidiomnyk \"Vershyna Karpat\" lift station",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 2.7,
+      "ascentM": 390,
+      "typicalHours": "1-1.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 360 m over 1.4 km from Dvokriselnyi pidiomnyk \"Vershyna Karpat\" lift station to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Chorna Tysa",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%A1%D1%82%D1%96%D0%B3_(%D0%A1%D0%B2%D0%B8%D0%B4%D0%BE%D0%B2%D0%B5%D1%86%D1%8C)"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/943670018"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Dvokriselnyi pidiomnyk \"Vershyna Karpat\" lift station, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "UA-osm5630694035",
+    "name": "Petros Gorganskyi",
+    "heightM": 1702,
+    "heightFt": 5584,
+    "prominenceM": 251,
+    "lat": 48.5545642,
+    "lon": 23.9510794,
+    "region": "Gorgany",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Petros Gorganskyi is a 1,702 m peak in the Gorgany, with about 251 m of prominence. The nearest village to the start of its shortest mapped route is Osmoloda.",
+    "normalRoute": {
+      "start": "The road end near Osmoloda",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 11,
+      "ascentM": 820,
+      "typicalHours": "3.5-4.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 790 m over 5.6 km from the road end near Osmoloda to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Osmoloda",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D1%81_(%D0%93%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%B8)"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/5630694035"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Osmoloda, out and back",
+    "gearNeeded": [
+      "helmet"
+    ]
+  }
+]

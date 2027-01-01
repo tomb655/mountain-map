@@ -1,0 +1,95 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "sections": "Famous Moroccan Atlas peaks: standard routes from general guidebook knowledge"
+  },
+  "MA-osm87828608": {
+    "difficulty": "challenging",
+    "difficultyReason": "Long mule path then scree (T3) via the Toubkal refuge; a licensed guide is required for foreigners in the national park.",
+    "summary": "Toubkal is the highest mountain in North Africa, in the High Atlas south of Marrakech.",
+    "normalRoute": {
+      "start": "Imlil, via the Toubkal (Neltner) refuge",
+      "parking": "Imlil",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2 days (refuge night)",
+      "description": "From Imlil follow the mule path past the Sidi Chamharouch shrine to the Toubkal refuge (3,207 m). Next morning climb the south cirque's scree slopes to the summit tripod."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "April to October without snow; in winter crampons and an ice axe are needed.",
+    "hazards": [
+      "Altitude",
+      "Loose scree",
+      "Snow and ice from December to April"
+    ],
+    "nearestTown": "Imlil"
+  },
+  "MA-osm431222292": {
+    "difficulty": "moderate",
+    "difficultyReason": "Long trek (T2) up the Tessaout or Bou Goumez valleys; a broad ridge walk to the summit.",
+    "summary": "Ighil M'Goun is the second-highest massif in Morocco, a long ridge in the central High Atlas.",
+    "normalRoute": {
+      "start": "Tabant (Aït Bouguemez valley)",
+      "parking": "Tabant",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "3-4 days as a trek",
+      "description": "From the Aït Bouguemez valley trek to the Tarkeddit plateau camp, then climb to the long summit ridge of M'Goun."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "May to October.",
+    "hazards": [
+      "Remote trek",
+      "Cold nights at camp"
+    ],
+    "nearestTown": "Tabant"
+  },
+  "MA-osm2674786261": {
+    "difficulty": "challenging",
+    "difficultyReason": "Long ascent (T3) from Tattiouine over scree and karst; the highest peak of the eastern High Atlas.",
+    "summary": "Jbel Ayachi is the massive, long ridge of the eastern High Atlas above Midelt.",
+    "normalRoute": {
+      "start": "Tattiouine (near Midelt)",
+      "parking": "Tattiouine",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "10-12",
+      "description": "From Tattiouine climb the steep gully up to the summit ridge and follow it to the highest point."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "May to October.",
+    "hazards": [
+      "Long day",
+      "No water on the ridge"
+    ],
+    "nearestTown": "Midelt"
+  }
+}

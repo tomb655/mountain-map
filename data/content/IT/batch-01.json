@@ -1,0 +1,541 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "sections": "Famous Italian peaks (Alps, Dolomites, Apennines, Etna): standard routes from general guidebook knowledge"
+  },
+  "IT-osm281399025": {
+    "difficulty": "technical",
+    "difficultyReason": "Long glacier climb from the Italian side (Gonella or Aiguilles Grises route, PD/AD-), remote and serious; most climbers use the French routes.",
+    "summary": "Monte Bianco (Mont Blanc) is the highest mountain in the Alps, on the Italian-French border above Courmayeur.",
+    "normalRoute": {
+      "start": "Val Veny (Courmayeur), via the Rifugio Gonella",
+      "parking": "La Visaille, Val Veny",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2-3 days (hut night)",
+      "description": "From Val Veny climb to the Rifugio Gonella over the Miage glacier, then up the Dôme glacier to the Col des Aiguilles Grises and the Bosses ridge to the summit. Many Italian-side climbers take the Skyway to Punta Helbronner and cross to the French routes."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September, when the rifugi are staffed; book ahead. Conditions vary a lot from year to year.",
+    "hazards": [
+      "Crevassed, changeable glaciers",
+      "Altitude sickness above 4,000 m",
+      "Crevasses: rope up on all glacier ground",
+      "Afternoon thunderstorms: start very early"
+    ],
+    "nearestTown": "Courmayeur"
+  },
+  "IT-osm26863024": {
+    "difficulty": "technical",
+    "difficultyReason": "Serious mixed climb (AD) with serac danger on the Italian normal route from the Rifugio Boccalatte.",
+    "summary": "The Grandes Jorasses is a huge granite wall on the Italian-French border; its highest point, Pointe Walker, is reached from the Italian side by a serious glacier and rock route.",
+    "normalRoute": {
+      "start": "Planpincieux (Val Ferret), via the Rifugio Boccalatte",
+      "parking": "Planpincieux, Val Ferret",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2 days (hut night)",
+      "description": "From the Boccalatte hut climb the Planpincieux glacier and the Rocher du Reposoir, passing under seracs, to Pointe Whymper and Pointe Walker."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September, when the rifugi are staffed; book ahead. Conditions vary a lot from year to year.",
+    "hazards": [
+      "Serac fall on the approach",
+      "Long, sustained climbing at altitude",
+      "Crevasses: rope up on all glacier ground",
+      "Afternoon thunderstorms: start very early"
+    ],
+    "nearestTown": "Courmayeur"
+  },
+  "IT-osm26863010": {
+    "difficulty": "technical",
+    "difficultyReason": "Glacier climb (F+/PD-) with a short exposed rock step to the Madonnina statue on the summit.",
+    "summary": "Gran Paradiso is the highest mountain entirely in Italy, at the heart of Italy's oldest national park, and one of the most popular first 4,000 m summits.",
+    "normalRoute": {
+      "start": "Pont (Valsavarenche), via the Rifugio Vittorio Emanuele II or Rifugio Chabod",
+      "parking": "Pont, Valsavarenche",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2 days (hut night)",
+      "description": "From the Vittorio Emanuele hut climb moraine and the Gran Paradiso glacier to the summit ridge, then scramble the short exposed rock step to the Madonnina. Queues at the summit are common."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September, when the rifugi are staffed; book ahead. Conditions vary a lot from year to year.",
+    "hazards": [
+      "Exposed summit step with queues",
+      "Crevasses on the glacier",
+      "Crevasses: rope up on all glacier ground",
+      "Afternoon thunderstorms: start very early"
+    ],
+    "nearestTown": "Valsavarenche"
+  },
+  "IT-osm26863664": {
+    "difficulty": "technical",
+    "difficultyReason": "The Italian (Lion) ridge is a long, serious rock climb (AD+) with fixed ropes, from the Rifugio Carrel.",
+    "summary": "The Matterhorn (Cervino) is the famous pyramid on the Italian-Swiss border above Breuil-Cervinia and Zermatt.",
+    "normalRoute": {
+      "start": "Breuil-Cervinia, via the Rifugio Duca degli Abruzzi and Rifugio Carrel",
+      "parking": "Breuil-Cervinia",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2-3 days (hut nights)",
+      "description": "From Cervinia climb to the Carrel hut on the Lion ridge, then follow the ridge with fixed ropes and the Jordan ladder over the Pic Tyndall to the Italian summit. A guided climb for most."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September, when the rifugi are staffed; book ahead. Conditions vary a lot from year to year.",
+    "hazards": [
+      "Stonefall and very exposed rock",
+      "Fast weather changes on an isolated ridge",
+      "Crevasses: rope up on all glacier ground",
+      "Afternoon thunderstorms: start very early"
+    ],
+    "nearestTown": "Breuil-Cervinia"
+  },
+  "IT-osm307196932": {
+    "difficulty": "technical",
+    "difficultyReason": "High glacier climb (F/PD-) from the Gnifetti or Mantova huts; the Capanna Margherita on the summit is Europe's highest building.",
+    "summary": "Punta Gnifetti (Signalkuppe) is a summit of Monte Rosa on the Italian-Swiss border, crowned by the Capanna Regina Margherita hut and laboratory.",
+    "normalRoute": {
+      "start": "Alagna Valsesia or Gressoney (Punta Indren lifts), via the Rifugio Gnifetti",
+      "parking": "Alagna Valsesia or Staffal (Gressoney)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2 days (hut night)",
+      "description": "From the Punta Indren lift walk up to the Gnifetti hut, then climb the long Lys glacier past the Colle del Lys to the summit hut. Very high: acclimatise first."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September, when the rifugi are staffed; book ahead. Conditions vary a lot from year to year.",
+    "hazards": [
+      "Altitude sickness at 4,554 m",
+      "Crevasses and whiteouts on the upper glacier",
+      "Crevasses: rope up on all glacier ground",
+      "Afternoon thunderstorms: start very early"
+    ],
+    "nearestTown": "Alagna Valsesia"
+  },
+  "IT-osm26864004": {
+    "difficulty": "serious",
+    "difficultyReason": "Long, rough rock route (T5, II) from the Rifugio Quintino Sella, with loose gullies and old snow.",
+    "summary": "Monviso is the 'King of Stone', an isolated pyramid in the Cottian Alps visible from Turin; the Po rises at its foot.",
+    "normalRoute": {
+      "start": "Pian del Re (Crissolo), via the Rifugio Quintino Sella",
+      "parking": "Pian del Re",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2 days (hut night)",
+      "description": "From the Quintino Sella hut climb to the Passo delle Sagnette and the long rocky south face, following cairns and paint marks up gullies and ledges to the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September, when the rifugi are staffed; book ahead. Conditions vary a lot from year to year.",
+    "hazards": [
+      "Loose rock and stonefall",
+      "Route-finding in cloud",
+      "Old snow and ice in gullies early in summer"
+    ],
+    "nearestTown": "Crissolo",
+    "gearExtra": {
+      "summer": [
+        "Helmet; crampons early in the season"
+      ]
+    }
+  },
+  "IT-osm26864153": {
+    "difficulty": "technical",
+    "difficultyReason": "Glacier and rock climbing (PD, with II-III steps) on the Hintergrat or the normal route from the Payerhütte.",
+    "summary": "The Ortles (Ortler) is the highest peak of South Tyrol and of the Eastern Alps outside the Bernina, above Solda (Sulden).",
+    "normalRoute": {
+      "start": "Solda/Sulden, via the Payerhütte (Rifugio Payer)",
+      "parking": "Solda/Sulden or Trafoi",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2 days (hut night)",
+      "description": "From the Payerhütte follow the rocky ridge with fixed aids, then the upper glacier and snow slopes to the summit."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September, when the rifugi are staffed; book ahead. Conditions vary a lot from year to year.",
+    "hazards": [
+      "Exposed rock steps",
+      "Crevasses on the upper glacier",
+      "Crevasses: rope up on all glacier ground",
+      "Afternoon thunderstorms: start very early"
+    ],
+    "nearestTown": "Solda/Sulden"
+  },
+  "IT-osm26863823": {
+    "difficulty": "technical",
+    "difficultyReason": "Easy glacier climb (F) from the Rifugio Casati; a popular first big glacier summit.",
+    "summary": "Monte Cevedale is a broad glaciated peak in the Ortler group, above the Forni valley and Solda.",
+    "normalRoute": {
+      "start": "Rifugio Forni (Valfurva), via the Rifugio Pizzini and Casati",
+      "parking": "Rifugio Forni",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2 days (hut night), or a long day from the Pizzini",
+      "description": "From the Casati hut cross the glacier to the Cevedale's summit ridge."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September, when the rifugi are staffed; book ahead. Conditions vary a lot from year to year.",
+    "hazards": [
+      "Crevasses: rope up on all glacier ground",
+      "Afternoon thunderstorms: start very early"
+    ],
+    "nearestTown": "Bormio"
+  },
+  "IT-osm534251275": {
+    "difficulty": "serious",
+    "difficultyReason": "Glacier walk (crevasses) or the west ridge via ferrata (grade C) from the Passo Fedaia side; the highest peak of the Dolomites.",
+    "summary": "Punta Penia is the summit of the Marmolada, the 'Queen of the Dolomites', with the Dolomites' largest glacier on its north side.",
+    "normalRoute": {
+      "start": "Passo Fedaia, via the Pian dei Fiacconi or the Rifugio Contrin",
+      "parking": "Passo Fedaia",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-8",
+      "description": "The west-ridge ferrata climbs from the Forcella Marmolada to the summit. The glacier route from the Fedaia crosses the retreating, crevassed glacier, which partly collapsed in 2022."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Late June to September; via ferratas are often snowy until July. Afternoon thunderstorms are common.",
+    "hazards": [
+      "Glacier collapse risk in hot weather",
+      "Crevasses",
+      "Exposed ferrata"
+    ],
+    "nearestTown": "Canazei",
+    "gearExtra": {
+      "summer": [
+        "Via ferrata set (harness, lanyard with energy absorbers) and helmet",
+        "Crampons and ice axe for the glacier"
+      ]
+    }
+  },
+  "IT-osm2641912271": {
+    "difficulty": "serious",
+    "difficultyReason": "Long scrambling route (II) with old snow and glacier remnants; the 'King of the Dolomites'.",
+    "summary": "Antelao is the second-highest peak of the Dolomites, a massive pyramid above San Vito di Cadore.",
+    "normalRoute": {
+      "start": "San Vito di Cadore, via the Rifugio Galassi",
+      "parking": "San Vito di Cadore",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2 days (hut night)",
+      "description": "From the Galassi hut climb the Forcella Piccola and the long rocky slabs of the normal route, with snow patches, to the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Late June to September; via ferratas are often snowy until July. Afternoon thunderstorms are common.",
+    "hazards": [
+      "Slabs dangerous when wet or icy",
+      "Old snow"
+    ],
+    "nearestTown": "San Vito di Cadore",
+    "gearExtra": {
+      "summer": [
+        "Helmet"
+      ]
+    }
+  },
+  "IT-osm26863830": {
+    "difficulty": "serious",
+    "difficultyReason": "Via ferrata (Tissi or Alleghesi, grade C) or a long scrambling route; a huge north-west wall above Alleghe.",
+    "summary": "Monte Civetta is a great Dolomite wall above Alleghe, with one of the finest faces in the Alps.",
+    "normalRoute": {
+      "start": "Passo Staulanza or Palafavera, via the Rifugio Coldai",
+      "parking": "Palafavera",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "8-10",
+      "description": "From the Coldai hut follow the normal route (scrambling, II) or the Via Ferrata degli Alleghesi to the summit and the Torrani hut."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Late June to September; via ferratas are often snowy until July. Afternoon thunderstorms are common.",
+    "hazards": [
+      "Long and exposed",
+      "Storms on open rock"
+    ],
+    "nearestTown": "Alleghe",
+    "gearExtra": {
+      "summer": [
+        "Via ferrata set (harness, lanyard with energy absorbers) and helmet"
+      ]
+    }
+  },
+  "IT-osm26864932": {
+    "difficulty": "serious",
+    "difficultyReason": "Via ferrata Punta Anna and Giuseppe Olivieri (C-D), or the cable car to just below the summit.",
+    "summary": "Tofana di Mezzo is the highest of the three Tofana peaks above Cortina d'Ampezzo, reached by the Freccia nel Cielo cable car.",
+    "normalRoute": {
+      "start": "Cortina d'Ampezzo (Freccia nel Cielo cable car), or Rifugio Pomedes for the ferrata",
+      "parking": "Cortina d'Ampezzo",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "The cable car gets close; the ferrata takes 5-7",
+      "description": "The cable car reaches the Ra Valles and summit stations. On foot the Via Ferrata Punta Anna climbs from the Pomedes hut to the summit ridge."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Late June to September; via ferratas are often snowy until July. Afternoon thunderstorms are common.",
+    "hazards": [
+      "Exposed ferrata",
+      "Storms"
+    ],
+    "nearestTown": "Cortina d'Ampezzo",
+    "gearExtra": {
+      "summer": [
+        "Via ferrata set (harness, lanyard with energy absorbers) and helmet"
+      ]
+    }
+  },
+  "IT-osm26863925": {
+    "difficulty": "serious",
+    "difficultyReason": "Scrambling route (II) with the exposed 'Cengia di Ball' ledge from the Rifugio Venezia.",
+    "summary": "Monte Pelmo is a huge isolated Dolomite block between Cadore and Zoldo, nicknamed 'the Throne of God'.",
+    "normalRoute": {
+      "start": "Passo Staulanza, via the Rifugio Venezia",
+      "parking": "Passo Staulanza",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "7-9",
+      "description": "From the Rifugio Venezia traverse the exposed Cengia di Ball ledge and climb scree and rock steps to the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Late June to September; via ferratas are often snowy until July. Afternoon thunderstorms are common.",
+    "hazards": [
+      "Exposed ledge",
+      "Loose rock"
+    ],
+    "nearestTown": "Zoldo Alto",
+    "gearExtra": {
+      "summer": [
+        "Helmet"
+      ]
+    }
+  },
+  "IT-osm307292232": {
+    "difficulty": "challenging",
+    "difficultyReason": "Marked path (T3) from the Sass Pordoi cable car, with a short cable-protected step.",
+    "summary": "Piz Boè is the highest summit of the Sella group in the Dolomites, with a hut on top; one of the easiest 3,000 m summits in the Dolomites.",
+    "normalRoute": {
+      "start": "Passo Pordoi (Sass Pordoi cable car)",
+      "parking": "Passo Pordoi",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2-3 from the top station",
+      "description": "From the Sass Pordoi top station walk across the Sella plateau past the Rifugio Forcella Pordoi to the summit hut (Capanna Fassa)."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Late June to September; via ferratas are often snowy until July. Afternoon thunderstorms are common.",
+    "hazards": [
+      "Storms on an open plateau",
+      "Old snow into July"
+    ],
+    "nearestTown": "Canazei"
+  },
+  "IT-osm9922548051": {
+    "difficulty": "challenging",
+    "difficultyReason": "Marked path (T3) with an easy scramble from Campo Imperatore; the highest peak of the Apennines.",
+    "summary": "Corno Grande is the highest peak of the Apennines, in the Gran Sasso massif of Abruzzo.",
+    "normalRoute": {
+      "start": "Campo Imperatore (cable car from Fonte Cerreto)",
+      "parking": "Campo Imperatore",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-6",
+      "description": "From Campo Imperatore follow the marked path past the Sella di Monte Aquila and up the 'via normale' scramble to the western summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October.",
+    "hazards": [
+      "Steep scree",
+      "Storms"
+    ],
+    "nearestTown": "L'Aquila"
+  },
+  "IT-osm26864284": {
+    "difficulty": "technical",
+    "difficultyReason": "Glacier and a long exposed ridge (PD+) from the Rifugio Marco e Rosa on the Italian side.",
+    "summary": "Pizzo Bernina is the highest peak of the Eastern Alps and the only 4,000 m summit east of the Pennine Alps, on the Italian-Swiss border.",
+    "normalRoute": {
+      "start": "Diavolezza or Chiareggio, via the Rifugio Marco e Rosa",
+      "parking": "Campo Moro (Valmalenco) or Diavolezza",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2-3 days (hut night)",
+      "description": "From the Marco e Rosa hut climb the exposed Spallagrat ridge of rock and snow to the summit."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September, when the rifugi are staffed; book ahead. Conditions vary a lot from year to year.",
+    "hazards": [
+      "Exposed ridge",
+      "Crevasses",
+      "Crevasses: rope up on all glacier ground",
+      "Afternoon thunderstorms: start very early"
+    ],
+    "nearestTown": "Chiesa in Valmalenco"
+  },
+  "IT-osm387417030": {
+    "difficulty": "technical",
+    "difficultyReason": "Glacier crossing (Pian di Neve, F) and a rocky summit ridge from the Rifugio ai Caduti dell'Adamello.",
+    "summary": "Monte Adamello rises above the largest glacier in Italy, the Pian di Neve, between Lombardy and Trentino.",
+    "normalRoute": {
+      "start": "Val Genova or Val Camonica, via the Rifugio ai Caduti dell'Adamello",
+      "parking": "Malga Bedole (Val Genova)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2-3 days (hut night)",
+      "description": "From the Caduti hut cross the flat Pian di Neve glacier and scramble the rocky summit ridge."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September, when the rifugi are staffed; book ahead. Conditions vary a lot from year to year.",
+    "hazards": [
+      "Crevasses: rope up on all glacier ground",
+      "Afternoon thunderstorms: start very early"
+    ],
+    "nearestTown": "Pinzolo"
+  },
+  "IT-osm26862712": {
+    "difficulty": "serious",
+    "difficultyReason": "Scrambling (II) and a steep, often icy couloir from the Rifugio Pedrotti; the highest peak of the Brenta Dolomites.",
+    "summary": "Cima Tosa is the highest summit of the Brenta Dolomites, above Madonna di Campiglio.",
+    "normalRoute": {
+      "start": "Madonna di Campiglio, via the Rifugio Brentei and Rifugio Pedrotti",
+      "parking": "Vallesinella",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2 days (hut night)",
+      "description": "From the Pedrotti hut climb the normal route chimneys (II) and the upper snow slope to the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Late June to September; via ferratas are often snowy until July. Afternoon thunderstorms are common.",
+    "hazards": [
+      "Icy couloir",
+      "Loose rock"
+    ],
+    "nearestTown": "Madonna di Campiglio",
+    "gearExtra": {
+      "summer": [
+        "Helmet; crampons early in summer"
+      ]
+    }
+  },
+  "IT-osm58999222": {
+    "difficulty": "serious",
+    "difficultyReason": "Active volcano: above about 2,900 m the summit craters may only be visited with an authorised volcano guide, and access closes during eruptions.",
+    "summary": "Etna is Europe's highest and most active volcano, above Catania in Sicily. Its height changes with eruptions, and its summit craters are often off limits.",
+    "normalRoute": {
+      "start": "Rifugio Sapienza (south side), with the Funivia dell'Etna cable car to about 2,500 m",
+      "parking": "Rifugio Sapienza",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-7 from the cable car with a guide",
+      "description": "From the Rifugio Sapienza take the cable car and the 4x4 buses to about 2,900 m, then walk with an authorised guide to the summit craters when the authorities allow it. Check the current access ordinance (Protezione Civile and the Parco dell'Etna) before going."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "May to October. Winter brings snow; eruptions can close the summit at any time.",
+    "hazards": [
+      "Volcanic gases, ash and sudden explosions near the craters",
+      "Access restrictions: follow the current ordinance",
+      "Cold wind and fog at altitude; strong sun on black lava"
+    ],
+    "nearestTown": "Nicolosi"
+  }
+}

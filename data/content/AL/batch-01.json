@@ -1,0 +1,87 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "sections": "Famous Albanian peaks: standard routes from general guidebook knowledge"
+  },
+  "AL-osm2590602216": {
+    "difficulty": "challenging",
+    "difficultyReason": "Long, steep trail (T3) from Radomirë; Albania's highest mountain, on the North Macedonian border.",
+    "summary": "Korab (Maja e Korabit) is the highest mountain of Albania and North Macedonia, on the border between them.",
+    "normalRoute": {
+      "start": "Radomirë (Dibër), or from Macedonia via Strezimir",
+      "parking": "Radomirë",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "9-10",
+      "description": "From the village of Radomirë climb a long, steep trail through pastures to the main ridge and the summit. The Macedonian approach from Strezimir is also popular."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September.",
+    "hazards": [
+      "Long day with big height gain",
+      "Border area: carry ID",
+      "Storms"
+    ],
+    "nearestTown": "Peshkopi"
+  },
+  "AL-osm26863594": {
+    "difficulty": "challenging",
+    "difficultyReason": "Marked trail (T3) from Valbona or Theth via the Peja pass; the highest peak of the Albanian Alps.",
+    "summary": "Maja e Jezercës is the highest peak of the Accursed Mountains (Albanian Alps), rising between the Valbona and Theth valleys.",
+    "normalRoute": {
+      "start": "Valbona or Theth, via the Valbona pass",
+      "parking": "Valbona",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2 days, or a very long day",
+      "description": "From the Valbona-Theth path climb towards the Jezerca cirque and up the steep summit slopes. Routes are faint in places and snow lingers into July."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "July to September.",
+    "hazards": [
+      "Faint paths",
+      "Old snow",
+      "Remote: rescue is limited"
+    ],
+    "nearestTown": "Valbona"
+  },
+  "AL-osm2365600489": {
+    "difficulty": "moderate",
+    "difficultyReason": "Long trail or 4x4 track (T2) from Berat; a sacred mountain with a Bektashi shrine near the summit.",
+    "summary": "Mount Tomorr is the sacred mountain above Berat, with a Bektashi shrine visited by pilgrims each August.",
+    "normalRoute": {
+      "start": "Berat, or Gjerbës by 4x4 track",
+      "parking": "Gjerbës",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-7",
+      "description": "From the end of the 4x4 track climb the open ridge past the shrine to the summit."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "May to October; busy during the August pilgrimage.",
+    "hazards": [
+      "Heat and no water",
+      "Rough access roads"
+    ],
+    "nearestTown": "Berat"
+  }
+}

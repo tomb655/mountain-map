@@ -1,0 +1,2549 @@
+{
+  "_meta": {
+    "generated": "2027-01-01",
+    "method": "Cheapest route on OpenStreetMap paths (weighted for SAC grade) from the summit to the nearest road open to cars, lift station or railway station; out and back. Ascent from Copernicus DEM GLO-90 with the surveyed summit height.",
+    "attribution": "© OpenStreetMap contributors (ODbL); Copernicus DEM GLO-90 (© DLR, Airbus; EU/ESA)"
+  },
+  "AM-osm2264359074": {
+    "status": "ok",
+    "oneWayKm": 7.84,
+    "distanceKm": 15.7,
+    "ascentM": 1571,
+    "startElevationM": 3190,
+    "start": {
+      "kind": "road",
+      "name": "Քարի լիճ ճանապարհ",
+      "parking": "",
+      "lat": 40.47292,
+      "lon": 44.18359
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Գեղաձոր",
+      "place": "village",
+      "km": 17.9
+    }
+  },
+  "AM-osm2478953684": {
+    "status": "ok",
+    "oneWayKm": 5.34,
+    "distanceKm": 10.7,
+    "ascentM": 836,
+    "startElevationM": 3190,
+    "start": {
+      "kind": "road",
+      "name": "Քարի լիճ ճանապարհ",
+      "parking": "",
+      "lat": 40.47292,
+      "lon": 44.18359
+    },
+    "offPathM": 5,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Գեղաձոր",
+      "place": "village",
+      "km": 17.9
+    }
+  },
+  "AM-osm1362023747": {
+    "status": "ok",
+    "oneWayKm": 7.86,
+    "distanceKm": 15.7,
+    "ascentM": 1393,
+    "startElevationM": 3190,
+    "start": {
+      "kind": "road",
+      "name": "Քարի լիճ ճանապարհ",
+      "parking": "",
+      "lat": 40.47292,
+      "lon": 44.18359
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Արագած",
+      "place": "village",
+      "km": 14.8
+    }
+  },
+  "AM-osm1894382733": {
+    "status": "ok",
+    "oneWayKm": 2.39,
+    "distanceKm": 4.8,
+    "ascentM": 652,
+    "startElevationM": 3396,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.14404,
+      "lon": 46.00641
+    },
+    "offPathM": 1421,
+    "gapsM": 171,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Քաջարանց",
+      "place": "village",
+      "km": 10.5
+    }
+  },
+  "AM-osm3965491857": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Քաջարանց",
+      "place": "village",
+      "km": 10.5
+    }
+  },
+  "AM-osm3729806715": {
+    "status": "ok",
+    "oneWayKm": 9.95,
+    "distanceKm": 19.9,
+    "ascentM": 1513,
+    "startElevationM": 2359,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.16604,
+      "lon": 46.08825
+    },
+    "offPathM": 167,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Քաջարանց",
+      "place": "village",
+      "km": 3.4
+    }
+  },
+  "AM-osm3729818552": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Քաջարանց",
+      "place": "village",
+      "km": 10.7
+    }
+  },
+  "AM-osm3729819240": {
+    "status": "ok",
+    "oneWayKm": 11.82,
+    "distanceKm": 23.6,
+    "ascentM": 1477,
+    "startElevationM": 2670,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 38.99178,
+      "lon": 46.10089
+    },
+    "offPathM": 86,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Վահրավար",
+      "place": "village",
+      "km": 7.9
+    }
+  },
+  "AM-osm1247758356": {
+    "status": "ok",
+    "oneWayKm": 13.09,
+    "distanceKm": 26.2,
+    "ascentM": 1021,
+    "startElevationM": 2740,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.16808,
+      "lon": 44.89918
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Սևաբերդ",
+      "place": "village",
+      "km": 14.4
+    }
+  },
+  "AM-osm2007331980": {
+    "status": "ok",
+    "oneWayKm": 11.49,
+    "distanceKm": 23,
+    "ascentM": 971,
+    "startElevationM": 2540,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.23593,
+      "lon": 44.83418
+    },
+    "offPathM": 591,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Սևաբերդ",
+      "place": "village",
+      "km": 5.1
+    }
+  },
+  "AM-osm2970564367": {
+    "status": "ok",
+    "oneWayKm": 12.46,
+    "distanceKm": 24.9,
+    "ascentM": 965,
+    "startElevationM": 2540,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.23593,
+      "lon": 44.83418
+    },
+    "offPathM": 612,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Սևաբերդ",
+      "place": "village",
+      "km": 5.1
+    }
+  },
+  "AM-osm2007331089": {
+    "status": "ok",
+    "oneWayKm": 12.47,
+    "distanceKm": 24.9,
+    "ascentM": 1192,
+    "startElevationM": 2170,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.3052,
+      "lon": 45.05598
+    },
+    "offPathM": 397,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ծաղկաշեն",
+      "place": "village",
+      "km": 0.3
+    }
+  },
+  "AM-osm2467677986": {
+    "status": "ok",
+    "oneWayKm": 10.54,
+    "distanceKm": 21.1,
+    "ascentM": 1173,
+    "startElevationM": 2937,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.67234,
+      "lon": 46.12637
+    },
+    "offPathM": 1101,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Սպանդարյան",
+      "place": "village",
+      "km": 19.7
+    }
+  },
+  "AM-osm1883835876": {
+    "status": "ok",
+    "oneWayKm": 7.11,
+    "distanceKm": 14.2,
+    "ascentM": 992,
+    "startElevationM": 2937,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.67234,
+      "lon": 46.12637
+    },
+    "offPathM": 846,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Իշխանասար",
+      "place": "village",
+      "km": 13.7
+    }
+  },
+  "AM-osm3015786287": {
+    "status": "ok",
+    "oneWayKm": 10.93,
+    "distanceKm": 21.9,
+    "ascentM": 656,
+    "startElevationM": 3133,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.72726,
+      "lon": 46.0537
+    },
+    "offPathM": 556,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Սպանդարյան",
+      "place": "village",
+      "km": 17.2
+    }
+  },
+  "AM-osm7966248132": {
+    "status": "ok",
+    "oneWayKm": 15.04,
+    "distanceKm": 30.1,
+    "ascentM": 1954,
+    "startElevationM": 2120,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.2569,
+      "lon": 46.06045
+    },
+    "offPathM": 205,
+    "gapsM": 214,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Աջաբաջ",
+      "place": "village",
+      "km": 2
+    }
+  },
+  "AM-osm2462184031": {
+    "status": "ok",
+    "oneWayKm": 11.18,
+    "distanceKm": 22.4,
+    "ascentM": 954,
+    "startElevationM": 2735,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.14109,
+      "lon": 44.90973
+    },
+    "offPathM": 888,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Գեղարքունիք",
+      "place": "village",
+      "km": 23.3
+    }
+  },
+  "AM-osm1247770922": {
+    "status": "ok",
+    "oneWayKm": 6.35,
+    "distanceKm": 12.7,
+    "ascentM": 594,
+    "startElevationM": 2889,
+    "start": {
+      "kind": "road",
+      "name": "Արտաշատ-Ծակքար մայրուղի",
+      "parking": "",
+      "lat": 40.07171,
+      "lon": 45.00572
+    },
+    "offPathM": 525,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ծովասար",
+      "place": "village",
+      "km": 17.4
+    }
+  },
+  "AM-osm1376550588": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Նորավան",
+      "place": "village",
+      "km": 10
+    }
+  },
+  "AM-osm2235511313": {
+    "status": "ok",
+    "oneWayKm": 3.45,
+    "distanceKm": 6.9,
+    "ascentM": 601,
+    "startElevationM": 3003,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.99177,
+      "lon": 45.52392
+    },
+    "offPathM": 620,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Գետիկվանք",
+      "place": "village",
+      "km": 7.3
+    }
+  },
+  "AM-osm2235678315": {
+    "status": "ok",
+    "oneWayKm": 7.95,
+    "distanceKm": 15.9,
+    "ascentM": 982,
+    "startElevationM": 2711,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.99921,
+      "lon": 45.3676
+    },
+    "offPathM": 786,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Հորբատեղ",
+      "place": "village",
+      "km": 11.8
+    }
+  },
+  "AM-osm2235680153": {
+    "status": "ok",
+    "oneWayKm": 4.81,
+    "distanceKm": 9.6,
+    "ascentM": 611,
+    "startElevationM": 3046,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.98941,
+      "lon": 45.5129
+    },
+    "offPathM": 590,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Գետիկվանք",
+      "place": "village",
+      "km": 7
+    }
+  },
+  "AM-osm2235679416": {
+    "status": "ok",
+    "oneWayKm": 1.91,
+    "distanceKm": 3.8,
+    "ascentM": 483,
+    "startElevationM": 2244,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.926,
+      "lon": 45.46935
+    },
+    "offPathM": 597,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Սևաժայռ",
+      "place": "village",
+      "km": 1.6
+    }
+  },
+  "AM-osm2235511312": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ախպրաձոր",
+      "place": "village",
+      "km": 10.4
+    }
+  },
+  "AM-osm2467677980": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Ջերմուկ",
+      "place": "town",
+      "km": 12.4
+    }
+  },
+  "AM-osm11869008064": {
+    "status": "ok",
+    "oneWayKm": 10.3,
+    "distanceKm": 20.6,
+    "ascentM": 1082,
+    "startElevationM": 2345,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.07612,
+      "lon": 45.84275
+    },
+    "offPathM": 509,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Վերին Շորժա",
+      "place": "village",
+      "km": 1.1
+    }
+  },
+  "AM-osm2011624921": {
+    "status": "ok",
+    "oneWayKm": 5.05,
+    "distanceKm": 10.1,
+    "ascentM": 791,
+    "startElevationM": 3002,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.32229,
+      "lon": 46.14106
+    },
+    "offPathM": 214,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Կիցք",
+      "place": "village",
+      "km": 4.6
+    }
+  },
+  "AM-osm2467325832": {
+    "status": "ok",
+    "oneWayKm": 6.16,
+    "distanceKm": 12.3,
+    "ascentM": 958,
+    "startElevationM": 1814,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.36205,
+      "lon": 46.21292
+    },
+    "offPathM": 588,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Սվարանց",
+      "place": "village",
+      "km": 0.7
+    }
+  },
+  "AM-osm8218748285": {
+    "status": "ok",
+    "oneWayKm": 13.93,
+    "distanceKm": 27.9,
+    "ascentM": 1176,
+    "startElevationM": 2329,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.93709,
+      "lon": 45.51347
+    },
+    "offPathM": 1109,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Գետիկվանք",
+      "place": "village",
+      "km": 1.2
+    }
+  },
+  "AM-osm7966248133": {
+    "status": "ok",
+    "oneWayKm": 12.42,
+    "distanceKm": 24.8,
+    "ascentM": 1632,
+    "startElevationM": 1935,
+    "start": {
+      "kind": "road",
+      "name": "Հ-45",
+      "parking": "",
+      "lat": 39.36438,
+      "lon": 45.98827
+    },
+    "offPathM": 426,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ցղունի",
+      "place": "village",
+      "km": 0.1
+    }
+  },
+  "AM-osm2468446492": {
+    "status": "ok",
+    "oneWayKm": 9,
+    "distanceKm": 18,
+    "ascentM": 1215,
+    "startElevationM": 2150,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.25741,
+      "lon": 46.05847
+    },
+    "offPathM": 869,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Աջաբաջ",
+      "place": "village",
+      "km": 2.2
+    }
+  },
+  "AM-osm2467325846": {
+    "status": "ok",
+    "oneWayKm": 7.61,
+    "distanceKm": 15.2,
+    "ascentM": 1284,
+    "startElevationM": 1923,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.39468,
+      "lon": 46.11243
+    },
+    "offPathM": 438,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Լոր",
+      "place": "village",
+      "km": 2.3
+    }
+  },
+  "AM-osm3965493717": {
+    "status": "ok",
+    "oneWayKm": 7.22,
+    "distanceKm": 14.4,
+    "ascentM": 1342,
+    "startElevationM": 2332,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.24167,
+      "lon": 46.07225
+    },
+    "offPathM": 421,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Աջաբաջ",
+      "place": "village",
+      "km": 1.5
+    }
+  },
+  "AM-osm4728157302": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Աջաբաջ",
+      "place": "village",
+      "km": 7.7
+    }
+  },
+  "AM-osm2007331091": {
+    "status": "ok",
+    "oneWayKm": 9.19,
+    "distanceKm": 18.4,
+    "ascentM": 1252,
+    "startElevationM": 2067,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.27509,
+      "lon": 44.80548
+    },
+    "offPathM": 526,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Սևաբերդ",
+      "place": "village",
+      "km": 0.3
+    }
+  },
+  "AM-osm7967092094": {
+    "status": "ok",
+    "oneWayKm": 10.08,
+    "distanceKm": 20.2,
+    "ascentM": 1211,
+    "startElevationM": 2515,
+    "start": {
+      "kind": "road",
+      "name": "Տ-4-81",
+      "parking": "",
+      "lat": 40.29815,
+      "lon": 45.83963
+    },
+    "offPathM": 119,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Կուտական",
+      "place": "village",
+      "km": 3.4
+    }
+  },
+  "AM-osm2007331984": {
+    "status": "ok",
+    "oneWayKm": 12.05,
+    "distanceKm": 24.1,
+    "ascentM": 1166,
+    "startElevationM": 2093,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.27761,
+      "lon": 44.80295
+    },
+    "offPathM": 442,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Սևաբերդ",
+      "place": "village",
+      "km": 0.4
+    }
+  },
+  "AM-osm2008400010": {
+    "status": "ok",
+    "oneWayKm": 14.95,
+    "distanceKm": 29.9,
+    "ascentM": 1186,
+    "startElevationM": 2093,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.27761,
+      "lon": 44.80295
+    },
+    "offPathM": 907,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Սևաբերդ",
+      "place": "village",
+      "km": 0.4
+    }
+  },
+  "AM-osm2008399993": {
+    "status": "ok",
+    "oneWayKm": 18.05,
+    "distanceKm": 36.1,
+    "ascentM": 1116,
+    "startElevationM": 1988,
+    "start": {
+      "kind": "road",
+      "name": "Տ-6-43",
+      "parking": "",
+      "lat": 40.46075,
+      "lon": 44.80371
+    },
+    "offPathM": 744,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ծովազարդ",
+      "place": "village",
+      "km": 20.6
+    }
+  },
+  "AM-osm2926679307": {
+    "status": "ok",
+    "oneWayKm": 5.45,
+    "distanceKm": 10.9,
+    "ascentM": 1224,
+    "startElevationM": 2170,
+    "start": {
+      "kind": "road",
+      "name": "Տ-8-30",
+      "parking": "",
+      "lat": 39.06482,
+      "lon": 46.27464
+    },
+    "offPathM": 1120,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Շիշկերտ",
+      "place": "village",
+      "km": 6.5
+    }
+  },
+  "AM-osm2468446499": {
+    "status": "ok",
+    "oneWayKm": 6.4,
+    "distanceKm": 12.8,
+    "ascentM": 1042,
+    "startElevationM": 2170,
+    "start": {
+      "kind": "road",
+      "name": "Տ-8-30",
+      "parking": "",
+      "lat": 39.06482,
+      "lon": 46.27464
+    },
+    "offPathM": 403,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Շիշկերտ",
+      "place": "village",
+      "km": 6.5
+    }
+  },
+  "AM-osm2467325839": {
+    "status": "ok",
+    "oneWayKm": 7.28,
+    "distanceKm": 14.6,
+    "ascentM": 850,
+    "startElevationM": 2511,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.61261,
+      "lon": 46.27314
+    },
+    "offPathM": 1257,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Խոզնավար",
+      "place": "village",
+      "km": 7.2
+    }
+  },
+  "AM-osm2467636080": {
+    "status": "ok",
+    "oneWayKm": 12.22,
+    "distanceKm": 24.4,
+    "ascentM": 1068,
+    "startElevationM": 2185,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.83264,
+      "lon": 45.66189
+    },
+    "offPathM": 1087,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ջերմուկ",
+      "place": "town",
+      "km": 1.1
+    }
+  },
+  "AM-osm1365544734": {
+    "status": "ok",
+    "oneWayKm": 5.7,
+    "distanceKm": 11.4,
+    "ascentM": 1300,
+    "startElevationM": 2036,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.14256,
+      "lon": 46.36824
+    },
+    "offPathM": 5,
+    "gapsM": 0,
+    "maxSac": 6,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Գեղանուշ",
+      "place": "village",
+      "km": 5.5
+    }
+  },
+  "AM-osm2468446500": {
+    "status": "ok",
+    "oneWayKm": 6.81,
+    "distanceKm": 13.6,
+    "ascentM": 1580,
+    "startElevationM": 1434,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.18188,
+      "lon": 46.3637
+    },
+    "offPathM": 207,
+    "gapsM": 180,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Գոմարան",
+      "place": "village",
+      "km": 4.2
+    }
+  },
+  "AM-osm7966248136": {
+    "status": "ok",
+    "oneWayKm": 0.12,
+    "distanceKm": 0.2,
+    "ascentM": 216,
+    "startElevationM": 2988,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.39244,
+      "lon": 45.79227
+    },
+    "offPathM": 122,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Արևիս",
+      "place": "village",
+      "km": 9.4
+    }
+  },
+  "AM-osm5261765543": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Սարագյուղ",
+      "place": "village",
+      "km": 10.2
+    }
+  },
+  "AM-osm7806822511": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Հարթաշեն",
+      "place": "village",
+      "km": 11.3
+    }
+  },
+  "AM-osm2467325837": {
+    "status": "ok",
+    "oneWayKm": 1.7,
+    "distanceKm": 3.4,
+    "ascentM": 361,
+    "startElevationM": 2823,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.66161,
+      "lon": 46.13941
+    },
+    "offPathM": 631,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Իշխանասար",
+      "place": "village",
+      "km": 13.4
+    }
+  },
+  "AM-osm7966248138": {
+    "status": "ok",
+    "oneWayKm": 1.31,
+    "distanceKm": 2.6,
+    "ascentM": 374,
+    "startElevationM": 2787,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.45377,
+      "lon": 45.82627
+    },
+    "offPathM": 1313,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Սալվարդ",
+      "place": "village",
+      "km": 8.3
+    }
+  },
+  "AM-osm4727834406": {
+    "status": "ok",
+    "oneWayKm": 0.2,
+    "distanceKm": 0.4,
+    "ascentM": 31,
+    "startElevationM": 3116,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 38.95291,
+      "lon": 46.11142
+    },
+    "offPathM": 199,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Վահրավար",
+      "place": "village",
+      "km": 5.5
+    }
+  },
+  "AM-osm2750845729": {
+    "status": "ok",
+    "oneWayKm": 0.17,
+    "distanceKm": 0.3,
+    "ascentM": 44,
+    "startElevationM": 3076,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.55852,
+      "lon": 45.56848
+    },
+    "offPathM": 167,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Սերս",
+      "place": "village",
+      "km": 7.5
+    }
+  },
+  "AM-osm2837827261": {
+    "status": "ok",
+    "oneWayKm": 2.42,
+    "distanceKm": 4.8,
+    "ascentM": 421,
+    "startElevationM": 2495,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.53671,
+      "lon": 45.52267
+    },
+    "offPathM": 232,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Բարձրունի",
+      "place": "village",
+      "km": 4
+    }
+  },
+  "AM-osm4077646963": {
+    "status": "ok",
+    "oneWayKm": 11.16,
+    "distanceKm": 22.3,
+    "ascentM": 991,
+    "startElevationM": 2185,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.6716,
+      "lon": 45.74443
+    },
+    "offPathM": 55,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Գորայք",
+      "place": "village",
+      "km": 1.8
+    }
+  },
+  "AM-osm1993451226": {
+    "status": "ok",
+    "oneWayKm": 7.93,
+    "distanceKm": 15.9,
+    "ascentM": 804,
+    "startElevationM": 2297,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.65288,
+      "lon": 44.62929
+    },
+    "offPathM": 502,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Մեղրաձոր",
+      "place": "village",
+      "km": 5.4
+    }
+  },
+  "AM-osm2008248337": {
+    "status": "ok",
+    "oneWayKm": 8.3,
+    "distanceKm": 16.6,
+    "ascentM": 1028,
+    "startElevationM": 2216,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.64621,
+      "lon": 44.64601
+    },
+    "offPathM": 283,
+    "gapsM": 237,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Մեղրաձոր",
+      "place": "village",
+      "km": 4.3
+    }
+  },
+  "AM-osm4755213832": {
+    "status": "ok",
+    "oneWayKm": 8.15,
+    "distanceKm": 16.3,
+    "ascentM": 892,
+    "startElevationM": 1927,
+    "start": {
+      "kind": "road",
+      "name": "Մեղրաձոր-Մարգահովիտ մայրուղի",
+      "parking": "",
+      "lat": 40.63829,
+      "lon": 44.67006
+    },
+    "offPathM": 217,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Մեղրաձոր",
+      "place": "village",
+      "km": 3.6
+    }
+  },
+  "AM-osm4077646973": {
+    "status": "ok",
+    "oneWayKm": 0.09,
+    "distanceKm": 0.2,
+    "ascentM": 12,
+    "startElevationM": 3086,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.58341,
+      "lon": 45.78028
+    },
+    "offPathM": 90,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Գորայք",
+      "place": "village",
+      "km": 11.1
+    }
+  },
+  "AM-osm14319228401": {
+    "status": "ok",
+    "oneWayKm": 2.11,
+    "distanceKm": 4.2,
+    "ascentM": 215,
+    "startElevationM": 2889,
+    "start": {
+      "kind": "road",
+      "name": "Արտաշատ-Ծակքար մայրուղի",
+      "parking": "",
+      "lat": 40.07171,
+      "lon": 45.00572
+    },
+    "offPathM": 41,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ծովասար",
+      "place": "village",
+      "km": 17.4
+    }
+  },
+  "AM-osm1989707810": {
+    "status": "ok",
+    "oneWayKm": 4.52,
+    "distanceKm": 9,
+    "ascentM": 743,
+    "startElevationM": 2499,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.6959,
+      "lon": 44.48775
+    },
+    "offPathM": 25,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Հանքավան",
+      "place": "village",
+      "km": 6.8
+    }
+  },
+  "AM-osm4754918100": {
+    "status": "ok",
+    "oneWayKm": 6.27,
+    "distanceKm": 12.5,
+    "ascentM": 772,
+    "startElevationM": 1847,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.76737,
+      "lon": 44.39537
+    },
+    "offPathM": 1,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Լեռնաջուր",
+      "place": "village",
+      "km": 1
+    }
+  },
+  "AM-osm7967092097": {
+    "status": "ok",
+    "oneWayKm": 10.51,
+    "distanceKm": 21,
+    "ascentM": 1325,
+    "startElevationM": 2007,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.34023,
+      "lon": 45.60391
+    },
+    "offPathM": 1258,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Արեգունի",
+      "place": "village",
+      "km": 0.4
+    }
+  },
+  "AM-osm592149054": {
+    "status": "ok",
+    "oneWayKm": 5.14,
+    "distanceKm": 10.3,
+    "ascentM": 609,
+    "startElevationM": 2499,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.6959,
+      "lon": 44.48775
+    },
+    "offPathM": 407,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Հանքավան",
+      "place": "village",
+      "km": 6.8
+    }
+  },
+  "AM-osm5606288587": {
+    "status": "ok",
+    "oneWayKm": 14.66,
+    "distanceKm": 29.3,
+    "ascentM": 1482,
+    "startElevationM": 2007,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.34023,
+      "lon": 45.60391
+    },
+    "offPathM": 51,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Արեգունի",
+      "place": "village",
+      "km": 0.4
+    }
+  },
+  "AM-osm7967092099": {
+    "status": "ok",
+    "oneWayKm": 23.96,
+    "distanceKm": 47.9,
+    "ascentM": 2680,
+    "startElevationM": 2007,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.34023,
+      "lon": 45.60391
+    },
+    "offPathM": 375,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Արեգունի",
+      "place": "village",
+      "km": 0.4
+    }
+  },
+  "AM-osm2750912184": {
+    "status": "ok",
+    "oneWayKm": 9.57,
+    "distanceKm": 19.1,
+    "ascentM": 941,
+    "startElevationM": 2185,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.6716,
+      "lon": 45.74443
+    },
+    "offPathM": 470,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Գորայք",
+      "place": "village",
+      "km": 1.8
+    }
+  },
+  "AM-osm6575307833": {
+    "status": "ok",
+    "oneWayKm": 5.9,
+    "distanceKm": 11.8,
+    "ascentM": 936,
+    "startElevationM": 1843,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.65736,
+      "lon": 45.61633
+    },
+    "offPathM": 464,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Արտավան",
+      "place": "village",
+      "km": 0.3
+    }
+  },
+  "AM-osm4752858552": {
+    "status": "ok",
+    "oneWayKm": 7.92,
+    "distanceKm": 15.8,
+    "ascentM": 1365,
+    "startElevationM": 1700,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.74857,
+      "lon": 44.53958
+    },
+    "offPathM": 1427,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Շահումյան",
+      "place": "village",
+      "km": 2.8
+    }
+  },
+  "AM-osm7806822512": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Նորամուտ",
+      "place": "village",
+      "km": 10.6
+    }
+  },
+  "AM-osm13072853461": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Հարթաշեն",
+      "place": "village",
+      "km": 9.6
+    }
+  },
+  "AM-osm4734240512": {
+    "status": "ok",
+    "oneWayKm": 8.21,
+    "distanceKm": 16.4,
+    "ascentM": 1116,
+    "startElevationM": 2232,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.75985,
+      "lon": 44.69305
+    },
+    "offPathM": 81,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Մարգահովիտ",
+      "place": "village",
+      "km": 2.4
+    }
+  },
+  "AM-osm2468446496": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Վերին Գիրաթաղ",
+      "place": "village",
+      "km": 3
+    }
+  },
+  "AM-osm8668932400": {
+    "status": "ok",
+    "oneWayKm": 5.44,
+    "distanceKm": 10.9,
+    "ascentM": 509,
+    "startElevationM": 2559,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.11784,
+      "lon": 43.51004
+    },
+    "offPathM": 641,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Եղնաջուր",
+      "place": "village",
+      "km": 5.8
+    }
+  },
+  "AM-osm4755216302": {
+    "status": "ok",
+    "oneWayKm": 6.36,
+    "distanceKm": 12.7,
+    "ascentM": 1065,
+    "startElevationM": 1944,
+    "start": {
+      "kind": "road",
+      "name": "Թթուջուր-Նավուր խճուղի",
+      "parking": "",
+      "lat": 40.73198,
+      "lon": 45.30813
+    },
+    "offPathM": 103,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Մարտունի",
+      "place": "village",
+      "km": 8.5
+    }
+  },
+  "AM-osm2265025230": {
+    "status": "ok",
+    "oneWayKm": 9.53,
+    "distanceKm": 19.1,
+    "ascentM": 1195,
+    "startElevationM": 1969,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.93446,
+      "lon": 44.07442
+    },
+    "offPathM": 311,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ձորաշեն",
+      "place": "village",
+      "km": 0.5
+    }
+  },
+  "AM-osm4749806359": {
+    "status": "ok",
+    "oneWayKm": 14.11,
+    "distanceKm": 28.2,
+    "ascentM": 1899,
+    "startElevationM": 1969,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.93446,
+      "lon": 44.07442
+    },
+    "offPathM": 83,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ձորաշեն",
+      "place": "village",
+      "km": 0.5
+    }
+  },
+  "AM-osm2467677985": {
+    "status": "ok",
+    "oneWayKm": 0.05,
+    "distanceKm": 0.1,
+    "ascentM": 16,
+    "startElevationM": 2972,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.72604,
+      "lon": 45.71693
+    },
+    "offPathM": 52,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ուղեձոր",
+      "place": "village",
+      "km": 5.2
+    }
+  },
+  "AM-osm4731884471": {
+    "status": "ok",
+    "oneWayKm": 8.77,
+    "distanceKm": 17.5,
+    "ascentM": 1555,
+    "startElevationM": 1762,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.8267,
+      "lon": 45.13593
+    },
+    "offPathM": 1027,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ելփին",
+      "place": "village",
+      "km": 3
+    }
+  },
+  "AM-osm2468915882": {
+    "status": "ok",
+    "oneWayKm": 6.9,
+    "distanceKm": 13.8,
+    "ascentM": 1059,
+    "startElevationM": 1854,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.84911,
+      "lon": 45.05778
+    },
+    "offPathM": 430,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Վարդաշատ",
+      "place": "village",
+      "km": 3.5
+    }
+  },
+  "AM-osm4764964394": {
+    "status": "ok",
+    "oneWayKm": 4.25,
+    "distanceKm": 8.5,
+    "ascentM": 830,
+    "startElevationM": 1990,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.81396,
+      "lon": 45.19877
+    },
+    "offPathM": 1095,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Աղավնաձոր",
+      "place": "village",
+      "km": 4.2
+    }
+  },
+  "AM-osm5606288586": {
+    "status": "ok",
+    "oneWayKm": 8.61,
+    "distanceKm": 17.2,
+    "ascentM": 928,
+    "startElevationM": 1993,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.50463,
+      "lon": 45.36821
+    },
+    "offPathM": 72,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Արտանիշ",
+      "place": "village",
+      "km": 0.9
+    }
+  },
+  "AM-osm2235678319": {
+    "status": "ok",
+    "oneWayKm": 4.79,
+    "distanceKm": 9.6,
+    "ascentM": 540,
+    "startElevationM": 2570,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.83397,
+      "lon": 45.43792
+    },
+    "offPathM": 141,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Հերմոն",
+      "place": "village",
+      "km": 4.9
+    }
+  },
+  "AM-osm3986216911": {
+    "status": "ok",
+    "oneWayKm": 1.55,
+    "distanceKm": 3.1,
+    "ascentM": 311,
+    "startElevationM": 2570,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.83397,
+      "lon": 45.43792
+    },
+    "offPathM": 429,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Հերմոն",
+      "place": "village",
+      "km": 4.9
+    }
+  },
+  "AM-osm4755133514": {
+    "status": "ok",
+    "oneWayKm": 4.71,
+    "distanceKm": 9.4,
+    "ascentM": 752,
+    "startElevationM": 2139,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.70228,
+      "lon": 44.32893
+    },
+    "offPathM": 308,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ճարճակիս",
+      "place": "village",
+      "km": 0.6
+    }
+  },
+  "AM-osm2468915878": {
+    "status": "ok",
+    "oneWayKm": 9.93,
+    "distanceKm": 19.9,
+    "ascentM": 1219,
+    "startElevationM": 1854,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.84911,
+      "lon": 45.05778
+    },
+    "offPathM": 912,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Վարդաշատ",
+      "place": "village",
+      "km": 3.5
+    }
+  },
+  "AM-osm4752858613": {
+    "status": "ok",
+    "oneWayKm": 4.11,
+    "distanceKm": 8.2,
+    "ascentM": 756,
+    "startElevationM": 2159,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.69286,
+      "lon": 44.3603
+    },
+    "offPathM": 870,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Միջնատուն",
+      "place": "village",
+      "km": 0.4
+    }
+  },
+  "AM-osm2008400014": {
+    "status": "ok",
+    "oneWayKm": 4.26,
+    "distanceKm": 8.5,
+    "ascentM": 892,
+    "startElevationM": 2023,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.51739,
+      "lon": 44.55946
+    },
+    "offPathM": 49,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Աղվերան",
+      "place": "village",
+      "km": 3.3
+    }
+  },
+  "AM-osm4077641970": {
+    "status": "ok",
+    "oneWayKm": 4.5,
+    "distanceKm": 9,
+    "ascentM": 268,
+    "startElevationM": 2528,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.60892,
+      "lon": 44.50321
+    },
+    "offPathM": 459,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Հանքավան",
+      "place": "village",
+      "km": 3.4
+    }
+  },
+  "AM-osm4755213819": {
+    "status": "ok",
+    "oneWayKm": 5.72,
+    "distanceKm": 11.4,
+    "ascentM": 816,
+    "startElevationM": 2091,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.69118,
+      "lon": 44.75479
+    },
+    "offPathM": 498,
+    "gapsM": 215,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ֆիոլետովո",
+      "place": "village",
+      "km": 4.9
+    }
+  },
+  "AM-osm3936319262": {
+    "status": "ok",
+    "oneWayKm": 5.44,
+    "distanceKm": 10.9,
+    "ascentM": 659,
+    "startElevationM": 2091,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.69118,
+      "lon": 44.75479
+    },
+    "offPathM": 106,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ֆիոլետովո",
+      "place": "village",
+      "km": 4.9
+    }
+  },
+  "AM-osm2265025228": {
+    "status": "ok",
+    "oneWayKm": 6.17,
+    "distanceKm": 12.3,
+    "ascentM": 1196,
+    "startElevationM": 1696,
+    "start": {
+      "kind": "road",
+      "name": "Տ-5-79",
+      "parking": "",
+      "lat": 40.95336,
+      "lon": 44.27718
+    },
+    "offPathM": 83,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ուրասար",
+      "place": "village",
+      "km": 7.1
+    }
+  },
+  "AM-osm2468915881": {
+    "status": "ok",
+    "oneWayKm": 5.39,
+    "distanceKm": 10.8,
+    "ascentM": 1004,
+    "startElevationM": 1854,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.84911,
+      "lon": 45.05778
+    },
+    "offPathM": 416,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Վարդաշատ",
+      "place": "village",
+      "km": 3.5
+    }
+  },
+  "AM-osm2468915876": {
+    "status": "ok",
+    "oneWayKm": 6.86,
+    "distanceKm": 13.7,
+    "ascentM": 1088,
+    "startElevationM": 1854,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.84911,
+      "lon": 45.05778
+    },
+    "offPathM": 444,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Վարդաշատ",
+      "place": "village",
+      "km": 3.5
+    }
+  },
+  "AM-osm2235177284": {
+    "status": "ok",
+    "oneWayKm": 0.01,
+    "distanceKm": 0,
+    "ascentM": 13,
+    "startElevationM": 2816,
+    "start": {
+      "kind": "road",
+      "name": "Տ-4-74",
+      "parking": "",
+      "lat": 40.07082,
+      "lon": 45.21392
+    },
+    "offPathM": 9,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Մադինա",
+      "place": "village",
+      "km": 3.3
+    }
+  },
+  "AM-osm3605862163": {
+    "status": "ok",
+    "oneWayKm": 7.41,
+    "distanceKm": 14.8,
+    "ascentM": 1394,
+    "startElevationM": 1734,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.78147,
+      "lon": 44.58799
+    },
+    "offPathM": 939,
+    "gapsM": 121,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Շահումյան",
+      "place": "village",
+      "km": 3.5
+    }
+  },
+  "AM-osm2265025229": {
+    "status": "ok",
+    "oneWayKm": 8.25,
+    "distanceKm": 16.5,
+    "ascentM": 1160,
+    "startElevationM": 2398,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.88707,
+      "lon": 44.38556
+    },
+    "offPathM": 768,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Արջուտ",
+      "place": "village",
+      "km": 3.2
+    }
+  },
+  "AM-osm2957795578": {
+    "status": "ok",
+    "oneWayKm": 8.24,
+    "distanceKm": 16.5,
+    "ascentM": 605,
+    "startElevationM": 2211,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.85025,
+      "lon": 44.79023
+    },
+    "offPathM": 598,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ահնիձոր",
+      "place": "village",
+      "km": 6.9
+    }
+  },
+  "AM-osm2467791417": {
+    "status": "ok",
+    "oneWayKm": 1.22,
+    "distanceKm": 2.4,
+    "ascentM": 98,
+    "startElevationM": 2675,
+    "start": {
+      "kind": "road",
+      "name": "Հ-40",
+      "parking": "",
+      "lat": 39.61525,
+      "lon": 45.2837
+    },
+    "offPathM": 40,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Havuş",
+      "place": "village",
+      "km": 3.7
+    }
+  },
+  "AM-osm2468915884": {
+    "status": "ok",
+    "oneWayKm": 16,
+    "distanceKm": 32,
+    "ascentM": 1550,
+    "startElevationM": 1854,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.84911,
+      "lon": 45.05778
+    },
+    "offPathM": 337,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Վարդաշատ",
+      "place": "village",
+      "km": 3.5
+    }
+  },
+  "AM-osm2467791380": {
+    "status": "ok",
+    "oneWayKm": 3.21,
+    "distanceKm": 6.4,
+    "ascentM": 659,
+    "startElevationM": 2179,
+    "start": {
+      "kind": "road",
+      "name": "Տ-9-41",
+      "parking": "",
+      "lat": 39.83021,
+      "lon": 45.36618
+    },
+    "offPathM": 765,
+    "gapsM": 217,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Եղեգիս",
+      "place": "village",
+      "km": 4.7
+    }
+  },
+  "AM-osm8372223102": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Դրախտիկ",
+      "place": "village",
+      "km": 4.8
+    }
+  },
+  "AM-osm4755131916": {
+    "status": "ok",
+    "oneWayKm": 2.07,
+    "distanceKm": 4.1,
+    "ascentM": 431,
+    "startElevationM": 2307,
+    "start": {
+      "kind": "road",
+      "name": "Տ-1-54",
+      "parking": "",
+      "lat": 40.74758,
+      "lon": 44.26629
+    },
+    "offPathM": 1022,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Սիփան",
+      "place": "village",
+      "km": 3
+    }
+  },
+  "AM-osm4727772908": {
+    "status": "ok",
+    "oneWayKm": 2.59,
+    "distanceKm": 5.2,
+    "ascentM": 201,
+    "startElevationM": 2532,
+    "start": {
+      "kind": "road",
+      "name": "Երևան-Մեղրի ավտոմայրուղի",
+      "parking": "",
+      "lat": 39.11578,
+      "lon": 46.16119
+    },
+    "offPathM": 127,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Քաջարան",
+      "place": "town",
+      "km": 3.9
+    }
+  },
+  "AM-osm2952401683": {
+    "status": "ok",
+    "oneWayKm": 10.41,
+    "distanceKm": 20.8,
+    "ascentM": 945,
+    "startElevationM": 2051,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.63623,
+      "lon": 44.96196
+    },
+    "offPathM": 488,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ծովագյուղ",
+      "place": "village",
+      "km": 0.6
+    }
+  },
+  "AM-osm7581430975": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Աղբերք",
+      "place": "village",
+      "km": 3.5
+    }
+  },
+  "AM-osm7967092100": {
+    "status": "ok",
+    "oneWayKm": 19.98,
+    "distanceKm": 40,
+    "ascentM": 2467,
+    "startElevationM": 2007,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.34023,
+      "lon": 45.60391
+    },
+    "offPathM": 1231,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Արեգունի",
+      "place": "village",
+      "km": 0.4
+    }
+  },
+  "AM-osm2957795583": {
+    "status": "ok",
+    "oneWayKm": 6.32,
+    "distanceKm": 12.6,
+    "ascentM": 1189,
+    "startElevationM": 1471,
+    "start": {
+      "kind": "road",
+      "name": "Տ-10-23",
+      "parking": "",
+      "lat": 40.7176,
+      "lon": 44.85983
+    },
+    "offPathM": 7,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Դիլիջան",
+      "place": "town",
+      "km": 2.9
+    }
+  },
+  "AM-osm3612121485": {
+    "status": "ok",
+    "oneWayKm": 5.39,
+    "distanceKm": 10.8,
+    "ascentM": 578,
+    "startElevationM": 2124,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.65612,
+      "lon": 44.90845
+    },
+    "offPathM": 239,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Սեմյոնովկա",
+      "place": "village",
+      "km": 0.7
+    }
+  },
+  "AM-osm4746683093": {
+    "status": "ok",
+    "oneWayKm": 2.22,
+    "distanceKm": 4.4,
+    "ascentM": 287,
+    "startElevationM": 2367,
+    "start": {
+      "kind": "road",
+      "name": "Հ-40",
+      "parking": "",
+      "lat": 39.62844,
+      "lon": 45.3191
+    },
+    "offPathM": 204,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Գնիշիկ",
+      "place": "village",
+      "km": 3.7
+    }
+  },
+  "AM-osm3152976015": {
+    "status": "ok",
+    "oneWayKm": 4.85,
+    "distanceKm": 9.7,
+    "ascentM": 476,
+    "startElevationM": 2658,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.53062,
+      "lon": 44.6558
+    },
+    "offPathM": 122,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Վարդենի",
+      "place": "village",
+      "km": 5.2
+    }
+  },
+  "AM-osm2467337622": {
+    "status": "ok",
+    "oneWayKm": 2.53,
+    "distanceKm": 5.1,
+    "ascentM": 311,
+    "startElevationM": 2299,
+    "start": {
+      "kind": "road",
+      "name": "Տ-9-4",
+      "parking": "",
+      "lat": 39.80663,
+      "lon": 45.48746
+    },
+    "offPathM": 16,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Կարմրաշեն",
+      "place": "village",
+      "km": 3.8
+    }
+  },
+  "AM-osm4932404363": {
+    "status": "ok",
+    "oneWayKm": 6.33,
+    "distanceKm": 12.7,
+    "ascentM": 1194,
+    "startElevationM": 1403,
+    "start": {
+      "kind": "road",
+      "name": "Առաջին փողոց",
+      "parking": "",
+      "lat": 40.74209,
+      "lon": 44.8862
+    },
+    "offPathM": 4,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Դիլիջան",
+      "place": "town",
+      "km": 1.2
+    }
+  },
+  "AM-osm5513712863": {
+    "status": "ok",
+    "oneWayKm": 0.56,
+    "distanceKm": 1.1,
+    "ascentM": 110,
+    "startElevationM": 2462,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.89256,
+      "lon": 44.01623
+    },
+    "offPathM": 556,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Կաքավասար",
+      "place": "village",
+      "km": 3.5
+    }
+  },
+  "AM-osm3104136174": {
+    "status": "ok",
+    "oneWayKm": 7.05,
+    "distanceKm": 14.1,
+    "ascentM": 1123,
+    "startElevationM": 1510,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.11299,
+      "lon": 44.58903
+    },
+    "offPathM": 20,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Կաճաճկուտ",
+      "place": "village",
+      "km": 0.4
+    }
+  },
+  "AM-osm3413136225": {
+    "status": "ok",
+    "oneWayKm": 5.84,
+    "distanceKm": 11.7,
+    "ascentM": 756,
+    "startElevationM": 1859,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.87605,
+      "lon": 44.94868
+    },
+    "offPathM": 514,
+    "gapsM": 46,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Լանջանիստ",
+      "place": "village",
+      "km": 0.5
+    }
+  },
+  "AM-osm4932517209": {
+    "status": "ok",
+    "oneWayKm": 8.15,
+    "distanceKm": 16.3,
+    "ascentM": 1312,
+    "startElevationM": 1238,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.79232,
+      "lon": 44.91737
+    },
+    "offPathM": 214,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Թեղուտ",
+      "place": "village",
+      "km": 2.4
+    }
+  },
+  "AM-osm2964753592": {
+    "status": "ok",
+    "oneWayKm": 9.58,
+    "distanceKm": 19.2,
+    "ascentM": 959,
+    "startElevationM": 1583,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.14361,
+      "lon": 44.44722
+    },
+    "offPathM": 262,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Պրիվոլնոյե",
+      "place": "village",
+      "km": 0.5
+    }
+  },
+  "AM-osm2182529686": {
+    "status": "ok",
+    "oneWayKm": 0.01,
+    "distanceKm": 0,
+    "ascentM": 16,
+    "startElevationM": 2505,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.30757,
+      "lon": 44.72503
+    },
+    "offPathM": 6,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Զովաշեն",
+      "place": "village",
+      "km": 1.8
+    }
+  },
+  "AM-osm4077641880": {
+    "status": "ok",
+    "oneWayKm": 6.28,
+    "distanceKm": 12.6,
+    "ascentM": 527,
+    "startElevationM": 1990,
+    "start": {
+      "kind": "road",
+      "name": "Տ-4-77",
+      "parking": "",
+      "lat": 40.41647,
+      "lon": 45.0914
+    },
+    "offPathM": 904,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Հայրավանք",
+      "place": "village",
+      "km": 1.2
+    }
+  }
+}

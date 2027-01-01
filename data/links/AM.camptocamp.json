@@ -1,0 +1,73 @@
+{
+ "_meta": {
+  "source": "Camptocamp.org (CC BY-SA)",
+  "generated": "2027-01-01"
+ },
+ "AM-osm2264359074": {
+  "waypoint": 365684,
+  "url": "https://www.camptocamp.org/waypoints/365684",
+  "matchedBy": "position",
+  "offsetM": 187,
+  "routes": [
+   {
+    "id": 1769123,
+    "title": "Mont Aragat",
+    "titlePrefix": "Aragats / Արագած - Sommet N",
+    "lang": "fr",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 2000,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 366750,
+    "title": "Par le cratère",
+    "titlePrefix": "Aragats / Արագած - Sommet N",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T5",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1200,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "AM-osm1247758356": {
+  "waypoint": 1203647,
+  "url": "https://www.camptocamp.org/waypoints/1203647",
+  "matchedBy": "name",
+  "offsetM": 30,
+  "routes": [
+   {
+    "id": 1203657,
+    "title": "Sevaberd - Azhdahak - Geghard",
+    "titlePrefix": "Azhdahak",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "2"
+    ],
+    "quality": "draft"
+   }
+  ]
+ }
+}

@@ -210,3 +210,63 @@ Keep the rule from the original brief: **ask before adding any paid service or A
 - **Gear needed** (`gearNeeded`: helmet, viaFerrata, crampons, rope) is derived at build time by `scripts/lib/gear.js` from the difficulty and the summer gear list.
 - **Filters panel** (`src/filters.ts`): difficulty, a 250 m height band built from each country's range, "gear you'll take" (hides peaks needing gear you won't carry), and written vs estimated routes. Choices other than height are saved in localStorage.
 - **Route estimator** (`scripts/estimate-routes.js`, `scripts/lib/routing.js`, `scripts/lib/estimates.js`): shortest mapped route from OSM, DEM ascent, Naismith time; it fills empty route fields (marked ≈) and outlines undrafted peaks. Results so far: IE and SI. Swiss and GB runs are blocked because the public Overpass servers mostly refuse requests; the plan is to read Geofabrik extracts locally instead (about 1.8 GB, awaiting the owner's OK).
+
+## Session: Austria, Spain, Andorra, Camptocamp, local OSM (1 Jan 2027)
+
+- **New countries:** Austria (2,278 peaks, 2,000 m+/100 m), Spain (416, 2,500 m+), Andorra (47), France (1,338, 2,500 m+), Italy (2,390, 2,500 m+, border summits within 5 km) and Norway (631, 1,500 m+/150 m).
+- **No more Overpass for bulk work.** The public servers refused or timed out most queries, so peaks and route tiles now come from local `.osm.pbf` extracts:
+  - `scripts/osm-peaks.py` writes `data/cache/overpass-<ISO>.json`.
+  - `scripts/osm-tiles.py` writes `data/cache/routes/<ISO>/`.
+  - Both need pyosmium (`pip install osmium`).
+  - Geofabrik throttled us badly on 1 Jan, so the openstreetmap.fr mirror is used instead. It has no checksums; a full decode is the integrity check.
+- **Camptocamp** (free API, no key): `scripts/fetch-camptocamp.js <ISO>` matches summits by name and distance, and `scripts/lib/camptocamp.js` picks the easiest non-trek, non-traverse route. Its SAC or alpine grade sets the difficulty unless a graded OSM path to the summit is easier. Only facts and links are stored (CC BY-SA).
+- **Rules added:**
+  - Serious routes above 3,300 m in Alpine countries become Technical (glaciers).
+  - Estimates over 20 km each way are dropped.
+  - Summit lift stations, military/private lifts, and (in GB/IE) all lifts and tourist railways never count as route starts.
+- **Wikidata:** prominence P2660 fills gaps (`scripts/fetch-wikidata-prominence.js`). Wikipedia links fall back to the local language.
+- **More rules:**
+  - Pyrenean ski chairlifts (ES, AD, FR south of 43.5°N) are not route starts.
+  - In Norway, summits up to 3 km off a path get an estimate, and hamlets can name the nearest settlement.
+  - A road to the summit gives no estimate.
+  - Every peak gets the nearest village to its summit, even without a route.
+- **Extract tips:**
+  - Italian extracts are per region from openstreetmap.fr. Add `switzerland`, `austria` and `rhone-alpes` with `--border-km 5` so border summits like the Matterhorn are kept.
+  - `osm-peaks.py` also keeps `natural=volcano`, for Etna.
+- **Drafted write-ups:** 22 Austrian, 10 Spanish, 4 Andorran, 20 French, 19 Italian, 16 Norwegian and 17 more Swiss classics.
+- **Site-features agent:** a separate session was set up for front-end features and flow, but it never started (its setup failed). Restart it from the sidebar if wanted.
+- **PR:** tomb655/mountain-map#3 (not merged).
+
+## Session: 25 more countries, Europe to the Himalaya (1 Jan 2027, continued)
+
+- **New countries:**
+  - Alps and Carpathians: Germany, Liechtenstein, Slovakia, Poland, Czechia, Romania, Ukraine.
+  - Balkans: Bulgaria, Greece, Montenegro, Albania, North Macedonia, Kosovo, Bosnia and Herzegovina, Serbia, Croatia.
+  - North and west: Sweden, Iceland, Portugal (with the Azores and Madeira).
+  - Caucasus and beyond: Georgia, Armenia, Azerbaijan, the Russian Caucasus (only), Turkey, Morocco, Nepal.
+  - Thresholds and regions for each are in `data/countries.json`.
+- **Border test:**
+  - `osm-peaks.py --side LAT,LON` keeps peaks inside the country by counting crossings of the country's own OSM boundary relation.
+  - Pick a reference town well inside the country (its capital, or a mountain town).
+  - Counting every national border was wrong wherever a line passed through a third country.
+- **Names** (`scripts/sources/overpass.js`, `scripts/lib/translit.js`):
+  - Transliterated to Latin script: Bulgarian, Serbian, Macedonian, Ukrainian, Russian, Greek, Georgian and Armenian (set `sourceOptions.transliterate`).
+  - Removed: height suffixes ("2464m", "4020metr"), border-stone codes, duplicated bilingual halves, OSM multi-values and Unicode Roman numerals.
+  - Peaks whose name has no Latin letters are dropped.
+  - `nameFromWikipedia` restores dropped generic words, as in Portugal's "Pico Ruivo".
+- **Nearest village:** `scripts/osm-places.py <ISO> extracts...` lists every settlement, so remote summits (Sarek, Norway, Iceland) still get one.
+- **High-altitude rules:**
+  - The glacier line is set per country: 3,300 m in the Alps, 3,600 m in the Caucasus, 4,500 m in Turkey, 5,500 m in Nepal.
+  - Above 6,000 m, seasons are spring and autumn and hazards are altitude and permits.
+  - Above 7,000 m, every peak is Technical.
+  - Camptocamp hiking routes are ignored above 6,000 m, because they are treks.
+- **Front end:** entering a country now zooms to its peaks, not its whole outline. Russia's data is the Caucasus only.
+- **Pipeline per country:**
+  1. Download: `fetch-extracts.sh` (Geofabrik) or `fetch-osmfr.sh` (openstreetmap.fr).
+  2. Run `osm-peaks.py` with `--side`, then build.
+  3. Run `osm-places.py`, `osm-tiles.py` and `estimate-routes.js`.
+  4. Run `fetch-wikipedia-links.js`, `fetch-wikidata-prominence.js` and `fetch-camptocamp.js`.
+  5. Rebuild and validate.
+- **Still to do:**
+  - Tanzania was downloading when this was written.
+  - Candidate next countries: Kenya, Iran, Kyrgyzstan, Pakistan, India, the Andes, North America. Each needs a config and presets.

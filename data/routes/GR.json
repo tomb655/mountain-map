@@ -1,0 +1,2928 @@
+{
+  "_meta": {
+    "generated": "2027-01-01",
+    "method": "Cheapest route on OpenStreetMap paths (weighted for SAC grade) from the summit to the nearest road open to cars, lift station or railway station; out and back. Ascent from Copernicus DEM GLO-90 with the surveyed summit height.",
+    "attribution": "© OpenStreetMap contributors (ODbL); Copernicus DEM GLO-90 (© DLR, Airbus; EU/ESA)"
+  },
+  "GR-osm354099249": {
+    "status": "ok",
+    "oneWayKm": 6.73,
+    "distanceKm": 13.5,
+    "ascentM": 1517,
+    "startElevationM": 1801,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.03911,
+      "lon": 22.33921
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Κρυόβρυση",
+      "place": "village",
+      "km": 6.6
+    }
+  },
+  "GR-osm353185447": {
+    "status": "ok",
+    "oneWayKm": 6.03,
+    "distanceKm": 12.1,
+    "ascentM": 1744,
+    "startElevationM": 1103,
+    "start": {
+      "kind": "road",
+      "name": "Prionia",
+      "parking": "Prionia",
+      "lat": 40.08362,
+      "lon": 22.40691
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Καρυά",
+      "place": "village",
+      "km": 11
+    }
+  },
+  "GR-osm3152316440": {
+    "status": "ok",
+    "oneWayKm": 6.31,
+    "distanceKm": 12.6,
+    "ascentM": 1431,
+    "startElevationM": 1309,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.00687,
+      "lon": 22.39984
+    },
+    "offPathM": 382,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Καρυά",
+      "place": "village",
+      "km": 2.5
+    }
+  },
+  "GR-osm353185374": {
+    "status": "ok",
+    "oneWayKm": 9.91,
+    "distanceKm": 19.8,
+    "ascentM": 1897,
+    "startElevationM": 1154,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.09486,
+      "lon": 22.25413
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Κοκκινοπηλός",
+      "place": "village",
+      "km": 0.3
+    }
+  },
+  "GR-osm26864716": {
+    "status": "ok",
+    "oneWayKm": 7.71,
+    "distanceKm": 15.4,
+    "ascentM": 1565,
+    "startElevationM": 1089,
+    "start": {
+      "kind": "road",
+      "name": "Αγία Παρασκευή - Σαμαρίνα",
+      "parking": "",
+      "lat": 40.13407,
+      "lon": 20.91516
+    },
+    "offPathM": 1,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Αγία Παρασκευή",
+      "place": "village",
+      "km": 2.1
+    }
+  },
+  "GR-osm305719521": {
+    "status": "ok",
+    "oneWayKm": 5.94,
+    "distanceKm": 11.9,
+    "ascentM": 1318,
+    "startElevationM": 1064,
+    "start": {
+      "kind": "road",
+      "name": "Παλαιοσελλίου - Δίστρατου",
+      "parking": "",
+      "lat": 40.03662,
+      "lon": 20.92233
+    },
+    "offPathM": 104,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Πάδες",
+      "place": "village",
+      "km": 1.2
+    }
+  },
+  "GR-osm8845716957": {
+    "status": "ok",
+    "oneWayKm": 2.97,
+    "distanceKm": 5.9,
+    "ascentM": 483,
+    "startElevationM": 2077,
+    "start": {
+      "kind": "lift",
+      "name": "Σαραντόβρυση 1",
+      "parking": "",
+      "lat": 40.91264,
+      "lon": 21.80774
+    },
+    "offPathM": 5,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ζέρβη",
+      "place": "village",
+      "km": 6.2
+    }
+  },
+  "GR-osm305681514": {
+    "status": "ok",
+    "oneWayKm": 7.47,
+    "distanceKm": 14.9,
+    "ascentM": 1420,
+    "startElevationM": 1278,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.30543,
+      "lon": 20.77108
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Πληκάτι",
+      "place": "village",
+      "km": 1.1
+    }
+  },
+  "GR-osm356504956": {
+    "status": "ok",
+    "oneWayKm": 10.2,
+    "distanceKm": 20.4,
+    "ascentM": 1316,
+    "startElevationM": 1055,
+    "start": {
+      "kind": "road",
+      "name": "Πυρσόγιαννη - Πληκάτι",
+      "parking": "",
+      "lat": 40.28398,
+      "lon": 20.7667
+    },
+    "offPathM": 949,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Πληκάτι",
+      "place": "village",
+      "km": 1.4
+    }
+  },
+  "GR-osm26864140": {
+    "status": "ok",
+    "oneWayKm": 5.2,
+    "distanceKm": 10.4,
+    "ascentM": 2017,
+    "startElevationM": 724,
+    "start": {
+      "kind": "road",
+      "name": "Νέα Παύλιανη - Λιδωρίκι",
+      "parking": "",
+      "lat": 38.64191,
+      "lon": 22.22014
+    },
+    "offPathM": 9,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Κονιάκος",
+      "place": "village",
+      "km": 3.7
+    }
+  },
+  "GR-osm356723456": {
+    "status": "ok",
+    "oneWayKm": 10.8,
+    "distanceKm": 21.6,
+    "ascentM": 1239,
+    "startElevationM": 1351,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 38.59628,
+      "lon": 22.31173
+    },
+    "offPathM": 309,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Προσήλιο",
+      "place": "village",
+      "km": 2.4
+    }
+  },
+  "GR-osm305712711": {
+    "status": "ok",
+    "oneWayKm": 10.24,
+    "distanceKm": 20.5,
+    "ascentM": 2019,
+    "startElevationM": 979,
+    "start": {
+      "kind": "road",
+      "name": "O3",
+      "parking": "",
+      "lat": 39.96964,
+      "lon": 20.72963
+    },
+    "offPathM": 9,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Μικρό Πάπιγκο",
+      "place": "village",
+      "km": 0.1
+    }
+  },
+  "GR-osm356500058": {
+    "status": "ok",
+    "oneWayKm": 6.36,
+    "distanceKm": 12.7,
+    "ascentM": 1328,
+    "startElevationM": 1211,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.91386,
+      "lon": 20.84983
+    },
+    "offPathM": 526,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Σκαμνέλλι",
+      "place": "village",
+      "km": 0.3
+    }
+  },
+  "GR-osm356500014": {
+    "status": "ok",
+    "oneWayKm": 5.96,
+    "distanceKm": 11.9,
+    "ascentM": 1138,
+    "startElevationM": 1211,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.91386,
+      "lon": 20.84983
+    },
+    "offPathM": 1301,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Σκαμνέλλι",
+      "place": "village",
+      "km": 0.3
+    }
+  },
+  "GR-osm26865029": {
+    "status": "ok",
+    "oneWayKm": 2.05,
+    "distanceKm": 4.1,
+    "ascentM": 528,
+    "startElevationM": 2001,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 38.68599,
+      "lon": 22.13114
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Αθανάσιος Διάκος",
+      "place": "village",
+      "km": 4.2
+    }
+  },
+  "GR-osm356719437": {
+    "status": "ok",
+    "oneWayKm": 3.16,
+    "distanceKm": 6.3,
+    "ascentM": 669,
+    "startElevationM": 2001,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 38.68599,
+      "lon": 22.13114
+    },
+    "offPathM": 149,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Αθανάσιος Διάκος",
+      "place": "village",
+      "km": 4.2
+    }
+  },
+  "GR-osm286460323": {
+    "status": "ok",
+    "oneWayKm": 8.05,
+    "distanceKm": 16.1,
+    "ascentM": 1672,
+    "startElevationM": 979,
+    "start": {
+      "kind": "road",
+      "name": "O3",
+      "parking": "",
+      "lat": 39.96964,
+      "lon": 20.72963
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Μικρό Πάπιγκο",
+      "place": "village",
+      "km": 0.1
+    }
+  },
+  "GR-osm26863541": {
+    "status": "ok",
+    "oneWayKm": 6.46,
+    "distanceKm": 12.9,
+    "ascentM": 668,
+    "startElevationM": 1789,
+    "start": {
+      "kind": "lift",
+      "name": "Φτερόλακα (1850m)",
+      "parking": "",
+      "lat": 38.56605,
+      "lon": 22.58767
+    },
+    "offPathM": 7,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Καλύβια Λιβαδιού",
+      "place": "village",
+      "km": 6.7
+    }
+  },
+  "GR-osm287726703": {
+    "status": "ok",
+    "oneWayKm": 6.01,
+    "distanceKm": 12,
+    "ascentM": 1584,
+    "startElevationM": 828,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 38.48049,
+      "lon": 22.63205
+    },
+    "offPathM": 880,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Αράχοβα",
+      "place": "village",
+      "km": 4.2
+    }
+  },
+  "GR-osm26863232": {
+    "status": "ok",
+    "oneWayKm": 4.24,
+    "distanceKm": 8.5,
+    "ascentM": 889,
+    "startElevationM": 1567,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 35.2413,
+      "lon": 24.77841
+    },
+    "offPathM": 11,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Φουρφουράς",
+      "place": "village",
+      "km": 6.8
+    }
+  },
+  "GR-osm1399166959": {
+    "status": "ok",
+    "oneWayKm": 11.22,
+    "distanceKm": 22.4,
+    "ascentM": 2239,
+    "startElevationM": 814,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 35.23261,
+      "lon": 24.02127
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Άγιος Ιωάννης",
+      "place": "village",
+      "km": 0.2
+    }
+  },
+  "GR-osm3231267884": {
+    "status": "ok",
+    "oneWayKm": 13.8,
+    "distanceKm": 27.6,
+    "ascentM": 2758,
+    "startElevationM": 814,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 35.23261,
+      "lon": 24.02127
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Άγιος Ιωάννης",
+      "place": "village",
+      "km": 0.2
+    }
+  },
+  "GR-osm7179471871": {
+    "status": "ok",
+    "oneWayKm": 11.01,
+    "distanceKm": 22,
+    "ascentM": 1756,
+    "startElevationM": 758,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 35.23888,
+      "lon": 24.08685
+    },
+    "offPathM": 408,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ανώπολη",
+      "place": "village",
+      "km": 2.3
+    }
+  },
+  "GR-osm3252080383": {
+    "status": "ok",
+    "oneWayKm": 7.82,
+    "distanceKm": 15.6,
+    "ascentM": 1547,
+    "startElevationM": 758,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 35.23888,
+      "lon": 24.08685
+    },
+    "offPathM": 781,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ανώπολη",
+      "place": "village",
+      "km": 2.3
+    }
+  },
+  "GR-osm305689043": {
+    "status": "ok",
+    "oneWayKm": 5.3,
+    "distanceKm": 10.6,
+    "ascentM": 1028,
+    "startElevationM": 1474,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.31161,
+      "lon": 20.85332
+    },
+    "offPathM": 20,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Αετομηλίτσα",
+      "place": "village",
+      "km": 0.2
+    }
+  },
+  "GR-osm305692141": {
+    "status": "ok",
+    "oneWayKm": 5.05,
+    "distanceKm": 10.1,
+    "ascentM": 955,
+    "startElevationM": 1493,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.3119,
+      "lon": 20.85428
+    },
+    "offPathM": 400,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Αετομηλίτσα",
+      "place": "village",
+      "km": 0.2
+    }
+  },
+  "GR-osm356503678": {
+    "status": "ok",
+    "oneWayKm": 3.19,
+    "distanceKm": 6.4,
+    "ascentM": 591,
+    "startElevationM": 1556,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.37047,
+      "lon": 20.8893
+    },
+    "offPathM": 12,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Αετομηλίτσα",
+      "place": "village",
+      "km": 7.3
+    }
+  },
+  "GR-osm26863295": {
+    "status": "ok",
+    "oneWayKm": 4.64,
+    "distanceKm": 9.3,
+    "ascentM": 831,
+    "startElevationM": 1775,
+    "start": {
+      "kind": "road",
+      "name": ">κορυφή Κακαρδίτσα",
+      "parking": "",
+      "lat": 39.56019,
+      "lon": 21.18326
+    },
+    "offPathM": 10,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ματσούκι",
+      "place": "village",
+      "km": 1.9
+    }
+  },
+  "GR-osm26864359": {
+    "status": "ok",
+    "oneWayKm": 5,
+    "distanceKm": 10,
+    "ascentM": 916,
+    "startElevationM": 1525,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 36.91945,
+      "lon": 22.35553
+    },
+    "offPathM": 42,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Σπαρτιά",
+      "place": "village",
+      "km": 5.9
+    }
+  },
+  "GR-osm352751900": {
+    "status": "ok",
+    "oneWayKm": 4.93,
+    "distanceKm": 9.9,
+    "ascentM": 1163,
+    "startElevationM": 1075,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 36.98065,
+      "lon": 22.31756
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Σοχά",
+      "place": "village",
+      "km": 6.6
+    }
+  },
+  "GR-osm26863347": {
+    "status": "ok",
+    "oneWayKm": 5.47,
+    "distanceKm": 10.9,
+    "ascentM": 1219,
+    "startElevationM": 1247,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.44188,
+      "lon": 21.1284
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Καταρράκτης",
+      "place": "village",
+      "km": 2.3
+    }
+  },
+  "GR-osm353188761": {
+    "status": "ok",
+    "oneWayKm": 7.12,
+    "distanceKm": 14.2,
+    "ascentM": 1334,
+    "startElevationM": 1247,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.44188,
+      "lon": 21.1284
+    },
+    "offPathM": 126,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Καταρράκτης",
+      "place": "village",
+      "km": 2.3
+    }
+  },
+  "GR-osm2805530578": {
+    "status": "ok",
+    "oneWayKm": 4.79,
+    "distanceKm": 9.6,
+    "ascentM": 1400,
+    "startElevationM": 1178,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.48346,
+      "lon": 21.09903
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Άγναντα",
+      "place": "village",
+      "km": 1.9
+    }
+  },
+  "GR-osm26863467": {
+    "status": "ok",
+    "oneWayKm": 2.99,
+    "distanceKm": 6,
+    "ascentM": 988,
+    "startElevationM": 1446,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 37.9492,
+      "lon": 22.37518
+    },
+    "offPathM": 4,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Στενό",
+      "place": "village",
+      "km": 2.4
+    }
+  },
+  "GR-osm3223175256": {
+    "status": "ok",
+    "oneWayKm": 11.53,
+    "distanceKm": 23.1,
+    "ascentM": 2274,
+    "startElevationM": 698,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 35.4017,
+      "lon": 24.05646
+    },
+    "offPathM": 1010,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Δρακόνα",
+      "place": "village",
+      "km": 3.3
+    }
+  },
+  "GR-osm3762397249": {
+    "status": "ok",
+    "oneWayKm": 10.95,
+    "distanceKm": 21.9,
+    "ascentM": 1862,
+    "startElevationM": 1195,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 35.2921,
+      "lon": 24.15695
+    },
+    "offPathM": 589,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Αμουδάρι",
+      "place": "village",
+      "km": 1.8
+    }
+  },
+  "GR-osm3223185061": {
+    "status": "ok",
+    "oneWayKm": 11.97,
+    "distanceKm": 23.9,
+    "ascentM": 2180,
+    "startElevationM": 698,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 35.4017,
+      "lon": 24.05646
+    },
+    "offPathM": 6,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Δρακόνα",
+      "place": "village",
+      "km": 3.3
+    }
+  },
+  "GR-osm3231437803": {
+    "status": "ok",
+    "oneWayKm": 13.6,
+    "distanceKm": 27.2,
+    "ascentM": 2216,
+    "startElevationM": 698,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 35.4017,
+      "lon": 24.05646
+    },
+    "offPathM": 336,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Δρακόνα",
+      "place": "village",
+      "km": 3.3
+    }
+  },
+  "GR-osm3762397247": {
+    "status": "ok",
+    "oneWayKm": 9.38,
+    "distanceKm": 18.8,
+    "ascentM": 1666,
+    "startElevationM": 1195,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 35.2921,
+      "lon": 24.15695
+    },
+    "offPathM": 412,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Αμουδάρι",
+      "place": "village",
+      "km": 1.8
+    }
+  },
+  "GR-osm3837218098": {
+    "status": "ok",
+    "oneWayKm": 8.39,
+    "distanceKm": 16.8,
+    "ascentM": 1656,
+    "startElevationM": 698,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 35.4017,
+      "lon": 24.05646
+    },
+    "offPathM": 679,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Δρακόνα",
+      "place": "village",
+      "km": 3.3
+    }
+  },
+  "GR-osm3837218088": {
+    "status": "ok",
+    "oneWayKm": 13.49,
+    "distanceKm": 27,
+    "ascentM": 2222,
+    "startElevationM": 698,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 35.4017,
+      "lon": 24.05646
+    },
+    "offPathM": 513,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Δρακόνα",
+      "place": "village",
+      "km": 3.3
+    }
+  },
+  "GR-osm3837218094": {
+    "status": "ok",
+    "oneWayKm": 11.69,
+    "distanceKm": 23.4,
+    "ascentM": 2055,
+    "startElevationM": 698,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 35.4017,
+      "lon": 24.05646
+    },
+    "offPathM": 710,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Δρακόνα",
+      "place": "village",
+      "km": 3.3
+    }
+  },
+  "GR-osm3837218090": {
+    "status": "ok",
+    "oneWayKm": 12.22,
+    "distanceKm": 24.4,
+    "ascentM": 2109,
+    "startElevationM": 1244,
+    "start": {
+      "kind": "road",
+      "name": "Χανίων - Σαμαριάς",
+      "parking": "",
+      "lat": 35.30799,
+      "lon": 23.91835
+    },
+    "offPathM": 796,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Αγία Ρουμέλη",
+      "place": "village",
+      "km": 9.5
+    }
+  },
+  "GR-osm5855895290": {
+    "status": "ok",
+    "oneWayKm": 4.12,
+    "distanceKm": 8.2,
+    "ascentM": 730,
+    "startElevationM": 1853,
+    "start": {
+      "kind": "lift",
+      "name": "Στύγα",
+      "parking": "",
+      "lat": 37.99938,
+      "lon": 22.1945
+    },
+    "offPathM": 15,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Βραχνί",
+      "place": "village",
+      "km": 4.5
+    }
+  },
+  "GR-osm352998911": {
+    "status": "ok",
+    "oneWayKm": 8.81,
+    "distanceKm": 17.6,
+    "ascentM": 1709,
+    "startElevationM": 1229,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 37.93045,
+      "lon": 22.22786
+    },
+    "offPathM": 7,
+    "gapsM": 0,
+    "maxSac": 6,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Πλανητέρο",
+      "place": "village",
+      "km": 5.4
+    }
+  },
+  "GR-osm26862797": {
+    "status": "ok",
+    "oneWayKm": 5.45,
+    "distanceKm": 10.9,
+    "ascentM": 987,
+    "startElevationM": 1229,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 37.93045,
+      "lon": 22.22786
+    },
+    "offPathM": 8,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Πλανητέρο",
+      "place": "village",
+      "km": 5.4
+    }
+  },
+  "GR-osm11541102332": {
+    "status": "ok",
+    "oneWayKm": 5.97,
+    "distanceKm": 11.9,
+    "ascentM": 1129,
+    "startElevationM": 1229,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 37.93045,
+      "lon": 22.22786
+    },
+    "offPathM": 4,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Πλανητέρο",
+      "place": "village",
+      "km": 5.4
+    }
+  },
+  "GR-osm5094145552": {
+    "status": "ok",
+    "oneWayKm": 9.03,
+    "distanceKm": 18.1,
+    "ascentM": 1385,
+    "startElevationM": 1023,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.85666,
+      "lon": 21.30837
+    },
+    "offPathM": 44,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Κρατερό",
+      "place": "village",
+      "km": 0.4
+    }
+  },
+  "GR-osm345207176": {
+    "status": "ok",
+    "oneWayKm": 6.51,
+    "distanceKm": 13,
+    "ascentM": 1227,
+    "startElevationM": 1035,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.83784,
+      "lon": 21.1582
+    },
+    "offPathM": 15,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Άγιος Γερμανός",
+      "place": "village",
+      "km": 0.2
+    }
+  },
+  "GR-osm5094078482": {
+    "status": "ok",
+    "oneWayKm": 7.66,
+    "distanceKm": 15.3,
+    "ascentM": 1330,
+    "startElevationM": 1197,
+    "start": {
+      "kind": "road",
+      "name": "Κρατερό - Άγιος Γερμανός",
+      "parking": "",
+      "lat": 40.85098,
+      "lon": 21.17909
+    },
+    "offPathM": 274,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Άγιος Γερμανός",
+      "place": "village",
+      "km": 2.1
+    }
+  },
+  "GR-osm287223658": {
+    "status": "ok",
+    "oneWayKm": 7.36,
+    "distanceKm": 14.7,
+    "ascentM": 715,
+    "startElevationM": 1566,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.77613,
+      "lon": 21.26916
+    },
+    "offPathM": 334,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Άλωνα",
+      "place": "village",
+      "km": 2.9
+    }
+  },
+  "GR-osm26864919": {
+    "status": "ok",
+    "oneWayKm": 1.79,
+    "distanceKm": 3.6,
+    "ascentM": 452,
+    "startElevationM": 1861,
+    "start": {
+      "kind": "lift",
+      "name": "Τάκης Φλέγκας",
+      "parking": "",
+      "lat": 38.94199,
+      "lon": 21.80726
+    },
+    "offPathM": 9,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Καρπενήσι",
+      "place": "town",
+      "km": 3.2
+    }
+  },
+  "GR-osm2799723072": {
+    "status": "ok",
+    "oneWayKm": 4.55,
+    "distanceKm": 9.1,
+    "ascentM": 792,
+    "startElevationM": 1604,
+    "start": {
+      "kind": "road",
+      "name": "E6",
+      "parking": "",
+      "lat": 39.70856,
+      "lon": 21.13513
+    },
+    "offPathM": 6,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ανθοχώρι",
+      "place": "village",
+      "km": 2.7
+    }
+  },
+  "GR-osm353189248": {
+    "status": "ok",
+    "oneWayKm": 0.72,
+    "distanceKm": 1.4,
+    "ascentM": 283,
+    "startElevationM": 1895,
+    "start": {
+      "kind": "road",
+      "name": "Ανθούσα - Αυχένα Μπάρος",
+      "parking": "",
+      "lat": 39.6152,
+      "lon": 21.17382
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ματσούκι",
+      "place": "village",
+      "km": 5.4
+    }
+  },
+  "GR-osm2799722942": {
+    "status": "ok",
+    "oneWayKm": 2.08,
+    "distanceKm": 4.2,
+    "ascentM": 360,
+    "startElevationM": 1811,
+    "start": {
+      "kind": "road",
+      "name": "Μπάρος - Καλαρρύτες",
+      "parking": "",
+      "lat": 39.612,
+      "lon": 21.15137
+    },
+    "offPathM": 9,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Καλαρρύτες",
+      "place": "village",
+      "km": 3.9
+    }
+  },
+  "GR-osm2799856893": {
+    "status": "ok",
+    "oneWayKm": 3.04,
+    "distanceKm": 6.1,
+    "ascentM": 503,
+    "startElevationM": 1790,
+    "start": {
+      "kind": "road",
+      "name": ">κορυφή Κακαρδίτσα",
+      "parking": "",
+      "lat": 39.58533,
+      "lon": 21.17917
+    },
+    "offPathM": 10,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ματσούκι",
+      "place": "village",
+      "km": 2.4
+    }
+  },
+  "GR-osm26865031": {
+    "status": "ok",
+    "oneWayKm": 2.84,
+    "distanceKm": 5.7,
+    "ascentM": 474,
+    "startElevationM": 1774,
+    "start": {
+      "kind": "road",
+      "name": "B' Parking",
+      "parking": "B' Parking",
+      "lat": 40.05821,
+      "lon": 21.08318
+    },
+    "offPathM": 11,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Σμίξη",
+      "place": "village",
+      "km": 3.4
+    }
+  },
+  "GR-osm356502749": {
+    "status": "ok",
+    "oneWayKm": 3.64,
+    "distanceKm": 7.3,
+    "ascentM": 640,
+    "startElevationM": 1558,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.08014,
+      "lon": 21.08112
+    },
+    "offPathM": 1124,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Σμίξη",
+      "place": "village",
+      "km": 4.3
+    }
+  },
+  "GR-osm26863670": {
+    "status": "ok",
+    "oneWayKm": 4.41,
+    "distanceKm": 8.8,
+    "ascentM": 993,
+    "startElevationM": 1733,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 38.7006,
+      "lon": 22.13256
+    },
+    "offPathM": 1186,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Αθανάσιος Διάκος",
+      "place": "village",
+      "km": 3.8
+    }
+  },
+  "GR-osm26862849": {
+    "status": "ok",
+    "oneWayKm": 2.73,
+    "distanceKm": 5.5,
+    "ascentM": 585,
+    "startElevationM": 1728,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.30489,
+      "lon": 24.07035
+    },
+    "offPathM": 16,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Βώλακας",
+      "place": "village",
+      "km": 5.8
+    }
+  },
+  "GR-osm26863331": {
+    "status": "ok",
+    "oneWayKm": 6.56,
+    "distanceKm": 13.1,
+    "ascentM": 1977,
+    "startElevationM": 651,
+    "start": {
+      "kind": "road",
+      "name": "Αλεποχώρι - Καλέντζι",
+      "parking": "",
+      "lat": 37.98102,
+      "lon": 21.80146
+    },
+    "offPathM": 7,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Αλεποχώρι",
+      "place": "village",
+      "km": 0.5
+    }
+  },
+  "GR-osm352999114": {
+    "status": "ok",
+    "oneWayKm": 7.08,
+    "distanceKm": 14.2,
+    "ascentM": 1363,
+    "startElevationM": 1001,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 38.01652,
+      "lon": 21.88638
+    },
+    "offPathM": 470,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Τσαπουρνιά",
+      "place": "village",
+      "km": 0.3
+    }
+  },
+  "GR-osm283339516": {
+    "status": "ok",
+    "oneWayKm": 6.48,
+    "distanceKm": 13,
+    "ascentM": 1281,
+    "startElevationM": 967,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 37.95089,
+      "lon": 21.76464
+    },
+    "offPathM": 22,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Κουμπέρι",
+      "place": "village",
+      "km": 2.3
+    }
+  },
+  "GR-osm4932479368": {
+    "status": "ok",
+    "oneWayKm": 8.61,
+    "distanceKm": 17.2,
+    "ascentM": 1619,
+    "startElevationM": 1001,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 38.01652,
+      "lon": 21.88638
+    },
+    "offPathM": 195,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Τσαπουρνιά",
+      "place": "village",
+      "km": 0.3
+    }
+  },
+  "GR-osm3252074833": {
+    "status": "ok",
+    "oneWayKm": 5.73,
+    "distanceKm": 11.5,
+    "ascentM": 1151,
+    "startElevationM": 1195,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 35.2921,
+      "lon": 24.15695
+    },
+    "offPathM": 6,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Αμουδάρι",
+      "place": "village",
+      "km": 1.8
+    }
+  },
+  "GR-osm1964698715": {
+    "status": "ok",
+    "oneWayKm": 6.12,
+    "distanceKm": 12.2,
+    "ascentM": 1097,
+    "startElevationM": 1189,
+    "start": {
+      "kind": "road",
+      "name": "Καρυδοχώρι - Άνω Βροντού",
+      "parking": "",
+      "lat": 41.33581,
+      "lon": 23.646
+    },
+    "offPathM": 7,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Κατάφυτο",
+      "place": "village",
+      "km": 4.2
+    }
+  },
+  "GR-osm26864961": {
+    "status": "ok",
+    "oneWayKm": 2.82,
+    "distanceKm": 5.6,
+    "ascentM": 625,
+    "startElevationM": 1601,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.61514,
+      "lon": 21.40199
+    },
+    "offPathM": 8,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Αηδόνα",
+      "place": "village",
+      "km": 5.7
+    }
+  },
+  "GR-osm353189980": {
+    "status": "ok",
+    "oneWayKm": 0.79,
+    "distanceKm": 1.6,
+    "ascentM": 474,
+    "startElevationM": 1588,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.60419,
+      "lon": 21.39913
+    },
+    "offPathM": 443,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Αηδόνα",
+      "place": "village",
+      "km": 5.8
+    }
+  },
+  "GR-osm356503768": {
+    "status": "ok",
+    "oneWayKm": 1.92,
+    "distanceKm": 3.8,
+    "ascentM": 475,
+    "startElevationM": 1735,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.3084,
+      "lon": 20.91669
+    },
+    "offPathM": 18,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Πευκόφυτο",
+      "place": "village",
+      "km": 3.9
+    }
+  },
+  "GR-osm26864272": {
+    "status": "ok",
+    "oneWayKm": 3.43,
+    "distanceKm": 6.9,
+    "ascentM": 834,
+    "startElevationM": 1354,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.24501,
+      "lon": 22.13348
+    },
+    "offPathM": 5,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Αγία Κυριακή Βελβεντού",
+      "place": "village",
+      "km": 4.3
+    }
+  },
+  "GR-osm353185545": {
+    "status": "ok",
+    "oneWayKm": 3.95,
+    "distanceKm": 7.9,
+    "ascentM": 810,
+    "startElevationM": 1334,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.22332,
+      "lon": 22.10798
+    },
+    "offPathM": 8,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Βελβεντός",
+      "place": "town",
+      "km": 4.7
+    }
+  },
+  "GR-osm9999964891": {
+    "status": "ok",
+    "oneWayKm": 2.42,
+    "distanceKm": 4.8,
+    "ascentM": 764,
+    "startElevationM": 1489,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.29817,
+      "lon": 21.5668
+    },
+    "offPathM": 5,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Βλάσι",
+      "place": "village",
+      "km": 1.5
+    }
+  },
+  "GR-osm5988860389": {
+    "status": "ok",
+    "oneWayKm": 8.31,
+    "distanceKm": 16.6,
+    "ascentM": 1639,
+    "startElevationM": 625,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.10489,
+      "lon": 22.21031
+    },
+    "offPathM": 4,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Νότια",
+      "place": "village",
+      "km": 0.3
+    }
+  },
+  "GR-osm345213943": {
+    "status": "ok",
+    "oneWayKm": 7.53,
+    "distanceKm": 15.1,
+    "ascentM": 1562,
+    "startElevationM": 625,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.10489,
+      "lon": 22.21031
+    },
+    "offPathM": 6,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Νότια",
+      "place": "village",
+      "km": 0.3
+    }
+  },
+  "GR-osm345214190": {
+    "status": "ok",
+    "oneWayKm": 11.08,
+    "distanceKm": 22.2,
+    "ascentM": 1464,
+    "startElevationM": 629,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.12118,
+      "lon": 22.27705
+    },
+    "offPathM": 17,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Περίκλεια",
+      "place": "village",
+      "km": 2.5
+    }
+  },
+  "GR-osm356719443": {
+    "status": "ok",
+    "oneWayKm": 8.31,
+    "distanceKm": 16.6,
+    "ascentM": 1236,
+    "startElevationM": 1160,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 38.65451,
+      "lon": 22.06778
+    },
+    "offPathM": 803,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Διχώρι",
+      "place": "village",
+      "km": 0.2
+    }
+  },
+  "GR-osm26862514": {
+    "status": "ok",
+    "oneWayKm": 5.72,
+    "distanceKm": 11.4,
+    "ascentM": 729,
+    "startElevationM": 1539,
+    "start": {
+      "kind": "road",
+      "name": "Ιωαννίνων - Γρεβενών",
+      "parking": "",
+      "lat": 39.95494,
+      "lon": 21.10196
+    },
+    "offPathM": 24,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Περιβόλι",
+      "place": "village",
+      "km": 2.9
+    }
+  },
+  "GR-osm26862774": {
+    "status": "ok",
+    "oneWayKm": 4.8,
+    "distanceKm": 9.6,
+    "ascentM": 1142,
+    "startElevationM": 1099,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.21472,
+      "lon": 21.60109
+    },
+    "offPathM": 6,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Τροβάτο",
+      "place": "village",
+      "km": 0.7
+    }
+  },
+  "GR-osm353191838": {
+    "status": "ok",
+    "oneWayKm": 7.59,
+    "distanceKm": 15.2,
+    "ascentM": 1394,
+    "startElevationM": 1123,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.25532,
+      "lon": 21.53304
+    },
+    "offPathM": 11,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Λεοντίτο",
+      "place": "village",
+      "km": 1.1
+    }
+  },
+  "GR-osm2799773372": {
+    "status": "ok",
+    "oneWayKm": 4.55,
+    "distanceKm": 9.1,
+    "ascentM": 1343,
+    "startElevationM": 931,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.68129,
+      "lon": 21.04295
+    },
+    "offPathM": 5,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Μεγάλη Γότιστα",
+      "place": "village",
+      "km": 0.3
+    }
+  },
+  "GR-osm356498035": {
+    "status": "ok",
+    "oneWayKm": 3.73,
+    "distanceKm": 7.5,
+    "ascentM": 838,
+    "startElevationM": 1248,
+    "start": {
+      "kind": "road",
+      "name": "Διακλάδωση Συρράκου",
+      "parking": "",
+      "lat": 39.5962,
+      "lon": 21.10761
+    },
+    "offPathM": 15,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Συρράκο",
+      "place": "village",
+      "km": 0.2
+    }
+  },
+  "GR-osm26865121": {
+    "status": "ok",
+    "oneWayKm": 3.03,
+    "distanceKm": 6.1,
+    "ascentM": 489,
+    "startElevationM": 1739,
+    "start": {
+      "kind": "road",
+      "name": "Φυλακτή - Πετρίλο",
+      "parking": "",
+      "lat": 39.30358,
+      "lon": 21.62359
+    },
+    "offPathM": 1,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Βλάσι",
+      "place": "village",
+      "km": 4
+    }
+  },
+  "GR-osm353192233": {
+    "status": "ok",
+    "oneWayKm": 2.12,
+    "distanceKm": 4.2,
+    "ascentM": 597,
+    "startElevationM": 1625,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.21534,
+      "lon": 21.67929
+    },
+    "offPathM": 7,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Βραγγιανά",
+      "place": "village",
+      "km": 3.4
+    }
+  },
+  "GR-osm353192244": {
+    "status": "ok",
+    "oneWayKm": 4.34,
+    "distanceKm": 8.7,
+    "ascentM": 1350,
+    "startElevationM": 890,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.18402,
+      "lon": 21.72953
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Καροπλέσι",
+      "place": "village",
+      "km": 2.6
+    }
+  },
+  "GR-osm353192235": {
+    "status": "ok",
+    "oneWayKm": 1.33,
+    "distanceKm": 2.7,
+    "ascentM": 380,
+    "startElevationM": 1625,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.21534,
+      "lon": 21.67929
+    },
+    "offPathM": 371,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Βραγγιανά",
+      "place": "village",
+      "km": 3.4
+    }
+  },
+  "GR-osm345213762": {
+    "status": "ok",
+    "oneWayKm": 10.23,
+    "distanceKm": 20.5,
+    "ascentM": 2036,
+    "startElevationM": 322,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.0579,
+      "lon": 22.15665
+    },
+    "offPathM": 4,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Θηριόπετρα",
+      "place": "village",
+      "km": 0.3
+    }
+  },
+  "GR-osm3546184497": {
+    "status": "ok",
+    "oneWayKm": 6.67,
+    "distanceKm": 13.3,
+    "ascentM": 1595,
+    "startElevationM": 690,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.09619,
+      "lon": 22.17416
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Αετοχώρι",
+      "place": "village",
+      "km": 0.2
+    }
+  },
+  "GR-osm3209120917": {
+    "status": "ok",
+    "oneWayKm": 9.62,
+    "distanceKm": 19.2,
+    "ascentM": 1540,
+    "startElevationM": 619,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.10432,
+      "lon": 22.20941
+    },
+    "offPathM": 73,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Νότια",
+      "place": "village",
+      "km": 0.3
+    }
+  },
+  "GR-osm26862783": {
+    "status": "ok",
+    "oneWayKm": 6.42,
+    "distanceKm": 12.8,
+    "ascentM": 1073,
+    "startElevationM": 1158,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 35.13675,
+      "lon": 25.48313
+    },
+    "offPathM": 8,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Αβρακόντες",
+      "place": "village",
+      "km": 2.7
+    }
+  },
+  "GR-osm420483078": {
+    "status": "ok",
+    "oneWayKm": 3.35,
+    "distanceKm": 6.7,
+    "ascentM": 840,
+    "startElevationM": 1359,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 35.06885,
+      "lon": 25.47385
+    },
+    "offPathM": 12,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Κάτω Σύμη",
+      "place": "village",
+      "km": 2.8
+    }
+  },
+  "GR-osm347260445": {
+    "status": "ok",
+    "oneWayKm": 11.17,
+    "distanceKm": 22.3,
+    "ascentM": 998,
+    "startElevationM": 1436,
+    "start": {
+      "kind": "road",
+      "name": "Μετσόβου - Γρεβενών",
+      "parking": "",
+      "lat": 39.84187,
+      "lon": 21.20397
+    },
+    "offPathM": 23,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Μηλιά",
+      "place": "village",
+      "km": 2.5
+    }
+  },
+  "GR-osm304637761": {
+    "status": "ok",
+    "oneWayKm": 7.01,
+    "distanceKm": 14,
+    "ascentM": 957,
+    "startElevationM": 1358,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.84484,
+      "lon": 21.10766
+    },
+    "offPathM": 6,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Χρυσοβίτσα",
+      "place": "village",
+      "km": 7.8
+    }
+  },
+  "GR-osm26862515": {
+    "status": "ok",
+    "oneWayKm": 8.52,
+    "distanceKm": 17,
+    "ascentM": 1197,
+    "startElevationM": 997,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.53802,
+      "lon": 21.35585
+    },
+    "offPathM": 15,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Παλαιοχώρι",
+      "place": "village",
+      "km": 5
+    }
+  },
+  "GR-osm26863089": {
+    "status": "ok",
+    "oneWayKm": 6.02,
+    "distanceKm": 12,
+    "ascentM": 944,
+    "startElevationM": 1173,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.45582,
+      "lon": 21.32753
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Μεσοχώρα",
+      "place": "village",
+      "km": 2
+    }
+  },
+  "GR-osm26864281": {
+    "status": "ok",
+    "oneWayKm": 7.53,
+    "distanceKm": 15.1,
+    "ascentM": 847,
+    "startElevationM": 1414,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 38.7959,
+      "lon": 22.21096
+    },
+    "offPathM": 8,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Νεοχώρι",
+      "place": "village",
+      "km": 1.1
+    }
+  },
+  "GR-osm3223166884": {
+    "status": "ok",
+    "oneWayKm": 9.53,
+    "distanceKm": 19.1,
+    "ascentM": 1677,
+    "startElevationM": 1244,
+    "start": {
+      "kind": "road",
+      "name": "Χανίων - Σαμαριάς",
+      "parking": "",
+      "lat": 35.30799,
+      "lon": 23.91835
+    },
+    "offPathM": 32,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Κουστογέρακο",
+      "place": "village",
+      "km": 8.2
+    }
+  },
+  "GR-osm26865107": {
+    "status": "ok",
+    "oneWayKm": 3.31,
+    "distanceKm": 6.6,
+    "ascentM": 528,
+    "startElevationM": 1781,
+    "start": {
+      "kind": "road",
+      "name": "Καστοριάς - Φλώρινας",
+      "parking": "",
+      "lat": 40.63706,
+      "lon": 21.38605
+    },
+    "offPathM": 787,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Οξυά",
+      "place": "village",
+      "km": 4.3
+    }
+  },
+  "GR-osm5372130600": {
+    "status": "ok",
+    "oneWayKm": 4.52,
+    "distanceKm": 9,
+    "ascentM": 1138,
+    "startElevationM": 1122,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.13537,
+      "lon": 21.51694
+    },
+    "offPathM": 10,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Λιθοχώρι",
+      "place": "village",
+      "km": 0.8
+    }
+  },
+  "GR-osm353192525": {
+    "status": "ok",
+    "oneWayKm": 0.78,
+    "distanceKm": 1.6,
+    "ascentM": 452,
+    "startElevationM": 1606,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.11233,
+      "lon": 21.57166
+    },
+    "offPathM": 778,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Μοναστηράκι",
+      "place": "village",
+      "km": 3.3
+    }
+  },
+  "GR-osm85786711": {
+    "status": "ok",
+    "oneWayKm": 3.5,
+    "distanceKm": 7,
+    "ascentM": 922,
+    "startElevationM": 1197,
+    "start": {
+      "kind": "road",
+      "name": "Κρατερό - Άγιος Γερμανός",
+      "parking": "",
+      "lat": 40.85098,
+      "lon": 21.17909
+    },
+    "offPathM": 88,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Άγιος Γερμανός",
+      "place": "village",
+      "km": 2.1
+    }
+  },
+  "GR-osm26864178": {
+    "status": "ok",
+    "oneWayKm": 2.59,
+    "distanceKm": 5.2,
+    "ascentM": 530,
+    "startElevationM": 1588,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.60419,
+      "lon": 21.39913
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Αηδόνα",
+      "place": "village",
+      "km": 5.8
+    }
+  },
+  "GR-osm26865114": {
+    "status": "ok",
+    "oneWayKm": 5.6,
+    "distanceKm": 11.2,
+    "ascentM": 1391,
+    "startElevationM": 1258,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 35.30777,
+      "lon": 23.91763
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Κουστογέρακο",
+      "place": "village",
+      "km": 8.1
+    }
+  },
+  "GR-osm3721565757": {
+    "status": "ok",
+    "oneWayKm": 8.07,
+    "distanceKm": 16.1,
+    "ascentM": 1426,
+    "startElevationM": 765,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 38.86185,
+      "lon": 22.24761
+    },
+    "offPathM": 26,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Υπάτη",
+      "place": "village",
+      "km": 1.2
+    }
+  },
+  "GR-osm6985644545": {
+    "status": "ok",
+    "oneWayKm": 2.77,
+    "distanceKm": 5.5,
+    "ascentM": 674,
+    "startElevationM": 1429,
+    "start": {
+      "kind": "road",
+      "name": "Καρπενήσι - Στένωμα",
+      "parking": "",
+      "lat": 38.94101,
+      "lon": 21.75928
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Γοριανάδες",
+      "place": "village",
+      "km": 3.8
+    }
+  },
+  "GR-osm2585766949": {
+    "status": "ok",
+    "oneWayKm": 2.09,
+    "distanceKm": 4.2,
+    "ascentM": 739,
+    "startElevationM": 1418,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 38.80463,
+      "lon": 21.76894
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ανιάδα",
+      "place": "village",
+      "km": 2.5
+    }
+  },
+  "GR-osm9338308002": {
+    "status": "ok",
+    "oneWayKm": 0.33,
+    "distanceKm": 0.7,
+    "ascentM": 39,
+    "startElevationM": 2050,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.40658,
+      "lon": 21.55213
+    },
+    "offPathM": 8,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Νάματα",
+      "place": "village",
+      "km": 2.9
+    }
+  },
+  "GR-osm356503809": {
+    "status": "ok",
+    "oneWayKm": 1.4,
+    "distanceKm": 2.8,
+    "ascentM": 250,
+    "startElevationM": 1861,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.29724,
+      "lon": 20.91983
+    },
+    "offPathM": 32,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Πευκόφυτο",
+      "place": "village",
+      "km": 3.3
+    }
+  },
+  "GR-osm420483077": {
+    "status": "ok",
+    "oneWayKm": 5.26,
+    "distanceKm": 10.5,
+    "ascentM": 1114,
+    "startElevationM": 991,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 35.09448,
+      "lon": 25.53788
+    },
+    "offPathM": 316,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Χριστός",
+      "place": "village",
+      "km": 3.6
+    }
+  },
+  "GR-osm347260471": {
+    "status": "ok",
+    "oneWayKm": 5.33,
+    "distanceKm": 10.7,
+    "ascentM": 886,
+    "startElevationM": 1358,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.84484,
+      "lon": 21.10766
+    },
+    "offPathM": 986,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Χρυσοβίτσα",
+      "place": "village",
+      "km": 7.8
+    }
+  },
+  "GR-osm353191116": {
+    "status": "ok",
+    "oneWayKm": 5,
+    "distanceKm": 10,
+    "ascentM": 903,
+    "startElevationM": 1254,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.54456,
+      "lon": 21.46514
+    },
+    "offPathM": 1,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Περτούλι",
+      "place": "village",
+      "km": 0.4
+    }
+  },
+  "GR-osm353191055": {
+    "status": "ok",
+    "oneWayKm": 4.84,
+    "distanceKm": 9.7,
+    "ascentM": 1058,
+    "startElevationM": 1588,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.60419,
+      "lon": 21.39913
+    },
+    "offPathM": 11,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Αηδόνα",
+      "place": "village",
+      "km": 5.8
+    }
+  },
+  "GR-osm353188883": {
+    "status": "ok",
+    "oneWayKm": 7.15,
+    "distanceKm": 14.3,
+    "ascentM": 1130,
+    "startElevationM": 1074,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.44969,
+      "lon": 21.22616
+    },
+    "offPathM": 179,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Θεοδώριανα",
+      "place": "village",
+      "km": 2.1
+    }
+  },
+  "GR-osm6427110769": {
+    "status": "ok",
+    "oneWayKm": 4.53,
+    "distanceKm": 9.1,
+    "ascentM": 1175,
+    "startElevationM": 988,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.47353,
+      "lon": 21.25373
+    },
+    "offPathM": 5,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Αρματολικό",
+      "place": "village",
+      "km": 5.1
+    }
+  },
+  "GR-osm345211143": {
+    "status": "ok",
+    "oneWayKm": 8.08,
+    "distanceKm": 16.2,
+    "ascentM": 1063,
+    "startElevationM": 1439,
+    "start": {
+      "kind": "lift",
+      "name": "",
+      "parking": "",
+      "lat": 40.63971,
+      "lon": 21.96801
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Άνω Γραμματικό",
+      "place": "village",
+      "km": 6.8
+    }
+  },
+  "GR-osm353188448": {
+    "status": "ok",
+    "oneWayKm": 5.95,
+    "distanceKm": 11.9,
+    "ascentM": 959,
+    "startElevationM": 1244,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.50223,
+      "lon": 21.4942
+    },
+    "offPathM": 10,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Βροντερό",
+      "place": "village",
+      "km": 2
+    }
+  },
+  "GR-osm353188462": {
+    "status": "ok",
+    "oneWayKm": 7.28,
+    "distanceKm": 14.6,
+    "ascentM": 1261,
+    "startElevationM": 1114,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.52721,
+      "lon": 21.43501
+    },
+    "offPathM": 14,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Νεραϊδοχώρι",
+      "place": "village",
+      "km": 0.3
+    }
+  },
+  "GR-osm5304403912": {
+    "status": "ok",
+    "oneWayKm": 6.21,
+    "distanceKm": 12.4,
+    "ascentM": 918,
+    "startElevationM": 1213,
+    "start": {
+      "kind": "road",
+      "name": "Κόνιτσας - Λουτρών Αμαράντου",
+      "parking": "",
+      "lat": 40.17162,
+      "lon": 20.72251
+    },
+    "offPathM": 9,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Αμάραντος",
+      "place": "village",
+      "km": 1.1
+    }
+  },
+  "GR-osm4662586328": {
+    "status": "ok",
+    "oneWayKm": 1.12,
+    "distanceKm": 2.2,
+    "ascentM": 448,
+    "startElevationM": 1652,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.15152,
+      "lon": 21.71339
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Καροπλέσι",
+      "place": "village",
+      "km": 4.5
+    }
+  },
+  "GR-osm2806078758": {
+    "status": "ok",
+    "oneWayKm": 9.05,
+    "distanceKm": 18.1,
+    "ascentM": 680,
+    "startElevationM": 1390,
+    "start": {
+      "kind": "road",
+      "name": "Πεύκος-Γράμμος",
+      "parking": "",
+      "lat": 40.39981,
+      "lon": 20.84736
+    },
+    "offPathM": 432,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Αετομηλίτσα",
+      "place": "village",
+      "km": 10
+    }
+  },
+  "GR-osm26862510": {
+    "status": "ok",
+    "oneWayKm": 12.53,
+    "distanceKm": 25.1,
+    "ascentM": 2200,
+    "startElevationM": 259,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.14336,
+      "lon": 24.38328
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Καρυές",
+      "place": "town",
+      "km": 17.3
+    }
+  },
+  "GR-osm1969931435": {
+    "status": "ok",
+    "oneWayKm": 3.8,
+    "distanceKm": 7.6,
+    "ascentM": 646,
+    "startElevationM": 1629,
+    "start": {
+      "kind": "road",
+      "name": ">Καταφύγιο ΕΟΠΣ Μπέλλες",
+      "parking": "",
+      "lat": 41.31722,
+      "lon": 23.07998
+    },
+    "offPathM": 10,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Άνω Πορόια",
+      "place": "village",
+      "km": 5
+    }
+  },
+  "GR-osm26864952": {
+    "status": "ok",
+    "oneWayKm": 4.38,
+    "distanceKm": 8.8,
+    "ascentM": 1163,
+    "startElevationM": 901,
+    "start": {
+      "kind": "road",
+      "name": "Κόνιτσας - Παλαιοσελλίου",
+      "parking": "",
+      "lat": 40.05531,
+      "lon": 20.76765
+    },
+    "offPathM": 7,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Πηγή",
+      "place": "village",
+      "km": 2.1
+    }
+  },
+  "GR-osm347260465": {
+    "status": "ok",
+    "oneWayKm": 13.27,
+    "distanceKm": 26.5,
+    "ascentM": 1084,
+    "startElevationM": 1539,
+    "start": {
+      "kind": "road",
+      "name": "Ιωαννίνων - Γρεβενών",
+      "parking": "",
+      "lat": 39.95494,
+      "lon": 21.10196
+    },
+    "offPathM": 397,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Περιβόλι",
+      "place": "village",
+      "km": 2.9
+    }
+  },
+  "GR-osm353192243": {
+    "status": "ok",
+    "oneWayKm": 3.54,
+    "distanceKm": 7.1,
+    "ascentM": 1211,
+    "startElevationM": 890,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.18402,
+      "lon": 21.72953
+    },
+    "offPathM": 11,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Καροπλέσι",
+      "place": "village",
+      "km": 2.6
+    }
+  },
+  "GR-osm353192234": {
+    "status": "ok",
+    "oneWayKm": 3.24,
+    "distanceKm": 6.5,
+    "ascentM": 731,
+    "startElevationM": 1625,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 39.21534,
+      "lon": 21.67929
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Βραγγιανά",
+      "place": "village",
+      "km": 3.4
+    }
+  },
+  "GR-osm352998774": {
+    "status": "ok",
+    "oneWayKm": 7.5,
+    "distanceKm": 15,
+    "ascentM": 928,
+    "startElevationM": 1514,
+    "start": {
+      "kind": "road",
+      "name": "Τρικάλων - Χιονοδρομικού Κέντρου",
+      "parking": "",
+      "lat": 37.94629,
+      "lon": 22.431
+    },
+    "offPathM": 714,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Άνω Τρίκαλα",
+      "place": "village",
+      "km": 5.6
+    }
+  },
+  "GR-osm7100444340": {
+    "status": "ok",
+    "oneWayKm": 0.13,
+    "distanceKm": 0.3,
+    "ascentM": 343,
+    "startElevationM": 1657,
+    "start": {
+      "kind": "road",
+      "name": "Ανήλιο - Χιονοδρομικό Κέντρο",
+      "parking": "",
+      "lat": 39.74781,
+      "lon": 21.22483
+    },
+    "offPathM": 127,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ανήλιο",
+      "place": "village",
+      "km": 3.4
+    }
+  }
+}

@@ -1,0 +1,1412 @@
+{
+  "_meta": {
+    "generated": "2027-01-01",
+    "method": "Cheapest route on OpenStreetMap paths (weighted for SAC grade) from the summit to the nearest road open to cars, lift station or railway station; out and back. Ascent from Copernicus DEM GLO-90 with the surveyed summit height.",
+    "attribution": "© OpenStreetMap contributors (ODbL); Copernicus DEM GLO-90 (© DLR, Airbus; EU/ESA)"
+  },
+  "MK-osm2590602216": {
+    "status": "ok",
+    "oneWayKm": 8.07,
+    "distanceKm": 16.1,
+    "ascentM": 1543,
+    "startElevationM": 1262,
+    "start": {
+      "kind": "road",
+      "name": "Rruga Tejes",
+      "parking": "",
+      "lat": 41.81407,
+      "lon": 20.48876
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Radomirë",
+      "place": "village",
+      "km": 0.4
+    }
+  },
+  "MK-osm10879709261": {
+    "status": "ok",
+    "oneWayKm": 10.43,
+    "distanceKm": 20.9,
+    "ascentM": 1691,
+    "startElevationM": 1443,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.8071,
+      "lon": 20.61874
+    },
+    "offPathM": 415,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Стрезимир",
+      "place": "village",
+      "km": 0.2
+    }
+  },
+  "MK-osm11626809728": {
+    "status": "ok",
+    "oneWayKm": 6.42,
+    "distanceKm": 12.8,
+    "ascentM": 1235,
+    "startElevationM": 1443,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.8071,
+      "lon": 20.61874
+    },
+    "offPathM": 214,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Стрезимир",
+      "place": "village",
+      "km": 0.2
+    }
+  },
+  "MK-osm10048351731": {
+    "status": "ok",
+    "oneWayKm": 8.46,
+    "distanceKm": 16.9,
+    "ascentM": 1390,
+    "startElevationM": 1198,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.73175,
+      "lon": 20.62748
+    },
+    "offPathM": 912,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Бибање",
+      "place": "village",
+      "km": 0
+    }
+  },
+  "MK-osm470409541": {
+    "status": "ok",
+    "oneWayKm": 7.15,
+    "distanceKm": 14.3,
+    "ascentM": 1184,
+    "startElevationM": 2391,
+    "start": {
+      "kind": "lift",
+      "name": "Син врв (Церипашина)",
+      "parking": "",
+      "lat": 42.01494,
+      "lon": 20.85603
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Попова Шапка",
+      "place": "village",
+      "km": 2.6
+    }
+  },
+  "MK-osm4723968542": {
+    "status": "ok",
+    "oneWayKm": 8.67,
+    "distanceKm": 17.3,
+    "ascentM": 1661,
+    "startElevationM": 1035,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.89584,
+      "lon": 20.86086
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ѓурѓевиште",
+      "place": "village",
+      "km": 0.2
+    }
+  },
+  "MK-osm9220679894": {
+    "status": "ok",
+    "oneWayKm": 8.85,
+    "distanceKm": 17.7,
+    "ascentM": 1201,
+    "startElevationM": 1500,
+    "start": {
+      "kind": "lift",
+      "name": "",
+      "parking": "",
+      "lat": 41.96414,
+      "lon": 20.71233
+    },
+    "offPathM": 85,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Brod",
+      "place": "village",
+      "km": 3.1
+    }
+  },
+  "MK-osm5162700229": {
+    "status": "ok",
+    "oneWayKm": 9.84,
+    "distanceKm": 19.7,
+    "ascentM": 1265,
+    "startElevationM": 1400,
+    "start": {
+      "kind": "road",
+      "name": "Predljekuje",
+      "parking": "",
+      "lat": 41.99181,
+      "lon": 20.7084
+    },
+    "offPathM": 4,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Brod",
+      "place": "village",
+      "km": 0.2
+    }
+  },
+  "MK-osm5011474213": {
+    "status": "ok",
+    "oneWayKm": 7.9,
+    "distanceKm": 15.8,
+    "ascentM": 1380,
+    "startElevationM": 1807,
+    "start": {
+      "kind": "road",
+      "name": "P3",
+      "parking": "P3",
+      "lat": 42.0167,
+      "lon": 20.87847
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Попова Шапка",
+      "place": "village",
+      "km": 0.9
+    }
+  },
+  "MK-osm519596964": {
+    "status": "ok",
+    "oneWayKm": 3.95,
+    "distanceKm": 7.9,
+    "ascentM": 976,
+    "startElevationM": 1743,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.16293,
+      "lon": 20.96117
+    },
+    "offPathM": 4,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Prevallë",
+      "place": "village",
+      "km": 1.5
+    }
+  },
+  "MK-osm4510978862": {
+    "status": "ok",
+    "oneWayKm": 6.84,
+    "distanceKm": 13.7,
+    "ascentM": 1420,
+    "startElevationM": 1189,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.08573,
+      "lon": 20.92393
+    },
+    "offPathM": 4,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Вејце",
+      "place": "village",
+      "km": 0.3
+    }
+  },
+  "MK-osm26864198": {
+    "status": "ok",
+    "oneWayKm": 5.03,
+    "distanceKm": 10.1,
+    "ascentM": 1088,
+    "startElevationM": 1612,
+    "start": {
+      "kind": "lift",
+      "name": "",
+      "parking": "",
+      "lat": 41.0335,
+      "lon": 21.21885
+    },
+    "offPathM": 37,
+    "gapsM": 0,
+    "maxSac": 5,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Магарево",
+      "place": "village",
+      "km": 1.9
+    }
+  },
+  "MK-osm2019528042": {
+    "status": "ok",
+    "oneWayKm": 3.36,
+    "distanceKm": 6.7,
+    "ascentM": 825,
+    "startElevationM": 1185,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.03337,
+      "lon": 21.12758
+    },
+    "offPathM": 5,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Маловиште",
+      "place": "village",
+      "km": 0.2
+    }
+  },
+  "MK-osm26864743": {
+    "status": "ok",
+    "oneWayKm": 0.26,
+    "distanceKm": 0.5,
+    "ascentM": 107,
+    "startElevationM": 2482,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.70365,
+      "lon": 21.40309
+    },
+    "offPathM": 17,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Горно Јаболчиште",
+      "place": "village",
+      "km": 7.3
+    }
+  },
+  "MK-osm4515546867": {
+    "status": "ok",
+    "oneWayKm": 5.27,
+    "distanceKm": 10.5,
+    "ascentM": 1244,
+    "startElevationM": 1400,
+    "start": {
+      "kind": "road",
+      "name": "Sharrës",
+      "parking": "",
+      "lat": 42.18793,
+      "lon": 21.00272
+    },
+    "offPathM": 21,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Jažince",
+      "place": "village",
+      "km": 3.3
+    }
+  },
+  "MK-osm13859951110": {
+    "status": "ok",
+    "oneWayKm": 1.85,
+    "distanceKm": 3.7,
+    "ascentM": 452,
+    "startElevationM": 2141,
+    "start": {
+      "kind": "lift",
+      "name": "Lavlja vrata",
+      "parking": "",
+      "lat": 42.17705,
+      "lon": 21.04983
+    },
+    "offPathM": 6,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Првце",
+      "place": "village",
+      "km": 5.9
+    }
+  },
+  "MK-osm4831423007": {
+    "status": "ok",
+    "oneWayKm": 8.4,
+    "distanceKm": 16.8,
+    "ascentM": 902,
+    "startElevationM": 1896,
+    "start": {
+      "kind": "lift",
+      "name": "",
+      "parking": "",
+      "lat": 41.95161,
+      "lon": 20.70792
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Restelica - Restelicë",
+      "place": "village",
+      "km": 3.3
+    }
+  },
+  "MK-osm4644412785": {
+    "status": "ok",
+    "oneWayKm": 8.61,
+    "distanceKm": 17.2,
+    "ascentM": 1015,
+    "startElevationM": 1896,
+    "start": {
+      "kind": "lift",
+      "name": "",
+      "parking": "",
+      "lat": 41.95161,
+      "lon": 20.70792
+    },
+    "offPathM": 527,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Restelica - Restelicë",
+      "place": "village",
+      "km": 3.3
+    }
+  },
+  "MK-osm11581867508": {
+    "status": "ok",
+    "oneWayKm": 8.18,
+    "distanceKm": 16.4,
+    "ascentM": 1323,
+    "startElevationM": 1230,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.80869,
+      "lon": 20.78732
+    },
+    "offPathM": 1102,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Долно Јеловце",
+      "place": "village",
+      "km": 4.2
+    }
+  },
+  "MK-osm4644411011": {
+    "status": "ok",
+    "oneWayKm": 5.99,
+    "distanceKm": 12,
+    "ascentM": 1342,
+    "startElevationM": 1339,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.06437,
+      "lon": 20.84293
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Вешала",
+      "place": "village",
+      "km": 0.4
+    }
+  },
+  "MK-osm4992608399": {
+    "status": "ok",
+    "oneWayKm": 4.7,
+    "distanceKm": 9.4,
+    "ascentM": 1326,
+    "startElevationM": 1202,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.08351,
+      "lon": 20.92383
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Вејце",
+      "place": "village",
+      "km": 0.1
+    }
+  },
+  "MK-osm4989853297": {
+    "status": "ok",
+    "oneWayKm": 8.14,
+    "distanceKm": 16.3,
+    "ascentM": 862,
+    "startElevationM": 1807,
+    "start": {
+      "kind": "road",
+      "name": "P3",
+      "parking": "P3",
+      "lat": 42.0167,
+      "lon": 20.87847
+    },
+    "offPathM": 10,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Попова Шапка",
+      "place": "village",
+      "km": 0.9
+    }
+  },
+  "MK-osm8845716957": {
+    "status": "ok",
+    "oneWayKm": 15.59,
+    "distanceKm": 31.2,
+    "ascentM": 2022,
+    "startElevationM": 634,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.96979,
+      "lon": 21.64067
+    },
+    "offPathM": 5,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Скочивир",
+      "place": "village",
+      "km": 0.5
+    }
+  },
+  "MK-osm5814707274": {
+    "status": "ok",
+    "oneWayKm": 11.49,
+    "distanceKm": 23,
+    "ascentM": 1697,
+    "startElevationM": 1319,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.05282,
+      "lon": 20.82619
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 4,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Бозовце",
+      "place": "village",
+      "km": 0.1
+    }
+  },
+  "MK-osm5143807177": {
+    "status": "ok",
+    "oneWayKm": 7.94,
+    "distanceKm": 15.9,
+    "ascentM": 1302,
+    "startElevationM": 1319,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.05282,
+      "lon": 20.82619
+    },
+    "offPathM": 232,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Бозовце",
+      "place": "village",
+      "km": 0.1
+    }
+  },
+  "MK-osm4284806617": {
+    "status": "ok",
+    "oneWayKm": 6.05,
+    "distanceKm": 12.1,
+    "ascentM": 1158,
+    "startElevationM": 1345,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.05455,
+      "lon": 20.82685
+    },
+    "offPathM": 371,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Бозовце",
+      "place": "village",
+      "km": 0.1
+    }
+  },
+  "MK-osm4989867511": {
+    "status": "ok",
+    "oneWayKm": 10.98,
+    "distanceKm": 22,
+    "ascentM": 1685,
+    "startElevationM": 1319,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.05282,
+      "lon": 20.82619
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Бозовце",
+      "place": "village",
+      "km": 0.1
+    }
+  },
+  "MK-osm642545044": {
+    "status": "ok",
+    "oneWayKm": 6.3,
+    "distanceKm": 12.6,
+    "ascentM": 1256,
+    "startElevationM": 1242,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 42.22537,
+      "lon": 21.1703
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Vatë",
+      "place": "village",
+      "km": 3.6
+    }
+  },
+  "MK-osm1875768525": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Белица",
+      "place": "village",
+      "km": 6.8
+    }
+  },
+  "MK-osm1875768550": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Белица",
+      "place": "village",
+      "km": 6.1
+    }
+  },
+  "MK-osm5812784176": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Белица",
+      "place": "village",
+      "km": 5.4
+    }
+  },
+  "MK-osm6593125965": {
+    "status": "ok",
+    "oneWayKm": 7.24,
+    "distanceKm": 14.5,
+    "ascentM": 1240,
+    "startElevationM": 1164,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.99566,
+      "lon": 21.24128
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Нижеполе",
+      "place": "village",
+      "km": 1.5
+    }
+  },
+  "MK-osm8849257094": {
+    "status": "ok",
+    "oneWayKm": 4.05,
+    "distanceKm": 8.1,
+    "ascentM": 947,
+    "startElevationM": 1203,
+    "start": {
+      "kind": "road",
+      "name": "R29376",
+      "parking": "",
+      "lat": 40.97722,
+      "lon": 21.09703
+    },
+    "offPathM": 19,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Сливница",
+      "place": "village",
+      "km": 2.4
+    }
+  },
+  "MK-osm696964994": {
+    "status": "ok",
+    "oneWayKm": 6.85,
+    "distanceKm": 13.7,
+    "ascentM": 1272,
+    "startElevationM": 1138,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.61747,
+      "lon": 20.578
+    },
+    "offPathM": 4,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Битуше",
+      "place": "village",
+      "km": 0.9
+    }
+  },
+  "MK-osm11222197559": {
+    "status": "ok",
+    "oneWayKm": 7.54,
+    "distanceKm": 15.1,
+    "ascentM": 1382,
+    "startElevationM": 1187,
+    "start": {
+      "kind": "road",
+      "name": "Rruga Zagrad",
+      "parking": "",
+      "lat": 41.70253,
+      "lon": 20.50101
+    },
+    "offPathM": 4,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Zagrad",
+      "place": "village",
+      "km": 0.1
+    }
+  },
+  "MK-osm11222197558": {
+    "status": "ok",
+    "oneWayKm": 7.76,
+    "distanceKm": 15.5,
+    "ascentM": 1451,
+    "startElevationM": 1187,
+    "start": {
+      "kind": "road",
+      "name": "Rruga Zagrad",
+      "parking": "",
+      "lat": 41.70253,
+      "lon": 20.50101
+    },
+    "offPathM": 266,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Zagrad",
+      "place": "village",
+      "km": 0.1
+    }
+  },
+  "MK-osm5046248833": {
+    "status": "ok",
+    "oneWayKm": 9.58,
+    "distanceKm": 19.2,
+    "ascentM": 1148,
+    "startElevationM": 1484,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.87864,
+      "lon": 20.52163
+    },
+    "offPathM": 6,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Cajë",
+      "place": "village",
+      "km": 0.3
+    }
+  },
+  "MK-osm5387110181": {
+    "status": "ok",
+    "oneWayKm": 7.93,
+    "distanceKm": 15.9,
+    "ascentM": 633,
+    "startElevationM": 1763,
+    "start": {
+      "kind": "road",
+      "name": "Jezerće",
+      "parking": "",
+      "lat": 41.90095,
+      "lon": 20.62963
+    },
+    "offPathM": 55,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Restelica - Restelicë",
+      "place": "village",
+      "km": 5.8
+    }
+  },
+  "MK-osm696964876": {
+    "status": "ok",
+    "oneWayKm": 6.2,
+    "distanceKm": 12.4,
+    "ascentM": 1348,
+    "startElevationM": 1137,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.61728,
+      "lon": 20.57937
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Битуше",
+      "place": "village",
+      "km": 0.8
+    }
+  },
+  "MK-osm4344124105": {
+    "status": "ok",
+    "oneWayKm": 6.23,
+    "distanceKm": 12.5,
+    "ascentM": 1263,
+    "startElevationM": 1137,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.61728,
+      "lon": 20.57937
+    },
+    "offPathM": 1256,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Битуше",
+      "place": "village",
+      "km": 0.8
+    }
+  },
+  "MK-osm8848292748": {
+    "status": "ok",
+    "oneWayKm": 8.66,
+    "distanceKm": 17.3,
+    "ascentM": 1039,
+    "startElevationM": 1350,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 40.97842,
+      "lon": 21.25206
+    },
+    "offPathM": 237,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Нижеполе",
+      "place": "village",
+      "km": 3.4
+    }
+  },
+  "MK-osm5094145552": {
+    "status": "ok",
+    "oneWayKm": 9.83,
+    "distanceKm": 19.7,
+    "ascentM": 1606,
+    "startElevationM": 915,
+    "start": {
+      "kind": "road",
+      "name": "Κρατερό - Αγία Παρασκευή",
+      "parking": "",
+      "lat": 40.85785,
+      "lon": 21.32084
+    },
+    "offPathM": 44,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Кишава",
+      "place": "village",
+      "km": 3.4
+    }
+  },
+  "MK-osm5094078482": {
+    "status": "ok",
+    "oneWayKm": 12.85,
+    "distanceKm": 25.7,
+    "ascentM": 2083,
+    "startElevationM": 915,
+    "start": {
+      "kind": "road",
+      "name": "Κρατερό - Αγία Παρασκευή",
+      "parking": "",
+      "lat": 40.85785,
+      "lon": 21.32084
+    },
+    "offPathM": 274,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Кишава",
+      "place": "village",
+      "km": 3.4
+    }
+  },
+  "MK-osm26862958": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Новак",
+      "place": "village",
+      "km": 2.9
+    }
+  },
+  "MK-osm4985346788": {
+    "status": "ok",
+    "oneWayKm": 14.92,
+    "distanceKm": 29.8,
+    "ascentM": 1483,
+    "startElevationM": 971,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.42034,
+      "lon": 20.79156
+    },
+    "offPathM": 693,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Врбјани",
+      "place": "village",
+      "km": 0.2
+    }
+  },
+  "MK-osm1895948243": {
+    "status": "ok",
+    "oneWayKm": 6.53,
+    "distanceKm": 13.1,
+    "ascentM": 1024,
+    "startElevationM": 1381,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.49594,
+      "lon": 20.58229
+    },
+    "offPathM": 32,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Броштица",
+      "place": "village",
+      "km": 0.5
+    }
+  },
+  "MK-osm698004658": {
+    "status": "ok",
+    "oneWayKm": 5.55,
+    "distanceKm": 11.1,
+    "ascentM": 872,
+    "startElevationM": 1451,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.22471,
+      "lon": 20.55325
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Горна Белица",
+      "place": "village",
+      "km": 0.3
+    }
+  },
+  "MK-osm5020442822": {
+    "status": "ok",
+    "oneWayKm": 2,
+    "distanceKm": 4,
+    "ascentM": 602,
+    "startElevationM": 1651,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.2729,
+      "lon": 20.54001
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Лабуништа",
+      "place": "village",
+      "km": 4.9
+    }
+  },
+  "MK-osm9161427583": {
+    "status": "ok",
+    "oneWayKm": 3.2,
+    "distanceKm": 6.4,
+    "ascentM": 674,
+    "startElevationM": 1451,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.22471,
+      "lon": 20.55325
+    },
+    "offPathM": 614,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Горна Белица",
+      "place": "village",
+      "km": 0.3
+    }
+  },
+  "MK-osm1696045002": {
+    "status": "ok",
+    "oneWayKm": 6.19,
+    "distanceKm": 12.4,
+    "ascentM": 1216,
+    "startElevationM": 1036,
+    "start": {
+      "kind": "road",
+      "name": "R1210",
+      "parking": "",
+      "lat": 42.11294,
+      "lon": 22.52049
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Саса",
+      "place": "village",
+      "km": 2.7
+    }
+  },
+  "MK-osm4985350519": {
+    "status": "ok",
+    "oneWayKm": 9.12,
+    "distanceKm": 18.2,
+    "ascentM": 1049,
+    "startElevationM": 1276,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.75451,
+      "lon": 20.78353
+    },
+    "offPathM": 63,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Дуф",
+      "place": "village",
+      "km": 0
+    }
+  },
+  "MK-osm702868839": {
+    "status": "ok",
+    "oneWayKm": 5.6,
+    "distanceKm": 11.2,
+    "ascentM": 739,
+    "startElevationM": 1435,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.95496,
+      "lon": 20.57068
+    },
+    "offPathM": 151,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Turaj",
+      "place": "village",
+      "km": 2.2
+    }
+  },
+  "MK-osm26863668": {
+    "status": "ok",
+    "oneWayKm": 3.46,
+    "distanceKm": 6.9,
+    "ascentM": 527,
+    "startElevationM": 1653,
+    "start": {
+      "kind": "road",
+      "name": "R2238",
+      "parking": "",
+      "lat": 41.62667,
+      "lon": 20.68207
+    },
+    "offPathM": 5,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Галичник",
+      "place": "village",
+      "km": 4.2
+    }
+  },
+  "MK-osm9148154489": {
+    "status": "ok",
+    "oneWayKm": 6.72,
+    "distanceKm": 13.4,
+    "ascentM": 1009,
+    "startElevationM": 1653,
+    "start": {
+      "kind": "road",
+      "name": "R2238",
+      "parking": "",
+      "lat": 41.62667,
+      "lon": 20.68207
+    },
+    "offPathM": 2,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Галичник",
+      "place": "village",
+      "km": 4.2
+    }
+  },
+  "MK-osm1895918084": {
+    "status": "ok",
+    "oneWayKm": 3.12,
+    "distanceKm": 6.2,
+    "ascentM": 557,
+    "startElevationM": 1491,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.59521,
+      "lon": 20.65633
+    },
+    "offPathM": 1,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Галичник",
+      "place": "village",
+      "km": 0.2
+    }
+  },
+  "MK-osm3546184497": {
+    "status": "ok",
+    "oneWayKm": 13.34,
+    "distanceKm": 26.7,
+    "ascentM": 1724,
+    "startElevationM": 1703,
+    "start": {
+      "kind": "road",
+      "name": "R1108",
+      "parking": "",
+      "lat": 41.19762,
+      "lon": 22.21422
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Радња",
+      "place": "village",
+      "km": 8.7
+    }
+  },
+  "MK-osm3209120917": {
+    "status": "ok",
+    "oneWayKm": 8.43,
+    "distanceKm": 16.9,
+    "ascentM": 1025,
+    "startElevationM": 1703,
+    "start": {
+      "kind": "road",
+      "name": "R1108",
+      "parking": "",
+      "lat": 41.19762,
+      "lon": 22.21422
+    },
+    "offPathM": 73,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Радња",
+      "place": "village",
+      "km": 8.7
+    }
+  },
+  "MK-osm85786711": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Љубојно",
+      "place": "village",
+      "km": 3.8
+    }
+  },
+  "MK-osm26862541": {
+    "status": "ok",
+    "oneWayKm": 6.62,
+    "distanceKm": 13.2,
+    "ascentM": 1630,
+    "startElevationM": 693,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.61977,
+      "lon": 21.51362
+    },
+    "offPathM": 593,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Бистрица",
+      "place": "village",
+      "km": 0.4
+    }
+  },
+  "MK-osm9195296915": {
+    "status": "no-path",
+    "nearestPlace": {
+      "name": "Селце",
+      "place": "village",
+      "km": 3.7
+    }
+  },
+  "MK-osm10926456436": {
+    "status": "ok",
+    "oneWayKm": 8.13,
+    "distanceKm": 16.3,
+    "ascentM": 1015,
+    "startElevationM": 1160,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.49684,
+      "lon": 20.81647
+    },
+    "offPathM": 16,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Горна Душегубица",
+      "place": "village",
+      "km": 0.1
+    }
+  },
+  "MK-osm442887690": {
+    "status": "ok",
+    "oneWayKm": 7.19,
+    "distanceKm": 14.4,
+    "ascentM": 1146,
+    "startElevationM": 1036,
+    "start": {
+      "kind": "road",
+      "name": "R1210",
+      "parking": "",
+      "lat": 42.11294,
+      "lon": 22.52049
+    },
+    "offPathM": 26,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Саса",
+      "place": "village",
+      "km": 2.7
+    }
+  },
+  "MK-osm9161445400": {
+    "status": "ok",
+    "oneWayKm": 3.89,
+    "distanceKm": 7.8,
+    "ascentM": 718,
+    "startElevationM": 1392,
+    "start": {
+      "kind": "road",
+      "name": "R2241",
+      "parking": "",
+      "lat": 41.32524,
+      "lon": 20.55235
+    },
+    "offPathM": 306,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Лакаица",
+      "place": "village",
+      "km": 1.6
+    }
+  },
+  "MK-osm26862789": {
+    "status": "ok",
+    "oneWayKm": 1.38,
+    "distanceKm": 2.8,
+    "ascentM": 278,
+    "startElevationM": 1784,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 41.66966,
+      "lon": 21.05526
+    },
+    "offPathM": 17,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Бенче",
+      "place": "village",
+      "km": 4.5
+    }
+  },
+  "MK-osm345214190": {
+    "status": "ok",
+    "oneWayKm": 6.77,
+    "distanceKm": 13.5,
+    "ascentM": 885,
+    "startElevationM": 1703,
+    "start": {
+      "kind": "road",
+      "name": "R1108",
+      "parking": "",
+      "lat": 41.19762,
+      "lon": 22.21422
+    },
+    "offPathM": 17,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Радња",
+      "place": "village",
+      "km": 8.7
+    }
+  }
+}

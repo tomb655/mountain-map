@@ -1,0 +1,88 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "sections": "Famous Iranian peaks: standard routes from general guidebook knowledge"
+  },
+  "IR-osm25944923": {
+    "difficulty": "challenging",
+    "difficultyReason": "Non-technical trek (T3) on the south route, but to 5,609 m; sulphur fumes near the summit.",
+    "summary": "Damavand is a dormant volcano and the highest peak in Iran, and the highest volcano in Asia.",
+    "normalRoute": {
+      "start": "Polour, then by vehicle to Goosfand Sara (3,000 m)",
+      "parking": "Goosfand Sara",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2-3 days",
+      "description": "The south route climbs from Goosfand Sara to the Bargah-e Sevom hut (4,200 m), then up a long ridge of scree and snow past the frozen waterfall to the sulphurous summit crater."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Summer, June to September. Winter ascents are serious.",
+    "hazards": [
+      "Altitude sickness",
+      "Sulphur fumes at the summit",
+      "Cold winds"
+    ],
+    "nearestTown": "Polour"
+  },
+  "IR-osm692947979": {
+    "difficulty": "technical",
+    "difficultyReason": "Walkers take the south ridge (T4); the famous north face is a major alpine rock climb.",
+    "summary": "Alam-Kuh is the second-highest peak in Iran, in the Takht-e Soleyman massif of the central Alborz.",
+    "normalRoute": {
+      "start": "Rudbarak, via the Sarchal hut",
+      "parking": "Vandarbon (above Rudbarak)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2-3 days",
+      "description": "From Vandarbon walk up to the Sarchal hut (3,900 m), then climb the south-west ridge over scree to the summit. The 800 m granite north face is one of Asia's classic big walls."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Summer.",
+    "hazards": [
+      "Glaciers on the north side",
+      "Loose scree",
+      "Altitude"
+    ],
+    "nearestTown": "Rudbarak"
+  },
+  "IR-osm3278082076": {
+    "difficulty": "challenging",
+    "difficultyReason": "Trek (T3) on scree to the crater lake summit of an extinct volcano.",
+    "summary": "Sabalan is an extinct volcano in north-west Iran, with a frozen crater lake at its summit.",
+    "normalRoute": {
+      "start": "Shabil or Alvares, via the Sabalan hut (4,000 m)",
+      "parking": "Shabil hot springs",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2 days",
+      "description": "From the road end above Shabil walk to the mountaineering hut at about 4,000 m, then climb scree slopes to the summit and its crater lake."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Summer.",
+    "hazards": [
+      "Altitude",
+      "Cold winds",
+      "Snow into July"
+    ],
+    "nearestTown": "Meshgin Shahr"
+  }
+}

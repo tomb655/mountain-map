@@ -1,0 +1,87 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "sections": "Famous Kenyan peaks: standard routes from general guidebook knowledge"
+  },
+  "KE-osm294560693": {
+    "difficulty": "technical",
+    "difficultyReason": "Batian, the main summit, is a rock climb (Normal Route on the north face, about grade IV / 5.8) at high altitude.",
+    "summary": "Mount Kenya's Batian summit is the highest point in Kenya and the second-highest in Africa, a steep volcanic plug.",
+    "normalRoute": {
+      "start": "Chogoria, Sirimon or Naro Moru gates, via Shipton's or Austrian hut",
+      "parking": "Park gate",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "4-6 days round trip",
+      "description": "Approach via the Sirimon or Chogoria route to Shipton's or Austrian hut. The North Face Standard Route climbs around 20 pitches of rock to Batian; Nelion is climbed from the south-east side."
+    },
+    "gearPreset": "highalpine",
+    "bestMonths": [
+      "Jan",
+      "Feb",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Driest in January-February and August-September.",
+    "hazards": [
+      "Technical rock climbing at altitude",
+      "Rapid weather changes",
+      "Altitude sickness"
+    ],
+    "nearestTown": "Nanyuki"
+  },
+  "KE-osm612932142": {
+    "difficulty": "challenging",
+    "difficultyReason": "Trekking summit (T3) of Mount Kenya, reached before dawn on scree and rocky paths.",
+    "summary": "Point Lenana is Mount Kenya's trekking summit, the highest point that walkers can reach.",
+    "normalRoute": {
+      "start": "Sirimon, Chogoria or Naro Moru gates",
+      "parking": "Park gate",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "3-5 days round trip",
+      "description": "The Sirimon-Chogoria traverse is the classic: trek to Shipton's camp, then make a pre-dawn climb to Point Lenana and descend the scenic Chogoria route past Lake Michaelson."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jan",
+      "Feb",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Driest in January-February and August-September.",
+    "hazards": [
+      "Altitude sickness",
+      "Cold and icy paths at dawn"
+    ],
+    "nearestTown": "Nanyuki"
+  },
+  "KE-osm5159549721": {
+    "difficulty": "moderate",
+    "difficultyReason": "Long moorland walk (T2) in the Aberdare National Park; an armed ranger may be required.",
+    "summary": "Ol Donyo Lesatima (Mount Satima) is the highest point of the Aberdare Range.",
+    "normalRoute": {
+      "start": "Aberdare National Park moorland track",
+      "parking": "End of the moorland track",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-6",
+      "description": "From the park road on the moorland, walk over tussocky heath to the summit. Buffalo and elephants roam the area."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Jan",
+      "Feb",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Dry seasons.",
+    "hazards": [
+      "Wildlife",
+      "Boggy ground",
+      "Mist"
+    ],
+    "nearestTown": "Nyeri"
+  }
+}

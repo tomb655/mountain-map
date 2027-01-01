@@ -1,0 +1,778 @@
+{
+ "_meta": {
+  "source": "Camptocamp.org (CC BY-SA)",
+  "generated": "2027-01-01"
+ },
+ "MA-osm87828608": {
+  "waypoint": 40169,
+  "url": "https://www.camptocamp.org/waypoints/40169",
+  "matchedBy": "position",
+  "offsetM": 53,
+  "routes": [
+   {
+    "id": 621674,
+    "title": "Boucle via le refuge du Toubkal et Tachedirt",
+    "titlePrefix": "Raids en étoile du Toubkal",
+    "lang": "fr",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 8000,
+    "days": [
+     "6"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 474528,
+    "title": "per l'Ikhibi Sud e la cresta W, discesa per l'Ikhibi Nord",
+    "titlePrefix": "Djebel Toubkal",
+    "lang": "it",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1142,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 378881,
+    "title": "en boucle depuis Imlil par Tizi Likemt et le lac d'Ifni",
+    "titlePrefix": "Grand Tour du Toubkal",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "6"
+    ],
+    "quality": "great"
+   },
+   {
+    "id": 259297,
+    "title": "Asni >> Imlil",
+    "titlePrefix": "Grand Tour du Toubkal",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed",
+     "hiking"
+    ],
+    "hiking": "T5",
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 7690,
+    "days": [
+     "10+"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 122828,
+    "title": "boucle depuis Imlil",
+    "titlePrefix": "Grand Tour du Toubkal",
+    "lang": "fr",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 8000,
+    "days": [
+     "6"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 54293,
+    "title": "Djebel Toubkal via normale",
+    "titlePrefix": "Djebel Toubkal",
+    "lang": "it",
+    "activities": [
+     "skitouring",
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 950,
+    "days": [
+     "2"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "MA-osm1074922700": {
+  "waypoint": 117689,
+  "url": "https://www.camptocamp.org/waypoints/117689",
+  "matchedBy": "position",
+  "offsetM": 12,
+  "routes": [
+   {
+    "id": 621674,
+    "title": "Boucle via le refuge du Toubkal et Tachedirt",
+    "titlePrefix": "Raids en étoile du Toubkal",
+    "lang": "fr",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 8000,
+    "days": [
+     "6"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 55567,
+    "title": "Timzguida et Ras Ouanoukrim par le Tizi n'Ouagane et l'arête E",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "skitouring",
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": 900,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 45878,
+    "title": "Couloir NE du Ras, en boucle par le Timezguida",
+    "titlePrefix": "Timezguida",
+    "lang": "fr",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1000,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "MA-osm431222292": {
+  "waypoint": 195595,
+  "url": "https://www.camptocamp.org/waypoints/195595",
+  "matchedBy": "position",
+  "offsetM": 54,
+  "routes": [
+   {
+    "id": 1470803,
+    "title": "En aller-retour depuis le refuge de Tarkeddit",
+    "titlePrefix": "Ighil M'Goun",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1080,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 1412900,
+    "title": "M’Goun depuis Aït Sàid",
+    "titlePrefix": "M'Goun West",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 2500,
+    "days": [
+     "2",
+     "3",
+     "4"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 1030561,
+    "title": "en boucle depuis la vallée des Ait Bou Oulli",
+    "titlePrefix": "Ighil M'Goun",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "5"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 813889,
+    "title": "Traversée N - S du massif du M'Goun",
+    "titlePrefix": "Ighil M'Goun",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "4"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 490179,
+    "title": "Salita attraverso la Tarkeddid e ritorno per l'Igoudamene",
+    "titlePrefix": "Ighil M'Goun",
+    "lang": "it",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 3200,
+    "days": [
+     "2",
+     "3",
+     "4"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 251408,
+    "title": "Ighil M'Goun par la vallée d'Arous-Azib Ikkis et Plateau Tarkeddit",
+    "titlePrefix": "Ighil M'Goun",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 2670,
+    "days": [
+     "3"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 219059,
+    "title": "Djebel M'Goun, versant N, par le col Tizi  n'Ayt Immi - Iffri n'Okhlifa -col Oumsoud",
+    "titlePrefix": "Ighil M'Goun",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD-",
+    "viaFerrata": null,
+    "gainM": 2288,
+    "days": [
+     "3"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 195679,
+    "title": "Djebel M'Goun - par la vallée d'Arous - plateau et ref. Tarkeddit - Oulilimt (bivouac)",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T4",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 2288,
+    "days": [
+     "2"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "MA-osm2186773999": {
+  "waypoint": 41139,
+  "url": "https://www.camptocamp.org/waypoints/41139",
+  "matchedBy": "name",
+  "offsetM": 29,
+  "routes": [
+   {
+    "id": 474631,
+    "title": "Salita al Tiz n'Afella e Cresta NNW",
+    "titlePrefix": "Akioud",
+    "lang": "it",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 820,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 55568,
+    "title": "Voie normale par l'Amrharas-n-igliouia et l'arête N",
+    "titlePrefix": "Akioud",
+    "lang": "fr",
+    "activities": [
+     "skitouring",
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": 830,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "MA-osm2370763775": {
+  "waypoint": 168807,
+  "url": "https://www.camptocamp.org/waypoints/168807",
+  "matchedBy": "name",
+  "offsetM": 211,
+  "routes": [
+   {
+    "id": 168808,
+    "title": "De Tachedirt à Amsouzart",
+    "titlePrefix": "Iferouane",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "3"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "MA-osm2370763786": {
+  "waypoint": 228630,
+  "url": "https://www.camptocamp.org/waypoints/228630",
+  "matchedBy": "name",
+  "offsetM": 403,
+  "routes": [
+   {
+    "id": 1195629,
+    "title": "Traversée N→S",
+    "titlePrefix": "Aksoual",
+    "lang": "fr",
+    "activities": [
+     "mountain_climbing",
+     "hiking"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "medium"
+   },
+   {
+    "id": 619682,
+    "title": "Brèche de l'Arzane",
+    "titlePrefix": "Aksoual",
+    "lang": "fr",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1400,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 418847,
+    "title": "Couloir di Pasqua",
+    "titlePrefix": "Aksoual",
+    "lang": "it",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1300,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "MA-osm2370763794": {
+  "waypoint": 1089462,
+  "url": "https://www.camptocamp.org/waypoints/1089462",
+  "matchedBy": "name",
+  "offsetM": 0,
+  "routes": [
+   {
+    "id": 1089468,
+    "title": "Face N",
+    "titlePrefix": "Oumassine",
+    "lang": "fr",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 1089467,
+    "title": "Face NW et canyon",
+    "titlePrefix": "Oumassine W",
+    "lang": "fr",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "draft"
+   }
+  ]
+ },
+ "MA-osm2370763782": {
+  "waypoint": 38232,
+  "url": "https://www.camptocamp.org/waypoints/38232",
+  "matchedBy": "position",
+  "offsetM": 95,
+  "routes": [
+   {
+    "id": 228634,
+    "title": "Traversée de l'Annrhemer au Bou Iguenouane, puis traversée du Tamda pour rejoindre le tizi Likemt",
+    "titlePrefix": "Iguenouane",
+    "lang": "fr",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": 500,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 169388,
+    "title": "Par la crête N",
+    "titlePrefix": "Iguenouane",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1582,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 46366,
+    "title": "du refuge de Tachedirt",
+    "titlePrefix": "Iguenouane",
+    "lang": "fr",
+    "activities": [
+     "skitouring",
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1600,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "MA-osm2370763778": {
+  "waypoint": 1089466,
+  "url": "https://www.camptocamp.org/waypoints/1089466",
+  "matchedBy": "name",
+  "offsetM": 1,
+  "routes": []
+ },
+ "MA-osm2674786261": {
+  "waypoint": 228156,
+  "url": "https://www.camptocamp.org/waypoints/228156",
+  "matchedBy": "position",
+  "offsetM": 72,
+  "routes": []
+ },
+ "MA-osm3278736615": {
+  "waypoint": 475540,
+  "url": "https://www.camptocamp.org/waypoints/475540",
+  "matchedBy": "position",
+  "offsetM": 69,
+  "routes": [
+   {
+    "id": 475541,
+    "title": "da Tizi n'Tsalli per il versante NW",
+    "titlePrefix": "Jbel Azourki",
+    "lang": "it",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1100,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "MA-osm6980170278": {
+  "waypoint": 41729,
+  "url": "https://www.camptocamp.org/waypoints/41729",
+  "matchedBy": "name",
+  "offsetM": 61,
+  "routes": [
+   {
+    "id": 228631,
+    "title": "Sommet de l'Angour par couloir N",
+    "titlePrefix": "Angour",
+    "lang": "fr",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "PD-",
+    "viaFerrata": null,
+    "gainM": 1000,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 168792,
+    "title": "travesía Oukaimeden - Tachedirt",
+    "titlePrefix": "Angour",
+    "lang": "es",
+    "activities": [
+     "mountain_climbing",
+     "hiking"
+    ],
+    "hiking": "T5",
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 140419,
+    "title": "voie normale ( arête SW )",
+    "titlePrefix": "Angour",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 1000,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 55499,
+    "title": "Tour par Oukameiden - Tachedirt - Timichi",
+    "titlePrefix": "Angour",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": 600,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "MA-osm2370763789": {
+  "waypoint": 41728,
+  "url": "https://www.camptocamp.org/waypoints/41728",
+  "matchedBy": "position",
+  "offsetM": 51,
+  "routes": [
+   {
+    "id": 168789,
+    "title": "Montée par Arba Tighedouine et le lac d'Iferd (entrée N du plateau du Yagour)",
+    "titlePrefix": "Adrar Meltsene",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "4"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 55498,
+    "title": "Arête Nord - depuis Ouigrene",
+    "titlePrefix": "Adrar Meltsene",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "AD-",
+    "viaFerrata": null,
+    "gainM": 2300,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "MA-osm6980175141": {
+  "waypoint": 41758,
+  "url": "https://www.camptocamp.org/waypoints/41758",
+  "matchedBy": "position",
+  "offsetM": 261,
+  "routes": [
+   {
+    "id": 201864,
+    "title": "Tour anti-horaire de l'Adrar Oukaimeden",
+    "titlePrefix": "Oukaimeden / Oukameiden",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T1",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1260,
+    "days": [
+     "2"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 194557,
+    "title": "traversée arête EW",
+    "titlePrefix": "Oukaimeden / Oukameiden",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 600,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 55526,
+    "title": "Arête WE",
+    "titlePrefix": "Oukaimeden / Oukameiden",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD+",
+    "viaFerrata": null,
+    "gainM": 700,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "MA-osm6146383973": {
+  "waypoint": 475898,
+  "url": "https://www.camptocamp.org/waypoints/475898",
+  "matchedBy": "position",
+  "offsetM": 16,
+  "routes": []
+ }
+}
