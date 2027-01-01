@@ -64,9 +64,22 @@ The front end works without all of these and hides the feature when a field is m
 
 Ticked as features land on the `claude/site-features-06fd23` branch.
 
-- [ ] Shareable URLs and history
-- [ ] Peak list view
-- [ ] Status counts, zoom to results, tinted clusters
-- [ ] Panel improvements
-- [ ] Climbed list
-- [ ] World view country list
+- [x] Shareable URLs and history (`src/router.ts`; `toParams`/`fromParams` in `filters.ts`)
+- [x] Peak list view (`src/list.ts`)
+- [x] Status counts, zoom to results, clusters ringed by difficulty mix; fits and flights allow for the list and panel
+- [x] Panel improvements: quick actions, m/ft toggle (`src/units.ts`), previous/next with ← →, focus in and back out
+- [x] Climbed list with progress, filter, CSV/JSON export and import (`src/climbed.ts`)
+- [x] World view country list
+- [x] Accessibility, part 1: search combobox ARIA, inert closed panel, Escape closes filters, focus rings, reduced motion
+- [ ] Mobile bottom sheet that drags between heights; full-screen filters with a "Show N peaks" button
+- [ ] Markers reachable by keyboard in a sensible order (Leaflet makes them focusable, but in DOM order)
+- [ ] Contrast check on pale "estimated" icons and the grey "not rated" segment of cluster rings
+- [ ] World view: peak counts before a country is opened (needs `peakCount` in `countries.json`)
+- [ ] Only rebuild markers when the filtered set actually changes (today every filter change rebuilds them all)
+
+## Notes for whoever picks this up
+
+- `window.mountainMap` exposes `map`, `enterCountry`, `backToWorld` and `markerById` for automated checks.
+- localStorage keys: `mountain-map-filters-v1`, `mountain-map-list-v1`, `mountain-map-units-v1`, `mountain-map-climbed-v1`, `mountain-map-climbed-filter-v1`.
+- The climbed filter is deliberately kept out of the URL: it's personal, so a shared link shouldn't depend on the sharer's list.
+- A shared link's filters apply without being saved, so opening someone's link doesn't overwrite your own saved filters until you change one.
