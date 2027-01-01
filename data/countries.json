@@ -2122,19 +2122,33 @@
       ],
       "regions": [
         {
-          "name": "Alborz (Damavand)",
-          "minLat": 35.5,
+          "name": "Alborz (Alam-Kuh and Takht-e Soleyman)",
+          "minLat": 36.0,
+          "maxLat": 37.2,
           "minLon": 50.0,
-          "maxLon": 53.5
+          "maxLon": 51.2
         },
         {
-          "name": "Alborz (Alam-Kuh)",
-          "minLat": 36.0,
-          "maxLon": 51.0
+          "name": "Alborz (Damavand)",
+          "minLat": 35.5,
+          "maxLat": 37.0,
+          "minLon": 51.2,
+          "maxLon": 54.5
+        },
+        {
+          "name": "Sabalan and the north-west",
+          "minLat": 37.3,
+          "maxLon": 48.8
         },
         {
           "name": "Zagros",
-          "maxLat": 34.5
+          "maxLat": 35.5,
+          "maxLon": 53.0
+        },
+        {
+          "name": "Kerman and the south-east",
+          "maxLat": 32.0,
+          "minLon": 53.0
         },
         {
           "name": "Iranian highlands"
