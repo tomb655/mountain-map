@@ -1,8 +1,7 @@
 // Finds one freely licensed photo per peak on Wikimedia Commons, from the peak's Wikidata image (P18),
 // and stores it in data/links/<ISO>.photos.json so normal builds work offline.
 //   Wikidata items come from the OSM wikidata=Q... tag, or from the peak's Wikipedia article.
-//   Only photos that need at most attribution are kept: public domain, CC0 and CC BY (not BY-SA,
-//   ND or NC).
+//   Kept: public domain, CC0, CC BY and CC BY-SA. Skipped: ND, NC, GFDL-only and Free Art licences.
 // Run after build-country.js (it reads public/data/<ISO>.json): node scripts/fetch-commons-photos.js <ISO>
 import { p, readJson, writeJson } from "./lib/paths.js";
 
@@ -76,8 +75,10 @@ for (const chunk of chunks([...idsByQ.keys()], 200)) {
 }
 
 // Licence, author and URLs from Commons; keep attribution-only licences.
-const ALLOWED = /^(cc0|public domain|pd\b|pd-|cc[ -]by[ -]\d|cc[ -]by$|attribution$)/i;
-const RESTRICTED = /\b(sa|nd|nc)\b|share ?alike|non-?commercial|no ?deriv|gfdl|fal\b/i;
+// Shown unchanged with author, licence and a link to the Commons page, which is the attribution
+// CC BY and CC BY-SA ask for. No-derivatives, non-commercial, GFDL and Free Art licences are skipped.
+const ALLOWED = /^(cc0|public domain|pd\b|pd-|cc[ -]by([ -]sa)?([ -]\d|$)|attribution( share ?alike)?$)/i;
+const RESTRICTED = /\b(nd|nc)\b|non-?commercial|no ?deriv|gfdl|fal\b/i;
 const strip = (html) => (html ?? "").replace(/<[^>]*>/g, "").replace(/\s+/g, " ").trim();
 const info = new Map();
 for (const chunk of chunks([...new Set(fileOf.values())], 50)) {

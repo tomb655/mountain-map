@@ -288,5 +288,5 @@ Keep the rule from the original brief: **ask before adding any paid service or A
 - **`photo`**: `{url, thumb, author, license, page}`, one Wikimedia Commons photo per peak.
   - The photo is the Wikidata image (P18) of the peak's item, found from the OSM `wikidata` tag or the peak's Wikipedia article.
   - `url` and `thumb` (500 px wide, a standard Commons thumbnail size; 640 px is refused) are upload.wikimedia.org links, and `page` is the Commons file page.
-  - Only public domain, CC0 and CC BY photos are kept: no share-alike (BY-SA), ND, NC or GFDL.
+  - Public domain, CC0, CC BY and CC BY-SA photos are kept (the user allowed BY-SA on 1 Jan 2027); ND, NC, GFDL-only and Free Art licences are skipped. `license` is the exact Commons licence name, such as "CC BY-SA 4.0".
   - Fetched by `scripts/fetch-commons-photos.js <ISO>` into `data/links/<ISO>.photos.json`.
