@@ -1,0 +1,115 @@
+{
+ "_meta": {
+  "source": "Camptocamp.org (CC BY-SA)",
+  "generated": "2027-01-01"
+ },
+ "PT-osm1070491938": {
+  "waypoint": 780764,
+  "url": "https://www.camptocamp.org/waypoints/780764",
+  "matchedBy": "name",
+  "offsetM": 0,
+  "routes": [
+   {
+    "id": 780766,
+    "title": "Voie normale",
+    "titlePrefix": "Montanha do Pico",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1150,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "PT-osm5584336748": {
+  "waypoint": 1937255,
+  "url": "https://www.camptocamp.org/waypoints/1937255",
+  "matchedBy": "name",
+  "offsetM": 3,
+  "routes": []
+ },
+ "PT-osm1832777814": {
+  "waypoint": 584281,
+  "url": "https://www.camptocamp.org/waypoints/584281",
+  "matchedBy": "name",
+  "offsetM": 33,
+  "routes": [
+   {
+    "id": 1425156,
+    "title": "Grande traversée de l'île de Madère",
+    "titlePrefix": "Pico Ruivo",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "7",
+     "8",
+     "6",
+     "9"
+    ],
+    "quality": "draft"
+   },
+   {
+    "id": 1307311,
+    "title": "Traversée Arrieiro - Ruivo - Encumeada",
+    "titlePrefix": "Pico Ruivo",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1000,
+    "days": [],
+    "quality": "fine"
+   },
+   {
+    "id": 757950,
+    "title": "Traversée Pic Arrieiro - Pico Ruivo",
+    "titlePrefix": "",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T2",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 450,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 584282,
+    "title": "voie normale",
+    "titlePrefix": "Pico Ruivo",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T1",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 270,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ }
+}

@@ -1,0 +1,92 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "sections": "Famous Portuguese peaks: standard routes from general guidebook knowledge"
+  },
+  "PT-osm1070491938": {
+    "difficulty": "challenging",
+    "difficultyReason": "Steep volcanic path (T3) marked by numbered posts from Casa da Montanha; registration and a GPS tracker are compulsory.",
+    "summary": "Mount Pico in the Azores is the highest mountain in Portugal, a young volcano rising 2,351 m straight from the Atlantic.",
+    "normalRoute": {
+      "start": "Casa da Montanha (1,200 m, road from Madalena)",
+      "parking": "Casa da Montanha",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "7-8",
+      "description": "Register at the Casa da Montanha, then follow the 47 numbered posts up steep lava and scree to the crater. The final Piquinho cone needs a short scramble."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "May to September; the climb is restricted in bad weather.",
+    "hazards": [
+      "Sudden cloud and wind",
+      "Loose volcanic scree",
+      "Compulsory registration"
+    ],
+    "nearestTown": "Madalena"
+  },
+  "PT-osm5584336748": {
+    "difficulty": "easy",
+    "difficultyReason": "A road reaches the summit (Torre); marked paths (T2) climb from Manteigas or the Covão d'Ametade.",
+    "summary": "Torre, the summit of the Serra da Estrela, is the highest point of mainland Portugal, with a road to the top.",
+    "normalRoute": {
+      "start": "Covão d'Ametade or Manteigas (paths), or the summit road",
+      "parking": "Torre summit car park",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "4-5 on foot from Covão d'Ametade",
+      "description": "Marked paths climb from Covão d'Ametade up the glacial Zêzere valley to the plateau and the summit. The road makes it a short stop by car."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "May to October; snow in winter.",
+    "hazards": [
+      "Fog on the plateau"
+    ],
+    "nearestTown": "Manteigas"
+  },
+  "PT-osm1832777814": {
+    "difficulty": "moderate",
+    "difficultyReason": "Famous paved and stepped path (PR1, T2) from Pico do Arieiro, with tunnels and exposed sections protected by railings.",
+    "summary": "Pico Ruivo is the highest peak of Madeira, linked to Pico do Arieiro by one of Europe's most spectacular walking paths.",
+    "normalRoute": {
+      "start": "Pico do Arieiro (road end) via PR1, or Achada do Teixeira via PR1.2",
+      "parking": "Achada do Teixeira or Pico do Arieiro",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2 from Achada do Teixeira; 6-7 there and back from Arieiro",
+      "description": "The short route from Achada do Teixeira follows a paved path to the Pico Ruivo hut and summit. The classic PR1 from Pico do Arieiro crosses airy ridges, steps and tunnels; parts are sometimes closed after rockfall."
+    },
+    "gearPreset": "alpinehike",
+    "bestMonths": [
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "All year, but check closures after storms.",
+    "hazards": [
+      "Exposed sections",
+      "Rockfall closures",
+      "Sudden cloud"
+    ],
+    "nearestTown": "Santana"
+  }
+}
