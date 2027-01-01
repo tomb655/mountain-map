@@ -6,6 +6,7 @@ import { DIFFICULTY_NAME } from "./icons";
 import { passes } from "./filters";
 import { esc, normalise, distanceKm } from "./util";
 import { height, distance } from "./units";
+import { makeSheet } from "./sheet";
 
 type SortKey = "height" | "name" | "prominence" | "difficulty" | "distance";
 
@@ -81,6 +82,8 @@ export function initList(opts: {
   setOpen(prefs.open);
   toggleBtn.addEventListener("click", () => setOpen(!prefs.open, true));
   document.getElementById("list-close")!.addEventListener("click", () => setOpen(false, true));
+  const sheet = makeSheet(box, document.getElementById("list-grip") as HTMLButtonElement, () => setOpen(false, true));
+  toggleBtn.addEventListener("click", () => sheet.reset());
   q.addEventListener("input", refreshList);
   sortSel.addEventListener("change", () => {
     prefs.sort = sortSel.value as SortKey;

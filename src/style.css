@@ -220,6 +220,7 @@ body.in-country #legend { display: flex; flex-wrap: wrap; }
   transform: translateX(105%); transition: transform .28s ease; display: flex; flex-direction: column;
 }
 #panel.open { transform: translateX(0); }
+.grip { display: none; }
 .panel-bar { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 10px 0 14px; }
 #panel-close {
   width: 34px; height: 34px; flex: none; border: none; border-radius: 50%;
@@ -290,11 +291,14 @@ body.in-country #legend { display: flex; flex-wrap: wrap; }
 .panel-foot { margin-top: 20px; font-size: 12px; color: var(--muted); }
 
 /* ---------- Tablet and small laptop ---------- */
+/* Phones and tablets: an open peak hides the list; it comes back when the panel closes. */
+@media (max-width: 1100px) {
+  body.panel-open.list-open #list { display: none; }
+}
 /* Not enough room for the list and the panel side by side: the open peak wins, and the list comes
    back when the panel closes. */
 @media (min-width: 721px) and (max-width: 1100px) {
   :root { --panel-w: 380px; }
-  body.panel-open.list-open #list { display: none; }
   body.panel-open.list-open .leaflet-bottom.leaflet-left, body.panel-open.list-open #status { margin-left: 0; }
   body.panel-open.list-open #status { max-width: calc(100vw - var(--panel-w) - 80px); }
   body.panel-open .brand { display: none; }
@@ -331,7 +335,10 @@ body.in-country #legend { display: flex; flex-wrap: wrap; }
     transform: translateY(105%);
   }
   #panel.open { transform: translateY(0); }
-  #panel::before { content: ""; display: block; width: 40px; height: 4px; border-radius: 2px; background: #cbd5e1; margin: 8px auto 0; }
+  .grip { display: block; flex: none; width: 100%; height: 24px; border: none; background: none; cursor: grab; touch-action: none; padding: 0; }
+  .grip::before { content: ""; display: block; width: 44px; height: 5px; border-radius: 3px; background: #94a3b8; margin: 8px auto 0; }
+  #panel.dragging, #list.dragging { transition: none; }
+  #panel .panel-bar { padding-top: 0; }
   .gear { grid-template-columns: 1fr; }
   .act { padding: 8px 11px; }
   #panel-nav button { width: 38px; height: 38px; }
