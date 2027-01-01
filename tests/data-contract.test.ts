@@ -96,4 +96,3 @@ for (const c of countries.filter((x) => x.split)) {
     assert.deepEqual(problems, []);
   });
 }
-
