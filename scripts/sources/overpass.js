@@ -93,7 +93,7 @@ export async function fetchPoints(cfg) {
         sourceId: `osm${el.id}`,
         // Some mappers append the height to the name ("Profitis Ilias 2299m"); the height has its own field.
         // OSM multi-values ("A;B") keep the first; all-lowercase names are capitalised.
-        name: (opts.nameFromWikipedia ? wikiName : (_t, n) => n)(el.tags, titleIfLower(transliterate((nameTags.map((t) => el.tags[t]).find(Boolean) ?? el.tags.name).split(/[;|]/)[0].replace(/^[\p{Script=Han}\s]+(?=[\p{Script=Latin}\p{Script=Cyrillic}])/u, "").trim().normalize("NFC").replace(/[\u2160-\u216B]/g, (c) => ROMAN[c.charCodeAt(0) - 0x2160]).replace(/(\p{Ll})(I{1,3}|IV|V|VI{0,3})$/u, "$1 $2"), opts.transliterate)).replace(/^(.+?)\s*\(?\d{3,4}(?:[.,]\d+)?\s?(?:m|metr|metre|metres|meter|meters|м)?\)?$/i, (all, rest) => (GENERIC.test(rest) ? all : rest)).replace(/\s*\(B\d+(?:\/[IVXL]+)?\)$/, "")
+        name: (opts.nameFromWikipedia ? wikiName : (_t, n) => n)(el.tags, titleIfLower(transliterate((nameTags.map((t) => el.tags[t]).find(Boolean) ?? el.tags.name).split(/[;|]/)[0].replace(/^[\p{Script=Han}\s]+(?=[\p{Script=Latin}\p{Script=Cyrillic}])/u, "").replace(/\s+/g, " ").trim().normalize("NFC").replace(/[\u2160-\u216B]/g, (c) => ROMAN[c.charCodeAt(0) - 0x2160]).replace(/(\p{Ll})(I{1,3}|IV|V|VI{0,3})$/u, "$1 $2"), opts.transliterate)).replace(/^(.+?)\s*\(?\d{3,4}(?:[.,]\d+)?\s?(?:m|metr|metre|metres|meter|meters|м)?\)?$/i, (all, rest) => (GENERIC.test(rest) ? all : rest)).replace(/\s*\(B\d+(?:\/[IVXL]+)?\)$/, "")
           // Bilingual names become "Rudoka / Rudoka" once transliterated: keep one copy.
           .replace(/^(.+?)(?:\s*\/\s*|\s+)\1$/iu, "$1")
           // "pik Maksima Gorkogo", "tron Petra Pervogo": capitalise the first letter.

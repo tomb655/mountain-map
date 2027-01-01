@@ -167,9 +167,19 @@ const HIGH_SEASON = {
   KG: { months: ["Jul", "Aug"], notes: "Climbing season is July and August, when base camps are open." },
   TJ: { months: ["Jul", "Aug"], notes: "Climbing season is July and August, when base camps are open." },
 };
+// South of the equator and in the tropics the Alpine July-September season is wrong at any height.
+const COUNTRY_SEASON = {
+  PE: { months: ["May", "Jun", "Jul", "Aug", "Sep"], notes: "The dry season (May-September) is the climbing season; December to March is wet, with heavy snow and cloud." },
+  BO: { months: ["May", "Jun", "Jul", "Aug", "Sep"], notes: "The dry season (May-September) is the climbing season; December to March is wet and stormy." },
+  EC: { months: ["Dec", "Jan", "Jun", "Jul", "Aug"], notes: "Climbable all year, but December-January and June-August are usually the most settled; check volcanic activity first." },
+  CL: { months: ["Dec", "Jan", "Feb", "Mar"], notes: "Climbing season is the southern summer, December to March; winter (June-September) brings deep snow and severe cold." },
+  AR: { months: ["Dec", "Jan", "Feb", "Mar"], notes: "Climbing season is the southern summer, December to March; winter (June-September) brings deep snow and severe cold." },
+};
 function highAltitude(m) {
+  const local = COUNTRY_SEASON[m.id.slice(0, 2)];
+  if (local) (m.bestMonths = [...local.months]), (m.seasonNotes = local.notes);
   if (m.heightM < 6000) return;
-  const season = HIGH_SEASON[m.id.slice(0, 2)] ?? HIGH_SEASON.NP;
+  const season = local ?? HIGH_SEASON[m.id.slice(0, 2)] ?? HIGH_SEASON.NP;
   m.bestMonths = [...season.months];
   m.seasonNotes = season.notes;
   m.hazards = ["Extreme altitude: acclimatise slowly and descend at the first signs of altitude sickness", "Glaciers, crevasses, avalanches and serac fall", "Climbing permits and a licensed agency are usually required"];
@@ -201,7 +211,7 @@ function basicsOnly(m, presets) {
 // Above about 3,300 m in the Alps a route graded "serious" (T4-T5) usually crosses glaciers or
 // permanent snow, which needs rope, crampons and crevasse skills: treat it as technical. The line is
 // higher in the Caucasus (about 3,600 m) and on Ararat's ice cap (about 4,500 m).
-const GLACIER_M = { CH: 3300, AT: 3300, IT: 3300, FR: 3300, SI: 3300, DE: 3300, LI: 3300, GE: 3600, RU: 3600, AZ: 3600, TR: 4500, NP: 5500, PK: 5500, KG: 4500, TJ: 4800, IR: 5000, KE: 4800 };
+const GLACIER_M = { CH: 3300, AT: 3300, IT: 3300, FR: 3300, SI: 3300, DE: 3300, LI: 3300, GE: 3600, RU: 3600, AZ: 3600, TR: 4500, NP: 5500, PK: 5500, KG: 4500, TJ: 4800, IR: 5000, KE: 4800, PE: 5000, BO: 5000, EC: 4800, CL: 5200, AR: 5200 };
 function glacierCheck(m, difficulty, reason) {
   const line = GLACIER_M[m.id.split("-")[0]];
   if (difficulty === "serious" && line && m.heightM >= line) {
