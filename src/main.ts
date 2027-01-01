@@ -235,24 +235,54 @@ initFilters(() => {
   syncUrl("replace");
 });
 
-// Search: searches every country that has data (loaded on first focus).
+// Search. Uses data/index.json (one small row per peak, all countries) when the data build provides
+// it; otherwise searches country names plus the countries already opened, rather than downloading
+// every country's full data.
 const searchInput = document.getElementById("search") as HTMLInputElement;
 const results = document.getElementById("search-results") as HTMLUListElement;
-let allMountains: { m: Mountain; iso: string }[] = [];
 let activeIndex = -1;
 
+interface IndexRow {
+  id: string;
+  name: string;
+  region?: string;
+  iso: string;
+  heightM: number;
+  heightFt?: number;
+  difficulty?: Mountain["difficulty"];
+}
+let peakIndex: IndexRow[] | null = null;
+let indexTried = false;
+const normCache = new Map<string, string>();
+const norm = (s: string) => {
+  let v = normCache.get(s);
+  if (v === undefined) normCache.set(s, (v = normalise(s)));
+  return v;
+};
+
 async function ensureSearchIndex() {
-  if (allMountains.length) return;
-  for (const c of configs) {
-    try {
-      const list = await loadMountains(c.iso);
-      allMountains.push(...list.map((m) => ({ m, iso: c.iso })));
-    } catch {
-      /* country listed but not built yet */
+  if (indexTried) return;
+  indexTried = true;
+  try {
+    const res = await fetch(`${import.meta.env.BASE_URL}data/index.json`);
+    const type = res.headers.get("content-type") ?? "";
+    if (res.ok && type.includes("json")) {
+      const rows = (await res.json()) as IndexRow[];
+      if (Array.isArray(rows) && rows.length) peakIndex = rows.filter((r) => r && r.id && r.name && r.iso);
     }
+  } catch {
+    /* no index: fall back to loaded countries */
   }
 }
 
+function peakRows(): IndexRow[] {
+  if (peakIndex) return peakIndex;
+  const rows: IndexRow[] = [];
+  for (const [iso, list] of mountainsByIso) for (const m of list) rows.push({ ...m, iso });
+  return rows;
+}
+
+type Hit = { kind: "country"; iso: string; name: string } | { kind: "peak"; row: IndexRow };
 
 function updateResults() {
   const q = normalise(searchInput.value);
@@ -263,48 +293,78 @@ function updateResults() {
     showResults(false);
     return;
   }
-  const hits = allMountains
-    .filter(({ m }) => normalise(m.name).includes(q))
-    .sort((a, b) => {
-      const as = normalise(a.m.name).startsWith(q) ? 0 : 1;
-      const bs = normalise(b.m.name).startsWith(q) ? 0 : 1;
-      return as - bs || b.m.heightM - a.m.heightM;
-    })
-    .slice(0, 12);
+  const rank = (name: string) => (norm(name).startsWith(q) ? 0 : 1);
+  const countries: Hit[] = configs
+    .filter((c) => norm(c.name).includes(q))
+    .sort((a, b) => rank(a.name) - rank(b.name))
+    .slice(0, 3)
+    .map((c) => ({ kind: "country", iso: c.iso, name: c.name }));
+  const peaks: Hit[] = peakRows()
+    .filter((r) => norm(r.name).includes(q))
+    .sort((a, b) => rank(a.name) - rank(b.name) || b.heightM - a.heightM)
+    .slice(0, 12 - countries.length)
+    .map((row) => ({ kind: "peak", row }));
+  const hits = [...countries, ...peaks];
   if (!hits.length) {
-    results.innerHTML = `<li class="empty">No mountains match “${esc(searchInput.value)}”</li>`;
+    results.innerHTML = `<li class="empty">No mountains or countries match “${esc(searchInput.value)}”</li>`;
   }
-  hits.forEach(({ m, iso }, i) => {
+  hits.forEach((h, i) => {
     const li = document.createElement("li");
     li.setAttribute("role", "option");
     li.id = `search-opt-${i}`;
-    const country = configByIso.get(iso)?.name ?? iso;
-    li.innerHTML =
-      `<span class="dot ${m.difficulty ?? "none"}" aria-hidden="true"></span>` +
-      `<span class="name">${esc(m.name)}<span class="where">${esc(m.region ? `${m.region}, ${country}` : country)}</span></span>` +
-      `<span class="meta">${height(m.heightM, m.heightFt)}<span class="df">${m.difficulty ? DIFFICULTY_NAME[m.difficulty] : "Not rated"}</span></span>`;
+    if (h.kind === "country") {
+      const c = configByIso.get(h.iso)!;
+      li.innerHTML =
+        `<span class="cty" aria-hidden="true">⛰</span>` +
+        `<span class="name">${esc(h.name)}<span class="where">Country: ${esc(ruleText(c))}</span></span>`;
+    } else {
+      const m = h.row;
+      const country = configByIso.get(m.iso)?.name ?? m.iso;
+      li.innerHTML =
+        `<span class="dot ${m.difficulty ?? "none"}" aria-hidden="true"></span>` +
+        `<span class="name">${esc(m.name)}<span class="where">${esc(m.region ? `${m.region}, ${country}` : country)}</span></span>` +
+        `<span class="meta">${height(m.heightM, m.heightFt)}<span class="df">${m.difficulty ? DIFFICULTY_NAME[m.difficulty] : "Not rated"}</span></span>`;
+    }
     li.addEventListener("mousedown", (e) => {
       e.preventDefault();
-      void selectMountain(m, iso);
+      void selectHit(h);
     });
     results.appendChild(li);
   });
+  if (!peakIndex) {
+    const opened = mountainsByIso.size;
+    const li = document.createElement("li");
+    li.className = "empty note";
+    li.textContent = opened
+      ? `Searching peaks in the ${opened === 1 ? "country" : `${opened} countries`} you've opened, and all country names.`
+      : "Searching country names. Open a country to search its peaks by name.";
+    results.appendChild(li);
+  }
   showResults(true);
+}
+
+async function selectHit(h: Hit) {
+  showResults(false);
+  searchInput.blur();
+  if (h.kind === "country") {
+    searchInput.value = "";
+    if (currentIso !== h.iso) await enterCountry(h.iso);
+    syncUrl("push");
+    return;
+  }
+  searchInput.value = h.row.name;
+  const list = await loadMountains(h.row.iso);
+  const m = list.find((x) => x.id === h.row.id);
+  if (!m) return flashStatus(`Couldn't find ${h.row.name} in the ${configByIso.get(h.row.iso)?.name ?? ""} data.`);
+  if (currentIso !== h.row.iso) await enterCountry(h.row.iso, null, { fit: false });
+  focusPeak(m, { focus: true });
+  syncUrl("push");
 }
 
 function showResults(on: boolean) {
   results.hidden = !on;
   searchInput.setAttribute("aria-expanded", String(on));
   if (!on) searchInput.removeAttribute("aria-activedescendant");
-}
-
-async function selectMountain(m: Mountain, iso: string) {
-  showResults(false);
-  searchInput.value = m.name;
-  searchInput.blur();
-  if (currentIso !== iso) await enterCountry(iso, null, { fit: false });
-  focusPeak(m, { focus: true });
-  syncUrl("push");
 }
 
 /** Fly to a peak and open its panel, clearing the filters if they hide it. */
