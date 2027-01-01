@@ -9,7 +9,7 @@ import { peakIcon, peakSvg, DIFFICULTY_DOTS, DIFFICULTY_LABEL, DIFFICULTY_NAME, 
 import { initFilters, passes, setCountry, resetFilters, closeFilters, toParams, fromParams } from "./filters";
 import { openPanel, closePanel, setPanelHandlers } from "./panel";
 import { parseHash, buildHash, urlFor, type Route } from "./router";
-import { initList, setListData, refreshList, setActive, orderedPeaks } from "./list";
+import { initList, setListData, refreshList, setActive, orderedPeaks, focusNearest } from "./list";
 import { esc, normalise, distanceKm } from "./util";
 import { forecastSection, loadForecast } from "./forecast";
 import { areaOf, AREA_ORDER } from "./continents";
@@ -36,6 +36,7 @@ L.control.zoom({ position: "bottomleft" }).addTo(map);
 
 L.tileLayer("https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png", {
   subdomains: "abc",
+  crossOrigin: true, // so the offline cache can keep tiles you've viewed (the server allows it)
   maxZoom: 17,
   noWrap: true,
   attribution:
@@ -52,6 +53,9 @@ let currentIso: string | null = null;
 let currentPeak: Mountain | null = null;
 const mountainsByIso = new Map<string, Mountain[]>();
 const markerById = new Map<string, L.Marker>();
+// Markers and cluster bubbles stay out of the Tab order: with hundreds on screen, Tab would step through
+// them in no useful order. The list is the keyboard route; Enter on the map jumps into it (see below).
+L.Marker.prototype.options.keyboard = false;
 
 type DiffKey = (typeof DIFFICULTIES)[number] | "none";
 const DIFF_KEYS: DiffKey[] = [...DIFFICULTIES, "none"];
@@ -182,7 +186,8 @@ async function loadMountains(iso: string): Promise<Mountain[]> {
   document.body.classList.add("loading");
   let list: Mountain[];
   try {
-    const res = await fetch(`${import.meta.env.BASE_URL}data/${iso}.json`);
+    const split = configByIso.get(iso)?.split === true;
+    const res = await fetch(`${import.meta.env.BASE_URL}data/${iso}${split ? ".lite" : ""}.json`);
     if (!res.ok) throw new Error(`No data file for ${iso}`);
     list = (await readWithProgress(res, (got, total) => {
       const mb = (x: number) => (x / 1e6).toFixed(1);
@@ -419,14 +424,14 @@ function updateResults() {
       const c = configByIso.get(h.iso)!;
       li.innerHTML =
         `<span class="cty" aria-hidden="true">⛰</span>` +
-        `<span class="name">${esc(h.name)}<span class="where">Country: ${esc(ruleText(c))}</span></span>`;
+        `<span class="name">${esc(h.name)}<span class="sr-only">, </span><span class="where">Country: ${esc(ruleText(c))}</span></span>`;
     } else {
       const m = h.row;
       const country = configByIso.get(m.iso)?.name ?? m.iso;
       li.innerHTML =
         `<span class="dot ${m.difficulty ?? "none"}" aria-hidden="true"></span>` +
-        `<span class="name">${esc(m.name)}<span class="where">${esc(m.region ? `${m.region}, ${country}` : country)}</span></span>` +
-        `<span class="meta">${height(m.heightM, m.heightFt)}<span class="df">${m.difficulty ? DIFFICULTY_NAME[m.difficulty] : "Not rated"}</span></span>`;
+        `<span class="name">${esc(m.name)}<span class="sr-only">, </span><span class="where">${esc(m.region ? `${m.region}, ${country}` : country)}</span></span>` +
+        `<span class="sr-only">, </span><span class="meta">${height(m.heightM, m.heightFt)}<span class="sr-only">, </span><span class="df">${m.difficulty ? DIFFICULTY_NAME[m.difficulty] : "Not rated"}</span></span>`;
     }
     li.addEventListener("mousedown", (e) => {
       e.preventDefault();
@@ -525,14 +530,58 @@ initList({
     syncUrl("push");
   },
   getBounds: () => (currentIso ? map.getBounds() : null),
-  extraRow: (m) => (isClimbed(m.id) ? `<span class="tick" title="Climbed" aria-label="Climbed">✓</span>` : ""),
+  extraRow: (m) => (isClimbed(m.id) ? `<span class="tick" title="Climbed" aria-hidden="true">✓</span><span class="sr-only">, climbed</span>` : ""),
 });
 map.on("moveend", () => {
   if (currentIso) refreshList();
 });
 
 // ---------- Peak panel + URL ----------
+// ---------- Split data: full records are fetched in chunks when a peak opens ----------
+const detailChunks = new Map<string, Promise<void>>();
+const hasDetails = (m: Mountain) => typeof m.detail !== "number" || detailsLoaded.has(m);
+const detailsLoaded = new WeakSet<Mountain>();
+
+/** Fetch the chunk holding this peak's full record and merge it into the peaks already loaded. */
+function ensureDetails(m: Mountain): Promise<void> {
+  if (hasDetails(m)) return Promise.resolve();
+  const iso = m.id.split("-")[0];
+  const key = `${iso}-${m.detail}`;
+  let p = detailChunks.get(key);
+  if (!p) {
+    p = (async () => {
+      const res = await fetch(`${import.meta.env.BASE_URL}data/${iso}.details-${m.detail}.json`);
+      if (!res.ok) throw new Error(`No details file ${key}`);
+      const full = (await res.json()) as Record<string, Mountain>;
+      for (const peak of mountainsByIso.get(iso) ?? []) {
+        const f = full[peak.id];
+        if (f) {
+          Object.assign(peak, f);
+          detailsLoaded.add(peak);
+        }
+      }
+    })();
+    p.catch(() => detailChunks.delete(key)); // let a later click retry
+    detailChunks.set(key, p);
+  }
+  return p;
+}
+
 function showPeak(m: Mountain, opts: { push?: boolean; focus?: boolean; keepScroll?: boolean } = {}) {
+  if (!hasDetails(m)) {
+    currentPeak = m;
+    setActive(m.id);
+    setStatus(`Loading ${m.name}…`);
+    ensureDetails(m).then(
+      () => {
+        renderStatus();
+        if (currentPeak === m) showPeak(m, { ...opts, push: false });
+      },
+      () => flashStatus(`Couldn't load the details for ${m.name}. Check your connection and try again.`),
+    );
+    if (opts.push !== false) syncUrl("push");
+    return;
+  }
   currentPeak = m;
   setActive(m.id);
   const order = orderedPeaks();
@@ -573,8 +622,8 @@ function nearbySection(m: Mountain): string {
         return (
           `<li><button type="button" data-goto="${esc(p.id)}">` +
           `<span class="swatch ${d}${est ? " est-swatch" : ""}" aria-hidden="true"></span>` +
-          `<span class="nm">${esc(p.name)}<span class="df">${p.difficulty ? DIFFICULTY_NAME[p.difficulty] : "Not rated"}${isClimbed(p.id) ? ", climbed" : ""}</span></span>` +
-          `<span class="ht">${height(p.heightM, p.heightFt)}<span class="df">${distance(km)} away</span></span>` +
+          `<span class="nm">${esc(p.name)}<span class="sr-only">, </span><span class="df">${p.difficulty ? DIFFICULTY_NAME[p.difficulty] : "Not rated"}${isClimbed(p.id) ? ", climbed" : ""}</span></span>` +
+          `<span class="sr-only">, </span><span class="ht">${height(p.heightM, p.heightFt)}<span class="sr-only">, </span><span class="df">${distance(km)} away</span></span>` +
           `</button></li>`
         );
       })
@@ -672,6 +721,19 @@ window.addEventListener("unitschange", () => {
   refreshList();
 });
 
+// Enter on the focused map: into the list at the peak nearest the centre, or to the country finder.
+document.getElementById("map")!.addEventListener("keydown", (e) => {
+  if (e.key !== "Enter" || e.target !== e.currentTarget) return;
+  e.preventDefault();
+  if (currentIso) {
+    const c = map.getCenter();
+    if (!focusNearest({ lat: c.lat, lon: c.lng })) flashStatus("No peaks in the list. Loosen the filters to see more.");
+  } else {
+    if (document.getElementById("countries")!.classList.contains("collapsed")) document.getElementById("countries-toggle")!.click();
+    (document.getElementById("countries-q") as HTMLInputElement).focus();
+  }
+});
+
 // ← / → step through peaks while the panel is open (not while typing, or while the map has focus for panning).
 document.addEventListener("keydown", (e) => {
   if (!currentPeak || (e.key !== "ArrowLeft" && e.key !== "ArrowRight") || e.altKey || e.ctrlKey || e.metaKey) return;
@@ -686,7 +748,9 @@ function updateTitle() {
   document.title = [currentPeak?.name, country, "Mountain Map"].filter(Boolean).join(" – ");
   document.getElementById("map")!.setAttribute(
     "aria-label",
-    country ? `Map of ${country}'s peaks. The List button gives the same peaks in order.` : "World map. Countries with mountain data are listed beside it.",
+    country
+      ? `Map of ${country}'s peaks. Arrow keys pan, plus and minus zoom. Press Enter to go to the peak nearest the centre in the list.`
+      : "World map. Arrow keys pan, plus and minus zoom. Press Enter to go to the list of countries with mountain data.",
   );
 }
 
@@ -833,7 +897,7 @@ function renderCountries() {
     .map((area, gi) => {
       const items = groups.get(area)!.sort((a, b) => a.name.localeCompare(b.name));
       return (
-        `<h3 id="area-${gi}">${esc(area)} <span>${items.length}</span></h3><ul aria-labelledby="area-${gi}">` +
+        `<h3 id="area-${gi}">${esc(area)} <span>${items.length}<span class="sr-only"> ${items.length === 1 ? "country" : "countries"}</span></span></h3><ul aria-labelledby="area-${gi}">` +
         items
           .map((c) => {
             const count = mountainsByIso.get(c.iso)?.length ?? c.peakCount;
@@ -841,9 +905,9 @@ function renderCountries() {
             const bits = [count != null ? `${n(count)} ${c.groupName ?? "peaks"}` : "", ruleText(c)].filter(Boolean).join(", ");
             return (
               `<li><button type="button" data-iso="${esc(c.iso)}">` +
-              `<span class="cn">${esc(c.name)}</span>` +
+              `<span class="cn">${esc(c.name)}</span><span class="sr-only">, </span>` +
               `<span class="cr">${esc(bits)}</span>` +
-              (done ? `<span class="cd">✓ ${n(done)} climbed</span>` : "") +
+              (done ? `<span class="sr-only">, </span><span class="cd"><span aria-hidden="true">✓ </span>${n(done)} climbed</span>` : "") +
               `</button></li>`
             );
           })
@@ -924,10 +988,22 @@ document.getElementById("legend")!.innerHTML =
 
 
 // Expose a tiny hook for automated checks.
-(window as unknown as { mountainMap: unknown }).mountainMap = { map, enterCountry, backToWorld, markerById };
+(window as unknown as { mountainMap: unknown }).mountainMap = { map, enterCountry, backToWorld, markerById, configByIso };
 
 updateTitle();
 void loadCountries().then(() => {
   if (!parseHash().iso) worldView(false);
   if (location.hash) void applyRoute(parseHash());
 });
+
+// ---------- Offline ----------
+// The service worker keeps the page, the countries you've opened and the map tiles you've looked at.
+// Only in the built site: in development it would serve stale code.
+if (import.meta.env.PROD && "serviceWorker" in navigator) {
+  window.addEventListener("load", () => void navigator.serviceWorker.register(`${import.meta.env.BASE_URL}sw.js`));
+}
+const connectionNote = (text: string) => (currentIso ? flashStatus(text) : (setStatus(text), announce(text)));
+window.addEventListener("offline", () =>
+  connectionNote("You're offline. Countries you've opened before, and map areas you've looked at, still work."),
+);
+window.addEventListener("online", () => connectionNote("Back online."));

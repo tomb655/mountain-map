@@ -124,11 +124,11 @@ function buildStatic() {
   diffBox.innerHTML = DIFF_KEYS.map(
     (k) =>
       `<label title="${k === "none" ? "No difficulty worked out yet" : DIFFICULTY_LABEL[k]}"><input type="checkbox" data-diff="${k}" ${state.diff[k] ? "checked" : ""}/>` +
-      `<span class="swatch ${k}"></span>${k === "none" ? "Not rated yet" : DIFFICULTY_NAME[k]}<span class="n" data-n-diff="${k}"></span></label>`,
+      `<span class="swatch ${k}"></span>${k === "none" ? "Not rated yet" : DIFFICULTY_NAME[k]}<span class="sr-only">, </span><span class="n" data-n-diff="${k}"></span><span class="sr-only"> peaks</span></label>`,
   ).join("");
   gearBox.innerHTML = GEAR_KEYS.map(
     (k) =>
-      `<label><input type="checkbox" data-gear="${k}" ${state.gear[k] ? "checked" : ""}/>${GEAR_NAME[k]}<span class="n" data-n-gear="${k}"></span></label>`,
+      `<label><input type="checkbox" data-gear="${k}" ${state.gear[k] ? "checked" : ""}/>${GEAR_NAME[k]}<span class="sr-only">, </span><span class="n" data-n-gear="${k}"></span></label>`,
   ).join("");
   writtenCb.checked = state.written;
   estimatedCb.checked = state.estimated;

@@ -161,6 +161,27 @@ function setOpen(open: boolean, remember = false) {
   if (open) refreshList();
 }
 
+/**
+ * Keyboard route from the map: open the list and focus the row of the listed peak nearest to a point
+ * (the map's centre). Returns false if the list has no rows.
+ */
+export function focusNearest(at: { lat: number; lon: number }): boolean {
+  if (box.hidden) setOpen(true, true);
+  const rows = [...ul.querySelectorAll<HTMLButtonElement>("button[data-id]")];
+  let best: HTMLButtonElement | null = null;
+  let bestKm = Infinity;
+  for (const b of rows) {
+    const m = byId.get(b.dataset.id!);
+    if (!m) continue;
+    const km = distanceKm(at, m);
+    if (km < bestKm) [best, bestKm] = [b, km];
+  }
+  if (!best) return false;
+  best.scrollIntoView({ block: "center" });
+  best.focus();
+  return true;
+}
+
 export function setListData(list: Mountain[]) {
   all = list;
   byId = new Map(list.map((m) => [m.id, m]));
@@ -205,11 +226,11 @@ export function refreshList() {
       return (
         `<li><button type="button" data-id="${esc(m.id)}" tabindex="${m.id === focusId ? 0 : -1}"${m.id === activeId ? ' aria-current="true"' : ""}>` +
         `<span class="swatch ${d}${est ? " est-swatch" : ""}" aria-hidden="true"></span>` +
-        `<span class="nm"><span class="name">${esc(m.name)}</span><span class="rg">${esc(
+        `<span class="nm"><span class="name">${esc(m.name)}</span><span class="sr-only">, </span><span class="rg">${esc(
           prefs.sort === "distance" && here ? `${distance(away(m))} away, ${m.region}` : m.region,
         )}</span></span>` +
         extraRow(m) +
-        `<span class="ht">${height(m.heightM, m.heightFt)}<span class="df">${m.difficulty ? DIFFICULTY_NAME[m.difficulty] : "Not rated"}${est ? " (est.)" : ""}</span></span></button></li>`
+        `<span class="sr-only">, </span><span class="ht">${height(m.heightM, m.heightFt)}<span class="sr-only">, </span><span class="df">${m.difficulty ? DIFFICULTY_NAME[m.difficulty] : "Not rated"}${est ? " (est.)" : ""}</span></span></button></li>`
       );
     })
     .join("");

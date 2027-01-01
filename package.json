@@ -10,7 +10,8 @@
     "geo:prepare": "node scripts/prepare-geo.js",
     "build:data": "node scripts/build-country.js",
     "validate": "node scripts/validate.js",
-    "test": "node --import ./tests/register.mjs --test \"tests/**/*.test.ts\""
+    "test": "node --import ./tests/register.mjs --test \"tests/**/*.test.ts\"",
+    "test:e2e": "playwright test"
   },
   "repository": {
     "type": "git",
@@ -24,6 +25,7 @@
   },
   "homepage": "https://github.com/tomb655/mountain-map#readme",
   "devDependencies": {
+    "@playwright/test": "^1.66.1",
     "@types/leaflet": "^1.9.23",
     "geotiff": "^2.1.3",
     "mdb-reader": "^4.0.0",

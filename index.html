@@ -4,16 +4,19 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Mountain Map</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <meta name="theme-color" content="#1d4ed8" />
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 22'%3E%3Cpath d='M12 1.5 L22.5 20.5 H1.5 Z' fill='%2316a34a' stroke='%23111827' stroke-width='1.4'/%3E%3C/svg%3E" />
   </head>
   <body>
     <a class="skip" href="#map">Skip to map</a>
 
     <header id="toolbar">
-      <h1 class="brand">⛰ Mountain Map</h1>
-      <button id="back" type="button">← Back to world</button>
+      <h1 class="brand"><span aria-hidden="true">⛰ </span>Mountain Map</h1>
+      <button id="back" type="button"><span aria-hidden="true">← </span>Back to world</button>
       <div class="search-wrap">
-        <input id="search" type="search" placeholder="Search mountains…" autocomplete="off" aria-label="Search mountain names" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results" />
+        <input id="search" type="search" placeholder="Search mountains…" autocomplete="off" aria-label="Search mountains and countries" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results" />
         <ul id="search-results" role="listbox" aria-label="Matching mountains" hidden></ul>
       </div>
       <button id="list-btn" type="button" aria-expanded="false" aria-controls="list">List</button>
@@ -93,7 +96,7 @@
       </div>
       <p id="list-count" aria-live="polite"></p>
       <p id="list-keys" class="sr-only">One Tab stop: use the up and down arrow keys, Home and End to move through the peaks, and Enter to open one.</p>
-      <ul id="list-items" aria-describedby="list-keys"></ul>
+      <ul id="list-items" aria-label="Peaks" aria-describedby="list-keys"></ul>
     </section>
 
     <nav id="countries" aria-labelledby="countries-title">

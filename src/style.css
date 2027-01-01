@@ -389,3 +389,23 @@ table.forecast td:last-child { white-space: nowrap; text-align: right; padding-r
 .fc-sub { display: block; color: var(--muted); font-size: 12px; }
 .fc-warn { display: block; color: #b45309; font-weight: 600; font-size: 12px; }
 .fc-note { font-size: 12px; color: var(--muted); margin: 6px 0 0; }
+
+/* ---------- Printed route card: just the open peak's panel, on white, full width ---------- */
+.print-only { display: none; }
+@media print {
+  @page { margin: 14mm; }
+  body { background: #fff; }
+  body > *:not(#panel), #map, .leaflet-container { display: none !important; }
+  #panel {
+    display: block !important; position: static !important; transform: none !important; width: auto !important; height: auto !important;
+    max-height: none !important; overflow: visible !important; box-shadow: none !important; border: none !important; inset: auto !important;
+  }
+  #panel .panel-bar, #panel .grip, #panel .actions, #panel .units, #panel .nearby, #panel section:has(> .nearby), #panel .links-section, #panel .panel-head .climbed { display: none !important; }
+  #panel-body { overflow: visible !important; padding: 0 !important; font-size: 11pt; color: #000; }
+  #panel h2 { font-size: 20pt; }
+  #panel section { break-inside: avoid; }
+  #panel a { color: #000; text-decoration: none; }
+  .print-only { display: block; }
+  .print-link { font-size: 9pt; color: #333; word-break: break-all; border-top: 1px solid #999; padding-top: 6px; }
+  .badges span, .swatch { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+}

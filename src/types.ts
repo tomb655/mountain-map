@@ -21,6 +21,8 @@ export interface Link {
 }
 
 export interface Mountain {
+  /** Split data only: which details file holds this peak's full record (see CountryConfig.split). */
+  detail?: number;
   id: string;
   name: string;
   heightM: number;
@@ -64,4 +66,10 @@ export interface CountryConfig {
   groupName?: string;
   /** Optional heading the world view groups this country under (default: its continent). */
   area?: string;
+  /**
+   * Optional: the country's data is split. `data/<ISO>.lite.json` holds one light row per peak (what the
+   * map, list, filters and search need, plus `detail`, a chunk number), and `data/<ISO>.details-<n>.json`
+   * holds the full peaks of chunk n as { [id]: Mountain }. Without it, `data/<ISO>.json` is loaded whole.
+   */
+  split?: boolean;
 }
