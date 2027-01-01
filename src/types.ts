@@ -62,4 +62,6 @@ export interface CountryConfig {
   peakCount?: number;
   /** Optional name for the set of peaks, e.g. "Munros and Furths", used in progress wording. */
   groupName?: string;
+  /** Optional heading the world view groups this country under (default: its continent). */
+  area?: string;
 }

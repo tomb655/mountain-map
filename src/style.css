@@ -130,18 +130,32 @@ body.in-country #list-btn { display: inline-block; }
 
 /* World view: countries with data */
 #countries {
-  position: fixed; z-index: 900; left: 12px; top: calc(var(--toolbar-h, 44px) + 20px); width: 280px; max-height: calc(100vh - 160px);
-  overflow-y: auto; background: rgba(255,255,255,.97); border: 1px solid #cbd5e1; border-radius: 8px;
-  box-shadow: 0 1px 4px rgba(0,0,0,.15); padding: 10px 0 4px; font-size: 14px;
+  position: fixed; z-index: 900; left: 12px; top: calc(var(--toolbar-h, 44px) + 20px); width: 290px; max-height: calc(100vh - 150px);
+  display: flex; flex-direction: column; background: rgba(255,255,255,.97); border: 1px solid #cbd5e1; border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0,0,0,.15); font-size: 14px; overflow: hidden;
 }
 body.in-country #countries { display: none; }
-#countries h2 { font-size: 14px; margin: 0 14px 6px; }
+.countries-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 8px 8px 14px; }
+#countries h2 { font-size: 14px; margin: 0; }
+#countries h2 span { font-weight: 400; color: var(--muted); }
+#countries-toggle { font: inherit; font-size: 12px; padding: 4px 10px; border: 1px solid #cbd5e1; border-radius: 6px; background: #f8fafc; cursor: pointer; }
+#countries-toggle:hover { background: #eff6ff; }
+#countries.collapsed #countries-body { display: none; }
+#countries-body { display: flex; flex-direction: column; min-height: 0; border-top: 1px solid #e2e8f0; }
+#countries-q { margin: 8px 10px 4px; font: inherit; font-size: 14px; padding: 6px 10px; border: 1px solid #cbd5e1; border-radius: 6px; }
+#countries-list { overflow-y: auto; min-height: 0; }
+#countries h3 {
+  position: sticky; top: 0; margin: 0; padding: 6px 14px 3px; background: #f8fafc; font-size: 12px; color: #334155;
+  border-bottom: 1px solid #e2e8f0;
+}
+#countries h3 span { font-weight: 400; color: var(--muted); }
+#countries .empty { margin: 10px 14px; color: var(--muted); font-size: 13px; }
 #countries ul { list-style: none; margin: 0; padding: 0; }
-#countries button {
-  display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: 0 8px; width: 100%; padding: 7px 14px;
+#countries button[data-iso] {
+  display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: 0 8px; width: 100%; padding: 6px 14px;
   border: none; background: none; font: inherit; text-align: left; cursor: pointer;
 }
-#countries button:hover { background: #eff6ff; }
+#countries button[data-iso]:hover { background: #eff6ff; }
 #countries .cn { font-weight: 600; color: #1e3a8a; }
 #countries .cr { grid-column: 1 / -1; font-size: 12px; color: var(--muted); }
 #countries .cd { grid-row: 1; grid-column: 2; font-size: 12px; color: #15803d; font-weight: 600; }
@@ -287,7 +301,8 @@ body.in-country #legend { display: flex; flex-wrap: wrap; }
   .leaflet-control-zoom { display: none; } /* pinch to zoom; the buttons sat under the attribution */
   .leaflet-control-attribution { font-size: 10px; }
   #list-btn { padding: 6px 10px; font-size: 13px; }
-  #countries { left: 8px; right: 8px; width: auto; top: auto; bottom: 64px; max-height: 40vh; }
+  #countries { left: 8px; right: 8px; width: auto; top: auto; bottom: 64px; max-height: 50vh; }
+  #countries button[data-iso] { padding: 9px 14px; }
   body:not(.in-country) #status { display: none; }
   #list { left: 0; right: 0; bottom: 0; top: auto; width: 100%; height: 55vh; border-radius: 14px 14px 0 0; border: none; }
   #list-items button { padding: 10px 14px; }

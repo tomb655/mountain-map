@@ -11,6 +11,7 @@ import { openPanel, closePanel, setPanelHandlers } from "./panel";
 import { parseHash, buildHash, urlFor, type Route } from "./router";
 import { initList, setListData, refreshList, setActive, orderedPeaks } from "./list";
 import { esc, normalise } from "./util";
+import { areaOf, AREA_ORDER } from "./continents";
 import { height } from "./units";
 import { isClimbed, climbedEntry, setClimbed, setClimbedDate, climbedCount, climbedInCountry } from "./climbed";
 
@@ -638,24 +639,82 @@ function ruleText(cfg: CountryConfig) {
 }
 
 // ---------- World view: countries with data ----------
+// Grouped by continent (or a config's `area`), with a filter box; the card can be hidden, remembered.
+const countriesNav = document.getElementById("countries")!;
 const countriesList = document.getElementById("countries-list")!;
+const countriesQ = document.getElementById("countries-q") as HTMLInputElement;
+const countriesToggle = document.getElementById("countries-toggle") as HTMLButtonElement;
+const COUNTRIES_KEY = "mountain-map-countries-hidden-v1";
+
 function renderCountries() {
-  countriesList.innerHTML = [...configs]
-    .sort((a, b) => a.name.localeCompare(b.name))
-    .map((c) => {
-      const count = mountainsByIso.get(c.iso)?.length ?? c.peakCount;
-      const done = climbedInCountry(c.iso);
-      const bits = [count != null ? `${n(count)} ${c.groupName ?? "peaks"}` : "", ruleText(c)].filter(Boolean).join(", ");
+  document.getElementById("countries-n")!.textContent = `(${configs.length})`;
+  const q = normalise(countriesQ.value);
+  const groups = new Map<string, CountryConfig[]>();
+  for (const c of configs) {
+    if (q && !normalise(c.name).includes(q)) continue;
+    const a = areaOf(c.iso, c.area);
+    groups.set(a, [...(groups.get(a) ?? []), c]);
+  }
+  const order = [...groups.keys()].sort((a, b) => {
+    const ia = AREA_ORDER.indexOf(a), ib = AREA_ORDER.indexOf(b);
+    return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib) || a.localeCompare(b);
+  });
+  if (!order.length) {
+    countriesList.innerHTML = `<p class="empty">No country with data matches “${esc(countriesQ.value)}”.</p>`;
+    return;
+  }
+  countriesList.innerHTML = order
+    .map((area, gi) => {
+      const items = groups.get(area)!.sort((a, b) => a.name.localeCompare(b.name));
       return (
-        `<li><button type="button" data-iso="${esc(c.iso)}">` +
-        `<span class="cn">${esc(c.name)}</span>` +
-        `<span class="cr">${esc(bits)}</span>` +
-        (done ? `<span class="cd">✓ ${n(done)} climbed</span>` : "") +
-        `</button></li>`
+        `<h3 id="area-${gi}">${esc(area)} <span>${items.length}</span></h3><ul aria-labelledby="area-${gi}">` +
+        items
+          .map((c) => {
+            const count = mountainsByIso.get(c.iso)?.length ?? c.peakCount;
+            const done = climbedInCountry(c.iso);
+            const bits = [count != null ? `${n(count)} ${c.groupName ?? "peaks"}` : "", ruleText(c)].filter(Boolean).join(", ");
+            return (
+              `<li><button type="button" data-iso="${esc(c.iso)}">` +
+              `<span class="cn">${esc(c.name)}</span>` +
+              `<span class="cr">${esc(bits)}</span>` +
+              (done ? `<span class="cd">✓ ${n(done)} climbed</span>` : "") +
+              `</button></li>`
+            );
+          })
+          .join("") +
+        `</ul>`
       );
     })
     .join("");
 }
+
+function setCountriesHidden(hidden: boolean, remember = true) {
+  countriesNav.classList.toggle("collapsed", hidden);
+  countriesToggle.setAttribute("aria-expanded", String(!hidden));
+  countriesToggle.textContent = hidden ? "Show" : "Hide";
+  if (remember) {
+    try {
+      localStorage.setItem(COUNTRIES_KEY, hidden ? "1" : "0");
+    } catch {
+      /* ignore */
+    }
+  }
+}
+countriesToggle.addEventListener("click", () => setCountriesHidden(!countriesNav.classList.contains("collapsed")));
+{
+  let saved: string | null = null;
+  try {
+    saved = localStorage.getItem(COUNTRIES_KEY);
+  } catch {
+    /* ignore */
+  }
+  // Phones start with the card hidden so the map shows; after that, your choice is remembered.
+  setCountriesHidden(saved === null ? isPhone() : saved === "1", false);
+}
+countriesQ.addEventListener("input", renderCountries);
+countriesQ.addEventListener("keydown", (e) => {
+  if (e.key === "Enter") countriesList.querySelector<HTMLButtonElement>("button[data-iso]")?.click();
+});
 countriesList.addEventListener("click", (e) => {
   const b = (e.target as HTMLElement).closest<HTMLButtonElement>("button[data-iso]");
   if (b) void enterCountry(b.dataset.iso!).then(() => syncUrl("push"));
