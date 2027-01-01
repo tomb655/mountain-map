@@ -93,9 +93,11 @@ export async function fetchPoints(cfg) {
         sourceId: `osm${el.id}`,
         // Some mappers append the height to the name ("Profitis Ilias 2299m"); the height has its own field.
         // OSM multi-values ("A;B") keep the first; all-lowercase names are capitalised.
-        name: (opts.nameFromWikipedia ? wikiName : (_t, n) => n)(el.tags, titleIfLower(transliterate((nameTags.map((t) => el.tags[t]).find(Boolean) ?? el.tags.name).split(";")[0].trim().normalize("NFC").replace(/[\u2160-\u216B]/g, (c) => ROMAN[c.charCodeAt(0) - 0x2160]).replace(/(\p{Ll})(I{1,3}|IV|V|VI{0,3})$/u, "$1 $2"), opts.transliterate)).replace(/^(.+?)\s*\(?\d{3,4}(?:[.,]\d+)?\s?(?:m|metr|metre|metres|meter|meters|м)?\)?$/i, (all, rest) => (GENERIC.test(rest) ? all : rest)).replace(/\s*\(B\d+(?:\/[IVXL]+)?\)$/, "")
+        name: (opts.nameFromWikipedia ? wikiName : (_t, n) => n)(el.tags, titleIfLower(transliterate((nameTags.map((t) => el.tags[t]).find(Boolean) ?? el.tags.name).split(/[;|]/)[0].replace(/^[\p{Script=Han}\s]+(?=[\p{Script=Latin}\p{Script=Cyrillic}])/u, "").trim().normalize("NFC").replace(/[\u2160-\u216B]/g, (c) => ROMAN[c.charCodeAt(0) - 0x2160]).replace(/(\p{Ll})(I{1,3}|IV|V|VI{0,3})$/u, "$1 $2"), opts.transliterate)).replace(/^(.+?)\s*\(?\d{3,4}(?:[.,]\d+)?\s?(?:m|metr|metre|metres|meter|meters|м)?\)?$/i, (all, rest) => (GENERIC.test(rest) ? all : rest)).replace(/\s*\(B\d+(?:\/[IVXL]+)?\)$/, "")
           // Bilingual names become "Rudoka / Rudoka" once transliterated: keep one copy.
-          .replace(/^(.+?)(?:\s*\/\s*|\s+)\1$/iu, "$1")),
+          .replace(/^(.+?)(?:\s*\/\s*|\s+)\1$/iu, "$1")
+          // "pik Maksima Gorkogo", "tron Petra Pervogo": capitalise the first letter.
+          .replace(/^\p{Ll}/u, (c) => c.toUpperCase())),
         heightM: heightM == null ? null : Math.round(heightM * 10) / 10,
         heightFt: heightM == null ? null : Math.round(heightM / 0.3048),
         prominenceM: prom,
@@ -111,7 +113,9 @@ export async function fetchPoints(cfg) {
     // were only a height ("3115") are empty after cleaning.
     .filter((pt) => pt.name && !/^B\d+(\/[IVXL]+)?$/.test(pt.name))
     // A name with no Latin letters left (Chinese or Devanagari, with no English name) can't be read or searched.
-    .filter((pt) => /\p{Script=Latin}/u.test(pt.name));
+    .filter((pt) => /\p{Script=Latin}/u.test(pt.name))
+    // sourceOptions.excludeNodes: OSM node IDs whose names are jokes or vandalism.
+    .filter((pt) => !(opts.excludeNodes ?? []).includes(Number(pt.sourceId.slice(3))));
 
   if (opts.prominence === "dem") {
     // Only peaks that pass the height rule need a prominence; this keeps the DEM area small.

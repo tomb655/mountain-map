@@ -1944,5 +1944,206 @@
     "notes": "Named OpenStreetMap peaks of at least 3,000 m with at least 300 m prominence (Kilimanjaro, Meru and the highlands), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
     "borderToleranceKm": 5
+  },
+  {
+    "iso": "KE",
+    "name": "Kenya",
+    "minHeightFt": null,
+    "minHeightM": 3000,
+    "minProminenceM": 100,
+    "source": "overpass",
+    "sourceOptions": {
+      "prominence": "dem",
+      "demResolution": 90,
+      "nameTags": [
+        "name:en",
+        "name"
+      ],
+      "regions": [
+        {
+          "name": "Mount Kenya",
+          "minLat": -0.4,
+          "maxLat": 0.0,
+          "minLon": 37.1,
+          "maxLon": 37.5
+        },
+        {
+          "name": "Aberdares",
+          "minLat": -0.8,
+          "maxLat": -0.1,
+          "minLon": 36.5,
+          "maxLon": 36.9
+        },
+        {
+          "name": "Mount Elgon",
+          "minLon": 34.3,
+          "maxLon": 34.8,
+          "minLat": 0.9
+        },
+        {
+          "name": "Kenyan highlands"
+        }
+      ],
+      "wikiFallback": "sw",
+      "excludeNodes": [
+        13992511414
+      ]
+    },
+    "notes": "Named OpenStreetMap peaks of at least 3,000 m with at least 100 m prominence (Mount Kenya, the Aberdares, Mount Elgon), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
+    "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
+    "borderToleranceKm": 5
+  },
+  {
+    "iso": "PK",
+    "name": "Pakistan",
+    "minHeightFt": null,
+    "minHeightM": 6000,
+    "minProminenceM": 300,
+    "source": "overpass",
+    "sourceOptions": {
+      "prominence": "dem",
+      "demResolution": 90,
+      "nameTags": [
+        "name:en",
+        "name"
+      ],
+      "regions": [
+        {
+          "name": "Karakoram (Baltoro, K2)",
+          "minLat": 35.4,
+          "minLon": 75.5
+        },
+        {
+          "name": "Karakoram (Hunza, Hispar)",
+          "minLat": 36.0
+        },
+        {
+          "name": "Nanga Parbat and the western Himalaya",
+          "maxLat": 35.5,
+          "minLon": 74.0
+        },
+        {
+          "name": "Hindu Kush and Hindu Raj"
+        }
+      ],
+      "wikiFallback": "ur"
+    },
+    "notes": "Named OpenStreetMap peaks of at least 6,000 m with at least 300 m prominence in the Karakoram, Himalaya and Hindu Kush (K2, Nanga Parbat, the Gasherbrums, Broad Peak), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
+    "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
+    "borderToleranceKm": 5
+  },
+  {
+    "iso": "KG",
+    "name": "Kyrgyzstan",
+    "minHeightFt": null,
+    "minHeightM": 4500,
+    "minProminenceM": 300,
+    "source": "overpass",
+    "sourceOptions": {
+      "prominence": "dem",
+      "demResolution": 90,
+      "nameTags": [
+        "name:en",
+        "name"
+      ],
+      "regions": [
+        {
+          "name": "Central Tian Shan (Khan Tengri, Pobeda)",
+          "minLon": 79.0
+        },
+        {
+          "name": "Pamir-Alay and Zaalay (Lenin Peak)",
+          "maxLat": 40.0
+        },
+        {
+          "name": "Tian Shan"
+        }
+      ],
+      "wikiFallback": "ru",
+      "transliterate": "ru"
+    },
+    "notes": "Named OpenStreetMap peaks of at least 4,500 m with at least 300 m prominence in the Tian Shan and Pamir-Alay (Jengish Chokusu, Khan Tengri, Lenin Peak), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
+    "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
+    "borderToleranceKm": 5
+  },
+  {
+    "iso": "TJ",
+    "name": "Tajikistan",
+    "minHeightFt": null,
+    "minHeightM": 5000,
+    "minProminenceM": 300,
+    "source": "overpass",
+    "sourceOptions": {
+      "prominence": "dem",
+      "demResolution": 90,
+      "nameTags": [
+        "name:en",
+        "name"
+      ],
+      "regions": [
+        {
+          "name": "Central Pamir (Ismoil Somoni, Korzhenevskaya)",
+          "minLat": 38.6,
+          "minLon": 71.5
+        },
+        {
+          "name": "Fann Mountains",
+          "minLat": 39.0,
+          "maxLon": 69.0
+        },
+        {
+          "name": "Southern Pamir",
+          "maxLat": 38.6
+        },
+        {
+          "name": "Pamir-Alay and the north"
+        }
+      ],
+      "wikiFallback": "ru",
+      "transliterate": "ru"
+    },
+    "notes": "Named OpenStreetMap peaks of at least 5,000 m with at least 300 m prominence in the Pamir (Ismoil Somoni, Lenin Peak, Korzhenevskaya) and the Fann Mountains, computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
+    "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
+    "borderToleranceKm": 5
+  },
+  {
+    "iso": "IR",
+    "name": "Iran",
+    "minHeightFt": null,
+    "minHeightM": 4000,
+    "minProminenceM": 300,
+    "source": "overpass",
+    "sourceOptions": {
+      "prominence": "dem",
+      "demResolution": 90,
+      "nameTags": [
+        "name:en",
+        "name"
+      ],
+      "regions": [
+        {
+          "name": "Alborz (Damavand)",
+          "minLat": 35.5,
+          "minLon": 50.0,
+          "maxLon": 53.5
+        },
+        {
+          "name": "Alborz (Alam-Kuh)",
+          "minLat": 36.0,
+          "maxLon": 51.0
+        },
+        {
+          "name": "Zagros",
+          "maxLat": 34.5
+        },
+        {
+          "name": "Iranian highlands"
+        }
+      ],
+      "wikiFallback": "fa"
+    },
+    "notes": "Named OpenStreetMap peaks of at least 4,000 m with at least 300 m prominence (Damavand, Alam-Kuh and the Zagros), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
+    "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
+    "borderToleranceKm": 5
   }
 ]

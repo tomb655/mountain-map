@@ -1,0 +1,214 @@
+{
+  "_meta": {
+    "generated": "2027-01-01",
+    "method": "Cheapest route on OpenStreetMap paths (weighted for SAC grade) from the summit to the nearest road open to cars, lift station or railway station; out and back. Ascent from Copernicus DEM GLO-90 with the surveyed summit height.",
+    "attribution": "© OpenStreetMap contributors (ODbL); Copernicus DEM GLO-90 (© DLR, Airbus; EU/ESA)"
+  },
+  "KE-osm294560693": {
+    "status": "ok",
+    "oneWayKm": 12.68,
+    "distanceKm": 25.4,
+    "ascentM": 2041,
+    "startElevationM": 3194,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -0.16902,
+      "lon": 37.22272
+    },
+    "offPathM": 296,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Oltulili",
+      "place": "village",
+      "km": 24.6
+    }
+  },
+  "KE-osm612932142": {
+    "status": "ok",
+    "oneWayKm": 12.21,
+    "distanceKm": 24.4,
+    "ascentM": 1791,
+    "startElevationM": 3194,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -0.16902,
+      "lon": 37.22272
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 3,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Oltulili",
+      "place": "village",
+      "km": 25.4
+    }
+  },
+  "KE-osm3055153761": {
+    "status": "ok",
+    "oneWayKm": 12.58,
+    "distanceKm": 25.2,
+    "ascentM": 2078,
+    "startElevationM": 3194,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -0.16902,
+      "lon": 37.22272
+    },
+    "offPathM": 197,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Oltulili",
+      "place": "village",
+      "km": 25
+    }
+  },
+  "KE-osm3911610773": {
+    "status": "ok",
+    "oneWayKm": 19.76,
+    "distanceKm": 39.5,
+    "ascentM": 1670,
+    "startElevationM": 2835,
+    "start": {
+      "kind": "road",
+      "name": "Mt. Elgon National Park Road",
+      "parking": "",
+      "lat": 1.06421,
+      "lon": 34.71914
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Laboot",
+      "place": "village",
+      "km": 12.6
+    }
+  },
+  "KE-osm5159549721": {
+    "status": "ok",
+    "oneWayKm": 8.21,
+    "distanceKm": 16.4,
+    "ascentM": 647,
+    "startElevationM": 3371,
+    "start": {
+      "kind": "road",
+      "name": "Twin Rocks Parking Area",
+      "parking": "Twin Rocks Parking Area",
+      "lat": -0.25101,
+      "lon": 36.59191
+    },
+    "offPathM": 71,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Ndiara",
+      "place": "village",
+      "km": 11.6
+    }
+  },
+  "KE-osm2460360739": {
+    "status": "ok",
+    "oneWayKm": 11.6,
+    "distanceKm": 23.2,
+    "ascentM": 1226,
+    "startElevationM": 2680,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -0.57853,
+      "lon": 36.63575
+    },
+    "offPathM": 5,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Mai Maharo",
+      "place": "village",
+      "km": 2.2
+    }
+  },
+  "KE-osm651910487": {
+    "status": "ok",
+    "oneWayKm": 26.67,
+    "distanceKm": 53.3,
+    "ascentM": 2268,
+    "startElevationM": 2104,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -0.14579,
+      "lon": 37.56606
+    },
+    "offPathM": 3,
+    "gapsM": 0,
+    "maxSac": 2,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Upper Kiongone",
+      "place": "village",
+      "km": 2.3
+    }
+  },
+  "KE-osm318234824": {
+    "status": "ok",
+    "oneWayKm": 3.94,
+    "distanceKm": 7.9,
+    "ascentM": 458,
+    "startElevationM": 2910,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": -0.42775,
+      "lon": 36.56855
+    },
+    "offPathM": 108,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Githioro",
+      "place": "village",
+      "km": 8.3
+    }
+  },
+  "KE-osm2461326602": {
+    "status": "ok",
+    "oneWayKm": 7.39,
+    "distanceKm": 14.8,
+    "ascentM": 1470,
+    "startElevationM": 1931,
+    "start": {
+      "kind": "road",
+      "name": "",
+      "parking": "",
+      "lat": 1.61189,
+      "lon": 35.40334
+    },
+    "offPathM": 0,
+    "gapsM": 0,
+    "maxSac": 0,
+    "viaFerrata": false,
+    "nearestPlace": {
+      "name": "Mungat",
+      "place": "village",
+      "km": 0
+    }
+  }
+}

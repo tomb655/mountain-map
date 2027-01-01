@@ -43,6 +43,7 @@ Four countries are covered so far:
 | Morocco | Named peaks of 3,000 m+ with 150 m+ prominence (Toubkal, M'Goun, Ayachi) | 56 | OpenStreetMap, prominence from the Copernicus DEM, Camptocamp grades for 15 | 3 drafted (Toubkal, M'Goun, Ayachi); the rest outlined |
 | Nepal | Named peaks of 6,000 m+ with 300 m+ prominence (Everest, Kangchenjunga, Lhotse, Makalu, Annapurna...) | 232 | OpenStreetMap, prominence from the Copernicus DEM, Camptocamp for 113 | 8 drafted (Everest, Lhotse, Kangchenjunga, Annapurna I, Ama Dablam, Island Peak, Mera Peak, Machapuchare); the rest outlined. Every peak over 7,000 m is rated Technical |
 | Tanzania | Named peaks of 3,000 m+ with 300 m+ prominence | 6 | OpenStreetMap, prominence from the Copernicus DEM | 3 drafted (Kibo/Kilimanjaro, Meru, Mawenzi); the rest outlined |
+| Kenya | Named peaks of 3,000 m+ with 100 m+ prominence (Mount Kenya, Elgon, the Aberdares) | 9 | OpenStreetMap, prominence from the Copernicus DEM | 3 drafted (Batian, Point Lenana, Satima); the rest outlined |
 
 Wherever a drafted entry has no distance, ascent or time, the panel shows an estimate, marked "≈". Mountains with no drafted entry get an outline worked out from map data, with an "Estimated from map data" badge. See "Route estimates" below.
 
