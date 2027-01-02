@@ -29,7 +29,32 @@
       <header id="toolbar">
         <div class="side-top">
           <h1 class="brand"><span class="logo" aria-hidden="true"></span>Mountain Map</h1>
-          <button id="back" type="button"><span aria-hidden="true">← </span>Back to world</button>
+          <div class="side-actions">
+            <button id="back" type="button"><span aria-hidden="true">← </span>Back to world</button>
+            <button id="settings-btn" type="button" aria-expanded="false" aria-controls="settings" title="Settings and safety"><span class="gear" aria-hidden="true"></span><span class="sr-only">Settings</span></button>
+          </div>
+          <div id="settings" class="settings" role="region" aria-labelledby="settings-title" hidden>
+            <h2 id="settings-title">Settings</h2>
+            <div class="set-row">
+              <label for="set-dark">Dark mode</label>
+              <input type="checkbox" id="set-dark" class="switch" />
+            </div>
+            <div class="set-row">
+              <span id="set-units-l">Units</span>
+              <div class="seg" role="group" aria-labelledby="set-units-l">
+                <button type="button" data-set-units="metric">m / km</button>
+                <button type="button" data-set-units="imperial">ft / mi</button>
+              </div>
+            </div>
+            <div class="set-row lang-row"><label for="lang">Language</label><select id="lang"></select></div>
+            <p class="hint" id="lang-note" hidden>Translated automatically. Peak names and route descriptions are in English.</p>
+            <details class="safety">
+              <summary>Safety</summary>
+              <p>Mountain Map is for planning, not navigation. Routes, times and difficulties can be wrong or out of date, and conditions change. Check a current guidebook, map and mountain forecast before you go, and turn back if in doubt.</p>
+              <p>Peaks marked ≈ Estimated have their route worked out automatically from map data.</p>
+            </details>
+            <p class="set-links"><a href="about.html">About Mountain Map: the data, safety and privacy</a></p>
+          </div>
         </div>
         <div class="search-wrap">
           <input id="search" type="search" placeholder="Search mountains…" autocomplete="off" aria-label="Search mountains and countries" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results" />
@@ -59,8 +84,6 @@
               <p class="hint">Grey countries on the map have no mountain data yet. More are being added.</p>
               <p class="hint" id="climbs-link" hidden><button type="button" class="linklike" data-open-climbs>Your climbs</button></p>
               <p class="hint"><a href="about.html">About Mountain Map: the data, safety and privacy</a></p>
-              <p class="hint lang-row"><label>Language <select id="lang"></select></label></p>
-              <p class="hint" id="lang-note" hidden>Translated automatically. Peak names and route descriptions are in English.</p>
             </div>
           </div>
         </nav>

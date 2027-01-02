@@ -213,3 +213,8 @@ Chosen from the mockups (Clean slate, sidebar, version A · Tabs).
 - Desktop remembers whether you left off on the Filters tab.
 - Tablets (721–1100 px): map credits fold behind a "Map credits" button so they don't run under the country card.
 - Accessibility pass on the redesign: text contrast passes in both modes (lowest 4.8:1); edges of text boxes, menus and switches raised to 3:1; quick-filter and More menus close when you Tab out, with Home/End in the menus; the dark mode button keeps one name with a pressed state; switches respect reduced motion.
+
+## Settings menu (after round ten)
+
+- Country names no longer follow the pointer once you're inside a country (they're only for picking one on the world map).
+- The yellow "Conditions change…" box is gone from every peak. A gear button next to Back to world opens **Settings**: dark mode, units, language, and a folded **Safety** note (planning not navigation, check a guidebook, map and forecast; ≈ Estimated routes are automatic). Report a problem and About this data stay at the foot of each peak.

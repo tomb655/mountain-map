@@ -246,6 +246,11 @@ export const WORDS: [string, string, string, string][] = [
   ["Map credits", "Kartenquellen", "Sources de la carte", "Fonti della mappa"],
   ["Dark mode is on (D)", "Dunkles Design ist an (D)", "Mode sombre activé (D)", "Modalità scura attiva (D)"],
   ["Dark mode (D)", "Dunkles Design (D)", "Mode sombre (D)", "Modalità scura (D)"],
+  ["Settings", "Einstellungen", "Réglages", "Impostazioni"],
+  ["Settings and safety", "Einstellungen und Sicherheit", "Réglages et sécurité", "Impostazioni e sicurezza"],
+  ["Safety", "Sicherheit", "Sécurité", "Sicurezza"],
+  ["Mountain Map is for planning, not navigation. Routes, times and difficulties can be wrong or out of date, and conditions change. Check a current guidebook, map and mountain forecast before you go, and turn back if in doubt.", "Mountain Map dient der Planung, nicht der Navigation. Routen, Zeiten und Schwierigkeiten können falsch oder veraltet sein, und die Bedingungen ändern sich. Prüfe vor der Tour einen aktuellen Führer, eine Karte und den Bergwetterbericht, und kehre im Zweifel um.", "Mountain Map sert à préparer, pas à naviguer. Itinéraires, durées et difficultés peuvent être faux ou dépassés, et les conditions changent. Consultez un topo récent, une carte et la météo de montagne avant de partir, et faites demi-tour en cas de doute.", "Mountain Map serve a pianificare, non a navigare. Itinerari, tempi e difficoltà possono essere sbagliati o non aggiornati, e le condizioni cambiano. Prima di partire consulta una guida aggiornata, una mappa e il meteo di montagna, e torna indietro nel dubbio."],
+  ["Peaks marked ≈ Estimated have their route worked out automatically from map data.", "Bei Gipfeln mit ≈ Geschätzt wurde die Route automatisch aus Kartendaten ermittelt.", "Pour les sommets marqués ≈ Estimé, l'itinéraire est calculé automatiquement à partir des données cartographiques.", "Per le cime segnate ≈ Stimato, l'itinerario è calcolato automaticamente dai dati della mappa."],
 ];
 
 /** Sentences with numbers or names in them. */

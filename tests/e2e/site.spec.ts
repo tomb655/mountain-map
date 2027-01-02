@@ -257,6 +257,7 @@ test("your climbs: totals, progress by country, recent climbs and a picture", as
 
 test("the interface can be switched to German; route text stays English", async ({ page }) => {
   await page.goto("/");
+  await page.locator("#settings-btn").click();
   await page.locator("#lang").selectOption("de");
   await expect(page.locator("#back")).toHaveText(/Zurück zur Welt/);
   // Switching happens in place, and back to English restores every label.
@@ -369,7 +370,8 @@ test("a translated country page opens that country in its language; About follow
   await expect(page).toHaveURL(/\/#\/CH$/);
   await expect(page.locator("#back")).toHaveText(/Retour au monde/);
   await page.locator("#back").click();
-  await expect(page.locator("a[href$='about.fr.html']")).toHaveCount(1);
+  await expect(page.locator("a[href$='about.fr.html']").first()).toBeAttached();
+  await expect(page.locator("a[href$='about.html']")).toHaveCount(0);
   await page.goto("/about.fr.html");
   await expect(page.locator("h1")).toHaveText("À propos de Mountain Map");
   await expect(page.getByRole("navigation", { name: "Langue" }).getByRole("link", { name: "Français" })).toHaveAttribute("aria-current", "page");
@@ -543,11 +545,11 @@ test("@phone the satellite switch sits where the map shows, and the checking bar
 test("keyboard shortcuts switch the sidebar tabs, dark mode and search; the Filters tab is remembered", async ({ page }) => {
   await page.goto("/#/SI");
   await expect(page.locator("#status")).toContainText("Slovenia");
-  await page.locator("#map").click({ position: { x: 5, y: 300 } }); // somewhere that isn't a text box
+  await page.evaluate(() => (document.activeElement as HTMLElement | null)?.blur()); // out of any text box
   await page.keyboard.press("f");
   await expect(page.locator("#side")).toHaveAttribute("data-tab", "filters");
   await expect(page.locator("#filters input").first()).toBeFocused();
-  await page.locator("#map").click({ position: { x: 5, y: 300 } });
+  await page.evaluate(() => (document.activeElement as HTMLElement | null)?.blur());
   await page.keyboard.press("l");
   await expect(page.locator("#side")).toHaveAttribute("data-tab", "list");
   await page.locator("#list-items button").first().click();
@@ -555,7 +557,8 @@ test("keyboard shortcuts switch the sidebar tabs, dark mode and search; the Filt
   await page.keyboard.press("l");
   await expect(page.locator("#side")).toHaveAttribute("data-tab", "list");
   // (Inside the list, letters jump to peaks by name, so step out of it first.)
-  await page.locator("#map").click({ position: { x: 5, y: 300 } });
+  await expect(page.locator("#list :focus")).toHaveCount(1);
+  await page.evaluate(() => (document.activeElement as HTMLElement | null)?.blur());
   await page.keyboard.press("p");
   await expect(page.locator("#side")).toHaveAttribute("data-tab", "peak");
   await expect(page.locator("#panel-title")).toBeFocused();
@@ -614,4 +617,24 @@ test("@phone quick filters sit in the top bar, the sheets have List and Peak tab
   await page.locator('.qchip[data-key="hours"]').click();
   await page.getByRole("menuitemradio", { name: "Up to 7 hours" }).click();
   await expect(page).toHaveURL(/hours=7/);
+});
+
+test("the peak panel has no safety box; Settings holds the safety note, dark mode and units", async ({ page }) => {
+  await page.goto("/#/GB/GB-278");
+  await expect(page.locator("#panel-title")).toHaveText(/Ben Nevis/);
+  await expect(page.locator("#panel .disclaimer")).toHaveCount(0);
+  await expect(page.locator("#panel").getByRole("link", { name: /Report a problem/ })).toBeVisible();
+  await page.locator("#settings-btn").click();
+  await expect(page.locator("#settings")).toBeVisible();
+  await page.locator("#settings summary").click();
+  await expect(page.locator("#settings")).toContainText("planning, not navigation");
+  await page.locator('#settings [data-set-units="imperial"]').click();
+  await expect(page.locator("#panel")).toContainText("ft");
+  await page.locator('#settings [data-set-units="metric"]').click();
+  const before = await page.locator("html").getAttribute("data-theme");
+  await page.locator("#set-dark").click();
+  await expect(page.locator("html")).not.toHaveAttribute("data-theme", before!);
+  await page.keyboard.press("Escape");
+  await expect(page.locator("#settings")).toBeHidden();
+  await expect(page.locator("#settings-btn")).toBeFocused();
 });
