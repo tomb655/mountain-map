@@ -229,3 +229,14 @@ Chosen from the mockups (Clean slate, sidebar, version A · Tabs).
 - Trip: Compare side by side (height, prominence, difficulty, time, climb, distance, best months, specialist gear).
 - Speed on a slow phone connection (live site, Slow 4G with a 4× slower CPU): first paint 1.1 s, world map ready 3.6 s, Italy's peaks 151 KB compressed. The country outlines (191 KB) are already preloaded, and big countries are already split into lite and detail files, so nothing more to ask of the data build for now.
 - 200% zoom and phones on their side: a tighter top bar with no legend, and the sheets start below the filter buttons.
+
+## Twelfth batch
+- About pages share `public/page.css`, follow dark mode, and match the app's look. The no-JavaScript fallback on peak pages uses the same colours.
+- Climb notes: with whom, route taken and a note for each climbed peak, kept in the browser and included in CSV and JSON exports. Your climbs shows them as a diary.
+- The country card shows progress through its list ("✓ 57 of 282 Munros climbed"), with a button that shows the peaks not climbed yet.
+- Trips: a day for each peak (kept in the trip link as `&d=`), that day's summit forecast when it is within the next week, drag to reorder by the grip (the ↑ ↓ buttons stay for the keyboard), and "over N days" in the total.
+- Right-click or long-press the map for the height at that spot and the distance from the open peak, from Open-Meteo's free elevation service.
+- Offline: a note under the brand, and countries not saved on this device are marked in the list and dashed grey on the world map.
+- `main.ts` split: search is in `search.ts`, the height popup in `heighthere.ts`, trip dragging in `trip.ts`.
+- Accessibility: recent peaks' Clear is now an option the arrow keys reach, the height and drag results are announced, and a test checks the new controls for names.
+- No new data fields needed.

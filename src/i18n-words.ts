@@ -290,6 +290,8 @@ export const WORDS: [string, string, string, string][] = [
   ["Offline: showing what's saved on this device", "Offline: zeigt, was auf diesem Gerät gespeichert ist", "Hors ligne : affiche ce qui est enregistré sur cet appareil", "Offline: mostra ciò che è salvato sul dispositivo"],
   ["Saved", "Gespeichert", "Enregistré", "Salvato"],
   ["not saved for offline, ", "nicht offline gespeichert, ", "non enregistré hors ligne, ", "non salvato offline, "],
+  ["Clear recent peaks", "Letzte Gipfel löschen", "Effacer les sommets récents", "Cancella le cime recenti"],
+  ["Recent peaks", "Letzte Gipfel", "Sommets récents", "Cime recenti"],
 ];
 
 /** Sentences with numbers or names in them. */

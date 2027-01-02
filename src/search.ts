@@ -117,15 +117,11 @@ function updateResults() {
   if (recent.length) {
     const li = document.createElement("li");
     li.className = "recent-head";
-    li.setAttribute("role", "presentation");
-    li.innerHTML = `<span>Recent</span><button type="button" class="recent-clear">Clear</button>`;
-    li.querySelector("button")!.addEventListener("mousedown", (e) => {
-      e.preventDefault();
-      saveRecent([]);
-      updateResults();
-    });
+    li.setAttribute("aria-hidden", "true"); // the list itself is named "Recent peaks"
+    li.textContent = "Recent";
     results.appendChild(li);
   }
+  results.setAttribute("aria-label", recent.length ? "Recent peaks" : "Matching mountains");
   if (!hits.length) {
     results.innerHTML = `<li class="empty">No mountains or countries match “${esc(searchInput.value)}”</li>`;
   }
@@ -153,6 +149,21 @@ function updateResults() {
     });
     results.appendChild(li);
   });
+  // Clearing the recent peaks is an option of its own, so the arrow keys and Enter reach it too.
+  if (recent.length) {
+    const li = document.createElement("li");
+    li.setAttribute("role", "option");
+    li.id = `search-opt-${hits.length}`;
+    li.className = "recent-clear";
+    li.textContent = "Clear recent peaks";
+    li.addEventListener("mousedown", (e) => {
+      e.preventDefault();
+      saveRecent([]);
+      updateResults();
+      if (!recentPeaks().length) showResults(false);
+    });
+    results.appendChild(li);
+  }
   if (!peakIndex && !recent.length) {
     const opened = d.mountainsByIso.size;
     const li = document.createElement("li");

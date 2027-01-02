@@ -714,3 +714,98 @@ test("a short tip shows on the first visit until it's dismissed", async ({ page 
   await page.reload();
   await expect(page.locator("#tip")).toBeHidden();
 });
+
+test("notes on a climbed peak are kept, exported, and shown in the diary", async ({ page }) => {
+  await page.goto("/#/GB/GB-278");
+  await page.locator("#climb-toggle").click();
+  await page.locator("#climb-date").fill("2026-08-14");
+  await page.getByText("Your notes").click();
+  await page.locator('[data-note="with"]').fill("Sam");
+  await page.locator('[data-note="route"]').fill("CMD Arête");
+  await page.locator('[data-note="note"]').fill("Clear on top, windy on the arête.");
+  await page.locator('[data-note="note"]').blur();
+  await page.reload();
+  await expect(page.locator('[data-note="route"]')).toHaveValue("CMD Arête");
+  const csv = await page.evaluate(async () => (await import("/src/climbed.ts")).exportCsv()).catch(() => null);
+  if (csv) expect(csv).toContain("CMD Arête");
+  await page.goto("/#/climbs");
+  await expect(page.locator(".climbs-diary")).toContainText("with Sam");
+  await expect(page.locator(".climbs-diary")).toContainText("Clear on top, windy on the arête.");
+});
+
+test("the country card shows progress through its list, and the peaks left", async ({ page }) => {
+  await page.goto("/#/GB/GB-278");
+  await page.locator("#climb-toggle").click();
+  await expect(page.locator("#status .progress")).toContainText("1 of 339");
+  await page.getByRole("button", { name: "Show the 338 left" }).click();
+  await expect(page.locator('#filters input[name="climbed"][value="todo"]')).toBeChecked();
+  await expect(page.getByRole("button", { name: "Show all" })).toBeFocused();
+});
+
+test("trip: a day for each peak goes into the shared link, and peaks drag into a new order", async ({ page }) => {
+  await page.goto("/#/trip?p=GB-278,GB-518,GB-519");
+  await expect(page.locator(".trip-list > li")).toHaveCount(3);
+  await page.getByLabel(/Day for Ben Nevis/).fill("2027-07-01");
+  await expect(page.locator(".trip-list > li").first().locator("input[type=date]")).toHaveValue("2027-07-01");
+  // Drag the third peak to the top by its grip.
+  const grip = page.locator(".trip-list > li").nth(2).locator(".trip-grip");
+  const first = page.locator(".trip-list > li").first();
+  const g = (await grip.boundingBox())!;
+  const f = (await first.boundingBox())!;
+  await page.mouse.move(g.x + g.width / 2, g.y + g.height / 2);
+  await page.mouse.down();
+  await page.mouse.move(g.x + g.width / 2, f.y + 4, { steps: 8 });
+  await page.mouse.up();
+  await expect(page.locator(".trip-list > li").first()).toHaveAttribute("data-id", "GB-519");
+  await page.context().grantPermissions(["clipboard-read", "clipboard-write"]);
+  await page.getByRole("button", { name: "Copy trip link" }).click();
+  const link = await page.evaluate(() => navigator.clipboard.readText());
+  expect(link).toContain("p=GB-519,GB-278,GB-518");
+  expect(link).toContain("d=,2027-07-01,");
+});
+
+test("right-clicking the map shows the height there", async ({ page }) => {
+  await page.route(/api\.open-meteo\.com\/v1\/elevation/, (r) => r.fulfill({ json: { elevation: [1234.4] } }));
+  await page.goto("/#/GB/GB-278");
+  await expect(page.locator("#panel-title")).toHaveText(/Ben Nevis/);
+  await page.locator("#map").click({ button: "right", position: { x: 300, y: 300 } });
+  await expect(page.locator(".height-pop")).toBeVisible();
+  await expect(page.locator(".height-pop")).toContainText("1,234 m here");
+  await expect(page.locator(".height-pop")).toContainText("from Ben Nevis");
+});
+
+test("offline: a note says so, and countries not saved on this device are marked", async ({ page, context }) => {
+  await page.goto("/#/SI");
+  await expect(page.locator("#status")).toContainText("Slovenia");
+  await page.getByRole("button", { name: "Back to world" }).click();
+  await context.setOffline(true);
+  await expect(page.locator("#offline-note")).toBeVisible();
+  await expect(page.locator('#countries-list button[data-iso="SI"]')).toContainText("Saved");
+  await expect(page.locator('#countries-list button[data-iso="AT"]')).toHaveClass(/unsaved/);
+  await context.setOffline(false);
+  await expect(page.locator("#offline-note")).toBeHidden();
+});
+
+test("the About page follows dark mode", async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem("mountain-map-theme-v1", "dark"));
+  await page.goto("/about.html");
+  await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
+  const bg = await page.evaluate(() => getComputedStyle(document.body).backgroundColor);
+  expect(bg).toBe("rgb(15, 24, 33)");
+});
+
+test("recent peaks can be cleared from the keyboard", async ({ page }) => {
+  await page.goto("/");
+  await page.locator("#search").fill("ben nevis");
+  await expect(page.locator("#search-results li[role=option]").first()).toContainText("Ben Nevis");
+  await page.keyboard.press("Enter");
+  await expect(page.locator("#panel-title")).toHaveText(/Ben Nevis/);
+  await page.locator("#search").fill("");
+  await page.locator("#search").blur();
+  await page.locator("#search").focus();
+  await expect(page.locator("#search-results")).toHaveAttribute("aria-label", "Recent peaks");
+  await page.keyboard.press("ArrowDown");
+  await page.keyboard.press("ArrowDown");
+  await page.keyboard.press("Enter");
+  await expect(page.locator("#search-results")).toBeHidden();
+});

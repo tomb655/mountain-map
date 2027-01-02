@@ -1023,9 +1023,9 @@ body.in-country .country-tip { display: none; }
   #panel .fold-body[hidden] { display: block !important; }
   #panel .fold-btn::after { display: none; }
 }
-#search-results li.recent-head { justify-content: space-between; cursor: default; padding: 6px 12px 2px; font-size: 12px; font-weight: 700; color: var(--ink-2); }
+#search-results li.recent-head { cursor: default; padding: 6px 12px 2px; font-size: 12px; font-weight: 700; color: var(--ink-2); }
 #search-results li.recent-head:hover { background: none; }
-#search-results .recent-clear { border: 0; background: none; color: var(--link); font: inherit; font-weight: 700; cursor: pointer; padding: 4px 0; }
+#search-results li.recent-clear { color: var(--link); font-weight: 700; font-size: 13px; border-top: 1px solid var(--line); }
 /* A peak pointed at in the list grows on the map (or its cluster gets a ring), and the other way round. */
 .peak-icon.hot { z-index: 10000 !important; }
 .peak-icon.hot svg { transform: scale(1.6); }
@@ -1101,6 +1101,6 @@ span.trip-day { font-size: 12px; font-weight: 700; color: var(--ink-2); }
 .offline-note { margin: 0 16px 8px; padding: 6px 10px; border-radius: 8px; background: var(--warn-bg); color: var(--warn-fg); border: 1px solid var(--warn-line); font-size: 13px; font-weight: 700; }
 .offline-note[hidden] { display: none; }
 .offline-note span { margin-right: 4px; }
-#countries-list button.unsaved { opacity: .55; }
+#countries-list button.unsaved .cn::after { content: " · not saved"; font-weight: 400; color: var(--ink-2); }
 #countries-list .saved-tag { margin-left: 6px; padding: 0 6px; border-radius: 999px; background: var(--good-bg); color: var(--good); border: 1px solid var(--good-line); font-size: 11px; font-weight: 700; }
 @media (max-width: 720px) { .offline-note { position: fixed; z-index: 1500; left: 8px; right: 8px; bottom: 8px; margin: 0; text-align: center; } }

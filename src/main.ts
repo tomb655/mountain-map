@@ -1239,7 +1239,7 @@ document.getElementById("panel-body")!.addEventListener("click", (e) => {
   if (routeLine && (e.target as HTMLElement).closest("button[data-route-fit]")) map.fitBounds(routeLine.getBounds(), { ...viewPadding(), maxZoom: 15 });
 });
 
-initHeightHere(map, () => currentPeak);
+initHeightHere(map, () => currentPeak, announce);
 
 function hidePeak(opts: { sync?: boolean } = {}) {
   drawRoute(null);
@@ -1445,7 +1445,7 @@ function renderCountries() {
               `<li><button type="button" data-iso="${esc(c.iso)}"${offline && !savedIsos.has(c.iso) ? ' class="unsaved"' : ""}>` +
               `<span class="cn">${esc(c.name)}</span><span class="sr-only">, </span>` +
               (offline && savedIsos.has(c.iso) ? `<span class="saved-tag">Saved</span><span class="sr-only">, </span>` : "") +
-              (offline && !savedIsos.has(c.iso) ? `<span class="sr-only">not saved for offline, </span>` : "") +
+              (offline && !savedIsos.has(c.iso) ? `<span class="sr-only">, not saved for offline</span>` : "") +
               `<span class="cr">${esc(bits)}</span>` +
               (done ? `<span class="sr-only">, </span><span class="cd"><span aria-hidden="true">✓ </span>${n(done)} climbed</span>` : "") +
               `</button></li>`

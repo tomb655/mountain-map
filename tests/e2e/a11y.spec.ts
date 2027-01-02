@@ -56,3 +56,34 @@ test("every visible control has a name", async ({ page }) => {
     expect(unnamed, url).toEqual([]);
   }
 });
+
+test("the new controls have names: Settings, trip days and compare, climb notes, section links", async ({ page }) => {
+  const unnamed = () =>
+    page.evaluate(() =>
+      [...document.querySelectorAll<HTMLElement>("button, a[href], input, select, textarea, summary, [role=button], [role=option]")]
+        .filter((el) => el.getClientRects().length && !el.closest("[inert], [aria-hidden=true]"))
+        .filter((el) => {
+          const label = el.getAttribute("aria-label") || (el as HTMLInputElement).labels?.[0]?.textContent || el.textContent || el.title;
+          return !label?.trim();
+        })
+        .map((el) => el.outerHTML.slice(0, 80)),
+    );
+  await page.goto("/#/GB/GB-278");
+  await page.locator("#climb-toggle").click();
+  await page.getByText("Your notes").click();
+  await page.locator("#settings-btn").click();
+  await page.locator("#settings summary").first().click();
+  expect(await unnamed()).toEqual([]);
+  await expect(page.getByRole("navigation", { name: "Sections" })).toBeVisible();
+  await expect(page.locator(".fold-btn").filter({ hasText: /^Gear$/ })).toHaveAttribute("aria-expanded", /true|false/);
+  await page.keyboard.press("Escape");
+  await page.goto("/#/trip?p=GB-278,GB-518");
+  // The card draws twice (names first, then the full peaks), so open the comparison once it has settled.
+  await expect(async () => {
+    if (!(await page.locator(".trip-compare").evaluate((d: HTMLDetailsElement) => d.open))) await page.getByText("Compare side by side").click();
+    await expect(page.getByRole("region", { name: "Comparison table" })).toBeVisible({ timeout: 500 });
+  }).toPass();
+  expect(await unnamed()).toEqual([]);
+  await expect(page.getByRole("columnheader", { name: /Ben Nevis/ })).toBeVisible();
+  await expect(page.getByRole("rowheader", { name: "Height" })).toBeVisible();
+});

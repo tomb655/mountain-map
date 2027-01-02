@@ -12,27 +12,28 @@ const heightPopup = L.popup({
   closeButton: true,
 });
 let heightAsk = 0;
-export function initHeightHere(map: L.Map, peak: () => Mountain | null) {
+export function initHeightHere(map: L.Map, peak: () => Mountain | null, announce: (text: string) => void) {
   map.on("contextmenu", (e: L.LeafletMouseEvent) => {
     const { lat, lng } = e.latlng;
     const ask = ++heightAsk;
     const open = peak();
     const from = open ? ` · ${distance(distanceKm({ lat, lon: lng }, open))} from ${esc(open.name)}` : "";
-    heightPopup.setLatLng(e.latlng).setContent(`<span role="status">Finding the height here…</span>`).openOn(map);
+    heightPopup.setLatLng(e.latlng).setContent(`Finding the height here…`).openOn(map);
     void fetch(`https://api.open-meteo.com/v1/elevation?latitude=${lat.toFixed(5)}&longitude=${lng.toFixed(5)}`)
       .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
       .then((j: { elevation?: number[] }) => {
         if (ask !== heightAsk) return;
         const m = j.elevation?.[0];
+        const known = typeof m === "number" && Number.isFinite(m);
+        announce(known ? `${height(Math.round(m))} here${open ? `, ${distance(distanceKm({ lat, lon: lng }, open))} from ${open.name}` : ""}` : "No height known here.");
         heightPopup.setContent(
-          typeof m === "number" && Number.isFinite(m)
-            ? `<span role="status"><strong>${height(Math.round(m))}</strong> here${from}</span>`
-            : `<span role="status">No height known here.</span>`,
+          known ? `<strong>${height(Math.round(m))}</strong> here${from}` : `No height known here.`,
         );
       })
-      .catch(
-        () =>
-          ask === heightAsk && heightPopup.setContent(`<span role="status">Couldn't get the height here. Check your connection.</span>`),
-      );
+      .catch(() => {
+        if (ask !== heightAsk) return;
+        announce("Couldn't get the height here.");
+        heightPopup.setContent(`Couldn't get the height here. Check your connection.`);
+      });
   });
 }
