@@ -12,11 +12,11 @@ import { parseHash, buildHash, shareUrlFor, adoptPathRoute, type Route } from ".
 import { fillQr } from "./qr";
 import { fillRouteMap } from "./routemap";
 import { renderClimbs, climbsPicture, type ClimbsView } from "./climbs";
-import { tripEntries, inTrip, toggleTrip, removeFromTrip, moveInTrip, moveTripTo, setTripDay, clearTrip, setTrip, entriesFor, tripHash, renderTrip, type TripEntry } from "./trip";
+import { tripEntries, inTrip, toggleTrip, removeFromTrip, moveInTrip, setTripDay, initTripDrag, clearTrip, setTrip, entriesFor, tripHash, renderTrip, type TripEntry } from "./trip";
 import { weatherGood, loadWeather } from "./weather";
 import { initList, setListData, refreshList, setActive, orderedPeaks, focusNearest, showNearest, hoverRow } from "./list";
 import { countryFor } from "./nearme";
-import { esc, normalise, distanceKm, miniPhoto, downloadFile, ruleText, readIndex, searchRank } from "./util";
+import { esc, normalise, distanceKm, downloadFile, ruleText } from "./util";
 import { forecastSection, loadForecast } from "./forecast";
 import { areaOf, AREA_ORDER } from "./continents";
 import { height, distance } from "./units";
@@ -24,6 +24,8 @@ import { initI18n } from "./i18n";
 import "./side";
 import "./quick";
 import { fillHome, getHome } from "./settings";
+import { initSearch, searchInput } from "./search";
+import { initHeightHere } from "./heighthere";
 import { isClimbed, climbedEntry, setClimbed, setClimbedDate, setClimbedNote, type NoteField, climbedCount, climbedInCountry, climbedEntries, totalClimbed, getClimbedFilter } from "./climbed";
 
 initI18n(); // before anything draws: swaps interface text when German, French or Italian is chosen
@@ -484,200 +486,6 @@ initFilters(() => {
   refreshList();
   syncUrl("replace");
 });
-
-// Search. Uses data/index.json (one small row per peak, all countries) when the data build provides
-// it; otherwise searches country names plus the countries already opened, rather than downloading
-// every country's full data.
-const searchInput = document.getElementById("search") as HTMLInputElement;
-const results = document.getElementById("search-results") as HTMLUListElement;
-results.addEventListener("error", (e) => (e.target as HTMLElement).closest?.(".mini-photo")?.remove(), true);
-let activeIndex = -1;
-
-interface IndexRow {
-  id: string;
-  name: string;
-  region?: string;
-  iso: string;
-  heightM: number;
-  heightFt?: number;
-  difficulty?: Mountain["difficulty"];
-  photo?: Mountain["photo"];
-}
-let peakIndex: IndexRow[] | null = null;
-let indexTried = false;
-const normCache = new Map<string, string>();
-const norm = (s: string) => {
-  let v = normCache.get(s);
-  if (v === undefined) normCache.set(s, (v = normalise(s)));
-  return v;
-};
-
-async function ensureSearchIndex() {
-  if (indexTried) return;
-  indexTried = true;
-  // The compact index (index.v2.json: columns and rows) if the data has it, else the original list of objects.
-  for (const file of ["index.v2.json", "index.json"]) {
-    try {
-      const res = await fetch(`${import.meta.env.BASE_URL}data/${file}`);
-      const type = res.headers.get("content-type") ?? "";
-      if (!res.ok || !type.includes("json")) continue;
-      const rows = readIndex(await res.json());
-      if (rows.length) {
-        peakIndex = rows;
-        return;
-      }
-    } catch {
-      /* try the next, or fall back to loaded countries */
-    }
-  }
-}
-
-function peakRows(): IndexRow[] {
-  if (peakIndex) return peakIndex;
-  const rows: IndexRow[] = [];
-  for (const [iso, list] of mountainsByIso) for (const m of list) rows.push({ ...m, iso });
-  return rows;
-}
-
-type Hit = { kind: "country"; iso: string; name: string } | { kind: "peak"; row: IndexRow };
-
-function updateResults() {
-  const q = normalise(searchInput.value);
-  results.innerHTML = "";
-  activeIndex = -1;
-  searchInput.removeAttribute("aria-activedescendant");
-  const recent = !q ? recentPeaks() : [];
-  if (q.length < 2 && !recent.length) {
-    showResults(false);
-    return;
-  }
-  let hits: Hit[];
-  if (recent.length) {
-    hits = recent.map((row) => ({ kind: "peak", row }));
-  } else {
-    // Best matches first (see searchRank), then the highest.
-    const countries: Hit[] = configs
-      .map((c) => ({ c, r: searchRank(norm(c.name), q) }))
-      .filter((x) => x.r !== null && x.r < 4)
-      .sort((a, b) => a.r! - b.r!)
-      .slice(0, 3)
-      .map(({ c }) => ({ kind: "country", iso: c.iso, name: c.name }));
-    const scored: { row: IndexRow; r: number }[] = [];
-    for (const row of peakRows()) {
-      const r = searchRank(norm(row.name), q);
-      if (r !== null) scored.push({ row, r });
-    }
-    // Near-misses only when nothing matches properly.
-    const strong = scored.filter((x) => x.r < 4);
-    const peaks: Hit[] = (strong.length ? strong : scored)
-      .sort((a, b) => a.r - b.r || b.row.heightM - a.row.heightM)
-      .slice(0, 12 - countries.length)
-      .map(({ row }) => ({ kind: "peak", row }));
-    hits = [...countries, ...peaks];
-    if (!strong.length && peaks.length) {
-      const li = document.createElement("li");
-      li.className = "empty note";
-      li.textContent = "No exact match. Did you mean:";
-      results.appendChild(li);
-    }
-  }
-  if (recent.length) {
-    const li = document.createElement("li");
-    li.className = "recent-head";
-    li.setAttribute("role", "presentation");
-    li.innerHTML = `<span>Recent</span><button type="button" class="recent-clear">Clear</button>`;
-    li.querySelector("button")!.addEventListener("mousedown", (e) => {
-      e.preventDefault();
-      saveRecent([]);
-      updateResults();
-    });
-    results.appendChild(li);
-  }
-  if (!hits.length) {
-    results.innerHTML = `<li class="empty">No mountains or countries match “${esc(searchInput.value)}”</li>`;
-  }
-  hits.forEach((h, i) => {
-    const li = document.createElement("li");
-    li.setAttribute("role", "option");
-    li.id = `search-opt-${i}`;
-    if (h.kind === "country") {
-      const c = configByIso.get(h.iso)!;
-      li.innerHTML =
-        `<span class="cty" aria-hidden="true">⛰</span>` +
-        `<span class="name">${esc(h.name)}<span class="sr-only">, </span><span class="where">Country: ${esc(ruleText(c))}</span></span>`;
-    } else {
-      const m = h.row;
-      const country = configByIso.get(m.iso)?.name ?? m.iso;
-      li.innerHTML =
-        `<span class="dot ${m.difficulty ?? "none"}" aria-hidden="true"></span>` +
-        miniPhoto(m.photo ?? mountainsByIso.get(m.iso)?.find((x) => x.id === m.id)?.photo) +
-        `<span class="name">${esc(m.name)}<span class="sr-only">, </span><span class="where">${esc(m.region ? `${m.region}, ${country}` : country)}</span></span>` +
-        `<span class="sr-only">, </span><span class="meta">${height(m.heightM, m.heightFt)}<span class="sr-only">, </span><span class="df">${m.difficulty ? DIFFICULTY_NAME[m.difficulty] : "Not rated"}</span></span>`;
-    }
-    li.addEventListener("mousedown", (e) => {
-      e.preventDefault();
-      void selectHit(h);
-    });
-    results.appendChild(li);
-  });
-  if (!peakIndex && !recent.length) {
-    const opened = mountainsByIso.size;
-    const li = document.createElement("li");
-    li.className = "empty note";
-    li.textContent = opened
-      ? `Searching peaks in the ${opened === 1 ? "country" : `${opened} countries`} you've opened, and all country names.`
-      : "Searching country names. Open a country to search its peaks by name.";
-    results.appendChild(li);
-  }
-  showResults(true);
-}
-
-async function selectHit(h: Hit) {
-  showResults(false);
-  searchInput.blur();
-  if (h.kind === "country") {
-    searchInput.value = "";
-    if (currentIso !== h.iso) await enterCountry(h.iso);
-    syncUrl("push");
-    return;
-  }
-  searchInput.value = h.row.name;
-  addRecent(h.row);
-  const list = await loadMountains(h.row.iso);
-  const m = list.find((x) => x.id === h.row.id);
-  if (!m) return flashStatus(`Couldn't find ${h.row.name} in the ${configByIso.get(h.row.iso)?.name ?? ""} data.`);
-  if (currentIso !== h.row.iso) await enterCountry(h.row.iso, null, { fit: false });
-  focusPeak(m, { focus: true });
-  syncUrl("push");
-}
-
-// The last few peaks picked from search, shown when the empty search box is focused.
-const RECENT_KEY = "mountain-map-recent-v1";
-function recentPeaks(): IndexRow[] {
-  try {
-    const v = JSON.parse(localStorage.getItem(RECENT_KEY) ?? "[]");
-    return Array.isArray(v) ? v.filter((r) => r && typeof r.id === "string" && typeof r.name === "string").slice(0, 5) : [];
-  } catch {
-    return [];
-  }
-}
-function saveRecent(rows: IndexRow[]) {
-  try {
-    localStorage.setItem(RECENT_KEY, JSON.stringify(rows));
-  } catch {
-    /* private mode */
-  }
-}
-function addRecent(r: IndexRow) {
-  const { id, name, region, iso, heightM, heightFt, difficulty, photo } = r;
-  saveRecent([{ id, name, region, iso, heightM, heightFt, difficulty, photo }, ...recentPeaks().filter((x) => x.id !== id)].slice(0, 5));
-}
-
-function showResults(on: boolean) {
-  results.hidden = !on;
-  searchInput.setAttribute("aria-expanded", String(on));
-  if (!on) searchInput.removeAttribute("aria-activedescendant");
-}
 
 /** Fly to a peak and open its panel, clearing the filters if they hide it. */
 function focusPeak(m: Mountain, opts: { focus?: boolean } = {}) {
@@ -1151,42 +959,7 @@ tripBody.addEventListener("change", (e) => {
   if (t.dataset.day && !sharedTrip) setTripDay(t.dataset.day, t.value);
 });
 
-// Drag a peak by its grip to a new place (the ↑ ↓ buttons do the same from the keyboard).
-let dragId: string | null = null;
-tripBody.addEventListener("pointerdown", (e) => {
-  const grip = (e.target as HTMLElement).closest<HTMLElement>("[data-grip]");
-  if (!grip || sharedTrip) return;
-  e.preventDefault();
-  dragId = grip.dataset.grip!;
-  grip.setPointerCapture(e.pointerId);
-  grip.closest("li")?.classList.add("dragging");
-});
-tripBody.addEventListener("pointermove", (e) => {
-  if (!dragId) return;
-  const over = document.elementFromPoint(e.clientX, e.clientY)?.closest<HTMLLIElement>(".trip-list > li");
-  for (const li of tripBody.querySelectorAll(".trip-list > li.drop-above, .trip-list > li.drop-below")) li.classList.remove("drop-above", "drop-below");
-  if (over && over.dataset.id !== dragId) {
-    const r = over.getBoundingClientRect();
-    over.classList.add(e.clientY < r.top + r.height / 2 ? "drop-above" : "drop-below");
-  }
-});
-const endDrag = (e: PointerEvent) => {
-  if (!dragId) return;
-  const id = dragId;
-  dragId = null;
-  const items = [...tripBody.querySelectorAll<HTMLLIElement>(".trip-list > li")];
-  const target = items.find((li) => li.classList.contains("drop-above") || li.classList.contains("drop-below"));
-  for (const li of items) li.classList.remove("dragging", "drop-above", "drop-below");
-  if (!target || e.type === "pointercancel") return;
-  const order = items.map((li) => li.dataset.id).filter((x) => x !== id);
-  let to = order.indexOf(target.dataset.id!);
-  if (target.classList.contains("drop-below") || e.clientY >= target.getBoundingClientRect().top + target.offsetHeight / 2) to += 1;
-  moveTripTo(id, to);
-  const name = tripEntries().find((x) => x.id === id)?.name;
-  announce(`${name ?? "Peak"} moved to number ${tripEntries().findIndex((x) => x.id === id) + 1}`);
-};
-tripBody.addEventListener("pointerup", endDrag);
-tripBody.addEventListener("pointercancel", endDrag);
+initTripDrag(tripBody, () => !!sharedTrip, announce);
 
 tripBody.addEventListener("click", async (e) => {
   const t = e.target as HTMLElement;
@@ -1466,28 +1239,7 @@ document.getElementById("panel-body")!.addEventListener("click", (e) => {
   if (routeLine && (e.target as HTMLElement).closest("button[data-route-fit]")) map.fitBounds(routeLine.getBounds(), { ...viewPadding(), maxZoom: 15 });
 });
 
-// Right-click (or long-press on a phone) anywhere on the map: the height there, from Open-Meteo's
-// free elevation service (Copernicus 90 m data), and how far it is from the open peak.
-const heightPopup = L.popup({ className: "height-pop", autoPan: false, closeButton: true });
-let heightAsk = 0;
-map.on("contextmenu", (e: L.LeafletMouseEvent) => {
-  const { lat, lng } = e.latlng;
-  const ask = ++heightAsk;
-  const from = currentPeak ? ` · ${distance(distanceKm({ lat, lon: lng }, currentPeak))} from ${esc(currentPeak.name)}` : "";
-  heightPopup.setLatLng(e.latlng).setContent(`<span role="status">Finding the height here…</span>`).openOn(map);
-  void fetch(`https://api.open-meteo.com/v1/elevation?latitude=${lat.toFixed(5)}&longitude=${lng.toFixed(5)}`)
-    .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
-    .then((j: { elevation?: number[] }) => {
-      if (ask !== heightAsk) return;
-      const m = j.elevation?.[0];
-      heightPopup.setContent(
-        typeof m === "number" && Number.isFinite(m)
-          ? `<span role="status"><strong>${height(Math.round(m))}</strong> here${from}</span>`
-          : `<span role="status">No height known here.</span>`,
-      );
-    })
-    .catch(() => ask === heightAsk && heightPopup.setContent(`<span role="status">Couldn't get the height here. Check your connection.</span>`));
-});
+initHeightHere(map, () => currentPeak);
 
 function hidePeak(opts: { sync?: boolean } = {}) {
   drawRoute(null);
@@ -1597,31 +1349,18 @@ async function applyRoute(r: Route) {
 }
 window.addEventListener("popstate", () => void applyRoute(parseHash()));
 
-searchInput.addEventListener("focus", () => {
-  updateResults(); // recent peaks straight away
-  void ensureSearchIndex().then(updateResults);
+initSearch({
+  configs,
+  configByIso,
+  mountainsByIso,
+  currentIso: () => currentIso,
+  loadMountains,
+  enterCountry,
+  focusPeak,
+  syncUrl,
+  flashStatus,
 });
-searchInput.addEventListener("input", updateResults);
-searchInput.addEventListener("blur", () => setTimeout(() => showResults(false), 100));
-searchInput.addEventListener("keydown", (e) => {
-  const items = [...results.querySelectorAll<HTMLLIElement>("li[role=option]")];
-  if (e.key === "ArrowDown" || e.key === "ArrowUp") {
-    e.preventDefault();
-    if (!items.length) return;
-    activeIndex = (activeIndex + (e.key === "ArrowDown" ? 1 : -1) + items.length) % items.length;
-    items.forEach((li, i) => {
-      li.classList.toggle("active", i === activeIndex);
-      li.setAttribute("aria-selected", String(i === activeIndex));
-    });
-    searchInput.setAttribute("aria-activedescendant", items[activeIndex].id);
-    items[activeIndex].scrollIntoView({ block: "nearest" });
-  } else if (e.key === "Enter") {
-    const target = items[activeIndex >= 0 ? activeIndex : 0];
-    target?.dispatchEvent(new MouseEvent("mousedown"));
-  } else if (e.key === "Escape") {
-    showResults(false);
-  }
-});
+
 
 document.addEventListener("keydown", (e) => {
   if (e.key !== "Escape" || document.activeElement === searchInput) return;

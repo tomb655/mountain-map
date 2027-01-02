@@ -216,3 +216,43 @@ export function renderTrip(el: HTMLElement, view: TripView) {
         `<p class="print-only print-link"><span class="print-qr" data-qr="${esc(location.origin + import.meta.env.BASE_URL + tripHash(peaks.map((p) => p.id), peaks.map((p) => view.day?.(p.id))))}" role="img" aria-label="QR code for this trip"></span>Online: ${esc(location.origin + import.meta.env.BASE_URL + tripHash(peaks.map((p) => p.id), peaks.map((p) => view.day?.(p.id))))}<br>Printed ${esc(new Date().toLocaleDateString(undefined, { day: "numeric", month: "long", year: "numeric" }))} from Mountain Map. Check each route, conditions and a mountain forecast before you go.</p>`
       : `<p class="trip-empty">No peaks yet. Open a peak and choose <strong>Add to trip</strong> to plan several together, then share them as one link.</p>`);
 }
+
+// Drag a peak by its grip to a new place (the ↑ ↓ buttons do the same from the keyboard).
+export function initTripDrag(el: HTMLElement, shared: () => boolean, announce: (text: string) => void) {
+  let dragId: string | null = null;
+  el.addEventListener("pointerdown", (e) => {
+    const grip = (e.target as HTMLElement).closest<HTMLElement>("[data-grip]");
+    if (!grip || shared()) return;
+    e.preventDefault();
+    dragId = grip.dataset.grip!;
+    grip.setPointerCapture(e.pointerId);
+    grip.closest("li")?.classList.add("dragging");
+  });
+  el.addEventListener("pointermove", (e) => {
+    if (!dragId) return;
+    const over = document.elementFromPoint(e.clientX, e.clientY)?.closest<HTMLLIElement>(".trip-list > li");
+    for (const li of el.querySelectorAll(".trip-list > li.drop-above, .trip-list > li.drop-below"))
+      li.classList.remove("drop-above", "drop-below");
+    if (over && over.dataset.id !== dragId) {
+      const r = over.getBoundingClientRect();
+      over.classList.add(e.clientY < r.top + r.height / 2 ? "drop-above" : "drop-below");
+    }
+  });
+  const endDrag = (e: PointerEvent) => {
+    if (!dragId) return;
+    const id = dragId;
+    dragId = null;
+    const items = [...el.querySelectorAll<HTMLLIElement>(".trip-list > li")];
+    const target = items.find((li) => li.classList.contains("drop-above") || li.classList.contains("drop-below"));
+    for (const li of items) li.classList.remove("dragging", "drop-above", "drop-below");
+    if (!target || e.type === "pointercancel") return;
+    const order = items.map((li) => li.dataset.id).filter((x) => x !== id);
+    let to = order.indexOf(target.dataset.id!);
+    if (target.classList.contains("drop-below") || e.clientY >= target.getBoundingClientRect().top + target.offsetHeight / 2) to += 1;
+    moveTripTo(id, to);
+    const name = tripEntries().find((x) => x.id === id)?.name;
+    announce(`${name ?? "Peak"} moved to number ${tripEntries().findIndex((x) => x.id === id) + 1}`);
+  };
+  el.addEventListener("pointerup", endDrag);
+  el.addEventListener("pointercancel", endDrag);
+}
