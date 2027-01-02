@@ -134,6 +134,7 @@ export function renderTrip(el: HTMLElement, view: TripView) {
         `<button type="button" data-trip="copy">Copy trip link</button>` +
         `<button type="button" data-trip="print">Print trip</button>` +
         `<button type="button" data-trip="gpx">Download GPX</button>` +
+        (view.peaks.some((p) => view.day?.(p.id)) ? `<button type="button" data-trip="ics">Add to calendar</button>` : "") +
         `<button type="button" data-trip="offline">Save for offline</button>` +
         (view.shared ? "" : `<button type="button" data-trip="clear">Clear trip</button>`) +
         `</div>` +

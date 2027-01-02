@@ -316,6 +316,12 @@ export const WORDS: [string, string, string, string][] = [
   ["Your climbs and trip are only saved in this browser. Download a backup to keep them safe or move them to another device.", "Deine Besteigungen und Tour sind nur in diesem Browser gespeichert. Lade eine Sicherung herunter, um sie zu behalten oder auf ein anderes Gerät zu übertragen.", "Vos ascensions et votre sortie ne sont enregistrées que dans ce navigateur. Téléchargez une sauvegarde pour les conserver ou les transférer.", "Le tue salite e la gita sono salvate solo in questo browser. Scarica un backup per conservarle o spostarle su un altro dispositivo."],
   ["Not now", "Nicht jetzt", "Pas maintenant", "Non ora"],
   ["Backup reminder", "Sicherungserinnerung", "Rappel de sauvegarde", "Promemoria backup"],
+  ["Dim the map in dark mode", "Karte im dunklen Design abdunkeln", "Assombrir la carte en mode sombre", "Scurisci la mappa in modalità scura"],
+  ["Larger text", "Größere Schrift", "Texte plus grand", "Testo più grande"],
+  ["Add to calendar", "Zum Kalender hinzufügen", "Ajouter au calendrier", "Aggiungi al calendario"],
+  ["By year", "Nach Jahr", "Par année", "Per anno"],
+  ["All years", "Alle Jahre", "Toutes les années", "Tutti gli anni"],
+  ["Picture of", "Bild von", "Image de", "Immagine di"],
 ];
 
 /** Sentences with numbers or names in them. */
@@ -361,5 +367,15 @@ export const PATTERNS: [RegExp, Record<Exclude<Lang, "en">, string>][] = [
   [/^([\d,.]+ (?:m|ft)) here, ([\d,.]+ (?:km|mi)) from (.+)$/, { de: "$1 hier, $2 von $3", fr: "$1 ici, à $2 de $3", it: "$1 qui, a $2 da $3" }],
   [/^(.+) moved to number (\d+)$/, { de: "$1 ist jetzt Nummer $2", fr: "$1 est maintenant numéro $2", it: "$1 ora è il numero $2" }],
   [/^Last backup: (.+)$/, { de: "Letzte Sicherung: $1", fr: "Dernière sauvegarde : $1", it: "Ultimo backup: $1" }],
+  [/^([\d,]+) peaks? over ([\d,.]+ (?:m|ft)), highest first$/, { de: "$1 Gipfel über $2, die höchsten zuerst", fr: "$1 sommets au-dessus de $2, les plus hauts d'abord", it: "$1 cime oltre $2, le più alte prima" }],
+  [/^([\d,]+) peaks? over ([\d,.]+ (?:m|ft))$/, { de: "$1 Gipfel über $2", fr: "$1 sommets au-dessus de $2", it: "$1 cime oltre $2" }],
+  [/^([\d,]+) peaks? under ([\d,.]+ (?:m|ft)), highest first$/, { de: "$1 Gipfel unter $2, die höchsten zuerst", fr: "$1 sommets sous $2, les plus hauts d'abord", it: "$1 cime sotto $2, le più alte prima" }],
+  [/^([\d,]+) peaks? under ([\d,.]+ (?:m|ft))$/, { de: "$1 Gipfel unter $2", fr: "$1 sommets sous $2", it: "$1 cime sotto $2" }],
+  [/^([\d,]+) peaks? from ([\d,.]+ (?:m|ft)) to ([\d,.]+ (?:m|ft)), highest first$/, { de: "$1 Gipfel von $2 bis $3, die höchsten zuerst", fr: "$1 sommets de $2 à $3, les plus hauts d'abord", it: "$1 cime da $2 a $3, le più alte prima" }],
+  [/^([\d,]+) peaks? from ([\d,.]+ (?:m|ft)) to ([\d,.]+ (?:m|ft))$/, { de: "$1 Gipfel von $2 bis $3", fr: "$1 sommets de $2 à $3", it: "$1 cime da $2 a $3" }],
+  [/^No peaks (?:over|under|from) (.+) in the countries searched\.$/, { de: "Keine passenden Gipfel ($1) in den durchsuchten Ländern.", fr: "Aucun sommet correspondant ($1) dans les pays cherchés.", it: "Nessuna cima corrispondente ($1) nei paesi cercati." }],
+  [/^Range in (.+): ([\d,]+) peaks$/, { de: "Gebirge in $1: $2 Gipfel", fr: "Massif en $1 : $2 sommets", it: "Gruppo in $1: $2 cime" }],
+  [/^1 peak$/, { de: "1 Gipfel", fr: "1 sommet", it: "1 cima" }],
+  [/^([\d,]+) climbs? (?:has|have) no date, so (?:isn't|aren't) in any year\.$/, { de: "$1 Besteigung(en) ohne Datum, daher in keinem Jahr.", fr: "$1 ascension(s) sans date, donc dans aucune année.", it: "$1 salita/e senza data, quindi in nessun anno." }],
 ];
 

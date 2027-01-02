@@ -824,6 +824,8 @@ test("measure a distance: points on the map give the length and the climb along 
   await page.locator("#map").click({ position: { x: 300, y: 300 } });
   await page.locator("#map").click({ position: { x: 500, y: 420 } });
   await expect(page.locator(".measure-out")).toContainText(/km · ↑ [45]\d\d m ↓ 1\d\d m/);
+  await expect(page.locator(".measure-chart svg")).toBeVisible();
+  await expect(page.locator(".measure-chart svg")).toHaveAttribute("aria-label", /^Height along the measured line/);
   await page.getByRole("button", { name: "Undo" }).click();
   await expect(page.locator(".measure-out")).toHaveText("Click the next point.");
   await page.keyboard.press("Escape");
@@ -904,4 +906,67 @@ test("@phone long-press on the map shows the height there", async ({ page, conte
   await cdp.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] });
   await expect(page.locator(".height-pop")).toBeVisible();
   await expect(page.locator(".height-pop")).toContainText("812 m here");
+});
+
+test("dark mode dims the map unless turned off in Settings; larger text scales the sidebar", async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem("mountain-map-theme-v1", "dark"));
+  await page.goto("/#/GB/GB-278");
+  const filter = () => page.locator(".leaflet-tile-pane").evaluate((el) => getComputedStyle(el).filter);
+  await expect.poll(filter).toContain("brightness");
+  await page.locator("#settings-btn").click();
+  await page.getByLabel("Dim the map in dark mode").uncheck();
+  await expect.poll(filter).toBe("none");
+  await page.getByLabel("Larger text").check();
+  await expect(page.locator("html")).toHaveAttribute("data-text", "large");
+  expect(await page.locator("#panel-body").evaluate((el) => getComputedStyle(el).zoom)).toBe("1.18");
+  await page.reload();
+  await expect(page.locator("html")).toHaveAttribute("data-text", "large");
+  await expect(page.locator("html")).toHaveAttribute("data-dim", "off");
+});
+
+test("trip days go into a calendar file", async ({ page }) => {
+  await page.goto("/#/trip?p=GB-278,GB-518&d=2027-07-01,");
+  const [download] = await Promise.all([page.waitForEvent("download"), page.getByRole("button", { name: "Add to calendar" }).click()]);
+  expect(download.suggestedFilename()).toMatch(/\.ics$/);
+  const text = await (await download.createReadStream()).toArray().then((c) => Buffer.concat(c).toString("utf8"));
+  expect(text.match(/BEGIN:VEVENT/g)?.length).toBe(1);
+  expect(text).toContain("DTSTART;VALUE=DATE:20270701");
+  expect(text).toContain("SUMMARY:Ben Nevis");
+});
+
+test("search finds peaks by height, and ranges by name", async ({ page }) => {
+  await page.goto("/#/GB");
+  await expect(page.locator("#status")).toContainText("United Kingdom");
+  await page.locator("#search").fill("over 1300");
+  await expect(page.locator("#search-results .note").first()).toContainText(/peaks over 1,300 m/);
+  // The open country's peaks come first.
+  await expect(page.locator("#search-results li[role=option]").first()).toContainText("Ben Nevis");
+  await page.locator("#search").fill("cairngorms");
+  const range = page.locator("#search-results li[role=option]", { hasText: "Range in United Kingdom" });
+  await expect(range).toBeVisible();
+  await range.dispatchEvent("mousedown");
+  await expect(page.locator("#list-range")).toHaveValue("Cairngorms");
+  await expect(page.locator("#list")).toBeVisible();
+});
+
+test("your climbs: a year-by-year view, and the picture can be of one year", async ({ page }) => {
+  await page.addInitScript(() =>
+    localStorage.setItem(
+      "mountain-map-climbed-v1",
+      JSON.stringify([
+        { id: "GB-278", name: "Ben Nevis [Beinn Nibheis]", heightM: 1345, iso: "GB", date: "2026-08-14" },
+        { id: "GB-518", name: "Ben Macdui [Beinn Macduibh]", heightM: 1309, iso: "GB", date: "2025-06-01" },
+        { id: "GB-519", name: "Braeriach", heightM: 1296, iso: "GB" },
+      ]),
+    ),
+  );
+  await page.goto("/#/climbs");
+  const years = page.locator(".climbs-years li");
+  await expect(years).toHaveCount(2);
+  await expect(years.first()).toContainText("2026");
+  await expect(years.first()).toContainText("highest Ben Nevis");
+  await expect(page.locator("#climbs")).toContainText("1 climb has no date");
+  await page.locator("#climbs-year").selectOption("2025");
+  const [download] = await Promise.all([page.waitForEvent("download"), page.getByRole("button", { name: "Share as picture" }).click()]);
+  expect(download.suggestedFilename()).toBe("my-climbs-2025.png");
 });

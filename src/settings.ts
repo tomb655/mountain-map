@@ -6,6 +6,8 @@ const btn = document.getElementById("settings-btn") as HTMLButtonElement;
 const box = document.getElementById("settings") as HTMLElement;
 const dark = document.getElementById("set-dark") as HTMLInputElement;
 
+const dim = document.getElementById("set-dim") as HTMLInputElement;
+const bigText = document.getElementById("set-text") as HTMLInputElement;
 const hideClimbed = document.getElementById("set-hide-climbed") as HTMLInputElement;
 const home = document.getElementById("set-home") as HTMLSelectElement;
 const HOME_KEY = "mountain-map-home-v1";
@@ -13,6 +15,9 @@ const HOME_KEY = "mountain-map-home-v1";
 function sync() {
   hideClimbed.checked = getClimbedFilter() === "todo";
   dark.checked = document.documentElement.dataset.theme === "dark";
+  dim.checked = document.documentElement.dataset.dim !== "off";
+  dim.disabled = !dark.checked;
+  bigText.checked = document.documentElement.dataset.text === "large";
   const u = getUnits();
   for (const b of box.querySelectorAll<HTMLButtonElement>("[data-set-units]")) b.setAttribute("aria-pressed", String(b.dataset.setUnits === u));
 }
@@ -112,4 +117,25 @@ document.getElementById("tip-close")!.addEventListener("click", () => {
     /* private mode */
   }
   document.getElementById("countries-q")?.focus();
+});
+
+// Dim the map in dark mode (on by default), and larger text: kept for later visits, and set before the
+// page draws by the inline script in index.html.
+const keep = (key: string, value: string | null) => {
+  try {
+    if (value === null) localStorage.removeItem(key);
+    else localStorage.setItem(key, value);
+  } catch {
+    /* private mode: for this visit only */
+  }
+};
+dim.addEventListener("change", () => {
+  if (dim.checked) delete document.documentElement.dataset.dim;
+  else document.documentElement.dataset.dim = "off";
+  keep("mountain-map-dim-v1", dim.checked ? null : "off");
+});
+bigText.addEventListener("change", () => {
+  if (bigText.checked) document.documentElement.dataset.text = "large";
+  else delete document.documentElement.dataset.text;
+  keep("mountain-map-text-v1", bigText.checked ? "large" : null);
 });

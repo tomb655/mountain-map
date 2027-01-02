@@ -92,7 +92,11 @@ function markerFor(m: Mountain): L.Marker {
   drawnClimbed.set(marker, climbed);
   diffOfMarker.set(marker, m.difficulty ?? "none");
   marker.bindTooltip(tooltipText(m), { direction: "top", offset: [0, -14] });
-  marker.on("click", () => d.showPeak(m));
+  marker.on("click", (e: L.LeafletMouseEvent) => {
+    // While measuring, a peak is a point on the line like anywhere else on the map.
+    if (document.body.classList.contains("measuring")) return void document.dispatchEvent(new CustomEvent("mm:measure-point", { detail: (e.target as L.Marker).getLatLng() }));
+    d.showPeak(m);
+  });
   marker.on("mouseover", () => hoverRow(m.id));
   marker.on("mouseout", () => hoverRow(null));
   // Spoken name: the icon is re-created each time a cluster opens, so label it on every add.

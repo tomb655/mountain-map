@@ -2,7 +2,8 @@
 // first (see searchRank), with the last few peaks picked shown when the box is empty.
 import type { CountryConfig, Mountain } from "./types";
 import { esc, normalise, miniPhoto, ruleText, readIndex, searchRank } from "./util";
-import { height } from "./units";
+import { height, getUnits } from "./units";
+import { chooseRange } from "./list";
 import { DIFFICULTY_NAME } from "./icons";
 
 export interface SearchDeps {
@@ -72,7 +73,32 @@ function peakRows(): IndexRow[] {
   return rows;
 }
 
-type Hit = { kind: "country"; iso: string; name: string } | { kind: "peak"; row: IndexRow };
+type Hit =
+  | { kind: "country"; iso: string; name: string }
+  | { kind: "peak"; row: IndexRow }
+  | { kind: "range"; iso: string; name: string; count: number };
+
+/** "over 4000", "4000m+", "above 3,000 ft", "under 1000", "3000-3500": a height filter, in metres. */
+export function heightQuery(q: string, imperial: boolean): { min: number; max: number; text: string } | null {
+  const s = q.toLowerCase().replace(/,/g, "").trim();
+  const num = "(\\d{3,5}(?:\\.\\d+)?)\\s*(m|ft|feet)?";
+  const toM = (v: string, u: string | undefined) => {
+    const n = Number(v);
+    const ft = u ? u !== "m" : imperial;
+    return ft ? n * 0.3048 : n;
+  };
+  let m = s.match(new RegExp(`^(?:over|above|more than|higher than|>)\\s*${num}$`)) ?? s.match(new RegExp(`^${num}\\s*\\+$`));
+  if (m) return { min: toM(m[1], m[2]), max: Infinity, text: q };
+  m = s.match(new RegExp(`^(?:under|below|less than|lower than|<)\\s*${num}$`));
+  if (m) return { min: 0, max: toM(m[1], m[2]), text: q };
+  m = s.match(new RegExp(`^${num}\\s*(?:-|–|to)\\s*${num}$`));
+  if (m) {
+    const a = toM(m[1], m[2] ?? m[4]);
+    const b = toM(m[3], m[4] ?? m[2]);
+    return { min: Math.min(a, b), max: Math.max(a, b), text: q };
+  }
+  return null;
+}
 
 function updateResults() {
   const q = normalise(searchInput.value);
@@ -85,8 +111,21 @@ function updateResults() {
     return;
   }
   let hits: Hit[];
+  const byHeight = !recent.length ? heightQuery(searchInput.value, getUnits() === "imperial") : null;
   if (recent.length) {
     hits = recent.map((row) => ({ kind: "peak", row }));
+  } else if (byHeight) {
+    // Peaks in a height band: the open country's first, then the rest; highest first.
+    const here = d.currentIso();
+    const rows = peakRows().filter((r) => r.heightM >= byHeight.min && r.heightM <= byHeight.max);
+    rows.sort((a, b) => Number(b.iso === here) - Number(a.iso === here) || b.heightM - a.heightM);
+    hits = rows.slice(0, 12).map((row) => ({ kind: "peak", row }));
+    const li = document.createElement("li");
+    li.className = "empty note";
+    li.textContent = rows.length
+      ? `${rows.length.toLocaleString("en-GB")} ${rows.length === 1 ? "peak" : "peaks"} ${heightBand(byHeight)}${rows.length > 12 ? ", highest first" : ""}`
+      : `No peaks ${heightBand(byHeight)} in the countries searched.`;
+    results.appendChild(li);
   } else {
     // Best matches first (see searchRank), then the highest.
     const countries: Hit[] = d.configs
@@ -95,6 +134,24 @@ function updateResults() {
       .sort((a, b) => a.r! - b.r!)
       .slice(0, 3)
       .map(({ c }) => ({ kind: "country", iso: c.iso, name: c.name }));
+    // Ranges (the data's regions) whose name matches, with how many peaks they hold.
+    const rangeCount = new Map<string, { iso: string; name: string; count: number; r: number }>();
+    if (q.length >= 3)
+      for (const row of peakRows()) {
+        if (!row.region) continue;
+        const key = `${row.iso}|${row.region}`;
+        const got = rangeCount.get(key);
+        if (got) got.count++;
+        else {
+          const r = searchRank(norm(row.region), q);
+          if (r !== null && r < 3) rangeCount.set(key, { iso: row.iso, name: row.region, count: 1, r });
+        }
+      }
+    const rangeHits = [...rangeCount.values()]
+      .filter((x) => x.count > 1)
+      .sort((a, b) => a.r - b.r || b.count - a.count)
+      .slice(0, 2);
+    const ranges: Hit[] = rangeHits.map(({ iso, name, count }) => ({ kind: "range", iso, name, count }));
     const scored: { row: IndexRow; r: number }[] = [];
     for (const row of peakRows()) {
       const r = searchRank(norm(row.name), q);
@@ -104,9 +161,13 @@ function updateResults() {
     const strong = scored.filter((x) => x.r < 4);
     const peaks: Hit[] = (strong.length ? strong : scored)
       .sort((a, b) => a.r - b.r || b.row.heightM - a.row.heightM)
-      .slice(0, 12 - countries.length)
+      .slice(0, 12 - countries.length - ranges.length)
       .map(({ row }) => ({ kind: "peak", row }));
-    hits = [...countries, ...peaks];
+    // A range goes above the peaks only when it matches better than any of them ("Cairngorms", not "Matterhorn").
+    const bestPeak = scored.reduce((m, x) => Math.min(m, x.r), 9);
+    const before = ranges.filter((_, i) => rangeHits[i].r < bestPeak);
+    const after = ranges.filter((_, i) => rangeHits[i].r >= bestPeak);
+    hits = [...countries, ...before, ...peaks, ...after];
     if (!strong.length && peaks.length) {
       const li = document.createElement("li");
       li.className = "empty note";
@@ -129,7 +190,12 @@ function updateResults() {
     const li = document.createElement("li");
     li.setAttribute("role", "option");
     li.id = `search-opt-${i}`;
-    if (h.kind === "country") {
+    if (h.kind === "range") {
+      const country = d.configByIso.get(h.iso)?.name ?? h.iso;
+      li.innerHTML =
+        `<span class="cty" aria-hidden="true">⛰</span>` +
+        `<span class="name">${esc(h.name)}<span class="sr-only">, </span><span class="where">Range in ${esc(country)}: ${h.count.toLocaleString("en-GB")} peaks</span></span>`;
+    } else if (h.kind === "country") {
       const c = d.configByIso.get(h.iso)!;
       li.innerHTML =
         `<span class="cty" aria-hidden="true">⛰</span>` +
@@ -179,6 +245,13 @@ function updateResults() {
 async function selectHit(h: Hit) {
   showResults(false);
   searchInput.blur();
+  if (h.kind === "range") {
+    searchInput.value = "";
+    if (d.currentIso() !== h.iso) await d.enterCountry(h.iso);
+    chooseRange(h.name);
+    d.syncUrl("push");
+    return;
+  }
   if (h.kind === "country") {
     searchInput.value = "";
     if (d.currentIso() !== h.iso) await d.enterCountry(h.iso);
@@ -257,3 +330,6 @@ export function initSearch(deps: SearchDeps) {
     }
   });
 }
+
+const heightBand = (b: { min: number; max: number }) =>
+  b.max === Infinity ? `over ${height(Math.round(b.min))}` : b.min === 0 ? `under ${height(Math.round(b.max))}` : `from ${height(Math.round(b.min))} to ${height(Math.round(b.max))}`;

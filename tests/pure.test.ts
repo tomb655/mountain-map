@@ -4,6 +4,7 @@ import assert from "node:assert/strict";
 import { parseHash, buildHash, routeFromPath } from "../src/router.ts";
 import { esc, normalise, distanceKm, maxHoursOf, searchRank, nearlySame } from "../src/util.ts";
 import { areaOf, AREA_ORDER } from "../src/continents.ts";
+import { icsFor } from "../src/ics.ts";
 
 test("router: parses country, peak and filters", () => {
   const r = parseHash("#/ch/CH-osm414760065?d=easy,moderate&min=2500");
@@ -214,4 +215,24 @@ test("nearlySame allows one added, dropped, changed or swapped letter", () => {
   assert.ok(nearlySame("nevis", "nevus"));
   assert.ok(nearlySame("nevis", "nveis"));
   assert.ok(!nearlySame("nevis", "nvsie"));
+});
+
+test("ics: one all-day event per dated peak, escaped and folded", () => {
+  const out = icsFor(
+    [
+      { id: "GB-278", name: "Ben Nevis; the Ben, Scotland", heightM: 1345, day: "2027-07-01", hours: "7-9 hours", url: "https://example.org/p/GB-278/" },
+      { id: "GB-518", name: "Ben Macdui", heightM: 1309.4, day: "2027-12-31", url: "https://example.org/p/GB-518/" },
+    ],
+    new Date("2027-01-02T10:00:00.000Z"),
+  );
+  assert.ok(out.startsWith("BEGIN:VCALENDAR\r\n"));
+  assert.ok(out.endsWith("END:VCALENDAR\r\n"));
+  assert.equal(out.match(/BEGIN:VEVENT/g)?.length, 2);
+  assert.ok(out.includes("DTSTART;VALUE=DATE:20270701\r\nDTEND;VALUE=DATE:20270702"));
+  // Across the year end.
+  assert.ok(out.includes("DTSTART;VALUE=DATE:20271231\r\nDTEND;VALUE=DATE:20280101"));
+  assert.ok(out.includes("SUMMARY:Ben Nevis\\; the Ben\\, Scotland (1345 m)"));
+  assert.ok(out.includes("DTSTAMP:20270102T100000Z"));
+  assert.ok(out.includes("UID:GB-278-20270701@mountain-map"));
+  for (const line of out.split("\r\n")) assert.ok(new TextEncoder().encode(line).length <= 75, line);
 });

@@ -235,6 +235,14 @@ export function setListData(list: Mountain[]) {
   refreshList();
 }
 
+/** Show one range in the list (from search), as if picked in the Range box, and open the list. */
+export function chooseRange(name: string) {
+  if (![...rangeSel.options].some((o) => o.value === name)) return;
+  rangeSel.value = name;
+  rangeSel.dispatchEvent(new Event("change"));
+  if (toggleBtn.getAttribute("aria-expanded") !== "true") toggleBtn.click();
+}
+
 /** The filtered, sorted peaks (ignoring "on the map" and the text box); used for previous/next. */
 export function orderedPeaks(): Mountain[] {
   return all.filter((m) => passes(m) && (!range || m.region === range)).sort(SORTS[prefs.sort].cmp);

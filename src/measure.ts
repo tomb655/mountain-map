@@ -4,6 +4,7 @@
 import L from "leaflet";
 import { distanceKm } from "./util";
 import { height, distance } from "./units";
+import { profileHtml } from "./profile";
 
 const SAMPLES = 100;
 
@@ -13,7 +14,7 @@ export function createMeasure(map: L.Map, announce: (text: string) => void): () 
   const layer = L.layerGroup();
   let on = false;
   let ask = 0;
-  let heights: { key: string; up: number; down: number } | null = null;
+  let heights: { key: string; up: number; down: number; line: [number, number, number][] } | null = null;
 
   const button = () => document.getElementById("measure-toggle")!;
 
@@ -25,10 +26,12 @@ export function createMeasure(map: L.Map, announce: (text: string) => void): () 
   card.hidden = true;
   card.innerHTML =
     `<p class="measure-out" aria-live="polite"></p>` +
+    `<div class="measure-chart"></div>` +
     `<div class="measure-btns"><button type="button" data-m="undo">Undo</button><button type="button" data-m="clear">Clear</button>` +
     `<button type="button" data-m="done" class="primary">Done</button></div>`;
   document.body.appendChild(card);
   const out = card.querySelector<HTMLElement>(".measure-out")!;
+  const chart = card.querySelector<HTMLElement>(".measure-chart")!;
   card.addEventListener("click", (e) => {
     const act = (e.target as HTMLElement).closest<HTMLButtonElement>("button[data-m]")?.dataset.m;
     if (act === "undo") points.pop();
@@ -63,6 +66,12 @@ export function createMeasure(map: L.Map, announce: (text: string) => void): () 
     points.push(e.latlng);
     draw();
   });
+  // A click on a peak marker while measuring (see markers.ts).
+  document.addEventListener("mm:measure-point", (e) => {
+    if (!on) return;
+    points.push((e as CustomEvent<L.LatLng>).detail);
+    draw();
+  });
   document.addEventListener("keydown", (e) => {
     if (e.altKey || e.ctrlKey || e.metaKey) return;
     if ((e.target as Element)?.closest?.("input, select, textarea, [contenteditable]")) return;
@@ -80,6 +89,7 @@ export function createMeasure(map: L.Map, announce: (text: string) => void): () 
     layer.clearLayers();
     if (points.length > 1) L.polyline(points, { color: "#db2777", weight: 3, dashArray: "2 6", lineCap: "round", interactive: false }).addTo(layer);
     for (const p of points) L.circleMarker(p, { radius: 4, color: "#db2777", weight: 2, fillColor: "#fff", fillOpacity: 1, interactive: false }).addTo(layer);
+    chart.innerHTML = "";
     if (points.length < 2) {
       out.textContent = points.length ? "Click the next point." : "Click the map to add points.";
       return;
@@ -88,6 +98,8 @@ export function createMeasure(map: L.Map, announce: (text: string) => void): () 
     const key = points.map((p) => `${p.lat.toFixed(5)},${p.lng.toFixed(5)}`).join(";");
     const climb = heights?.key === key ? ` · ↑ ${height(Math.round(heights.up))} ↓ ${height(Math.round(heights.down))}` : "";
     out.textContent = `${d}${climb}`;
+    // The same up-and-down chart as a peak's route, once the heights are in.
+    if (heights?.key === key) chart.innerHTML = profileHtml(heights.line, { measured: true });
     if (heights?.key !== key) void loadHeights(key);
   }
 
@@ -112,7 +124,7 @@ export function createMeasure(map: L.Map, announce: (text: string) => void): () 
         if (dh > 0) up += dh;
         else down -= dh;
       });
-      heights = { key, up, down };
+      heights = { key, up, down, line: pts.map((p, i) => [p.lat, p.lng, j.elevation![i]] as [number, number, number]) };
       draw();
       announce(out.textContent ?? "");
     } catch {
