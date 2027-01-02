@@ -221,7 +221,7 @@ test.describe(() => {
     const profile = page.getByRole("img", { name: /Elevation profile of the estimated route: from 3,820 m at the start to 4,164 m at the summit/ });
     await expect(profile).toBeVisible();
     await expect(page.locator(".profile figcaption")).toContainText("↑ 374 m");
-    await expect(page.locator(".leaflet-overlay-pane path[stroke='#ea580c']")).toHaveCount(1);
+    await expect(page.locator(".leaflet-overlay-pane path[stroke='#ea580c']:not(.view-route)")).toHaveCount(1);
     // The printed card gets a small map of the route, whose tiles load only when printing.
     const mapTiles = page.locator(".route-map img");
     expect(await mapTiles.count()).toBeGreaterThan(0);
