@@ -22,6 +22,7 @@ import { height, distance } from "./units";
 import { initI18n } from "./i18n";
 import "./side";
 import "./quick";
+import "./settings";
 import { isClimbed, climbedEntry, setClimbed, setClimbedDate, climbedCount, climbedInCountry, climbedEntries, totalClimbed } from "./climbed";
 
 initI18n(); // before anything draws: swaps interface text when German, French or Italian is chosen

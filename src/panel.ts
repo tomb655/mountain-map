@@ -198,11 +198,6 @@ export function openPanel(m: Mountain, ctx: PanelContext, opts: { focus?: boolea
       ${routeMapHtml(m.route?.line)}
       ${profileHtml(m.route?.line)}
       ${para(r.description)}`;
-  const disclaimer =
-    m.contentSource === "generated"
-      ? "No one has written up this mountain yet. Its route, time and difficulty are worked out automatically from OpenStreetMap paths, elevation data and route grades listed on Camptocamp, and may be badly wrong. Check a current guidebook, map and mountain forecast before you go."
-      : "Conditions change. Check a current guidebook, map and mountain forecast before you go.";
-
   const wiki = findLink(m, "wiki", /wikipedia/i);
   const forecast = findLink(m, "forecast", /forecast|weather/i);
   const coords = `${m.lat.toFixed(5)}, ${m.lon.toFixed(5)}`;
@@ -244,13 +239,6 @@ export function openPanel(m: Mountain, ctx: PanelContext, opts: { focus?: boolea
     </div>
     ${photoHtml(m)}
     <p class="print-only print-link"><span class="print-qr" data-qr="${esc(ctx.shareUrl)}" role="img" aria-label="QR code for this page"></span>Online: ${esc(ctx.shareUrl)}<br>Printed ${esc(new Date().toLocaleDateString(undefined, { day: "numeric", month: "long", year: "numeric" }))} from Mountain Map. Check conditions and a mountain forecast before you go.</p>
-
-    <div class="disclaimer" role="note">
-      ${disclaimer}
-      <p class="disclaimer-links">
-        ${ctx.reportUrl ? `<a href="${esc(ctx.reportUrl)}" target="_blank" rel="noopener">Report a problem<span class="sr-only"> with ${esc(m.name)} (opens GitHub)</span></a> · ` : ""}<a href="${import.meta.env.BASE_URL}about.html">About this data</a>
-      </p>
-    </div>
 
     <div class="units" role="group" aria-label="Units">
       <button type="button" data-units="metric" aria-pressed="${units === "metric"}">m / km</button>
@@ -316,6 +304,7 @@ export function openPanel(m: Mountain, ctx: PanelContext, opts: { focus?: boolea
     </section>
 
     <footer class="panel-foot">
+      <p class="foot-links">${ctx.reportUrl ? `<a href="${esc(ctx.reportUrl)}" target="_blank" rel="noopener">Report a problem<span class="sr-only"> with ${esc(m.name)} (opens GitHub)</span></a> · ` : ""}<a href="${import.meta.env.BASE_URL}about.html">About this data</a></p>
       ${attribution ? `Height, prominence and position: ${esc(attribution)}.` : ""}
       ${m.lastUpdated ? `Content last updated ${esc(m.lastUpdated)}.` : ""}
     </footer>
