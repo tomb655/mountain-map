@@ -218,3 +218,14 @@ Chosen from the mockups (Clean slate, sidebar, version A · Tabs).
 
 - Country names no longer follow the pointer once you're inside a country (they're only for picking one on the world map).
 - The yellow "Conditions change…" box is gone from every peak. A gear button next to Back to world opens **Settings**: dark mode, units, language, and a folded **Safety** note (planning not navigation, check a guidebook, map and forecast; ≈ Estimated routes are automatic). Report a problem and About this data stay at the foot of each peak.
+
+## Eleventh batch
+
+- Peak panel: each section heading folds it. On phones Gear, When to go, Hazards, Forecast, Nearby and Links start folded; desktop starts with everything open. A row of section links (Route, Gear, Season, Hazards, Forecast, Nearby, Links) stays at the top of the panel and jumps to a section. Fold choices carry to the next peak during a visit; printing shows everything.
+- Search: ß, æ, ø, ł and similar match their plain spelling; words match in any order ("nevis ben"); one wrong letter is forgiven in words of four letters or more, shown as "Did you mean" only when nothing matches exactly. The last five peaks picked show when the empty box is focused, with Clear.
+- List and map: pointing at a list row grows its marker (or rings its cluster); pointing at a marker lights up its row. From zoom 13, the routes of the peaks in view show as faint dashed lines (split countries fetch at most two detail files per move).
+- Settings: hide climbed peaks (the same as Filters → Not climbed yet), a country to open on start, and Reset everything (with a warning to export the climbed list first). Satellite view was already remembered.
+- A "New here?" tip at the top of the country list until dismissed.
+- Trip: Compare side by side (height, prominence, difficulty, time, climb, distance, best months, specialist gear).
+- Speed on a slow phone connection (live site, Slow 4G with a 4× slower CPU): first paint 1.1 s, world map ready 3.6 s, Italy's peaks 151 KB compressed. The country outlines (191 KB) are already preloaded, and big countries are already split into lite and detail files, so nothing more to ask of the data build for now.
+- 200% zoom and phones on their side: a tighter top bar with no legend, and the sheets start below the filter buttons.

@@ -221,7 +221,7 @@ test.describe(() => {
     const profile = page.getByRole("img", { name: /Elevation profile of the estimated route: from 3,820 m at the start to 4,164 m at the summit/ });
     await expect(profile).toBeVisible();
     await expect(page.locator(".profile figcaption")).toContainText("↑ 374 m");
-    await expect(page.locator(".leaflet-overlay-pane path[stroke='#ea580c']")).toHaveCount(1);
+    await expect(page.locator(".leaflet-overlay-pane path[stroke='#ea580c']:not(.view-route)")).toHaveCount(1);
     // The printed card gets a small map of the route, whose tiles load only when printing.
     const mapTiles = page.locator(".route-map img");
     expect(await mapTiles.count()).toBeGreaterThan(0);
@@ -234,7 +234,8 @@ test.describe(() => {
     await expect(page.locator(".route-map polyline")).toHaveCount(2);
     await page.getByRole("button", { name: "Show route on map" }).click();
     await page.getByRole("button", { name: "Close details" }).click();
-    await expect(page.locator(".leaflet-overlay-pane path[stroke='#ea580c']")).toHaveCount(0);
+    // (Faint dashed routes of the peaks in view stay while zoomed in; the open peak's solid line goes.)
+    await expect(page.locator(".leaflet-overlay-pane path[stroke='#ea580c']:not(.view-route)")).toHaveCount(0);
   });
 });
 
@@ -626,7 +627,7 @@ test("the peak panel has no safety box; Settings holds the safety note, dark mod
   await expect(page.locator("#panel").getByRole("link", { name: /Report a problem/ })).toBeVisible();
   await page.locator("#settings-btn").click();
   await expect(page.locator("#settings")).toBeVisible();
-  await page.locator("#settings summary").click();
+  await page.locator("#settings summary", { hasText: "Safety" }).click();
   await expect(page.locator("#settings")).toContainText("planning, not navigation");
   await page.locator('#settings [data-set-units="imperial"]').click();
   await expect(page.locator("#panel")).toContainText("ft");
@@ -637,4 +638,79 @@ test("the peak panel has no safety box; Settings holds the safety note, dark mod
   await page.keyboard.press("Escape");
   await expect(page.locator("#settings")).toBeHidden();
   await expect(page.locator("#settings-btn")).toBeFocused();
+});
+
+test("peak sections fold, and the section links jump to them", async ({ page }) => {
+  await page.goto("/#/GB/GB-278");
+  await expect(page.locator("#panel-title")).toHaveText(/Ben Nevis/);
+  const gear = page.getByRole("button", { name: "Gear", exact: true }).and(page.locator(".fold-btn"));
+  await expect(gear).toHaveAttribute("aria-expanded", "true"); // desktop: all open
+  await gear.click();
+  await expect(gear).toHaveAttribute("aria-expanded", "false");
+  await expect(page.locator("#sec-gear-body")).toBeHidden();
+  await page.locator(".sec-nav").getByRole("link", { name: "Gear" }).click();
+  await expect(page.locator("#sec-gear-body")).toBeVisible();
+  await expect(gear).toBeFocused();
+});
+
+test("@phone longer peak sections start folded on phones", async ({ page }) => {
+  await page.goto("/#/GB/GB-278");
+  await expect(page.locator("#panel-title")).toHaveText(/Ben Nevis/);
+  await expect(page.locator("#sec-normal-route-body")).toBeVisible();
+  await expect(page.locator("#sec-hazards-body")).toBeHidden();
+  await page.locator("#sec-hazards .fold-btn").click();
+  await expect(page.locator("#sec-hazards-body")).toBeVisible();
+});
+
+test("search forgives a wrong letter, and remembers recent peaks", async ({ page }) => {
+  await page.goto("/");
+  await page.locator("#search").fill("ben nevsi");
+  await expect(page.locator("#search-results")).toContainText("Ben Nevis");
+  await page.locator("#search-results li[role=option]", { hasText: "Ben Nevis" }).first().dispatchEvent("mousedown");
+  await expect(page.locator("#panel-title")).toHaveText(/Ben Nevis/);
+  await page.locator("#search").fill("");
+  await page.locator("#search").blur();
+  await page.locator("#search").focus();
+  await expect(page.locator("#search-results .recent-head")).toBeVisible();
+  await expect(page.locator("#search-results li[role=option]").first()).toContainText("Ben Nevis");
+});
+
+test("pointing at a list row lights up its peak on the map", async ({ page }) => {
+  await page.goto("/#/SI");
+  await page.locator("#list-btn").click();
+  await page.locator("#list-items button[data-id]").first().hover();
+  await expect(page.locator(".peak-icon.hot, .peak-cluster.hot")).toHaveCount(1);
+  await page.locator("#search").hover();
+  await expect(page.locator(".peak-icon.hot, .peak-cluster.hot")).toHaveCount(0);
+});
+
+test("a trip compares its peaks side by side", async ({ page }) => {
+  await page.goto("/#/trip?p=GB-278,GB-518");
+  await expect(page.locator("#trip")).toBeVisible();
+  await page.getByText("Compare side by side").click();
+  const table = page.locator(".trip-compare table");
+  await expect(table.locator("thead th")).toHaveCount(2);
+  await expect(table).toContainText("Ben Nevis");
+  await expect(table.locator("tbody tr").first()).toContainText("1,345 m");
+});
+
+test("Settings: open a home country on start, and hide climbed peaks", async ({ page }) => {
+  await page.goto("/");
+  await page.locator("#settings-btn").click();
+  await page.locator("#set-home").selectOption("SI");
+  await page.locator("#set-hide-climbed").check();
+  await expect(page.locator('#filters input[name="climbed"][value="todo"]')).toBeChecked();
+  await page.goto("/");
+  await expect(page).toHaveURL(/#\/SI$/);
+  await expect(page.locator("#status")).toContainText("Slovenia");
+});
+
+test("a short tip shows on the first visit until it's dismissed", async ({ page }) => {
+  await page.addInitScript(() => Object.defineProperty(navigator, "webdriver", { get: () => false }));
+  await page.goto("/");
+  await expect(page.locator("#tip")).toBeVisible();
+  await page.getByRole("button", { name: "Got it" }).click();
+  await expect(page.locator("#tip")).toBeHidden();
+  await page.reload();
+  await expect(page.locator("#tip")).toBeHidden();
 });

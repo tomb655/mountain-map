@@ -48,10 +48,23 @@
             </div>
             <div class="set-row lang-row"><label for="lang">Language</label><select id="lang"></select></div>
             <p class="hint" id="lang-note" hidden>Translated automatically. Peak names and route descriptions are in English.</p>
+            <div class="set-row">
+              <label for="set-hide-climbed">Hide peaks I've climbed</label>
+              <input type="checkbox" id="set-hide-climbed" class="switch" />
+            </div>
+            <div class="set-row">
+              <label for="set-home">Open on start</label>
+              <select id="set-home"><option value="">The world map</option></select>
+            </div>
             <details class="safety">
               <summary>Safety</summary>
               <p>Mountain Map is for planning, not navigation. Routes, times and difficulties can be wrong or out of date, and conditions change. Check a current guidebook, map and mountain forecast before you go, and turn back if in doubt.</p>
               <p>Peaks marked ≈ Estimated have their route worked out automatically from map data.</p>
+            </details>
+            <details class="safety reset">
+              <summary>Reset</summary>
+              <p>Clears everything this site keeps in this browser: your climbed list, trip, filters, recent searches and settings. Export your climbed list first (under Filters) if you want to keep it.</p>
+              <button type="button" id="set-reset" class="danger">Reset everything</button>
             </details>
             <p class="set-links"><a href="about.html">About Mountain Map: the data, safety and privacy</a></p>
           </div>
@@ -77,6 +90,15 @@
             <button id="countries-toggle" type="button" aria-expanded="true" aria-controls="countries-body">Hide</button>
           </div>
           <div id="countries-body">
+            <aside id="tip" class="tip" aria-labelledby="tip-title" hidden>
+              <h3 id="tip-title">New here?</h3>
+              <ul>
+                <li>Pick a country below, or search for a peak by name (<kbd>/</kbd>).</li>
+                <li>The buttons over the map narrow the peaks by difficulty, time, climb and more.</li>
+                <li>Open a peak for its route, gear and forecast. The gear button by Back to world has dark mode, units and safety notes.</li>
+              </ul>
+              <button type="button" id="tip-close">Got it</button>
+            </aside>
             <button id="near-me" type="button"><span aria-hidden="true">◎ </span>Peaks near me</button>
             <input id="countries-q" type="search" placeholder="Find a country" autocomplete="off" aria-label="Find a country in the list" />
             <div id="countries-list"></div>

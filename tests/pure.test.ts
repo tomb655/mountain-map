@@ -2,7 +2,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { parseHash, buildHash, routeFromPath } from "../src/router.ts";
-import { esc, normalise, distanceKm, maxHoursOf } from "../src/util.ts";
+import { esc, normalise, distanceKm, maxHoursOf, searchRank, nearlySame } from "../src/util.ts";
 import { areaOf, AREA_ORDER } from "../src/continents.ts";
 
 test("router: parses country, peak and filters", () => {
@@ -186,4 +186,32 @@ test("search index: reads the compact format and the original one", async () => 
   assert.equal(rows[1].region, undefined);
   assert.equal(readIndex([{ id: "A-1", name: "A", iso: "A", heightM: 1 }, { name: "no id" }]).length, 1);
   assert.deepEqual(readIndex({ v: 3 }), []);
+});
+
+test("normalise spells out letters that have no accent to strip", () => {
+  assert.equal(normalise("Großglockner"), "grossglockner");
+  assert.equal(normalise("Snøhetta"), "snohetta");
+  assert.equal(normalise("Łomnica"), "lomnica");
+});
+
+test("searchRank: starts, words in any order, inside, and one wrong letter", () => {
+  const n = (s: string) => normalise(s);
+  assert.equal(searchRank(n("Ben Nevis [Beinn Nibheis]"), n("ben")), 0);
+  assert.equal(searchRank(n("Ben Nevis [Beinn Nibheis]"), n("nevis")), 1);
+  assert.equal(searchRank(n("Ben Nevis [Beinn Nibheis]"), n("nevis ben")), 2);
+  assert.equal(searchRank(n("Matterhorn"), n("terho")), 3);
+  assert.equal(searchRank(n("Matterhorn"), n("materhorn")), 4);
+  assert.equal(searchRank(n("Zugspitze"), n("zugsptize")), 4);
+  assert.equal(searchRank(n("Großglockner"), n("grossglockner")), 0);
+  assert.equal(searchRank(n("Matterhorn"), n("mont blanc")), null);
+  assert.equal(searchRank(n("Ben Lomond"), n("bem")), null); // short words must match exactly
+});
+
+test("nearlySame allows one added, dropped, changed or swapped letter", () => {
+  assert.ok(nearlySame("nevis", "nevis"));
+  assert.ok(nearlySame("nevis", "nevs"));
+  assert.ok(nearlySame("nevis", "neviss"));
+  assert.ok(nearlySame("nevis", "nevus"));
+  assert.ok(nearlySame("nevis", "nveis"));
+  assert.ok(!nearlySame("nevis", "nvsie"));
 });

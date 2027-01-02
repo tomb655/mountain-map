@@ -128,6 +128,15 @@ export function initList(opts: {
     e.preventDefault();
     if (j !== i) buttons[j].focus();
   });
+  // Pointing at a row lights up its peak on the map (main.ts listens for mm:hover).
+  let hoverId: string | null = null;
+  const hover = (id: string | null) => {
+    if (id === hoverId) return;
+    hoverId = id;
+    document.dispatchEvent(new CustomEvent("mm:hover", { detail: id }));
+  };
+  ul.addEventListener("mouseover", (e) => hover((e.target as HTMLElement).closest<HTMLButtonElement>("button[data-id]")?.dataset.id ?? null));
+  ul.addEventListener("mouseleave", () => hover(null));
   // A picture that won't load is just left out.
   ul.addEventListener("error", (e) => (e.target as HTMLElement).closest?.(".mini-photo")?.remove(), true);
   ul.addEventListener("focusin", (e) => {
@@ -293,4 +302,10 @@ function setRoving(b: HTMLButtonElement) {
   if (prev === b) return;
   if (prev) prev.tabIndex = -1;
   b.tabIndex = 0;
+}
+
+/** Light up a peak's row while its marker is pointed at (null clears it). */
+export function hoverRow(id: string | null) {
+  ul.querySelector(".hot")?.classList.remove("hot");
+  if (id) ul.querySelector(`button[data-id="${CSS.escape(id)}"]`)?.classList.add("hot");
 }

@@ -1,11 +1,17 @@
 // Settings: dark mode, units, language, and the safety note (kept here rather than on every peak).
 import { getUnits, setUnits } from "./units";
+import { getClimbedFilter } from "./climbed";
 
 const btn = document.getElementById("settings-btn") as HTMLButtonElement;
 const box = document.getElementById("settings") as HTMLElement;
 const dark = document.getElementById("set-dark") as HTMLInputElement;
 
+const hideClimbed = document.getElementById("set-hide-climbed") as HTMLInputElement;
+const home = document.getElementById("set-home") as HTMLSelectElement;
+const HOME_KEY = "mountain-map-home-v1";
+
 function sync() {
+  hideClimbed.checked = getClimbedFilter() === "todo";
   dark.checked = document.documentElement.dataset.theme === "dark";
   const u = getUnits();
   for (const b of box.querySelectorAll<HTMLButtonElement>("[data-set-units]")) b.setAttribute("aria-pressed", String(b.dataset.setUnits === u));
@@ -50,3 +56,60 @@ box.addEventListener("click", (e) => {
 });
 window.addEventListener("unitschange", sync);
 sync();
+
+// Hide climbed peaks: the same as "Not climbed yet" under Filters, so it sets that.
+hideClimbed.addEventListener("change", () => {
+  document.querySelector<HTMLInputElement>(`#filters input[name="climbed"][value="${hideClimbed.checked ? "todo" : "all"}"]`)?.click();
+  sync();
+});
+
+// The country to open when the site starts with no link to a place.
+export function getHome(): string {
+  try {
+    return localStorage.getItem(HOME_KEY) ?? "";
+  } catch {
+    return "";
+  }
+}
+export function fillHome(countries: { iso: string; name: string }[]) {
+  for (const c of [...countries].sort((a, b) => a.name.localeCompare(b.name))) home.add(new Option(c.name, c.iso));
+  home.value = getHome();
+  if (home.value !== getHome()) home.value = "";
+}
+home.addEventListener("change", () => {
+  try {
+    if (home.value) localStorage.setItem(HOME_KEY, home.value);
+    else localStorage.removeItem(HOME_KEY);
+  } catch {
+    /* private mode */
+  }
+});
+
+// Reset: forget everything this site keeps in the browser, then start again.
+document.getElementById("set-reset")!.addEventListener("click", () => {
+  if (!confirm("Reset everything? Your climbed list, trip, filters and settings in this browser will be deleted. This can't be undone.")) return;
+  try {
+    for (const k of Object.keys(localStorage)) if (k.startsWith("mountain-map-")) localStorage.removeItem(k);
+  } catch {
+    /* nothing stored */
+  }
+  location.href = location.pathname;
+});
+
+// A short tip on the first visit, until it's dismissed.
+const TIP_KEY = "mountain-map-tip-v1";
+const tip = document.getElementById("tip") as HTMLElement;
+try {
+  tip.hidden = localStorage.getItem(TIP_KEY) === "seen" || navigator.webdriver;
+} catch {
+  tip.hidden = true;
+}
+document.getElementById("tip-close")!.addEventListener("click", () => {
+  tip.hidden = true;
+  try {
+    localStorage.setItem(TIP_KEY, "seen");
+  } catch {
+    /* private mode */
+  }
+  document.getElementById("countries-q")?.focus();
+});

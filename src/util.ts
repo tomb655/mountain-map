@@ -3,8 +3,9 @@ export const esc = (s: unknown) =>
   String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
 
 /** Lower case, accents and punctuation removed: for matching names. */
+const LETTERS: Record<string, string> = { ß: "ss", æ: "ae", ø: "o", œ: "oe", ł: "l", đ: "d", ð: "d", þ: "th", ı: "i" };
 export const normalise = (s: string) =>
-  s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9 ]/g, " ").replace(/\s+/g, " ").trim();
+  s.toLowerCase().replace(/[ßæøœłđðþı]/g, (c) => LETTERS[c]).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9 ]/g, " ").replace(/\s+/g, " ").trim();
 
 /** Great-circle distance in km. */
 export function distanceKm(a: { lat: number; lon: number }, b: { lat: number; lon: number }): number {
@@ -107,4 +108,36 @@ export function readIndex(data: unknown): { id: string; name: string; iso: strin
     if (ok(row)) out.push(row);
   }
   return out;
+}
+
+/** True when a and b differ by at most one letter added, dropped, changed or swapped with its neighbour. */
+export function nearlySame(a: string, b: string): boolean {
+  if (a === b) return true;
+  if (Math.abs(a.length - b.length) > 1) return false;
+  let i = 0;
+  while (i < a.length && i < b.length && a[i] === b[i]) i++;
+  if (a.length === b.length) {
+    if (a.slice(i + 1) === b.slice(i + 1)) return true; // one changed
+    return a[i] === b[i + 1] && a[i + 1] === b[i] && a.slice(i + 2) === b.slice(i + 2); // two swapped
+  }
+  return a.length > b.length ? a.slice(i + 1) === b.slice(i) : a.slice(i) === b.slice(i + 1);
+}
+
+/**
+ * How well a name matches a search (both already normalised): 0 the name starts with it, 1 a word
+ * starts with it, 2 every searched word starts a word of the name (any order), 3 it appears inside
+ * the name, 4 every word matches allowing one wrong letter (words of four letters or more), null no match.
+ */
+export function searchRank(name: string, q: string): number | null {
+  if (!q) return null;
+  if (name.startsWith(q)) return 0;
+  if ((" " + name).includes(" " + q)) return 1;
+  const qw = q.split(" ");
+  const nw = name.split(" ");
+  if (qw.every((w) => nw.some((x) => x.startsWith(w)))) return 2;
+  if (name.includes(q)) return 3;
+  const close = (w: string, x: string) =>
+    x.startsWith(w) || (w.length >= 4 && (nearlySame(w, x.slice(0, w.length)) || nearlySame(w, x.slice(0, w.length + 1)) || nearlySame(w, x.slice(0, w.length - 1))));
+  if (qw.some((w) => w.length >= 4) && qw.every((w) => nw.some((x) => close(w, x)))) return 4;
+  return null;
 }
