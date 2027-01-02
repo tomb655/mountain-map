@@ -103,6 +103,8 @@ export interface TripView {
   day?: (id: string) => string | undefined;
   /** The summit forecast for a peak on a day: true good, false poor, undefined not known (yet, or too far ahead). */
   weather?: (m: Mountain, day: string) => boolean | undefined;
+  /** The best day in the coming week for a peak, once its forecast is in. */
+  best?: (m: Mountain) => { date: string; good: boolean } | undefined;
 }
 
 const isFull = (p: Mountain | TripEntry): p is Mountain => "lat" in p;
@@ -132,7 +134,8 @@ function summary(view: TripView): string {
   const days = [...new Set(peaks.map((p) => view.day?.(p.id)).filter(Boolean))];
   if (days.length > 1) bits.push(`over ${days.length} days`);
   if (hours.length) bits.push(`up to ${Math.round(hours.reduce((a, b) => a + b, 0))} hours on the routes${hours.length < peaks.length ? ` (${hours.length} known)` : ""}`);
-  return `<p class="trip-sum">${bits.join(", ")}.</p>`;
+  // Each piece in its own span, so the translator can match them one by one.
+  return `<p class="trip-sum">${bits.map((b) => `<span>${b}</span>`).join(", ")}.</p>`;
 }
 
 /** The trip's peaks side by side: one column each, scrolling sideways when there are many. */
@@ -174,16 +177,24 @@ export function renderTrip(el: HTMLElement, view: TripView) {
     const day = view.day?.(p.id) ?? ("day" in p ? p.day : undefined);
     const wx = day && isFull(p) ? view.weather?.(p, day) : undefined;
     const wxHtml = wx === undefined ? "" : `<span class="trip-wx ${wx ? "good" : "poor"}">${wx ? "Good summit forecast" : "Poor summit forecast"}</span>`;
+    // Suggest a better day when none is set, or the one set looks poor and a good one is coming.
+    const best = !view.shared && isFull(p) ? view.best?.(p) : undefined;
+    const bestHtml =
+      best && best.date !== day && (!day || (wx === false && best.good))
+        ? `<button type="button" class="trip-best" data-best="${esc(p.id)}" data-date="${best.date}">` +
+          `<span>Best day:</span> ${esc(dayText(best.date))}${best.good ? "" : ` <span>(no good day this week)</span>`}` +
+          `<span class="sr-only">, </span><span class="use">Use it</span></button>`
+        : "";
     const dayHtml = view.shared
       ? day
         ? `<span class="trip-day">${esc(dayText(day))}</span>`
         : ""
-      : `<label class="trip-day"><span class="sr-only">Day for ${name}</span><input type="date" data-day="${esc(p.id)}" value="${esc(day ?? "")}" /></label>`;
+      : `<label class="trip-day"><span class="sr-only"><span>Day for</span> ${name}</span><input type="date" data-day="${esc(p.id)}" value="${esc(day ?? "")}" /></label>`;
     return (
       `<li data-id="${esc(p.id)}"><span class="trip-n" aria-hidden="true">${i + 1}</span>` +
       (view.shared ? "" : `<span class="trip-grip" data-grip="${esc(p.id)}" aria-hidden="true" title="Drag to reorder">⋮⋮</span>`) +
       `<span class="trip-main"><button type="button" class="trip-open" data-id="${esc(p.id)}">${name}<span class="sr-only">, </span><span class="sub">${bits.join(" · ")}</span></button>` +
-      `<span class="trip-when">${dayHtml}${wxHtml}</span></span>` +
+      `<span class="trip-when">${dayHtml}${wxHtml}${bestHtml}</span></span>` +
       (view.shared
         ? ""
         : `<span class="trip-ctl">` +

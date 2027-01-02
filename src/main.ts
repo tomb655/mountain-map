@@ -1,11 +1,10 @@
 import L from "leaflet";
 import "leaflet/dist/leaflet.css";
-import type { MarkerClusterGroup } from "leaflet.markercluster";
 import "leaflet.markercluster/dist/MarkerCluster.Default.css";
 import "./style.css";
 import countryConfigs from "../data/countries.json";
 import { DIFFICULTIES, type CountryConfig, type Mountain } from "./types";
-import { peakIcon, peakSvg, DIFFICULTY_DOTS, DIFFICULTY_LABEL, DIFFICULTY_NAME, DIFFICULTY_COLOUR } from "./icons";
+import { peakSvg, DIFFICULTY_DOTS, DIFFICULTY_LABEL, DIFFICULTY_NAME } from "./icons";
 import { initFilters, passes, setCountry, resetFilters, closeFilters, toParams, fromParams } from "./filters";
 import { openPanel, closePanel, setPanelHandlers } from "./panel";
 import { parseHash, buildHash, shareUrlFor, adoptPathRoute, type Route } from "./router";
@@ -13,8 +12,8 @@ import { fillQr } from "./qr";
 import { fillRouteMap } from "./routemap";
 import { renderClimbs, climbsPicture, type ClimbsView } from "./climbs";
 import { tripEntries, inTrip, toggleTrip, removeFromTrip, moveInTrip, setTripDay, initTripDrag, clearTrip, setTrip, entriesFor, tripHash, renderTrip, type TripEntry } from "./trip";
-import { weatherGood, loadWeather } from "./weather";
-import { initList, setListData, refreshList, setActive, orderedPeaks, focusNearest, showNearest, hoverRow } from "./list";
+import { weatherGood, loadWeather, bestDay } from "./weather";
+import { initList, setListData, refreshList, setActive, orderedPeaks, focusNearest, showNearest } from "./list";
 import { countryFor } from "./nearme";
 import { esc, normalise, distanceKm, downloadFile, ruleText } from "./util";
 import { forecastSection, loadForecast } from "./forecast";
@@ -26,6 +25,10 @@ import "./quick";
 import { fillHome, getHome } from "./settings";
 import { initSearch, searchInput } from "./search";
 import { initHeightHere } from "./heighthere";
+import { initMeasure } from "./measure";
+import "./backup";
+import { initRoutes, drawRoute, routeLine } from "./routes";
+import { initMarkers, ensureCluster, clusterLayer, syncMarkers, zoomToShowMarker, redrawClimbedIcons, markerById, DIFF_KEYS } from "./markers";
 import { isClimbed, climbedEntry, setClimbed, setClimbedDate, setClimbedNote, type NoteField, climbedCount, climbedInCountry, climbedEntries, totalClimbed, getClimbedFilter } from "./climbed";
 
 initI18n(); // before anything draws: swaps interface text when German, French or Italian is chosen
@@ -162,58 +165,14 @@ document.body.classList.toggle("satellite", satellite);
 let currentIso: string | null = null;
 let currentPeak: Mountain | null = null;
 const mountainsByIso = new Map<string, Mountain[]>();
-const markerById = new Map<string, L.Marker>();
 // Markers and cluster bubbles stay out of the Tab order: with hundreds on screen, Tab would step through
 // them in no useful order. The list is the keyboard route; Enter on the map jumps into it (see below).
 L.Marker.prototype.options.keyboard = false;
 
-type DiffKey = (typeof DIFFICULTIES)[number] | "none";
-const DIFF_KEYS: DiffKey[] = [...DIFFICULTIES, "none"];
-const diffOfMarker = new WeakMap<L.Marker, DiffKey>();
-
-/** Cluster bubble with a ring showing the mix of difficulties inside it, easiest first. */
-function clusterIcon(c: { getChildCount(): number; getAllChildMarkers(): L.Marker[] }): L.DivIcon {
-  const n = c.getChildCount();
-  const counts = new Map<DiffKey, number>();
-  for (const m of c.getAllChildMarkers()) {
-    const d = diffOfMarker.get(m) ?? "none";
-    counts.set(d, (counts.get(d) ?? 0) + 1);
-  }
-  let acc = 0;
-  const stops = DIFF_KEYS.filter((d) => counts.get(d)).map((d) => {
-    const from = (acc / n) * 360;
-    acc += counts.get(d)!;
-    return `${DIFFICULTY_COLOUR[d]} ${from.toFixed(1)}deg ${((acc / n) * 360).toFixed(1)}deg`;
-  });
-  const size = n < 10 ? 34 : n < 100 ? 40 : 46;
-  const mix = DIFF_KEYS.filter((d) => counts.get(d))
-    .map((d) => `${counts.get(d)} ${d === "none" ? "not rated" : DIFFICULTY_NAME[d].toLowerCase()}`)
-    .join(", ");
-  return L.divIcon({
-    html: `<div class="ring" style="background:conic-gradient(${stops.join(",")})" title="${n} peaks: ${mix}"><span>${n}</span></div>`,
-    className: "peak-cluster",
-    iconSize: [size, size],
-  });
-}
-
-// The clustering plugin is loaded when the first country opens: the world map doesn't need it.
-let cluster: MarkerClusterGroup | null = null;
-// The plugin ships its own Leaflet typings, which don't line up with @types/leaflet; at runtime it is a normal layer.
-let clusterLayer: L.Layer | null = null;
-let clusterReady: Promise<void> | null = null;
-function ensureCluster(): Promise<void> {
-  clusterReady ??= import("leaflet.markercluster").then(({ MarkerClusterGroup }) => {
-    cluster = new MarkerClusterGroup({
-      showCoverageOnHover: false,
-      maxClusterRadius: 40,
-      disableClusteringAtZoom: 12,
-      spiderfyOnMaxZoom: true,
-      chunkedLoading: true,
-      iconCreateFunction: clusterIcon as never,
-    });
-    clusterLayer = cluster as unknown as L.Layer;
-  });
-  return clusterReady;
+/** Show the markers that pass the filters, then the country card. */
+function renderMarkers(list: Mountain[]) {
+  syncMarkers(list, currentIso, passes);
+  renderStatus();
 }
 
 // ---------- Countries layer ----------
@@ -375,7 +334,8 @@ async function enterCountry(iso: string, bounds?: L.LatLngBounds | null, opts: {
   setCountry(list);
   renderMarkers(list);
   setListData(list);
-  if (clusterLayer && !map.hasLayer(clusterLayer)) map.addLayer(clusterLayer);
+  const layer = clusterLayer();
+  if (layer && !map.hasLayer(layer)) map.addLayer(layer);
   document.body.classList.add("in-country");
   updateTitle();
   renderStatus();
@@ -386,7 +346,8 @@ function backToWorld() {
   hidePeak({ sync: false });
   closeFilters();
   currentIso = null;
-  if (clusterLayer) map.removeLayer(clusterLayer);
+  const shownLayer = clusterLayer();
+  if (shownLayer) map.removeLayer(shownLayer);
   countriesLayer?.setStyle(baseStyle);
   document.body.classList.remove("in-country");
   worldView(true);
@@ -400,77 +361,6 @@ function backToWorld() {
 /** Tell optional parts (review mode) that the country or open peak changed. */
 function changed() {
   document.dispatchEvent(new Event("mm:change"));
-}
-
-const isEstimated = (m: Mountain) => m.contentSource === "generated" || m.contentSource === "none";
-const tooltipText = (m: Mountain) =>
-  `${m.name} · ${m.heightM} m${isEstimated(m) ? " · estimated" : ""}${isClimbed(m.id) ? " · climbed" : ""}`;
-
-/** Every marker made so far for the open country, shown or not, so a filter change only adds and removes. */
-let markerPool = new Map<string, L.Marker>();
-let poolIso: string | null = null;
-/** Climbed state each pooled marker's icon was drawn with. */
-const drawnClimbed = new WeakMap<L.Marker, boolean>();
-
-function markerFor(m: Mountain): L.Marker {
-  let marker = markerPool.get(m.id);
-  if (marker) return marker;
-  const climbed = isClimbed(m.id);
-  marker = L.marker([m.lat, m.lon], { icon: peakIcon(m.difficulty, isEstimated(m), climbed), title: m.name, riseOnHover: true });
-  drawnClimbed.set(marker, climbed);
-  diffOfMarker.set(marker, m.difficulty ?? "none");
-  marker.bindTooltip(tooltipText(m), { direction: "top", offset: [0, -14] });
-  marker.on("click", () => showPeak(m, { focus: true }));
-  marker.on("mouseover", () => hoverRow(m.id));
-  marker.on("mouseout", () => hoverRow(null));
-  // Spoken name: the icon is re-created each time a cluster opens, so label it on every add.
-  const mk = marker;
-  mk.on("add", () => mk.getElement()?.setAttribute("aria-label", markerLabel(m)));
-  markerPool.set(m.id, marker);
-  return marker;
-}
-
-// A list row pointed at lights up its marker, or the cluster holding it.
-let hotEl: HTMLElement | null = null;
-document.addEventListener("mm:hover", (e) => {
-  hotEl?.classList.remove("hot");
-  hotEl = null;
-  const id = (e as CustomEvent<string | null>).detail;
-  const marker = id ? markerById.get(id) : undefined;
-  if (!marker || !cluster) return;
-  const shown = cluster.getVisibleParent(marker) as L.Marker | null;
-  hotEl = (shown?.getElement() as HTMLElement | undefined) ?? null;
-  hotEl?.classList.add("hot");
-});
-
-/** Show the markers that pass the filters: only the difference from what is on the map is added or removed. */
-function renderMarkers(list: Mountain[]) {
-  if (!cluster) return renderStatus();
-  if (poolIso !== currentIso) {
-    cluster.clearLayers();
-    markerById.clear();
-    markerPool = new Map();
-    poolIso = currentIso;
-  }
-  const wanted = new Map<string, Mountain>();
-  for (const m of list) if (passes(m)) wanted.set(m.id, m);
-  const remove: L.Marker[] = [];
-  for (const [id, marker] of markerById) {
-    if (!wanted.has(id)) {
-      remove.push(marker);
-      markerById.delete(id);
-    }
-  }
-  const add: L.Marker[] = [];
-  for (const [id, m] of wanted) {
-    if (markerById.has(id)) continue;
-    const marker = markerFor(m);
-    markerById.set(id, marker);
-    add.push(marker);
-  }
-  if (remove.length) cluster.removeLayers(remove);
-  if (add.length) cluster.addLayers(add);
-  renderStatus();
 }
 
 // ---------- Controls ----------
@@ -497,7 +387,7 @@ function focusPeak(m: Mountain, opts: { focus?: boolean } = {}) {
   flyToVisible(L.latLng(m.lat, m.lon), Math.max(map.getZoom(), 13));
   const marker = markerById.get(m.id);
   map.once("moveend", () => {
-    if (marker) cluster?.zoomToShowLayer(marker, () => undefined);
+    if (marker) zoomToShowMarker(marker);
   });
 }
 
@@ -513,7 +403,7 @@ function placeBaseToggle() {
   const b = document.getElementById("base-toggle");
   if (!b) return;
   if (!isPhone()) {
-    for (const el of [b, document.getElementById("theme-toggle")]) {
+    for (const el of [b, document.getElementById("theme-toggle"), document.getElementById("measure-toggle")]) {
       if (!el) continue;
       el.style.top = "";
       el.style.visibility = "";
@@ -539,6 +429,12 @@ function placeBaseToggle() {
   if (t) {
     t.style.top = `${Math.round(top + 52)}px`;
     t.style.visibility = floor - top >= 104 ? "" : "hidden";
+  }
+  // And the ruler below that.
+  const r = document.getElementById("measure-toggle");
+  if (r) {
+    r.style.top = `${Math.round(top + 104)}px`;
+    r.style.visibility = floor - top >= 156 || document.body.classList.contains("measuring") ? "" : "hidden";
   }
 }
 {
@@ -842,6 +738,7 @@ async function drawTrip() {
     note: tripNote,
     day: (id: string) => list.find((e) => e.id === id)?.day,
     weather: weatherGood,
+    best: bestDay,
   };
   renderTrip(tripBody, { ...view, peaks: quick });
   const peaks = await resolveTrip(list);
@@ -850,9 +747,11 @@ async function drawTrip() {
   // The summit forecast for each planned day in the next week (Open-Meteo gives eight days).
   const soon = new Date(Date.now() + 7 * 864e5).toISOString().slice(0, 10);
   const today = new Date().toISOString().slice(0, 10);
-  const dated = peaks.filter((p): p is Mountain => "lat" in p && !!view.day(p.id) && view.day(p.id)! >= today && view.day(p.id)! <= soon);
-  if (dated.length && dated.some((m) => weatherGood(m, view.day(m.id)!) === undefined)) {
-    void loadWeather(dated).then(
+  // Every peak's week is fetched (one request covers the trip), for its day and for the best-day hint.
+  const full = peaks.filter((p): p is Mountain => "lat" in p);
+  const need = sharedTrip ? full.filter((p) => !!view.day(p.id) && view.day(p.id)! >= today && view.day(p.id)! <= soon) : full;
+  if (need.length && need.some((m) => bestDay(m) === undefined)) {
+    void loadWeather(need).then(
       () => {
         if (token === tripRender) renderTrip(tripBody, { ...view, peaks });
       },
@@ -953,6 +852,12 @@ window.addEventListener("tripchange", () => {
     b.setAttribute("aria-pressed", String(on));
     b.textContent = on ? "✓ In your trip" : "+ Add to trip";
   }
+});
+tripBody.addEventListener("click", (e) => {
+  const b = (e.target as HTMLElement).closest<HTMLButtonElement>("button[data-best]");
+  if (!b || sharedTrip) return;
+  setTripDay(b.dataset.best!, b.dataset.date!);
+  requestAnimationFrame(() => tripBody.querySelector<HTMLInputElement>(`input[data-day="${CSS.escape(b.dataset.best!)}"]`)?.focus());
 });
 tripBody.addEventListener("change", (e) => {
   const t = e.target as HTMLInputElement;
@@ -1149,15 +1054,7 @@ document.getElementById("panel-body")!.addEventListener("change", (e) => {
 // A tick changes that peak's icon, its list row and the progress count.
 window.addEventListener("climbedchange", () => {
   if (!currentIso) return;
-  for (const m of mountainsByIso.get(currentIso) ?? []) {
-    const marker = markerPool.get(m.id);
-    const climbed = isClimbed(m.id);
-    if (!marker || drawnClimbed.get(marker) === climbed) continue;
-    drawnClimbed.set(marker, climbed);
-    marker.setIcon(peakIcon(m.difficulty, isEstimated(m), climbed));
-    marker.setTooltipContent(tooltipText(m));
-    marker.getElement()?.setAttribute("aria-label", markerLabel(m));
-  }
+  redrawClimbedIcons(mountainsByIso.get(currentIso) ?? []);
   // The climbed filter may change which peaks pass; only the difference is redrawn.
   renderMarkers(mountainsByIso.get(currentIso) ?? []);
   refreshList();
@@ -1180,66 +1077,15 @@ function stepPeak(delta: number) {
     )?.focus();
 }
 
-// The open peak's estimated route (Mountain.route.line), when the data has one.
-const routeLayer = L.layerGroup().addTo(map);
-routeLayer.on("layeradd", (e) => (e.layer as L.Path).bringToFront?.());
-let routeLine: L.Polyline | null = null;
-function drawRoute(m: Mountain | null) {
-  routeLayer.clearLayers();
-  routeLine = null;
-  const line = m?.route?.line;
-  if (!line || line.length < 2) return;
-  const pts = line.map(([lat, lon]) => [lat, lon] as L.LatLngTuple);
-  L.polyline(pts, { color: "#fff", weight: 7, opacity: 0.9, interactive: false }).addTo(routeLayer); // casing, to stand out on any map colour
-  routeLine = L.polyline(pts, { color: "#ea580c", weight: 4, opacity: 1, interactive: false });
-  routeLine.addTo(routeLayer);
-  L.circleMarker(pts[0], { radius: 6, color: "#fff", weight: 2, fillColor: "#ea580c", fillOpacity: 1, interactive: false }).addTo(routeLayer);
-}
-// Zoomed right in, the routes of every peak in view show as fainter lines (the open peak's stays on
-// top). Split country data keeps lines in detail files: at most two missing files are fetched per move.
-const ROUTES_ZOOM = 13;
-const viewRoutes = L.layerGroup().addTo(map);
-let viewRoutesTimer = 0;
-function drawViewRoutes() {
-  viewRoutes.clearLayers();
-  if (!currentIso || map.getZoom() < ROUTES_ZOOM) return;
-  const bounds = map.getBounds().pad(0.1);
-  const inView = (mountainsByIso.get(currentIso) ?? []).filter((m) => passes(m) && bounds.contains([m.lat, m.lon])).slice(0, 60);
-  const missing = new Set<string>();
-  for (const m of inView) {
-    if (m === currentPeak) continue;
-    if (!hasDetails(m)) {
-      if (missing.size < 2 && !missing.has(String(m.detail))) {
-        missing.add(String(m.detail));
-        void ensureDetails(m).then(() => {
-          clearTimeout(viewRoutesTimer);
-          viewRoutesTimer = window.setTimeout(drawViewRoutes, 50);
-        }, () => {});
-      }
-      continue;
-    }
-    const line = m.route?.line;
-    if (!line || line.length < 2) continue;
-    const pts = line.map(([lat, lon]) => [lat, lon] as L.LatLngTuple);
-    L.polyline(pts, { color: "#fff", weight: 5, opacity: 0.7, interactive: false }).addTo(viewRoutes);
-    L.polyline(pts, { color: "#ea580c", weight: 2.5, opacity: 0.75, dashArray: "5 5", interactive: false, className: "view-route" }).addTo(viewRoutes);
-  }
-  routeLayer.eachLayer((l) => (l as L.Path).bringToFront?.());
-}
-map.on("moveend zoomend", () => {
-  clearTimeout(viewRoutesTimer);
-  viewRoutesTimer = window.setTimeout(drawViewRoutes, 150);
-});
-document.addEventListener("mm:change", () => {
-  clearTimeout(viewRoutesTimer);
-  viewRoutesTimer = window.setTimeout(drawViewRoutes, 150);
-});
-
+initRoutes(map, { currentIso: () => currentIso, currentPeak: () => currentPeak, peaks: (iso) => mountainsByIso.get(iso) ?? [], passes, hasDetails, ensureDetails });
 document.getElementById("panel-body")!.addEventListener("click", (e) => {
-  if (routeLine && (e.target as HTMLElement).closest("button[data-route-fit]")) map.fitBounds(routeLine.getBounds(), { ...viewPadding(), maxZoom: 15 });
+  const line = routeLine();
+  if (line && (e.target as HTMLElement).closest("button[data-route-fit]")) map.fitBounds(line.getBounds(), { ...viewPadding(), maxZoom: 15 });
 });
 
 initHeightHere(map, () => currentPeak, announce);
+initMeasure(map, announce);
+initMarkers({ showPeak: (m) => showPeak(m, { focus: true }), markerLabel });
 
 function hidePeak(opts: { sync?: boolean } = {}) {
   drawRoute(null);
@@ -1395,11 +1241,29 @@ function announce(text: string) {
   }, 700);
 }
 
+/** A short note on the country card. It stays until you next click or press a key (after at least
+ * 2 s, so the click that caused it doesn't clear it), or 30 s, so a slow device can't hide it early. */
 function flashStatus(text: string) {
   announce(text);
-  flash = { text, until: Date.now() + 6000 };
+  const since = Date.now();
+  const f = { text, until: since + 30000 };
+  flash = f;
   renderStatus();
-  setTimeout(renderStatus, 6100);
+  const clear = () => {
+    if (Date.now() - since < 2000) return;
+    removeEventListener("pointerdown", clear, true);
+    removeEventListener("keydown", clear, true);
+    if (flash !== f) return;
+    flash = null;
+    renderStatus();
+  };
+  addEventListener("pointerdown", clear, true);
+  addEventListener("keydown", clear, true);
+  setTimeout(() => {
+    removeEventListener("pointerdown", clear, true);
+    removeEventListener("keydown", clear, true);
+    renderStatus();
+  }, 30100);
 }
 
 const n = (x: number) => x.toLocaleString("en-GB");
@@ -1445,7 +1309,7 @@ function renderCountries() {
               `<li><button type="button" data-iso="${esc(c.iso)}"${offline && !savedIsos.has(c.iso) ? ' class="unsaved"' : ""}>` +
               `<span class="cn">${esc(c.name)}</span><span class="sr-only">, </span>` +
               (offline && savedIsos.has(c.iso) ? `<span class="saved-tag">Saved</span><span class="sr-only">, </span>` : "") +
-              (offline && !savedIsos.has(c.iso) ? `<span class="sr-only">, not saved for offline</span>` : "") +
+              (offline && !savedIsos.has(c.iso) ? `<span class="sr-only">, </span><span class="unsaved-tag">not saved</span>` : "") +
               `<span class="cr">${esc(bits)}</span>` +
               (done ? `<span class="sr-only">, </span><span class="cd"><span aria-hidden="true">✓ </span>${n(done)} climbed</span>` : "") +
               `</button></li>`

@@ -52,7 +52,7 @@ export function renderClimbs(el: HTMLElement, view: ClimbsView) {
     `<h3 class="climbs-h">${diary ? "Diary" : "Last ticked"}</h3><ol class="trip-list climbs-recent${diary ? " climbs-diary" : ""}">` +
     recent
       .map((e) => {
-        const bits = [height(e.heightM), e.date ? dateText(e.date) : "", e.with ? `with ${esc(e.with)}` : "", e.route ? `by ${esc(e.route)}` : ""].filter(Boolean);
+        const bits = [height(e.heightM), e.date ? dateText(e.date) : "", e.with ? `<span>with</span> ${esc(e.with)}` : "", e.route ? `<span>by</span> ${esc(e.route)}` : ""].filter(Boolean);
         return (
           `<li><button type="button" class="trip-open" data-id="${esc(e.id)}">${esc(e.name)}<span class="sr-only">, </span>` +
           `<span class="sub">${bits.join(" · ")}</span>` +

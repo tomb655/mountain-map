@@ -680,8 +680,8 @@ body { background: var(--panel); color: var(--ink); }
 .leaflet-container { font-family: inherit; }
 
 /* Map controls: a small dock of round-cornered buttons */
-.theme-toggle, .base-toggle { color: var(--ink); }
-.dock-icon, .theme-toggle::before { content: ""; display: block; width: 18px; height: 18px; margin: auto; background: currentColor; -webkit-mask: center / contain no-repeat var(--icon); mask: center / contain no-repeat var(--icon); }
+.theme-toggle, .base-toggle, .measure-toggle { color: var(--ink); }
+.dock-icon, .theme-toggle::before, .measure-toggle::before { content: ""; display: block; width: 18px; height: 18px; margin: auto; background: currentColor; -webkit-mask: center / contain no-repeat var(--icon); mask: center / contain no-repeat var(--icon); }
 .theme-toggle { --icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z'/></svg>"); }
 :root[data-theme="dark"] .theme-toggle { --icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><circle cx='12' cy='12' r='4.5'/><g stroke='black' stroke-width='2' stroke-linecap='round'><path d='M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8'/></g></svg>"); }
 
@@ -851,12 +851,12 @@ body { background: var(--panel); color: var(--ink); }
   #quick > * { pointer-events: auto; }
   .leaflet-bottom.leaflet-left { display: flex; flex-direction: column-reverse; gap: 6px; padding: 0 0 26px 12px; }
   .leaflet-left .leaflet-control { margin: 0; }
-  .leaflet-bar, .base-toggle, .theme-toggle { border: 1px solid var(--line) !important; border-radius: 10px !important; box-shadow: var(--shadow-sm) !important; overflow: hidden; }
+  .leaflet-bar, .base-toggle, .theme-toggle, .measure-toggle { border: 1px solid var(--line) !important; border-radius: 10px !important; box-shadow: var(--shadow-sm) !important; overflow: hidden; }
   .leaflet-bar a, .leaflet-bar a:hover { width: 40px; height: 40px; line-height: 38px; background: var(--panel); color: var(--ink); border-bottom-color: var(--line); font-size: 20px; }
   .leaflet-bar a:hover { background: var(--hover); }
   .leaflet-bar a.leaflet-disabled { background: var(--panel); color: var(--ink-3); }
-  .base-toggle, .theme-toggle { display: block; width: 42px; height: 42px; min-height: 0; padding: 0; background: var(--panel); background-clip: border-box; font-size: 0; cursor: pointer; }
-  .base-toggle:hover, .theme-toggle:hover { background: var(--hover); }
+  .base-toggle, .theme-toggle, .measure-toggle { display: block; width: 42px; height: 42px; min-height: 0; padding: 0; background: var(--panel); background-clip: border-box; font-size: 0; cursor: pointer; }
+  .base-toggle:hover, .theme-toggle:hover, .measure-toggle:hover { background: var(--hover); }
   .base-toggle::before { content: ""; display: block; width: 20px; height: 20px; margin: auto; background: currentColor; -webkit-mask: center / contain no-repeat var(--icon); mask: center / contain no-repeat var(--icon);
     --icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linejoin='round'><path d='M12 3 3 7.5 12 12l9-4.5z'/><path d='m3 12 9 4.5 9-4.5M3 16.5 12 21l9-4.5'/></svg>"); }
   body.satellite .base-toggle { background: var(--chip-on); }
@@ -1101,6 +1101,49 @@ span.trip-day { font-size: 12px; font-weight: 700; color: var(--ink-2); }
 .offline-note { margin: 0 16px 8px; padding: 6px 10px; border-radius: 8px; background: var(--warn-bg); color: var(--warn-fg); border: 1px solid var(--warn-line); font-size: 13px; font-weight: 700; }
 .offline-note[hidden] { display: none; }
 .offline-note span { margin-right: 4px; }
-#countries-list button.unsaved .cn::after { content: " · not saved"; font-weight: 400; color: var(--ink-2); }
+#countries-list .unsaved-tag { margin-left: 6px; font-size: 12px; color: var(--ink-2); }
 #countries-list .saved-tag { margin-left: 6px; padding: 0 6px; border-radius: 999px; background: var(--good-bg); color: var(--good); border: 1px solid var(--good-line); font-size: 11px; font-weight: 700; }
 @media (max-width: 720px) { .offline-note { position: fixed; z-index: 1500; left: 8px; right: 8px; bottom: 8px; margin: 0; text-align: center; } }
+@media (max-width: 720px) {
+  /* Room under the last thing in a sheet for the offline bar. */
+  body.offline #panel-body, body.offline #trip-body, body.offline #climbs-body, body.offline #list-items, body.offline #countries-list { padding-bottom: 64px; }
+  .offline-note { padding: 4px 10px; font-size: 12px; left: 50%; right: auto; transform: translateX(-50%); white-space: nowrap; }
+  /* A grip big enough for a finger. */
+  .trip-grip { padding: 12px 8px; margin: -6px -4px; font-size: 18px; }
+}
+.trip-best { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px; padding: 3px 8px; border: 1px dashed var(--ctl-line); border-radius: 8px; background: none; color: var(--ink); font: inherit; font-size: 12px; cursor: pointer; }
+.trip-best:hover { background: var(--hover); }
+.trip-best .use { color: var(--link); font-weight: 700; }
+@media print { .trip-best { display: none; } }
+
+/* Measure a distance */
+.measure-toggle { --icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linejoin='round'><path d='M3 16.5 16.5 3 21 7.5 7.5 21z'/><path d='m7 12.5 2 2M10 9.5l1.5 1.5M13 6.5l2 2'/></svg>"); }
+.measure-toggle[aria-pressed="true"] { background: var(--chip-on) !important; }
+body.measuring #map, body.measuring .leaflet-interactive { cursor: crosshair; }
+.measure-card { position: fixed; z-index: 1300; left: 50%; bottom: 26px; transform: translateX(-50%); display: flex; align-items: center; gap: 12px; padding: 8px 10px 8px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); color: var(--ink); box-shadow: var(--shadow-sm); }
+.measure-card[hidden] { display: none; }
+.measure-out { margin: 0; font-weight: 700; white-space: nowrap; }
+.measure-btns { display: flex; gap: 6px; }
+.measure-btns button { min-height: 34px; padding: 0 10px; border: 1px solid var(--ctl-line); border-radius: 8px; background: var(--control); color: var(--ink); font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; }
+.measure-btns button:hover { background: var(--hover); }
+.measure-btns .primary { background: var(--primary); border-color: var(--primary); color: var(--on-primary); }
+@media (min-width: 721px) { .measure-card { left: calc(50% + var(--side-w) / 2); top: 64px; bottom: auto; } }
+@media (max-width: 720px) {
+  .measure-toggle { position: fixed; right: 8px; top: 236px; width: 44px; height: 44px; padding: 0; border: 2px solid rgba(0,0,0,.2); border-radius: 50%; background: var(--panel); background-clip: padding-box; box-shadow: 0 1px 4px rgba(0,0,0,.3); cursor: pointer; }
+  .measure-toggle::before { width: 20px; height: 20px; }
+  .measure-card { z-index: 2200; left: 8px; right: 8px; bottom: calc(8px + env(safe-area-inset-bottom)); transform: none; flex-wrap: wrap; justify-content: space-between; }
+  .measure-btns button { min-height: 44px; }
+}
+/* Backup: the Settings section and the reminder card */
+.backup-btns { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0; }
+.backup-btns button { min-height: 36px; padding: 0 12px; border: 1px solid var(--ctl-line); border-radius: 8px; background: var(--control); color: var(--ink); font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; }
+.backup-btns button:hover { background: var(--hover); }
+.backup-btns .primary { background: var(--primary); border-color: var(--primary); color: var(--on-primary); }
+#backup-msg:empty { display: none; }
+.backup-reminder { position: fixed; z-index: 1250; right: 12px; bottom: 26px; max-width: 340px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); color: var(--ink); box-shadow: var(--shadow-sm); font-size: 14px; }
+.backup-reminder[hidden] { display: none; }
+.backup-reminder p { margin: 0 0 6px; }
+@media (max-width: 720px) {
+  .backup-reminder { z-index: 2150; left: 8px; right: 8px; bottom: calc(8px + env(safe-area-inset-bottom)); max-width: none; }
+  .backup-btns button { min-height: 44px; }
+}
