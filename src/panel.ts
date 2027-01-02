@@ -309,6 +309,7 @@ export function openPanel(m: Mountain, ctx: PanelContext, opts: { focus?: boolea
       ${m.lastUpdated ? `Content last updated ${esc(m.lastUpdated)}.` : ""}
     </footer>
   `;
+  foldSections(body);
   const wasOpen = panel.classList.contains("open");
   if (!wasOpen) sheet.reset();
   panel.classList.add("open");
@@ -353,3 +354,84 @@ function formatHours(v: string | number | null | undefined): string | null {
   if (/day|hour/i.test(s)) return s;
   return s.replace(/^(\d[\d.,–-]*)/, "$1 hours");
 }
+
+// ---------- Folding sections ----------
+// Each section's heading becomes a button that folds it. On phones the longer reference sections
+// start folded; on wider screens everything starts open. A row of links under the facts jumps to a
+// section (unfolding it). What you fold or unfold is kept for the next peak during this visit.
+const FOLD_ON_PHONE = new Set(["gear", "when-to-go", "hazards", "summit-forecast", "nearby-peaks", "links"]);
+const NAV_LABEL: Record<string, string> = {
+  "normal-route": "Route",
+  gear: "Gear",
+  "when-to-go": "Season",
+  hazards: "Hazards",
+  "summit-forecast": "Forecast",
+  "nearby-peaks": "Nearby",
+  links: "Links",
+};
+const foldChoice = new Map<string, boolean>();
+const slug = (s: string) => s.toLowerCase().replace(/\(.*?\)/g, "").trim().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+
+function setFold(sec: HTMLElement, shut: boolean) {
+  const btn = sec.querySelector<HTMLButtonElement>(":scope > h3 > .fold-btn");
+  const content = sec.querySelector<HTMLElement>(":scope > .fold-body");
+  if (!btn || !content) return;
+  btn.setAttribute("aria-expanded", String(!shut));
+  content.hidden = shut;
+  sec.classList.toggle("shut", shut);
+}
+
+function foldSections(root: HTMLElement) {
+  const phone = matchMedia("(max-width: 720px)").matches;
+  const nav: string[] = [];
+  for (const sec of root.querySelectorAll<HTMLElement>(":scope > section")) {
+    const h = sec.querySelector<HTMLElement>(":scope > h3");
+    if (!h) continue;
+    const key = slug(h.textContent ?? "");
+    if (!key) continue;
+    sec.id = `sec-${key}`;
+    sec.classList.add("fold");
+    const content = document.createElement("div");
+    content.className = "fold-body";
+    content.id = `sec-${key}-body`;
+    while (h.nextSibling) content.appendChild(h.nextSibling);
+    sec.appendChild(content);
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "fold-btn";
+    btn.setAttribute("aria-controls", content.id);
+    btn.dataset.fold = key;
+    btn.append(...h.childNodes);
+    h.appendChild(btn);
+    setFold(sec, foldChoice.get(key) ?? (phone && FOLD_ON_PHONE.has(key)));
+    if (NAV_LABEL[key]) nav.push(`<a href="#sec-${key}" data-jump="${key}">${NAV_LABEL[key]}</a>`);
+  }
+  if (nav.length > 2) {
+    const bar = document.createElement("nav");
+    bar.className = "sec-nav";
+    bar.setAttribute("aria-label", "Sections");
+    bar.innerHTML = nav.join("");
+    (root.querySelector(":scope > .facts") ?? root.querySelector(":scope > .panel-head"))?.after(bar);
+  }
+}
+
+body.addEventListener("click", (e) => {
+  const t = e.target as HTMLElement;
+  const btn = t.closest<HTMLButtonElement>(".fold-btn");
+  if (btn) {
+    const sec = btn.closest<HTMLElement>("section.fold")!;
+    const shut = btn.getAttribute("aria-expanded") === "true";
+    setFold(sec, shut);
+    foldChoice.set(btn.dataset.fold!, shut);
+    return;
+  }
+  const jump = t.closest<HTMLAnchorElement>(".sec-nav a[data-jump]");
+  if (jump) {
+    e.preventDefault();
+    const sec = body.querySelector<HTMLElement>(`#sec-${CSS.escape(jump.dataset.jump!)}`);
+    if (!sec) return;
+    setFold(sec, false);
+    sec.scrollIntoView({ block: "start", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    sec.querySelector<HTMLButtonElement>(".fold-btn")?.focus({ preventScroll: true });
+  }
+});

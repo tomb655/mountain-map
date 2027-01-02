@@ -13,16 +13,16 @@ import { fillQr } from "./qr";
 import { fillRouteMap } from "./routemap";
 import { renderClimbs, climbsPicture, type ClimbsView } from "./climbs";
 import { tripEntries, inTrip, toggleTrip, removeFromTrip, moveInTrip, clearTrip, setTrip, entriesFor, tripHash, renderTrip, type TripEntry } from "./trip";
-import { initList, setListData, refreshList, setActive, orderedPeaks, focusNearest, showNearest } from "./list";
+import { initList, setListData, refreshList, setActive, orderedPeaks, focusNearest, showNearest, hoverRow } from "./list";
 import { countryFor } from "./nearme";
-import { esc, normalise, distanceKm, miniPhoto, downloadFile, ruleText, readIndex } from "./util";
+import { esc, normalise, distanceKm, miniPhoto, downloadFile, ruleText, readIndex, searchRank } from "./util";
 import { forecastSection, loadForecast } from "./forecast";
 import { areaOf, AREA_ORDER } from "./continents";
 import { height, distance } from "./units";
 import { initI18n } from "./i18n";
 import "./side";
 import "./quick";
-import "./settings";
+import { fillHome, getHome } from "./settings";
 import { isClimbed, climbedEntry, setClimbed, setClimbedDate, climbedCount, climbedInCountry, climbedEntries, totalClimbed } from "./climbed";
 
 initI18n(); // before anything draws: swaps interface text when German, French or Italian is chosen
@@ -414,12 +414,27 @@ function markerFor(m: Mountain): L.Marker {
   diffOfMarker.set(marker, m.difficulty ?? "none");
   marker.bindTooltip(tooltipText(m), { direction: "top", offset: [0, -14] });
   marker.on("click", () => showPeak(m, { focus: true }));
+  marker.on("mouseover", () => hoverRow(m.id));
+  marker.on("mouseout", () => hoverRow(null));
   // Spoken name: the icon is re-created each time a cluster opens, so label it on every add.
   const mk = marker;
   mk.on("add", () => mk.getElement()?.setAttribute("aria-label", markerLabel(m)));
   markerPool.set(m.id, marker);
   return marker;
 }
+
+// A list row pointed at lights up its marker, or the cluster holding it.
+let hotEl: HTMLElement | null = null;
+document.addEventListener("mm:hover", (e) => {
+  hotEl?.classList.remove("hot");
+  hotEl = null;
+  const id = (e as CustomEvent<string | null>).detail;
+  const marker = id ? markerById.get(id) : undefined;
+  if (!marker || !cluster) return;
+  const shown = cluster.getVisibleParent(marker) as L.Marker | null;
+  hotEl = (shown?.getElement() as HTMLElement | undefined) ?? null;
+  hotEl?.classList.add("hot");
+});
 
 /** Show the markers that pass the filters: only the difference from what is on the map is added or removed. */
 function renderMarkers(list: Mountain[]) {
@@ -526,22 +541,53 @@ function updateResults() {
   results.innerHTML = "";
   activeIndex = -1;
   searchInput.removeAttribute("aria-activedescendant");
-  if (q.length < 2) {
+  const recent = !q ? recentPeaks() : [];
+  if (q.length < 2 && !recent.length) {
     showResults(false);
     return;
   }
-  const rank = (name: string) => (norm(name).startsWith(q) ? 0 : 1);
-  const countries: Hit[] = configs
-    .filter((c) => ` ${norm(c.name)}`.includes(` ${q}`))
-    .sort((a, b) => rank(a.name) - rank(b.name))
-    .slice(0, 3)
-    .map((c) => ({ kind: "country", iso: c.iso, name: c.name }));
-  const peaks: Hit[] = peakRows()
-    .filter((r) => norm(r.name).includes(q))
-    .sort((a, b) => rank(a.name) - rank(b.name) || b.heightM - a.heightM)
-    .slice(0, 12 - countries.length)
-    .map((row) => ({ kind: "peak", row }));
-  const hits = [...countries, ...peaks];
+  let hits: Hit[];
+  if (recent.length) {
+    hits = recent.map((row) => ({ kind: "peak", row }));
+  } else {
+    // Best matches first (see searchRank), then the highest.
+    const countries: Hit[] = configs
+      .map((c) => ({ c, r: searchRank(norm(c.name), q) }))
+      .filter((x) => x.r !== null && x.r < 4)
+      .sort((a, b) => a.r! - b.r!)
+      .slice(0, 3)
+      .map(({ c }) => ({ kind: "country", iso: c.iso, name: c.name }));
+    const scored: { row: IndexRow; r: number }[] = [];
+    for (const row of peakRows()) {
+      const r = searchRank(norm(row.name), q);
+      if (r !== null) scored.push({ row, r });
+    }
+    // Near-misses only when nothing matches properly.
+    const strong = scored.filter((x) => x.r < 4);
+    const peaks: Hit[] = (strong.length ? strong : scored)
+      .sort((a, b) => a.r - b.r || b.row.heightM - a.row.heightM)
+      .slice(0, 12 - countries.length)
+      .map(({ row }) => ({ kind: "peak", row }));
+    hits = [...countries, ...peaks];
+    if (!strong.length && peaks.length) {
+      const li = document.createElement("li");
+      li.className = "empty note";
+      li.textContent = "No exact match. Did you mean:";
+      results.appendChild(li);
+    }
+  }
+  if (recent.length) {
+    const li = document.createElement("li");
+    li.className = "recent-head";
+    li.setAttribute("role", "presentation");
+    li.innerHTML = `<span>Recent</span><button type="button" class="recent-clear">Clear</button>`;
+    li.querySelector("button")!.addEventListener("mousedown", (e) => {
+      e.preventDefault();
+      saveRecent([]);
+      updateResults();
+    });
+    results.appendChild(li);
+  }
   if (!hits.length) {
     results.innerHTML = `<li class="empty">No mountains or countries match “${esc(searchInput.value)}”</li>`;
   }
@@ -569,7 +615,7 @@ function updateResults() {
     });
     results.appendChild(li);
   });
-  if (!peakIndex) {
+  if (!peakIndex && !recent.length) {
     const opened = mountainsByIso.size;
     const li = document.createElement("li");
     li.className = "empty note";
@@ -591,12 +637,35 @@ async function selectHit(h: Hit) {
     return;
   }
   searchInput.value = h.row.name;
+  addRecent(h.row);
   const list = await loadMountains(h.row.iso);
   const m = list.find((x) => x.id === h.row.id);
   if (!m) return flashStatus(`Couldn't find ${h.row.name} in the ${configByIso.get(h.row.iso)?.name ?? ""} data.`);
   if (currentIso !== h.row.iso) await enterCountry(h.row.iso, null, { fit: false });
   focusPeak(m, { focus: true });
   syncUrl("push");
+}
+
+// The last few peaks picked from search, shown when the empty search box is focused.
+const RECENT_KEY = "mountain-map-recent-v1";
+function recentPeaks(): IndexRow[] {
+  try {
+    const v = JSON.parse(localStorage.getItem(RECENT_KEY) ?? "[]");
+    return Array.isArray(v) ? v.filter((r) => r && typeof r.id === "string" && typeof r.name === "string").slice(0, 5) : [];
+  } catch {
+    return [];
+  }
+}
+function saveRecent(rows: IndexRow[]) {
+  try {
+    localStorage.setItem(RECENT_KEY, JSON.stringify(rows));
+  } catch {
+    /* private mode */
+  }
+}
+function addRecent(r: IndexRow) {
+  const { id, name, region, iso, heightM, heightFt, difficulty, photo } = r;
+  saveRecent([{ id, name, region, iso, heightM, heightFt, difficulty, photo }, ...recentPeaks().filter((x) => x.id !== id)].slice(0, 5));
 }
 
 function showResults(on: boolean) {
@@ -1262,6 +1331,7 @@ function stepPeak(delta: number) {
 
 // The open peak's estimated route (Mountain.route.line), when the data has one.
 const routeLayer = L.layerGroup().addTo(map);
+routeLayer.on("layeradd", (e) => (e.layer as L.Path).bringToFront?.());
 let routeLine: L.Polyline | null = null;
 function drawRoute(m: Mountain | null) {
   routeLayer.clearLayers();
@@ -1274,6 +1344,46 @@ function drawRoute(m: Mountain | null) {
   routeLine.addTo(routeLayer);
   L.circleMarker(pts[0], { radius: 6, color: "#fff", weight: 2, fillColor: "#ea580c", fillOpacity: 1, interactive: false }).addTo(routeLayer);
 }
+// Zoomed right in, the routes of every peak in view show as fainter lines (the open peak's stays on
+// top). Split country data keeps lines in detail files: at most two missing files are fetched per move.
+const ROUTES_ZOOM = 13;
+const viewRoutes = L.layerGroup().addTo(map);
+let viewRoutesTimer = 0;
+function drawViewRoutes() {
+  viewRoutes.clearLayers();
+  if (!currentIso || map.getZoom() < ROUTES_ZOOM) return;
+  const bounds = map.getBounds().pad(0.1);
+  const inView = (mountainsByIso.get(currentIso) ?? []).filter((m) => passes(m) && bounds.contains([m.lat, m.lon])).slice(0, 60);
+  const missing = new Set<string>();
+  for (const m of inView) {
+    if (m === currentPeak) continue;
+    if (!hasDetails(m)) {
+      if (missing.size < 2 && !missing.has(String(m.detail))) {
+        missing.add(String(m.detail));
+        void ensureDetails(m).then(() => {
+          clearTimeout(viewRoutesTimer);
+          viewRoutesTimer = window.setTimeout(drawViewRoutes, 50);
+        }, () => {});
+      }
+      continue;
+    }
+    const line = m.route?.line;
+    if (!line || line.length < 2) continue;
+    const pts = line.map(([lat, lon]) => [lat, lon] as L.LatLngTuple);
+    L.polyline(pts, { color: "#fff", weight: 5, opacity: 0.7, interactive: false }).addTo(viewRoutes);
+    L.polyline(pts, { color: "#ea580c", weight: 2.5, opacity: 0.75, dashArray: "5 5", interactive: false, className: "view-route" }).addTo(viewRoutes);
+  }
+  routeLayer.eachLayer((l) => (l as L.Path).bringToFront?.());
+}
+map.on("moveend zoomend", () => {
+  clearTimeout(viewRoutesTimer);
+  viewRoutesTimer = window.setTimeout(drawViewRoutes, 150);
+});
+document.addEventListener("mm:change", () => {
+  clearTimeout(viewRoutesTimer);
+  viewRoutesTimer = window.setTimeout(drawViewRoutes, 150);
+});
+
 document.getElementById("panel-body")!.addEventListener("click", (e) => {
   if (routeLine && (e.target as HTMLElement).closest("button[data-route-fit]")) map.fitBounds(routeLine.getBounds(), { ...viewPadding(), maxZoom: 15 });
 });
@@ -1385,7 +1495,10 @@ async function applyRoute(r: Route) {
 }
 window.addEventListener("popstate", () => void applyRoute(parseHash()));
 
-searchInput.addEventListener("focus", () => void ensureSearchIndex().then(updateResults));
+searchInput.addEventListener("focus", () => {
+  updateResults(); // recent peaks straight away
+  void ensureSearchIndex().then(updateResults);
+});
 searchInput.addEventListener("input", updateResults);
 searchInput.addEventListener("blur", () => setTimeout(() => showResults(false), 100));
 searchInput.addEventListener("keydown", (e) => {
@@ -1620,10 +1733,16 @@ if (new URLSearchParams(location.search).has("review"))
 
 (window as unknown as { mountainMap: unknown }).mountainMap = { map, enterCountry, backToWorld, markerById, configByIso };
 
+fillHome(configs.filter((c) => hasData(c.iso)));
 adoptPathRoute(); // opened from a peak or country page (/p/<id>/, /c/<ISO>/)
 updateTitle();
 void loadCountries().then(() => {
   const first = parseHash();
+  const homeIso = getHome();
+  if (!location.hash && homeIso && configByIso.has(homeIso) && hasData(homeIso)) {
+    void enterCountry(homeIso).then(() => syncUrl("replace"));
+    return;
+  }
   if (!first.iso || first.iso === "TRIP" || first.iso === "CLIMBS") worldView(false);
   if (location.hash) void applyRoute(first);
 });

@@ -2,7 +2,7 @@
 // ("#/trip?p=id1,id2"). Name, height and country are stored with each id so the card can be drawn
 // before every country's data has loaded.
 import type { Mountain } from "./types";
-import { DIFFICULTY_NAME } from "./icons";
+import { DIFFICULTY_NAME, GEAR_NAME } from "./icons";
 import { esc, distanceKm, maxHoursOf } from "./util";
 import { height, distance, climb } from "./units";
 
@@ -104,6 +104,28 @@ function summary(view: TripView): string {
   return `<p class="trip-sum">${bits.join(", ")}.</p>`;
 }
 
+/** The trip's peaks side by side: one column each, scrolling sideways when there are many. */
+export function compareHtml(peaks: (Mountain | TripEntry)[]): string {
+  const full = peaks.filter(isFull);
+  if (full.length < 2) return "";
+  const dash = `<span aria-label="not known">–</span>`;
+  const row = (label: string, cell: (m: Mountain) => string | null | undefined) =>
+    `<tr><th scope="row">${label}</th>${full.map((m) => `<td>${cell(m) || dash}</td>`).join("")}</tr>`;
+  return (
+    `<details class="trip-compare"><summary>Compare side by side</summary><div class="cmp-scroll" tabindex="0" role="region" aria-label="Comparison table">` +
+    `<table><thead><tr><td></td>${full.map((m) => `<th scope="col">${esc(m.name)}</th>`).join("")}</tr></thead><tbody>` +
+    row("Height", (m) => height(m.heightM, m.heightFt)) +
+    row("Prominence", (m) => (m.prominenceM != null ? climb(m.prominenceM) : null)) +
+    row("Difficulty", (m) => (m.difficulty ? DIFFICULTY_NAME[m.difficulty] : null)) +
+    row("Time", (m) => esc(hoursText(m.normalRoute?.typicalHours))) +
+    row("Climb", (m) => (typeof m.normalRoute?.ascentM === "number" ? climb(m.normalRoute.ascentM) : null)) +
+    row("Distance", (m) => (typeof m.normalRoute?.distanceKm === "number" ? distance(m.normalRoute.distanceKm) : null)) +
+    row("Best months", (m) => esc(m.bestMonths?.join(", "))) +
+    row("Specialist gear", (m) => (m.contentSource === "none" ? null : m.gearNeeded?.length ? esc(m.gearNeeded.map((g) => GEAR_NAME[g]).join(", ")) : "None")) +
+    `</tbody></table></div></details>`
+  );
+}
+
 export function renderTrip(el: HTMLElement, view: TripView) {
   const { peaks } = view;
   const title = document.getElementById("trip-title");
@@ -140,6 +162,7 @@ export function renderTrip(el: HTMLElement, view: TripView) {
     (peaks.length
       ? summary(view) +
         `<ol class="trip-list" aria-label="Peaks in order">${rows.join("")}</ol>` +
+        compareHtml(peaks) +
         `<div class="trip-actions">` +
         `<button type="button" data-trip="show">Show on map</button>` +
         `<button type="button" data-trip="copy">Copy trip link</button>` +
