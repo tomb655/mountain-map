@@ -1023,9 +1023,9 @@ body.in-country .country-tip { display: none; }
   #panel .fold-body[hidden] { display: block !important; }
   #panel .fold-btn::after { display: none; }
 }
-#search-results li.recent-head { justify-content: space-between; cursor: default; padding: 6px 12px 2px; font-size: 12px; font-weight: 700; color: var(--ink-2); }
+#search-results li.recent-head { cursor: default; padding: 6px 12px 2px; font-size: 12px; font-weight: 700; color: var(--ink-2); }
 #search-results li.recent-head:hover { background: none; }
-#search-results .recent-clear { border: 0; background: none; color: var(--link); font: inherit; font-weight: 700; cursor: pointer; padding: 4px 0; }
+#search-results li.recent-clear { color: var(--link); font-weight: 700; font-size: 13px; border-top: 1px solid var(--line); }
 /* A peak pointed at in the list grows on the map (or its cluster gets a ring), and the other way round. */
 .peak-icon.hot { z-index: 10000 !important; }
 .peak-icon.hot svg { transform: scale(1.6); }
@@ -1065,3 +1065,42 @@ body.in-country .country-tip { display: none; }
   #side #panel { height: min(72vh, calc(100vh - var(--toolbar-h, 90px) - 14px)); }
   #side #list { height: min(55vh, calc(100vh - var(--toolbar-h, 90px) - 14px)); }
 }
+/* Notes on a climbed peak */
+.peak-tools { flex-wrap: wrap; }
+.climb-notes { flex-basis: 100%; margin: 2px 0 0; border: 1px solid var(--line); border-radius: 10px; padding: 0 12px; }
+.climb-notes summary { min-height: 38px; display: flex; align-items: center; font-weight: 700; font-size: 14px; cursor: pointer; }
+.climb-notes label { display: grid; gap: 3px; margin: 0 0 8px; font-size: 13px; font-weight: 700; color: var(--ink-2); }
+.climb-notes input, .climb-notes textarea { width: 100%; padding: 7px 9px; border: 1px solid var(--ctl-line); border-radius: 7px; font: inherit; font-size: 14px; font-weight: 400; color: var(--ink); background: var(--control); }
+.climb-notes textarea { resize: vertical; min-height: 64px; }
+.climb-notes .hint { margin: 0 0 10px; font-size: 12px; color: var(--ink-2); }
+/* The diary in Your climbs */
+.climbs-diary .diary-note { display: block; margin-top: 3px; font-size: 13px; color: var(--ink-2); white-space: pre-line; }
+@media print { .climb-notes { display: none; } }
+/* Progress through the country's list, in the country card */
+#status .progress { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+#status .progress progress { width: 90px; height: 8px; accent-color: var(--good); }
+#status #show-left { padding: 3px 9px; border: 1px solid var(--ctl-line); border-radius: 999px; background: var(--panel); color: var(--ink); font: inherit; font-size: 12px; font-weight: 700; cursor: pointer; }
+#status .all-done { font-weight: 700; }
+/* Trip rows: a grip to drag, the planned day and its summit forecast */
+.trip-main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.trip-main .trip-open { flex: none; }
+.trip-when { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.trip-when:empty { display: none; }
+.trip-day input { padding: 2px 6px; border: 1px solid var(--ctl-line); border-radius: 6px; font: inherit; font-size: 12px; color: var(--ink); background: var(--control); }
+span.trip-day { font-size: 12px; font-weight: 700; color: var(--ink-2); }
+.trip-wx { padding: 1px 8px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+.trip-wx.good { background: var(--good-bg); color: var(--good); border: 1px solid var(--good-line); }
+.trip-wx.poor { background: var(--warn-bg); color: var(--warn-fg); border: 1px solid var(--warn-line); }
+.trip-grip { flex: none; padding: 6px 2px; color: var(--ink-3); font-size: 14px; letter-spacing: -3px; cursor: grab; touch-action: none; user-select: none; }
+.trip-list li.dragging { opacity: .5; }
+.trip-list li.drop-above { box-shadow: inset 0 3px 0 var(--link); }
+.trip-list li.drop-below { box-shadow: inset 0 -3px 0 var(--link); }
+@media print { .trip-grip { display: none; } .trip-day input { border: 0; padding: 0; } }
+.height-pop .leaflet-popup-content { margin: 10px 30px 10px 14px; font-size: 14px; }
+/* Offline */
+.offline-note { margin: 0 16px 8px; padding: 6px 10px; border-radius: 8px; background: var(--warn-bg); color: var(--warn-fg); border: 1px solid var(--warn-line); font-size: 13px; font-weight: 700; }
+.offline-note[hidden] { display: none; }
+.offline-note span { margin-right: 4px; }
+#countries-list button.unsaved .cn::after { content: " · not saved"; font-weight: 400; color: var(--ink-2); }
+#countries-list .saved-tag { margin-left: 6px; padding: 0 6px; border-radius: 999px; background: var(--good-bg); color: var(--good); border: 1px solid var(--good-line); font-size: 11px; font-weight: 700; }
+@media (max-width: 720px) { .offline-note { position: fixed; z-index: 1500; left: 8px; right: 8px; bottom: 8px; margin: 0; text-align: center; } }
