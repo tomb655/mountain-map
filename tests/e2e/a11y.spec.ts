@@ -23,7 +23,7 @@ test("world view: landmarks, headings and country buttons read cleanly", async (
 test("country view: back button, list rows and filter options have clear names", async ({ page }) => {
   await page.goto("/#/CH");
   await expect(page.getByRole("button", { name: "Back to world" })).toBeVisible();
-  await page.getByRole("button", { name: "List" }).click();
+  await page.getByRole("button", { name: "List", exact: true }).click();
   await expect(page.getByRole("list", { name: "Peaks" })).toBeVisible();
   await expect(page.getByRole("button", { name: spoken("Dufourspitze, Pennine Alps, 4,634 m, Technical") })).toBeVisible();
   await page.getByRole("button", { name: /^Filters/ }).click();

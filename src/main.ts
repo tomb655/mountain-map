@@ -20,6 +20,8 @@ import { forecastSection, loadForecast } from "./forecast";
 import { areaOf, AREA_ORDER } from "./continents";
 import { height, distance } from "./units";
 import { initI18n } from "./i18n";
+import "./side";
+import "./quick";
 import { isClimbed, climbedEntry, setClimbed, setClimbedDate, climbedCount, climbedInCountry, climbedEntries, totalClimbed } from "./climbed";
 
 initI18n(); // before anything draws: swaps interface text when German, French or Italian is chosen
@@ -94,6 +96,37 @@ const BaseToggle = L.Control.extend({
   },
 });
 new BaseToggle({ position: "bottomleft" }).addTo(map);
+
+// Light and dark: the saved choice, else the device's (index.html sets it before the page draws).
+const THEME_KEY = "mountain-map-theme-v1";
+const ThemeToggle = L.Control.extend({
+  onAdd() {
+    const b = L.DomUtil.create("button", "theme-toggle") as HTMLButtonElement;
+    b.type = "button";
+    b.id = "theme-toggle";
+    const label = () => {
+      const dark = document.documentElement.dataset.theme === "dark";
+      b.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode");
+      b.title = dark ? "Light mode" : "Dark mode";
+      b.setAttribute("aria-pressed", String(dark));
+    };
+    label();
+    L.DomEvent.disableClickPropagation(b);
+    b.addEventListener("click", () => {
+      const dark = document.documentElement.dataset.theme !== "dark";
+      document.documentElement.dataset.theme = dark ? "dark" : "light";
+      try {
+        localStorage.setItem(THEME_KEY, dark ? "dark" : "light");
+      } catch {
+        /* private mode */
+      }
+      document.querySelector('meta[name="theme-color"]')?.setAttribute("content", dark ? "#151f29" : "#1c2733");
+      label();
+    });
+    return b;
+  },
+});
+new ThemeToggle({ position: "bottomleft" }).addTo(map);
 document.body.classList.toggle("satellite", satellite);
 
 // ---------- State ----------
@@ -618,21 +651,20 @@ function placeBaseToggle() {
 
 /** Space taken by the toolbar, list and panel, so fits and flights land in the part of the map you can see. */
 function viewPadding(): { paddingTopLeft: L.PointTuple; paddingBottomRight: L.PointTuple } {
-  let top = (document.getElementById("toolbar")?.offsetHeight ?? 0) + 24;
   // offsetWidth, not .hidden: on tablets CSS hides the list while a peak is open.
   const listOpen = listEl.offsetWidth > 0 && currentIso !== null;
-  const tripW = document.getElementById("trip")?.offsetWidth ?? 0;
   const panelOpen = panelEl.classList.contains("open");
   if (isPhone()) {
-    top += statusEl.offsetHeight + 8;
+    const top = (document.getElementById("toolbar")?.offsetHeight ?? 0) + 24 + statusEl.offsetHeight + 8;
     const tripH = document.getElementById("trip")?.offsetHeight ?? 0;
     const sheet = Math.max(panelOpen ? panelEl.offsetHeight : 0, listOpen ? listEl.offsetHeight : 0, tripH);
     return { paddingTopLeft: [16, top], paddingBottomRight: [16, (sheet || 40) + 16] };
   }
-  return {
-    paddingTopLeft: [(listOpen ? listEl.offsetWidth + 12 : tripW ? tripW + 12 : 0) + 24, top],
-    paddingBottomRight: [(panelOpen ? panelEl.offsetWidth : 0) + 24, 48],
-  };
+  // Desktop: the sidebar sits beside the map, not over it; the quick filters are along the top and
+  // the controls and country card along the bottom.
+  const quick = document.getElementById("quick");
+  const top = (quick && !quick.hidden ? quick.offsetHeight + 12 : 0) + 24;
+  return { paddingTopLeft: [24, top], paddingBottomRight: [24, statusEl.offsetHeight + 40] };
 }
 
 function flyToVisible(target: L.LatLng, zoom: number) {
@@ -1489,7 +1521,7 @@ function renderStatus() {
     `<span class="mix">${counts
       .map(([d, c]) => {
         const name = d === "none" ? "not rated" : DIFFICULTY_NAME[d].toLowerCase();
-        return `<span title="${n(c)} ${name}"><span class="swatch ${d}" aria-hidden="true"></span>${n(c)}<span class="sr-only"> ${name},</span></span>`;
+        return `<span title="${n(c)} ${name}"><span class="swatch ${d}" aria-hidden="true"></span>${n(c)}<span class="mix-name"> ${name}</span><span class="sr-only">,</span></span>`;
       })
       .join("")}</span>` +
     (climbedCount(all) ? `<span class="progress" title="Peaks you've climbed in ${esc(cfg.name)}">✓ ${n(climbedCount(all))} of ${n(all.length)} climbed</span>` : "") +

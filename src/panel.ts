@@ -6,6 +6,7 @@ import { getUnits, setUnits, heightBoth, distance, climb } from "./units";
 import { makeSheet } from "./sheet";
 import { profileHtml } from "./profile";
 import { routeMapHtml, fillRouteMap } from "./routemap";
+import { syncSide } from "./side";
 
 const panel = document.getElementById("panel") as HTMLElement;
 const body = document.getElementById("panel-body") as HTMLElement;
@@ -38,6 +39,31 @@ const sheet = makeSheet(panel, document.getElementById("panel-grip") as HTMLButt
 nav.addEventListener("click", (e) => {
   const b = (e.target as HTMLElement).closest<HTMLButtonElement>("button[data-step]");
   if (b && !b.disabled) handlers.onStep(Number(b.dataset.step));
+});
+
+// The "More" menu: links and tools that don't need to be one tap away.
+function setMore(open: boolean, focus = false) {
+  const btn = body.querySelector<HTMLButtonElement>(".more-btn");
+  const menu = body.querySelector<HTMLElement>(".more-menu");
+  if (!btn || !menu) return;
+  btn.setAttribute("aria-expanded", String(open));
+  menu.hidden = !open;
+  if (open && focus) menu.querySelector<HTMLElement>("a, button")?.focus();
+}
+document.addEventListener("click", (e) => {
+  const t = e.target as HTMLElement;
+  if (t.closest(".more-btn")) {
+    const open = t.closest(".more-btn")!.getAttribute("aria-expanded") !== "true";
+    setMore(open, open && (e as MouseEvent).detail === 0); // keyboard: focus the first item
+  } else if (!t.closest(".more-menu")) setMore(false);
+});
+body.addEventListener("keydown", (e) => {
+  if (e.key !== "Escape") return;
+  const menu = body.querySelector<HTMLElement>(".more-menu");
+  if (!menu || menu.hidden) return;
+  e.stopPropagation();
+  setMore(false);
+  body.querySelector<HTMLElement>(".more-btn")?.focus();
 });
 
 // Quick actions: copy buttons and the units toggle.
@@ -192,18 +218,23 @@ export function openPanel(m: Mountain, ctx: PanelContext, opts: { focus?: boolea
       <h2 id="panel-title" tabindex="-1">${esc(m.name)}</h2>
       <p class="sub">${esc(m.region)}</p>
       <div class="badges">${diffBadge}${source}</div>
-      ${ctx.headerExtra ?? ""}
     </header>
 
     <div class="actions" role="group" aria-label="Links and tools">
       ${forecast ? a(forecast.url, "Mountain forecast", " primary") : ""}
-      ${wiki ? a(wiki.url, /search/i.test(wiki.label) ? "Search Wikipedia" : "Wikipedia") : ""}
-      ${a(osm, "OpenStreetMap")}
-      ${a(gmaps, "Google Maps")}
-      <button type="button" class="act" data-copy="${esc(coords)}" title="Copy ${esc(coords)}">Copy coordinates</button>
-      <button type="button" class="act" data-copy="${esc(ctx.shareUrl)}" data-share="1">Copy link</button>
-      <button type="button" class="act" data-print="1">Print route card</button>
-      <button type="button" class="act" data-gpx="1" title="For GPS watches and map apps">Download GPX</button>
+      ${ctx.headerExtra ?? ""}
+      <div class="more">
+        <button type="button" class="act more-btn" aria-expanded="false" aria-controls="more-menu" title="More links and tools"><span aria-hidden="true">⋯ </span>More</button>
+        <div class="more-menu" id="more-menu" hidden>
+          ${wiki ? a(wiki.url, /search/i.test(wiki.label) ? "Search Wikipedia" : "Wikipedia") : ""}
+          ${a(osm, "OpenStreetMap")}
+          ${a(gmaps, "Google Maps")}
+          <button type="button" class="act" data-copy="${esc(coords)}" title="Copy ${esc(coords)}">Copy coordinates</button>
+          <button type="button" class="act" data-copy="${esc(ctx.shareUrl)}" data-share="1">Copy link</button>
+          <button type="button" class="act" data-print="1">Print route card</button>
+          <button type="button" class="act" data-gpx="1" title="For GPS watches and map apps">Download GPX</button>
+        </div>
+      </div>
     </div>
     ${photoHtml(m)}
     <p class="print-only print-link"><span class="print-qr" data-qr="${esc(ctx.shareUrl)}" role="img" aria-label="QR code for this page"></span>Online: ${esc(ctx.shareUrl)}<br>Printed ${esc(new Date().toLocaleDateString(undefined, { day: "numeric", month: "long", year: "numeric" }))} from Mountain Map. Check conditions and a mountain forecast before you go.</p>
@@ -289,6 +320,7 @@ export function openPanel(m: Mountain, ctx: PanelContext, opts: { focus?: boolea
   document.body.classList.add("panel-open");
   panel.setAttribute("aria-hidden", "false");
   panel.inert = false;
+  syncSide("peak");
   if (!opts.keepScroll) body.scrollTop = 0;
   if (opts.focus) {
     if (!wasOpen && !panel.contains(document.activeElement)) lastFocus = document.activeElement as HTMLElement | null;
@@ -302,6 +334,7 @@ export function closePanel() {
   document.body.classList.remove("panel-open");
   panel.setAttribute("aria-hidden", "true");
   panel.inert = true;
+  syncSide();
   // Give focus back to where it was (e.g. the list row) rather than losing it with the panel.
   if (hadFocus) {
     // A list row may have been re-rendered since; find its replacement by peak id.
