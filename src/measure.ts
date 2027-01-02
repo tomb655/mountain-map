@@ -1,4 +1,4 @@
-// Measure a distance: a ruler button by the map controls (or M). While it's on, each click on the map
+// Measure a distance: the ruler button by the map controls (or M; see measure-button.ts). While it's on, each click on the map
 // adds a point; a card shows the distance, and the climb up and down along the line from Open-Meteo's
 // free elevation service (up to 100 heights along it, one request). Esc or Done ends it.
 import L from "leaflet";
@@ -7,27 +7,14 @@ import { height, distance } from "./units";
 
 const SAMPLES = 100;
 
-export function initMeasure(map: L.Map, announce: (text: string) => void) {
+/** Loaded on the first press of the ruler (see measure-button.ts); returns the on/off switch. */
+export function createMeasure(map: L.Map, announce: (text: string) => void): () => void {
   const points: L.LatLng[] = [];
   const layer = L.layerGroup();
   let on = false;
   let ask = 0;
   let heights: { key: string; up: number; down: number } | null = null;
 
-  const Ruler = L.Control.extend({
-    onAdd() {
-      const b = L.DomUtil.create("button", "measure-toggle") as HTMLButtonElement;
-      b.type = "button";
-      b.id = "measure-toggle";
-      b.setAttribute("aria-label", "Measure a distance");
-      b.title = "Measure a distance (M)";
-      b.setAttribute("aria-pressed", "false");
-      L.DomEvent.disableClickPropagation(b);
-      b.addEventListener("click", () => (on ? stop() : start()));
-      return b;
-    },
-  });
-  new Ruler({ position: "bottomleft" }).addTo(map);
   const button = () => document.getElementById("measure-toggle")!;
 
   const card = document.createElement("div");
@@ -84,10 +71,6 @@ export function initMeasure(map: L.Map, announce: (text: string) => void) {
       e.stopImmediatePropagation();
       stop();
       button().focus();
-    } else if (e.key.toLowerCase() === "m" && !e.defaultPrevented) {
-      e.preventDefault();
-      if (on) stop();
-      else start();
     }
   }, true);
 
@@ -152,4 +135,5 @@ export function initMeasure(map: L.Map, announce: (text: string) => void) {
     }
     return points[0];
   }
+  return () => (on ? stop() : start());
 }

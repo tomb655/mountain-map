@@ -240,3 +240,16 @@ Chosen from the mockups (Clean slate, sidebar, version A · Tabs).
 - `main.ts` split: search is in `search.ts`, the height popup in `heighthere.ts`, trip dragging in `trip.ts`.
 - Accessibility: recent peaks' Clear is now an option the arrow keys reach, the height and drag results are announced, and a test checks the new controls for names.
 - No new data fields needed.
+
+## Thirteenth batch
+- The "Filters cleared" note stays until you next click or press a key (at least 2 s, at most 30 s), so a slow device can't hide it before it's seen. This also fixes a test that sometimes failed on GitHub.
+- Phones:
+  - Long-press shows the height, using our own detector, and the finger lifting no longer closes the popup.
+  - The trip drag grip is finger-sized.
+  - The sheets leave room for the offline bar.
+- Translations for text with numbers in it: list progress, the trip total (now one span per piece), the height popup (translated in code, since the translator skips the map), and screen-reader announcements.
+- Trips suggest the best day in the coming week for each peak, with Use it to set it.
+- Measure a distance: the ruler button or M, with the climb up and down from up to 100 heights along the line.
+- Settings → Backup: download everything in one file and restore it on another device. A reminder appears after 5 changes, and "Not now" waits another 15.
+- `markers.ts` and `routes.ts` split out of `main.ts`. The trip card, Your climbs and the measuring tool load when first used. The first download went from 99.2 KB to 95.4 KB compressed.
+- Request for the data build, not done: the app bundles `data/countries.json` whole (9 KB compressed), and about half of it is fields the site never reads (`sourceOptions`, `notes`, `source`, `borderToleranceKm`). A slim copy for the front end, or a Vite config to strip them (it would need a root `vite.config.ts`), would save about 4 KB.

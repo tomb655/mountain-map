@@ -10,8 +10,8 @@ import { openPanel, closePanel, setPanelHandlers } from "./panel";
 import { parseHash, buildHash, shareUrlFor, adoptPathRoute, type Route } from "./router";
 import { fillQr } from "./qr";
 import { fillRouteMap } from "./routemap";
-import { renderClimbs, climbsPicture, type ClimbsView } from "./climbs";
-import { tripEntries, inTrip, toggleTrip, removeFromTrip, moveInTrip, setTripDay, initTripDrag, clearTrip, setTrip, entriesFor, tripHash, renderTrip, type TripEntry } from "./trip";
+import type { ClimbsView } from "./climbs";
+import { tripEntries, inTrip, toggleTrip, removeFromTrip, moveInTrip, setTripDay, initTripDrag, clearTrip, setTrip, entriesFor, tripHash, type TripEntry } from "./trip";
 import { weatherGood, loadWeather, bestDay } from "./weather";
 import { initList, setListData, refreshList, setActive, orderedPeaks, focusNearest, showNearest } from "./list";
 import { countryFor } from "./nearme";
@@ -25,7 +25,7 @@ import "./quick";
 import { fillHome, getHome } from "./settings";
 import { initSearch, searchInput } from "./search";
 import { initHeightHere } from "./heighthere";
-import { initMeasure } from "./measure";
+import { initMeasure } from "./measure-button";
 import "./backup";
 import { initRoutes, drawRoute, routeLine } from "./routes";
 import { initMarkers, ensureCluster, clusterLayer, syncMarkers, zoomToShowMarker, redrawClimbedIcons, markerById, DIFF_KEYS } from "./markers";
@@ -740,6 +740,9 @@ async function drawTrip() {
     weather: weatherGood,
     best: bestDay,
   };
+  // The card's drawing code loads the first time the trip opens.
+  const { renderTrip } = await import("./trip-view");
+  if (token !== tripRender) return;
   renderTrip(tripBody, { ...view, peaks: quick });
   const peaks = await resolveTrip(list);
   if (token !== tripRender) return;
@@ -977,6 +980,9 @@ async function drawClimbs() {
   document.getElementById("climbs-link")!.hidden = totalClimbed() === 0;
   if (!climbsOpen()) return;
   const token = ++climbsRender;
+  // Your climbs' drawing code loads the first time it opens.
+  const { renderClimbs } = await import("./climbs");
+  if (token !== climbsRender) return;
   renderClimbs(climbsBody, climbsView());
   // The map shows every climbed peak, loading the countries they're in.
   const isos = [...new Set(climbedEntries().map((e) => e.iso))].filter(hasData);
@@ -1032,6 +1038,7 @@ climbsBody.addEventListener("click", async (e) => {
   if (act?.dataset.climbs === "show" && climbsPeaks.length) {
     map.fitBounds(L.latLngBounds(climbsPeaks.map((m) => [m.lat, m.lon] as L.LatLngTuple)), { ...viewPadding(), maxZoom: 11 });
   } else if (act?.dataset.climbs === "picture") {
+    const { climbsPicture } = await import("./climbs");
     const blob = await climbsPicture(climbsView(), `${location.origin}${import.meta.env.BASE_URL}`);
     const file = new File([blob], "my-climbs.png", { type: "image/png" });
     try {
