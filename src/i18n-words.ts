@@ -243,6 +243,9 @@ export const WORDS: [string, string, string, string][] = [
   ["Switch to light mode", "Helles Design einschalten", "Passer en mode clair", "Passa alla modalità chiara"],
   ["Dark mode", "Dunkles Design", "Mode sombre", "Modalità scura"],
   ["Light mode", "Helles Design", "Mode clair", "Modalità chiara"],
+  ["Map credits", "Kartenquellen", "Sources de la carte", "Fonti della mappa"],
+  ["Dark mode is on (D)", "Dunkles Design ist an (D)", "Mode sombre activé (D)", "Modalità scura attiva (D)"],
+  ["Dark mode (D)", "Dunkles Design (D)", "Mode sombre (D)", "Modalità scura (D)"],
 ];
 
 /** Sentences with numbers or names in them. */

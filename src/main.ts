@@ -106,8 +106,9 @@ const ThemeToggle = L.Control.extend({
     b.id = "theme-toggle";
     const label = () => {
       const dark = document.documentElement.dataset.theme === "dark";
-      b.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode");
-      b.title = dark ? "Light mode" : "Dark mode";
+      // A toggle keeps one name; its pressed state says whether dark is on.
+      b.setAttribute("aria-label", "Dark mode");
+      b.title = dark ? "Dark mode is on (D)" : "Dark mode (D)";
       b.setAttribute("aria-pressed", String(dark));
     };
     label();
@@ -127,6 +128,27 @@ const ThemeToggle = L.Control.extend({
   },
 });
 new ThemeToggle({ position: "bottomleft" }).addTo(map);
+
+// Tablets: the map credits fold behind a small button, so they don't run under the country card.
+const CreditsToggle = L.Control.extend({
+  onAdd() {
+    const b = L.DomUtil.create("button", "credits-toggle") as HTMLButtonElement;
+    b.type = "button";
+    b.id = "credits-toggle";
+    b.setAttribute("aria-expanded", "false");
+    b.setAttribute("aria-controls", "map-credits");
+    b.innerHTML = `<span aria-hidden="true">ⓘ </span>Map credits`;
+    L.DomEvent.disableClickPropagation(b);
+    b.addEventListener("click", () => {
+      const open = !document.body.classList.contains("credits-open");
+      document.body.classList.toggle("credits-open", open);
+      b.setAttribute("aria-expanded", String(open));
+    });
+    return b;
+  },
+});
+new CreditsToggle({ position: "bottomright" }).addTo(map);
+map.attributionControl.getContainer()!.id = "map-credits";
 document.body.classList.toggle("satellite", satellite);
 
 // ---------- State ----------
@@ -608,8 +630,11 @@ function placeBaseToggle() {
   const b = document.getElementById("base-toggle");
   if (!b) return;
   if (!isPhone()) {
-    b.style.top = "";
-    b.style.visibility = "";
+    for (const el of [b, document.getElementById("theme-toggle")]) {
+      if (!el) continue;
+      el.style.top = "";
+      el.style.visibility = "";
+    }
     return;
   }
   const bottomOf = (el: Element | null) => (el && (el as HTMLElement).offsetWidth ? el.getBoundingClientRect().bottom : 0);
@@ -626,6 +651,12 @@ function placeBaseToggle() {
   }
   b.style.top = `${Math.round(top)}px`;
   b.style.visibility = floor - top >= 52 ? "" : "hidden";
+  // The light/dark switch goes just below it, when there is room for both.
+  const t = document.getElementById("theme-toggle");
+  if (t) {
+    t.style.top = `${Math.round(top + 52)}px`;
+    t.style.visibility = floor - top >= 104 ? "" : "hidden";
+  }
 }
 {
   let queued = false;

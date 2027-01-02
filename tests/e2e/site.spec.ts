@@ -539,3 +539,79 @@ test("@phone the satellite switch sits where the map shows, and the checking bar
   await page.locator("#panel-close").click();
   await expect(page.locator("body > #review")).toBeVisible();
 });
+
+test("keyboard shortcuts switch the sidebar tabs, dark mode and search; the Filters tab is remembered", async ({ page }) => {
+  await page.goto("/#/SI");
+  await expect(page.locator("#status")).toContainText("Slovenia");
+  await page.locator("#map").click({ position: { x: 5, y: 300 } }); // somewhere that isn't a text box
+  await page.keyboard.press("f");
+  await expect(page.locator("#side")).toHaveAttribute("data-tab", "filters");
+  await expect(page.locator("#filters input").first()).toBeFocused();
+  await page.locator("#map").click({ position: { x: 5, y: 300 } });
+  await page.keyboard.press("l");
+  await expect(page.locator("#side")).toHaveAttribute("data-tab", "list");
+  await page.locator("#list-items button").first().click();
+  await expect(page.locator("#side")).toHaveAttribute("data-tab", "peak");
+  await page.keyboard.press("l");
+  await expect(page.locator("#side")).toHaveAttribute("data-tab", "list");
+  // (Inside the list, letters jump to peaks by name, so step out of it first.)
+  await page.locator("#map").click({ position: { x: 5, y: 300 } });
+  await page.keyboard.press("p");
+  await expect(page.locator("#side")).toHaveAttribute("data-tab", "peak");
+  await expect(page.locator("#panel-title")).toBeFocused();
+  const before = await page.locator("html").getAttribute("data-theme");
+  await page.keyboard.press("d");
+  await expect(page.locator("html")).not.toHaveAttribute("data-theme", before!);
+  await expect(page.locator("#theme-toggle")).toHaveAttribute("aria-pressed", before === "dark" ? "false" : "true");
+  await page.keyboard.press("/");
+  await expect(page.locator("#search")).toBeFocused();
+  // Filters was the last tab used before the peak: it comes back after a reload.
+  await page.goto("/#/SI");
+  await page.locator("#filters-btn").click();
+  await page.reload();
+  await expect(page.locator("#side")).toHaveAttribute("data-tab", "filters");
+});
+
+test("quick filters over the map change the same filters as the Filters tab", async ({ page }) => {
+  await page.goto("/#/SI");
+  await expect(page.locator("#status")).toContainText("71 peaks");
+  await page.locator('.qchip[data-key="hours"]').click();
+  await page.getByRole("menuitemradio", { name: "Up to 5 hours" }).click();
+  await expect(page).toHaveURL(/hours=5/);
+  await expect(page.locator('.qchip[data-key="hours"]')).toHaveText("Up to 5 hours");
+  await expect(page.locator("#f-hours")).toHaveValue("5");
+  await page.locator('.qchip[data-key="grades"]').click();
+  await page.getByRole("menuitemcheckbox", { name: /Easy/ }).click();
+  await expect(page.locator("#f-difficulty [data-diff=easy]")).not.toBeChecked();
+  await page.keyboard.press("Escape");
+  await expect(page.locator('.qchip[data-key="grades"]')).toHaveText("4 grades");
+  await expect(page.locator("#filters-btn .count")).toHaveText("2");
+});
+
+test("tablets: the map credits fold behind a button", async ({ page }) => {
+  await page.setViewportSize({ width: 1000, height: 760 });
+  await page.goto("/#/SI");
+  const credits = page.locator(".leaflet-control-attribution");
+  await expect(page.getByRole("button", { name: "Map credits" })).toBeVisible();
+  await expect(credits).toBeHidden();
+  await page.getByRole("button", { name: "Map credits" }).click();
+  await expect(credits).toBeVisible();
+  await expect(credits).toContainText("OpenStreetMap");
+});
+
+test("@phone quick filters sit in the top bar, the sheets have List and Peak tabs, and dark mode has a button", async ({ page }) => {
+  await page.goto("/#/GB/GB-278");
+  await expect(page.locator("#panel-title")).toHaveText(/Ben Nevis/);
+  await expect(page.locator("#toolbar #quick")).toBeVisible();
+  await page.locator("#panel .sheet-tabs").getByRole("button", { name: "List" }).click();
+  await expect(page.locator("#list")).toBeVisible();
+  await expect(page.locator("#panel")).toBeHidden();
+  await page.locator("#list .sheet-tabs").getByRole("button", { name: /Ben Nevis/ }).click();
+  await expect(page.locator("#panel")).toBeVisible();
+  await page.locator("#panel-close").click();
+  await page.locator("#list-close").click();
+  await expect(page.locator("#theme-toggle")).toBeVisible();
+  await page.locator('.qchip[data-key="hours"]').click();
+  await page.getByRole("menuitemradio", { name: "Up to 7 hours" }).click();
+  await expect(page).toHaveURL(/hours=7/);
+});

@@ -57,6 +57,12 @@ document.addEventListener("click", (e) => {
     setMore(open, open && (e as MouseEvent).detail === 0); // keyboard: focus the first item
   } else if (!t.closest(".more-menu")) setMore(false);
 });
+// Tabbing out of the More menu closes it.
+body.addEventListener("focusout", (e) => {
+  const to = e.relatedTarget as Node | null;
+  const more = body.querySelector(".more");
+  if (more && to && !more.contains(to) && body.querySelector(".more-menu:not([hidden])")) setMore(false);
+});
 body.addEventListener("keydown", (e) => {
   if (e.key !== "Escape") return;
   const menu = body.querySelector<HTMLElement>(".more-menu");
