@@ -223,14 +223,20 @@ function showResults(on: boolean) {
   if (!on) searchInput.removeAttribute("aria-activedescendant");
 }
 
+let blurTimer = 0;
 export function initSearch(deps: SearchDeps) {
   d = deps;
   searchInput.addEventListener("focus", () => {
+    clearTimeout(blurTimer);
     updateResults(); // recent peaks straight away
     void ensureSearchIndex().then(updateResults);
   });
   searchInput.addEventListener("input", updateResults);
-  searchInput.addEventListener("blur", () => setTimeout(() => showResults(false), 100));
+  searchInput.addEventListener("blur", () => {
+    // Close a moment later so a click on a result lands first; coming straight back cancels it.
+    clearTimeout(blurTimer);
+    blurTimer = window.setTimeout(() => showResults(false), 100);
+  });
   searchInput.addEventListener("keydown", (e) => {
     const items = [...results.querySelectorAll<HTMLLIElement>("li[role=option]")];
     if (e.key === "ArrowDown" || e.key === "ArrowUp") {
