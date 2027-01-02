@@ -61,9 +61,20 @@
               <p>Mountain Map is for planning, not navigation. Routes, times and difficulties can be wrong or out of date, and conditions change. Check a current guidebook, map and mountain forecast before you go, and turn back if in doubt.</p>
               <p>Peaks marked ≈ Estimated have their route worked out automatically from map data.</p>
             </details>
+            <details class="safety backup">
+              <summary>Backup</summary>
+              <p>Your climbs, notes, trip and settings are only kept in this browser. Save them to a file to keep them safe, or to move them to another device.</p>
+              <p class="hint" id="backup-last"></p>
+              <div class="backup-btns">
+                <button type="button" id="backup-save">Download backup</button>
+                <button type="button" id="backup-restore">Restore from a backup…</button>
+              </div>
+              <input type="file" id="backup-file" accept=".json,application/json" hidden />
+              <p class="hint" id="backup-msg" role="status"></p>
+            </details>
             <details class="safety reset">
               <summary>Reset</summary>
-              <p>Clears everything this site keeps in this browser: your climbed list, trip, filters, recent searches and settings. Export your climbed list first (under Filters) if you want to keep it.</p>
+              <p>Clears everything this site keeps in this browser: your climbed list, trip, filters, recent searches and settings. Download a backup first (above) if you want to keep them.</p>
               <button type="button" id="set-reset" class="danger">Reset everything</button>
             </details>
             <p class="set-links"><a href="about.html">About Mountain Map: the data, safety and privacy</a></p>

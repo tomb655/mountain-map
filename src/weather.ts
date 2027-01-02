@@ -75,6 +75,21 @@ export function weatherGood(m: Mountain, date: string): boolean | undefined {
   return d ? goodDay(d) : undefined;
 }
 
+/** The best day for a peak in the forecast from today on: a good day if there is one (the calmest, driest
+ * of them), else the least bad. undefined until the forecast for its square is in. */
+export function bestDay(m: Mountain, now = new Date()): { date: string; good: boolean } | undefined {
+  const c = cells.get(cellOf(m));
+  if (!c) return undefined;
+  const today = iso(now);
+  const score = (d: Daily) => (goodDay(d) ? 0 : 1000) + (d.code > 3 ? d.code : 0) + (d.rain ?? 0) + d.gust / 2;
+  let best: { date: string; d: Daily } | undefined;
+  for (const [date, d] of [...c.days].sort(([a], [b]) => a.localeCompare(b))) {
+    if (date < today) continue;
+    if (!best || score(d) < score(best.d)) best = { date, d };
+  }
+  return best && { date: best.date, good: goodDay(best.d) };
+}
+
 /** Fetch whatever squares of these peaks aren't known yet. Rejects if the forecast can't be reached. */
 export function loadWeather(peaks: Mountain[]): Promise<void> {
   const groups = new Map<string, Mountain[]>();

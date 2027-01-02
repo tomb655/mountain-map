@@ -809,3 +809,99 @@ test("recent peaks can be cleared from the keyboard", async ({ page }) => {
   await page.keyboard.press("Enter");
   await expect(page.locator("#search-results")).toBeHidden();
 });
+
+test("measure a distance: points on the map give the length and the climb along it", async ({ page }) => {
+  await page.route(/api\.open-meteo\.com\/v1\/elevation/, (r) => {
+    const n = new URL(r.request().url()).searchParams.get("latitude")!.split(",").length;
+    // Up 500 m to the middle, then down 200 m.
+    const h = Array.from({ length: n }, (_, i) => (i < n / 2 ? (i / (n / 2)) * 500 : 500 - ((i - n / 2) / (n / 2)) * 200));
+    return r.fulfill({ json: { elevation: h } });
+  });
+  await page.goto("/#/GB");
+  await expect(page.locator("#status")).toContainText("United Kingdom");
+  await page.getByRole("button", { name: "Measure a distance" }).click();
+  await expect(page.getByRole("button", { name: "Measure a distance" })).toHaveAttribute("aria-pressed", "true");
+  await page.locator("#map").click({ position: { x: 300, y: 300 } });
+  await page.locator("#map").click({ position: { x: 500, y: 420 } });
+  await expect(page.locator(".measure-out")).toContainText(/km · ↑ [45]\d\d m ↓ 1\d\d m/);
+  await page.getByRole("button", { name: "Undo" }).click();
+  await expect(page.locator(".measure-out")).toHaveText("Click the next point.");
+  await page.keyboard.press("Escape");
+  await expect(page.locator("#measure-card")).toBeHidden();
+  await expect(page.getByRole("button", { name: "Measure a distance" })).toHaveAttribute("aria-pressed", "false");
+});
+
+test("trip: each peak suggests its best day, and Use it sets that day", async ({ page }) => {
+  await page.goto("/#/trip?p=GB-278,GB-518");
+  const best = page.locator(".trip-list > li").first().locator(".trip-best");
+  await expect(best).toContainText("Best day:");
+  await best.click();
+  await expect(page.locator(".trip-list > li").first().locator("input[type=date]")).toHaveValue("2027-07-01");
+  await expect(page.locator(".trip-list > li").first().locator(".trip-best")).toHaveCount(0);
+  await expect(page.locator(".trip-list > li").first().locator(".trip-wx")).toHaveText("Good summit forecast");
+});
+
+test("backup: download everything, then restore it in a fresh browser", async ({ page }) => {
+  await page.goto("/#/GB/GB-278");
+  await page.locator("#climb-toggle").click();
+  await page.locator("#settings-btn").click();
+  await page.locator("#settings summary").filter({ hasText: "Backup" }).click();
+  await expect(page.locator("#backup-last")).toHaveText("No backup made in this browser yet.");
+  const [download] = await Promise.all([page.waitForEvent("download"), page.locator("#backup-save").click()]);
+  const text = await (await download.createReadStream()).toArray().then((c) => Buffer.concat(c).toString("utf8"));
+  const file = JSON.parse(text);
+  expect(file.app).toBe("mountain-map");
+  expect(file.data["mountain-map-climbed-v1"]).toContain("GB-278");
+  await expect(page.locator("#backup-last")).toContainText("Last backup:");
+  // Forget everything, then read the file back in.
+  await page.evaluate(() => localStorage.removeItem("mountain-map-climbed-v1"));
+  await page.reload();
+  await page.locator("#settings-btn").click();
+  await page.locator("#settings summary").filter({ hasText: "Backup" }).click();
+  page.once("dialog", (d) => d.accept());
+  await page.locator("#backup-file").setInputFiles({ name: "backup.json", mimeType: "application/json", buffer: Buffer.from(text) });
+  await page.waitForURL((u) => !u.hash);
+  await page.goto("/#/GB/GB-278");
+  await expect(page.locator("#climb-toggle")).toHaveAttribute("aria-pressed", "true");
+});
+
+test("backup: a file that isn't a backup is turned away", async ({ page }) => {
+  await page.goto("/");
+  await page.locator("#settings-btn").click();
+  await page.locator("#settings summary").filter({ hasText: "Backup" }).click();
+  await page.locator("#backup-file").setInputFiles({ name: "x.json", mimeType: "application/json", buffer: Buffer.from('{"hello":1}') });
+  await expect(page.locator("#backup-msg")).toHaveText("That file isn't a Mountain Map backup.");
+});
+
+test("German: the trip total and list progress are translated too", async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem("mountain-map-lang-v1", "de"));
+  await page.goto("/#/GB/GB-278");
+  await page.locator("#climb-toggle").click();
+  await expect(page.locator("#status .progress")).toContainText("1 von 339 Gipfeln bestiegen");
+  await expect(page.locator("#show-left")).toHaveText("Die übrigen 338 zeigen");
+  await page.goto("/#/trip?p=GB-278,GB-518");
+  await expect(page.locator(".trip-sum")).toContainText("2 Gipfel in");
+  await expect(page.locator(".trip-sum")).toContainText("höchster Ben Nevis");
+});
+
+test("@phone long-press on the map shows the height there", async ({ page, context }) => {
+  await page.route(/api\.open-meteo\.com\/v1\/elevation/, (r) => r.fulfill({ json: { elevation: [812] } }));
+  await page.goto("/#/GB");
+  await expect(page.locator("#status")).toContainText("United Kingdom");
+  // A spot of bare map: not a marker, a control, or a card over the map.
+  const { x, y } = await page.evaluate(() => {
+    for (let y = 120; y < innerHeight; y += 20)
+      for (let x = 40; x < innerWidth - 40; x += 20) {
+        const el = document.elementFromPoint(x, y);
+        if (el?.closest(".leaflet-tile-pane, .leaflet-overlay-pane") || el?.classList.contains("leaflet-container")) return { x, y };
+      }
+    return { x: 0, y: 0 };
+  });
+  expect(x).toBeGreaterThan(0);
+  const cdp = await context.newCDPSession(page);
+  await cdp.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [{ x, y }] });
+  await page.waitForTimeout(900);
+  await cdp.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] });
+  await expect(page.locator(".height-pop")).toBeVisible();
+  await expect(page.locator(".height-pop")).toContainText("812 m here");
+});
