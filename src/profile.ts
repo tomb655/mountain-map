@@ -18,7 +18,8 @@ export function routeStats(line: Pt[]) {
   return { km, up, along };
 }
 
-export function profileHtml(line: Pt[] | undefined): string {
+/** `measured`: a line drawn with the measuring tool (no route button, and "at the end", not the summit). */
+export function profileHtml(line: Pt[] | undefined, opts: { measured?: boolean } = {}): string {
   if (!line || line.length < 2 || line.some((p) => !Number.isFinite(p[2]))) return "";
   const { km, up, along } = routeStats(line);
   if (km <= 0) return "";
@@ -33,15 +34,17 @@ export function profileHtml(line: Pt[] | undefined): string {
   const Y = (e: number) => pad.t + (1 - (e - lo) / span) * (H - pad.t - pad.b);
   const pts = line.map((p, i) => `${X(along[i]).toFixed(1)},${Y(p[2]).toFixed(1)}`);
   const area = `M${X(0).toFixed(1)},${H} L${pts.join(" L")} L${X(km).toFixed(1)},${H} Z`;
-  const label = `Elevation profile of the estimated route: from ${height(eles[0])} at the start to ${height(eles[eles.length - 1])} at the summit, over ${distance(km)} with about ${climb(up)} of climbing.`;
+  const label = opts.measured
+    ? `Height along the measured line: from ${height(eles[0])} at the start to ${height(eles[eles.length - 1])} at the end, highest ${height(hi)}, over ${distance(km)}.`
+    : `Elevation profile of the estimated route: from ${height(eles[0])} at the start to ${height(eles[eles.length - 1])} at the summit, over ${distance(km)} with about ${climb(up)} of climbing.`;
   return (
-    `<figure class="profile">` +
+    `<figure class="profile${opts.measured ? " measured" : ""}">` +
     `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="${label}">` +
     `<path d="${area}" fill="#dbeafe"/>` +
     `<polyline points="${pts.join(" ")}" fill="none" stroke="#1d4ed8" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linejoin="round"/>` +
     `</svg>` +
     `<figcaption aria-hidden="true"><span>${height(eles[0])}</span><span>${distance(km)} · ↑ ${climb(up)}</span><span>${height(hi)}</span></figcaption>` +
-    `<button type="button" class="act" data-route-fit="1">Show route on map</button>` +
+    (opts.measured ? "" : `<button type="button" class="act" data-route-fit="1">Show route on map</button>`) +
     `</figure>`
   );
 }

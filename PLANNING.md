@@ -179,6 +179,7 @@ Sixth batch (branch `claude/round-six`):
 - **Photo in lite rows and `index.json`** (asked 2027-01-01): `photo: {url, thumb}` so list and search rows in split countries show a picture.
 - **`checkedOn: "YYYY-MM-DD"`** (asked 2027-01-01) on the full/details record and the lite row, from the owner's review notes file (`mountain-map-checks-*.json`, rows with `verdict: "looks-right"`, date from `checkedAt`).
 - **Compact search index** (asked 2027-01-01): `data/index.v2.json` as `{"v":2,"cols":["id","name","region","iso","heightM","heightFt","difficulty","thumb"],"regions":[...],"rows":[[...]]}`, region as an index into `regions`. Keep `index.json` until the new one is live.
+- **Slimmer `countries.json`** (asked 2027-01-02): move the build-only fields (`sourceOptions`, `notes`, `source`, `borderToleranceKm`, about 4 KB gzip) to a build-side file such as `data/countries.build.json`. The front end bundles `countries.json` whole and never reads them. No front-end change is needed either way.
 - **Possible duplicate**: Turkey has two "Gudashev" at 3,406 m about 5 km apart (TR-osm7310788073, TR-osm7312123648).
 
 ## Notes for whoever picks this up
@@ -240,6 +241,16 @@ Chosen from the mockups (Clean slate, sidebar, version A · Tabs).
 - `main.ts` split: search is in `search.ts`, the height popup in `heighthere.ts`, trip dragging in `trip.ts`.
 - Accessibility: recent peaks' Clear is now an option the arrow keys reach, the height and drag results are announced, and a test checks the new controls for names.
 - No new data fields needed.
+
+## Fourteenth batch
+
+- **Dim map switch**: dark mode already dimmed the map tiles; Settings now has "Dim the map in dark mode" to turn that off (`mountain-map-dim-v1`, set before first paint). It's greyed out in light mode.
+- **Larger text**: a Settings switch (`mountain-map-text-v1`) that scales the sidebar's content (peak panel, list, filters, trip, climbs, countries) by 1.18. The map and the floating cards stay the same size.
+- **Height chart for a measured line**: once the 100 heights are in, the measuring card shows the same up-and-down chart as a peak's route (`profileHtml(line, { measured: true })`). Clicking a peak while measuring now adds it as a point instead of opening it.
+- **Add to calendar**: the trip has an "Add to calendar" button when any peak has a day. It downloads an .ics file with one all-day event per dated peak: name, height, normal route time and the peak's link (`src/ics.ts`, unit-tested).
+- **Search by height or range**: "over 4000", "4000m+", "above 3,000 ft", "under 1000" and "3000-3500" list peaks in that band, the open country's first. A number with no unit follows the units setting. Range names ("Cairngorms") show a "Range in …" result that opens the list on that range. A range goes above the peaks only when it matches better than any peak does.
+- **Year view in Your climbs**: "By year" shows peaks, climbing (where the route has it) and the highest peak for each year, with a bar. The "Share as picture" picture can be of one year.
+- **Asked the data session** for a slimmer `countries.json` (see Requests for the data build).
 
 ## Thirteenth batch
 - The "Filters cleared" note stays until you next click or press a key (at least 2 s, at most 30 s), so a slow device can't hide it before it's seen. This also fixes a test that sometimes failed on GitHub.

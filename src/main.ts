@@ -927,6 +927,18 @@ tripBody.addEventListener("click", async (e) => {
       void import("./gpx").then(({ gpxFor }) =>
         downloadFile(`mountain-map-trip-${new Date().toISOString().slice(0, 10)}.gpx`, "application/gpx+xml", gpxFor("Mountain Map trip", peaks, pageUrlOf)),
       );
+  } else if (act === "ics") {
+    // One all-day event for each peak with a day set.
+    const list = shownTrip();
+    const dated = tripPeaks.filter((m) => list.find((e) => e.id === m.id)?.day);
+    if (dated.length)
+      void import("./ics").then(({ icsFor, hoursOf }) =>
+        downloadFile(
+          `mountain-map-trip-${new Date().toISOString().slice(0, 10)}.ics`,
+          "text/calendar",
+          icsFor(dated.map((m) => ({ id: m.id, name: m.name, heightM: m.heightM, day: list.find((e) => e.id === m.id)!.day!, hours: hoursOf(m), url: pageUrlOf(m) }))),
+        ),
+      );
   } else if (act === "print") {
     document.body.classList.add("printing-trip");
     window.addEventListener("afterprint", () => document.body.classList.remove("printing-trip"), { once: true });
@@ -972,7 +984,8 @@ function climbsView(): ClimbsView {
       return { iso, name: cfg?.name ?? iso, group: cfg?.groupName ?? "peaks", done, total: mountainsByIso.get(iso)?.length ?? cfg?.peakCount ?? null };
     })
     .sort((a, b) => b.done - a.done || a.name.localeCompare(b.name));
-  return { entries, countries };
+  const ascentOf = (id: string) => mountainsByIso.get(id.split("-")[0])?.find((m) => m.id === id)?.normalRoute?.ascentM ?? undefined;
+  return { entries, countries, ascentOf };
 }
 
 let climbsRender = 0;
@@ -1039,11 +1052,12 @@ climbsBody.addEventListener("click", async (e) => {
     map.fitBounds(L.latLngBounds(climbsPeaks.map((m) => [m.lat, m.lon] as L.LatLngTuple)), { ...viewPadding(), maxZoom: 11 });
   } else if (act?.dataset.climbs === "picture") {
     const { climbsPicture } = await import("./climbs");
-    const blob = await climbsPicture(climbsView(), `${location.origin}${import.meta.env.BASE_URL}`);
-    const file = new File([blob], "my-climbs.png", { type: "image/png" });
+    const year = (document.getElementById("climbs-year") as HTMLSelectElement | null)?.value || undefined;
+    const blob = await climbsPicture(climbsView(), `${location.origin}${import.meta.env.BASE_URL}`, year);
+    const file = new File([blob], year ? `my-climbs-${year}.png` : "my-climbs.png", { type: "image/png" });
     try {
       if (navigator.canShare?.({ files: [file] }) && window.matchMedia("(pointer: coarse)").matches) await navigator.share({ files: [file], title: "My climbs" });
-      else downloadFile("my-climbs.png", "image/png", blob);
+      else downloadFile(file.name, "image/png", blob);
     } catch {
       /* share sheet closed */
     }

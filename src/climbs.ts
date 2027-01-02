@@ -1,7 +1,7 @@
 // "Your climbs": totals, progress through each country's list, recent climbs, and a picture to share.
 import type { ClimbedEntry } from "./climbed";
 import { esc } from "./util";
-import { height } from "./units";
+import { height, climb } from "./units";
 
 export interface CountryProgress {
   iso: string;
@@ -15,6 +15,35 @@ export interface CountryProgress {
 export interface ClimbsView {
   entries: ClimbedEntry[];
   countries: CountryProgress[];
+  /** The normal route's climbing for a peak, where the data has it (and its country is loaded). */
+  ascentOf?: (id: string) => number | undefined;
+}
+
+/** Climbs grouped by the year of their date, newest year first; undated climbs aren't in any year. */
+export function byYear(view: ClimbsView) {
+  const years = new Map<string, ClimbedEntry[]>();
+  for (const e of view.entries) if (e.date) years.set(e.date.slice(0, 4), [...(years.get(e.date.slice(0, 4)) ?? []), e]);
+  return [...years]
+    .sort(([a], [b]) => b.localeCompare(a))
+    .map(([year, list]) => {
+      const ascents = list.map((e) => view.ascentOf?.(e.id)).filter((a): a is number => typeof a === "number");
+      return {
+        year,
+        list,
+        highest: list.reduce((a, b) => (b.heightM > a.heightM ? b : a)),
+        ascent: ascents.reduce((a, b) => a + b, 0),
+        ascentKnown: ascents.length,
+      };
+    });
+}
+
+/** The view narrowed to one year's climbs (for the picture); country totals stay whole. */
+export function yearView(view: ClimbsView, year: string): ClimbsView {
+  const entries = view.entries.filter((e) => e.date?.startsWith(year));
+  const done = new Map<string, number>();
+  for (const e of entries) done.set(e.iso, (done.get(e.iso) ?? 0) + 1);
+  const countries = view.countries.filter((c) => done.has(c.iso)).map((c) => ({ ...c, done: done.get(c.iso)! }));
+  return { ...view, entries, countries };
 }
 
 const n = (x: number) => x.toLocaleString("en-GB");
@@ -33,6 +62,7 @@ export function renderClimbs(el: HTMLElement, view: ClimbsView) {
   const noted = entries.filter((e) => !e.date && (e.note || e.with || e.route)).reverse();
   const recent = (dated.length || noted.length ? [...dated, ...noted] : [...entries].reverse()).slice(0, dated.length || noted.length ? 30 : 8);
   const diary = dated.length > 0 || noted.length > 0;
+  const years = byYear(view);
   el.innerHTML =
     `<p class="climbs-big"><strong>${n(entries.length)}</strong> ${entries.length === 1 ? "peak" : "peaks"} climbed` +
     ` in ${n(countries.length)} ${countries.length === 1 ? "country" : "countries"}</p>` +
@@ -49,6 +79,7 @@ export function renderClimbs(el: HTMLElement, view: ClimbsView) {
       })
       .join("") +
     `</ul>` +
+    yearsHtml(view, years) +
     `<h3 class="climbs-h">${diary ? "Diary" : "Last ticked"}</h3><ol class="trip-list climbs-recent${diary ? " climbs-diary" : ""}">` +
     recent
       .map((e) => {
@@ -62,11 +93,42 @@ export function renderClimbs(el: HTMLElement, view: ClimbsView) {
       })
       .join("") +
     `</ol>` +
-    `<div class="trip-actions"><button type="button" data-climbs="show">Show on map</button><button type="button" data-climbs="picture">Share as picture</button></div>`;
+    `<div class="trip-actions"><button type="button" data-climbs="show">Show on map</button>` +
+    (years.length
+      ? `<label class="climbs-year"><span class="sr-only">Picture of </span><select id="climbs-year" aria-label="Picture of"><option value="">All years</option>` +
+        years.map((y) => `<option value="${y.year}">${y.year}</option>`).join("") +
+        `</select></label>`
+      : "") +
+    `<button type="button" data-climbs="picture">Share as picture</button></div>`;
+}
+
+function yearsHtml(view: ClimbsView, years: ReturnType<typeof byYear>): string {
+  if (!years.length) return "";
+  const most = Math.max(...years.map((y) => y.list.length));
+  const undated = view.entries.filter((e) => !e.date).length;
+  return (
+    `<h3 class="climbs-h">By year</h3><ul class="climbs-years">` +
+    years
+      .map((y) => {
+        const bits = [
+          `<span>${n(y.list.length)} ${y.list.length === 1 ? "peak" : "peaks"}</span>`,
+          y.ascentKnown ? `<span>${y.ascentKnown < y.list.length ? `about ${climb(y.ascent)} of climbing for ${y.ascentKnown} of them` : `about ${climb(y.ascent)} of climbing`}</span>` : "",
+          `<span>highest ${esc(y.highest.name)} (${height(y.highest.heightM)})</span>`,
+        ].filter(Boolean);
+        return (
+          `<li><span class="cy-year">${y.year}</span><span class="cy-bits">${bits.join(", ")}</span>` +
+          `<span class="cy-bar" aria-hidden="true"><span style="width:${Math.max(4, Math.round((100 * y.list.length) / most))}%"></span></span></li>`
+        );
+      })
+      .join("") +
+    `</ul>` +
+    (undated ? `<p class="hint">${n(undated)} ${undated === 1 ? "climb has" : "climbs have"} no date, so ${undated === 1 ? "isn't" : "aren't"} in any year.</p>` : "")
+  );
 }
 
 /** A 1200×630 picture of the totals and the top countries, for sharing. */
-export async function climbsPicture(view: ClimbsView, siteUrl: string): Promise<Blob> {
+export async function climbsPicture(view: ClimbsView, siteUrl: string, year?: string): Promise<Blob> {
+  if (year) view = yearView(view, year);
   const W = 1200;
   const H = 630;
   const c = document.createElement("canvas");
@@ -88,7 +150,7 @@ export async function climbsPicture(view: ClimbsView, siteUrl: string): Promise<
   g.fillStyle = "#0f172a";
   g.font = font(88, 800);
   const total = view.entries.length;
-  g.fillText(`${n(total)} ${total === 1 ? "peak" : "peaks"} climbed`, 72, 150);
+  g.fillText(`${n(total)} ${total === 1 ? "peak" : "peaks"} climbed${year ? ` in ${year}` : ""}`, 72, 150);
   g.font = font(34);
   g.fillStyle = "#1e293b";
   const highest = view.entries.reduce((a, b) => (b.heightM > a.heightM ? b : a));
