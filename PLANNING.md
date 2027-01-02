@@ -192,3 +192,16 @@ Sixth batch (branch `claude/round-six`):
 - The climbed filter is deliberately kept out of the URL: it's personal, so a shared link shouldn't depend on the sharer's list.
 - Translations: add a row to `WORDS` in `src/i18n.ts` when you add interface text (or a regex to `PATTERNS` when it has numbers in it). Text inside `[lang=en]` and the map panes is never touched.
 - A shared link's filters apply without being saved, so opening someone's link doesn't overwrite your own saved filters until you change one.
+
+## Redesign: sidebar layout with light and dark modes (design A)
+
+Chosen from the mockups (Clean slate, sidebar, version A · Tabs).
+
+- Desktop: one sidebar on the left (brand, search, tabs List | Filters | open peak | Trip). The map sits beside it, not under it.
+- Quick filter buttons over the map (Difficulty, Time, Climb, Month, Weather, Gear) drive the same controls as the Filters tab.
+- Peak: Mountain forecast, Climbed and Add to trip up front; the other links and tools under More.
+- Filters: difficulty as chips, the day as a grid, gear and route information as switches, a Reset / Show N peaks footer.
+- Map controls in a small dock (zoom, satellite, light/dark), with the country card beside it. The key moved into the country card on desktop (names shown with the counts); phones keep the key strip.
+- Light and dark modes: follows the device, with a switch in the dock (saved in this browser). Dark dims the map tiles a little.
+- Font: Atkinson Hyperlegible, served from the site (public/fonts, SIL Open Font License).
+- Phones keep their own layout (sheets and full-screen filters); they get the new colours and dark mode but no new desktop-only parts. No phone theme switch yet: phones follow the device setting.

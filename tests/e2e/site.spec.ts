@@ -63,7 +63,7 @@ test("back and forward move between peaks", async ({ page }) => {
 
 test("keyboard: the list is one Tab stop and arrows move through it", async ({ page }) => {
   await page.goto("/#/CH");
-  await page.getByRole("button", { name: "List" }).click();
+  await page.getByRole("button", { name: "List", exact: true }).click();
   const rows = page.locator("#list-items button");
   await expect(rows.first()).toBeVisible();
   expect(await page.locator('#list-items button[tabindex="0"]').count()).toBe(1);
@@ -124,6 +124,7 @@ test("a peak's own page opens it on the map, and Copy link shares that page", as
   await page.goto("/p/CH-osm365064161/");
   await expect(page.locator("#panel-title")).toHaveText("Breithorn Westgipfel");
   await expect(page).toHaveURL(/\/#\/CH\/CH-osm365064161$/);
+  await page.getByRole("button", { name: "More", exact: true }).click();
   await expect(page.getByRole("button", { name: "Copy link" })).toHaveAttribute("data-copy", /\/p\/CH-osm365064161\/$/);
   await expect(page.getByRole("link", { name: /Report a problem/ })).toHaveAttribute("href", /template=peak-problem\.yml.*Breithorn/);
 });
@@ -133,7 +134,7 @@ test("trip: add peaks, reorder, share the link, and open it elsewhere", async ({
   await page.getByRole("button", { name: "+ Add to trip" }).click();
   await expect(page.getByRole("button", { name: "✓ In your trip" })).toBeVisible();
   await page.goto("/#/SI");
-  await page.getByRole("button", { name: "List" }).click();
+  await page.getByRole("button", { name: "List", exact: true }).click();
   await page.locator("#list-items button").first().click();
   const second = (await page.locator("#panel-title").textContent())!;
   await page.getByRole("button", { name: "+ Add to trip" }).click();
@@ -191,6 +192,7 @@ test("weather filter: hides peaks with a bad summit forecast that day", async ({
 
 test("Download GPX saves the peak as a waypoint", async ({ page }) => {
   await page.goto("/#/CH/CH-osm365064161");
+  await page.getByRole("button", { name: "More", exact: true }).click();
   const [download] = await Promise.all([page.waitForEvent("download"), page.getByRole("button", { name: "Download GPX" }).click()]);
   expect(download.suggestedFilename()).toBe("breithorn-westgipfel.gpx");
   const text = await (await download.createReadStream())!.toArray().then((c) => Buffer.concat(c).toString());
@@ -225,6 +227,7 @@ test.describe(() => {
     expect(await mapTiles.count()).toBeGreaterThan(0);
     await expect(mapTiles.first()).not.toHaveAttribute("src", /./);
     await page.evaluate(() => (window.print = () => ((window as unknown as { printed: boolean }).printed = true)));
+    await page.getByRole("button", { name: "More", exact: true }).click();
     await page.getByRole("button", { name: "Print route card" }).click();
     await page.waitForFunction(() => (window as unknown as { printed: boolean }).printed);
     await expect(mapTiles.first()).toHaveAttribute("src", /tile\.opentopomap\.org\/\d+\/\d+\/\d+\.png/);
@@ -237,8 +240,9 @@ test.describe(() => {
 
 test("your climbs: totals, progress by country, recent climbs and a picture", async ({ page }) => {
   await page.goto("/#/SI");
-  await page.getByRole("button", { name: "List" }).click();
+  await page.getByRole("button", { name: "List", exact: true }).click();
   for (const i of [0, 1]) {
+    await page.getByRole("button", { name: "List", exact: true }).click(); // the open peak takes the sidebar
     await page.locator("#list-items button").nth(i).click();
     await page.getByRole("button", { name: "Mark as climbed" }).click();
   }
@@ -265,6 +269,7 @@ test("the interface can be switched to German; route text stays English", async 
   await expect(page.locator("#search")).toHaveAttribute("placeholder", "Berge suchen…");
   await page.goto("/#/CH/CH-osm365064161");
   await expect(page.getByRole("heading", { name: "Normalweg" })).toBeVisible();
+  await page.locator(".more-btn").click();
   await expect(page.getByRole("button", { name: "Link kopieren" })).toBeVisible();
   await expect(page.locator("#panel p[lang=en]").first()).toContainText(/the/);
   await page.locator("#filters-btn").click();

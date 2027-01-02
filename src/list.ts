@@ -34,7 +34,8 @@ interface Prefs {
   sort: SortKey;
   inView: boolean;
 }
-const prefs: Prefs = { open: false, sort: "height", inView: false };
+// Desktop: the list is the sidebar's first tab, so it starts open. Phones: a sheet, so it starts closed.
+const prefs: Prefs = { open: !window.matchMedia("(max-width: 720px)").matches, sort: "height", inView: false };
 try {
   Object.assign(prefs, JSON.parse(localStorage.getItem(STORE_KEY) ?? "{}"));
   // Don't ask for your location on page load: "Distance from me" must be chosen each visit.
@@ -93,7 +94,8 @@ export function initList(opts: {
     .map((k) => `<option value="${k}"${k === prefs.sort ? " selected" : ""}>${SORTS[k].label}</option>`)
     .join("");
   inViewCb.checked = prefs.inView;
-  setOpen(prefs.open);
+  // Desktop: the list is the sidebar's base tab, so it is always open (its tab brings it back).
+  setOpen(prefs.open || !window.matchMedia("(max-width: 720px)").matches);
   toggleBtn.addEventListener("click", () => setOpen(!prefs.open, true));
   document.getElementById("list-close")!.addEventListener("click", () => setOpen(false, true));
   const sheet = makeSheet(box, document.getElementById("list-grip") as HTMLButtonElement, () => setOpen(false, true));

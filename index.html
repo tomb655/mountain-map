@@ -11,156 +11,175 @@
     <link rel="preconnect" href="https://b.tile.opentopomap.org" crossorigin />
     <link rel="preconnect" href="https://c.tile.opentopomap.org" crossorigin />
     <link rel="apple-touch-icon" href="apple-touch-icon.png" />
-    <meta name="theme-color" content="#1d4ed8" />
+    <meta name="theme-color" content="#1c2733" />
+    <link rel="preload" href="fonts/atkinson-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <script>
+      // Light or dark before anything draws: the saved choice, else the device setting.
+      try {
+        const t = localStorage.getItem("mountain-map-theme-v1");
+        document.documentElement.dataset.theme = t === "dark" || t === "light" ? t : matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      } catch { document.documentElement.dataset.theme = "light"; }
+    </script>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 22'%3E%3Cpath d='M12 1.5 L22.5 20.5 H1.5 Z' fill='%2316a34a' stroke='%23111827' stroke-width='1.4'/%3E%3C/svg%3E" />
   </head>
   <body>
     <a class="skip" href="#map">Skip to map</a>
 
-    <header id="toolbar">
-      <h1 class="brand"><span aria-hidden="true">⛰ </span>Mountain Map</h1>
-      <button id="back" type="button"><span aria-hidden="true">← </span>Back to world</button>
-      <div class="search-wrap">
-        <input id="search" type="search" placeholder="Search mountains…" autocomplete="off" aria-label="Search mountains and countries" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results" />
-        <ul id="search-results" role="listbox" aria-label="Matching mountains" hidden></ul>
-      </div>
-      <button id="list-btn" type="button" aria-expanded="false" aria-controls="list">List</button>
-      <button id="trip-btn" type="button" aria-expanded="false" aria-controls="trip" hidden>Trip <span id="trip-count" class="count"></span></button>
-      <div class="filters-wrap">
-        <button id="filters-btn" type="button" aria-expanded="false" aria-controls="filters">Filters<span id="filters-count" class="count" hidden></span></button>
+    <div id="side">
+      <header id="toolbar">
+        <div class="side-top">
+          <h1 class="brand"><span class="logo" aria-hidden="true"></span>Mountain Map</h1>
+          <button id="back" type="button"><span aria-hidden="true">← </span>Back to world</button>
+        </div>
+        <div class="search-wrap">
+          <input id="search" type="search" placeholder="Search mountains…" autocomplete="off" aria-label="Search mountains and countries" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results" />
+          <ul id="search-results" role="listbox" aria-label="Matching mountains" hidden></ul>
+        </div>
+        <div class="tabs" role="group" aria-label="Show in the sidebar">
+          <button id="list-btn" class="tab" type="button" aria-expanded="false" aria-controls="list">List</button>
+          <button id="filters-btn" class="tab" type="button" aria-expanded="false" aria-controls="filters">Filters<span id="filters-count" class="count" hidden></span></button>
+          <button id="peak-tab" class="tab" type="button" aria-controls="panel" hidden></button>
+          <button id="trip-btn" class="tab" type="button" aria-expanded="false" aria-controls="trip" hidden>Trip <span id="trip-count" class="count"></span></button>
+          <button id="climbs-tab" class="tab" type="button" aria-controls="climbs" hidden>Your climbs</button>
+        </div>
+        <div id="legend" role="group" aria-label="Difficulty key"></div>
+      </header>
+
+      <div class="side-body">
+        <nav id="countries" aria-labelledby="countries-title">
+          <div class="countries-head">
+            <h2 id="countries-title">Countries with mountain data <span id="countries-n"></span></h2>
+            <button id="countries-toggle" type="button" aria-expanded="true" aria-controls="countries-body">Hide</button>
+          </div>
+          <div id="countries-body">
+            <button id="near-me" type="button"><span aria-hidden="true">◎ </span>Peaks near me</button>
+            <input id="countries-q" type="search" placeholder="Find a country" autocomplete="off" aria-label="Find a country in the list" />
+            <div id="countries-list"></div>
+            <div class="countries-foot">
+              <p class="hint">Grey countries on the map have no mountain data yet. More are being added.</p>
+              <p class="hint" id="climbs-link" hidden><button type="button" class="linklike" data-open-climbs>Your climbs</button></p>
+              <p class="hint"><a href="about.html">About Mountain Map: the data, safety and privacy</a></p>
+              <p class="hint lang-row"><label>Language <select id="lang"></select></label></p>
+              <p class="hint" id="lang-note" hidden>Translated automatically. Peak names and route descriptions are in English.</p>
+            </div>
+          </div>
+        </nav>
+
+        <section id="list" hidden aria-label="Peak list">
+          <button id="list-grip" class="grip" type="button" aria-label="Make list taller" aria-expanded="false"></button>
+          <div class="list-head">
+            <input id="list-q" type="search" placeholder="Filter by name or region" autocomplete="off" aria-label="Filter the list by name or region" />
+            <button id="list-close" type="button" aria-label="Close list">×</button>
+          </div>
+          <div class="list-tools">
+            <p id="list-count" aria-live="polite"></p>
+            <label>Sort by <select id="list-sort"></select></label>
+            <label><input type="checkbox" id="list-inview" /> On the map only</label>
+            <label id="list-range-row" hidden>Range <select id="list-range"></select></label>
+          </div>
+          <p id="list-keys" class="sr-only">One Tab stop: use the up and down arrow keys, Home and End to move through the peaks, and Enter to open one.</p>
+          <ul id="list-items" aria-label="Peaks" aria-describedby="list-keys"></ul>
+        </section>
+
         <form id="filters" hidden aria-label="Filter mountains">
           <div class="filters-head">
             <h2>Filters</h2>
             <button id="filters-close" type="button" aria-label="Close filters">✕</button>
           </div>
-          <fieldset>
-            <legend>Difficulty (summer)</legend>
-            <div id="f-difficulty" class="opts"></div>
-          </fieldset>
-          <fieldset>
-            <legend>Height</legend>
-            <div class="height-row">
-              <label>From <select id="f-min"></select></label>
-              <label>to <select id="f-max"></select></label>
-            </div>
-          </fieldset>
-          <fieldset>
-            <legend>Your day</legend>
-            <div class="height-row trip-row">
-              <label>Time <select id="f-hours" aria-describedby="f-hours-note"></select></label>
-              <label>Good in <select id="f-month"></select></label>
-            </div>
-            <div class="height-row trip-row">
-              <label>Climb <select id="f-climb" aria-describedby="f-hours-note"></select></label>
-              <label>Distance <select id="f-dist" aria-describedby="f-hours-note"></select></label>
-            </div>
-            <p class="hint" id="f-hours-note"></p>
-            <label class="wx-row">Weather <select id="f-wx" aria-describedby="f-wx-note"></select></label>
-            <p class="hint" id="f-wx-note" aria-live="polite"></p>
-          </fieldset>
-          <fieldset>
-            <legend>Gear you'll take</legend>
-            <p class="hint">Walking gear is assumed. Untick anything you won't carry to hide the peaks that need it.</p>
-            <div id="f-gear" class="opts"></div>
-          </fieldset>
-          <fieldset>
-            <legend>Route information</legend>
-            <div class="opts">
-              <label><input type="checkbox" id="f-written" checked /> Written route</label>
-              <label><input type="checkbox" id="f-estimated" checked /> Estimated from map data <span class="swatch est"></span></label>
-            </div>
-            <label class="opt-line"><input type="checkbox" id="f-checked" aria-describedby="f-checked-note" /> Only routes checked by the site owner</label>
-            <p class="hint" id="f-checked-note" aria-live="polite"></p>
-          </fieldset>
-          <fieldset>
-            <legend>Climbed</legend>
-            <div class="opts" id="f-climbed">
-              <label><input type="radio" name="climbed" value="all" /> All peaks</label>
-              <label><input type="radio" name="climbed" value="todo" /> Not climbed yet<span class="n" data-n-climbed="todo"></span></label>
-              <label><input type="radio" name="climbed" value="climbed" /> Climbed<span class="n" data-n-climbed="climbed"></span></label>
-            </div>
-            <p class="hint">Your climbed list stays in this browser. Export it to back it up or move it to another device.</p>
-            <div class="climbed-tools">
-              <button type="button" id="climbed-csv">Export CSV</button>
-              <button type="button" id="climbed-json">Export JSON</button>
-              <button type="button" id="climbed-import">Import…</button>
-              <button type="button" data-open-climbs>Your climbs</button>
-              <input type="file" id="climbed-file" aria-label="Climbed list file to import" accept=".csv,.json,text/csv,application/json" hidden />
-            </div>
-            <p class="hint" id="climbed-msg" aria-live="polite"></p>
-          </fieldset>
+          <div class="filters-body">
+            <fieldset>
+              <legend>Difficulty (summer)</legend>
+              <div id="f-difficulty" class="opts chips"></div>
+            </fieldset>
+            <fieldset>
+              <legend>Your day</legend>
+              <div class="fgrid">
+                <span class="fl" id="f-height-l">Height</span>
+                <div class="pair" role="group" aria-labelledby="f-height-l">
+                  <select id="f-min" aria-label="Lowest height"></select><span aria-hidden="true">to</span><select id="f-max" aria-label="Highest height"></select>
+                </div>
+                <label for="f-hours">Time</label><select id="f-hours" aria-describedby="f-hours-note"></select>
+                <label for="f-climb">Climb</label><select id="f-climb" aria-describedby="f-hours-note"></select>
+                <label for="f-dist">Distance</label><select id="f-dist" aria-describedby="f-hours-note"></select>
+                <label for="f-month">Good in</label><select id="f-month"></select>
+                <label for="f-wx">Weather</label><select id="f-wx" aria-describedby="f-wx-note"></select>
+              </div>
+              <p class="hint" id="f-hours-note"></p>
+              <p class="hint" id="f-wx-note" aria-live="polite"></p>
+            </fieldset>
+            <fieldset>
+              <legend>Gear you'll take</legend>
+              <p class="hint">Walking gear is assumed. Switch off anything you won't carry to hide the peaks that need it.</p>
+              <div id="f-gear" class="opts switches"></div>
+            </fieldset>
+            <fieldset>
+              <legend>Route information</legend>
+              <div class="opts switches">
+                <label><input type="checkbox" id="f-written" checked /> Written route</label>
+                <label><input type="checkbox" id="f-estimated" checked /> Estimated from map data <span class="swatch est"></span></label>
+                <label><input type="checkbox" id="f-checked" aria-describedby="f-checked-note" /> Only routes checked by the site owner</label>
+              </div>
+              <p class="hint" id="f-checked-note" aria-live="polite"></p>
+            </fieldset>
+            <fieldset>
+              <legend>Climbed</legend>
+              <div class="opts" id="f-climbed">
+                <label><input type="radio" name="climbed" value="all" /> All peaks</label>
+                <label><input type="radio" name="climbed" value="todo" /> Not climbed yet<span class="n" data-n-climbed="todo"></span></label>
+                <label><input type="radio" name="climbed" value="climbed" /> Climbed<span class="n" data-n-climbed="climbed"></span></label>
+              </div>
+              <p class="hint">Your climbed list stays in this browser. Export it to back it up or move it to another device.</p>
+              <div class="climbed-tools">
+                <button type="button" id="climbed-csv">Export CSV</button>
+                <button type="button" id="climbed-json">Export JSON</button>
+                <button type="button" id="climbed-import">Import…</button>
+                <button type="button" data-open-climbs>Your climbs</button>
+                <input type="file" id="climbed-file" aria-label="Climbed list file to import" accept=".csv,.json,text/csv,application/json" hidden />
+              </div>
+              <p class="hint" id="climbed-msg" aria-live="polite"></p>
+            </fieldset>
+          </div>
           <div class="filters-foot">
             <span id="filters-summary"></span>
             <button id="filters-reset" type="button">Reset</button>
             <button id="filters-done" type="button">Show peaks</button>
           </div>
         </form>
-      </div>
-      <div id="legend" role="group" aria-label="Difficulty key"></div>
-    </header>
 
-    <section id="list" hidden aria-label="Peak list">
-      <button id="list-grip" class="grip" type="button" aria-label="Make list taller" aria-expanded="false"></button>
-      <div class="list-head">
-        <input id="list-q" type="search" placeholder="Filter by name or region" autocomplete="off" aria-label="Filter the list by name or region" />
-        <button id="list-close" type="button" aria-label="Close list">×</button>
-      </div>
-      <div class="list-tools">
-        <label>Sort by <select id="list-sort"></select></label>
-        <label><input type="checkbox" id="list-inview" /> On the map only</label>
-        <label id="list-range-row" hidden>Range <select id="list-range"></select></label>
-      </div>
-      <p id="list-count" aria-live="polite"></p>
-      <p id="list-keys" class="sr-only">One Tab stop: use the up and down arrow keys, Home and End to move through the peaks, and Enter to open one.</p>
-      <ul id="list-items" aria-label="Peaks" aria-describedby="list-keys"></ul>
-    </section>
+        <aside id="panel" aria-hidden="true" inert aria-labelledby="panel-title">
+          <button id="panel-grip" class="grip" type="button" aria-label="Make details taller" aria-expanded="false"></button>
+          <div class="panel-bar">
+            <div id="panel-nav"></div>
+            <button id="panel-close" type="button" aria-label="Close details" title="Close (Esc)">×</button>
+          </div>
+          <div id="panel-body"></div>
+        </aside>
 
-    <aside id="trip" hidden aria-labelledby="trip-title">
-      <div class="trip-head">
-        <h2 id="trip-title">Your trip</h2>
-        <button id="trip-close" type="button" aria-label="Close trip">×</button>
-      </div>
-      <div id="trip-body"></div>
-    </aside>
+        <aside id="trip" hidden aria-labelledby="trip-title">
+          <div class="trip-head">
+            <h2 id="trip-title">Your trip</h2>
+            <button id="trip-close" type="button" aria-label="Close trip">×</button>
+          </div>
+          <div id="trip-body"></div>
+        </aside>
 
-    <aside id="climbs" hidden aria-labelledby="climbs-title">
-      <div class="trip-head">
-        <h2 id="climbs-title">Your climbs</h2>
-        <button id="climbs-close" type="button" aria-label="Close your climbs">×</button>
+        <aside id="climbs" hidden aria-labelledby="climbs-title">
+          <div class="trip-head">
+            <h2 id="climbs-title">Your climbs</h2>
+            <button id="climbs-close" type="button" aria-label="Close your climbs">×</button>
+          </div>
+          <div id="climbs-body"></div>
+        </aside>
       </div>
-      <div id="climbs-body"></div>
-    </aside>
+    </div>
 
-    <nav id="countries" aria-labelledby="countries-title">
-      <div class="countries-head">
-        <h2 id="countries-title">Countries with mountain data <span id="countries-n"></span></h2>
-        <button id="countries-toggle" type="button" aria-expanded="true" aria-controls="countries-body">Hide</button>
-      </div>
-      <div id="countries-body">
-        <button id="near-me" type="button"><span aria-hidden="true">◎ </span>Peaks near me</button>
-        <input id="countries-q" type="search" placeholder="Find a country" autocomplete="off" aria-label="Find a country in the list" />
-        <div id="countries-list"></div>
-        <p class="hint">Grey countries on the map have no mountain data yet. More are being added.</p>
-        <p class="hint" id="climbs-link" hidden><button type="button" class="linklike" data-open-climbs>Your climbs</button></p>
-        <p class="hint"><a href="about.html">About Mountain Map: the data, safety and privacy</a></p>
-        <p class="hint lang-row"><label>Language <select id="lang"></select></label></p>
-        <p class="hint" id="lang-note" hidden>Translated automatically. Peak names and route descriptions are in English.</p>
-      </div>
-    </nav>
+    <div id="quick" role="group" aria-label="Quick filters" hidden></div>
 
     <main id="map" tabindex="0" aria-label="Map"></main>
 
     <div id="announcer" class="sr-only" aria-live="polite"></div>
     <div id="status">Click a highlighted country to explore its mountains.</div>
 
-    <aside id="panel" aria-hidden="true" inert aria-labelledby="panel-title">
-      <button id="panel-grip" class="grip" type="button" aria-label="Make details taller" aria-expanded="false"></button>
-      <div class="panel-bar">
-        <div id="panel-nav"></div>
-        <button id="panel-close" type="button" aria-label="Close details" title="Close (Esc)">×</button>
-      </div>
-      <div id="panel-body"></div>
-    </aside>
 
     <script type="module" src="/src/main.ts"></script>
   </body>

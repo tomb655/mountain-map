@@ -56,7 +56,7 @@ export const WORDS: [string, string, string, string][] = [
   ["Any weather", "Jedes Wetter", "Toute météo", "Qualsiasi meteo"],
   ["Checking the forecast…", "Wetterbericht wird geprüft…", "Vérification des prévisions…", "Controllo delle previsioni…"],
   ["Gear you'll take", "Deine Ausrüstung", "Votre matériel", "L'attrezzatura che porti"],
-  ["Walking gear is assumed. Untick anything you won't carry to hide the peaks that need it.", "Wanderausrüstung wird vorausgesetzt. Entferne den Haken bei allem, was du nicht mitnimmst, um Gipfel auszublenden, die es brauchen.", "L'équipement de randonnée est supposé. Décochez ce que vous n'emporterez pas pour masquer les sommets qui en ont besoin.", "Si presume l'attrezzatura da escursionismo. Togli la spunta a ciò che non porterai per nascondere le cime che lo richiedono."],
+  ["Walking gear is assumed. Switch off anything you won't carry to hide the peaks that need it.", "Wanderausrüstung wird vorausgesetzt. Schalte alles aus, was du nicht mitnimmst, um Gipfel auszublenden, die es brauchen.", "L'équipement de randonnée est supposé. Désactivez ce que vous n'emporterez pas pour masquer les sommets qui en ont besoin.", "Si presume l'attrezzatura da escursionismo. Disattiva ciò che non porterai per nascondere le cime che lo richiedono."],
   ["Route information", "Routeninformation", "Informations sur l'itinéraire", "Informazioni sull'itinerario"],
   ["Written route", "Beschriebene Route", "Itinéraire rédigé", "Itinerario descritto"],
   ["Estimated from map data", "Aus Kartendaten geschätzt", "Estimé d'après la carte", "Stimato dai dati della mappa"],
@@ -231,10 +231,24 @@ export const WORDS: [string, string, string, string][] = [
   ["Most recent", "Zuletzt", "Les plus récentes", "Le più recenti"],
   ["Last ticked", "Zuletzt abgehakt", "Derniers cochés", "Ultime segnate"],
   ["Share as picture", "Als Bild teilen", "Partager en image", "Condividi come immagine"],
+  ["More", "Mehr", "Plus", "Altro"],
+  ["More links and tools", "Weitere Links und Werkzeuge", "Autres liens et outils", "Altri link e strumenti"],
+  ["Lowest height", "Niedrigste Höhe", "Altitude minimale", "Altezza minima"],
+  ["Highest height", "Höchste Höhe", "Altitude maximale", "Altezza massima"],
+  ["Show in the sidebar", "In der Seitenleiste zeigen", "Afficher dans le panneau", "Mostra nel pannello"],
+  ["Quick filters", "Schnellfilter", "Filtres rapides", "Filtri rapidi"],
+  ["Month", "Monat", "Mois", "Mese"],
+  ["No grades", "Keine Schwierigkeit", "Aucune difficulté", "Nessuna difficoltà"],
+  ["Switch to dark mode", "Dunkles Design einschalten", "Passer en mode sombre", "Passa alla modalità scura"],
+  ["Switch to light mode", "Helles Design einschalten", "Passer en mode clair", "Passa alla modalità chiara"],
+  ["Dark mode", "Dunkles Design", "Mode sombre", "Modalità scura"],
+  ["Light mode", "Helles Design", "Mode clair", "Modalità chiara"],
 ];
 
 /** Sentences with numbers or names in them. */
 export const PATTERNS: [RegExp, Record<Exclude<Lang, "en">, string>][] = [
+  [/^([\d,]+) grades?$/, { de: "$1 Schwierigkeiten", fr: "$1 difficultés", it: "$1 difficoltà" }],
+  [/^Without ([\d,]+) items?$/, { de: "Ohne $1", fr: "Sans $1 élément(s)", it: "Senza $1 elementi" }],
   [/^All ranges \(([\d,]+)\)$/, { de: "Alle Gebirge ($1)", fr: "Tous les massifs ($1)", it: "Tutti i gruppi ($1)" }],
   [/^([\d,]+) routes? in this country checked so far\.$/, { de: "$1 Routen in diesem Land bisher geprüft.", fr: "$1 itinéraire(s) de ce pays vérifié(s) à ce jour.", it: "$1 itinerari di questo paese verificati finora." }],
   [/^([\d,]+) peaks$/, { de: "$1 Gipfel", fr: "$1 sommets", it: "$1 cime" }],

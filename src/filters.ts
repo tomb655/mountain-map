@@ -336,12 +336,6 @@ export function initFilters(cb: () => void) {
   };
   document.getElementById("filters-close")!.addEventListener("click", closeAndReturn);
   document.getElementById("filters-done")!.addEventListener("click", closeAndReturn);
-  document.addEventListener("click", (e) => {
-    if (!form.hidden && !form.contains(e.target as Node) && !btn.contains(e.target as Node)) {
-      form.hidden = true;
-      btn.setAttribute("aria-expanded", "false");
-    }
-  });
   form.addEventListener("change", (e) => {
     const t = e.target as HTMLInputElement | HTMLSelectElement;
     if (t instanceof HTMLInputElement && t.dataset.diff) state.diff[t.dataset.diff as DiffKey] = t.checked;
