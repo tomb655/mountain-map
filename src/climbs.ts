@@ -29,7 +29,10 @@ export function renderClimbs(el: HTMLElement, view: ClimbsView) {
   const highest = entries.reduce((a, b) => (b.heightM > a.heightM ? b : a));
   const dated = entries.filter((e) => e.date).sort((a, b) => b.date!.localeCompare(a.date!));
   const first = dated.length ? dated[dated.length - 1] : null;
-  const recent = (dated.length ? dated : [...entries].reverse()).slice(0, 8);
+  // The diary: dated climbs newest first, then undated ones with notes; up to 30.
+  const noted = entries.filter((e) => !e.date && (e.note || e.with || e.route)).reverse();
+  const recent = (dated.length || noted.length ? [...dated, ...noted] : [...entries].reverse()).slice(0, dated.length || noted.length ? 30 : 8);
+  const diary = dated.length > 0 || noted.length > 0;
   el.innerHTML =
     `<p class="climbs-big"><strong>${n(entries.length)}</strong> ${entries.length === 1 ? "peak" : "peaks"} climbed` +
     ` in ${n(countries.length)} ${countries.length === 1 ? "country" : "countries"}</p>` +
@@ -46,13 +49,17 @@ export function renderClimbs(el: HTMLElement, view: ClimbsView) {
       })
       .join("") +
     `</ul>` +
-    `<h3 class="climbs-h">${dated.length ? "Most recent" : "Last ticked"}</h3><ol class="trip-list climbs-recent">` +
+    `<h3 class="climbs-h">${diary ? "Diary" : "Last ticked"}</h3><ol class="trip-list climbs-recent${diary ? " climbs-diary" : ""}">` +
     recent
-      .map(
-        (e) =>
+      .map((e) => {
+        const bits = [height(e.heightM), e.date ? dateText(e.date) : "", e.with ? `with ${esc(e.with)}` : "", e.route ? `by ${esc(e.route)}` : ""].filter(Boolean);
+        return (
           `<li><button type="button" class="trip-open" data-id="${esc(e.id)}">${esc(e.name)}<span class="sr-only">, </span>` +
-          `<span class="sub">${height(e.heightM)}${e.date ? ` · ${dateText(e.date)}` : ""}</span></button></li>`,
-      )
+          `<span class="sub">${bits.join(" · ")}</span>` +
+          (e.note ? `<span class="sr-only">. </span><span class="diary-note">${esc(e.note)}</span>` : "") +
+          `</button></li>`
+        );
+      })
       .join("") +
     `</ol>` +
     `<div class="trip-actions"><button type="button" data-climbs="show">Show on map</button><button type="button" data-climbs="picture">Share as picture</button></div>`;

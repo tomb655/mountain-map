@@ -273,6 +273,23 @@ export const WORDS: [string, string, string, string][] = [
   ["Pick a country below, or search for a peak by name (", "Wähle unten ein Land oder suche einen Gipfel nach Namen (", "Choisissez un pays ci-dessous, ou cherchez un sommet par son nom (", "Scegli un paese qui sotto o cerca una cima per nome ("],
   ["The buttons over the map narrow the peaks by difficulty, time, climb and more.", "Die Knöpfe über der Karte grenzen die Gipfel nach Schwierigkeit, Zeit, Aufstieg und mehr ein.", "Les boutons sur la carte filtrent les sommets par difficulté, durée, dénivelé et plus.", "I pulsanti sulla mappa filtrano le cime per difficoltà, tempo, dislivello e altro."],
   ["Open a peak for its route, gear and forecast. The gear button by Back to world has dark mode, units and safety notes.", "Öffne einen Gipfel für Route, Ausrüstung und Wetter. Das Zahnrad neben „Zurück zur Welt“ hat dunkles Design, Einheiten und Sicherheitshinweise.", "Ouvrez un sommet pour son itinéraire, son matériel et la météo. La roue dentée près de « Retour au monde » donne le mode sombre, les unités et les conseils de sécurité.", "Apri una cima per itinerario, attrezzatura e meteo. L'ingranaggio accanto a «Torna al mondo» ha modalità scura, unità e note di sicurezza."],
+  ["Your notes", "Deine Notizen", "Vos notes", "Le tue note"],
+  ["With", "Mit", "Avec", "Con"],
+  ["Route taken", "Gewählte Route", "Itinéraire suivi", "Itinerario seguito"],
+  ["Notes", "Notizen", "Notes", "Note"],
+  ["Kept in this browser with your climbed list, and included when you export it.", "Wird mit deiner Liste in diesem Browser gespeichert und beim Export mitgenommen.", "Gardées dans ce navigateur avec votre liste, et incluses quand vous l'exportez.", "Conservate nel browser con il tuo elenco e incluse quando lo esporti."],
+  ["Diary", "Tagebuch", "Journal", "Diario"],
+  ["Show all", "Alle zeigen", "Tout afficher", "Mostra tutte"],
+  ["All done!", "Alles geschafft!", "Tout est fait !", "Tutte fatte!"],
+  ["Good summit forecast", "Gute Gipfelprognose", "Bonnes prévisions au sommet", "Previsioni buone in vetta"],
+  ["Poor summit forecast", "Schlechte Gipfelprognose", "Mauvaises prévisions au sommet", "Previsioni cattive in vetta"],
+  ["Drag to reorder", "Zum Umsortieren ziehen", "Glisser pour réordonner", "Trascina per riordinare"],
+  ["Finding the height here…", "Höhe wird ermittelt…", "Recherche de l'altitude…", "Ricerca della quota…"],
+  ["No height known here.", "Hier ist keine Höhe bekannt.", "Altitude inconnue ici.", "Quota non nota qui."],
+  ["Couldn't get the height here. Check your connection.", "Die Höhe konnte nicht geladen werden. Prüfe deine Verbindung.", "Impossible d'obtenir l'altitude. Vérifiez votre connexion.", "Impossibile ottenere la quota. Controlla la connessione."],
+  ["Offline: showing what's saved on this device", "Offline: zeigt, was auf diesem Gerät gespeichert ist", "Hors ligne : affiche ce qui est enregistré sur cet appareil", "Offline: mostra ciò che è salvato sul dispositivo"],
+  ["Saved", "Gespeichert", "Enregistré", "Salvato"],
+  ["not saved for offline, ", "nicht offline gespeichert, ", "non enregistré hors ligne, ", "non salvato offline, "],
 ];
 
 /** Sentences with numbers or names in them. */

@@ -12,7 +12,8 @@ import { parseHash, buildHash, shareUrlFor, adoptPathRoute, type Route } from ".
 import { fillQr } from "./qr";
 import { fillRouteMap } from "./routemap";
 import { renderClimbs, climbsPicture, type ClimbsView } from "./climbs";
-import { tripEntries, inTrip, toggleTrip, removeFromTrip, moveInTrip, clearTrip, setTrip, entriesFor, tripHash, renderTrip, type TripEntry } from "./trip";
+import { tripEntries, inTrip, toggleTrip, removeFromTrip, moveInTrip, moveTripTo, setTripDay, clearTrip, setTrip, entriesFor, tripHash, renderTrip, type TripEntry } from "./trip";
+import { weatherGood, loadWeather } from "./weather";
 import { initList, setListData, refreshList, setActive, orderedPeaks, focusNearest, showNearest, hoverRow } from "./list";
 import { countryFor } from "./nearme";
 import { esc, normalise, distanceKm, miniPhoto, downloadFile, ruleText, readIndex, searchRank } from "./util";
@@ -23,11 +24,14 @@ import { initI18n } from "./i18n";
 import "./side";
 import "./quick";
 import { fillHome, getHome } from "./settings";
-import { isClimbed, climbedEntry, setClimbed, setClimbedDate, climbedCount, climbedInCountry, climbedEntries, totalClimbed } from "./climbed";
+import { isClimbed, climbedEntry, setClimbed, setClimbedDate, setClimbedNote, type NoteField, climbedCount, climbedInCountry, climbedEntries, totalClimbed, getClimbedFilter } from "./climbed";
 
 initI18n(); // before anything draws: swaps interface text when German, French or Italian is chosen
 
 const configs = countryConfigs as CountryConfig[];
+/** Offline, and the countries saved on this device (see setOffline below). */
+let offline = !navigator.onLine;
+let savedIsos = new Set<string>();
 const configByIso = new Map(configs.map((c) => [c.iso, c]));
 
 // ---------- Map ----------
@@ -220,6 +224,7 @@ function baseStyle(feature?: GeoJSON.Feature): L.PathOptions {
     if (iso === currentIso) return { color: "#1d4ed8", weight: 2, fillOpacity: 0, opacity: 0.9 };
     return { color: "#6b7280", weight: 0.6, fillColor: "#e5e7eb", fillOpacity: 0.55, opacity: 0.6 };
   }
+  if (hasData(iso) && offline && !savedIsos.has(iso)) return { color: "#64748b", weight: 0.8, fillColor: "#94a3b8", fillOpacity: 0.35, opacity: 0.7, dashArray: "3 3" };
   return hasData(iso)
     ? { color: "#1e3a8a", weight: 1.2, fillColor: "#2563eb", fillOpacity: 0.45, opacity: 0.9 }
     : { color: "#6b7280", weight: 0.6, fillColor: "#e5e7eb", fillOpacity: 0.78, opacity: 0.8 };
@@ -929,7 +934,14 @@ function climbedControl(m: Mountain): string {
     (e
       ? `<label>on <input type="date" id="climb-date" value="${esc(e.date ?? "")}" max="${today}" aria-label="Date climbed (optional)" /></label>`
       : "") +
-    `</div>`
+    `</div>` +
+    (e
+      ? `<details class="climb-notes"${e.with || e.route || e.note ? " open" : ""}><summary>Your notes</summary>` +
+        `<label>With <input type="text" data-note="with" value="${esc(e.with ?? "")}" maxlength="200" autocomplete="off" /></label>` +
+        `<label>Route taken <input type="text" data-note="route" value="${esc(e.route ?? "")}" maxlength="200" autocomplete="off" /></label>` +
+        `<label>Notes <textarea data-note="note" rows="3" maxlength="2000">${esc(e.note ?? "")}</textarea></label>` +
+        `<p class="hint">Kept in this browser with your climbed list, and included when you export it.</p></details>`
+      : "")
   );
 }
 
@@ -1016,11 +1028,29 @@ async function drawTrip() {
   const token = ++tripRender;
   const list = shownTrip();
   const quick = list.map((e) => mountainsByIso.get(e.iso)?.find((m) => m.id === e.id) ?? e);
-  const view = { shared: !!sharedTrip, countryName: (iso: string) => configByIso.get(iso)?.name ?? iso, note: tripNote };
+  const view = {
+    shared: !!sharedTrip,
+    countryName: (iso: string) => configByIso.get(iso)?.name ?? iso,
+    note: tripNote,
+    day: (id: string) => list.find((e) => e.id === id)?.day,
+    weather: weatherGood,
+  };
   renderTrip(tripBody, { ...view, peaks: quick });
   const peaks = await resolveTrip(list);
   if (token !== tripRender) return;
   renderTrip(tripBody, { ...view, peaks });
+  // The summit forecast for each planned day in the next week (Open-Meteo gives eight days).
+  const soon = new Date(Date.now() + 7 * 864e5).toISOString().slice(0, 10);
+  const today = new Date().toISOString().slice(0, 10);
+  const dated = peaks.filter((p): p is Mountain => "lat" in p && !!view.day(p.id) && view.day(p.id)! >= today && view.day(p.id)! <= soon);
+  if (dated.length && dated.some((m) => weatherGood(m, view.day(m.id)!) === undefined)) {
+    void loadWeather(dated).then(
+      () => {
+        if (token === tripRender) renderTrip(tripBody, { ...view, peaks });
+      },
+      () => {},
+    );
+  }
   void fillQr(tripBody);
   tripPeaks = peaks.filter((p): p is Mountain => "lat" in p);
   tripLayer.clearLayers();
@@ -1077,16 +1107,20 @@ function fitTrip() {
 }
 
 /** "#/trip?p=a,b": open those peaks as a trip. Saved as yours if you have none, else offered. */
-async function openSharedTrip(ids: string[]) {
+async function openSharedTrip(ids: string[], days: string[] = []) {
   const known = ids.filter((id) => hasData(id.split("-")[0]));
   const peaks: TripEntry[] = [];
   for (const iso of new Set(known.map((id) => id.split("-")[0]))) await loadMountains(iso).catch(() => []);
   for (const id of known) {
     const m = mountainsByIso.get(id.split("-")[0])?.find((x) => x.id === id);
-    if (m) peaks.push(...entriesFor([m]));
+    if (m) {
+      const [entry] = entriesFor([m]);
+      const d = days[ids.indexOf(id)];
+      peaks.push(d && /^\d{4}-\d{2}-\d{2}$/.test(d) ? { ...entry, day: d } : entry);
+    }
   }
   const missing = ids.length - peaks.length;
-  const same = peaks.length === tripEntries().length && peaks.every((p, i) => tripEntries()[i]?.id === p.id);
+  const same = peaks.length === tripEntries().length && peaks.every((p, i) => tripEntries()[i]?.id === p.id && (tripEntries()[i]?.day ?? "") === (p.day ?? ""));
   if (!tripEntries().length || same) {
     if (!same) setTrip(peaks, "replace");
     sharedTrip = null;
@@ -1112,6 +1146,48 @@ window.addEventListener("tripchange", () => {
     b.textContent = on ? "✓ In your trip" : "+ Add to trip";
   }
 });
+tripBody.addEventListener("change", (e) => {
+  const t = e.target as HTMLInputElement;
+  if (t.dataset.day && !sharedTrip) setTripDay(t.dataset.day, t.value);
+});
+
+// Drag a peak by its grip to a new place (the ↑ ↓ buttons do the same from the keyboard).
+let dragId: string | null = null;
+tripBody.addEventListener("pointerdown", (e) => {
+  const grip = (e.target as HTMLElement).closest<HTMLElement>("[data-grip]");
+  if (!grip || sharedTrip) return;
+  e.preventDefault();
+  dragId = grip.dataset.grip!;
+  grip.setPointerCapture(e.pointerId);
+  grip.closest("li")?.classList.add("dragging");
+});
+tripBody.addEventListener("pointermove", (e) => {
+  if (!dragId) return;
+  const over = document.elementFromPoint(e.clientX, e.clientY)?.closest<HTMLLIElement>(".trip-list > li");
+  for (const li of tripBody.querySelectorAll(".trip-list > li.drop-above, .trip-list > li.drop-below")) li.classList.remove("drop-above", "drop-below");
+  if (over && over.dataset.id !== dragId) {
+    const r = over.getBoundingClientRect();
+    over.classList.add(e.clientY < r.top + r.height / 2 ? "drop-above" : "drop-below");
+  }
+});
+const endDrag = (e: PointerEvent) => {
+  if (!dragId) return;
+  const id = dragId;
+  dragId = null;
+  const items = [...tripBody.querySelectorAll<HTMLLIElement>(".trip-list > li")];
+  const target = items.find((li) => li.classList.contains("drop-above") || li.classList.contains("drop-below"));
+  for (const li of items) li.classList.remove("dragging", "drop-above", "drop-below");
+  if (!target || e.type === "pointercancel") return;
+  const order = items.map((li) => li.dataset.id).filter((x) => x !== id);
+  let to = order.indexOf(target.dataset.id!);
+  if (target.classList.contains("drop-below") || e.clientY >= target.getBoundingClientRect().top + target.offsetHeight / 2) to += 1;
+  moveTripTo(id, to);
+  const name = tripEntries().find((x) => x.id === id)?.name;
+  announce(`${name ?? "Peak"} moved to number ${tripEntries().findIndex((x) => x.id === id) + 1}`);
+};
+tripBody.addEventListener("pointerup", endDrag);
+tripBody.addEventListener("pointercancel", endDrag);
+
 tripBody.addEventListener("click", async (e) => {
   const t = e.target as HTMLElement;
   const open = t.closest<HTMLButtonElement>("button.trip-open");
@@ -1176,7 +1252,7 @@ tripBody.addEventListener("click", async (e) => {
     window.print();
   } else if (act === "copy") {
     const b = t.closest<HTMLButtonElement>("button")!;
-    const url = `${location.origin}${import.meta.env.BASE_URL}${tripHash(shownTrip().map((x) => x.id))}`;
+    const url = `${location.origin}${import.meta.env.BASE_URL}${tripHash(shownTrip().map((x) => x.id), shownTrip().map((x) => x.day))}`;
     try {
       if (typeof navigator.share === "function" && window.matchMedia("(pointer: coarse)").matches) await navigator.share({ title: "Mountain Map trip", url });
       else {
@@ -1293,6 +1369,8 @@ void drawClimbs();
 document.getElementById("panel-body")!.addEventListener("change", (e) => {
   const t = e.target as HTMLInputElement;
   if (currentPeak && t.id === "climb-date") setClimbedDate(currentPeak.id, t.value);
+  const field = (t as HTMLElement).dataset.note as NoteField | undefined;
+  if (currentPeak && field) setClimbedNote(currentPeak.id, field, t.value);
 });
 
 // A tick changes that peak's icon, its list row and the progress count.
@@ -1388,6 +1466,29 @@ document.getElementById("panel-body")!.addEventListener("click", (e) => {
   if (routeLine && (e.target as HTMLElement).closest("button[data-route-fit]")) map.fitBounds(routeLine.getBounds(), { ...viewPadding(), maxZoom: 15 });
 });
 
+// Right-click (or long-press on a phone) anywhere on the map: the height there, from Open-Meteo's
+// free elevation service (Copernicus 90 m data), and how far it is from the open peak.
+const heightPopup = L.popup({ className: "height-pop", autoPan: false, closeButton: true });
+let heightAsk = 0;
+map.on("contextmenu", (e: L.LeafletMouseEvent) => {
+  const { lat, lng } = e.latlng;
+  const ask = ++heightAsk;
+  const from = currentPeak ? ` · ${distance(distanceKm({ lat, lon: lng }, currentPeak))} from ${esc(currentPeak.name)}` : "";
+  heightPopup.setLatLng(e.latlng).setContent(`<span role="status">Finding the height here…</span>`).openOn(map);
+  void fetch(`https://api.open-meteo.com/v1/elevation?latitude=${lat.toFixed(5)}&longitude=${lng.toFixed(5)}`)
+    .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
+    .then((j: { elevation?: number[] }) => {
+      if (ask !== heightAsk) return;
+      const m = j.elevation?.[0];
+      heightPopup.setContent(
+        typeof m === "number" && Number.isFinite(m)
+          ? `<span role="status"><strong>${height(Math.round(m))}</strong> here${from}</span>`
+          : `<span role="status">No height known here.</span>`,
+      );
+    })
+    .catch(() => ask === heightAsk && heightPopup.setContent(`<span role="status">Couldn't get the height here. Check your connection.</span>`));
+});
+
 function hidePeak(opts: { sync?: boolean } = {}) {
   drawRoute(null);
   if (!currentPeak) return closePanel();
@@ -1467,8 +1568,9 @@ async function applyRoute(r: Route) {
   }
   if (r.iso === "TRIP") {
     const ids = (r.params.get("p") ?? "").split(",").map((x) => x.trim()).filter(Boolean);
+    const days = (r.params.get("d") ?? "").split(",").map((x) => x.trim());
     history.replaceState(null, "", location.pathname + location.search);
-    await openSharedTrip(ids);
+    await openSharedTrip(ids, days);
     return;
   }
   applyingRoute = true;
@@ -1601,8 +1703,10 @@ function renderCountries() {
             const done = climbedInCountry(c.iso);
             const bits = [count != null ? `${n(count)} ${c.groupName ?? "peaks"}` : "", ruleText(c)].filter(Boolean).join(", ");
             return (
-              `<li><button type="button" data-iso="${esc(c.iso)}">` +
+              `<li><button type="button" data-iso="${esc(c.iso)}"${offline && !savedIsos.has(c.iso) ? ' class="unsaved"' : ""}>` +
               `<span class="cn">${esc(c.name)}</span><span class="sr-only">, </span>` +
+              (offline && savedIsos.has(c.iso) ? `<span class="saved-tag">Saved</span><span class="sr-only">, </span>` : "") +
+              (offline && !savedIsos.has(c.iso) ? `<span class="sr-only">not saved for offline, </span>` : "") +
               `<span class="cr">${esc(bits)}</span>` +
               (done ? `<span class="sr-only">, </span><span class="cd"><span aria-hidden="true">✓ </span>${n(done)} climbed</span>` : "") +
               `</button></li>`
@@ -1669,11 +1773,32 @@ function renderStatus() {
         return `<span title="${n(c)} ${name}"><span class="swatch ${d}" aria-hidden="true"></span>${n(c)}<span class="mix-name"> ${name}</span><span class="sr-only">,</span></span>`;
       })
       .join("")}</span>` +
-    (climbedCount(all) ? `<span class="progress" title="Peaks you've climbed in ${esc(cfg.name)}">✓ ${n(climbedCount(all))} of ${n(all.length)} climbed</span>` : "") +
+    progressHtml(cfg, all) +
     (shown.length ? `<button type="button" id="zoom-results">Zoom to these</button>` : "");
 }
+/** Your progress through this country's list ("12 of 282 Munros and Furths"), with a way to see what's left. */
+function progressHtml(cfg: CountryConfig, all: Mountain[]): string {
+  const done = climbedCount(all);
+  if (!done) return "";
+  const group = cfg.groupName ?? "peaks";
+  const left = all.length - done;
+  const todo = getClimbedFilter() === "todo";
+  return (
+    `<span class="progress"><span>✓ ${n(done)} of ${n(all.length)} ${esc(group)} climbed</span>` +
+    `<progress max="${all.length}" value="${done}" aria-label="${esc(`${n(done)} of ${n(all.length)} ${group} climbed`)}"></progress>` +
+    (left ? `<button type="button" id="show-left">${todo ? "Show all" : `Show the ${n(left)} left`}</button>` : `<span class="all-done">All done!</span>`) +
+    `</span>`
+  );
+}
 statusEl.addEventListener("click", (e) => {
-  if ((e.target as HTMLElement).id === "zoom-results") zoomToResults();
+  const id = (e.target as HTMLElement).id;
+  if (id === "zoom-results") zoomToResults();
+  if (id === "show-left") {
+    const todo = getClimbedFilter() === "todo";
+    document.querySelector<HTMLInputElement>(`#filters input[name="climbed"][value="${todo ? "all" : "todo"}"]`)?.click();
+    renderStatus();
+    document.getElementById("show-left")?.focus();
+  }
 });
 
 document.getElementById("legend")!.innerHTML =
@@ -1753,6 +1878,40 @@ void loadCountries().then(() => {
 if (import.meta.env.PROD && "serviceWorker" in navigator) {
   window.addEventListener("load", () => void navigator.serviceWorker.register(`${import.meta.env.BASE_URL}sw.js`));
 }
+// While offline: a note in the top bar, and countries not saved on this device greyed out (on the
+// world map and in the list) so it's clear which will open.
+async function findSaved() {
+  savedIsos = new Set(mountainsByIso.keys());
+  try {
+    for (const name of await caches.keys()) {
+      if (!name.startsWith("data-")) continue;
+      for (const req of await (await caches.open(name)).keys()) {
+        const m = req.url.match(/\/data\/([A-Z]{2})\.(?:lite\.)?json/);
+        if (m) savedIsos.add(m[1]);
+      }
+    }
+  } catch {
+    /* no cache storage here */
+  }
+}
+const offlineNote = document.createElement("p");
+offlineNote.id = "offline-note";
+offlineNote.className = "offline-note";
+offlineNote.hidden = true;
+offlineNote.innerHTML = `<span aria-hidden="true">●</span> Offline: showing what's saved on this device`;
+document.querySelector(".side-top")?.after(offlineNote);
+async function setOffline(on: boolean) {
+  offline = on;
+  if (on) await findSaved();
+  offlineNote.hidden = !on;
+  document.body.classList.toggle("offline", on);
+  renderCountries();
+  countriesLayer?.setStyle(baseStyle);
+}
+window.addEventListener("offline", () => void setOffline(true));
+window.addEventListener("online", () => void setOffline(false));
+if (offline) void setOffline(true);
+
 const connectionNote = (text: string) => (currentIso ? flashStatus(text) : (setStatus(text), announce(text)));
 window.addEventListener("offline", () =>
   connectionNote("You're offline. Countries you've opened before, and map areas you've looked at, still work."),

@@ -16,33 +16,10 @@
     <meta property="og:title" content="Informazioni su Mountain Map" />
     <meta property="og:description" content="Da dove vengono cime, itinerari e previsioni, e come usarli in sicurezza." />
     <meta property="og:image" content="og-image.png" />
-    <style>
-      :root { --ink: #0f172a; --muted: #475569; --line: #e2e8f0; --blue: #1d4ed8; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); }
-      body { margin: 0; background: #f8fafc; line-height: 1.55; }
-      header { background: #fff; border-bottom: 1px solid var(--line); }
-      .wrap { max-width: 44rem; margin: 0 auto; padding: 0 20px; }
-      header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 14px; padding-bottom: 14px; }
-      .brand { font-weight: 700; color: var(--ink); text-decoration: none; }
-      .open { background: var(--blue); color: #fff; padding: 8px 14px; border-radius: 8px; text-decoration: none; font-weight: 600; }
-      .open:hover { background: #1e40af; }
-      main { padding: 8px 0 48px; }
-      h1 { font-size: 1.7rem; line-height: 1.2; margin: 28px 0 8px; }
-      h2 { font-size: 1.15rem; margin: 32px 0 6px; }
-      p, li { max-width: 40rem; }
-      a { color: var(--blue); }
-      .lead { font-size: 1.08rem; color: var(--muted); margin-top: 0; }
-      .safety { background: #fff7ed; border: 1px solid #fed7aa; border-left: 4px solid #ea580c; border-radius: 8px; padding: 4px 18px; margin: 20px 0; }
-      .safety h2 { margin-top: 14px; }
-      dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 16px; margin: 8px 0; }
-      dt { font-weight: 600; }
-      dd { margin: 0; }
-      @media (max-width: 560px) { dl { grid-template-columns: 1fr; } dd { margin-bottom: 8px; } }
-      footer { color: var(--muted); font-size: 0.9rem; border-top: 1px solid var(--line); padding: 16px 0 32px; }
-      a:focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
-      .langs { font-size: 0.9rem; margin: 18px 0 0; color: var(--muted); }
-      .langs [aria-current] { font-weight: 700; color: var(--ink); text-decoration: none; }
-      .mt { font-size: 0.9rem; color: var(--muted); }
-    </style>
+    <script>
+      try { const t = localStorage.getItem("mountain-map-theme-v1"); document.documentElement.dataset.theme = t === "dark" || t === "light" ? t : matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"; } catch {}
+    </script>
+    <link rel="stylesheet" href="page.css" />
   </head>
   <body>
     <header>
@@ -84,6 +61,7 @@
         <li><kbd>/</kbd> ricerca, <kbd>L</kbd> elenco delle cime, <kbd>F</kbd> filtri, <kbd>P</kbd> torna alla cima aperta, <kbd>D</kbd> modalità scura sì o no.</li>
         <li><kbd>←</kbd> e <kbd>→</kbd> scorrono le cime quando una è aperta; <kbd>Esc</kbd> la chiude.</li>
         <li>Sulla mappa le frecce spostano la vista, <kbd>+</kbd> e <kbd>−</kbd> fanno zoom e <kbd>Invio</kbd> va alla cima dell'elenco più vicina al centro.</li>
+        <li>Clic destro sulla mappa (o pressione prolungata sul telefono) per vedere la quota in quel punto.</li>
       </ul>
 
       <h2>Da dove vengono le informazioni</h2>

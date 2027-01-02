@@ -11,6 +11,8 @@ export interface TripEntry {
   name: string;
   heightM: number;
   iso: string;
+  /** The day you plan to climb it, YYYY-MM-DD (optional). */
+  day?: string;
 }
 
 const KEY = "mountain-map-trip-v1";
@@ -32,6 +34,7 @@ function save() {
 }
 
 const entryOf = (m: Mountain): TripEntry => ({ id: m.id, name: m.name, heightM: m.heightM, iso: m.id.split("-")[0] });
+const dayOf = (id: string) => entries.find((e) => e.id === id)?.day;
 
 export const tripEntries = (): readonly TripEntry[] => entries;
 export const inTrip = (id: string) => entries.some((e) => e.id === id);
@@ -53,6 +56,23 @@ export function moveInTrip(id: string, delta: number) {
   entries = next;
   save();
 }
+/** Drag and drop: put a peak at a new place in the order. */
+export function moveTripTo(id: string, to: number) {
+  const i = entries.findIndex((e) => e.id === id);
+  if (i < 0 || to === i) return;
+  const next = entries.filter((e) => e.id !== id);
+  next.splice(Math.max(0, Math.min(next.length, to)), 0, entries[i]);
+  entries = next;
+  save();
+}
+export function setTripDay(id: string, day: string) {
+  const e = entries.find((x) => x.id === id);
+  if (!e) return;
+  if (/^\d{4}-\d{2}-\d{2}$/.test(day)) e.day = day;
+  else delete e.day;
+  entries = [...entries];
+  save();
+}
 export function clearTrip() {
   entries = [];
   save();
@@ -63,9 +83,12 @@ export function setTrip(list: TripEntry[], mode: "replace" | "add") {
   save();
 }
 export const entriesFor = (peaks: Mountain[]) => peaks.map(entryOf);
+export { dayOf as tripDayOf };
 
 /** The link that opens this list of peaks as a trip. */
-export const tripHash = (ids: string[]) => `#/trip?p=${ids.map(encodeURIComponent).join(",")}`;
+/** A trip's link; days go along when any are set ("&d=2027-07-01,,2027-07-02"). */
+export const tripHash = (ids: string[], days: (string | undefined)[] = []) =>
+  `#/trip?p=${ids.map(encodeURIComponent).join(",")}${days.some(Boolean) ? `&d=${ids.map((_, i) => days[i] ?? "").join(",")}` : ""}`;
 
 // ---------- The card ----------
 
@@ -76,6 +99,10 @@ export interface TripView {
   shared: boolean;
   countryName: (iso: string) => string;
   note?: string;
+  /** The planned day of each peak, by id. */
+  day?: (id: string) => string | undefined;
+  /** The summit forecast for a peak on a day: true good, false poor, undefined not known (yet, or too far ahead). */
+  weather?: (m: Mountain, day: string) => boolean | undefined;
 }
 
 const isFull = (p: Mountain | TripEntry): p is Mountain => "lat" in p;
@@ -84,6 +111,8 @@ function hoursText(v: string | undefined): string {
   if (!v) return "";
   return /day|hour|week|min/i.test(v) ? v : v.replace(/^(\d[\d.,–-]*)/, "$1 hours");
 }
+
+const dayText = (d: string) => new Date(`${d}T12:00:00`).toLocaleDateString(undefined, { weekday: "short", day: "numeric", month: "short" });
 
 function summary(view: TripView): string {
   const { peaks } = view;
@@ -100,6 +129,8 @@ function summary(view: TripView): string {
   ];
   if (ascents.length) bits.push(`about ${climb(ascents.reduce((a, b) => a + b, 0))} of climbing${ascents.length < peaks.length ? ` for ${ascents.length} of them` : ""}`);
   if (dists.length) bits.push(`${distance(dists.reduce((a, b) => a + b, 0))} of walking${dists.length < peaks.length ? ` for ${dists.length} of them` : ""}`);
+  const days = [...new Set(peaks.map((p) => view.day?.(p.id)).filter(Boolean))];
+  if (days.length > 1) bits.push(`over ${days.length} days`);
   if (hours.length) bits.push(`up to ${Math.round(hours.reduce((a, b) => a + b, 0))} hours on the routes${hours.length < peaks.length ? ` (${hours.length} known)` : ""}`);
   return `<p class="trip-sum">${bits.join(", ")}.</p>`;
 }
@@ -140,9 +171,19 @@ export function renderTrip(el: HTMLElement, view: TripView) {
       if (prev && isFull(prev)) bits.push(`${distance(distanceKm(prev, p))} from ${esc(prev.name)}`);
     } else bits.push(esc(view.countryName(p.iso)));
     const name = esc(p.name);
+    const day = view.day?.(p.id) ?? ("day" in p ? p.day : undefined);
+    const wx = day && isFull(p) ? view.weather?.(p, day) : undefined;
+    const wxHtml = wx === undefined ? "" : `<span class="trip-wx ${wx ? "good" : "poor"}">${wx ? "Good summit forecast" : "Poor summit forecast"}</span>`;
+    const dayHtml = view.shared
+      ? day
+        ? `<span class="trip-day">${esc(dayText(day))}</span>`
+        : ""
+      : `<label class="trip-day"><span class="sr-only">Day for ${name}</span><input type="date" data-day="${esc(p.id)}" value="${esc(day ?? "")}" /></label>`;
     return (
-      `<li><span class="trip-n" aria-hidden="true">${i + 1}</span>` +
-      `<button type="button" class="trip-open" data-id="${esc(p.id)}">${name}<span class="sr-only">, </span><span class="sub">${bits.join(" · ")}</span></button>` +
+      `<li data-id="${esc(p.id)}"><span class="trip-n" aria-hidden="true">${i + 1}</span>` +
+      (view.shared ? "" : `<span class="trip-grip" data-grip="${esc(p.id)}" aria-hidden="true" title="Drag to reorder">⋮⋮</span>`) +
+      `<span class="trip-main"><button type="button" class="trip-open" data-id="${esc(p.id)}">${name}<span class="sr-only">, </span><span class="sub">${bits.join(" · ")}</span></button>` +
+      `<span class="trip-when">${dayHtml}${wxHtml}</span></span>` +
       (view.shared
         ? ""
         : `<span class="trip-ctl">` +
@@ -172,6 +213,6 @@ export function renderTrip(el: HTMLElement, view: TripView) {
         (view.shared ? "" : `<button type="button" data-trip="clear">Clear trip</button>`) +
         `</div>` +
         `<p class="hint" id="trip-offline" aria-live="polite"></p>` +
-        `<p class="print-only print-link"><span class="print-qr" data-qr="${esc(location.origin + import.meta.env.BASE_URL + tripHash(peaks.map((p) => p.id)))}" role="img" aria-label="QR code for this trip"></span>Online: ${esc(location.origin + import.meta.env.BASE_URL + tripHash(peaks.map((p) => p.id)))}<br>Printed ${esc(new Date().toLocaleDateString(undefined, { day: "numeric", month: "long", year: "numeric" }))} from Mountain Map. Check each route, conditions and a mountain forecast before you go.</p>`
+        `<p class="print-only print-link"><span class="print-qr" data-qr="${esc(location.origin + import.meta.env.BASE_URL + tripHash(peaks.map((p) => p.id), peaks.map((p) => view.day?.(p.id))))}" role="img" aria-label="QR code for this trip"></span>Online: ${esc(location.origin + import.meta.env.BASE_URL + tripHash(peaks.map((p) => p.id), peaks.map((p) => view.day?.(p.id))))}<br>Printed ${esc(new Date().toLocaleDateString(undefined, { day: "numeric", month: "long", year: "numeric" }))} from Mountain Map. Check each route, conditions and a mountain forecast before you go.</p>`
       : `<p class="trip-empty">No peaks yet. Open a peak and choose <strong>Add to trip</strong> to plan several together, then share them as one link.</p>`);
 }

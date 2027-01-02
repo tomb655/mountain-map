@@ -44,8 +44,10 @@ const withData = countries.filter((c) => fs.existsSync(path.join(DIST, "data", `
 const absolute = (html) => html.replace(/\b(href|src)="(?![a-z][a-z0-9+.-]*:|\/|#)([^"]*)"/gi, `$1="${BASE}$2"`);
 
 const STATIC_CSS =
+  // Shown only without scripts: the map's own colours and type (the app's stylesheet is on the page).
   "<style>.js .static-page{display:none}.static-page{position:relative;z-index:3000;max-width:40rem;margin:72px auto 24px;" +
-  "padding:16px 20px;background:#fff;border-radius:10px;line-height:1.5;font-family:system-ui,sans-serif}" +
+  "padding:16px 20px;background:var(--panel,#fff);color:var(--ink,#1c2733);border:1px solid var(--line,#e2e7eb);border-radius:14px;line-height:1.55}" +
+  ".static-page a{color:var(--link,#1d4ed8)}" +
   ".static-page ul{columns:2}</style>";
 
 /** A preview-sized picture of a peak's Commons photo (Commons serves 960 px; see thumbUrl in src/util.ts). */

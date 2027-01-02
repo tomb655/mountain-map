@@ -10,7 +10,13 @@ export interface ClimbedEntry {
   iso: string;
   /** YYYY-MM-DD, optional. */
   date?: string;
+  /** Who you went with, the route you took, and anything else: all optional, all yours. */
+  with?: string;
+  route?: string;
+  note?: string;
 }
+export type NoteField = "with" | "route" | "note";
+export const NOTE_FIELDS: NoteField[] = ["with", "route", "note"];
 
 const KEY = "mountain-map-climbed-v1";
 const entries = new Map<string, ClimbedEntry>();
@@ -40,7 +46,7 @@ export const climbedEntries = (): ClimbedEntry[] => [...entries.values()];
 export const climbedInCountry = (iso: string) => [...entries.values()].filter((e) => e.iso === iso).length;
 
 export function setClimbed(m: Mountain, on: boolean) {
-  if (on) entries.set(m.id, { id: m.id, name: m.name, heightM: m.heightM, iso: isoOf(m.id), date: entries.get(m.id)?.date });
+  if (on) entries.set(m.id, { ...entries.get(m.id), id: m.id, name: m.name, heightM: m.heightM, iso: isoOf(m.id) });
   else entries.delete(m.id);
   save();
 }
@@ -50,6 +56,15 @@ export function setClimbedDate(id: string, date: string) {
   if (!e) return;
   if (date) e.date = date;
   else delete e.date;
+  save();
+}
+
+export function setClimbedNote(id: string, field: NoteField, value: string) {
+  const e = entries.get(id);
+  if (!e) return;
+  const v = value.trim().slice(0, 2000);
+  if (v) e[field] = v;
+  else delete e[field];
   save();
 }
 
@@ -87,8 +102,8 @@ const csvCell = (v: unknown) => {
 };
 
 export function exportCsv(): string {
-  const rows = [["country", "name", "height_m", "date_climbed", "id"]];
-  for (const e of sorted()) rows.push([e.iso, e.name, String(e.heightM), e.date ?? "", e.id]);
+  const rows = [["country", "name", "height_m", "date_climbed", "id", "with", "route", "notes"]];
+  for (const e of sorted()) rows.push([e.iso, e.name, String(e.heightM), e.date ?? "", e.id, e.with ?? "", e.route ?? "", e.note ?? ""]);
   return rows.map((r) => r.map(csvCell).join(",")).join("\n") + "\n";
 }
 
@@ -142,19 +157,29 @@ export function importText(text: string): number {
       heightM: Number(r.height_m),
       iso: r.country,
       date: r.date_climbed || undefined,
+      with: r.with || undefined,
+      route: r.route || undefined,
+      note: r.notes || undefined,
     }));
   }
   let added = 0;
   for (const it of items) {
     if (!it || typeof it.id !== "string" || !it.id) continue;
     if (!entries.has(it.id)) added++;
-    const date = typeof it.date === "string" && /^\d{4}-\d{2}-\d{2}$/.test(it.date) ? it.date : entries.get(it.id)?.date;
+    const old = entries.get(it.id);
+    const date = typeof it.date === "string" && /^\d{4}-\d{2}-\d{2}$/.test(it.date) ? it.date : old?.date;
+    const notes: Partial<Record<NoteField, string>> = {};
+    for (const f of NOTE_FIELDS) {
+      const v = typeof it[f] === "string" && it[f]!.trim() ? it[f]!.trim().slice(0, 2000) : old?.[f];
+      if (v) notes[f] = v;
+    }
     entries.set(it.id, {
       id: it.id,
       name: String(it.name ?? it.id),
       heightM: Number(it.heightM) || 0,
       iso: String(it.iso || isoOf(it.id)),
       ...(date ? { date } : {}),
+      ...notes,
     });
   }
   save();
