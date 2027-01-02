@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="alternate" hreflang="en" href="https://tomb655.github.io/mountain-map/c/AR/" />
+    <link rel="alternate" hreflang="de" href="https://tomb655.github.io/mountain-map/de/c/AR/" />
+    <link rel="alternate" hreflang="fr" href="https://tomb655.github.io/mountain-map/fr/c/AR/" />
+    <link rel="alternate" hreflang="it" href="https://tomb655.github.io/mountain-map/it/c/AR/" />
+    <link rel="alternate" hreflang="x-default" href="https://tomb655.github.io/mountain-map/c/AR/" />
+    <title>Mountains of Argentina: 303 peaks – Mountain Map</title>
+    <meta name="description" content="303 peaks in Argentina over 5,000 m, from Cerro Aconcagua (6,961 m), Nevado Ojos del Salado (6,891 m), Monte Pissis (6,795 m). Difficulty, normal routes, gear…" />
+    <link rel="canonical" href="https://tomb655.github.io/mountain-map/c/AR/" />
+    <meta property="og:site_name" content="Mountain Map" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Mountains of Argentina: 303 peaks – Mountain Map" />
+    <meta property="og:description" content="303 peaks in Argentina over 5,000 m, from Cerro Aconcagua (6,961 m), Nevado Ojos del Salado (6,891 m), Monte Pissis (6,795 m). Difficulty, normal routes, gear…" />
+    <meta property="og:url" content="https://tomb655.github.io/mountain-map/c/AR/" />
+    <meta property="og:image" content="https://tomb655.github.io/mountain-map/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Mountain Map: peaks coloured by difficulty on a topographic map" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","name":"Mountains of Argentina: 303 peaks – Mountain Map","description":"303 peaks in Argentina over 5,000 m, from Cerro Aconcagua (6,961 m), Nevado Ojos del Salado (6,891 m), Monte Pissis (6,795 m). Difficulty, normal routes, gear…","url":"https://tomb655.github.io/mountain-map/c/AR/","inLanguage":"en","about":{"@type":"Country","name":"Argentina"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Mountain Map","item":"https://tomb655.github.io/mountain-map/"},{"@type":"ListItem","position":2,"name":"Argentina","item":"https://tomb655.github.io/mountain-map/c/AR/"}]}]}</script>
+    <script>document.documentElement.classList.add("js")</script>
+    <style>.js .static-page{display:none}.static-page{position:relative;z-index:3000;max-width:40rem;margin:72px auto 24px;padding:16px 20px;background:var(--panel,#fff);color:var(--ink,#1c2733);border:1px solid var(--line,#e2e7eb);border-radius:14px;line-height:1.55}.static-page a{color:var(--link,#1d4ed8)}.static-page ul{columns:2}</style>
+    <link rel="manifest" href="/mountain-map/manifest.webmanifest" />
+    <!-- The world map waits for the outlines: start them with the scripts, and warm up the tile server. -->
+    <link rel="preload" href="/mountain-map/geo/countries.web.geojson" as="fetch" crossorigin />
+    <link rel="preconnect" href="https://a.tile.opentopomap.org" crossorigin />
+    <link rel="preconnect" href="https://b.tile.opentopomap.org" crossorigin />
+    <link rel="preconnect" href="https://c.tile.opentopomap.org" crossorigin />
+    <link rel="apple-touch-icon" href="/mountain-map/apple-touch-icon.png" />
+    <meta name="theme-color" content="#1c2733" />
+    <link rel="preload" href="/mountain-map/fonts/atkinson-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <script>
+      // Light or dark before anything draws: the saved choice, else the device setting.
+      try {
+        const t = localStorage.getItem("mountain-map-theme-v1");
+        document.documentElement.dataset.theme = t === "dark" || t === "light" ? t : matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      } catch { document.documentElement.dataset.theme = "light"; }
+      // Larger text, and the map's dimming in dark mode (on unless turned off).
+      try {
+        if (localStorage.getItem("mountain-map-text-v1") === "large") document.documentElement.dataset.text = "large";
+        if (localStorage.getItem("mountain-map-dim-v1") === "off") document.documentElement.dataset.dim = "off";
+      } catch {}
+    </script>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 22'%3E%3Cpath d='M12 1.5 L22.5 20.5 H1.5 Z' fill='%2316a34a' stroke='%23111827' stroke-width='1.4'/%3E%3C/svg%3E" />
+    <script type="module" crossorigin src="/mountain-map/assets/index-4YZusShs.js"></script>
+    <link rel="stylesheet" crossorigin href="/mountain-map/assets/index-kXULlmmy.css">
+  </head>
+  <body>
+    <a class="skip" href="#map">Skip to map</a>
+
+    <div id="side">
+      <header id="toolbar">
+        <div class="side-top">
+          <p class="brand"><span class="logo" aria-hidden="true"></span>Mountain Map</p>
+          <div class="side-actions">
+            <button id="back" type="button"><span aria-hidden="true">← </span>Back to world</button>
+            <button id="settings-btn" type="button" aria-expanded="false" aria-controls="settings" title="Settings and safety"><span class="gear" aria-hidden="true"></span><span class="sr-only">Settings</span></button>
+          </div>
+          <div id="settings" class="settings" role="region" aria-labelledby="settings-title" hidden>
+            <h2 id="settings-title">Settings</h2>
+            <div class="set-row">
+              <label for="set-dark">Dark mode</label>
+              <input type="checkbox" id="set-dark" class="switch" />
+            </div>
+            <div class="set-row">
+              <label for="set-dim">Dim the map in dark mode</label>
+              <input type="checkbox" id="set-dim" class="switch" />
+            </div>
+            <div class="set-row">
+              <label for="set-text">Larger text</label>
+              <input type="checkbox" id="set-text" class="switch" />
+            </div>
+            <div class="set-row">
+              <span id="set-units-l">Units</span>
+              <div class="seg" role="group" aria-labelledby="set-units-l">
+                <button type="button" data-set-units="metric">m / km</button>
+                <button type="button" data-set-units="imperial">ft / mi</button>
+              </div>
+            </div>
+            <div class="set-row lang-row"><label for="lang">Language</label><select id="lang"></select></div>
+            <p class="hint" id="lang-note" hidden>Translated automatically. Peak names and route descriptions are in English.</p>
+            <div class="set-row">
+              <label for="set-hide-climbed">Hide peaks I've climbed</label>
+              <input type="checkbox" id="set-hide-climbed" class="switch" />
+            </div>
+            <div class="set-row">
+              <label for="set-home">Open on start</label>
+              <select id="set-home"><option value="">The world map</option></select>
+            </div>
+            <details class="safety">
+              <summary>Safety</summary>
+              <p>Mountain Map is for planning, not navigation. Routes, times and difficulties can be wrong or out of date, and conditions change. Check a current guidebook, map and mountain forecast before you go, and turn back if in doubt.</p>
+              <p>Peaks marked ≈ Estimated have their route worked out automatically from map data.</p>
+            </details>
+            <details class="safety backup">
+              <summary>Backup</summary>
+              <p>Your climbs, notes, trip and settings are only kept in this browser. Save them to a file to keep them safe, or to move them to another device.</p>
+              <p class="hint" id="backup-last"></p>
+              <div class="backup-btns">
+                <button type="button" id="backup-save">Download backup</button>
+                <button type="button" id="backup-restore">Restore from a backup…</button>
+              </div>
+              <input type="file" id="backup-file" accept=".json,application/json" hidden />
+              <p class="hint" id="backup-msg" role="status"></p>
+            </details>
+            <details class="safety reset">
+              <summary>Reset</summary>
+              <p>Clears everything this site keeps in this browser: your climbed list, trip, filters, recent searches and settings. Download a backup first (above) if you want to keep them.</p>
+              <button type="button" id="set-reset" class="danger">Reset everything</button>
+            </details>
+            <p class="set-links"><a href="/mountain-map/about.html">About Mountain Map: the data, safety and privacy</a></p>
+          </div>
+        </div>
+        <div class="search-wrap">
+          <input id="search" type="search" placeholder="Search mountains…" autocomplete="off" aria-label="Search mountains and countries" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results" />
+          <ul id="search-results" role="listbox" aria-label="Matching mountains" hidden></ul>
+        </div>
+        <div class="tabs" role="group" aria-label="Show in the sidebar">
+          <button id="list-btn" class="tab" type="button" aria-expanded="false" aria-controls="list">List</button>
+          <button id="filters-btn" class="tab" type="button" aria-expanded="false" aria-controls="filters">Filters<span id="filters-count" class="count" hidden></span></button>
+          <button id="peak-tab" class="tab" type="button" aria-controls="panel" hidden></button>
+          <button id="trip-btn" class="tab" type="button" aria-expanded="false" aria-controls="trip" hidden>Trip <span id="trip-count" class="count"></span></button>
+          <button id="climbs-tab" class="tab" type="button" aria-controls="climbs" hidden>Your climbs</button>
+        </div>
+        <div id="legend" role="group" aria-label="Difficulty key"></div>
+      </header>
+
+      <div class="side-body">
+        <nav id="countries" aria-labelledby="countries-title">
+          <div class="countries-head">
+            <h2 id="countries-title">Countries with mountain data <span id="countries-n"></span></h2>
+            <button id="countries-toggle" type="button" aria-expanded="true" aria-controls="countries-body">Hide</button>
+          </div>
+          <div id="countries-body">
+            <aside id="tip" class="tip" aria-labelledby="tip-title" hidden>
+              <h3 id="tip-title">New here?</h3>
+              <ul>
+                <li>Pick a country below, or search for a peak by name (<kbd>/</kbd>).</li>
+                <li>The buttons over the map narrow the peaks by difficulty, time, climb and more.</li>
+                <li>Open a peak for its route, gear and forecast. The gear button by Back to world has dark mode, units and safety notes.</li>
+              </ul>
+              <button type="button" id="tip-close">Got it</button>
+            </aside>
+            <button id="near-me" type="button"><span aria-hidden="true">◎ </span>Peaks near me</button>
+            <input id="countries-q" type="search" placeholder="Find a country" autocomplete="off" aria-label="Find a country in the list" />
+            <div id="countries-list"></div>
+            <div class="countries-foot">
+              <p class="hint">Grey countries on the map have no mountain data yet. More are being added.</p>
+              <p class="hint" id="climbs-link" hidden><button type="button" class="linklike" data-open-climbs>Your climbs</button></p>
+              <p class="hint"><a href="/mountain-map/about.html">About Mountain Map: the data, safety and privacy</a></p>
+            </div>
+          </div>
+        </nav>
+
+        <section id="list" hidden aria-label="Peak list">
+          <button id="list-grip" class="grip" type="button" aria-label="Make list taller" aria-expanded="false"></button>
+          <div class="list-head">
+            <input id="list-q" type="search" placeholder="Filter by name or region" autocomplete="off" aria-label="Filter the list by name or region" />
+            <button id="list-close" type="button" aria-label="Close list">×</button>
+          </div>
+          <div class="list-tools">
+            <p id="list-count" aria-live="polite"></p>
+            <label>Sort by <select id="list-sort"></select></label>
+            <label><input type="checkbox" id="list-inview" /> On the map only</label>
+            <label id="list-range-row" hidden>Range <select id="list-range"></select></label>
+          </div>
+          <p id="list-keys" class="sr-only">One Tab stop: use the up and down arrow keys, Home and End to move through the peaks, and Enter to open one.</p>
+          <ul id="list-items" aria-label="Peaks" aria-describedby="list-keys"></ul>
+        </section>
+
+        <form id="filters" hidden aria-label="Filter mountains">
+          <div class="filters-head">
+            <h2>Filters</h2>
+            <button id="filters-close" type="button" aria-label="Close filters">✕</button>
+          </div>
+          <div class="filters-body">
+            <fieldset>
+              <legend>Difficulty (summer)</legend>
+              <div id="f-difficulty" class="opts chips"></div>
+            </fieldset>
+            <fieldset>
+              <legend>Your day</legend>
+              <div class="fgrid">
+                <span class="fl" id="f-height-l">Height</span>
+                <div class="pair" role="group" aria-labelledby="f-height-l">
+                  <select id="f-min" aria-label="Lowest height"></select><span aria-hidden="true">to</span><select id="f-max" aria-label="Highest height"></select>
+                </div>
+                <label for="f-hours">Time</label><select id="f-hours" aria-describedby="f-hours-note"></select>
+                <label for="f-climb">Climb</label><select id="f-climb" aria-describedby="f-hours-note"></select>
+                <label for="f-dist">Distance</label><select id="f-dist" aria-describedby="f-hours-note"></select>
+                <label for="f-month">Good in</label><select id="f-month"></select>
+                <label for="f-wx">Weather</label><select id="f-wx" aria-describedby="f-wx-note"></select>
+              </div>
+              <p class="hint" id="f-hours-note"></p>
+              <p class="hint" id="f-wx-note" aria-live="polite"></p>
+            </fieldset>
+            <fieldset>
+              <legend>Gear you'll take</legend>
+              <p class="hint">Walking gear is assumed. Switch off anything you won't carry to hide the peaks that need it.</p>
+              <div id="f-gear" class="opts switches"></div>
+            </fieldset>
+            <fieldset>
+              <legend>Route information</legend>
+              <div class="opts switches">
+                <label><input type="checkbox" id="f-written" checked /> Written route</label>
+                <label><input type="checkbox" id="f-estimated" checked /> Estimated from map data <span class="swatch est"></span></label>
+                <label><input type="checkbox" id="f-checked" aria-describedby="f-checked-note" /> Only routes checked by the site owner</label>
+              </div>
+              <p class="hint" id="f-checked-note" aria-live="polite"></p>
+            </fieldset>
+            <fieldset>
+              <legend>Climbed</legend>
+              <div class="opts" id="f-climbed">
+                <label><input type="radio" name="climbed" value="all" /> All peaks</label>
+                <label><input type="radio" name="climbed" value="todo" /> Not climbed yet<span class="n" data-n-climbed="todo"></span></label>
+                <label><input type="radio" name="climbed" value="climbed" /> Climbed<span class="n" data-n-climbed="climbed"></span></label>
+              </div>
+              <p class="hint">Your climbed list stays in this browser. Export it to back it up or move it to another device.</p>
+              <div class="climbed-tools">
+                <button type="button" id="climbed-csv">Export CSV</button>
+                <button type="button" id="climbed-json">Export JSON</button>
+                <button type="button" id="climbed-import">Import…</button>
+                <button type="button" data-open-climbs>Your climbs</button>
+                <input type="file" id="climbed-file" aria-label="Climbed list file to import" accept=".csv,.json,text/csv,application/json" hidden />
+              </div>
+              <p class="hint" id="climbed-msg" aria-live="polite"></p>
+            </fieldset>
+          </div>
+          <div class="filters-foot">
+            <span id="filters-summary"></span>
+            <button id="filters-reset" type="button">Reset</button>
+            <button id="filters-done" type="button">Show peaks</button>
+          </div>
+        </form>
+
+        <aside id="panel" aria-hidden="true" inert aria-labelledby="panel-title">
+          <button id="panel-grip" class="grip" type="button" aria-label="Make details taller" aria-expanded="false"></button>
+          <div class="panel-bar">
+            <div id="panel-nav"></div>
+            <button id="panel-close" type="button" aria-label="Close details" title="Close (Esc)">×</button>
+          </div>
+          <div id="panel-body"></div>
+        </aside>
+
+        <aside id="trip" hidden aria-labelledby="trip-title">
+          <div class="trip-head">
+            <h2 id="trip-title">Your trip</h2>
+            <button id="trip-close" type="button" aria-label="Close trip">×</button>
+          </div>
+          <div id="trip-body"></div>
+        </aside>
+
+        <aside id="climbs" hidden aria-labelledby="climbs-title">
+          <div class="trip-head">
+            <h2 id="climbs-title">Your climbs</h2>
+            <button id="climbs-close" type="button" aria-label="Close your climbs">×</button>
+          </div>
+          <div id="climbs-body"></div>
+        </aside>
+      </div>
+    </div>
+
+    <div id="quick" role="group" aria-label="Quick filters" hidden></div>
+
+    <main id="map" tabindex="0" aria-label="Map"></main>
+
+    <div id="announcer" class="sr-only" aria-live="polite"></div>
+    <div id="status">Click a highlighted country to explore its mountains.</div>
+
+
+    <article class="static-page"><h1>Mountains of Argentina</h1><p>303 peaks in Argentina over 5,000 m, from Cerro Aconcagua (6,961 m), Nevado Ojos del Salado (6,891 m), Monte Pissis (6,795 m). Difficulty, normal routes, gear…</p><p><a href="/mountain-map/#/AR">Open Argentina on the map</a> · <a href="/mountain-map/about.html">About and safety</a></p><ul><li><a href="/mountain-map/p/AR-osm1504741757/">Cerro Aconcagua</a> 6,961 m</li><li><a href="/mountain-map/p/AR-osm96183752/">Nevado Ojos del Salado</a> 6,891 m</li><li><a href="/mountain-map/p/AR-osm252672585/">Monte Pissis</a> 6,795 m</li><li><a href="/mountain-map/p/AR-osm252672949/">Cerro Bonete Chico</a> 6,759 m</li><li><a href="/mountain-map/p/AR-osm96186036/">Nevado Tres Cruces</a> 6,749 m</li><li><a href="/mountain-map/p/AR-osm365136307/">Volcán Llullaillaco</a> 6,739 m</li><li><a href="/mountain-map/p/AR-osm252671793/">Cerro Mercedario</a> 6,720 m</li><li><a href="/mountain-map/p/AR-osm1272284604/">Walther Penck</a> 6,658 m</li><li><a href="/mountain-map/p/AR-osm96186394/">Volcán Incahuasi</a> 6,640 m</li><li><a href="/mountain-map/p/AR-osm14023672851/">Cumbre Sur</a> 6,570 m</li><li><a href="/mountain-map/p/AR-osm3662404536/">Volcán Tupungato</a> 6,570 m</li><li><a href="/mountain-map/p/AR-osm1004555938/">Volcán El Muerto</a> 6,488 m</li><li><a href="/mountain-map/p/AR-osm1513392023/">Cerro del Nacimiento I</a> 6,464 m</li><li><a href="/mountain-map/p/AR-osm1513443494/">Cerro Veladero</a> 6,436 m</li><li><a href="/mountain-map/p/AR-osm13954980587/">Cerro El Cóndor</a> 6,414 m</li><li><a href="/mountain-map/p/AR-osm1513552176/">Volcán Antofalla</a> 6,409 m</li><li><a href="/mountain-map/p/AR-osm1513552175/">Antofalla Sur</a> 6,390 m</li><li><a href="/mountain-map/p/AR-osm5348912238/">Nevado de Cachi</a> 6,380 m</li><li><a href="/mountain-map/p/AR-osm365136321/">Cerro La Ramada</a> 6,370 m</li><li><a href="/mountain-map/p/AR-osm1513560336/">Cerro de la Majadita</a> 6,280 m</li><li><a href="/mountain-map/p/AR-osm1513443492/">Volcán Reclus</a> 6,270 m</li><li><a href="/mountain-map/p/AR-osm1272302285/">Cerro de Los Patos</a> 6,239 m</li><li><a href="/mountain-map/p/AR-osm4041914238/">Altar del Pissis</a> 6,220 m</li><li><a href="/mountain-map/p/AR-osm96188783/">Nevado Olivares</a> 6,216 m</li><li><a href="/mountain-map/p/AR-osm96185770/">Cerro Solo</a> 6,200 m</li><li><a href="/mountain-map/p/AR-osm1362088707/">Cerro San Juan</a> 6,198 m</li><li><a href="/mountain-map/p/AR-osm5122673052/">Morro del Quemado</a> 6,184 m</li><li><a href="/mountain-map/p/AR-osm365140141/">Quemado</a> 6,184 m</li><li><a href="/mountain-map/p/AR-osm550428875/">Cerro El Toro</a> 6,168 m</li><li><a href="/mountain-map/p/AR-osm2914347401/">Cerro Vallecito</a> 6,168 m</li><li><a href="/mountain-map/p/AR-osm96190149/">Cerro Las Tórtolas</a> 6,160 m</li><li><a href="/mountain-map/p/AR-osm6797616661/">Cerro La Mesa</a> 6,157 m</li><li><a href="/mountain-map/p/AR-osm1273018311/">Cumbre del Laudo</a> 6,152 m</li><li><a href="/mountain-map/p/AR-osm14023667281/">Volcán Cerro Negro</a> 6,152 m</li><li><a href="/mountain-map/p/AR-osm5272052696/">Nevado de Quehuar</a> 6,130 m</li><li><a href="/mountain-map/p/AR-osm6797616662/">Colanguil</a> 6,122 m</li><li><a href="/mountain-map/p/AR-osm1272284589/">Volcán Medusa</a> 6,120 m</li><li><a href="/mountain-map/p/AR-osm14012900726/">Cerro Marmolejo</a> 6,109 m</li><li><a href="/mountain-map/p/AR-osm1513492718/">Gemelos</a> 6,100 m</li><li><a href="/mountain-map/p/AR-osm4564069278/">Cerro General Manuel Belgrano</a> 6,097 m</li><li><a href="/mountain-map/p/AR-osm3062218117/">Volcán Aracar</a> 6,095 m</li><li><a href="/mountain-map/p/AR-osm1513492715/">Baboso</a> 6,070 m</li><li><a href="/mountain-map/p/AR-osm3362584081/">Nevado del Plomo</a> 6,070 m</li><li><a href="/mountain-map/p/AR-osm96184700/">Volcán Fraile</a> 6,062 m</li><li><a href="/mountain-map/p/AR-osm506452133/">Cerros Colorados</a> 6,053 m</li><li><a href="/mountain-map/p/AR-osm365136344/">Volcán Socompa</a> 6,051 m</li><li><a href="/mountain-map/p/AR-osm1273663724/">Volcán Salín</a> 6,029 m</li><li><a href="/mountain-map/p/AR-osm1272284662/">Volcán del Viento</a> 6,028 m</li><li><a href="/mountain-map/p/AR-osm2517710632/">Nevado de los Piuquenes</a> 6,019 m</li><li><a href="/mountain-map/p/AR-osm14477388326/">San Francisco</a> 6,018 m</li><li><a href="/mountain-map/p/AR-osm4076110725/">Cerro Laguna Blanca(s)</a> 6,012 m</li><li><a href="/mountain-map/p/AR-osm4121598817/">Cerro Polleras</a> 5,993 m</li><li><a href="/mountain-map/p/AR-osm8689240504/">Peñas Azules</a> 5,970 m</li><li><a href="/mountain-map/p/AR-osm1743462072/">Cerro El Plata</a> 5,968 m</li><li><a href="/mountain-map/p/AR-osm3362586497/">Nevado Juncal</a> 5,965 m</li><li><a href="/mountain-map/p/AR-osm96184120/">Cerro Puntiagudo y Lamas</a> 5,960 m</li><li><a href="/mountain-map/p/AR-osm480539389/">Nevado Sin Nombre</a> 5,944 m</li><li><a href="/mountain-map/p/AR-osm1732290438/">Cerro Bonete Grande</a> 5,943 m</li><li><a href="/mountain-map/p/AR-osm6797617771/">Pico Polaco</a> 5,923 m</li><li><a href="/mountain-map/p/AR-osm1273018305/">Cerro Laguna Escondida</a> 5,917 m</li><li><a href="/mountain-map/p/AR-osm4071621648/">Cerro Galán</a> 5,912 m</li><li><a href="/mountain-map/p/AR-osm1272284580/">Morro Peñón Al Norte del Falso Azufre</a> 5,906 m</li><li><a href="/mountain-map/p/AR-osm1272284581/">Pabellón del Arenal</a> 5,904 m</li><li><a href="/mountain-map/p/AR-osm6797617773/">Olivares Sur</a> 5,903 m</li><li><a href="/mountain-map/p/AR-osm8689260473/">Pillán</a> 5,901 m</li><li><a href="/mountain-map/p/AR-osm1613854966/">Cerro Nevado de Chañi</a> 5,896 m</li><li><a href="/mountain-map/p/AR-osm96184721/">Arrieros / Chullo Bayo</a> 5,895 m</li><li><a href="/mountain-map/p/AR-osm4575268782/">Chucula / Negro Muerto</a> 5,895 m</li><li><a href="/mountain-map/p/AR-osm6797617932/">Pico 2 de Ansilta</a> 5,887 m</li><li><a href="/mountain-map/p/AR-osm4532225519/">Cerro Ameghino</a> 5,883 m</li><li><a href="/mountain-map/p/AR-osm1273018326/">Cerro Dos Conos</a> 5,880 m</li><li><a href="/mountain-map/p/AR-osm6797617935/">Comandante Cabot</a> 5,879 m</li><li><a href="/mountain-map/p/AR-osm1272254974/">Cerro El Potro</a> 5,861 m</li><li><a href="/mountain-map/p/AR-osm14003648262/">Volcán San José</a> 5,856 m</li><li><a href="/mountain-map/p/AR-osm1607548143/">Cerro Tinte</a> 5,844 m</li><li><a href="/mountain-map/p/AR-osm6797617931/">Cerro San Lorenzo</a> 5,841 m</li><li><a href="/mountain-map/p/AR-osm4056647148/">Tebequincho</a> 5,837 m</li><li><a href="/mountain-map/p/AR-osm4056645524/">Cerro Onas</a> 5,833 m</li><li><a href="/mountain-map/p/AR-osm3445772312/">Volcán Peinado</a> 5,830 m</li><li><a href="/mountain-map/p/AR-osm4042209913/">Cerro Nacimiento del Jague</a> 5,829 m</li><li><a href="/mountain-map/p/AR-osm3445772296/">Cerro Lila</a> 5,819 m</li><li><a href="/mountain-map/p/AR-osm4051543510/">Parofes</a> 5,811 m</li><li><a href="/mountain-map/p/AR-osm5122673073/">Cerro Azufre</a> 5,804 m</li><li><a href="/mountain-map/p/AR-osm8692148425/">De la Aguada</a> 5,795 m</li><li><a href="/mountain-map/p/AR-osm96183244/">Nevado de Los Tambillos</a> 5,795 m</li><li><a href="/mountain-map/p/AR-osm3445772294/">Cerro Ojo Antofalla</a> 5,792 m</li><li><a href="/mountain-map/p/AR-osm1273007113/">Cerro Violado</a> 5,785 m</li><li><a href="/mountain-map/p/AR-osm9051866079/">Toconquis</a> 5,785 m</li><li><a href="/mountain-map/p/AR-osm2676782887/">Cerro Salle</a> 5,781 m</li><li><a href="/mountain-map/p/AR-osm3445765583/">Cerro Arizaro</a> 5,774 m</li><li><a href="/mountain-map/p/AR-osm11551888862/">Nevado Excelsior</a> 5,773 m</li><li><a href="/mountain-map/p/AR-osm4480483842/">Cerro de La Totora</a> 5,770 m</li><li><a href="/mountain-map/p/AR-osm4033996779/">Cerro Negro de La Laguna Verde</a> 5,764 m</li><li><a href="/mountain-map/p/AR-osm506452027/">Cerro Aguas Blancas</a> 5,760 m</li><li><a href="/mountain-map/p/AR-osm4066709272/">Cerro Mojónes</a> 5,733 m</li><li><a href="/mountain-map/p/AR-osm5110589271/">Cerro Sipisami</a> 5,722 m</li><li><a href="/mountain-map/p/AR-osm6797615900/">Pico 7 de Ansilta</a> 5,721 m</li><li><a href="/mountain-map/p/AR-osm4877617449/">Cerro Risopatrón</a> 5,720 m</li><li><a href="/mountain-map/p/AR-osm3258610156/">Nevado de Acay</a> 5,716 m</li><li><a href="/mountain-map/p/AR-osm3129835329/">Cerro San Miguel</a> 5,705 m</li><li><a href="/mountain-map/p/AR-osm2674468487/">Cerro Granada II</a> 5,696 m</li><li><a href="/mountain-map/p/AR-osm6797618186/">Marancales</a> 5,688 m</li><li><a href="/mountain-map/p/AR-osm2390480458/">Volcán Azufre o Lastarria</a> 5,680 m</li><li><a href="/mountain-map/p/AR-osm2672734135/">Cerro Vilama</a> 5,678 m</li><li><a href="/mountain-map/p/AR-osm1273024766/">Cerro Manantiales</a> 5,659 m</li><li><a href="/mountain-map/p/AR-osm4532259053/">Cerro del Tambillo</a> 5,651 m</li><li><a href="/mountain-map/p/AR-osm4502437867/">Cerro Don Antonio</a> 5,649 m</li><li><a href="/mountain-map/p/AR-osm2914344014/">Cerro Aguas Dulces</a> 5,642 m</li><li><a href="/mountain-map/p/AR-osm2831568534/">Cerro Convento</a> 5,632 m</li><li><a href="/mountain-map/p/AR-osm403872353/">Cerro Archibarca</a> 5,629 m</li><li><a href="/mountain-map/p/AR-osm6797618185/">Cerro Bastión</a> 5,626 m</li><li><a href="/mountain-map/p/AR-osm8613784584/">Engañero</a> 5,625 m</li><li><a href="/mountain-map/p/AR-osm1300337012/">Cerro Inca</a> 5,620 m</li><li><a href="/mountain-map/p/AR-osm8689297412/">Cerro Mellizas Este</a> 5,617 m</li><li><a href="/mountain-map/p/AR-osm13230089560/">Cerro de Los Dragones</a> 5,612 m</li><li><a href="/mountain-map/p/AR-osm4341818841/">Cerro Fandango</a> 5,612 m</li><li><a href="/mountain-map/p/AR-osm3445772307/">Cerro Bayo</a> 5,595 m</li><li><a href="/mountain-map/p/AR-osm96183913/">Cerro Rincón</a> 5,594 m</li><li><a href="/mountain-map/p/AR-osm4480483841/">Cerro Pirámide</a> 5,593 m</li><li><a href="/mountain-map/p/AR-osm1300335587/">Cerro Negro</a> 5,591 m</li><li><a href="/mountain-map/p/AR-osm5122673057/">Cerro Oire Grande</a> 5,588 m</li><li><a href="/mountain-map/p/AR-osm4041937404/">Sierra Pintada</a> 5,588 m</li><li><a href="/mountain-map/p/AR-osm6797618400/">Cerro Los Amarillos</a> 5,584 m</li><li><a href="/mountain-map/p/AR-osm8562240159/">Bolinder</a> 5,576 m</li><li><a href="/mountain-map/p/AR-osm2791920661/">Cerro Alto Lozano</a> 5,571 m</li><li><a href="/mountain-map/p/AR-osm6797618387/">El Bermellón</a> 5,568 m</li><li><a href="/mountain-map/p/AR-osm4877617222/">Cerro Tronco</a> 5,567 m</li><li><a href="/mountain-map/p/AR-osm1609446640/">Cerro Nevado General Güemes</a> 5,565 m</li><li><a href="/mountain-map/p/AR-osm4601848726/">Cerro Calalaste</a> 5,564 m</li><li><a href="/mountain-map/p/AR-osm1609446618/">Cerro Barro Negro</a> 5,560 m</li><li><a href="/mountain-map/p/AR-osm6797618396/">Cerro de La Flecha</a> 5,557 m</li><li><a href="/mountain-map/p/AR-osm4056646278/">Cerro Abra Grande</a> 5,555 m</li><li><a href="/mountain-map/p/AR-osm8689297619/">Cerro Mocho</a> 5,553 m</li><li><a href="/mountain-map/p/AR-osm6797618389/">Cerro Barauca</a> 5,550 m</li><li><a href="/mountain-map/p/AR-osm1682381076/">Cerro del Bolsón</a> 5,550 m</li><li><a href="/mountain-map/p/AR-osm3445765582/">Cerro Moreno</a> 5,520 m</li><li><a href="/mountain-map/p/AR-osm469614811/">Cerro Pirámide</a> 5,519 m</li><li><a href="/mountain-map/p/AR-osm1613854971/">Cerro Purma</a> 5,517 m</li><li><a href="/mountain-map/p/AR-osm1273007094/">Morro Rasguido o Aguas Calientes</a> 5,517 m</li><li><a href="/mountain-map/p/AR-osm7902122833/">Cerro Mirador</a> 5,511 m</li><li><a href="/mountain-map/p/AR-osm3445772293/">Volcán Pedernal</a> 5,510 m</li><li><a href="/mountain-map/p/AR-osm8689296740/">Cerro Zacarías Sánchez</a> 5,505 m</li><li><a href="/mountain-map/p/AR-osm3445772295/">Cerro Conito Antofalla</a> 5,503 m</li><li><a href="/mountain-map/p/AR-osm6082802243/">Corona del Inca</a> 5,500 m</li><li><a href="/mountain-map/p/AR-osm6797618394/">Vicuña</a> 5,500 m</li><li><a href="/mountain-map/p/AR-osm4532225542/">Cerro Blanco</a> 5,490 m</li><li><a href="/mountain-map/p/AR-osm6797616676/">Cerro Agua Negra</a> 5,489 m</li><li><a href="/mountain-map/p/AR-osm4573396643/">Cerro Nevado del Candado</a> 5,489 m</li><li><a href="/mountain-map/p/AR-osm4532225514/">Cerro Cúpula de Gussfeldt</a> 5,486 m</li><li><a href="/mountain-map/p/AR-osm2245229845/">Cerro Tuzgle</a> 5,486 m</li><li><a href="/mountain-map/p/AR-osm4073247901/">Cerro Colorado</a> 5,478 m</li><li><a href="/mountain-map/p/AR-osm6797616670/">Cerro Chollay</a> 5,477 m</li><li><a href="/mountain-map/p/AR-osm3445765590/">Cerro de La Carpa</a> 5,475 m</li><li><a href="/mountain-map/p/AR-osm2692465331/">Cerro Ramadas</a> 5,470 m</li><li><a href="/mountain-map/p/AR-osm2672747318/">Cerro Bajo</a> 5,468 m</li><li><a href="/mountain-map/p/AR-osm8908368977/">Cerro Castillo</a> 5,468 m</li><li><a href="/mountain-map/p/AR-osm4044966418/">Cerro del Matambre</a> 5,467 m</li><li><a href="/mountain-map/p/AR-osm4564115599/">Cerro Imán</a> 5,467 m</li><li><a href="/mountain-map/p/AR-osm2797427728/">Cerro Cortaderal</a> 5,463 m</li><li><a href="/mountain-map/p/AR-osm2692465321/">Cerro Crucesnioc</a> 5,460 m</li><li><a href="/mountain-map/p/AR-osm11506971129/">Cerro Santa Clara</a> 5,460 m</li><li><a href="/mountain-map/p/AR-osm4579448617/">Cerro Diamante</a> 5,457 m</li><li><a href="/mountain-map/p/AR-osm4602226543/">Cerro Escorial</a> 5,454 m</li><li><a href="/mountain-map/p/AR-osm4573396644/">Cerro de Las Dos Lagunas O De Los Cóndores</a> 5,450 m</li><li><a href="/mountain-map/p/AR-osm4564110597/">Cerro del Carmen</a> 5,446 m</li><li><a href="/mountain-map/p/AR-osm4055503522/">Alancay</a> 5,444 m</li><li><a href="/mountain-map/p/AR-osm2676782775/">Cerro Alcoak</a> 5,444 m</li><li><a href="/mountain-map/p/AR-osm8562241687/">Janajman</a> 5,440 m</li><li><a href="/mountain-map/p/AR-osm96185202/">Cerro Atalaya</a> 5,428 m</li><li><a href="/mountain-map/p/AR-osm4532225513/">Cerro La Mano</a> 5,426 m</li><li><a href="/mountain-map/p/AR-osm4564115601/">Cerro La Coipita O La Lagunita</a> 5,423 m</li><li><a href="/mountain-map/p/AR-osm1273078918/">Alto Quebrada Honda</a> 5,421 m</li><li><a href="/mountain-map/p/AR-osm4051542812/">Alto Blanco</a> 5,420 m</li><li><a href="/mountain-map/p/AR-osm4602226541/">Cerro Archibarca (n)</a> 5,416 m</li><li><a href="/mountain-map/p/AR-osm96185123/">Cerro Tridente</a> 5,416 m</li><li><a href="/mountain-map/p/AR-osm4579448600/">Cerro Chuscha</a> 5,412 m</li><li><a href="/mountain-map/p/AR-osm4564132716/">Cerro Los Mogotes</a> 5,411 m</li><li><a href="/mountain-map/p/AR-osm6797616683/">Nevado Conconta</a> 5,410 m</li><li><a href="/mountain-map/p/AR-osm6797616687/">Cerro Cortadera</a> 5,406 m</li><li><a href="/mountain-map/p/AR-osm6797616688/">Pico 1 de Ansilta</a> 5,405 m</li><li><a href="/mountain-map/p/AR-osm4121345424/">Cerro Chimbote</a> 5,403 m</li><li><a href="/mountain-map/p/AR-osm506452625/">Cerro Bayo</a> 5,401 m</li><li><a href="/mountain-map/p/AR-osm5122673039/">Cerro Agua Caliente</a> 5,397 m</li><li><a href="/mountain-map/p/AR-osm4055503507/">Cerro Laguna Pedernal</a> 5,387 m</li><li><a href="/mountain-map/p/AR-osm307344308/">Cerro Manchado</a> 5,385 m</li><li><a href="/mountain-map/p/AR-osm4575268783/">Cerro Pabellón</a> 5,381 m</li><li><a href="/mountain-map/p/AR-osm4532225526/">Cerro Tolosa</a> 5,379 m</li><li><a href="/mountain-map/p/AR-osm4581786053/">Cerro Saladillo</a> 5,378 m</li><li><a href="/mountain-map/p/AR-osm2812679053/">Cerro Colorado</a> 5,377 m</li><li><a href="/mountain-map/p/AR-osm5122673091/">Cerro Rosado</a> 5,371 m</li><li><a href="/mountain-map/p/AR-osm659215023/">Cerro Brajma</a> 5,356 m</li><li><a href="/mountain-map/p/AR-osm1300335806/">Cerro Telar o Guanaqueros</a> 5,356 m</li><li><a href="/mountain-map/p/AR-osm6175819792/">Valle Ancho</a> 5,355 m</li><li><a href="/mountain-map/p/AR-osm6797615964/">Nevado de Romo</a> 5,353 m</li><li><a href="/mountain-map/p/AR-osm4033107032/">Cerro de Lagunas Frías</a> 5,349 m</li><li><a href="/mountain-map/p/AR-osm4121345486/">Cerro Catedral del Polleras</a> 5,346 m</li><li><a href="/mountain-map/p/AR-osm8690802597/">Pirca Redonda</a> 5,342 m</li><li><a href="/mountain-map/p/AR-osm6182114343/">Cerro Tecar</a> 5,341 m</li><li><a href="/mountain-map/p/AR-osm4121399818/">Cerro Solari</a> 5,325 m</li><li><a href="/mountain-map/p/AR-osm3445765580/">Cerro Guanaquero</a> 5,314 m</li><li><a href="/mountain-map/p/AR-osm3445765576/">Cerro Tultul</a> 5,314 m</li><li><a href="/mountain-map/p/AR-osm3505286932/">Cerro Silla</a> 5,308 m</li><li><a href="/mountain-map/p/AR-osm6797615961/">Pico 5 de Ansilta</a> 5,308 m</li><li><a href="/mountain-map/p/AR-osm8689126668/">Cerro Portezuelo Alto</a> 5,305 m</li><li><a href="/mountain-map/p/AR-osm5122673088/">Cerro Blanco</a> 5,299 m</li><li><a href="/mountain-map/p/AR-osm4121399808/">Cerro Reichert</a> 5,294 m</li><li><a href="/mountain-map/p/AR-osm4532225512/">Cerro Bonete</a> 5,281 m</li><li><a href="/mountain-map/p/AR-osm6797616594/">Cerro Chiquero</a> 5,280 m</li><li><a href="/mountain-map/p/AR-osm6797615969/">Pico Calingasta</a> 5,280 m</li><li><a href="/mountain-map/p/AR-osm6797616603/">Chivato</a> 5,275 m</li><li><a href="/mountain-map/p/AR-osm4356781438/">Sierra Bella</a> 5,275 m</li><li><a href="/mountain-map/p/AR-osm4502470605/">Cerro Wanda</a> 5,271 m</li><li><a href="/mountain-map/p/AR-osm3445765585/">Cerro Mellado</a> 5,270 m</li><li><a href="/mountain-map/p/AR-osm4564110609/">Cerro Nevado de Colanguil</a> 5,268 m</li><li><a href="/mountain-map/p/AR-osm8562249917/">Cerro Bertrand</a> 5,265 m</li><li><a href="/mountain-map/p/AR-osm13943880238/">Volcán Maipo</a> 5,264 m</li><li><a href="/mountain-map/p/AR-osm4065044174/">Cerro Ratones</a> 5,252 m</li><li><a href="/mountain-map/p/AR-osm4564110596/">Cerro de los Bañados</a> 5,251 m</li><li><a href="/mountain-map/p/AR-osm4532225522/">Cerro Pan de Azúcar</a> 5,249 m</li><li><a href="/mountain-map/p/AR-osm4041937405/">Cerro de Tres Quebradas</a> 5,245 m</li><li><a href="/mountain-map/p/AR-osm3557225402/">Cerro Central</a> 5,240 m</li><li><a href="/mountain-map/p/AR-osm4192266337/">Cerro Gemelos</a> 5,240 m</li><li><a href="/mountain-map/p/AR-osm6797616598/">Cerro del Valle</a> 5,239 m</li><li><a href="/mountain-map/p/AR-osm8689076392/">Pabellón Colorado</a> 5,235 m</li><li><a href="/mountain-map/p/AR-osm4340223622/">Cerro Morado</a> 5,230 m</li><li><a href="/mountain-map/p/AR-osm4192289700/">Alto del Río Blanco</a> 5,228 m</li><li><a href="/mountain-map/p/AR-osm4051542319/">Cerro Cenizo</a> 5,227 m</li><li><a href="/mountain-map/p/AR-osm4626907270/">Cerro Pircas</a> 5,225 m</li><li><a href="/mountain-map/p/AR-osm5122673062/">Cerro Colorado</a> 5,223 m</li><li><a href="/mountain-map/p/AR-osm6797616600/">El Fierro</a> 5,218 m</li><li><a href="/mountain-map/p/AR-osm14115080059/">Cerro Tortuga</a> 5,214 m</li><li><a href="/mountain-map/p/AR-osm6797616591/">Pata de Indio</a> 5,208 m</li><li><a href="/mountain-map/p/AR-osm9051914224/">Cachiyuyo</a> 5,205 m</li><li><a href="/mountain-map/p/AR-osm5122673112/">Cerro Hermoso</a> 5,205 m</li><li><a href="/mountain-map/p/AR-osm8689119069/">Casas Viejas</a> 5,203 m</li><li><a href="/mountain-map/p/AR-osm5122673074/">Cerro Quironcolo</a> 5,202 m</li><li><a href="/mountain-map/p/AR-osm8562238663/">Loma Larga</a> 5,200 m</li><li><a href="/mountain-map/p/AR-osm1272364357/">Cerro de Come Caballos</a> 5,199 m</li><li><a href="/mountain-map/p/AR-osm9051913946/">Casas Viajas Sur o Qda del Nacimiento</a> 5,195 m</li><li><a href="/mountain-map/p/AR-osm4463760543/">Cerro Sosneado</a> 5,189 m</li><li><a href="/mountain-map/p/AR-osm4066709271/">Cerro Agua Caliente</a> 5,181 m</li><li><a href="/mountain-map/p/AR-osm4575317538/">Cerro Chascón</a> 5,180 m</li><li><a href="/mountain-map/p/AR-osm6797617789/">Cerro Alma Blanca</a> 5,175 m</li><li><a href="/mountain-map/p/AR-osm4341818842/">Cerro Fandango o Laguna Verde</a> 5,173 m</li><li><a href="/mountain-map/p/AR-osm6797617802/">Nevado de Bauchaceta</a> 5,173 m</li><li><a href="/mountain-map/p/AR-osm2830361044/">Cerro Coranzulí</a> 5,170 m</li><li><a href="/mountain-map/p/AR-osm4056645522/">Cerro Cajeros</a> 5,168 m</li><li><a href="/mountain-map/p/AR-osm10936905239/">Cerro Colorado</a> 5,164 m</li><li><a href="/mountain-map/p/AR-osm6797617809/">Cerro Munizaga</a> 5,164 m</li><li><a href="/mountain-map/p/AR-osm5122673042/">Cerro Remate</a> 5,161 m</li><li><a href="/mountain-map/p/AR-osm5122673022/">Cerro Socompa Caipis</a> 5,156 m</li><li><a href="/mountain-map/p/AR-osm4556377866/">Cerro Oscara</a> 5,155 m</li><li><a href="/mountain-map/p/AR-osm4532225525/">Cerro Sin Nombre</a> 5,154 m</li><li><a href="/mountain-map/p/AR-osm6797617800/">Pico 6 de Ansilta</a> 5,149 m</li><li><a href="/mountain-map/p/AR-osm4532259058/">Cerro Caballo</a> 5,144 m</li><li><a href="/mountain-map/p/AR-osm9051894864/">Falda Ciénaga</a> 5,135 m</li><li><a href="/mountain-map/p/AR-osm8613784579/">Inca del Mar</a> 5,135 m</li><li><a href="/mountain-map/p/AR-osm5122673113/">Cerro Tipara</a> 5,127 m</li><li><a href="/mountain-map/p/AR-osm1272302287/">Cerro Salado</a> 5,124 m</li><li><a href="/mountain-map/p/AR-osm5122673055/">Cerro Morteritos</a> 5,122 m</li><li><a href="/mountain-map/p/AR-osm4055474954/">Cerro del Peñón</a> 5,117 m</li><li><a href="/mountain-map/p/AR-osm1596273699/">Cerro Colorado de Caspalá</a> 5,116 m</li><li><a href="/mountain-map/p/AR-osm4532259040/">Cerro Grande</a> 5,110 m</li><li><a href="/mountain-map/p/AR-osm3445765577/">Cerro Puntas de Guanaquero</a> 5,110 m</li><li><a href="/mountain-map/p/AR-osm4601848725/">Cerro Vizcachera</a> 5,109 m</li><li><a href="/mountain-map/p/AR-osm5109968552/">Cerro Cavalonga</a> 5,107 m</li><li><a href="/mountain-map/p/AR-osm6797617790/">Cerro El Gringo</a> 5,100 m</li><li><a href="/mountain-map/p/AR-osm6797617795/">Cerro Tigre Sur</a> 5,100 m</li><li><a href="/mountain-map/p/AR-osm4341818821/">Cerro Azul</a> 5,095 m</li><li><a href="/mountain-map/p/AR-osm5122673084/">Cerro de Navarro</a> 5,092 m</li><li><a href="/mountain-map/p/AR-osm480511429/">Cerro de la Laguna</a> 5,080 m</li><li><a href="/mountain-map/p/AR-osm8613784586/">Sierra del Peñón</a> 5,075 m</li><li><a href="/mountain-map/p/AR-osm4055503509/">Cerro de La Punta</a> 5,069 m</li><li><a href="/mountain-map/p/AR-osm4207975001/">Cerro Piloto</a> 5,064 m</li><li><a href="/mountain-map/p/AR-osm4573431190/">Morro del Zarzo</a> 5,064 m</li><li><a href="/mountain-map/p/AR-osm2696471726/">Cerro Pululos</a> 5,060 m</li><li><a href="/mountain-map/p/AR-osm13165263410/">Leones</a> 5,060 m</li><li><a href="/mountain-map/p/AR-osm4068607185/">Barranquillas</a> 5,057 m</li><li><a href="/mountain-map/p/AR-osm1494262812/">Cerro Fundición</a> 5,055 m</li><li><a href="/mountain-map/p/AR-osm13542072795/">Quebrada Seca</a> 5,055 m</li><li><a href="/mountain-map/p/AR-osm14138791165/">Cerro Bayo</a> 5,054 m</li><li><a href="/mountain-map/p/AR-osm12479310261/">Sierra de las Minas</a> 5,053 m</li><li><a href="/mountain-map/p/AR-osm7902122837/">Nevado Matienzo</a> 5,044 m</li><li><a href="/mountain-map/p/AR-osm1617351377/">Cerro Rosado</a> 5,043 m</li><li><a href="/mountain-map/p/AR-osm5122673093/">Cerro Arizar</a> 5,042 m</li><li><a href="/mountain-map/p/AR-osm480527692/">Cerro Azufre</a> 5,040 m</li><li><a href="/mountain-map/p/AR-osm4340205058/">Cerro Cominchango</a> 5,030 m</li><li><a href="/mountain-map/p/AR-osm13411120828/">Cerro Huarpe</a> 5,030 m</li><li><a href="/mountain-map/p/AR-osm2811040018/">Cerro Pairique</a> 5,030 m</li><li><a href="/mountain-map/p/AR-osm1606589532/">Cerro Negro</a> 5,028 m</li><li><a href="/mountain-map/p/AR-osm5110589147/">Cerro Moraya</a> 5,027 m</li><li><a href="/mountain-map/p/AR-osm7902122835/">Cerro Dedos</a> 5,026 m</li><li><a href="/mountain-map/p/AR-osm1596337016/">Cerro Negro</a> 5,026 m</li><li><a href="/mountain-map/p/AR-osm4564102716/">Cerro San Andrés</a> 5,025 m</li><li><a href="/mountain-map/p/AR-osm1272997148/">Cerro Zelada</a> 5,023 m</li><li><a href="/mountain-map/p/AR-osm5110589155/">Cerro Casabindo</a> 5,021 m</li><li><a href="/mountain-map/p/AR-osm6797616019/">Cerro Yunque</a> 5,021 m</li><li><a href="/mountain-map/p/AR-osm1883597412/">Cerro Chahualmayoc</a> 5,010 m</li><li><a href="/mountain-map/p/AR-osm4057987781/">Cerro Laguna Amarga</a> 5,007 m</li><li><a href="/mountain-map/p/AR-osm9051908003/">Sierra del Jote</a> 5,006 m</li><li><a href="/mountain-map/p/AR-osm5122673036/">Cerro Negro</a> 5,005 m</li><li><a href="/mountain-map/p/AR-osm1492118611/">Cerro Morado</a> 5,000 m</li><li><a href="/mountain-map/p/AR-osm6797615997/">Peñón</a> 5,000 m</li></ul></article>
+  </body>
+</html>

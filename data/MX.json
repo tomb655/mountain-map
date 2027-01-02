@@ -1,0 +1,1569 @@
+[
+  {
+    "id": "MX-osm2441934796",
+    "name": "Pico de Orizaba",
+    "heightM": 5636,
+    "heightFt": 18491,
+    "prominenceM": 4922,
+    "lat": 19.0303263,
+    "lon": -97.2698195,
+    "region": "Pico de Orizaba and Cofre de Perote",
+    "difficulty": "technical",
+    "difficultyReason": "Glacier climb (PD) on the Jamapa Glacier to 5,636 m; usually done from the Piedra Grande hut with a very early start.",
+    "summary": "Pico de Orizaba (Citlaltépetl) is Mexico's highest mountain and the highest volcano in North America.",
+    "normalRoute": {
+      "start": "Piedra Grande hut (4,260 m), by 4WD from Tlachichuca",
+      "parking": "Piedra Grande hut",
+      "distanceKm": 11,
+      "ascentM": 1610,
+      "typicalHours": "2-3 days",
+      "description": "From Piedra Grande climb the aqueduct and the Labyrinth rock band to the Jamapa Glacier, then the steady 30-40° ice slope to the crater rim."
+    },
+    "gear": {
+      "summer": [
+        "Mountaineering boots that take crampons, crampons and an ice axe",
+        "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a certified mountain guide)",
+        "Helmet",
+        "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
+        "Glacier glasses and high-factor sun cream",
+        "Map, GPS, head torch; park permit where required"
+      ],
+      "winter": [
+        "Ski-mountaineering or winter alpinism only: full avalanche kit (transceiver, shovel, probe) and training",
+        "Check the avalanche bulletin; most huts are closed or have only a winter room outside summer"
+      ]
+    },
+    "bestMonths": [
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb",
+      "Mar"
+    ],
+    "seasonNotes": "The dry season, November to March.",
+    "hazards": [
+      "Hard ice: falls on the glacier",
+      "Altitude",
+      "Rockfall in the Labyrinth"
+    ],
+    "nearestTown": "Tlachichuca",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pico_de_Orizaba",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/2441934796",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Servicio Meteorológico Nacional forecast)",
+        "url": "https://smn.conagua.gob.mx/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (CENAPRED volcano alert (Popocatépetl))",
+        "url": "https://www.gob.mx/cenapred",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Routes on Camptocamp (3)",
+        "url": "https://www.camptocamp.org/waypoints/42995",
+        "kind": "guidebook"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-02",
+    "route": {
+      "line": [
+        [18.99642, -97.30007, 4059],
+        [18.99727, -97.29879, 4073],
+        [18.99795, -97.29836, 4090],
+        [18.99835, -97.29791, 4079],
+        [18.99858, -97.29741, 4076],
+        [18.99858, -97.29637, 4076],
+        [18.99953, -97.29533, 4089],
+        [18.99996, -97.29406, 4100],
+        [19.00042, -97.29342, 4110],
+        [19.00156, -97.29263, 4123],
+        [19.002, -97.29195, 4132],
+        [19.00277, -97.2912, 4148],
+        [19.00321, -97.29123, 4156],
+        [19.00369, -97.29068, 4171],
+        [19.00407, -97.29073, 4179],
+        [19.00464, -97.28944, 4203],
+        [19.00556, -97.28901, 4227],
+        [19.00596, -97.28896, 4235],
+        [19.00626, -97.28912, 4240],
+        [19.00673, -97.28876, 4252],
+        [19.0068, -97.28839, 4256],
+        [19.00749, -97.28771, 4275],
+        [19.0078, -97.28712, 4288],
+        [19.00838, -97.28648, 4310],
+        [19.00857, -97.28593, 4322],
+        [19.00932, -97.28511, 4350],
+        [19.01038, -97.28199, 4427],
+        [19.01084, -97.28177, 4441],
+        [19.01155, -97.28041, 4498],
+        [19.01239, -97.27936, 4535],
+        [19.0139, -97.27885, 4594],
+        [19.01463, -97.27808, 4624],
+        [19.01508, -97.27706, 4635],
+        [19.01567, -97.27665, 4668],
+        [19.01565, -97.27642, 4667],
+        [19.01661, -97.27488, 4723],
+        [19.01661, -97.27454, 4728],
+        [19.01706, -97.27402, 4751],
+        [19.01754, -97.27367, 4779],
+        [19.01808, -97.27353, 4807],
+        [19.01824, -97.27365, 4819],
+        [19.01945, -97.27364, 4877],
+        [19.02085, -97.27329, 4945],
+        [19.02161, -97.27395, 4994],
+        [19.02188, -97.274, 5007],
+        [19.02235, -97.27371, 5040],
+        [19.023, -97.27375, 5074],
+        [19.02404, -97.27315, 5146],
+        [19.02561, -97.2728, 5245],
+        [19.02624, -97.27233, 5300],
+        [19.02715, -97.27207, 5366],
+        [19.0279, -97.27162, 5428],
+        [19.02837, -97.27096, 5481],
+        [19.02847, -97.27103, 5485],
+        [19.03033, -97.26982, 5636]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Santa Cruz Texmalaquilla, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Pico_de_Orizaba_desde_Hidalgo%2C_Puebla.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Pico_de_Orizaba_desde_Hidalgo%2C_Puebla.jpg/500px-Pico_de_Orizaba_desde_Hidalgo%2C_Puebla.jpg",
+      "author": "México en Fotos",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pico_de_Orizaba_desde_Hidalgo,_Puebla.jpg"
+    },
+    "gearNeeded": [
+      "helmet",
+      "crampons",
+      "rope"
+    ]
+  },
+  {
+    "id": "MX-osm58989127",
+    "name": "Popocatépetl",
+    "heightM": 5452,
+    "heightFt": 17887,
+    "prominenceM": 3075,
+    "lat": 19.0234051,
+    "lon": -98.6234366,
+    "region": "Popocatépetl and Iztaccíhuatl",
+    "difficulty": "technical",
+    "difficultyReason": "Active volcano; climbing has been forbidden since 1994. Only distant viewpoints such as Paso de Cortés are open.",
+    "summary": "Popocatépetl is Mexico's second-highest mountain and one of its most active volcanoes.",
+    "normalRoute": {
+      "start": "Closed",
+      "parking": "-",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "Closed",
+      "description": "There is an exclusion zone around the crater. Climb Iztaccíhuatl opposite for the view instead."
+    },
+    "gear": {
+      "summer": [
+        "Mountaineering boots that take crampons, crampons and an ice axe",
+        "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a certified mountain guide)",
+        "Helmet",
+        "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
+        "Glacier glasses and high-factor sun cream",
+        "Map, GPS, head torch; park permit where required"
+      ],
+      "winter": [
+        "Ski-mountaineering or winter alpinism only: full avalanche kit (transceiver, shovel, probe) and training",
+        "Check the avalanche bulletin; most huts are closed or have only a winter room outside summer"
+      ]
+    },
+    "bestMonths": [
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb",
+      "Mar"
+    ],
+    "seasonNotes": "The dry season, November to March, is the best time to see it from Paso de Cortés or Iztaccíhuatl.",
+    "hazards": [
+      "Volcanic eruptions and ash"
+    ],
+    "nearestTown": "Amecameca",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Popocat%C3%A9petl",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/58989127",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Servicio Meteorológico Nacional forecast)",
+        "url": "https://smn.conagua.gob.mx/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (CENAPRED volcano alert (Popocatépetl))",
+        "url": "https://www.gob.mx/cenapred",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Routes on Camptocamp (1)",
+        "url": "https://www.camptocamp.org/waypoints/605103",
+        "kind": "guidebook"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-02",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Mexico-Popocatepetl.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Mexico-Popocatepetl.jpg/500px-Mexico-Popocatepetl.jpg",
+      "author": "Jakub Hejtmánek",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Mexico-Popocatepetl.jpg"
+    },
+    "gearNeeded": [
+      "helmet",
+      "crampons",
+      "rope"
+    ]
+  },
+  {
+    "id": "MX-osm58991090",
+    "name": "Iztaccíhuatl",
+    "heightM": 5230,
+    "heightFt": 17159,
+    "prominenceM": 1560,
+    "lat": 19.1702048,
+    "lon": -98.6375915,
+    "region": "Popocatépetl and Iztaccíhuatl",
+    "difficulty": "serious",
+    "difficultyReason": "Long, high climb on rock and scree along a ridge with some snow; no glacier on the normal route now, but crampons are often needed.",
+    "summary": "Iztaccíhuatl, the 'sleeping woman', is Mexico's third-highest peak, next to Popocatépetl.",
+    "normalRoute": {
+      "start": "La Joya (3,950 m), above Paso de Cortés",
+      "parking": "La Joya car park",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "1-2 days",
+      "description": "From La Joya climb the long ridge past the Rodillas ('knees') and the Pecho ('breast') summit, with an optional night at the Grupo de los Cien hut."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Park map or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Summer (June-October): afternoon storms and lightning; start very early",
+        "Snow and ice can cover the high slopes after storms at any time"
+      ]
+    },
+    "bestMonths": [
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb",
+      "Mar"
+    ],
+    "seasonNotes": "The dry season, November to March.",
+    "hazards": [
+      "Altitude",
+      "Loose rock and ice patches",
+      "Lightning in the wet season"
+    ],
+    "nearestTown": "Amecameca",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Iztaccihuatl",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/58991090",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Servicio Meteorológico Nacional forecast)",
+        "url": "https://smn.conagua.gob.mx/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (CENAPRED volcano alert (Popocatépetl))",
+        "url": "https://www.gob.mx/cenapred",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-02",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Mujerdormida_2018_1544.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Mujerdormida_2018_1544.jpg/500px-Mujerdormida_2018_1544.jpg",
+      "author": "Cvmontuy",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Mujerdormida_2018_1544.jpg"
+    },
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "MX-osm6855718203",
+    "name": "Pecho Iztaccíhuatl (Cumbre)",
+    "heightM": 5230,
+    "heightFt": 17159,
+    "prominenceM": 1547,
+    "lat": 19.1762506,
+    "lon": -98.6406398,
+    "region": "Popocatépetl and Iztaccíhuatl",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "Pecho Iztaccíhuatl (Cumbre) is a 5,230 m peak in the Popocatépetl and Iztaccíhuatl, with about 1,547 m of prominence.",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+    },
+    "gear": {
+      "summer": [
+        "Mountaineering boots that take crampons, crampons and an ice axe",
+        "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a certified mountain guide)",
+        "Helmet",
+        "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
+        "Glacier glasses and high-factor sun cream",
+        "Map, GPS, head torch; park permit where required"
+      ],
+      "winter": [
+        "Ski-mountaineering or winter alpinism only: full avalanche kit (transceiver, shovel, probe) and training",
+        "Check the avalanche bulletin; most huts are closed or have only a winter room outside summer"
+      ]
+    },
+    "bestMonths": [
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb",
+      "Mar"
+    ],
+    "seasonNotes": "The dry season, November to March, is the climbing season; summer afternoons bring storms and lightning. Check volcanic activity (Popocatépetl is closed).",
+    "hazards": [
+      "Pathless, possibly loose or exposed ground",
+      "Afternoon thunderstorms in summer: start early",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Pecho%20Iztacc%C3%ADhuatl%20(Cumbre)%20mountain",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/6855718203",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Servicio Meteorológico Nacional forecast)",
+        "url": "https://smn.conagua.gob.mx/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (CENAPRED volcano alert (Popocatépetl))",
+        "url": "https://www.gob.mx/cenapred",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "gearNeeded": [
+      "helmet",
+      "crampons",
+      "rope"
+    ]
+  },
+  {
+    "id": "MX-osm11462153993",
+    "name": "Nevado de Toluca",
+    "heightM": 4690,
+    "heightFt": 15387,
+    "prominenceM": 2240,
+    "lat": 19.1079468,
+    "lon": -99.7554947,
+    "region": "Central Mexican volcanoes",
+    "difficulty": "challenging",
+    "difficultyReason": "High walk to 4,680 m around and up the crater rim; loose and steep in places near the top.",
+    "summary": "Nevado de Toluca (Xinantécatl) is an extinct volcano with two crater lakes near Toluca.",
+    "normalRoute": {
+      "start": "Parque de los Venados (crater car park)",
+      "parking": "Crater road end",
+      "distanceKm": 5.1,
+      "ascentM": 720,
+      "typicalHours": "4-6",
+      "description": "From the park climb into the crater by the lakes, then follow the rim up to Pico del Fraile, the summit."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Park map or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Summer (June-October): afternoon storms and lightning; start very early",
+        "Snow and ice can cover the high slopes after storms at any time"
+      ]
+    },
+    "bestMonths": [
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb",
+      "Mar"
+    ],
+    "seasonNotes": "The dry season, November to March.",
+    "hazards": [
+      "Altitude",
+      "Loose rock on the rim",
+      "Storms in the wet season"
+    ],
+    "nearestTown": "Toluca",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nevado_de_Toluca",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/11462153993",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Servicio Meteorológico Nacional forecast)",
+        "url": "https://smn.conagua.gob.mx/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (CENAPRED volcano alert (Popocatépetl))",
+        "url": "https://www.gob.mx/cenapred",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-02",
+    "route": {
+      "line": [
+        [19.119, -99.74806, 4146],
+        [19.11809, -99.74877, 4167],
+        [19.11725, -99.74981, 4187],
+        [19.11511, -99.75101, 4235],
+        [19.1133, -99.75165, 4276],
+        [19.11236, -99.75235, 4286],
+        [19.11165, -99.75229, 4266],
+        [19.10982, -99.75285, 4221],
+        [19.10799, -99.75284, 4217],
+        [19.10742, -99.75367, 4238],
+        [19.10659, -99.75422, 4248],
+        [19.10562, -99.75364, 4226],
+        [19.10532, -99.7537, 4233],
+        [19.10518, -99.75286, 4221],
+        [19.10493, -99.75243, 4226],
+        [19.10496, -99.75214, 4224],
+        [19.10481, -99.75235, 4228],
+        [19.10494, -99.75287, 4226],
+        [19.10485, -99.7532, 4234],
+        [19.10504, -99.75387, 4242],
+        [19.10535, -99.75391, 4236],
+        [19.10583, -99.75438, 4241],
+        [19.10621, -99.75516, 4250],
+        [19.10795, -99.75549, 4690]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Raíces, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Vista_del_Nevado_de_Toluca.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Vista_del_Nevado_de_Toluca.jpg/500px-Vista_del_Nevado_de_Toluca.jpg",
+      "author": "México en Fotos, A.C.",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Vista_del_Nevado_de_Toluca.jpg"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "MX-osm8895922655",
+    "name": "Pico del Fraile",
+    "heightM": 4690,
+    "heightFt": 15387,
+    "prominenceM": 445,
+    "lat": 19.1018555,
+    "lon": -99.7676262,
+    "region": "Central Mexican volcanoes",
+    "difficulty": "technical",
+    "difficultyReason": "Camptocamp lists no hiking route: the easiest, \"Integral de las crestas\", is a mountaineering route graded PD, needing rope and alpine skills.",
+    "summary": "Pico del Fraile is a 4,690 m peak in the Central Mexican volcanoes, with about 445 m of prominence. The nearest village to the start of its shortest mapped route is Raíces.",
+    "normalRoute": {
+      "start": "The road end near Raíces",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 7,
+      "ascentM": 730,
+      "typicalHours": "2.5-3.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 540 m over 3.5 km from the road end near Raíces to the summit. Return the same way. Camptocamp lists 1 route on this summit; the easiest is \"Integral de las crestas\" (PD, 700 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Mountaineering boots that take crampons, crampons and an ice axe",
+        "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a certified mountain guide)",
+        "Helmet",
+        "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
+        "Glacier glasses and high-factor sun cream",
+        "Map, GPS, head torch; park permit where required"
+      ],
+      "winter": [
+        "Ski-mountaineering or winter alpinism only: full avalanche kit (transceiver, shovel, probe) and training",
+        "Check the avalanche bulletin; most huts are closed or have only a winter room outside summer"
+      ]
+    },
+    "bestMonths": [
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb",
+      "Mar"
+    ],
+    "seasonNotes": "The dry season, November to March, is the climbing season; summer afternoons bring storms and lightning. Check volcanic activity (Popocatépetl is closed).",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "Raíces",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Pico%20del%20Fraile%20mountain",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/8895922655",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Servicio Meteorológico Nacional forecast)",
+        "url": "https://smn.conagua.gob.mx/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (CENAPRED volcano alert (Popocatépetl))",
+        "url": "https://www.gob.mx/cenapred",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Routes on Camptocamp (1)",
+        "url": "https://www.camptocamp.org/waypoints/43283",
+        "kind": "guidebook"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [19.119, -99.74806, 4146],
+        [19.11809, -99.74877, 4167],
+        [19.11725, -99.74981, 4187],
+        [19.11511, -99.75101, 4235],
+        [19.1133, -99.75165, 4276],
+        [19.11242, -99.75234, 4288],
+        [19.1125, -99.75381, 4289],
+        [19.11226, -99.75501, 4251],
+        [19.11279, -99.75561, 4240],
+        [19.11284, -99.75643, 4215],
+        [19.11268, -99.75668, 4208],
+        [19.11314, -99.75683, 4220],
+        [19.11329, -99.75721, 4222],
+        [19.11269, -99.75876, 4216],
+        [19.11108, -99.76045, 4211],
+        [19.11042, -99.76188, 4207],
+        [19.11014, -99.7621, 4206],
+        [19.10894, -99.76239, 4208],
+        [19.10881, -99.76276, 4215],
+        [19.10845, -99.763, 4225],
+        [19.10807, -99.76299, 4229],
+        [19.10784, -99.7628, 4226],
+        [19.10698, -99.76363, 4263],
+        [19.10649, -99.76455, 4312],
+        [19.10587, -99.76525, 4363],
+        [19.10433, -99.76806, 4557],
+        [19.10406, -99.76867, 4580],
+        [19.10412, -99.76894, 4571],
+        [19.10342, -99.76907, 4571],
+        [19.10293, -99.76834, 4603],
+        [19.10225, -99.76803, 4619],
+        [19.10186, -99.76763, 4690]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Raíces, out and back",
+    "gearNeeded": [
+      "helmet",
+      "crampons",
+      "rope"
+    ]
+  },
+  {
+    "id": "MX-osm4001080127",
+    "name": "Sierra Negra",
+    "heightM": 4640,
+    "heightFt": 15223,
+    "prominenceM": 601,
+    "lat": 18.9862137,
+    "lon": -97.3151017,
+    "region": "Pico de Orizaba and Cofre de Perote",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "Sierra Negra is a 4,640 m peak in the Pico de Orizaba and Cofre de Perote, with about 601 m of prominence.",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+    },
+    "gear": {
+      "summer": [
+        "Mountaineering boots that take crampons, crampons and an ice axe",
+        "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a certified mountain guide)",
+        "Helmet",
+        "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
+        "Glacier glasses and high-factor sun cream",
+        "Map, GPS, head torch; park permit where required"
+      ],
+      "winter": [
+        "Ski-mountaineering or winter alpinism only: full avalanche kit (transceiver, shovel, probe) and training",
+        "Check the avalanche bulletin; most huts are closed or have only a winter room outside summer"
+      ]
+    },
+    "bestMonths": [
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb",
+      "Mar"
+    ],
+    "seasonNotes": "The dry season, November to March, is the climbing season; summer afternoons bring storms and lightning. Check volcanic activity (Popocatépetl is closed).",
+    "hazards": [
+      "Pathless, possibly loose or exposed ground",
+      "Afternoon thunderstorms in summer: start early",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "Santa Cruz Texmalaquilla",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sierra_Negra",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/4001080127",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Servicio Meteorológico Nacional forecast)",
+        "url": "https://smn.conagua.gob.mx/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (CENAPRED volcano alert (Popocatépetl))",
+        "url": "https://www.gob.mx/cenapred",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/CerroLaNegraPico.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/CerroLaNegraPico.jpg/500px-CerroLaNegraPico.jpg",
+      "author": "David Tuggy (http://www.sil.org/~tuggyd/Pix/PixEnglish.htm)",
+      "license": "CC BY-SA 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:CerroLaNegraPico.jpg"
+    },
+    "gearNeeded": [
+      "helmet",
+      "crampons",
+      "rope"
+    ]
+  },
+  {
+    "id": "MX-osm268380929",
+    "name": "Malinche",
+    "heightM": 4420,
+    "heightFt": 14501,
+    "prominenceM": 1911,
+    "lat": 19.230963,
+    "lon": -98.0321645,
+    "region": "Central Mexican volcanoes",
+    "difficulty": "challenging",
+    "difficultyReason": "Long trail climb to 4,461 m; non-technical, the classic acclimatisation peak.",
+    "summary": "La Malinche (Matlalcuéyatl) is an isolated volcano in Tlaxcala, used to acclimatise for Orizaba.",
+    "normalRoute": {
+      "start": "Centro Vacacional IMSS La Malinche",
+      "parking": "IMSS centre car park",
+      "distanceKm": 12,
+      "ascentM": 1330,
+      "typicalHours": "5-7",
+      "description": "Follow the trail from the IMSS centre through pine forest and up grassy, then rocky slopes to the summit."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Park map or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Summer (June-October): afternoon storms and lightning; start very early",
+        "Snow and ice can cover the high slopes after storms at any time"
+      ]
+    },
+    "bestMonths": [
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb",
+      "Mar"
+    ],
+    "seasonNotes": "The dry season, November to March.",
+    "hazards": [
+      "Altitude",
+      "Storms"
+    ],
+    "nearestTown": "Huamantla",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malinche_(volcano)",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/268380929",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Servicio Meteorológico Nacional forecast)",
+        "url": "https://smn.conagua.gob.mx/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (CENAPRED volcano alert (Popocatépetl))",
+        "url": "https://www.gob.mx/cenapred",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-02",
+    "route": {
+      "line": [
+        [19.28028, -98.04246, 3091],
+        [19.27928, -98.04239, 3111],
+        [19.27759, -98.04196, 3136],
+        [19.27721, -98.04205, 3143],
+        [19.2747, -98.04148, 3178],
+        [19.2744, -98.04155, 3183],
+        [19.2711, -98.04084, 3229],
+        [19.26981, -98.04046, 3250],
+        [19.26954, -98.04021, 3254],
+        [19.2692, -98.0403, 3259],
+        [19.26583, -98.03776, 3320],
+        [19.26475, -98.03654, 3345],
+        [19.26382, -98.03588, 3366],
+        [19.26318, -98.03568, 3378],
+        [19.25976, -98.03318, 3442],
+        [19.25798, -98.03371, 3481],
+        [19.25664, -98.03367, 3510],
+        [19.25551, -98.03334, 3543],
+        [19.2547, -98.0334, 3571],
+        [19.25391, -98.03323, 3602],
+        [19.25245, -98.03357, 3663],
+        [19.25045, -98.03337, 3712],
+        [19.24991, -98.03319, 3724],
+        [19.24923, -98.03327, 3736],
+        [19.24872, -98.03298, 3745],
+        [19.24828, -98.03293, 3756],
+        [19.24762, -98.03248, 3772],
+        [19.24592, -98.03272, 3832],
+        [19.2445, -98.03193, 3861],
+        [19.24368, -98.03177, 3874],
+        [19.24257, -98.03208, 3899],
+        [19.24193, -98.03186, 3910],
+        [19.24105, -98.03202, 3930],
+        [19.24042, -98.0317, 3940],
+        [19.23829, -98.03139, 4015],
+        [19.23647, -98.03149, 4108],
+        [19.23578, -98.03193, 4157],
+        [19.23517, -98.03211, 4192],
+        [19.23394, -98.03219, 4241],
+        [19.23347, -98.03193, 4267],
+        [19.23195, -98.03184, 4352],
+        [19.23168, -98.03205, 4357],
+        [19.23096, -98.03216, 4420]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Colonia Altamira Guadalupe, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/La_Malinche_%28volc%C3%A1n%29.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/La_Malinche_%28volc%C3%A1n%29.jpg/500px-La_Malinche_%28volc%C3%A1n%29.jpg",
+      "author": "Luis Beltran",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:La_Malinche_(volc%C3%A1n).jpg"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "MX-osm290908298",
+    "name": "Nevado de Colima",
+    "heightM": 4330,
+    "heightFt": 14206,
+    "prominenceM": null,
+    "lat": 19.5633402,
+    "lon": -103.6082917,
+    "region": "Colima volcanoes",
+    "difficulty": "challenging",
+    "difficultyReason": "The paths on this route have no SAC grade in OpenStreetMap, so the difficulty is uncertain: treat it as demanding.",
+    "summary": "Nevado de Colima is a 4,330 m peak in the Colima volcanoes. The nearest village to the start of its shortest mapped route is El Fresnito.",
+    "normalRoute": {
+      "start": "Camino al Nevado de Colima, near El Fresnito",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 2.7,
+      "ascentM": 430,
+      "typicalHours": "1.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 370 m over 1.3 km from Camino al Nevado de Colima, near El Fresnito to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Park map or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Summer (June-October): afternoon storms and lightning; start very early",
+        "Snow and ice can cover the high slopes after storms at any time"
+      ]
+    },
+    "bestMonths": [
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb",
+      "Mar"
+    ],
+    "seasonNotes": "The dry season, November to March, is the climbing season; summer afternoons bring storms and lightning. Check volcanic activity (Popocatépetl is closed).",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "El Fresnito",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Nevado%20de%20Colima%20mountain",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/290908298",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Servicio Meteorológico Nacional forecast)",
+        "url": "https://smn.conagua.gob.mx/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (CENAPRED volcano alert (Popocatépetl))",
+        "url": "https://www.gob.mx/cenapred",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [19.56507, -103.6171, 3961],
+        [19.5649, -103.61712, 3956],
+        [19.56458, -103.61679, 3959],
+        [19.56458, -103.61552, 3990],
+        [19.56378, -103.61381, 3977],
+        [19.56294, -103.61331, 4001],
+        [19.56264, -103.61188, 4019],
+        [19.56288, -103.61131, 4031],
+        [19.56218, -103.6099, 4107],
+        [19.56258, -103.60957, 4130],
+        [19.56206, -103.60871, 4194],
+        [19.56256, -103.60829, 4213],
+        [19.56296, -103.60855, 4201],
+        [19.56334, -103.60829, 4330]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Camino al Nevado de Colima, near El Fresnito, out and back",
+    "gearNeeded": []
+  },
+  {
+    "id": "MX-osm740496428",
+    "name": "Cofre de Perote",
+    "heightM": 4282,
+    "heightFt": 14049,
+    "prominenceM": 1408,
+    "lat": 19.4941853,
+    "lon": -97.1478249,
+    "region": "Pico de Orizaba and Cofre de Perote",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "Cofre de Perote is a 4,282 m peak in the Pico de Orizaba and Cofre de Perote, with about 1,408 m of prominence.",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+    },
+    "gear": {
+      "summer": [
+        "Mountaineering boots that take crampons, crampons and an ice axe",
+        "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a certified mountain guide)",
+        "Helmet",
+        "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
+        "Glacier glasses and high-factor sun cream",
+        "Map, GPS, head torch; park permit where required"
+      ],
+      "winter": [
+        "Ski-mountaineering or winter alpinism only: full avalanche kit (transceiver, shovel, probe) and training",
+        "Check the avalanche bulletin; most huts are closed or have only a winter room outside summer"
+      ]
+    },
+    "bestMonths": [
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb",
+      "Mar"
+    ],
+    "seasonNotes": "The dry season, November to March, is the climbing season; summer afternoons bring storms and lightning. Check volcanic activity (Popocatépetl is closed).",
+    "hazards": [
+      "Pathless, possibly loose or exposed ground",
+      "Afternoon thunderstorms in summer: start early",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "Tembladeras",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cofre_de_Perote",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/740496428",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Servicio Meteorológico Nacional forecast)",
+        "url": "https://smn.conagua.gob.mx/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (CENAPRED volcano alert (Popocatépetl))",
+        "url": "https://www.gob.mx/cenapred",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Volcan_de_Cofre_de_Perote_-_panoramio.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Volcan_de_Cofre_de_Perote_-_panoramio.jpg/500px-Volcan_de_Cofre_de_Perote_-_panoramio.jpg",
+      "author": "cz354x",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Volcan_de_Cofre_de_Perote_-_panoramio.jpg"
+    },
+    "gearNeeded": [
+      "helmet",
+      "crampons",
+      "rope"
+    ]
+  },
+  {
+    "id": "MX-osm4393654135",
+    "name": "Tláloc",
+    "heightM": 4120,
+    "heightFt": 13517,
+    "prominenceM": 921,
+    "lat": 19.4130875,
+    "lon": -98.7116559,
+    "region": "Popocatépetl and Iztaccíhuatl",
+    "difficulty": "challenging",
+    "difficultyReason": "The paths on this route have no SAC grade in OpenStreetMap, so the difficulty is uncertain: treat it as demanding.",
+    "summary": "Tláloc is a 4,120 m peak in the Popocatépetl and Iztaccíhuatl, with about 921 m of prominence. The nearest village to the start of its shortest mapped route is Río Frío de Juárez.",
+    "normalRoute": {
+      "start": "The road end near Río Frío de Juárez",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 14,
+      "ascentM": 860,
+      "typicalHours": "4-5.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 830 m over 6.9 km from the road end near Río Frío de Juárez to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Park map or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Summer (June-October): afternoon storms and lightning; start very early",
+        "Snow and ice can cover the high slopes after storms at any time"
+      ]
+    },
+    "bestMonths": [
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb",
+      "Mar"
+    ],
+    "seasonNotes": "The dry season, November to March, is the climbing season; summer afternoons bring storms and lightning. Check volcanic activity (Popocatépetl is closed).",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "Río Frío de Juárez",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cerro_Tl%C3%A1loc",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/4393654135",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Servicio Meteorológico Nacional forecast)",
+        "url": "https://smn.conagua.gob.mx/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (CENAPRED volcano alert (Popocatépetl))",
+        "url": "https://www.gob.mx/cenapred",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [19.36992, -98.68227, 3294],
+        [19.37153, -98.68405, 3312],
+        [19.37254, -98.6847, 3323],
+        [19.37321, -98.68538, 3337],
+        [19.37506, -98.68613, 3364],
+        [19.37562, -98.68619, 3371],
+        [19.37694, -98.686, 3385],
+        [19.37773, -98.68631, 3390],
+        [19.37845, -98.6869, 3395],
+        [19.37901, -98.68798, 3400],
+        [19.37961, -98.68874, 3410],
+        [19.3813, -98.68949, 3444],
+        [19.38196, -98.69017, 3454],
+        [19.38346, -98.69074, 3454],
+        [19.38392, -98.6914, 3459],
+        [19.38432, -98.69158, 3470],
+        [19.38466, -98.69252, 3481],
+        [19.38494, -98.69292, 3493],
+        [19.38492, -98.69317, 3497],
+        [19.38529, -98.69379, 3518],
+        [19.3853, -98.6962, 3553],
+        [19.38649, -98.69692, 3590],
+        [19.38678, -98.69631, 3604],
+        [19.387, -98.69625, 3613],
+        [19.38931, -98.69992, 3669],
+        [19.38988, -98.7003, 3666],
+        [19.39025, -98.7009, 3668],
+        [19.39095, -98.70158, 3669],
+        [19.39346, -98.70342, 3664],
+        [19.39457, -98.70368, 3658],
+        [19.39496, -98.70316, 3664],
+        [19.39607, -98.70295, 3688],
+        [19.39752, -98.7032, 3716],
+        [19.39864, -98.70316, 3720],
+        [19.4, -98.70439, 3755],
+        [19.39987, -98.7056, 3781],
+        [19.39993, -98.70585, 3786],
+        [19.40013, -98.70597, 3791],
+        [19.4017, -98.70627, 3809],
+        [19.4025, -98.7059, 3814],
+        [19.40294, -98.70588, 3819],
+        [19.40362, -98.70643, 3833],
+        [19.40434, -98.7077, 3856],
+        [19.40456, -98.70777, 3859],
+        [19.40538, -98.70748, 3882],
+        [19.40634, -98.70816, 3908],
+        [19.40752, -98.70821, 3932],
+        [19.40794, -98.70839, 3942],
+        [19.40882, -98.70915, 3984],
+        [19.40959, -98.71048, 4039],
+        [19.40954, -98.71075, 4045],
+        [19.40935, -98.71087, 4043],
+        [19.40948, -98.71151, 4058],
+        [19.41072, -98.7119, 4097],
+        [19.41159, -98.71295, 4117],
+        [19.41201, -98.71279, 4124],
+        [19.41203, -98.71222, 4129],
+        [19.41239, -98.71223, 4120],
+        [19.4126, -98.71186, 4115],
+        [19.41285, -98.71183, 4109],
+        [19.41307, -98.71138, 4107],
+        [19.41309, -98.71166, 4120]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Río Frío de Juárez, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Monte_Tl%C3%A1loc.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Monte_Tl%C3%A1loc.jpg/500px-Monte_Tl%C3%A1loc.jpg",
+      "author": "Bodofzt",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Monte_Tl%C3%A1loc.jpg"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "MX-osm4393654144",
+    "name": "Cerro Telapón",
+    "heightM": 4063,
+    "heightFt": 13330,
+    "prominenceM": 375,
+    "lat": 19.3709334,
+    "lon": -98.7197754,
+    "region": "Popocatépetl and Iztaccíhuatl",
+    "difficulty": "challenging",
+    "difficultyReason": "The paths on this route have no SAC grade in OpenStreetMap, so the difficulty is uncertain: treat it as demanding.",
+    "summary": "Cerro Telapón is a 4,063 m peak in the Popocatépetl and Iztaccíhuatl, with about 375 m of prominence. The nearest village to the start of its shortest mapped route is Rancho Viejo.",
+    "normalRoute": {
+      "start": "Carretera México - Puebla (Libre), near Rancho Viejo",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 9.4,
+      "ascentM": 860,
+      "typicalHours": "3.5-4.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 860 m over 4.7 km from Carretera México - Puebla (Libre), near Rancho Viejo to the summit; the last 250 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Park map or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Summer (June-October): afternoon storms and lightning; start very early",
+        "Snow and ice can cover the high slopes after storms at any time"
+      ]
+    },
+    "bestMonths": [
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb",
+      "Mar"
+    ],
+    "seasonNotes": "The dry season, November to March, is the climbing season; summer afternoons bring storms and lightning. Check volcanic activity (Popocatépetl is closed).",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "Rancho Viejo",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Cerro%20Telap%C3%B3n%20mountain",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/4393654144",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Servicio Meteorológico Nacional forecast)",
+        "url": "https://smn.conagua.gob.mx/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (CENAPRED volcano alert (Popocatépetl))",
+        "url": "https://www.gob.mx/cenapred",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [19.33275, -98.71882, 3200],
+        [19.33315, -98.71833, 3205],
+        [19.33324, -98.71866, 3209],
+        [19.33379, -98.71919, 3220],
+        [19.33374, -98.72017, 3218],
+        [19.33532, -98.72096, 3222],
+        [19.33588, -98.72109, 3231],
+        [19.3364, -98.72146, 3238],
+        [19.33721, -98.72153, 3253],
+        [19.33818, -98.72223, 3264],
+        [19.33843, -98.72213, 3268],
+        [19.33922, -98.72124, 3281],
+        [19.33982, -98.72097, 3287],
+        [19.3407, -98.72089, 3300],
+        [19.3414, -98.72101, 3311],
+        [19.3433, -98.72021, 3363],
+        [19.34512, -98.72075, 3422],
+        [19.3459, -98.72071, 3441],
+        [19.34701, -98.72089, 3472],
+        [19.34754, -98.7208, 3484],
+        [19.34858, -98.72125, 3507],
+        [19.34941, -98.72123, 3521],
+        [19.35238, -98.72032, 3571],
+        [19.35299, -98.72046, 3580],
+        [19.35548, -98.71998, 3659],
+        [19.35591, -98.72012, 3672],
+        [19.35633, -98.72011, 3685],
+        [19.35669, -98.71989, 3696],
+        [19.35788, -98.71997, 3725],
+        [19.35858, -98.71967, 3745],
+        [19.35943, -98.71901, 3768],
+        [19.35982, -98.71893, 3776],
+        [19.36528, -98.71919, 3878],
+        [19.36706, -98.71954, 3922],
+        [19.36834, -98.72008, 3979],
+        [19.37093, -98.71978, 4063]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Carretera México - Puebla (Libre), near Rancho Viejo, out and back",
+    "gearNeeded": []
+  },
+  {
+    "id": "MX-osm3915510260",
+    "name": "Tacaná",
+    "heightM": 4060,
+    "heightFt": 13320,
+    "prominenceM": 1051,
+    "lat": 15.1324794,
+    "lon": -92.1084225,
+    "region": "Pico de Orizaba and Cofre de Perote",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Tacaná is a 4,060 m peak in the Pico de Orizaba and Cofre de Perote, with about 1,051 m of prominence. The nearest village to the start of its shortest mapped route is Talquián.",
+    "normalRoute": {
+      "start": "The road end near Talquián",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 12,
+      "ascentM": 1840,
+      "typicalHours": "5.5-7",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,740 m over 6.2 km from the road end near Talquián to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Park map or a map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Summer (June-October): afternoon storms and lightning; start very early",
+        "Snow and ice can cover the high slopes after storms at any time"
+      ]
+    },
+    "bestMonths": [
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb",
+      "Mar"
+    ],
+    "seasonNotes": "The dry season, November to March, is the climbing season; summer afternoons bring storms and lightning. Check volcanic activity (Popocatépetl is closed).",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "Talquián",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Volc%C3%A1n_Tacan%C3%A1",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/3915510260",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Servicio Meteorológico Nacional forecast)",
+        "url": "https://smn.conagua.gob.mx/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (CENAPRED volcano alert (Popocatépetl))",
+        "url": "https://www.gob.mx/cenapred",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [15.10126, -92.10256, 2320],
+        [15.10326, -92.10214, 2419],
+        [15.10383, -92.10221, 2431],
+        [15.10525, -92.10308, 2420],
+        [15.10567, -92.10304, 2417],
+        [15.10685, -92.10174, 2442],
+        [15.10676, -92.10161, 2441],
+        [15.10698, -92.10114, 2456],
+        [15.10683, -92.10097, 2468],
+        [15.10574, -92.10104, 2456],
+        [15.10571, -92.10093, 2464],
+        [15.10633, -92.1006, 2492],
+        [15.10641, -92.10018, 2531],
+        [15.10672, -92.10007, 2548],
+        [15.10678, -92.09972, 2586],
+        [15.10691, -92.09981, 2581],
+        [15.10713, -92.09945, 2620],
+        [15.10726, -92.09951, 2621],
+        [15.10721, -92.09931, 2631],
+        [15.10734, -92.0995, 2624],
+        [15.1074, -92.09933, 2637],
+        [15.10775, -92.09936, 2647],
+        [15.10781, -92.09916, 2664],
+        [15.10793, -92.09922, 2664],
+        [15.1083, -92.09897, 2698],
+        [15.10945, -92.09888, 2748],
+        [15.11028, -92.09847, 2781],
+        [15.11036, -92.09858, 2775],
+        [15.11102, -92.09847, 2784],
+        [15.11149, -92.09818, 2814],
+        [15.11386, -92.09791, 2910],
+        [15.11511, -92.09851, 2953],
+        [15.11554, -92.09828, 2961],
+        [15.1157, -92.09839, 2969],
+        [15.11575, -92.09889, 2975],
+        [15.11614, -92.09939, 2978],
+        [15.11698, -92.09973, 3020],
+        [15.11766, -92.1005, 3066],
+        [15.11737, -92.1009, 3062],
+        [15.1177, -92.1012, 3078],
+        [15.11803, -92.10121, 3090],
+        [15.11826, -92.10161, 3108],
+        [15.11844, -92.1014, 3111],
+        [15.11885, -92.10235, 3149],
+        [15.11894, -92.10224, 3149],
+        [15.11899, -92.10241, 3158],
+        [15.11926, -92.10197, 3156],
+        [15.1193, -92.10219, 3164],
+        [15.1195, -92.10207, 3168],
+        [15.11972, -92.10236, 3190],
+        [15.12009, -92.10219, 3199],
+        [15.12005, -92.10241, 3206],
+        [15.12032, -92.10242, 3217],
+        [15.12027, -92.10263, 3222],
+        [15.12043, -92.10258, 3227],
+        [15.12041, -92.10282, 3234],
+        [15.12074, -92.10308, 3253],
+        [15.12084, -92.10296, 3256],
+        [15.12081, -92.10352, 3263],
+        [15.12099, -92.10364, 3273],
+        [15.12096, -92.1038, 3273],
+        [15.1215, -92.10416, 3302],
+        [15.12157, -92.10407, 3306],
+        [15.12178, -92.10446, 3322],
+        [15.12273, -92.10405, 3374],
+        [15.12304, -92.10432, 3399],
+        [15.12342, -92.10441, 3423],
+        [15.12357, -92.10461, 3438],
+        [15.12428, -92.10492, 3482],
+        [15.1244, -92.10518, 3497],
+        [15.12461, -92.10515, 3508],
+        [15.12447, -92.10553, 3509],
+        [15.1246, -92.10553, 3518],
+        [15.12468, -92.10584, 3523],
+        [15.12478, -92.10574, 3529],
+        [15.12496, -92.10596, 3542],
+        [15.1253, -92.10585, 3564],
+        [15.12541, -92.10641, 3577],
+        [15.12562, -92.10615, 3591],
+        [15.12571, -92.10644, 3600],
+        [15.12597, -92.10623, 3618],
+        [15.12601, -92.10633, 3622],
+        [15.12652, -92.10593, 3653],
+        [15.12725, -92.10612, 3716],
+        [15.12737, -92.10634, 3730],
+        [15.1276, -92.10622, 3747],
+        [15.12744, -92.10673, 3737],
+        [15.12762, -92.10673, 3752],
+        [15.12779, -92.1071, 3768],
+        [15.12821, -92.10674, 3802],
+        [15.12825, -92.10701, 3810],
+        [15.12876, -92.1068, 3853],
+        [15.12884, -92.10695, 3863],
+        [15.12988, -92.10688, 3947],
+        [15.13034, -92.10709, 3971],
+        [15.13036, -92.10737, 3978],
+        [15.13077, -92.10738, 4002],
+        [15.13057, -92.10832, 4001],
+        [15.13075, -92.10902, 3988],
+        [15.1316, -92.10871, 4048],
+        [15.1321, -92.10872, 4067],
+        [15.13225, -92.10834, 4066],
+        [15.13248, -92.10842, 4060]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Talquián, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Volcal-tucan.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Volcal-tucan.jpg/500px-Volcal-tucan.jpg",
+      "author": "v. hess, photographer, editor Uploaded by Victrav at en.wikipedia",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Volcal-tucan.jpg"
+    },
+    "gearNeeded": []
+  }
+]

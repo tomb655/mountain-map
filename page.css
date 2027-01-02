@@ -1,0 +1,44 @@
+/* The About pages: the same type, colours and light/dark modes as the map. */
+@font-face { font-family: "Atkinson Hyperlegible"; font-weight: 400; font-display: swap; src: url("fonts/atkinson-400-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212; }
+@font-face { font-family: "Atkinson Hyperlegible"; font-weight: 400; font-display: swap; src: url("fonts/atkinson-400-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Atkinson Hyperlegible"; font-weight: 700; font-display: swap; src: url("fonts/atkinson-700-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212; }
+@font-face { font-family: "Atkinson Hyperlegible"; font-weight: 700; font-display: swap; src: url("fonts/atkinson-700-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+2C60-2C7F, U+A720-A7FF; }
+:root {
+  --ink: #1c2733; --ink-2: #566574; --line: #e2e7eb; --wash: #f3f5f7; --panel: #fff; --link: #1d4ed8; --focus: #2563eb;
+  --primary: #1c2733; --on-primary: #fff; --warn-bg: #fdf6e3; --warn-fg: #6b4a06; --warn-line: #e0b54a;
+  font-family: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --ink: #e6ebf0; --ink-2: #a8b5c2; --line: #2a3846; --wash: #0f1821; --panel: #151f29; --link: #8fb8ff; --focus: #7fb0ff;
+  --primary: #e6ebf0; --on-primary: #151f29; --warn-bg: #2b2513; --warn-fg: #f0d78c; --warn-line: #8a6d1f;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--wash); line-height: 1.6; font-size: 17px; }
+header { background: var(--panel); border-bottom: 1px solid var(--line); }
+.wrap { max-width: 44rem; margin: 0 auto; padding: 0 20px; }
+header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 12px; padding-bottom: 12px; }
+.brand { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: 18px; color: var(--ink); text-decoration: none; }
+.brand > span[aria-hidden] { display: none; }
+.brand::before { content: ""; width: 18px; height: 16px; background: #16a34a; clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+.open { background: var(--primary); color: var(--on-primary); padding: 8px 14px; border-radius: 9px; text-decoration: none; font-weight: 700; }
+.open:hover { opacity: .9; }
+main { padding: 8px 0 48px; }
+main > * { max-width: 40rem; }
+h1 { font-size: 2rem; line-height: 1.2; margin: 24px 0 8px; }
+h2 { font-size: 1.2rem; margin: 32px 0 6px; }
+a { color: var(--link); }
+.lead { font-size: 1.1rem; color: var(--ink-2); margin-top: 0; }
+.safety { background: var(--warn-bg); color: var(--warn-fg); border: 1px solid var(--warn-line); border-radius: 12px; padding: 4px 18px; margin: 20px 0; }
+.safety h2 { margin-top: 14px; color: inherit; }
+.safety a { color: inherit; }
+dl { display: grid; grid-template-columns: max-content 1fr; gap: 8px 16px; margin: 8px 0; }
+dt { font-weight: 700; }
+dd { margin: 0; }
+kbd { display: inline-block; min-width: 1.6em; padding: 0 5px; border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 5px; background: var(--panel); font: inherit; font-size: .9em; text-align: center; }
+footer { color: var(--ink-2); font-size: .9rem; border-top: 1px solid var(--line); padding: 16px 0 32px; }
+a:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 3px; }
+.langs { font-size: .9rem; margin: 18px 0 0; color: var(--ink-2); }
+.langs [aria-current] { font-weight: 700; color: var(--ink); text-decoration: none; }
+.mt { font-size: .9rem; color: var(--ink-2); }
+@media (max-width: 560px) { dl { grid-template-columns: 1fr; } dd { margin-bottom: 8px; } h1 { font-size: 1.6rem; } }

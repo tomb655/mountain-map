@@ -1,0 +1,5065 @@
+[
+  {
+    "id": "UA-osm703286388",
+    "name": "Hoverla",
+    "heightM": 2061,
+    "heightFt": 6762,
+    "prominenceM": 722,
+    "lat": 48.1602098,
+    "lon": 24.4999403,
+    "region": "Chornohora",
+    "difficulty": "moderate",
+    "difficultyReason": "Marked trail (T2) from the Zaroslyak base; steep but straightforward. Ukraine's highest mountain.",
+    "summary": "Hoverla is the highest mountain in Ukraine, on the Chornohora ridge in the Carpathian National Nature Park.",
+    "normalRoute": {
+      "start": "Zaroslyak (road from Vorokhta)",
+      "parking": "Zaroslyak",
+      "distanceKm": 6.4,
+      "ascentM": 780,
+      "typicalHours": "4-5",
+      "description": "From Zaroslyak follow the marked trail through forest and dwarf pine, then steeply up the open slopes to the summit. The ridge continues south-east to Brebeneskul and Pip Ivan."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October; busy in summer.",
+    "hazards": [
+      "Fog and storms on the ridge",
+      "Check current government travel advice before visiting Ukraine"
+    ],
+    "nearestTown": "Vorokhta",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hoverla",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/703286388",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Routes on Camptocamp (1)",
+        "url": "https://www.camptocamp.org/waypoints/1158743",
+        "kind": "guidebook"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [48.16419, 24.5359, 1282],
+        [48.16585, 24.53495, 1298],
+        [48.16624, 24.53418, 1301],
+        [48.16706, 24.53328, 1314],
+        [48.16696, 24.5322, 1308],
+        [48.1672, 24.53068, 1325],
+        [48.1665, 24.52957, 1335],
+        [48.16611, 24.52772, 1380],
+        [48.16613, 24.5274, 1383],
+        [48.16671, 24.52628, 1396],
+        [48.16634, 24.52477, 1425],
+        [48.16633, 24.52388, 1441],
+        [48.16652, 24.52344, 1445],
+        [48.16657, 24.52254, 1458],
+        [48.16578, 24.5192, 1515],
+        [48.16577, 24.51827, 1529],
+        [48.16528, 24.51729, 1542],
+        [48.16468, 24.51544, 1574],
+        [48.16296, 24.51261, 1675],
+        [48.16213, 24.51168, 1749],
+        [48.16208, 24.50871, 1817],
+        [48.16221, 24.50715, 1837],
+        [48.16207, 24.5057, 1878],
+        [48.16162, 24.50413, 1920],
+        [48.1611, 24.50328, 1952],
+        [48.16044, 24.5014, 2010],
+        [48.1604, 24.50031, 2026],
+        [48.16021, 24.49994, 2061]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Hoverla, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/%D0%93%D0%BE%D0%B2%D0%B5%D1%80%D0%BB%D0%B0_2015.JPG",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/%D0%93%D0%BE%D0%B2%D0%B5%D1%80%D0%BB%D0%B0_2015.JPG/500px-%D0%93%D0%BE%D0%B2%D0%B5%D1%80%D0%BB%D0%B0_2015.JPG",
+      "author": "Olexdj",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%BE%D0%B2%D0%B5%D1%80%D0%BB%D0%B0_2015.JPG"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "UA-osm1239733996",
+    "name": "Brebeneskul",
+    "heightM": 2038,
+    "heightFt": 6686,
+    "prominenceM": 312,
+    "lat": 48.0976087,
+    "lon": 24.5800005,
+    "region": "Chornohora",
+    "difficulty": "challenging",
+    "difficultyReason": "The paths on this route have no SAC grade in OpenStreetMap, so the difficulty is uncertain: treat it as demanding.",
+    "summary": "Brebeneskul is a 2,038 m peak in the Chornohora, with about 312 m of prominence. The nearest village to the start of its shortest mapped route is Bystrets.",
+    "normalRoute": {
+      "start": "The road end near Bystrets",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 14,
+      "ascentM": 1200,
+      "typicalHours": "5-6",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,150 m over 6.9 km from the road end near Bystrets to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Bystrets",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brebeneskul",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1239733996",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [48.13433, 24.63028, 890],
+        [48.13389, 24.62966, 894],
+        [48.13374, 24.62838, 928],
+        [48.13381, 24.62742, 942],
+        [48.1334, 24.62555, 966],
+        [48.13342, 24.62434, 980],
+        [48.13266, 24.62131, 1013],
+        [48.13251, 24.61935, 1034],
+        [48.1311, 24.61457, 1071],
+        [48.13004, 24.61249, 1082],
+        [48.12878, 24.61172, 1100],
+        [48.12754, 24.60996, 1115],
+        [48.12678, 24.60929, 1134],
+        [48.12635, 24.60798, 1157],
+        [48.12588, 24.60773, 1174],
+        [48.12542, 24.60615, 1199],
+        [48.12504, 24.60559, 1210],
+        [48.12409, 24.60342, 1243],
+        [48.12384, 24.60235, 1255],
+        [48.1231, 24.60167, 1277],
+        [48.12168, 24.60132, 1303],
+        [48.12114, 24.60173, 1296],
+        [48.11976, 24.60077, 1338],
+        [48.11902, 24.60053, 1349],
+        [48.11739, 24.60063, 1354],
+        [48.11618, 24.60028, 1352],
+        [48.11571, 24.60035, 1344],
+        [48.1152, 24.59987, 1353],
+        [48.11473, 24.59974, 1353],
+        [48.11441, 24.59927, 1361],
+        [48.1135, 24.59857, 1367],
+        [48.1112, 24.5979, 1361],
+        [48.10995, 24.59723, 1389],
+        [48.10949, 24.59671, 1417],
+        [48.10955, 24.59638, 1428],
+        [48.10827, 24.59536, 1472],
+        [48.10781, 24.59475, 1481],
+        [48.10737, 24.59364, 1481],
+        [48.107, 24.59342, 1469],
+        [48.1051, 24.59328, 1473],
+        [48.1042, 24.59333, 1488],
+        [48.10375, 24.5936, 1495],
+        [48.10296, 24.59315, 1520],
+        [48.10175, 24.59296, 1562],
+        [48.10102, 24.59352, 1579],
+        [48.0994, 24.59286, 1656],
+        [48.09878, 24.5928, 1673],
+        [48.09845, 24.5922, 1702],
+        [48.09798, 24.59039, 1757],
+        [48.09786, 24.58965, 1782],
+        [48.09802, 24.58892, 1814],
+        [48.09891, 24.58806, 1861],
+        [48.09918, 24.58811, 1857],
+        [48.09987, 24.58747, 1861],
+        [48.09997, 24.58695, 1872],
+        [48.10049, 24.58617, 1886],
+        [48.10059, 24.5855, 1883],
+        [48.09931, 24.58326, 1930],
+        [48.09838, 24.5809, 2001],
+        [48.09761, 24.58, 2038]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Bystrets, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Brebeneskul_szczyt.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Brebeneskul_szczyt.jpg/500px-Brebeneskul_szczyt.jpg",
+      "author": "Chml",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Brebeneskul_szczyt.jpg"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "UA-osm262306915",
+    "name": "Pip Ivan Chornohirskyi",
+    "heightM": 2028,
+    "heightFt": 6654,
+    "prominenceM": 225,
+    "lat": 48.0469688,
+    "lon": 24.6275136,
+    "region": "Chornohora",
+    "difficulty": "moderate",
+    "difficultyReason": "Long marked ridge walk (T2) along Chornohora; a ruined Polish observatory ('White Elephant') stands on the summit.",
+    "summary": "Pip Ivan Chornohirskyi is a Chornohora summit crowned by the ruins of a 1930s Polish observatory, the 'White Elephant'.",
+    "normalRoute": {
+      "start": "Dzembronia, or along the Chornohora ridge from Hoverla",
+      "parking": "Dzembronia",
+      "distanceKm": 18,
+      "ascentM": 1400,
+      "typicalHours": "8-9",
+      "description": "From Dzembronia climb to the Chornohora ridge and follow it to the summit observatory."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October.",
+    "hazards": [
+      "Long ridge: storms and fog",
+      "Check current government travel advice before visiting Ukraine"
+    ],
+    "nearestTown": "Verkhovyna",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pip_Ivan_(Chornohora)",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/262306915",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [48.09461, 24.69073, 848],
+        [48.09431, 24.68998, 860],
+        [48.09426, 24.6889, 870],
+        [48.09335, 24.68732, 910],
+        [48.09163, 24.6855, 937],
+        [48.09045, 24.68457, 966],
+        [48.08857, 24.6824, 989],
+        [48.08716, 24.68005, 1007],
+        [48.08637, 24.67767, 1025],
+        [48.08523, 24.67643, 1062],
+        [48.08366, 24.67133, 1125],
+        [48.08246, 24.66872, 1167],
+        [48.08222, 24.66727, 1186],
+        [48.0825, 24.66513, 1214],
+        [48.08214, 24.66452, 1225],
+        [48.08171, 24.66323, 1274],
+        [48.08175, 24.66219, 1309],
+        [48.08157, 24.66174, 1323],
+        [48.08128, 24.66153, 1327],
+        [48.08196, 24.66012, 1355],
+        [48.0819, 24.65945, 1354],
+        [48.08071, 24.65801, 1414],
+        [48.08033, 24.65791, 1430],
+        [48.07982, 24.65744, 1454],
+        [48.07972, 24.65635, 1478],
+        [48.07945, 24.65617, 1490],
+        [48.07946, 24.65587, 1494],
+        [48.07917, 24.65552, 1512],
+        [48.07849, 24.65365, 1574],
+        [48.07784, 24.65338, 1600],
+        [48.0773, 24.65354, 1620],
+        [48.07553, 24.65228, 1634],
+        [48.07511, 24.65169, 1629],
+        [48.07451, 24.65148, 1635],
+        [48.07405, 24.65094, 1644],
+        [48.07368, 24.65096, 1656],
+        [48.07295, 24.65036, 1675],
+        [48.07243, 24.64953, 1701],
+        [48.07231, 24.64875, 1712],
+        [48.07175, 24.64849, 1735],
+        [48.07096, 24.64729, 1776],
+        [48.07087, 24.64635, 1794],
+        [48.07061, 24.64632, 1810],
+        [48.07045, 24.64557, 1822],
+        [48.06984, 24.64457, 1847],
+        [48.06938, 24.64249, 1851],
+        [48.06901, 24.64188, 1860],
+        [48.06875, 24.63943, 1857],
+        [48.06896, 24.63877, 1851],
+        [48.06913, 24.63777, 1848],
+        [48.06906, 24.6373, 1850],
+        [48.06928, 24.63645, 1850],
+        [48.06889, 24.63526, 1837],
+        [48.06877, 24.63424, 1820],
+        [48.06864, 24.63412, 1819],
+        [48.06829, 24.63125, 1791],
+        [48.06839, 24.63046, 1779],
+        [48.06816, 24.62876, 1758],
+        [48.06738, 24.62542, 1765],
+        [48.06671, 24.62473, 1780],
+        [48.06479, 24.62379, 1823],
+        [48.06314, 24.62405, 1819],
+        [48.06264, 24.62356, 1829],
+        [48.0612, 24.62285, 1827],
+        [48.05929, 24.62325, 1832],
+        [48.05856, 24.6236, 1838],
+        [48.05828, 24.62343, 1843],
+        [48.0581, 24.62281, 1850],
+        [48.05746, 24.62262, 1842],
+        [48.05487, 24.62462, 1857],
+        [48.05396, 24.62487, 1857],
+        [48.05302, 24.62585, 1875],
+        [48.05134, 24.62587, 1879],
+        [48.05028, 24.62659, 1909],
+        [48.04906, 24.62681, 1931],
+        [48.04752, 24.62751, 1981],
+        [48.04709, 24.62737, 1989],
+        [48.04697, 24.62751, 2028]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Dzembronia, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Pop_Iwan.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Pop_Iwan.jpg/500px-Pop_Iwan.jpg",
+      "author": "Rafał Kozubek",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pop_Iwan.jpg"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "UA-osm918903014",
+    "name": "Petros",
+    "heightM": 2020,
+    "heightFt": 6627,
+    "prominenceM": 501,
+    "lat": 48.1720069,
+    "lon": 24.4214656,
+    "region": "Chornohora",
+    "difficulty": "moderate",
+    "difficultyReason": "Marked trail (T2) from Kvasy or Lazeshchyna; a steep, open pyramid.",
+    "summary": "Petros is a pyramid-shaped peak at the north-west end of the Chornohora ridge, with fine views of Hoverla.",
+    "normalRoute": {
+      "start": "Lazeshchyna or Kvasy",
+      "parking": "Lazeshchyna",
+      "distanceKm": 15,
+      "ascentM": 1210,
+      "typicalHours": "6-7",
+      "description": "From Lazeshchyna climb through forest to the open ridge and up the steep summit cone."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October.",
+    "hazards": [
+      "Steep slopes",
+      "Fog",
+      "Check current government travel advice before visiting Ukraine"
+    ],
+    "nearestTown": "Yasinia",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Petros_(Chornohora)",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/918903014",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [48.21107, 24.47905, 871],
+        [48.21078, 24.47892, 872],
+        [48.21046, 24.47843, 876],
+        [48.20964, 24.47646, 905],
+        [48.20802, 24.47529, 896],
+        [48.20758, 24.47444, 903],
+        [48.20584, 24.47223, 911],
+        [48.20498, 24.47048, 941],
+        [48.20388, 24.46973, 933],
+        [48.20288, 24.46794, 932],
+        [48.20275, 24.46677, 945],
+        [48.20236, 24.46564, 942],
+        [48.2012, 24.46395, 938],
+        [48.20098, 24.46238, 956],
+        [48.20079, 24.462, 957],
+        [48.19971, 24.46085, 961],
+        [48.19825, 24.45849, 1001],
+        [48.19773, 24.4585, 992],
+        [48.19681, 24.45789, 1006],
+        [48.19669, 24.45705, 1018],
+        [48.19557, 24.45614, 1029],
+        [48.19526, 24.45652, 1022],
+        [48.19442, 24.45682, 1031],
+        [48.19405, 24.45653, 1037],
+        [48.19347, 24.45518, 1050],
+        [48.1929, 24.45429, 1056],
+        [48.19208, 24.45376, 1056],
+        [48.19124, 24.45383, 1059],
+        [48.19005, 24.45239, 1078],
+        [48.18933, 24.45187, 1085],
+        [48.18919, 24.45235, 1078],
+        [48.1885, 24.45181, 1082],
+        [48.18773, 24.4516, 1083],
+        [48.1867, 24.45241, 1100],
+        [48.18564, 24.45214, 1125],
+        [48.18478, 24.45097, 1156],
+        [48.18418, 24.45053, 1183],
+        [48.18353, 24.44918, 1210],
+        [48.18244, 24.44886, 1237],
+        [48.18117, 24.44737, 1279],
+        [48.18019, 24.44669, 1308],
+        [48.17775, 24.44359, 1312],
+        [48.17744, 24.4428, 1304],
+        [48.17576, 24.44155, 1349],
+        [48.17474, 24.44049, 1383],
+        [48.17414, 24.43782, 1413],
+        [48.17352, 24.43709, 1422],
+        [48.17285, 24.43688, 1432],
+        [48.17247, 24.4363, 1443],
+        [48.17197, 24.43608, 1454],
+        [48.17082, 24.435, 1487],
+        [48.16988, 24.43462, 1504],
+        [48.16955, 24.43419, 1517],
+        [48.16961, 24.43215, 1561],
+        [48.16921, 24.43184, 1574],
+        [48.16861, 24.43079, 1613],
+        [48.16849, 24.43008, 1637],
+        [48.16794, 24.42916, 1650],
+        [48.16799, 24.42882, 1661],
+        [48.16902, 24.42766, 1749],
+        [48.16967, 24.42757, 1778],
+        [48.16929, 24.42588, 1828],
+        [48.16968, 24.42546, 1856],
+        [48.17037, 24.42572, 1884],
+        [48.17069, 24.42526, 1900],
+        [48.17086, 24.42532, 1897],
+        [48.17126, 24.42445, 1936],
+        [48.17124, 24.42378, 1963],
+        [48.17153, 24.4234, 1973],
+        [48.17147, 24.42249, 2000],
+        [48.17201, 24.42147, 2020]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Voronenka, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Petros_2.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Petros_2.jpg/500px-Petros_2.jpg",
+      "author": "Varga Attila",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Petros_2.jpg"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "UA-osm907806511",
+    "name": "Pip Ivan Marmaros",
+    "heightM": 1938,
+    "heightFt": 6358,
+    "prominenceM": 545,
+    "lat": 47.9238143,
+    "lon": 24.3279193,
+    "region": "Ukrainian Carpathians",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Pip Ivan Marmaros is a 1,938 m peak in the Ukrainian Carpathians, with about 545 m of prominence. The nearest village to the start of its shortest mapped route is Bohdan.",
+    "normalRoute": {
+      "start": "The road end near Bohdan",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 18,
+      "ascentM": 1390,
+      "typicalHours": "6-8",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,260 m over 9.2 km from the road end near Bohdan to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Bohdan",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pip_Ivan_(Maramure%C8%99)",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/907806511",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [47.98506, 24.35727, 675],
+        [47.9841, 24.35719, 679],
+        [47.9833, 24.35865, 687],
+        [47.98274, 24.35914, 691],
+        [47.98138, 24.3593, 699],
+        [47.98026, 24.36001, 703],
+        [47.97951, 24.36015, 711],
+        [47.97856, 24.3609, 705],
+        [47.97753, 24.36135, 713],
+        [47.97629, 24.36337, 712],
+        [47.97575, 24.36377, 712],
+        [47.97459, 24.36357, 712],
+        [47.97223, 24.36471, 721],
+        [47.97183, 24.36511, 725],
+        [47.97043, 24.3642, 730],
+        [47.97003, 24.36371, 738],
+        [47.96876, 24.36338, 756],
+        [47.96729, 24.36333, 755],
+        [47.96535, 24.36277, 769],
+        [47.96417, 24.3622, 771],
+        [47.96367, 24.3615, 792],
+        [47.96189, 24.36059, 794],
+        [47.96104, 24.3604, 815],
+        [47.96041, 24.36116, 801],
+        [47.95958, 24.36139, 802],
+        [47.95628, 24.3611, 828],
+        [47.95547, 24.36125, 814],
+        [47.95349, 24.36021, 830],
+        [47.95201, 24.35998, 842],
+        [47.95095, 24.35857, 861],
+        [47.95031, 24.35587, 865],
+        [47.9499, 24.35529, 872],
+        [47.94925, 24.35553, 868],
+        [47.94892, 24.35603, 873],
+        [47.94811, 24.35575, 888],
+        [47.94755, 24.35628, 876],
+        [47.94616, 24.35668, 892],
+        [47.94554, 24.35635, 906],
+        [47.94501, 24.35507, 942],
+        [47.94478, 24.35487, 941],
+        [47.94421, 24.35482, 935],
+        [47.94236, 24.35551, 946],
+        [47.94178, 24.35466, 983],
+        [47.94168, 24.35424, 1000],
+        [47.9407, 24.35305, 1039],
+        [47.93844, 24.35198, 1061],
+        [47.93775, 24.35255, 1075],
+        [47.93675, 24.35243, 1110],
+        [47.93598, 24.35099, 1138],
+        [47.93536, 24.35048, 1153],
+        [47.93481, 24.34936, 1176],
+        [47.93413, 24.34915, 1186],
+        [47.93384, 24.34881, 1194],
+        [47.93344, 24.34735, 1219],
+        [47.93296, 24.34652, 1234],
+        [47.93294, 24.34575, 1259],
+        [47.93227, 24.34517, 1270],
+        [47.9305, 24.34422, 1283],
+        [47.93022, 24.34357, 1295],
+        [47.92921, 24.34319, 1309],
+        [47.92862, 24.34259, 1331],
+        [47.92677, 24.34188, 1373],
+        [47.92635, 24.34158, 1385],
+        [47.92621, 24.34119, 1401],
+        [47.92553, 24.34094, 1428],
+        [47.92509, 24.34038, 1461],
+        [47.92448, 24.33859, 1534],
+        [47.92453, 24.33786, 1566],
+        [47.92423, 24.33729, 1586],
+        [47.92332, 24.33701, 1600],
+        [47.92295, 24.33655, 1621],
+        [47.9225, 24.33654, 1619],
+        [47.92259, 24.33638, 1623],
+        [47.92225, 24.33452, 1688],
+        [47.92237, 24.33356, 1726],
+        [47.92263, 24.33315, 1739],
+        [47.92287, 24.33218, 1766],
+        [47.92233, 24.33078, 1779],
+        [47.9222, 24.33003, 1802],
+        [47.92239, 24.32963, 1829],
+        [47.922, 24.32921, 1845],
+        [47.92212, 24.32855, 1879],
+        [47.92203, 24.32828, 1878],
+        [47.92275, 24.32793, 1906],
+        [47.92381, 24.32792, 1938]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Bohdan, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Pop_Ivan_Massif%2C_Maramures.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Pop_Ivan_Massif%2C_Maramures.jpg/500px-Pop_Ivan_Massif%2C_Maramures.jpg",
+      "author": "Martin Kozák",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Pop_Ivan_Massif,_Maramures.jpg"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "UA-osm1239733986",
+    "name": "Turkul",
+    "heightM": 1933,
+    "heightFt": 6342,
+    "prominenceM": 157,
+    "lat": 48.1234886,
+    "lon": 24.5305076,
+    "region": "Chornohora",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Turkul is a 1,933 m peak in the Chornohora, with about 157 m of prominence. The nearest village to the start of its shortest mapped route is Bystrets.",
+    "normalRoute": {
+      "start": "The road end near Bystrets",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 11,
+      "ascentM": 840,
+      "typicalHours": "3.5-4.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 650 m over 5.6 km from the road end near Bystrets to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Bystrets",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Turkul",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1239733986",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [48.1641, 24.53593, 1282],
+        [48.16402, 24.53571, 1288],
+        [48.16325, 24.53557, 1302],
+        [48.16165, 24.53625, 1310],
+        [48.16046, 24.53546, 1331],
+        [48.16002, 24.53465, 1340],
+        [48.15986, 24.53299, 1363],
+        [48.15904, 24.53124, 1390],
+        [48.15877, 24.53131, 1384],
+        [48.15834, 24.53196, 1366],
+        [48.15752, 24.53189, 1369],
+        [48.15676, 24.5324, 1371],
+        [48.15652, 24.53305, 1370],
+        [48.15541, 24.53465, 1403],
+        [48.15532, 24.53504, 1411],
+        [48.15506, 24.53485, 1415],
+        [48.15474, 24.53509, 1425],
+        [48.15408, 24.53488, 1437],
+        [48.15285, 24.53332, 1456],
+        [48.15172, 24.53328, 1483],
+        [48.15114, 24.53281, 1503],
+        [48.15032, 24.53129, 1555],
+        [48.14974, 24.53102, 1593],
+        [48.1496, 24.53022, 1611],
+        [48.14915, 24.53033, 1632],
+        [48.14857, 24.52991, 1652],
+        [48.14797, 24.52905, 1666],
+        [48.14792, 24.52823, 1673],
+        [48.14739, 24.52689, 1700],
+        [48.14513, 24.52426, 1788],
+        [48.1443, 24.52357, 1803],
+        [48.14404, 24.52392, 1808],
+        [48.14304, 24.52363, 1789],
+        [48.14107, 24.52454, 1739],
+        [48.14, 24.5245, 1724],
+        [48.13763, 24.52646, 1725],
+        [48.13648, 24.52844, 1752],
+        [48.13583, 24.5288, 1766],
+        [48.13546, 24.52944, 1784],
+        [48.13251, 24.53132, 1806],
+        [48.13168, 24.53122, 1812],
+        [48.13085, 24.53147, 1828],
+        [48.12904, 24.5306, 1822],
+        [48.12794, 24.53078, 1833],
+        [48.12692, 24.53063, 1838],
+        [48.12632, 24.53023, 1843],
+        [48.1257, 24.53019, 1858],
+        [48.12518, 24.53042, 1875],
+        [48.12401, 24.53018, 1905],
+        [48.12349, 24.53051, 1933]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Bystrets, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Turkul.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Turkul.jpg/500px-Turkul.jpg",
+      "author": "Rafał Kozubek",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Turkul.jpg"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "UA-osm262307452",
+    "name": "Smotrych",
+    "heightM": 1898,
+    "heightFt": 6227,
+    "prominenceM": 141,
+    "lat": 48.0692062,
+    "lon": 24.6440549,
+    "region": "Chornohora",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Smotrych is a 1,898 m peak in the Chornohora, with about 141 m of prominence. The nearest village to the start of its shortest mapped route is Dzembronia.",
+    "normalRoute": {
+      "start": "The road end near Dzembronia",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 10,
+      "ascentM": 1070,
+      "typicalHours": "4-5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,050 m over 5 km from the road end near Dzembronia to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Dzembronia",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Smotrych_(mountain)",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/262307452",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [48.09461, 24.69073, 848],
+        [48.09431, 24.68998, 860],
+        [48.09426, 24.6889, 870],
+        [48.09335, 24.68732, 910],
+        [48.09163, 24.6855, 937],
+        [48.09045, 24.68457, 966],
+        [48.08857, 24.6824, 989],
+        [48.08716, 24.68005, 1007],
+        [48.08637, 24.67767, 1025],
+        [48.08523, 24.67643, 1062],
+        [48.08366, 24.67133, 1125],
+        [48.08246, 24.66872, 1167],
+        [48.08222, 24.66727, 1186],
+        [48.0825, 24.66513, 1214],
+        [48.08214, 24.66452, 1225],
+        [48.08171, 24.66323, 1274],
+        [48.08175, 24.66219, 1309],
+        [48.08157, 24.66174, 1323],
+        [48.08128, 24.66153, 1327],
+        [48.08196, 24.66012, 1355],
+        [48.0819, 24.65945, 1354],
+        [48.08071, 24.65801, 1414],
+        [48.08033, 24.65791, 1430],
+        [48.07982, 24.65744, 1454],
+        [48.07972, 24.65635, 1478],
+        [48.07945, 24.65617, 1490],
+        [48.07946, 24.65587, 1494],
+        [48.07917, 24.65552, 1512],
+        [48.07849, 24.65365, 1574],
+        [48.07784, 24.65338, 1600],
+        [48.0773, 24.65354, 1620],
+        [48.07553, 24.65228, 1634],
+        [48.07511, 24.65169, 1629],
+        [48.07451, 24.65148, 1635],
+        [48.07405, 24.65094, 1644],
+        [48.07368, 24.65096, 1656],
+        [48.07288, 24.6503, 1677],
+        [48.07243, 24.64953, 1701],
+        [48.07231, 24.64875, 1712],
+        [48.07175, 24.64849, 1735],
+        [48.0712, 24.6478, 1760],
+        [48.07094, 24.64723, 1778],
+        [48.07087, 24.64635, 1794],
+        [48.07061, 24.64632, 1810],
+        [48.0698, 24.64483, 1852],
+        [48.0693, 24.64427, 1868],
+        [48.06923, 24.64436, 1872],
+        [48.06921, 24.64405, 1898]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Dzembronia, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Smotrych_%28hora%29-2.JPG",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Smotrych_%28hora%29-2.JPG/500px-Smotrych_%28hora%29-2.JPG",
+      "author": "MSha",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Smotrych_(hora)-2.JPG"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "UA-osm26863220",
+    "name": "Blyznytsia Velyka",
+    "heightM": 1881,
+    "heightFt": 6171,
+    "prominenceM": 1000,
+    "lat": 48.2224943,
+    "lon": 24.2311852,
+    "region": "Svydovets",
+    "difficulty": "moderate",
+    "difficultyReason": "Marked trail (T2) from the Drahobrat ski resort along the Svydovets ridge.",
+    "summary": "Blyznytsia is the highest peak of the Svydovets range, above the Drahobrat ski area.",
+    "normalRoute": {
+      "start": "Drahobrat (4x4 road from Yasinia)",
+      "parking": "Drahobrat",
+      "distanceKm": 5,
+      "ascentM": 500,
+      "typicalHours": "4-5",
+      "description": "From Drahobrat follow the Svydovets ridge past glacial lakes to the summit."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "June to October.",
+    "hazards": [
+      "Fog and storms",
+      "Check current government travel advice before visiting Ukraine"
+    ],
+    "nearestTown": "Yasinia",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%BB%D0%B8%D0%B7%D0%BD%D0%B8%D1%86%D1%8F",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/26863220",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [48.24129, 24.23979, 1400],
+        [48.24007, 24.23994, 1405],
+        [48.23738, 24.2396, 1434],
+        [48.23636, 24.23909, 1459],
+        [48.23596, 24.23824, 1478],
+        [48.23578, 24.2385, 1467],
+        [48.23545, 24.23811, 1469],
+        [48.23448, 24.23786, 1472],
+        [48.2334, 24.23792, 1486],
+        [48.23238, 24.2376, 1513],
+        [48.23165, 24.23773, 1525],
+        [48.23001, 24.2368, 1560],
+        [48.22985, 24.23705, 1563],
+        [48.22906, 24.2367, 1587],
+        [48.22806, 24.23796, 1625],
+        [48.22767, 24.23764, 1631],
+        [48.22674, 24.23625, 1646],
+        [48.22594, 24.23558, 1659],
+        [48.22558, 24.23447, 1664],
+        [48.22497, 24.23398, 1703],
+        [48.22429, 24.23203, 1773],
+        [48.22368, 24.23111, 1818],
+        [48.22365, 24.23078, 1818],
+        [48.22249, 24.23119, 1881]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Trostianets, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Svydovec%2C_Blyznycja%2C_jih.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Svydovec%2C_Blyznycja%2C_jih.jpg/500px-Svydovec%2C_Blyznycja%2C_jih.jpg",
+      "author": "Daniel Baránek",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Svydovec,_Blyznycja,_jih.jpg"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "UA-osm703286396",
+    "name": "Syvulia Velyka",
+    "heightM": 1836,
+    "heightFt": 6024,
+    "prominenceM": 769,
+    "lat": 48.5492091,
+    "lon": 24.119314,
+    "region": "Gorgany",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Syvulia Velyka is a 1,836 m peak in the Gorgany, with about 769 m of prominence. The nearest village to the start of its shortest mapped route is Osmoloda.",
+    "normalRoute": {
+      "start": "The road end near Osmoloda",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 22,
+      "ascentM": 1260,
+      "typicalHours": "6.5-8.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,020 m over 11.2 km from the road end near Osmoloda to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Osmoloda",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B0_%D0%A1%D0%B8%D0%B2%D1%83%D0%BB%D1%8F",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/703286396",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [48.58877, 24.02885, 818],
+        [48.58825, 24.0294, 824],
+        [48.5887, 24.02994, 828],
+        [48.58896, 24.03327, 836],
+        [48.5889, 24.03458, 842],
+        [48.58832, 24.03714, 848],
+        [48.58776, 24.03851, 851],
+        [48.58599, 24.04101, 848],
+        [48.58454, 24.04272, 850],
+        [48.5832, 24.04501, 858],
+        [48.58312, 24.04679, 858],
+        [48.58356, 24.04781, 870],
+        [48.58374, 24.04956, 886],
+        [48.58411, 24.05086, 901],
+        [48.58382, 24.0524, 934],
+        [48.58397, 24.05295, 944],
+        [48.58515, 24.05488, 967],
+        [48.58564, 24.05621, 983],
+        [48.5847, 24.05568, 991],
+        [48.58402, 24.05556, 999],
+        [48.58279, 24.05696, 1025],
+        [48.58272, 24.05713, 1028],
+        [48.58351, 24.05693, 1031],
+        [48.58391, 24.05707, 1032],
+        [48.58302, 24.05785, 1051],
+        [48.58272, 24.05849, 1061],
+        [48.58186, 24.05943, 1067],
+        [48.5811, 24.06069, 1082],
+        [48.58035, 24.06313, 1108],
+        [48.58029, 24.06458, 1129],
+        [48.57957, 24.06473, 1095],
+        [48.57819, 24.06684, 1133],
+        [48.57794, 24.06875, 1167],
+        [48.57717, 24.07149, 1179],
+        [48.57722, 24.07239, 1196],
+        [48.57597, 24.07203, 1163],
+        [48.57531, 24.07091, 1166],
+        [48.57508, 24.07089, 1171],
+        [48.57527, 24.07103, 1170],
+        [48.57545, 24.07171, 1176],
+        [48.57546, 24.07255, 1194],
+        [48.57615, 24.07329, 1210],
+        [48.57531, 24.07328, 1218],
+        [48.57477, 24.07242, 1217],
+        [48.57442, 24.07243, 1226],
+        [48.57468, 24.07272, 1226],
+        [48.57509, 24.07419, 1250],
+        [48.57558, 24.07462, 1252],
+        [48.57443, 24.07476, 1279],
+        [48.57428, 24.07627, 1302],
+        [48.57434, 24.07826, 1333],
+        [48.57485, 24.08024, 1362],
+        [48.57487, 24.08121, 1364],
+        [48.57466, 24.0821, 1363],
+        [48.57348, 24.08385, 1366],
+        [48.57124, 24.08538, 1376],
+        [48.57501, 24.08472, 1397],
+        [48.57348, 24.08713, 1433],
+        [48.57314, 24.08728, 1443],
+        [48.57154, 24.08997, 1501],
+        [48.57081, 24.09013, 1526],
+        [48.57038, 24.09072, 1546],
+        [48.57005, 24.09088, 1552],
+        [48.56984, 24.09166, 1567],
+        [48.5696, 24.09193, 1580],
+        [48.56949, 24.09281, 1575],
+        [48.56912, 24.09313, 1568],
+        [48.56919, 24.0933, 1568],
+        [48.5689, 24.09452, 1569],
+        [48.5678, 24.09644, 1594],
+        [48.56729, 24.09788, 1598],
+        [48.56567, 24.10072, 1608],
+        [48.56517, 24.10132, 1616],
+        [48.56487, 24.1021, 1621],
+        [48.56452, 24.10223, 1631],
+        [48.56346, 24.10326, 1658],
+        [48.56324, 24.1031, 1662],
+        [48.56261, 24.10381, 1681],
+        [48.56254, 24.10464, 1672],
+        [48.5622, 24.10585, 1651],
+        [48.56137, 24.10693, 1638],
+        [48.56048, 24.10734, 1628],
+        [48.55982, 24.10849, 1623],
+        [48.55862, 24.10984, 1633],
+        [48.55831, 24.10989, 1631],
+        [48.55779, 24.11086, 1650],
+        [48.55725, 24.11146, 1661],
+        [48.55672, 24.11172, 1672],
+        [48.5566, 24.11221, 1677],
+        [48.5558, 24.11255, 1691],
+        [48.55544, 24.11295, 1702],
+        [48.5552, 24.11286, 1709],
+        [48.55452, 24.11358, 1736],
+        [48.55428, 24.11347, 1741],
+        [48.55396, 24.11515, 1743],
+        [48.5534, 24.11672, 1744],
+        [48.55246, 24.11799, 1745],
+        [48.55176, 24.11863, 1754],
+        [48.54921, 24.11931, 1836]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Osmoloda, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Sywula_01.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Sywula_01.jpg/500px-Sywula_01.jpg",
+      "author": "Tomasz Kuran aka Meteor2017",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Sywula_01.jpg"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "UA-osm1757327134",
+    "name": "Micu Mic / Neniska Mala",
+    "heightM": 1815,
+    "heightFt": 5955,
+    "prominenceM": 348,
+    "lat": 47.9617957,
+    "lon": 24.4640328,
+    "region": "Chornohora",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Micu Mic / Neniska Mala is a 1,815 m peak in the Chornohora, with about 348 m of prominence. The nearest village to the start of its shortest mapped route is Luhy.",
+    "normalRoute": {
+      "start": "The road end near Luhy",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 22,
+      "ascentM": 1500,
+      "typicalHours": "7-9",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 890 m over 10.8 km from the road end near Luhy to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Luhy",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%B5%D0%BD%D1%96%D1%81%D0%BA%D0%B0_%D0%9C%D0%B0%D0%BB%D0%B0",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1757327134",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [47.99834, 24.53036, 923],
+        [47.99694, 24.53107, 919],
+        [47.99525, 24.53073, 933],
+        [47.99399, 24.53072, 955],
+        [47.99172, 24.53189, 952],
+        [47.9905, 24.53176, 957],
+        [47.9889, 24.53221, 974],
+        [47.98764, 24.53177, 990],
+        [47.98608, 24.53209, 1002],
+        [47.98295, 24.53404, 1027],
+        [47.98025, 24.53609, 1062],
+        [47.9783, 24.53712, 1071],
+        [47.9737, 24.54066, 1128],
+        [47.97273, 24.53932, 1169],
+        [47.97237, 24.53735, 1220],
+        [47.97162, 24.53664, 1228],
+        [47.96961, 24.53724, 1272],
+        [47.96875, 24.53712, 1307],
+        [47.96793, 24.53609, 1345],
+        [47.96698, 24.53346, 1412],
+        [47.96215, 24.52889, 1635],
+        [47.96227, 24.52818, 1646],
+        [47.96314, 24.52652, 1657],
+        [47.96313, 24.52604, 1657],
+        [47.96287, 24.52563, 1646],
+        [47.96114, 24.52549, 1619],
+        [47.96075, 24.5252, 1610],
+        [47.96013, 24.52364, 1586],
+        [47.95962, 24.5232, 1590],
+        [47.95877, 24.52167, 1575],
+        [47.95783, 24.52055, 1550],
+        [47.95724, 24.51904, 1546],
+        [47.95696, 24.51662, 1564],
+        [47.95573, 24.51481, 1576],
+        [47.9553, 24.51383, 1583],
+        [47.95518, 24.51253, 1595],
+        [47.95568, 24.51135, 1581],
+        [47.95571, 24.51067, 1576],
+        [47.95513, 24.50964, 1578],
+        [47.95408, 24.50837, 1586],
+        [47.95279, 24.50789, 1590],
+        [47.95257, 24.50732, 1587],
+        [47.95231, 24.50537, 1579],
+        [47.95207, 24.50509, 1592],
+        [47.95226, 24.50232, 1636],
+        [47.95314, 24.5001, 1678],
+        [47.95402, 24.49935, 1671],
+        [47.95446, 24.49706, 1700],
+        [47.9549, 24.49645, 1716],
+        [47.95587, 24.49627, 1704],
+        [47.95652, 24.49528, 1681],
+        [47.95653, 24.49448, 1680],
+        [47.95582, 24.4902, 1705],
+        [47.95589, 24.48913, 1715],
+        [47.95646, 24.48756, 1735],
+        [47.95646, 24.48704, 1749],
+        [47.95719, 24.48616, 1755],
+        [47.95898, 24.4829, 1697],
+        [47.96011, 24.47987, 1707],
+        [47.9608, 24.47881, 1716],
+        [47.96131, 24.4764, 1764],
+        [47.96131, 24.47545, 1791],
+        [47.96231, 24.47478, 1788],
+        [47.96318, 24.47252, 1790],
+        [47.96318, 24.47188, 1783],
+        [47.96295, 24.47092, 1768],
+        [47.96251, 24.47006, 1751],
+        [47.96263, 24.46949, 1736],
+        [47.96237, 24.4677, 1743],
+        [47.9623, 24.46554, 1751],
+        [47.96193, 24.46392, 1782],
+        [47.9618, 24.46403, 1815]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Luhy, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Neniska_Mala_01.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Neniska_Mala_01.jpg/500px-Neniska_Mala_01.jpg",
+      "author": "WikiMapia user Morshynskyy",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Neniska_Mala_01.jpg"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "UA-osm1239733960",
+    "name": "Ihrovets",
+    "heightM": 1804,
+    "heightFt": 5919,
+    "prominenceM": 476,
+    "lat": 48.5975947,
+    "lon": 24.0997355,
+    "region": "Gorgany",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Ihrovets is a 1,804 m peak in the Gorgany, with about 476 m of prominence. The nearest village to the start of its shortest mapped route is Hrynkiv.",
+    "normalRoute": {
+      "start": "The road end near Hrynkiv",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 18,
+      "ascentM": 1310,
+      "typicalHours": "5.5-7.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,090 m over 8.8 km from the road end near Hrynkiv to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Hrynkiv",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%86%D0%B3%D1%80%D0%BE%D0%B2%D0%B5%D1%86%D1%8C",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1239733960",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [48.61265, 24.19414, 718],
+        [48.61333, 24.191, 732],
+        [48.61397, 24.19013, 748],
+        [48.61411, 24.18813, 752],
+        [48.6145, 24.18588, 761],
+        [48.61606, 24.18258, 815],
+        [48.61642, 24.18121, 825],
+        [48.61733, 24.18058, 833],
+        [48.61788, 24.1789, 852],
+        [48.6182, 24.17632, 861],
+        [48.61778, 24.1717, 878],
+        [48.61603, 24.16573, 1009],
+        [48.61545, 24.16112, 1049],
+        [48.61422, 24.15553, 986],
+        [48.61279, 24.15352, 995],
+        [48.61223, 24.1531, 1003],
+        [48.61219, 24.15109, 1019],
+        [48.612, 24.14981, 1034],
+        [48.61143, 24.14799, 1033],
+        [48.61056, 24.14412, 1012],
+        [48.60976, 24.14158, 1028],
+        [48.60886, 24.13939, 1065],
+        [48.60785, 24.13803, 1099],
+        [48.60656, 24.13571, 1146],
+        [48.60573, 24.13536, 1180],
+        [48.60593, 24.13479, 1181],
+        [48.60547, 24.13488, 1203],
+        [48.60574, 24.13451, 1197],
+        [48.60574, 24.13408, 1209],
+        [48.60535, 24.13425, 1226],
+        [48.60544, 24.13392, 1231],
+        [48.60515, 24.13393, 1242],
+        [48.60533, 24.13375, 1240],
+        [48.60519, 24.13351, 1251],
+        [48.60544, 24.13295, 1254],
+        [48.6055, 24.13233, 1249],
+        [48.60488, 24.13287, 1276],
+        [48.60498, 24.1323, 1271],
+        [48.6047, 24.13247, 1282],
+        [48.60336, 24.13248, 1310],
+        [48.60332, 24.13224, 1310],
+        [48.60281, 24.13223, 1321],
+        [48.60176, 24.13139, 1348],
+        [48.60091, 24.13, 1362],
+        [48.59902, 24.12863, 1419],
+        [48.59821, 24.12846, 1448],
+        [48.59798, 24.12772, 1453],
+        [48.59765, 24.12748, 1463],
+        [48.59702, 24.1258, 1496],
+        [48.59672, 24.12544, 1516],
+        [48.59638, 24.12363, 1547],
+        [48.59594, 24.12322, 1565],
+        [48.59589, 24.12257, 1566],
+        [48.59517, 24.11986, 1611],
+        [48.59488, 24.11414, 1653],
+        [48.59504, 24.11298, 1656],
+        [48.59429, 24.10931, 1696],
+        [48.59421, 24.10744, 1728],
+        [48.59469, 24.10507, 1772],
+        [48.59558, 24.10405, 1763],
+        [48.59638, 24.10127, 1790],
+        [48.59759, 24.09974, 1804]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Hrynkiv, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/%D0%86%D0%B3%D1%80%D0%BE%D0%B2%D0%B5%D1%86%D1%8C.JPG",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/%D0%86%D0%B3%D1%80%D0%BE%D0%B2%D0%B5%D1%86%D1%8C.JPG/500px-%D0%86%D0%B3%D1%80%D0%BE%D0%B2%D0%B5%D1%86%D1%8C.JPG",
+      "author": "DmitrOst",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%D0%86%D0%B3%D1%80%D0%BE%D0%B2%D0%B5%D1%86%D1%8C.JPG"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "UA-osm1760680611",
+    "name": "Șerban / Sherban",
+    "heightM": 1793,
+    "heightFt": 5883,
+    "prominenceM": 117,
+    "lat": 47.9114189,
+    "lon": 24.2981825,
+    "region": "Ukrainian Carpathians",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Șerban / Sherban is a 1,793 m peak in the Ukrainian Carpathians, with about 117 m of prominence. The nearest village to the start of its shortest mapped route is Dilove.",
+    "normalRoute": {
+      "start": "The road end near Dilove",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 16,
+      "ascentM": 1420,
+      "typicalHours": "5.5-7.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,340 m over 8.2 km from the road end near Dilove to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Dilove",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Zherban",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1760680611",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [47.92851, 24.20975, 451],
+        [47.92776, 24.21067, 438],
+        [47.92686, 24.21305, 460],
+        [47.92691, 24.21459, 472],
+        [47.92716, 24.21588, 472],
+        [47.92698, 24.21844, 468],
+        [47.92727, 24.22175, 483],
+        [47.92703, 24.2233, 476],
+        [47.92679, 24.22358, 475],
+        [47.92665, 24.22435, 482],
+        [47.92643, 24.22445, 489],
+        [47.92639, 24.22548, 505],
+        [47.92602, 24.22602, 529],
+        [47.9259, 24.22682, 550],
+        [47.92548, 24.22708, 582],
+        [47.9255, 24.22737, 584],
+        [47.92375, 24.22873, 663],
+        [47.92359, 24.23003, 695],
+        [47.92332, 24.22998, 701],
+        [47.923, 24.23108, 735],
+        [47.92283, 24.2342, 790],
+        [47.92216, 24.2353, 821],
+        [47.92153, 24.23567, 836],
+        [47.92093, 24.23676, 846],
+        [47.92061, 24.23839, 864],
+        [47.92024, 24.23878, 878],
+        [47.91966, 24.24006, 899],
+        [47.91901, 24.2409, 923],
+        [47.91873, 24.24117, 934],
+        [47.91799, 24.24104, 953],
+        [47.91777, 24.24123, 963],
+        [47.91735, 24.24272, 983],
+        [47.91725, 24.24357, 993],
+        [47.91735, 24.24399, 993],
+        [47.9169, 24.24529, 1025],
+        [47.91654, 24.24565, 1036],
+        [47.91558, 24.24747, 1080],
+        [47.91549, 24.24821, 1091],
+        [47.91492, 24.24818, 1114],
+        [47.91429, 24.24911, 1143],
+        [47.91385, 24.25147, 1172],
+        [47.91354, 24.25221, 1185],
+        [47.91357, 24.25333, 1199],
+        [47.91328, 24.25382, 1210],
+        [47.91301, 24.25394, 1217],
+        [47.91279, 24.25445, 1227],
+        [47.91291, 24.25587, 1248],
+        [47.91243, 24.2576, 1282],
+        [47.91205, 24.25802, 1292],
+        [47.9116, 24.25895, 1302],
+        [47.91147, 24.25963, 1307],
+        [47.91086, 24.26035, 1330],
+        [47.91045, 24.26161, 1342],
+        [47.90952, 24.26283, 1358],
+        [47.90884, 24.26476, 1357],
+        [47.90887, 24.26522, 1356],
+        [47.90844, 24.26345, 1381],
+        [47.90836, 24.26604, 1380],
+        [47.90794, 24.26772, 1406],
+        [47.90809, 24.26959, 1420],
+        [47.90825, 24.27045, 1423],
+        [47.90879, 24.27134, 1421],
+        [47.90953, 24.27326, 1436],
+        [47.90868, 24.27478, 1468],
+        [47.90847, 24.27552, 1460],
+        [47.90783, 24.27639, 1478],
+        [47.90752, 24.27734, 1469],
+        [47.90758, 24.27941, 1452],
+        [47.90816, 24.28206, 1457],
+        [47.90788, 24.28274, 1479],
+        [47.90783, 24.28372, 1480],
+        [47.90832, 24.28543, 1480],
+        [47.90849, 24.28554, 1474],
+        [47.90895, 24.2867, 1483],
+        [47.9096, 24.28755, 1487],
+        [47.91011, 24.2892, 1532],
+        [47.91071, 24.29196, 1631],
+        [47.91068, 24.29236, 1646],
+        [47.91128, 24.29461, 1696],
+        [47.91117, 24.29584, 1721],
+        [47.91124, 24.29776, 1760],
+        [47.91142, 24.29818, 1793]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Dilove, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Vf._Serban.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Vf._Serban.jpg/500px-Vf._Serban.jpg",
+      "author": "Андрій Угрин",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Vf._Serban.jpg"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "UA-osm26862965",
+    "name": "Bratkivska Velyka",
+    "heightM": 1788,
+    "heightFt": 5866,
+    "prominenceM": 583,
+    "lat": 48.365317,
+    "lon": 24.1787272,
+    "region": "Svydovets",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Bratkivska Velyka is a 1,788 m peak in the Svydovets, with about 583 m of prominence. The nearest village to the start of its shortest mapped route is Klympushi.",
+    "normalRoute": {
+      "start": "Vulytsia Klympushi, near Klympushi",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 19,
+      "ascentM": 1170,
+      "typicalHours": "6-7.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 960 m over 9.7 km from vulytsia Klympushi, near Klympushi to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Klympushi",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%91%D1%80%D0%B0%D1%82%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/26862965",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [48.42926, 24.21657, 826],
+        [48.42778, 24.21465, 825],
+        [48.42698, 24.21246, 830],
+        [48.42605, 24.21168, 837],
+        [48.42481, 24.21138, 836],
+        [48.42194, 24.21408, 901],
+        [48.42076, 24.21603, 950],
+        [48.42048, 24.21685, 967],
+        [48.41994, 24.21762, 988],
+        [48.41979, 24.21823, 995],
+        [48.41941, 24.21865, 1004],
+        [48.41958, 24.21975, 994],
+        [48.41921, 24.21884, 1006],
+        [48.41821, 24.21731, 1000],
+        [48.41787, 24.21706, 1002],
+        [48.41689, 24.21693, 1015],
+        [48.41575, 24.21581, 1013],
+        [48.41548, 24.21507, 1009],
+        [48.41535, 24.21369, 1014],
+        [48.41506, 24.21322, 1009],
+        [48.41479, 24.2122, 1005],
+        [48.4148, 24.21175, 1002],
+        [48.41447, 24.21149, 997],
+        [48.41389, 24.21045, 998],
+        [48.41183, 24.2085, 1008],
+        [48.41149, 24.20764, 1004],
+        [48.41122, 24.20738, 1008],
+        [48.41101, 24.20662, 1004],
+        [48.40969, 24.20482, 997],
+        [48.40948, 24.20366, 1004],
+        [48.40878, 24.20238, 1026],
+        [48.40799, 24.2016, 1028],
+        [48.40703, 24.20158, 1043],
+        [48.40621, 24.20215, 1063],
+        [48.40587, 24.20209, 1076],
+        [48.40468, 24.20127, 1102],
+        [48.40375, 24.19978, 1111],
+        [48.40293, 24.19995, 1121],
+        [48.40081, 24.20115, 1118],
+        [48.3986, 24.20126, 1133],
+        [48.39745, 24.2016, 1148],
+        [48.39663, 24.20126, 1146],
+        [48.39569, 24.19988, 1133],
+        [48.39424, 24.19866, 1117],
+        [48.3922, 24.19842, 1095],
+        [48.39115, 24.19868, 1106],
+        [48.38993, 24.19846, 1132],
+        [48.38875, 24.19728, 1171],
+        [48.38716, 24.19513, 1207],
+        [48.3861, 24.19527, 1234],
+        [48.38462, 24.19658, 1236],
+        [48.38339, 24.19702, 1228],
+        [48.38216, 24.19718, 1225],
+        [48.38024, 24.1964, 1214],
+        [48.37956, 24.19567, 1220],
+        [48.37746, 24.19495, 1244],
+        [48.3767, 24.19416, 1278],
+        [48.37534, 24.19327, 1309],
+        [48.3728, 24.19308, 1402],
+        [48.37086, 24.1925, 1471],
+        [48.36911, 24.19329, 1524],
+        [48.36661, 24.19254, 1699],
+        [48.36631, 24.18944, 1725],
+        [48.36551, 24.18738, 1717],
+        [48.36447, 24.18557, 1746],
+        [48.36389, 24.18343, 1757],
+        [48.36386, 24.18294, 1759],
+        [48.36455, 24.18003, 1777],
+        [48.36496, 24.17958, 1778],
+        [48.36532, 24.17873, 1788]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from vulytsia Klympushi, near Klympushi, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/%D0%91%D1%80%D0%B0%D1%82%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0.JPG",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/%D0%91%D1%80%D0%B0%D1%82%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0.JPG/500px-%D0%91%D1%80%D0%B0%D1%82%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0.JPG",
+      "author": "DmitrOst",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%80%D0%B0%D1%82%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0.JPG"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "UA-osm1761964063",
+    "name": "Petros Marmaroskyi",
+    "heightM": 1781,
+    "heightFt": 5843,
+    "prominenceM": 276,
+    "lat": 47.9623076,
+    "lon": 24.3380393,
+    "region": "Chornohora",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Petros Marmaroskyi is a 1,781 m peak in the Chornohora, with about 276 m of prominence. The nearest village to the start of its shortest mapped route is Bohdan.",
+    "normalRoute": {
+      "start": "The road end near Bohdan",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 22,
+      "ascentM": 1400,
+      "typicalHours": "6.5-8.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,110 m over 10.8 km from the road end near Bohdan to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Bohdan",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D1%81_(%D0%9C%D0%B0%D1%80%D0%BC%D0%B0%D1%80%D0%BE%D1%81%D0%B8)",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1761964063",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [47.98506, 24.35727, 675],
+        [47.9841, 24.35719, 679],
+        [47.9833, 24.35865, 687],
+        [47.98274, 24.35914, 691],
+        [47.98138, 24.3593, 699],
+        [47.98026, 24.36001, 703],
+        [47.97951, 24.36015, 711],
+        [47.97856, 24.3609, 705],
+        [47.97753, 24.36135, 713],
+        [47.97629, 24.36337, 712],
+        [47.97575, 24.36377, 712],
+        [47.97459, 24.36357, 712],
+        [47.97223, 24.36471, 721],
+        [47.97183, 24.36511, 725],
+        [47.97043, 24.3642, 730],
+        [47.97003, 24.36371, 738],
+        [47.96876, 24.36338, 756],
+        [47.96729, 24.36333, 755],
+        [47.96535, 24.36277, 769],
+        [47.96417, 24.3622, 771],
+        [47.96367, 24.3615, 792],
+        [47.96189, 24.36059, 794],
+        [47.96104, 24.3604, 815],
+        [47.96041, 24.36116, 801],
+        [47.95958, 24.36139, 802],
+        [47.95628, 24.3611, 828],
+        [47.95547, 24.36125, 814],
+        [47.95349, 24.36021, 830],
+        [47.95201, 24.35998, 842],
+        [47.95095, 24.35857, 861],
+        [47.95031, 24.35587, 865],
+        [47.9499, 24.35529, 872],
+        [47.94925, 24.35553, 868],
+        [47.94892, 24.35603, 873],
+        [47.94811, 24.35575, 888],
+        [47.94755, 24.35628, 876],
+        [47.94616, 24.35668, 892],
+        [47.94554, 24.35635, 906],
+        [47.94501, 24.35507, 942],
+        [47.94478, 24.35487, 941],
+        [47.94421, 24.35482, 935],
+        [47.9433, 24.35514, 933],
+        [47.94434, 24.35363, 969],
+        [47.9449, 24.35335, 982],
+        [47.9457, 24.35354, 968],
+        [47.94527, 24.35247, 1003],
+        [47.94578, 24.35206, 990],
+        [47.9466, 24.3503, 1002],
+        [47.94739, 24.34663, 1035],
+        [47.94739, 24.34473, 1056],
+        [47.94809, 24.34359, 1087],
+        [47.94895, 24.34356, 1124],
+        [47.94845, 24.34191, 1138],
+        [47.94874, 24.34144, 1163],
+        [47.94854, 24.33968, 1169],
+        [47.9482, 24.33947, 1162],
+        [47.94825, 24.3393, 1167],
+        [47.94928, 24.33879, 1210],
+        [47.94937, 24.34041, 1215],
+        [47.95006, 24.34131, 1223],
+        [47.95076, 24.34125, 1248],
+        [47.95125, 24.34196, 1243],
+        [47.95203, 24.34164, 1275],
+        [47.95312, 24.34286, 1257],
+        [47.95415, 24.3408, 1307],
+        [47.95321, 24.34082, 1322],
+        [47.9526, 24.33923, 1352],
+        [47.95288, 24.33779, 1384],
+        [47.95276, 24.33743, 1388],
+        [47.95288, 24.33687, 1410],
+        [47.9522, 24.3358, 1400],
+        [47.95242, 24.33404, 1437],
+        [47.95193, 24.33305, 1439],
+        [47.95151, 24.33142, 1445],
+        [47.95167, 24.33088, 1457],
+        [47.95125, 24.33037, 1457],
+        [47.9506, 24.33026, 1449],
+        [47.95055, 24.33001, 1450],
+        [47.95073, 24.32967, 1454],
+        [47.95213, 24.32964, 1475],
+        [47.95223, 24.32921, 1481],
+        [47.95308, 24.3281, 1504],
+        [47.95335, 24.32836, 1516],
+        [47.95383, 24.32955, 1538],
+        [47.95447, 24.32856, 1546],
+        [47.95541, 24.33042, 1588],
+        [47.95669, 24.33181, 1586],
+        [47.95781, 24.33368, 1583],
+        [47.95846, 24.33429, 1590],
+        [47.96049, 24.33497, 1649],
+        [47.96116, 24.33564, 1681],
+        [47.96145, 24.33629, 1703],
+        [47.96182, 24.33634, 1689],
+        [47.96231, 24.33804, 1781]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Bohdan, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Petros_Marmorosky.JPG",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Petros_Marmorosky.JPG/500px-Petros_Marmorosky.JPG",
+      "author": "Cherepanyn",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Petros_Marmorosky.JPG"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "UA-osm2259900144",
+    "name": "Velykyi Kotel",
+    "heightM": 1770,
+    "heightFt": 5807,
+    "prominenceM": 221,
+    "lat": 48.2710381,
+    "lon": 24.2030114,
+    "region": "Svydovets",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Velykyi Kotel is a 1,770 m peak in the Svydovets, with about 221 m of prominence. The nearest village to the start of its shortest mapped route is Chorna Tysa.",
+    "normalRoute": {
+      "start": "Dvokriselnyi pidiomnyk \"Vershyna Karpat\" lift station",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 9.5,
+      "ascentM": 680,
+      "typicalHours": "3-4",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 430 m over 4.8 km from Dvokriselnyi pidiomnyk \"Vershyna Karpat\" lift station to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Chorna Tysa",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%82%D0%B5%D0%BB_(%D0%B3%D0%BE%D1%80%D0%B0)",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/2259900144",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [48.24945, 24.23941, 1343],
+        [48.24919, 24.23936, 1339],
+        [48.24922, 24.23855, 1355],
+        [48.2499, 24.23456, 1431],
+        [48.25014, 24.23195, 1481],
+        [48.25088, 24.22899, 1556],
+        [48.25126, 24.22612, 1649],
+        [48.25219, 24.22557, 1619],
+        [48.25244, 24.22494, 1603],
+        [48.25202, 24.22314, 1599],
+        [48.2511, 24.22042, 1605],
+        [48.25118, 24.21978, 1609],
+        [48.2519, 24.21672, 1599],
+        [48.25298, 24.21464, 1586],
+        [48.25324, 24.21286, 1598],
+        [48.25307, 24.21111, 1623],
+        [48.25315, 24.21026, 1635],
+        [48.25406, 24.2085, 1643],
+        [48.2548, 24.20635, 1631],
+        [48.25523, 24.20556, 1623],
+        [48.25631, 24.20391, 1639],
+        [48.25715, 24.20312, 1659],
+        [48.25787, 24.2018, 1675],
+        [48.25824, 24.20149, 1666],
+        [48.26069, 24.20204, 1645],
+        [48.26117, 24.20243, 1652],
+        [48.2631, 24.20318, 1688],
+        [48.26476, 24.20352, 1707],
+        [48.26538, 24.20348, 1712],
+        [48.26758, 24.2026, 1712],
+        [48.2686, 24.20243, 1729],
+        [48.26985, 24.20266, 1746],
+        [48.27082, 24.20314, 1735],
+        [48.27104, 24.20301, 1770]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Dvokriselnyi pidiomnyk \"Vershyna Karpat\" lift station, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B8%D0%B9_%D0%BA%D0%BE%D1%82%D0%B5%D0%BB1.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B8%D0%B9_%D0%BA%D0%BE%D1%82%D0%B5%D0%BB1.jpg/500px-%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B8%D0%B9_%D0%BA%D0%BE%D1%82%D0%B5%D0%BB1.jpg",
+      "author": "Yestaxiy",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B8%D0%B9_%D0%BA%D0%BE%D1%82%D0%B5%D0%BB1.jpg"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "UA-osm1757295846",
+    "name": "Chyvchyn",
+    "heightM": 1766,
+    "heightFt": 5794,
+    "prominenceM": 250,
+    "lat": 47.8646457,
+    "lon": 24.7102769,
+    "region": "Ukrainian Carpathians",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Chyvchyn is a 1,766 m peak in the Ukrainian Carpathians, with about 250 m of prominence. The nearest village to the start of its shortest mapped route is Hramotne.",
+    "normalRoute": {
+      "start": "The road end near Hramotne",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 17,
+      "ascentM": 710,
+      "typicalHours": "4.5-6",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 250 m over 8.7 km from the road end near Hramotne to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Hramotne",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%A7%D0%B8%D0%B2%D1%87%D0%B8%D0%BD",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1757295846",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [47.83789, 24.76996, 1517],
+        [47.83957, 24.76661, 1534],
+        [47.83983, 24.76553, 1521],
+        [47.83915, 24.76413, 1521],
+        [47.83891, 24.76295, 1513],
+        [47.83751, 24.75943, 1495],
+        [47.83658, 24.75636, 1492],
+        [47.83464, 24.75329, 1468],
+        [47.8342, 24.75215, 1474],
+        [47.83489, 24.74935, 1471],
+        [47.83632, 24.74678, 1460],
+        [47.8361, 24.74474, 1454],
+        [47.8363, 24.74328, 1437],
+        [47.83656, 24.74248, 1433],
+        [47.83751, 24.74109, 1440],
+        [47.83854, 24.74074, 1439],
+        [47.83963, 24.73971, 1452],
+        [47.84013, 24.73969, 1462],
+        [47.8408, 24.74007, 1462],
+        [47.84106, 24.73996, 1460],
+        [47.8417, 24.73847, 1465],
+        [47.84241, 24.73744, 1479],
+        [47.8435, 24.73615, 1506],
+        [47.84433, 24.73596, 1499],
+        [47.84483, 24.7353, 1486],
+        [47.84445, 24.73311, 1459],
+        [47.84309, 24.73196, 1461],
+        [47.84255, 24.73117, 1467],
+        [47.84153, 24.728, 1528],
+        [47.84198, 24.72643, 1560],
+        [47.84229, 24.72403, 1567],
+        [47.842, 24.72174, 1565],
+        [47.842, 24.72056, 1569],
+        [47.84211, 24.71987, 1575],
+        [47.84273, 24.71816, 1572],
+        [47.84289, 24.71689, 1569],
+        [47.84279, 24.71313, 1561],
+        [47.84208, 24.70724, 1546],
+        [47.84224, 24.70633, 1556],
+        [47.84277, 24.70589, 1557],
+        [47.8466, 24.70444, 1520],
+        [47.84908, 24.70497, 1550],
+        [47.8498, 24.70534, 1563],
+        [47.85067, 24.70528, 1567],
+        [47.85127, 24.70497, 1568],
+        [47.85223, 24.70395, 1580],
+        [47.85252, 24.70409, 1577],
+        [47.85398, 24.70349, 1555],
+        [47.85485, 24.70371, 1540],
+        [47.85523, 24.70431, 1539],
+        [47.85616, 24.70487, 1533],
+        [47.85691, 24.70563, 1554],
+        [47.85756, 24.7055, 1564],
+        [47.85827, 24.70629, 1592],
+        [47.85991, 24.70724, 1657],
+        [47.86014, 24.70759, 1664],
+        [47.86268, 24.70811, 1733],
+        [47.86346, 24.70881, 1736],
+        [47.86433, 24.71018, 1749],
+        [47.86487, 24.71047, 1753],
+        [47.86465, 24.71028, 1766]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Hramotne, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/%D0%A7%D0%B8%D0%B2%D1%87%D0%B8%D0%BD..jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/%D0%A7%D0%B8%D0%B2%D1%87%D0%B8%D0%BD..jpg/500px-%D0%A7%D0%B8%D0%B2%D1%87%D0%B8%D0%BD..jpg",
+      "author": "Robert-Erik",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%D0%A7%D0%B8%D0%B2%D1%87%D0%B8%D0%BD..jpg"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "UA-osm1022847408",
+    "name": "Hnatasia",
+    "heightM": 1766,
+    "heightFt": 5794,
+    "prominenceM": 228,
+    "lat": 47.7455365,
+    "lon": 24.8805413,
+    "region": "Ukrainian Carpathians",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 800 m are pathless, rough ground.",
+    "summary": "Hnatasia is a 1,766 m peak in the Ukrainian Carpathians, with about 228 m of prominence. The nearest village to the start of its shortest mapped route is Nyzhnii Yalovets.",
+    "normalRoute": {
+      "start": "The road end near Nyzhnii Yalovets",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 1.9,
+      "ascentM": 50,
+      "typicalHours": "0.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 50 m over 1 km from the road end near Nyzhnii Yalovets to the summit; the last 800 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Nyzhnii Yalovets",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%BD%D0%B0%D1%82%D0%B0%D1%81%D1%8F",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1022847408",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [47.75358, 24.87983, 1713],
+        [47.75325, 24.87964, 1716],
+        [47.75265, 24.87829, 1724],
+        [47.74554, 24.88054, 1766]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Nyzhnii Yalovets, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/%D0%92%D0%B5%D1%81%D0%BD%D1%8F%D0%BD%D0%B0_%D0%93%D0%BD%D1%96%D1%82%D0%B5%D1%81%D0%B0.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/%D0%92%D0%B5%D1%81%D0%BD%D1%8F%D0%BD%D0%B0_%D0%93%D0%BD%D1%96%D1%82%D0%B5%D1%81%D0%B0.jpg/500px-%D0%92%D0%B5%D1%81%D0%BD%D1%8F%D0%BD%D0%B0_%D0%93%D0%BD%D1%96%D1%82%D0%B5%D1%81%D0%B0.jpg",
+      "author": "Михайло Пецкович",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B5%D1%81%D0%BD%D1%8F%D0%BD%D0%B0_%D0%93%D0%BD%D1%96%D1%82%D0%B5%D1%81%D0%B0.jpg"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "UA-osm943552660",
+    "name": "Heryshaska",
+    "heightM": 1762,
+    "heightFt": 5781,
+    "prominenceM": 116,
+    "lat": 48.2737882,
+    "lon": 24.1621376,
+    "region": "Svydovets",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Heryshaska is a 1,762 m peak in the Svydovets, with about 116 m of prominence. The nearest village to the start of its shortest mapped route is Trostianets.",
+    "normalRoute": {
+      "start": "Dvokriselnyi pidiomnyk \"Vershyna Karpat\" lift station",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 15,
+      "ascentM": 810,
+      "typicalHours": "4.5-5.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 420 m over 7.6 km from Dvokriselnyi pidiomnyk \"Vershyna Karpat\" lift station to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Trostianets",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Heryshaska%20mountain",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/943552660",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [48.24945, 24.23941, 1343],
+        [48.24919, 24.23936, 1339],
+        [48.24922, 24.23855, 1355],
+        [48.2499, 24.23456, 1431],
+        [48.25014, 24.23195, 1481],
+        [48.25088, 24.22899, 1556],
+        [48.25126, 24.22612, 1649],
+        [48.25219, 24.22557, 1619],
+        [48.25244, 24.22494, 1603],
+        [48.25202, 24.22314, 1599],
+        [48.2511, 24.22042, 1605],
+        [48.25118, 24.21978, 1609],
+        [48.2519, 24.21672, 1599],
+        [48.25298, 24.21464, 1586],
+        [48.25324, 24.21286, 1598],
+        [48.25307, 24.21111, 1623],
+        [48.25315, 24.21026, 1635],
+        [48.25418, 24.20821, 1640],
+        [48.2548, 24.20635, 1631],
+        [48.25603, 24.2043, 1627],
+        [48.25715, 24.20312, 1659],
+        [48.25768, 24.20205, 1674],
+        [48.25812, 24.20153, 1669],
+        [48.2599, 24.20196, 1645],
+        [48.26137, 24.20196, 1651],
+        [48.26277, 24.20083, 1648],
+        [48.26308, 24.20093, 1651],
+        [48.26424, 24.20066, 1655],
+        [48.2654, 24.19931, 1644],
+        [48.26702, 24.19913, 1649],
+        [48.26966, 24.19779, 1657],
+        [48.2703, 24.19724, 1649],
+        [48.27083, 24.19604, 1630],
+        [48.27139, 24.19229, 1687],
+        [48.27307, 24.18797, 1692],
+        [48.27347, 24.18574, 1692],
+        [48.27546, 24.18094, 1676],
+        [48.27557, 24.18037, 1672],
+        [48.2764, 24.17876, 1678],
+        [48.27676, 24.17656, 1702],
+        [48.27697, 24.17374, 1704],
+        [48.27605, 24.16832, 1721],
+        [48.27595, 24.16693, 1709],
+        [48.27565, 24.16564, 1699],
+        [48.27497, 24.16457, 1711],
+        [48.2743, 24.16272, 1731],
+        [48.27379, 24.16214, 1762]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Dvokriselnyi pidiomnyk \"Vershyna Karpat\" lift station, out and back",
+    "gearNeeded": []
+  },
+  {
+    "id": "UA-osm3005389871",
+    "name": "Dovbushanka",
+    "heightM": 1754,
+    "heightFt": 5755,
+    "prominenceM": 678,
+    "lat": 48.4250168,
+    "lon": 24.3744701,
+    "region": "Gorgany",
+    "difficulty": "challenging",
+    "difficultyReason": "No mapped path reaches the summit: the last 1,450 m are pathless, rough ground.",
+    "summary": "Dovbushanka is a 1,754 m peak in the Gorgany, with about 678 m of prominence. The nearest village to the start of its shortest mapped route is Polianytsia.",
+    "normalRoute": {
+      "start": "Nyzhnia stantsiia vytiahu №22 lift station",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 25,
+      "ascentM": 1800,
+      "typicalHours": "8-10.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 780 m over 12.4 km from Nyzhnia stantsiia vytiahu №22 lift station to the summit; the last 1,450 m are off any mapped path. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Polianytsia",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%BE%D0%B2%D0%B1%D1%83%D1%88%D0%B0%D0%BD%D0%BA%D0%B0_(%D0%B3%D0%BE%D1%80%D0%B0)",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/3005389871",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [48.3755, 24.41707, 977],
+        [48.37617, 24.41829, 988],
+        [48.37687, 24.41873, 992],
+        [48.37733, 24.41946, 990],
+        [48.37884, 24.4199, 1007],
+        [48.37948, 24.41981, 1017],
+        [48.38128, 24.42121, 1025],
+        [48.38225, 24.42269, 1082],
+        [48.38264, 24.42264, 1097],
+        [48.38331, 24.42319, 1128],
+        [48.38377, 24.42291, 1136],
+        [48.38554, 24.42405, 1199],
+        [48.38606, 24.42557, 1245],
+        [48.38896, 24.4259, 1318],
+        [48.3894, 24.42657, 1340],
+        [48.38988, 24.42655, 1344],
+        [48.39349, 24.4241, 1351],
+        [48.39407, 24.42411, 1349],
+        [48.39495, 24.42455, 1324],
+        [48.39573, 24.42423, 1305],
+        [48.39669, 24.42542, 1303],
+        [48.39757, 24.42603, 1289],
+        [48.39884, 24.42813, 1302],
+        [48.39933, 24.42812, 1320],
+        [48.40106, 24.42657, 1297],
+        [48.40218, 24.42677, 1296],
+        [48.40351, 24.42767, 1292],
+        [48.40382, 24.42765, 1285],
+        [48.40486, 24.43025, 1259],
+        [48.40608, 24.43191, 1265],
+        [48.40891, 24.42595, 1158],
+        [48.40928, 24.4248, 1145],
+        [48.40926, 24.42458, 1140],
+        [48.4087, 24.42423, 1115],
+        [48.4091, 24.42277, 1095],
+        [48.40916, 24.42091, 1052],
+        [48.40994, 24.42027, 1047],
+        [48.41038, 24.41932, 1024],
+        [48.41116, 24.419, 1018],
+        [48.41377, 24.41898, 980],
+        [48.41489, 24.41848, 969],
+        [48.41607, 24.41868, 974],
+        [48.41713, 24.41938, 980],
+        [48.41767, 24.4208, 960],
+        [48.42018, 24.42372, 945],
+        [48.4213, 24.42428, 940],
+        [48.42214, 24.42414, 947],
+        [48.42291, 24.42507, 938],
+        [48.42429, 24.42587, 942],
+        [48.42502, 24.42692, 929],
+        [48.42596, 24.4276, 944],
+        [48.42571, 24.42646, 951],
+        [48.42572, 24.4246, 954],
+        [48.42588, 24.42369, 956],
+        [48.42705, 24.42007, 974],
+        [48.42708, 24.41943, 968],
+        [48.42752, 24.41836, 977],
+        [48.42752, 24.417, 976],
+        [48.42857, 24.41511, 990],
+        [48.42871, 24.41388, 979],
+        [48.42958, 24.41186, 999],
+        [48.42955, 24.41145, 998],
+        [48.42983, 24.4111, 1006],
+        [48.42989, 24.41058, 1007],
+        [48.43144, 24.40895, 1019],
+        [48.43397, 24.40798, 1037],
+        [48.43488, 24.40652, 1049],
+        [48.43495, 24.40562, 1052],
+        [48.43532, 24.4048, 1060],
+        [48.43706, 24.40198, 1098],
+        [48.4371, 24.40149, 1103],
+        [48.43676, 24.39952, 1117],
+        [48.43691, 24.39839, 1129],
+        [48.43734, 24.39728, 1146],
+        [48.43822, 24.39625, 1171],
+        [48.43842, 24.39515, 1183],
+        [48.43749, 24.39332, 1195],
+        [48.43639, 24.39177, 1246],
+        [48.43605, 24.39152, 1261],
+        [48.43551, 24.39003, 1301],
+        [48.43476, 24.38967, 1339],
+        [48.43432, 24.38828, 1367],
+        [48.42502, 24.37447, 1754]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Nyzhnia stantsiia vytiahu №22 lift station, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/%D0%93%D0%BE%D1%80%D1%8B_408.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/%D0%93%D0%BE%D1%80%D1%8B_408.jpg/500px-%D0%93%D0%BE%D1%80%D1%8B_408.jpg",
+      "author": "Dmitro Ostapchuk m:User:ДмитрОст",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%BE%D1%80%D1%8B_408.jpg"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "UA-osm26862972",
+    "name": "Grofa",
+    "heightM": 1748,
+    "heightFt": 5735,
+    "prominenceM": 608,
+    "lat": 48.6203079,
+    "lon": 23.932408,
+    "region": "Gorgany",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Grofa is a 1,748 m peak in the Gorgany, with about 608 m of prominence. The nearest village to the start of its shortest mapped route is Osmoloda.",
+    "normalRoute": {
+      "start": "The road end near Osmoloda",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 8.6,
+      "ascentM": 910,
+      "typicalHours": "3-4",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 910 m over 4.3 km from the road end near Osmoloda to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Osmoloda",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%93%D1%80%D0%BE%D1%84%D0%B0",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/26862972",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [48.64424, 23.91691, 840],
+        [48.64366, 23.91773, 839],
+        [48.64323, 23.91778, 843],
+        [48.64295, 23.91811, 850],
+        [48.64274, 23.92058, 889],
+        [48.64218, 23.92171, 891],
+        [48.64181, 23.92365, 920],
+        [48.64114, 23.92443, 916],
+        [48.64103, 23.92696, 939],
+        [48.63835, 23.92993, 1007],
+        [48.63746, 23.93196, 1040],
+        [48.63657, 23.93323, 1076],
+        [48.63413, 23.93539, 1111],
+        [48.63321, 23.93765, 1120],
+        [48.63116, 23.93889, 1139],
+        [48.62968, 23.94087, 1217],
+        [48.62906, 23.9421, 1256],
+        [48.62856, 23.94245, 1271],
+        [48.62744, 23.9428, 1297],
+        [48.62711, 23.94207, 1313],
+        [48.6271, 23.94117, 1321],
+        [48.62687, 23.94135, 1333],
+        [48.62669, 23.94031, 1354],
+        [48.62632, 23.94039, 1379],
+        [48.62631, 23.94007, 1380],
+        [48.62616, 23.94015, 1389],
+        [48.62602, 23.93992, 1398],
+        [48.62606, 23.9396, 1398],
+        [48.62575, 23.9397, 1416],
+        [48.6258, 23.93924, 1418],
+        [48.62551, 23.93935, 1436],
+        [48.62563, 23.93853, 1439],
+        [48.62512, 23.93863, 1465],
+        [48.62517, 23.93801, 1473],
+        [48.62497, 23.93757, 1490],
+        [48.62332, 23.93472, 1594],
+        [48.62165, 23.93351, 1663],
+        [48.6204, 23.93228, 1734],
+        [48.62031, 23.93241, 1748]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Osmoloda, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Grofa_01.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Grofa_01.jpg/500px-Grofa_01.jpg",
+      "author": "Tomasz Kuran aka Meteor2017",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Grofa_01.jpg"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "UA-osm1760691696",
+    "name": "Staiky",
+    "heightM": 1743,
+    "heightFt": 5719,
+    "prominenceM": 143,
+    "lat": 48.0542489,
+    "lon": 24.678972,
+    "region": "Chornohora",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Staiky is a 1,743 m peak in the Chornohora, with about 143 m of prominence. The nearest village to the start of its shortest mapped route is Dzembronia.",
+    "normalRoute": {
+      "start": "The road end near Dzembronia",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 14,
+      "ascentM": 1060,
+      "typicalHours": "4.5-6",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 900 m over 7.2 km from the road end near Dzembronia to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Dzembronia",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%A1%D1%82%D0%B0%D0%B9%D0%BA%D0%B8_(%D0%B3%D0%BE%D1%80%D0%B0)",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1760691696",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [48.09461, 24.69073, 848],
+        [48.09431, 24.68998, 860],
+        [48.09426, 24.6889, 870],
+        [48.09335, 24.68732, 910],
+        [48.09163, 24.6855, 937],
+        [48.09045, 24.68457, 966],
+        [48.08857, 24.6824, 989],
+        [48.08716, 24.68005, 1007],
+        [48.08637, 24.67767, 1025],
+        [48.08523, 24.67643, 1062],
+        [48.08366, 24.67133, 1125],
+        [48.08246, 24.66872, 1167],
+        [48.08222, 24.66727, 1186],
+        [48.0825, 24.66513, 1214],
+        [48.08214, 24.66452, 1225],
+        [48.08178, 24.66535, 1217],
+        [48.08154, 24.665, 1229],
+        [48.08043, 24.66476, 1253],
+        [48.07995, 24.66501, 1248],
+        [48.07934, 24.66427, 1263],
+        [48.07906, 24.66341, 1277],
+        [48.07818, 24.66282, 1275],
+        [48.07806, 24.66256, 1282],
+        [48.07712, 24.66206, 1285],
+        [48.07619, 24.66205, 1274],
+        [48.07606, 24.66189, 1277],
+        [48.07563, 24.66206, 1262],
+        [48.07397, 24.66144, 1289],
+        [48.0733, 24.66102, 1296],
+        [48.07273, 24.66035, 1312],
+        [48.07229, 24.66033, 1303],
+        [48.07111, 24.65948, 1310],
+        [48.07027, 24.6578, 1348],
+        [48.06952, 24.65733, 1352],
+        [48.06787, 24.657, 1365],
+        [48.06727, 24.65667, 1391],
+        [48.0668, 24.65684, 1398],
+        [48.06607, 24.65766, 1421],
+        [48.06537, 24.6589, 1460],
+        [48.06565, 24.65939, 1467],
+        [48.06515, 24.6605, 1496],
+        [48.0648, 24.66064, 1502],
+        [48.06468, 24.66094, 1508],
+        [48.06452, 24.66155, 1519],
+        [48.06463, 24.66216, 1528],
+        [48.06407, 24.66358, 1574],
+        [48.06385, 24.66547, 1625],
+        [48.06325, 24.6674, 1675],
+        [48.06281, 24.6672, 1674],
+        [48.06253, 24.66749, 1683],
+        [48.0621, 24.66749, 1691],
+        [48.06171, 24.66775, 1701],
+        [48.06111, 24.6678, 1711],
+        [48.06116, 24.66758, 1706],
+        [48.06096, 24.66783, 1712],
+        [48.06075, 24.66737, 1704],
+        [48.05931, 24.66794, 1685],
+        [48.05866, 24.66844, 1667],
+        [48.05858, 24.66931, 1658],
+        [48.05828, 24.66978, 1650],
+        [48.05853, 24.67083, 1637],
+        [48.05721, 24.67124, 1642],
+        [48.05705, 24.67257, 1639],
+        [48.05665, 24.67292, 1643],
+        [48.05632, 24.67439, 1654],
+        [48.05615, 24.67441, 1655],
+        [48.05598, 24.67497, 1662],
+        [48.05579, 24.67512, 1666],
+        [48.05589, 24.67594, 1672],
+        [48.05571, 24.67651, 1679],
+        [48.05516, 24.67735, 1692],
+        [48.05481, 24.67756, 1702],
+        [48.05425, 24.6787, 1718],
+        [48.05425, 24.67897, 1743]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Dzembronia, out and back",
+    "gearNeeded": []
+  },
+  {
+    "id": "UA-osm1762254087",
+    "name": "Popadia",
+    "heightM": 1740,
+    "heightFt": 5709,
+    "prominenceM": 308,
+    "lat": 48.5631962,
+    "lon": 23.9071259,
+    "region": "Gorgany",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Popadia is a 1,740 m peak in the Gorgany, with about 308 m of prominence. The nearest village to the start of its shortest mapped route is Osmoloda.",
+    "normalRoute": {
+      "start": "The road end near Osmoloda",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 7.8,
+      "ascentM": 720,
+      "typicalHours": "3-3.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 720 m over 3.9 km from the road end near Osmoloda to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Osmoloda",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BF%D0%B0%D0%B4%D1%8F",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1762254087",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [48.57613, 23.93552, 1023],
+        [48.57558, 23.93537, 1035],
+        [48.57456, 23.93434, 1060],
+        [48.57336, 23.93352, 1059],
+        [48.57258, 23.93228, 1067],
+        [48.56981, 23.93034, 1098],
+        [48.56928, 23.92976, 1108],
+        [48.56593, 23.92808, 1129],
+        [48.56489, 23.92706, 1145],
+        [48.56394, 23.9266, 1166],
+        [48.5641, 23.92612, 1179],
+        [48.56372, 23.92591, 1184],
+        [48.56367, 23.92557, 1198],
+        [48.56338, 23.92519, 1209],
+        [48.56284, 23.92495, 1207],
+        [48.56296, 23.92486, 1212],
+        [48.56287, 23.92463, 1219],
+        [48.56173, 23.92334, 1239],
+        [48.55904, 23.92189, 1296],
+        [48.5586, 23.92129, 1313],
+        [48.55831, 23.92127, 1314],
+        [48.55832, 23.9208, 1328],
+        [48.55813, 23.92048, 1333],
+        [48.55806, 23.91983, 1352],
+        [48.55807, 23.91792, 1414],
+        [48.55792, 23.91762, 1422],
+        [48.55684, 23.91757, 1438],
+        [48.55718, 23.91559, 1500],
+        [48.55786, 23.91381, 1562],
+        [48.55872, 23.91223, 1603],
+        [48.55918, 23.91074, 1621],
+        [48.56044, 23.90892, 1668],
+        [48.56069, 23.90883, 1672],
+        [48.56086, 23.90853, 1681],
+        [48.56084, 23.90816, 1689],
+        [48.56182, 23.90741, 1710],
+        [48.5632, 23.90713, 1740]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Osmoloda, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Popadia_01.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Popadia_01.jpg/500px-Popadia_01.jpg",
+      "author": "Tomasz Kuran aka Meteor2017",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Popadia_01.jpg"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "UA-osm1760843090",
+    "name": "Parenky",
+    "heightM": 1736,
+    "heightFt": 5696,
+    "prominenceM": 292,
+    "lat": 48.5987008,
+    "lon": 23.9110297,
+    "region": "Gorgany",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Parenky is a 1,736 m peak in the Gorgany, with about 292 m of prominence. The nearest village to the start of its shortest mapped route is Osmoloda.",
+    "normalRoute": {
+      "start": "The road end near Osmoloda",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 13,
+      "ascentM": 1160,
+      "typicalHours": "4.5-6",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 780 m over 6.6 km from the road end near Osmoloda to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Osmoloda",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D0%B5%D0%BD%D0%BA%D0%B8",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1760843090",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [48.58621, 23.95818, 953],
+        [48.58651, 23.95676, 960],
+        [48.58622, 23.95443, 1005],
+        [48.58641, 23.95261, 1051],
+        [48.5871, 23.94994, 1111],
+        [48.58722, 23.94849, 1139],
+        [48.5871, 23.94728, 1161],
+        [48.58909, 23.9446, 1198],
+        [48.59006, 23.94154, 1257],
+        [48.58983, 23.94076, 1269],
+        [48.58933, 23.9407, 1274],
+        [48.58944, 23.94025, 1283],
+        [48.58993, 23.93994, 1282],
+        [48.59103, 23.93769, 1279],
+        [48.59137, 23.93652, 1281],
+        [48.59149, 23.935, 1329],
+        [48.59183, 23.93497, 1338],
+        [48.59308, 23.93582, 1327],
+        [48.59447, 23.93725, 1315],
+        [48.5945, 23.93791, 1302],
+        [48.59482, 23.93809, 1291],
+        [48.59516, 23.93789, 1286],
+        [48.59608, 23.93641, 1266],
+        [48.59629, 23.93468, 1257],
+        [48.5962, 23.93294, 1304],
+        [48.59724, 23.93332, 1275],
+        [48.59788, 23.93296, 1257],
+        [48.59816, 23.93252, 1254],
+        [48.5987, 23.9305, 1287],
+        [48.59884, 23.93042, 1291],
+        [48.59937, 23.93229, 1259],
+        [48.59976, 23.93299, 1250],
+        [48.60011, 23.93317, 1242],
+        [48.60044, 23.933, 1243],
+        [48.60095, 23.93225, 1251],
+        [48.60129, 23.93248, 1244],
+        [48.60159, 23.93185, 1255],
+        [48.60183, 23.93265, 1245],
+        [48.60236, 23.9328, 1260],
+        [48.60262, 23.93175, 1283],
+        [48.60226, 23.92998, 1304],
+        [48.60239, 23.92973, 1313],
+        [48.60234, 23.92903, 1324],
+        [48.6027, 23.92736, 1348],
+        [48.60289, 23.92713, 1351],
+        [48.6032, 23.926, 1353],
+        [48.60309, 23.92559, 1348],
+        [48.60376, 23.9246, 1371],
+        [48.6049, 23.92378, 1401],
+        [48.60572, 23.92354, 1428],
+        [48.60656, 23.9224, 1442],
+        [48.60718, 23.92293, 1449],
+        [48.60659, 23.92146, 1439],
+        [48.60411, 23.91885, 1471],
+        [48.60323, 23.91808, 1483],
+        [48.60092, 23.91689, 1563],
+        [48.59972, 23.9155, 1612],
+        [48.59885, 23.91397, 1682],
+        [48.59794, 23.91346, 1717],
+        [48.59772, 23.91225, 1731],
+        [48.59815, 23.9114, 1731],
+        [48.5987, 23.91103, 1736]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Osmoloda, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Parenki_01.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Parenki_01.jpg/500px-Parenki_01.jpg",
+      "author": "Tomasz Kuran aka Meteor2017",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Parenki_01.jpg"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "UA-osm1761096954",
+    "name": "Vedmezhyk",
+    "heightM": 1736,
+    "heightFt": 5696,
+    "prominenceM": 108,
+    "lat": 48.4324861,
+    "lon": 24.3588375,
+    "region": "Gorgany",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "Vedmezhyk is a 1,736 m peak in the Gorgany, with about 108 m of prominence.",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Pathless, possibly loose or exposed ground",
+      "Afternoon thunderstorms in summer: start early"
+    ],
+    "nearestTown": "Bystrytsia",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%92%D0%B5%D0%B4%D0%BC%D0%B5%D0%B6%D0%B8%D0%BA",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1761096954",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/%D0%92%D0%B5%D0%B4%D0%BC%D0%B5%D0%B6%D0%B8%D0%BA_%28%D0%B3%D0%BE%D1%80%D0%B0%29.JPG",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/%D0%92%D0%B5%D0%B4%D0%BC%D0%B5%D0%B6%D0%B8%D0%BA_%28%D0%B3%D0%BE%D1%80%D0%B0%29.JPG/500px-%D0%92%D0%B5%D0%B4%D0%BC%D0%B5%D0%B6%D0%B8%D0%BA_%28%D0%B3%D0%BE%D1%80%D0%B0%29.JPG",
+      "author": "MSha",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B5%D0%B4%D0%BC%D0%B5%D0%B6%D0%B8%D0%BA_(%D0%B3%D0%BE%D1%80%D0%B0).JPG"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "UA-osm1761965354",
+    "name": "Berlebashka",
+    "heightM": 1734,
+    "heightFt": 5689,
+    "prominenceM": 185,
+    "lat": 47.9532697,
+    "lon": 24.3159382,
+    "region": "Chornohora",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Berlebashka is a 1,734 m peak in the Chornohora, with about 185 m of prominence. The nearest village to the start of its shortest mapped route is Kostylivka.",
+    "normalRoute": {
+      "start": "The road end near Kostylivka",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 22,
+      "ascentM": 1500,
+      "typicalHours": "7-9",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,280 m over 10.8 km from the road end near Kostylivka to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Kostylivka",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%B5%D1%80%D0%BB%D0%B5%D0%B1%D0%B0%D1%88%D0%BA%D0%B0",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1761965354",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [47.92851, 24.20975, 451],
+        [47.92776, 24.21067, 438],
+        [47.92686, 24.21305, 460],
+        [47.92691, 24.21459, 472],
+        [47.92716, 24.21588, 472],
+        [47.92698, 24.21844, 468],
+        [47.92727, 24.22175, 483],
+        [47.92703, 24.22305, 476],
+        [47.92752, 24.2254, 490],
+        [47.92746, 24.22672, 507],
+        [47.92772, 24.22835, 513],
+        [47.92867, 24.23169, 520],
+        [47.92842, 24.2395, 544],
+        [47.92909, 24.2409, 558],
+        [47.92965, 24.24303, 547],
+        [47.9299, 24.2459, 551],
+        [47.92974, 24.24667, 548],
+        [47.92973, 24.24816, 556],
+        [47.93013, 24.24975, 580],
+        [47.92981, 24.25143, 572],
+        [47.92987, 24.25212, 584],
+        [47.93014, 24.25285, 614],
+        [47.92981, 24.25442, 603],
+        [47.93052, 24.25601, 624],
+        [47.93222, 24.25748, 662],
+        [47.93292, 24.25876, 642],
+        [47.93335, 24.25922, 664],
+        [47.93419, 24.26129, 664],
+        [47.93412, 24.26296, 680],
+        [47.93449, 24.26527, 698],
+        [47.93427, 24.26664, 714],
+        [47.93436, 24.26849, 737],
+        [47.93371, 24.27119, 738],
+        [47.93581, 24.28073, 807],
+        [47.93557, 24.28209, 815],
+        [47.9361, 24.28315, 858],
+        [47.93623, 24.28413, 880],
+        [47.93598, 24.28647, 892],
+        [47.93603, 24.28799, 901],
+        [47.93644, 24.28867, 902],
+        [47.93677, 24.2888, 905],
+        [47.93675, 24.28996, 891],
+        [47.93734, 24.29072, 910],
+        [47.93708, 24.29121, 907],
+        [47.93691, 24.29248, 972],
+        [47.93703, 24.2927, 985],
+        [47.93717, 24.29257, 973],
+        [47.93726, 24.29304, 996],
+        [47.93712, 24.29311, 1007],
+        [47.93762, 24.2936, 1006],
+        [47.93747, 24.29368, 1018],
+        [47.93742, 24.29437, 1050],
+        [47.93769, 24.29557, 1086],
+        [47.93807, 24.29648, 1112],
+        [47.93803, 24.29691, 1133],
+        [47.93825, 24.29774, 1151],
+        [47.93813, 24.29824, 1169],
+        [47.93906, 24.30051, 1181],
+        [47.93906, 24.30113, 1185],
+        [47.93846, 24.30246, 1218],
+        [47.93859, 24.3029, 1227],
+        [47.93865, 24.3087, 1313],
+        [47.9388, 24.30948, 1328],
+        [47.93916, 24.30955, 1327],
+        [47.93985, 24.31101, 1355],
+        [47.94029, 24.31244, 1379],
+        [47.94073, 24.3133, 1401],
+        [47.94121, 24.31535, 1437],
+        [47.94105, 24.3168, 1446],
+        [47.94034, 24.31781, 1455],
+        [47.94009, 24.31781, 1458],
+        [47.94029, 24.31818, 1458],
+        [47.94023, 24.31936, 1474],
+        [47.94068, 24.3198, 1485],
+        [47.94103, 24.31943, 1475],
+        [47.94167, 24.31941, 1473],
+        [47.94273, 24.32003, 1499],
+        [47.9441, 24.31927, 1527],
+        [47.94508, 24.31965, 1527],
+        [47.94539, 24.31958, 1527],
+        [47.94624, 24.3189, 1526],
+        [47.9467, 24.318, 1542],
+        [47.94804, 24.31727, 1572],
+        [47.94878, 24.3171, 1580],
+        [47.94935, 24.31624, 1583],
+        [47.95028, 24.31567, 1586],
+        [47.95098, 24.31601, 1613],
+        [47.95149, 24.31578, 1634],
+        [47.95249, 24.31668, 1698],
+        [47.95298, 24.31633, 1720],
+        [47.95337, 24.31573, 1708],
+        [47.95327, 24.31594, 1734]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Kostylivka, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/%D0%92%D0%B8%D0%B4_%D0%BD%D0%B0_%D0%B3._%D0%91%D0%B5%D1%80%D0%B1%D0%B0%D0%BB%D0%B0%D1%88%D0%BA%D0%B0_%D0%B2%D0%B7%D0%B8%D0%BC%D0%BA%D1%83.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/%D0%92%D0%B8%D0%B4_%D0%BD%D0%B0_%D0%B3._%D0%91%D0%B5%D1%80%D0%B1%D0%B0%D0%BB%D0%B0%D1%88%D0%BA%D0%B0_%D0%B2%D0%B7%D0%B8%D0%BC%D0%BA%D1%83.jpg/500px-%D0%92%D0%B8%D0%B4_%D0%BD%D0%B0_%D0%B3._%D0%91%D0%B5%D1%80%D0%B1%D0%B0%D0%BB%D0%B0%D1%88%D0%BA%D0%B0_%D0%B2%D0%B7%D0%B8%D0%BC%D0%BA%D1%83.jpg",
+      "author": "Nataliia Shevchenko",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B8%D0%B4_%D0%BD%D0%B0_%D0%B3._%D0%91%D0%B5%D1%80%D0%B1%D0%B0%D0%BB%D0%B0%D1%88%D0%BA%D0%B0_%D0%B2%D0%B7%D0%B8%D0%BC%D0%BA%D1%83.jpg"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "UA-osm1239733970",
+    "name": "Sheshul",
+    "heightM": 1728,
+    "heightFt": 5669,
+    "prominenceM": 149,
+    "lat": 48.1502492,
+    "lon": 24.3671177,
+    "region": "Chornohora",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Sheshul is a 1,728 m peak in the Chornohora, with about 149 m of prominence. The nearest village to the start of its shortest mapped route is Sitnyi.",
+    "normalRoute": {
+      "start": "The road end near Sitnyi",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 16,
+      "ascentM": 1190,
+      "typicalHours": "5-6.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,080 m over 7.9 km from the road end near Sitnyi to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Sitnyi",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%A8%D0%B5%D1%88%D1%83%D0%BB",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1239733970",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [48.1196, 24.29882, 644],
+        [48.11907, 24.29917, 633],
+        [48.11788, 24.3009, 648],
+        [48.11768, 24.303, 697],
+        [48.11841, 24.30646, 793],
+        [48.12056, 24.30945, 873],
+        [48.12112, 24.30953, 883],
+        [48.12148, 24.30871, 909],
+        [48.12169, 24.30872, 914],
+        [48.1224, 24.30991, 929],
+        [48.12256, 24.31131, 936],
+        [48.1241, 24.31302, 966],
+        [48.12437, 24.31582, 985],
+        [48.12437, 24.31758, 991],
+        [48.1255, 24.31867, 1037],
+        [48.12577, 24.32034, 1042],
+        [48.12653, 24.32156, 1058],
+        [48.12671, 24.32232, 1061],
+        [48.12643, 24.32494, 1064],
+        [48.12664, 24.32662, 1069],
+        [48.12612, 24.32897, 1097],
+        [48.12622, 24.3316, 1111],
+        [48.12647, 24.33344, 1118],
+        [48.12629, 24.33415, 1130],
+        [48.12612, 24.33638, 1145],
+        [48.12565, 24.33791, 1168],
+        [48.12564, 24.33834, 1175],
+        [48.12533, 24.33856, 1186],
+        [48.12725, 24.34171, 1169],
+        [48.12815, 24.34422, 1205],
+        [48.1282, 24.34477, 1215],
+        [48.12849, 24.34529, 1220],
+        [48.12946, 24.34573, 1225],
+        [48.13112, 24.34597, 1231],
+        [48.13372, 24.34556, 1266],
+        [48.1347, 24.3452, 1284],
+        [48.13581, 24.3455, 1306],
+        [48.13705, 24.34535, 1316],
+        [48.14092, 24.34768, 1361],
+        [48.14187, 24.34771, 1376],
+        [48.14235, 24.34794, 1389],
+        [48.14246, 24.34822, 1396],
+        [48.14309, 24.34837, 1409],
+        [48.14441, 24.35073, 1458],
+        [48.14562, 24.3519, 1493],
+        [48.1462, 24.35298, 1529],
+        [48.14753, 24.35418, 1579],
+        [48.14783, 24.35471, 1598],
+        [48.14887, 24.35539, 1622],
+        [48.15042, 24.35688, 1662],
+        [48.15086, 24.35762, 1658],
+        [48.15074, 24.35997, 1655],
+        [48.15049, 24.36128, 1668],
+        [48.15034, 24.36325, 1645],
+        [48.15064, 24.36569, 1679],
+        [48.15054, 24.36644, 1700],
+        [48.15067, 24.3668, 1700],
+        [48.15025, 24.36712, 1728]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Sitnyi, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Sheshul-2.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Sheshul-2.jpg/500px-Sheshul-2.jpg",
+      "author": "MSha at Ukrainian Wikipedia",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Sheshul-2.jpg"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "UA-osm26862978",
+    "name": "Moloda",
+    "heightM": 1724,
+    "heightFt": 5656,
+    "prominenceM": 630,
+    "lat": 48.6564545,
+    "lon": 23.869828,
+    "region": "Gorgany",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Moloda is a 1,724 m peak in the Gorgany, with about 630 m of prominence. The nearest village to the start of its shortest mapped route is Svoboda.",
+    "normalRoute": {
+      "start": "The road end near Svoboda",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 9.5,
+      "ascentM": 810,
+      "typicalHours": "3-4",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 810 m over 4.7 km from the road end near Svoboda to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Svoboda",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%9C%D0%BE%D0%BB%D0%BE%D0%B4%D0%B0",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/26862978",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [48.62429, 23.87748, 917],
+        [48.625, 23.87698, 923],
+        [48.62848, 23.879, 1046],
+        [48.6314, 23.87987, 1148],
+        [48.63237, 23.88062, 1182],
+        [48.63322, 23.88089, 1205],
+        [48.63449, 23.88103, 1226],
+        [48.6362, 23.88063, 1256],
+        [48.63685, 23.88067, 1270],
+        [48.63869, 23.88135, 1320],
+        [48.63927, 23.88183, 1330],
+        [48.64044, 23.88195, 1354],
+        [48.64292, 23.88173, 1429],
+        [48.64579, 23.88086, 1472],
+        [48.64602, 23.88156, 1483],
+        [48.64599, 23.88196, 1484],
+        [48.64648, 23.88224, 1492],
+        [48.64742, 23.88135, 1506],
+        [48.64771, 23.88131, 1511],
+        [48.6486, 23.88188, 1531],
+        [48.64956, 23.88175, 1542],
+        [48.65069, 23.88205, 1559],
+        [48.6516, 23.88349, 1576],
+        [48.65209, 23.88326, 1583],
+        [48.6524, 23.88229, 1592],
+        [48.65237, 23.88159, 1589],
+        [48.65258, 23.88098, 1586],
+        [48.65317, 23.88031, 1586],
+        [48.6537, 23.88046, 1602],
+        [48.6547, 23.87998, 1616],
+        [48.65575, 23.87993, 1630],
+        [48.65606, 23.87969, 1637],
+        [48.65718, 23.87761, 1636],
+        [48.6574, 23.87414, 1683],
+        [48.65662, 23.87166, 1696],
+        [48.65666, 23.87071, 1698],
+        [48.65645, 23.86983, 1724]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Svoboda, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/M_Moloda_RB.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/M_Moloda_RB.jpg/500px-M_Moloda_RB.jpg",
+      "author": "Rbrechko",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:M_Moloda_RB.jpg"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "UA-osm1757287782",
+    "name": "Koman",
+    "heightM": 1723,
+    "heightFt": 5653,
+    "prominenceM": 129,
+    "lat": 47.7803801,
+    "lon": 24.8363138,
+    "region": "Ukrainian Carpathians",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "Koman is a 1,723 m peak in the Ukrainian Carpathians, with about 129 m of prominence.",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Pathless, possibly loose or exposed ground",
+      "Afternoon thunderstorms in summer: start early"
+    ],
+    "nearestTown": "Nyzhnii Yalovets",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD_(%D0%B3%D0%BE%D1%80%D0%B0)",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1757287782",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "gearNeeded": []
+  },
+  {
+    "id": "UA-osm1761117529",
+    "name": "Chorna Klyva",
+    "heightM": 1719,
+    "heightFt": 5640,
+    "prominenceM": 206,
+    "lat": 48.3501656,
+    "lon": 24.2564699,
+    "region": "Svydovets",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Chorna Klyva is a 1,719 m peak in the Svydovets, with about 206 m of prominence. The nearest village to the start of its shortest mapped route is Chorna Tysa.",
+    "normalRoute": {
+      "start": "The road end near Chorna Tysa",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 12,
+      "ascentM": 840,
+      "typicalHours": "4-5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 820 m over 6.2 km from the road end near Chorna Tysa to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Chorna Tysa",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%A7%D0%BE%D1%80%D0%BD%D0%B0_%D0%9A%D0%BB%D0%B5%D0%B2%D0%B0",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1761117529",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [48.31514, 24.30406, 900],
+        [48.31577, 24.3037, 921],
+        [48.31686, 24.30235, 956],
+        [48.31797, 24.30136, 983],
+        [48.31863, 24.30058, 994],
+        [48.31957, 24.29899, 1022],
+        [48.32017, 24.29939, 1039],
+        [48.32051, 24.29929, 1047],
+        [48.32139, 24.29816, 1062],
+        [48.32258, 24.2977, 1087],
+        [48.32423, 24.29746, 1150],
+        [48.32482, 24.29691, 1169],
+        [48.32521, 24.29714, 1180],
+        [48.32562, 24.29679, 1190],
+        [48.32736, 24.29639, 1239],
+        [48.32976, 24.29682, 1291],
+        [48.33038, 24.29624, 1306],
+        [48.33094, 24.29503, 1310],
+        [48.33207, 24.29413, 1315],
+        [48.3342, 24.29027, 1370],
+        [48.33468, 24.28818, 1412],
+        [48.33541, 24.28603, 1433],
+        [48.33808, 24.28605, 1449],
+        [48.33852, 24.28591, 1456],
+        [48.33941, 24.28513, 1452],
+        [48.3412, 24.28498, 1470],
+        [48.3419, 24.28462, 1472],
+        [48.34277, 24.28364, 1468],
+        [48.34357, 24.28323, 1471],
+        [48.34472, 24.28172, 1487],
+        [48.34543, 24.28157, 1508],
+        [48.34596, 24.28065, 1518],
+        [48.34602, 24.28002, 1513],
+        [48.34621, 24.27969, 1512],
+        [48.34684, 24.27918, 1518],
+        [48.34763, 24.27813, 1529],
+        [48.3481, 24.27717, 1543],
+        [48.34819, 24.27633, 1557],
+        [48.34799, 24.27536, 1572],
+        [48.34803, 24.27481, 1572],
+        [48.34836, 24.27314, 1568],
+        [48.34858, 24.2694, 1604],
+        [48.34896, 24.26765, 1608],
+        [48.34882, 24.26348, 1642],
+        [48.34915, 24.26062, 1676],
+        [48.34947, 24.2597, 1688],
+        [48.34972, 24.2579, 1701],
+        [48.35017, 24.25647, 1719]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Chorna Tysa, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Chorna_Klyva.JPG",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Chorna_Klyva.JPG/500px-Chorna_Klyva.JPG",
+      "author": "Dmitro Ostapchuk",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chorna_Klyva.JPG"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "UA-osm26862985",
+    "name": "Strymba",
+    "heightM": 1719,
+    "heightFt": 5640,
+    "prominenceM": 544,
+    "lat": 48.4381252,
+    "lon": 23.8005815,
+    "region": "Gorgany",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Strymba is a 1,719 m peak in the Gorgany, with about 544 m of prominence. The nearest village to the start of its shortest mapped route is Nimetska Mokra.",
+    "normalRoute": {
+      "start": "O-070602, near Nimetska Mokra",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 10,
+      "ascentM": 840,
+      "typicalHours": "3.5-4.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 800 m over 5 km from O-070602, near Nimetska Mokra to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Nimetska Mokra",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%A1%D1%82%D1%80%D0%B8%D0%BC%D0%B1%D0%B0_(%D0%B3%D0%BE%D1%80%D0%B0)",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/26862985",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [48.3989, 23.78967, 916],
+        [48.39935, 23.79006, 918],
+        [48.40054, 23.79177, 927],
+        [48.40127, 23.79194, 931],
+        [48.402, 23.79269, 952],
+        [48.40327, 23.79334, 967],
+        [48.40423, 23.79415, 987],
+        [48.4048, 23.79419, 996],
+        [48.40552, 23.79386, 999],
+        [48.40604, 23.79336, 992],
+        [48.40836, 23.79242, 1022],
+        [48.41145, 23.79509, 1145],
+        [48.41241, 23.79551, 1182],
+        [48.41415, 23.79738, 1271],
+        [48.41719, 23.79986, 1397],
+        [48.41785, 23.8024, 1447],
+        [48.41932, 23.80222, 1475],
+        [48.42071, 23.80361, 1489],
+        [48.42205, 23.80352, 1479],
+        [48.42287, 23.80474, 1486],
+        [48.42381, 23.80531, 1494],
+        [48.42478, 23.80554, 1497],
+        [48.42547, 23.80627, 1509],
+        [48.4282, 23.80687, 1535],
+        [48.42898, 23.80582, 1528],
+        [48.42945, 23.80548, 1528],
+        [48.43059, 23.8053, 1536],
+        [48.43155, 23.80475, 1538],
+        [48.43423, 23.80202, 1587],
+        [48.43601, 23.80179, 1641],
+        [48.43727, 23.80107, 1695],
+        [48.43788, 23.80102, 1709],
+        [48.43813, 23.80058, 1719]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from O-070602, near Nimetska Mokra, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Strymba.JPG",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Strymba.JPG/500px-Strymba.JPG",
+      "author": "Andrnator",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Strymba.JPG"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "UA-osm1762243357",
+    "name": "Nehrovets",
+    "heightM": 1709,
+    "heightFt": 5607,
+    "prominenceM": 503,
+    "lat": 48.4982875,
+    "lon": 23.7151667,
+    "region": "Gorgany",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Nehrovets is a 1,709 m peak in the Gorgany, with about 503 m of prominence. The nearest village to the start of its shortest mapped route is Synevyr.",
+    "normalRoute": {
+      "start": "The road end near Synevyr",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 9.2,
+      "ascentM": 460,
+      "typicalHours": "2.5-3.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 330 m over 4.6 km from the road end near Synevyr to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Synevyr",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B3%D1%80%D0%BE%D0%B2%D0%B5%D1%86%D1%8C_(%D0%B3%D0%BE%D1%80%D0%B0)",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1762243357",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [48.51033, 23.67632, 1375],
+        [48.51075, 23.67397, 1401],
+        [48.51072, 23.67332, 1416],
+        [48.5112, 23.67158, 1427],
+        [48.51143, 23.66905, 1444],
+        [48.51051, 23.67125, 1458],
+        [48.50951, 23.67262, 1469],
+        [48.50832, 23.67588, 1466],
+        [48.50728, 23.67821, 1487],
+        [48.50684, 23.67875, 1490],
+        [48.50539, 23.67971, 1517],
+        [48.50486, 23.68097, 1535],
+        [48.50416, 23.68386, 1532],
+        [48.50386, 23.68656, 1529],
+        [48.50325, 23.68881, 1549],
+        [48.50272, 23.69254, 1597],
+        [48.50062, 23.69581, 1597],
+        [48.50005, 23.69641, 1588],
+        [48.49837, 23.69891, 1631],
+        [48.49793, 23.69983, 1649],
+        [48.49751, 23.70181, 1620],
+        [48.49707, 23.70615, 1612],
+        [48.49726, 23.70799, 1622],
+        [48.49831, 23.71169, 1649],
+        [48.49818, 23.71353, 1668],
+        [48.49805, 23.71374, 1675],
+        [48.49806, 23.71514, 1684],
+        [48.49829, 23.71517, 1709]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Synevyr, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Dorvajka_Jasnovets_Negrovets.JPG",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Dorvajka_Jasnovets_Negrovets.JPG/500px-Dorvajka_Jasnovets_Negrovets.JPG",
+      "author": "Andrnator",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Dorvajka_Jasnovets_Negrovets.JPG"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "UA-osm1761078904",
+    "name": "Tataruka",
+    "heightM": 1707,
+    "heightFt": 5600,
+    "prominenceM": 136,
+    "lat": 48.3015249,
+    "lon": 24.1442275,
+    "region": "Svydovets",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Tataruka is a 1,707 m peak in the Svydovets, with about 136 m of prominence. The nearest village to the start of its shortest mapped route is Klympushi.",
+    "normalRoute": {
+      "start": "Dvokriselnyi pidiomnyk \"Vershyna Karpat\" lift station",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 23,
+      "ascentM": 1150,
+      "typicalHours": "6.5-8.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 360 m over 11.3 km from Dvokriselnyi pidiomnyk \"Vershyna Karpat\" lift station to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Klympushi",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%A2%D0%B0%D1%82%D0%B0%D1%80%D1%83%D0%BA%D0%B0",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1761078904",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [48.24945, 24.23941, 1343],
+        [48.24919, 24.23936, 1339],
+        [48.24922, 24.23855, 1355],
+        [48.2499, 24.23456, 1431],
+        [48.25014, 24.23195, 1481],
+        [48.25088, 24.22899, 1556],
+        [48.25126, 24.22612, 1649],
+        [48.25219, 24.22557, 1619],
+        [48.25244, 24.22494, 1603],
+        [48.25202, 24.22314, 1599],
+        [48.2511, 24.22042, 1605],
+        [48.25118, 24.21978, 1609],
+        [48.2519, 24.21672, 1599],
+        [48.25298, 24.21464, 1586],
+        [48.25324, 24.21286, 1598],
+        [48.25307, 24.21111, 1623],
+        [48.25315, 24.21026, 1635],
+        [48.25418, 24.20821, 1640],
+        [48.2548, 24.20635, 1631],
+        [48.25603, 24.2043, 1627],
+        [48.25715, 24.20312, 1659],
+        [48.25768, 24.20205, 1674],
+        [48.25812, 24.20153, 1669],
+        [48.2599, 24.20196, 1645],
+        [48.26137, 24.20196, 1651],
+        [48.26277, 24.20083, 1648],
+        [48.26308, 24.20093, 1651],
+        [48.26424, 24.20066, 1655],
+        [48.2654, 24.19931, 1644],
+        [48.26702, 24.19913, 1649],
+        [48.26966, 24.19779, 1657],
+        [48.2703, 24.19724, 1649],
+        [48.27067, 24.19657, 1632],
+        [48.27139, 24.19229, 1687],
+        [48.27307, 24.18797, 1692],
+        [48.27347, 24.18574, 1692],
+        [48.27546, 24.18094, 1676],
+        [48.27557, 24.18037, 1672],
+        [48.2764, 24.17876, 1678],
+        [48.27676, 24.17656, 1702],
+        [48.27697, 24.17374, 1704],
+        [48.27687, 24.17291, 1703],
+        [48.27605, 24.16832, 1721],
+        [48.27585, 24.1663, 1704],
+        [48.27527, 24.16502, 1703],
+        [48.27487, 24.16208, 1695],
+        [48.27522, 24.16095, 1687],
+        [48.276, 24.16027, 1680],
+        [48.27647, 24.15957, 1667],
+        [48.27667, 24.159, 1653],
+        [48.27672, 24.15784, 1637],
+        [48.27696, 24.15674, 1627],
+        [48.27883, 24.15116, 1628],
+        [48.28069, 24.14768, 1662],
+        [48.28142, 24.14671, 1670],
+        [48.28285, 24.14637, 1689],
+        [48.28559, 24.14756, 1644],
+        [48.28651, 24.14767, 1618],
+        [48.28685, 24.14797, 1611],
+        [48.28742, 24.1478, 1594],
+        [48.28857, 24.1479, 1578],
+        [48.29111, 24.14691, 1576],
+        [48.29259, 24.14663, 1594],
+        [48.29326, 24.1467, 1604],
+        [48.29669, 24.14595, 1645],
+        [48.29765, 24.14623, 1660],
+        [48.2987, 24.146, 1663],
+        [48.30027, 24.14493, 1679],
+        [48.30144, 24.14457, 1692],
+        [48.30152, 24.14423, 1707]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Dvokriselnyi pidiomnyk \"Vershyna Karpat\" lift station, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Tataruka-1.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Tataruka-1.jpg/500px-Tataruka-1.jpg",
+      "author": "MSha at Ukrainian Wikipedia",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Tataruka-1.jpg"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "UA-osm1761069859",
+    "name": "Unhariaska",
+    "heightM": 1707,
+    "heightFt": 5600,
+    "prominenceM": 111,
+    "lat": 48.2835651,
+    "lon": 24.1163462,
+    "region": "Svydovets",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Unhariaska is a 1,707 m peak in the Svydovets, with about 111 m of prominence. The nearest village to the start of its shortest mapped route is Trostianets.",
+    "normalRoute": {
+      "start": "The road end near Trostianets",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 21,
+      "ascentM": 1040,
+      "typicalHours": "6-8",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 360 m over 10.7 km from the road end near Trostianets to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Trostianets",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%A3%D0%BD%D0%B3%D0%B0%D1%80%D1%8F%D1%81%D0%BA%D0%B0",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1761069859",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [48.3498, 24.04814, 1351],
+        [48.34965, 24.04816, 1356],
+        [48.35006, 24.04924, 1368],
+        [48.34985, 24.05185, 1408],
+        [48.34965, 24.05255, 1407],
+        [48.34968, 24.05377, 1424],
+        [48.34957, 24.0539, 1417],
+        [48.34896, 24.0535, 1375],
+        [48.34816, 24.05225, 1310],
+        [48.34806, 24.05409, 1341],
+        [48.34815, 24.0563, 1397],
+        [48.34782, 24.05763, 1422],
+        [48.34718, 24.05892, 1445],
+        [48.34721, 24.06094, 1495],
+        [48.34692, 24.06174, 1505],
+        [48.3446, 24.06154, 1510],
+        [48.3441, 24.06171, 1509],
+        [48.34389, 24.06201, 1506],
+        [48.3436, 24.06943, 1534],
+        [48.34304, 24.07153, 1525],
+        [48.34228, 24.07306, 1509],
+        [48.34139, 24.07376, 1501],
+        [48.34045, 24.07484, 1499],
+        [48.33756, 24.07692, 1500],
+        [48.33592, 24.07876, 1495],
+        [48.33442, 24.07993, 1488],
+        [48.33266, 24.08185, 1486],
+        [48.33215, 24.08197, 1478],
+        [48.33112, 24.08123, 1476],
+        [48.3301, 24.08127, 1489],
+        [48.32883, 24.08076, 1498],
+        [48.32826, 24.08108, 1509],
+        [48.32646, 24.08372, 1511],
+        [48.32519, 24.08469, 1506],
+        [48.32367, 24.08483, 1491],
+        [48.32281, 24.08423, 1483],
+        [48.3201, 24.08671, 1460],
+        [48.31911, 24.0864, 1450],
+        [48.31896, 24.08578, 1444],
+        [48.3187, 24.08547, 1443],
+        [48.31778, 24.08507, 1464],
+        [48.31642, 24.0855, 1498],
+        [48.31522, 24.08707, 1512],
+        [48.31429, 24.08784, 1525],
+        [48.31202, 24.08835, 1544],
+        [48.31087, 24.08796, 1552],
+        [48.30967, 24.08814, 1551],
+        [48.30943, 24.08842, 1549],
+        [48.30907, 24.0884, 1545],
+        [48.30801, 24.08907, 1548],
+        [48.30716, 24.08933, 1560],
+        [48.3057, 24.09028, 1602],
+        [48.30302, 24.09305, 1582],
+        [48.30234, 24.09327, 1579],
+        [48.30153, 24.09388, 1584],
+        [48.30067, 24.09512, 1584],
+        [48.29827, 24.09779, 1546],
+        [48.29644, 24.0994, 1536],
+        [48.29482, 24.09977, 1532],
+        [48.29441, 24.09963, 1531],
+        [48.29302, 24.09844, 1559],
+        [48.292, 24.09859, 1587],
+        [48.29146, 24.09921, 1586],
+        [48.29059, 24.10095, 1572],
+        [48.28949, 24.10465, 1575],
+        [48.28845, 24.107, 1575],
+        [48.28681, 24.10867, 1588],
+        [48.28591, 24.11026, 1610],
+        [48.28515, 24.11243, 1627],
+        [48.28488, 24.11532, 1672],
+        [48.28405, 24.11619, 1690],
+        [48.28357, 24.11635, 1707]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Trostianets, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Unhariaska-2.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Unhariaska-2.jpg/500px-Unhariaska-2.jpg",
+      "author": "MSha at Ukrainian Wikipedia",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Unhariaska-2.jpg"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "UA-osm1761123936",
+    "name": "Durnia",
+    "heightM": 1705,
+    "heightFt": 5594,
+    "prominenceM": 128,
+    "lat": 48.389412,
+    "lon": 24.1484868,
+    "region": "Svydovets",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Durnia is a 1,705 m peak in the Svydovets, with about 128 m of prominence. The nearest village to the start of its shortest mapped route is Zhary.",
+    "normalRoute": {
+      "start": "The road end near Zhary",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 17,
+      "ascentM": 1050,
+      "typicalHours": "5-6.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 790 m over 8.4 km from the road end near Zhary to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Zhary",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%94%D1%83%D1%80%D0%BD%D1%8F",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1761123936",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [48.42644, 24.1725, 918],
+        [48.42658, 24.17186, 924],
+        [48.42769, 24.17082, 967],
+        [48.42791, 24.17039, 982],
+        [48.42826, 24.16881, 1015],
+        [48.42844, 24.16855, 1023],
+        [48.4288, 24.16851, 1030],
+        [48.42971, 24.16763, 1056],
+        [48.43052, 24.16728, 1069],
+        [48.43162, 24.16727, 1092],
+        [48.43365, 24.16683, 1135],
+        [48.4332, 24.16504, 1119],
+        [48.43338, 24.16284, 1109],
+        [48.43292, 24.16153, 1114],
+        [48.4326, 24.15962, 1124],
+        [48.43315, 24.15768, 1122],
+        [48.43237, 24.15514, 1132],
+        [48.43146, 24.15461, 1157],
+        [48.43117, 24.15418, 1168],
+        [48.43021, 24.15184, 1176],
+        [48.43049, 24.15087, 1159],
+        [48.43026, 24.1483, 1134],
+        [48.43058, 24.14816, 1135],
+        [48.43125, 24.14695, 1144],
+        [48.4311, 24.14575, 1138],
+        [48.4312, 24.14469, 1145],
+        [48.43089, 24.14353, 1141],
+        [48.43055, 24.14291, 1132],
+        [48.43007, 24.14278, 1125],
+        [48.4284, 24.14297, 1120],
+        [48.426, 24.14388, 1113],
+        [48.42524, 24.14397, 1106],
+        [48.42447, 24.14457, 1097],
+        [48.42264, 24.14353, 1067],
+        [48.4212, 24.14431, 1070],
+        [48.42013, 24.14559, 1096],
+        [48.41952, 24.14575, 1108],
+        [48.41897, 24.14522, 1113],
+        [48.41836, 24.14394, 1117],
+        [48.41777, 24.14316, 1133],
+        [48.41727, 24.14298, 1143],
+        [48.41605, 24.14341, 1161],
+        [48.41592, 24.14311, 1161],
+        [48.41459, 24.14246, 1180],
+        [48.41436, 24.14269, 1186],
+        [48.41114, 24.14166, 1252],
+        [48.41085, 24.14191, 1264],
+        [48.41014, 24.14101, 1301],
+        [48.40924, 24.14126, 1350],
+        [48.40845, 24.14095, 1379],
+        [48.40794, 24.14114, 1395],
+        [48.40725, 24.14334, 1407],
+        [48.40628, 24.14536, 1408],
+        [48.40555, 24.14584, 1412],
+        [48.40531, 24.14664, 1420],
+        [48.40481, 24.1474, 1426],
+        [48.40425, 24.14823, 1432],
+        [48.40293, 24.14958, 1452],
+        [48.40193, 24.15123, 1467],
+        [48.40095, 24.15191, 1491],
+        [48.4004, 24.15174, 1495],
+        [48.39952, 24.15225, 1505],
+        [48.39799, 24.15109, 1518],
+        [48.39769, 24.15066, 1515],
+        [48.39677, 24.15028, 1523],
+        [48.39562, 24.1488, 1542],
+        [48.39491, 24.14903, 1565],
+        [48.39419, 24.14879, 1578],
+        [48.3935, 24.14914, 1592],
+        [48.39311, 24.1491, 1597],
+        [48.39098, 24.14795, 1665],
+        [48.39022, 24.14785, 1678],
+        [48.38941, 24.14849, 1705]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Zhary, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/%D0%94%D1%83%D1%80%D0%BD%D1%8F.JPG",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/%D0%94%D1%83%D1%80%D0%BD%D1%8F.JPG/500px-%D0%94%D1%83%D1%80%D0%BD%D1%8F.JPG",
+      "author": "DmitrOst",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%D0%94%D1%83%D1%80%D0%BD%D1%8F.JPG"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "UA-osm943670018",
+    "name": "Stih",
+    "heightM": 1704,
+    "heightFt": 5591,
+    "prominenceM": 115,
+    "lat": 48.2508932,
+    "lon": 24.2241052,
+    "region": "Svydovets",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Stih is a 1,704 m peak in the Svydovets, with about 115 m of prominence. The nearest village to the start of its shortest mapped route is Chorna Tysa.",
+    "normalRoute": {
+      "start": "Dvokriselnyi pidiomnyk \"Vershyna Karpat\" lift station",
+      "parking": "At the lift's valley station (check the lift's timetable)",
+      "distanceKm": 2.7,
+      "ascentM": 390,
+      "typicalHours": "1-1.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 360 m over 1.4 km from Dvokriselnyi pidiomnyk \"Vershyna Karpat\" lift station to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Chorna Tysa",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%A1%D1%82%D1%96%D0%B3_(%D0%A1%D0%B2%D0%B8%D0%B4%D0%BE%D0%B2%D0%B5%D1%86%D1%8C)",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/943670018",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [48.24945, 24.23941, 1343],
+        [48.24919, 24.23936, 1339],
+        [48.24922, 24.23855, 1355],
+        [48.2499, 24.23456, 1431],
+        [48.25014, 24.23195, 1481],
+        [48.25088, 24.22899, 1556],
+        [48.25137, 24.2252, 1660],
+        [48.25079, 24.22481, 1681],
+        [48.2508, 24.22463, 1684],
+        [48.25106, 24.22455, 1677],
+        [48.25049, 24.22415, 1690],
+        [48.25089, 24.22411, 1704]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from Dvokriselnyi pidiomnyk \"Vershyna Karpat\" lift station, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Svidovec2.JPG",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Svidovec2.JPG/500px-Svidovec2.JPG",
+      "author": "Birczanin",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Svidovec2.JPG"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "UA-osm5630694035",
+    "name": "Petros Gorganskyi",
+    "heightM": 1702,
+    "heightFt": 5584,
+    "prominenceM": 251,
+    "lat": 48.5545642,
+    "lon": 23.9510794,
+    "region": "Gorgany",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped footpaths without an SAC grade lead to the summit.",
+    "summary": "Petros Gorganskyi is a 1,702 m peak in the Gorgany, with about 251 m of prominence. The nearest village to the start of its shortest mapped route is Osmoloda.",
+    "normalRoute": {
+      "start": "The road end near Osmoloda",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 11,
+      "ascentM": 820,
+      "typicalHours": "3.5-4.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 790 m over 5.6 km from the road end near Osmoloda to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps; trail marking is good on Chornohora, sparse elsewhere",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the ridges from November to May; the Chornohora ridge is serious in winter"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer"
+    ],
+    "nearestTown": "Osmoloda",
+    "links": [
+      {
+        "label": "Wikipedia (uk)",
+        "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D1%81_(%D0%93%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%B8)",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/5630694035",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Ukraine forecast (UHMC))",
+        "url": "https://www.meteo.gov.ua/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [48.58829, 23.97844, 909],
+        [48.58745, 23.97762, 911],
+        [48.58576, 23.9754, 913],
+        [48.5854, 23.97449, 905],
+        [48.58386, 23.97317, 924],
+        [48.58293, 23.97198, 953],
+        [48.58274, 23.97149, 962],
+        [48.583, 23.96922, 978],
+        [48.58274, 23.96765, 990],
+        [48.58225, 23.96595, 1010],
+        [48.58178, 23.96295, 1040],
+        [48.58173, 23.96071, 1056],
+        [48.58154, 23.9601, 1062],
+        [48.58061, 23.95858, 1113],
+        [48.58043, 23.9569, 1134],
+        [48.57973, 23.95489, 1175],
+        [48.5793, 23.95282, 1215],
+        [48.57938, 23.95253, 1208],
+        [48.57908, 23.95179, 1211],
+        [48.57869, 23.95159, 1228],
+        [48.57714, 23.95151, 1268],
+        [48.57611, 23.95063, 1296],
+        [48.57592, 23.95018, 1300],
+        [48.57473, 23.94896, 1326],
+        [48.5737, 23.94814, 1343],
+        [48.57271, 23.94772, 1344],
+        [48.57162, 23.94687, 1356],
+        [48.57018, 23.94639, 1363],
+        [48.56878, 23.94535, 1380],
+        [48.56632, 23.94476, 1401],
+        [48.56564, 23.94482, 1417],
+        [48.56422, 23.9438, 1472],
+        [48.56417, 23.94356, 1475],
+        [48.56294, 23.94324, 1520],
+        [48.56133, 23.94382, 1555],
+        [48.55963, 23.94527, 1574],
+        [48.55808, 23.94544, 1611],
+        [48.55721, 23.94642, 1621],
+        [48.55665, 23.94773, 1617],
+        [48.55642, 23.94792, 1625],
+        [48.5553, 23.94755, 1660],
+        [48.55505, 23.94778, 1666],
+        [48.55456, 23.95108, 1702]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Osmoloda, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/%D0%9A%D0%BE%D1%80%D0%B5%D1%82%D0%B2%D0%B8%D0%BD%D0%B0-%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D1%81-%D0%A1%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D0%B5%D1%86%D1%8C.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/%D0%9A%D0%BE%D1%80%D0%B5%D1%82%D0%B2%D0%B8%D0%BD%D0%B0-%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D1%81-%D0%A1%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D0%B5%D1%86%D1%8C.jpg/500px-%D0%9A%D0%BE%D1%80%D0%B5%D1%82%D0%B2%D0%B8%D0%BD%D0%B0-%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D1%81-%D0%A1%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D0%B5%D1%86%D1%8C.jpg",
+      "author": "Slabinoha",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D1%80%D0%B5%D1%82%D0%B2%D0%B8%D0%BD%D0%B0-%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D1%81-%D0%A1%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D0%B5%D1%86%D1%8C.jpg"
+    },
+    "gearNeeded": []
+  }
+]

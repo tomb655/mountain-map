@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="alternate" hreflang="en" href="https://tomb655.github.io/mountain-map/c/GE/" />
+    <link rel="alternate" hreflang="de" href="https://tomb655.github.io/mountain-map/de/c/GE/" />
+    <link rel="alternate" hreflang="fr" href="https://tomb655.github.io/mountain-map/fr/c/GE/" />
+    <link rel="alternate" hreflang="it" href="https://tomb655.github.io/mountain-map/it/c/GE/" />
+    <link rel="alternate" hreflang="x-default" href="https://tomb655.github.io/mountain-map/c/GE/" />
+    <title>Montagnes : Géorgie, 310 sommets – Mountain Map</title>
+    <meta name="description" content="310 sommets (Géorgie) au-dessus de 3,000 m, dont Shkhara (5,193 m), Glavnaya Jangi (5,074 m), West Shkhara (5,069 m). Difficulté, voie normale, matériel et…" />
+    <link rel="canonical" href="https://tomb655.github.io/mountain-map/fr/c/GE/" />
+    <meta property="og:site_name" content="Mountain Map" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Montagnes : Géorgie, 310 sommets – Mountain Map" />
+    <meta property="og:description" content="310 sommets (Géorgie) au-dessus de 3,000 m, dont Shkhara (5,193 m), Glavnaya Jangi (5,074 m), West Shkhara (5,069 m). Difficulté, voie normale, matériel et…" />
+    <meta property="og:url" content="https://tomb655.github.io/mountain-map/fr/c/GE/" />
+    <meta property="og:image" content="https://tomb655.github.io/mountain-map/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Mountain Map: peaks coloured by difficulty on a topographic map" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","name":"Montagnes : Géorgie, 310 sommets – Mountain Map","description":"310 sommets (Géorgie) au-dessus de 3,000 m, dont Shkhara (5,193 m), Glavnaya Jangi (5,074 m), West Shkhara (5,069 m). Difficulté, voie normale, matériel et…","url":"https://tomb655.github.io/mountain-map/fr/c/GE/","inLanguage":"fr","about":{"@type":"Country","name":"Géorgie"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Mountain Map","item":"https://tomb655.github.io/mountain-map/"},{"@type":"ListItem","position":2,"name":"Géorgie","item":"https://tomb655.github.io/mountain-map/fr/c/GE/"}]}]}</script>
+    <script>document.documentElement.classList.add("js")</script>
+    <style>.js .static-page{display:none}.static-page{position:relative;z-index:3000;max-width:40rem;margin:72px auto 24px;padding:16px 20px;background:var(--panel,#fff);color:var(--ink,#1c2733);border:1px solid var(--line,#e2e7eb);border-radius:14px;line-height:1.55}.static-page a{color:var(--link,#1d4ed8)}.static-page ul{columns:2}</style>
+    <link rel="manifest" href="/mountain-map/manifest.webmanifest" />
+    <!-- The world map waits for the outlines: start them with the scripts, and warm up the tile server. -->
+    <link rel="preload" href="/mountain-map/geo/countries.web.geojson" as="fetch" crossorigin />
+    <link rel="preconnect" href="https://a.tile.opentopomap.org" crossorigin />
+    <link rel="preconnect" href="https://b.tile.opentopomap.org" crossorigin />
+    <link rel="preconnect" href="https://c.tile.opentopomap.org" crossorigin />
+    <link rel="apple-touch-icon" href="/mountain-map/apple-touch-icon.png" />
+    <meta name="theme-color" content="#1c2733" />
+    <link rel="preload" href="/mountain-map/fonts/atkinson-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <script>
+      // Light or dark before anything draws: the saved choice, else the device setting.
+      try {
+        const t = localStorage.getItem("mountain-map-theme-v1");
+        document.documentElement.dataset.theme = t === "dark" || t === "light" ? t : matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      } catch { document.documentElement.dataset.theme = "light"; }
+      // Larger text, and the map's dimming in dark mode (on unless turned off).
+      try {
+        if (localStorage.getItem("mountain-map-text-v1") === "large") document.documentElement.dataset.text = "large";
+        if (localStorage.getItem("mountain-map-dim-v1") === "off") document.documentElement.dataset.dim = "off";
+      } catch {}
+    </script>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 22'%3E%3Cpath d='M12 1.5 L22.5 20.5 H1.5 Z' fill='%2316a34a' stroke='%23111827' stroke-width='1.4'/%3E%3C/svg%3E" />
+    <script type="module" crossorigin src="/mountain-map/assets/index-4YZusShs.js"></script>
+    <link rel="stylesheet" crossorigin href="/mountain-map/assets/index-kXULlmmy.css">
+  </head>
+  <body>
+    <a class="skip" href="#map">Skip to map</a>
+
+    <div id="side">
+      <header id="toolbar">
+        <div class="side-top">
+          <p class="brand"><span class="logo" aria-hidden="true"></span>Mountain Map</p>
+          <div class="side-actions">
+            <button id="back" type="button"><span aria-hidden="true">← </span>Back to world</button>
+            <button id="settings-btn" type="button" aria-expanded="false" aria-controls="settings" title="Settings and safety"><span class="gear" aria-hidden="true"></span><span class="sr-only">Settings</span></button>
+          </div>
+          <div id="settings" class="settings" role="region" aria-labelledby="settings-title" hidden>
+            <h2 id="settings-title">Settings</h2>
+            <div class="set-row">
+              <label for="set-dark">Dark mode</label>
+              <input type="checkbox" id="set-dark" class="switch" />
+            </div>
+            <div class="set-row">
+              <label for="set-dim">Dim the map in dark mode</label>
+              <input type="checkbox" id="set-dim" class="switch" />
+            </div>
+            <div class="set-row">
+              <label for="set-text">Larger text</label>
+              <input type="checkbox" id="set-text" class="switch" />
+            </div>
+            <div class="set-row">
+              <span id="set-units-l">Units</span>
+              <div class="seg" role="group" aria-labelledby="set-units-l">
+                <button type="button" data-set-units="metric">m / km</button>
+                <button type="button" data-set-units="imperial">ft / mi</button>
+              </div>
+            </div>
+            <div class="set-row lang-row"><label for="lang">Language</label><select id="lang"></select></div>
+            <p class="hint" id="lang-note" hidden>Translated automatically. Peak names and route descriptions are in English.</p>
+            <div class="set-row">
+              <label for="set-hide-climbed">Hide peaks I've climbed</label>
+              <input type="checkbox" id="set-hide-climbed" class="switch" />
+            </div>
+            <div class="set-row">
+              <label for="set-home">Open on start</label>
+              <select id="set-home"><option value="">The world map</option></select>
+            </div>
+            <details class="safety">
+              <summary>Safety</summary>
+              <p>Mountain Map is for planning, not navigation. Routes, times and difficulties can be wrong or out of date, and conditions change. Check a current guidebook, map and mountain forecast before you go, and turn back if in doubt.</p>
+              <p>Peaks marked ≈ Estimated have their route worked out automatically from map data.</p>
+            </details>
+            <details class="safety backup">
+              <summary>Backup</summary>
+              <p>Your climbs, notes, trip and settings are only kept in this browser. Save them to a file to keep them safe, or to move them to another device.</p>
+              <p class="hint" id="backup-last"></p>
+              <div class="backup-btns">
+                <button type="button" id="backup-save">Download backup</button>
+                <button type="button" id="backup-restore">Restore from a backup…</button>
+              </div>
+              <input type="file" id="backup-file" accept=".json,application/json" hidden />
+              <p class="hint" id="backup-msg" role="status"></p>
+            </details>
+            <details class="safety reset">
+              <summary>Reset</summary>
+              <p>Clears everything this site keeps in this browser: your climbed list, trip, filters, recent searches and settings. Download a backup first (above) if you want to keep them.</p>
+              <button type="button" id="set-reset" class="danger">Reset everything</button>
+            </details>
+            <p class="set-links"><a href="/mountain-map/about.html">About Mountain Map: the data, safety and privacy</a></p>
+          </div>
+        </div>
+        <div class="search-wrap">
+          <input id="search" type="search" placeholder="Search mountains…" autocomplete="off" aria-label="Search mountains and countries" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results" />
+          <ul id="search-results" role="listbox" aria-label="Matching mountains" hidden></ul>
+        </div>
+        <div class="tabs" role="group" aria-label="Show in the sidebar">
+          <button id="list-btn" class="tab" type="button" aria-expanded="false" aria-controls="list">List</button>
+          <button id="filters-btn" class="tab" type="button" aria-expanded="false" aria-controls="filters">Filters<span id="filters-count" class="count" hidden></span></button>
+          <button id="peak-tab" class="tab" type="button" aria-controls="panel" hidden></button>
+          <button id="trip-btn" class="tab" type="button" aria-expanded="false" aria-controls="trip" hidden>Trip <span id="trip-count" class="count"></span></button>
+          <button id="climbs-tab" class="tab" type="button" aria-controls="climbs" hidden>Your climbs</button>
+        </div>
+        <div id="legend" role="group" aria-label="Difficulty key"></div>
+      </header>
+
+      <div class="side-body">
+        <nav id="countries" aria-labelledby="countries-title">
+          <div class="countries-head">
+            <h2 id="countries-title">Countries with mountain data <span id="countries-n"></span></h2>
+            <button id="countries-toggle" type="button" aria-expanded="true" aria-controls="countries-body">Hide</button>
+          </div>
+          <div id="countries-body">
+            <aside id="tip" class="tip" aria-labelledby="tip-title" hidden>
+              <h3 id="tip-title">New here?</h3>
+              <ul>
+                <li>Pick a country below, or search for a peak by name (<kbd>/</kbd>).</li>
+                <li>The buttons over the map narrow the peaks by difficulty, time, climb and more.</li>
+                <li>Open a peak for its route, gear and forecast. The gear button by Back to world has dark mode, units and safety notes.</li>
+              </ul>
+              <button type="button" id="tip-close">Got it</button>
+            </aside>
+            <button id="near-me" type="button"><span aria-hidden="true">◎ </span>Peaks near me</button>
+            <input id="countries-q" type="search" placeholder="Find a country" autocomplete="off" aria-label="Find a country in the list" />
+            <div id="countries-list"></div>
+            <div class="countries-foot">
+              <p class="hint">Grey countries on the map have no mountain data yet. More are being added.</p>
+              <p class="hint" id="climbs-link" hidden><button type="button" class="linklike" data-open-climbs>Your climbs</button></p>
+              <p class="hint"><a href="/mountain-map/about.html">About Mountain Map: the data, safety and privacy</a></p>
+            </div>
+          </div>
+        </nav>
+
+        <section id="list" hidden aria-label="Peak list">
+          <button id="list-grip" class="grip" type="button" aria-label="Make list taller" aria-expanded="false"></button>
+          <div class="list-head">
+            <input id="list-q" type="search" placeholder="Filter by name or region" autocomplete="off" aria-label="Filter the list by name or region" />
+            <button id="list-close" type="button" aria-label="Close list">×</button>
+          </div>
+          <div class="list-tools">
+            <p id="list-count" aria-live="polite"></p>
+            <label>Sort by <select id="list-sort"></select></label>
+            <label><input type="checkbox" id="list-inview" /> On the map only</label>
+            <label id="list-range-row" hidden>Range <select id="list-range"></select></label>
+          </div>
+          <p id="list-keys" class="sr-only">One Tab stop: use the up and down arrow keys, Home and End to move through the peaks, and Enter to open one.</p>
+          <ul id="list-items" aria-label="Peaks" aria-describedby="list-keys"></ul>
+        </section>
+
+        <form id="filters" hidden aria-label="Filter mountains">
+          <div class="filters-head">
+            <h2>Filters</h2>
+            <button id="filters-close" type="button" aria-label="Close filters">✕</button>
+          </div>
+          <div class="filters-body">
+            <fieldset>
+              <legend>Difficulty (summer)</legend>
+              <div id="f-difficulty" class="opts chips"></div>
+            </fieldset>
+            <fieldset>
+              <legend>Your day</legend>
+              <div class="fgrid">
+                <span class="fl" id="f-height-l">Height</span>
+                <div class="pair" role="group" aria-labelledby="f-height-l">
+                  <select id="f-min" aria-label="Lowest height"></select><span aria-hidden="true">to</span><select id="f-max" aria-label="Highest height"></select>
+                </div>
+                <label for="f-hours">Time</label><select id="f-hours" aria-describedby="f-hours-note"></select>
+                <label for="f-climb">Climb</label><select id="f-climb" aria-describedby="f-hours-note"></select>
+                <label for="f-dist">Distance</label><select id="f-dist" aria-describedby="f-hours-note"></select>
+                <label for="f-month">Good in</label><select id="f-month"></select>
+                <label for="f-wx">Weather</label><select id="f-wx" aria-describedby="f-wx-note"></select>
+              </div>
+              <p class="hint" id="f-hours-note"></p>
+              <p class="hint" id="f-wx-note" aria-live="polite"></p>
+            </fieldset>
+            <fieldset>
+              <legend>Gear you'll take</legend>
+              <p class="hint">Walking gear is assumed. Switch off anything you won't carry to hide the peaks that need it.</p>
+              <div id="f-gear" class="opts switches"></div>
+            </fieldset>
+            <fieldset>
+              <legend>Route information</legend>
+              <div class="opts switches">
+                <label><input type="checkbox" id="f-written" checked /> Written route</label>
+                <label><input type="checkbox" id="f-estimated" checked /> Estimated from map data <span class="swatch est"></span></label>
+                <label><input type="checkbox" id="f-checked" aria-describedby="f-checked-note" /> Only routes checked by the site owner</label>
+              </div>
+              <p class="hint" id="f-checked-note" aria-live="polite"></p>
+            </fieldset>
+            <fieldset>
+              <legend>Climbed</legend>
+              <div class="opts" id="f-climbed">
+                <label><input type="radio" name="climbed" value="all" /> All peaks</label>
+                <label><input type="radio" name="climbed" value="todo" /> Not climbed yet<span class="n" data-n-climbed="todo"></span></label>
+                <label><input type="radio" name="climbed" value="climbed" /> Climbed<span class="n" data-n-climbed="climbed"></span></label>
+              </div>
+              <p class="hint">Your climbed list stays in this browser. Export it to back it up or move it to another device.</p>
+              <div class="climbed-tools">
+                <button type="button" id="climbed-csv">Export CSV</button>
+                <button type="button" id="climbed-json">Export JSON</button>
+                <button type="button" id="climbed-import">Import…</button>
+                <button type="button" data-open-climbs>Your climbs</button>
+                <input type="file" id="climbed-file" aria-label="Climbed list file to import" accept=".csv,.json,text/csv,application/json" hidden />
+              </div>
+              <p class="hint" id="climbed-msg" aria-live="polite"></p>
+            </fieldset>
+          </div>
+          <div class="filters-foot">
+            <span id="filters-summary"></span>
+            <button id="filters-reset" type="button">Reset</button>
+            <button id="filters-done" type="button">Show peaks</button>
+          </div>
+        </form>
+
+        <aside id="panel" aria-hidden="true" inert aria-labelledby="panel-title">
+          <button id="panel-grip" class="grip" type="button" aria-label="Make details taller" aria-expanded="false"></button>
+          <div class="panel-bar">
+            <div id="panel-nav"></div>
+            <button id="panel-close" type="button" aria-label="Close details" title="Close (Esc)">×</button>
+          </div>
+          <div id="panel-body"></div>
+        </aside>
+
+        <aside id="trip" hidden aria-labelledby="trip-title">
+          <div class="trip-head">
+            <h2 id="trip-title">Your trip</h2>
+            <button id="trip-close" type="button" aria-label="Close trip">×</button>
+          </div>
+          <div id="trip-body"></div>
+        </aside>
+
+        <aside id="climbs" hidden aria-labelledby="climbs-title">
+          <div class="trip-head">
+            <h2 id="climbs-title">Your climbs</h2>
+            <button id="climbs-close" type="button" aria-label="Close your climbs">×</button>
+          </div>
+          <div id="climbs-body"></div>
+        </aside>
+      </div>
+    </div>
+
+    <div id="quick" role="group" aria-label="Quick filters" hidden></div>
+
+    <main id="map" tabindex="0" aria-label="Map"></main>
+
+    <div id="announcer" class="sr-only" aria-live="polite"></div>
+    <div id="status">Click a highlighted country to explore its mountains.</div>
+
+
+    <article class="static-page"><h1>Montagnes : Géorgie</h1><p>310 sommets (Géorgie) au-dessus de 3,000 m, dont Shkhara (5,193 m), Glavnaya Jangi (5,074 m), West Shkhara (5,069 m). Difficulté, voie normale, matériel et…</p><p><em>Traduction automatique. Les noms des sommets et les descriptions d&#39;itinéraires sont en anglais.</em></p><p><a href="/mountain-map/#/GE">Ouvrir Géorgie sur la carte</a> · <a href="/mountain-map/about.fr.html">À propos et sécurité</a></p><ul><li><a href="/mountain-map/p/GE-osm427961128/">Shkhara</a> 5,193 m</li><li><a href="/mountain-map/p/GE-osm2364348716/">Glavnaya Jangi</a> 5,074 m</li><li><a href="/mountain-map/p/GE-osm427961118/">West Shkhara</a> 5,069 m</li><li><a href="/mountain-map/p/GE-osm427975406/">Kazbegi</a> 5,054 m</li><li><a href="/mountain-map/p/GE-osm427961096/">Katintayu</a> 4,979 m</li><li><a href="/mountain-map/p/GE-osm427961079/">Gistola</a> 4,860 m</li><li><a href="/mountain-map/p/GE-osm2630983761/">Tetnuldi</a> 4,858 m</li><li><a href="/mountain-map/p/GE-osm427975400/">Djimara</a> 4,780 m</li><li><a href="/mountain-map/p/GE-osm3603876755/">Southern Ushba</a> 4,710 m</li><li><a href="/mountain-map/p/GE-osm3603876780/">North Ushba</a> 4,697 m</li><li><a href="/mountain-map/p/GE-osm3438318760/">Lakutsa-Laartkol</a> 4,655 m</li><li><a href="/mountain-map/p/GE-osm427961034/">Tikhtengen</a> 4,617 m</li><li><a href="/mountain-map/p/GE-osm427961178/">Ailama</a> 4,547 m</li><li><a href="/mountain-map/p/GE-osm4953120160/">Tebulosmta</a> 4,494 m</li><li><a href="/mountain-map/p/GE-osm427961209/">Black Neznakomka</a> 4,484 m</li><li><a href="/mountain-map/p/GE-osm427961488/">Chanchakhi</a> 4,462 m</li><li><a href="/mountain-map/p/GE-osm427975393/">Suatisi</a> 4,462 m</li><li><a href="/mountain-map/p/GE-osm427960778/">Donguzorun Glavni</a> 4,454 m</li><li><a href="/mountain-map/p/GE-osm427975552/">Shan</a> 4,452 m</li><li><a href="/mountain-map/p/GE-osm13707878990/">Bubishoh</a> 4,429 m</li><li><a href="/mountain-map/p/GE-osm996081360/">Chatyn-Tau</a> 4,411 m</li><li><a href="/mountain-map/p/GE-osm11508107532/">Dzhaparidze</a> 4,372 m</li><li><a href="/mountain-map/p/GE-osm557810269/">Ortsveri</a> 4,365 m</li><li><a href="/mountain-map/p/GE-osm13850107336/">Burdzhula</a> 4,364 m</li><li><a href="/mountain-map/p/GE-osm2337676296/">Lialver</a> 4,355 m</li><li><a href="/mountain-map/p/GE-osm427961056/">Ortokara</a> 4,345 m</li><li><a href="/mountain-map/p/GE-osm413347271/">Laboda</a> 4,313 m</li><li><a href="/mountain-map/p/GE-osm996066332/">Ullukara</a> 4,302 m</li><li><a href="/mountain-map/p/GE-osm427976044/">Diklosmta</a> 4,285 m</li><li><a href="/mountain-map/p/GE-osm996066290/">Bzhedukh</a> 4,280 m</li><li><a href="/mountain-map/p/GE-osm996081350/">Schurovskoy</a> 4,277 m</li><li><a href="/mountain-map/p/GE-osm996178463/">Ullutau-Chana</a> 4,277 m</li><li><a href="/mountain-map/p/GE-osm427960773/">Nakratau</a> 4,269 m</li><li><a href="/mountain-map/p/GE-osm427975937/">Komito</a> 4,261 m</li><li><a href="/mountain-map/p/GE-osm4333439055/">Tsiteli</a> 4,259 m</li><li><a href="/mountain-map/p/GE-osm427975606/">Kideganimagali</a> 4,257 m</li><li><a href="/mountain-map/p/GE-osm427961193/">Tsurungali</a> 4,250 m</li><li><a href="/mountain-map/p/GE-osm992836421/">Aristova</a> 4,238 m</li><li><a href="/mountain-map/p/GE-osm4402349634/">Main Shkhelda</a> 4,238 m</li><li><a href="/mountain-map/p/GE-osm427960978/">Bodorku</a> 4,233 m</li><li><a href="/mountain-map/p/GE-osm427961160/">Namkuani</a> 4,233 m</li><li><a href="/mountain-map/p/GE-osm5911604337/">Donosmta</a> 4,174 m</li><li><a href="/mountain-map/p/GE-osm4446732238/">Volnaya Ispania</a> 4,163 m</li><li><a href="/mountain-map/p/GE-osm996091658/">Bashkara</a> 4,162 m</li><li><a href="/mountain-map/p/GE-osm2940090393/">Bashiltau</a> 4,149 m</li><li><a href="/mountain-map/p/GE-osm427960999/">Kulaktau</a> 4,143 m</li><li><a href="/mountain-map/p/GE-osm13850107328/">Tsiteli Yuzhnaya</a> 4,137 m</li><li><a href="/mountain-map/p/GE-osm427961405/">Tsihvarga</a> 4,132 m</li><li><a href="/mountain-map/p/GE-osm3603876815/">Svetgar</a> 4,118 m</li><li><a href="/mountain-map/p/GE-osm11508693609/">Kich-Choch-Kort</a> 4,117 m</li><li><a href="/mountain-map/p/GE-osm5538390669/">Chata</a> 4,098 m</li><li><a href="/mountain-map/p/GE-osm427961048/">Tsanner</a> 4,097 m</li><li><a href="/mountain-map/p/GE-osm5911604335/">Japaridze North</a> 4,086 m</li><li><a href="/mountain-map/p/GE-osm6959307347/">Maistismta</a> 4,081 m</li><li><a href="/mountain-map/p/GE-osm10172314385/">Maystoy-Lam</a> 4,081 m</li><li><a href="/mountain-map/p/GE-osm13707878999/">Bokos</a> 4,076 m</li><li><a href="/mountain-map/p/GE-osm5569733454/">Q&#39;uro</a> 4,071 m</li><li><a href="/mountain-map/p/GE-osm427960818/">Fizkulturnik</a> 4,068 m</li><li><a href="/mountain-map/p/GE-osm996178447/">Sarikolbashi</a> 4,058 m</li><li><a href="/mountain-map/p/GE-osm3603876689/">Asmashi</a> 4,057 m</li><li><a href="/mountain-map/p/GE-osm996066359/">Vulleya</a> 4,055 m</li><li><a href="/mountain-map/p/GE-osm11507943625/">Shino</a> 4,048 m</li><li><a href="/mountain-map/p/GE-osm995181938/">Dombay-Ulgen</a> 4,046 m</li><li><a href="/mountain-map/p/GE-osm6792504495/">Atsunta</a> 4,020 m</li><li><a href="/mountain-map/p/GE-osm992913423/">Chegetau-Chana</a> 4,019 m</li><li><a href="/mountain-map/p/GE-osm11764150283/">Galavanas</a> 4,014 m</li><li><a href="/mountain-map/p/GE-osm996100029/">Dzhantugan</a> 4,012 m</li><li><a href="/mountain-map/p/GE-osm3603876711/">Mazeri</a> 4,012 m</li><li><a href="/mountain-map/p/GE-osm413347275/">Geze</a> 4,009 m</li><li><a href="/mountain-map/p/GE-osm1610896832/">Laila</a> 4,009 m</li><li><a href="/mountain-map/p/GE-osm10882290272/">Makhismaghali</a> 4,007 m</li><li><a href="/mountain-map/p/GE-osm6959239279/">Didikhevi</a> 3,998 m</li><li><a href="/mountain-map/p/GE-osm3448495782/">Shtavleri</a> 3,993 m</li><li><a href="/mountain-map/p/GE-osm3448495779/">Tsalgmil</a> 3,992 m</li><li><a href="/mountain-map/p/GE-osm3620473904/">Dalar</a> 3,988 m</li><li><a href="/mountain-map/p/GE-osm427888538/">Gvandra</a> 3,985 m</li><li><a href="/mountain-map/p/GE-osm11508166979/">Sakharismaghali</a> 3,963 m</li><li><a href="/mountain-map/p/GE-osm427975428/">Southern Kaidjani</a> 3,959 m</li><li><a href="/mountain-map/p/GE-osm427961016/">Kitlod</a> 3,958 m</li><li><a href="/mountain-map/p/GE-osm3747602174/">Khevai</a> 3,948 m</li><li><a href="/mountain-map/p/GE-osm4488010599/">Salgi</a> 3,944 m</li><li><a href="/mountain-map/p/GE-osm11753871500/">Pik Rudneva</a> 3,943 m</li><li><a href="/mountain-map/p/GE-osm5906280413/">Khalatsa</a> 3,938 m</li><li><a href="/mountain-map/p/GE-osm427975426/">Pik Golubeva</a> 3,932 m</li><li><a href="/mountain-map/p/GE-osm427888305/">Dzhuguturlyuchat</a> 3,928 m</li><li><a href="/mountain-map/p/GE-osm996047072/">Akhsu</a> 3,916 m</li><li><a href="/mountain-map/p/GE-osm427975435/">Kaidjani</a> 3,914 m</li><li><a href="/mountain-map/p/GE-osm427888208/">Aksaut</a> 3,910 m</li><li><a href="/mountain-map/p/GE-osm427975383/">Tsiti</a> 3,906 m</li><li><a href="/mountain-map/p/GE-osm427975631/">Martinismta - Martinismta</a> 3,898 m</li><li><a href="/mountain-map/p/GE-osm427960589/">East Gvandra</a> 3,896 m</li><li><a href="/mountain-map/p/GE-osm4670924331/">Dvushka</a> 3,893 m</li><li><a href="/mountain-map/p/GE-osm5617753119/">Pik Skgmi</a> 3,889 m</li><li><a href="/mountain-map/p/GE-osm4191395806/">Edena</a> 3,878 m</li><li><a href="/mountain-map/p/GE-osm427960631/">Zamok</a> 3,878 m</li><li><a href="/mountain-map/p/GE-osm413372275/">Laghztsiti</a> 3,877 m</li><li><a href="/mountain-map/p/GE-osm427888235/">Dzhalauchat</a> 3,874 m</li><li><a href="/mountain-map/p/GE-osm427975623/">Maamgos</a> 3,869 m</li><li><a href="/mountain-map/p/GE-osm11506772754/">Artsivismaghali</a> 3,863 m</li><li><a href="/mountain-map/p/GE-osm413372274/">Zilgakhokhi</a> 3,857 m</li><li><a href="/mountain-map/p/GE-osm4333436080/">Taymazivtsek</a> 3,855 m</li><li><a href="/mountain-map/p/GE-osm427900546/">Maguashirkha</a> 3,852 m</li><li><a href="/mountain-map/p/GE-osm9521597957/">Chimochismaghali</a> 3,851 m</li><li><a href="/mountain-map/p/GE-osm3502416173/">Aghmashenebeli</a> 3,845 m</li><li><a href="/mountain-map/p/GE-osm3502416166/">Asatiani</a> 3,843 m</li><li><a href="/mountain-map/p/GE-osm6792487913/">Amugo</a> 3,840 m</li><li><a href="/mountain-map/p/GE-osm3603876604/">Banguriani</a> 3,838 m</li><li><a href="/mountain-map/p/GE-osm996178440/">Karakaya</a> 3,836 m</li><li><a href="/mountain-map/p/GE-osm11756531954/">Pirosmani</a> 3,835 m</li><li><a href="/mountain-map/p/GE-osm4318551122/">Dolra</a> 3,832 m</li><li><a href="/mountain-map/p/GE-osm936463731/">Kalasani</a> 3,832 m</li><li><a href="/mountain-map/p/GE-osm3660345140/">Ledeshti</a> 3,830 m</li><li><a href="/mountain-map/p/GE-osm427961682/">Zekara</a> 3,828 m</li><li><a href="/mountain-map/p/GE-osm3607661095/">Laskhedari</a> 3,826 m</li><li><a href="/mountain-map/p/GE-osm1610896809/">Mt. Electra Buvoli</a> 3,822 m</li><li><a href="/mountain-map/p/GE-osm427975376/">Resi</a> 3,821 m</li><li><a href="/mountain-map/p/GE-osm427960949/">Stakhanovets</a> 3,810 m</li><li><a href="/mountain-map/p/GE-osm4670929740/">Pasismta</a> 3,805 m</li><li><a href="/mountain-map/p/GE-osm1610896774/">Rozhana</a> 3,801 m</li><li><a href="/mountain-map/p/GE-osm4670926253/">Maruhbashi</a> 3,800 m</li><li><a href="/mountain-map/p/GE-osm652133298/">Azau-Cheget-Garabashi</a> 3,785 m</li><li><a href="/mountain-map/p/GE-osm10882280297/">Pirchitasgori</a> 3,783 m</li><li><a href="/mountain-map/p/GE-osm4670925303/">Sofrudzhu</a> 3,781 m</li><li><a href="/mountain-map/p/GE-osm2665327722/">Djimarasmta</a> 3,761 m</li><li><a href="/mountain-map/p/GE-osm13850107314/">Taymazi Zapadnaya</a> 3,760 m</li><li><a href="/mountain-map/p/GE-osm3448495774/">Leiraki</a> 3,754 m</li><li><a href="/mountain-map/p/GE-osm2949535490/">Amanauzbashi</a> 3,752 m</li><li><a href="/mountain-map/p/GE-osm3425541883/">Gvadarashi</a> 3,750 m</li><li><a href="/mountain-map/p/GE-osm427960603/">Kirpich</a> 3,750 m</li><li><a href="/mountain-map/p/GE-osm11756524656/">Leonidze</a> 3,746 m</li><li><a href="/mountain-map/p/GE-osm9347101086/">Chrdiloet Laghztsiti</a> 3,744 m</li><li><a href="/mountain-map/p/GE-osm3502450823/">Kamgismagali</a> 3,741 m</li><li><a href="/mountain-map/p/GE-osm13850107315/">Taymazi Tsentralynaya</a> 3,740 m</li><li><a href="/mountain-map/p/GE-osm1484582868/">Khorisari</a> 3,736 m</li><li><a href="/mountain-map/p/GE-osm3603876692/">Gulba</a> 3,725 m</li><li><a href="/mountain-map/p/GE-osm13850107316/">Taymazi Vostochnaya</a> 3,722 m</li><li><a href="/mountain-map/p/GE-osm3448495773/">Lakra</a> 3,720 m</li><li><a href="/mountain-map/p/GE-osm427900564/">Kharikhra</a> 3,713 m</li><li><a href="/mountain-map/p/GE-osm427960755/">Nenskra</a> 3,711 m</li><li><a href="/mountain-map/p/GE-osm5906385258/">Saukhokhi</a> 3,711 m</li><li><a href="/mountain-map/p/GE-osm3448357100/">Kvarmash</a> 3,710 m</li><li><a href="/mountain-map/p/GE-osm427976056/">Chero</a> 3,705 m</li><li><a href="/mountain-map/p/GE-osm3603876554/">Kakhiani</a> 3,702 m</li><li><a href="/mountain-map/p/GE-osm4431143439/">Tumanlytau</a> 3,696 m</li><li><a href="/mountain-map/p/GE-osm1484582869/">Sherkhota</a> 3,695 m</li><li><a href="/mountain-map/p/GE-osm427961261/">Sharitau</a> 3,689 m</li><li><a href="/mountain-map/p/GE-osm2946427880/">Ptysh</a> 3,688 m</li><li><a href="/mountain-map/p/GE-osm9346905421/">Laghatisari</a> 3,687 m</li><li><a href="/mountain-map/p/GE-osm413371678/">Kozi</a> 3,687 m</li><li><a href="/mountain-map/p/GE-osm6792487867/">Makhnosmta</a> 3,683 m</li><li><a href="/mountain-map/p/GE-osm3438327688/">Filytr</a> 3,682 m</li><li><a href="/mountain-map/p/GE-osm427975857/">Kurkumastsveri</a> 3,675 m</li><li><a href="/mountain-map/p/GE-osm3757965636/">Maruhskaya</a> 3,675 m</li><li><a href="/mountain-map/p/GE-osm427960677/">Tanichkhan</a> 3,672 m</li><li><a href="/mountain-map/p/GE-osm413371679/">Mount Bursamdzeli</a> 3,670 m</li><li><a href="/mountain-map/p/GE-osm427888255/">Pik Germanskogo Komsomola</a> 3,667 m</li><li><a href="/mountain-map/p/GE-osm5617754064/">Tsil</a> 3,656 m</li><li><a href="/mountain-map/p/GE-osm4670920257/">Hakely</a> 3,646 m</li><li><a href="/mountain-map/p/GE-osm3745034747/">East Chaukhi</a> 3,644 m</li><li><a href="/mountain-map/p/GE-osm5913456176/">Khonistavi</a> 3,644 m</li><li><a href="/mountain-map/p/GE-osm3502416172/">Eastern Ch&#39;aukhi</a> 3,642 m</li><li><a href="/mountain-map/p/GE-osm11756524658/">Rcheulishvili</a> 3,642 m</li><li><a href="/mountain-map/p/GE-osm5617754063/">Tsititsupi</a> 3,635 m</li><li><a href="/mountain-map/p/GE-osm427960652/">Chungurbashi - Chungurbashi</a> 3,629 m</li><li><a href="/mountain-map/p/GE-osm2665327753/">Mount Keli</a> 3,627 m</li><li><a href="/mountain-map/p/GE-osm427888499/">Kichkinekolbashi</a> 3,626 m</li><li><a href="/mountain-map/p/GE-osm413375195/">Sherkhota</a> 3,625 m</li><li><a href="/mountain-map/p/GE-osm3661788836/">Okrilatavi</a> 3,606 m</li><li><a href="/mountain-map/p/GE-osm4670923105/">Yuzhnyy Ptysh</a> 3,605 m</li><li><a href="/mountain-map/p/GE-osm4670930827/">Kluhor-Kaya</a> 3,605 m</li><li><a href="/mountain-map/p/GE-osm4670923103/">Yuzhnyy Dombay-Ulygen</a> 3,588 m</li><li><a href="/mountain-map/p/GE-osm3603876849/">Mariannazha</a> 3,584 m</li><li><a href="/mountain-map/p/GE-osm13711582486/">Souhoh</a> 3,581 m</li><li><a href="/mountain-map/p/GE-osm3660344480/">Cherinda</a> 3,579 m</li><li><a href="/mountain-map/p/GE-osm928066809/">Mount Shaviklde</a> 3,578 m</li><li><a href="/mountain-map/p/GE-osm3427088040/">Nekpashi</a> 3,577 m</li><li><a href="/mountain-map/p/GE-osm427888485/">Gondaray</a> 3,574 m</li><li><a href="/mountain-map/p/GE-osm391239871/">Hutia</a> 3,573 m</li><li><a href="/mountain-map/p/GE-osm427961827/">Vatsikparsi</a> 3,573 m</li><li><a href="/mountain-map/p/GE-osm9341696836/">Esi</a> 3,572 m</li><li><a href="/mountain-map/p/GE-osm427888257/">Pik Avstriyskogo Komsomola</a> 3,571 m</li><li><a href="/mountain-map/p/GE-osm427961238/">Marjanishvili</a> 3,565 m</li><li><a href="/mountain-map/p/GE-osm5873637781/">Chutkharo</a> 3,562 m</li><li><a href="/mountain-map/p/GE-osm3502416163/">Mount Roshkakhorkhi</a> 3,562 m</li><li><a href="/mountain-map/p/GE-osm13711582485/">Kilhoh</a> 3,556 m</li><li><a href="/mountain-map/p/GE-osm427888489/">Iren</a> 3,554 m</li><li><a href="/mountain-map/p/GE-osm2949535478/">Pik Nauka</a> 3,549 m</li><li><a href="/mountain-map/p/GE-osm4670917518/">Yuzhnyy Nahar</a> 3,539 m</li><li><a href="/mountain-map/p/GE-osm3439235703/">Dadiashi</a> 3,536 m</li><li><a href="/mountain-map/p/GE-osm427888510/">Murzuk</a> 3,536 m</li><li><a href="/mountain-map/p/GE-osm1610896920/">Tsartsi</a> 3,534 m</li><li><a href="/mountain-map/p/GE-osm427888221/">Malyy Aksaut</a> 3,532 m</li><li><a href="/mountain-map/p/GE-osm5631334639/">Agnori</a> 3,523 m</li><li><a href="/mountain-map/p/GE-osm413375196/">Mepiskalo</a> 3,519 m</li><li><a href="/mountain-map/p/GE-osm427960668/">Chiriukol</a> 3,517 m</li><li><a href="/mountain-map/p/GE-osm5913456177/">Mutsostavi</a> 3,512 m</li><li><a href="/mountain-map/p/GE-osm427960800/">Olimpiyets</a> 3,506 m</li><li><a href="/mountain-map/p/GE-osm3502450824/">Mount Tanie</a> 3,499 m</li><li><a href="/mountain-map/p/GE-osm3427087914/">Lasili</a> 3,494 m</li><li><a href="/mountain-map/p/GE-osm3448495772/">Ladeval</a> 3,491 m</li><li><a href="/mountain-map/p/GE-osm4422841316/">Psysh Zapadnyy</a> 3,490 m</li><li><a href="/mountain-map/p/GE-osm1252325589/">Psysh</a> 3,490 m</li><li><a href="/mountain-map/p/GE-osm2103398745/">Deda Ena</a> 3,488 m</li><li><a href="/mountain-map/p/GE-osm3757965635/">Nizkiy Maruh</a> 3,487 m</li><li><a href="/mountain-map/p/GE-osm3661789025/">Shavi Koshkebi - Shavi Koshkebi</a> 3,483 m</li><li><a href="/mountain-map/p/GE-osm3448357150/">Geografov</a> 3,480 m</li><li><a href="/mountain-map/p/GE-osm9347335245/">Maruashvili Peak</a> 3,480 m</li><li><a href="/mountain-map/p/GE-osm427960643/">Kichkinekol</a> 3,470 m</li><li><a href="/mountain-map/p/GE-osm5617754066/">Maghrandvaleti</a> 3,470 m</li><li><a href="/mountain-map/p/GE-osm5442042575/">Samvronismta</a> 3,468 m</li><li><a href="/mountain-map/p/GE-osm427888025/">Psyrs</a> 3,457 m</li><li><a href="/mountain-map/p/GE-osm427961667/">Dzedo</a> 3,452 m</li><li><a href="/mountain-map/p/GE-osm427888196/">Snezhnaya</a> 3,451 m</li><li><a href="/mountain-map/p/GE-osm427888091/">Alan</a> 3,443 m</li><li><a href="/mountain-map/p/GE-osm4458309974/">Hetskvara</a> 3,441 m</li><li><a href="/mountain-map/p/GE-osm427960646/">Chunurdzhari - Chungurjari</a> 3,441 m</li><li><a href="/mountain-map/p/GE-osm3448359139/">Sakekbashi - Sakekbashi</a> 3,438 m</li><li><a href="/mountain-map/p/GE-osm10172314386/">Tsuzun-Kort</a> 3,438 m</li><li><a href="/mountain-map/p/GE-osm4670927903/">Ak-Shatyr</a> 3,434 m</li><li><a href="/mountain-map/p/GE-osm996136354/">Dolakora</a> 3,430 m</li><li><a href="/mountain-map/p/GE-osm427960596/">Mirdi - Myrdy</a> 3,428 m</li><li><a href="/mountain-map/p/GE-osm427888456/">Gondaray</a> 3,419 m</li><li><a href="/mountain-map/p/GE-osm6010293189/">Tsmindabortsvi</a> 3,419 m</li><li><a href="/mountain-map/p/GE-osm6442160061/">Shushara</a> 3,405 m</li><li><a href="/mountain-map/p/GE-osm413386508/">Mount Mangaavtsagi</a> 3,393 m</li><li><a href="/mountain-map/p/GE-osm5617754077/">Kasara</a> 3,350 m</li><li><a href="/mountain-map/p/GE-osm5415755126/">Didgverdi</a> 3,335 m</li><li><a href="/mountain-map/p/GE-osm413375482/">Narvani</a> 3,319 m</li><li><a href="/mountain-map/p/GE-osm1610896685/">Uskuri</a> 3,318 m</li><li><a href="/mountain-map/p/GE-osm14255719532/">Khodjali</a> 3,314 m</li><li><a href="/mountain-map/p/GE-osm2099871567/">Khojali Mountain</a> 3,313 m</li><li><a href="/mountain-map/p/GE-osm2103398747/">Sadzele Main</a> 3,307 m</li><li><a href="/mountain-map/p/GE-osm928066808/">Mount Encho</a> 3,304 m</li><li><a href="/mountain-map/p/GE-osm557830270/">Didi Abuli</a> 3,300 m</li><li><a href="/mountain-map/p/GE-osm9341854975/">Mount Shadili</a> 3,300 m</li><li><a href="/mountain-map/p/GE-osm6792504330/">Mt. Didi Borbalo</a> 3,294 m</li><li><a href="/mountain-map/p/GE-osm2839841765/">Samsari</a> 3,285 m</li><li><a href="/mountain-map/p/GE-osm1633660091/">Gnughi</a> 3,284 m</li><li><a href="/mountain-map/p/GE-osm427888470/">Spanish Communist Party peak</a> 3,284 m</li><li><a href="/mountain-map/p/GE-osm4460782844/">Malyy-Hutyy</a> 3,283 m</li><li><a href="/mountain-map/p/GE-osm3427087473/">Atsalari</a> 3,277 m</li><li><a href="/mountain-map/p/GE-osm6792487996/">Giorgi Antsukhelidze Mount</a> 3,276 m</li><li><a href="/mountain-map/p/GE-osm1610896723/">Leshkuri</a> 3,271 m</li><li><a href="/mountain-map/p/GE-osm3448495778/">Utur</a> 3,271 m</li><li><a href="/mountain-map/p/GE-osm5631334631/">Mutsu</a> 3,259 m</li><li><a href="/mountain-map/p/GE-osm1014750796/">Mount Agepsta</a> 3,257 m</li><li><a href="/mountain-map/p/GE-osm6792487553/">Bulanchi-Tsveri</a> 3,256 m</li><li><a href="/mountain-map/p/GE-osm6792489877/">Samkuristsveri</a> 3,256 m</li><li><a href="/mountain-map/p/GE-osm6759144421/">Malaya Kabadyya</a> 3,252 m</li><li><a href="/mountain-map/p/GE-osm3425542051/">Tekraduri</a> 3,248 m</li><li><a href="/mountain-map/p/GE-osm9310182305/">Dolomisi</a> 3,246 m</li><li><a href="/mountain-map/p/GE-osm5906280411/">Bubismta</a> 3,245 m</li><li><a href="/mountain-map/p/GE-osm7836199887/">Skhamoana</a> 3,238 m</li><li><a href="/mountain-map/p/GE-osm4191374015/">Budzgori</a> 3,236 m</li><li><a href="/mountain-map/p/GE-osm652378568/">Chitagvalashi</a> 3,226 m</li><li><a href="/mountain-map/p/GE-osm3448495770/">South Kirari</a> 3,226 m</li><li><a href="/mountain-map/p/GE-osm4191451852/">Lukhunistsveri</a> 3,216 m</li><li><a href="/mountain-map/p/GE-osm936499075/">Mount Germukhi</a> 3,193 m</li><li><a href="/mountain-map/p/GE-osm3439235702/">Airashi</a> 3,190 m</li><li><a href="/mountain-map/p/GE-osm11917324718/">Godorebi</a> 3,188 m</li><li><a href="/mountain-map/p/GE-osm9403364765/">Mount Gormaghala</a> 3,188 m</li><li><a href="/mountain-map/p/GE-osm427888117/">Chyganak</a> 3,178 m</li><li><a href="/mountain-map/p/GE-osm2103398744/">Didi Bidara</a> 3,174 m</li><li><a href="/mountain-map/p/GE-osm1611783524/">Tsikuri</a> 3,174 m</li><li><a href="/mountain-map/p/GE-osm6879388485/">Arkhoti</a> 3,172 m</li><li><a href="/mountain-map/p/GE-osm3429516384/">Didghalishdudi</a> 3,170 m</li><li><a href="/mountain-map/p/GE-osm1625246628/">Samocherkhola</a> 3,170 m</li><li><a href="/mountain-map/p/GE-osm6792503179/">Chokismta-Matura</a> 3,170 m</li><li><a href="/mountain-map/p/GE-osm936487836/">Mount Britatavtsagi</a> 3,157 m</li><li><a href="/mountain-map/p/GE-osm5567372218/">Kvenamta</a> 3,151 m</li><li><a href="/mountain-map/p/GE-osm3425541860/">Guri</a> 3,147 m</li><li><a href="/mountain-map/p/GE-osm14317773785/">Mushuri</a> 3,142 m</li><li><a href="/mountain-map/p/GE-osm3489012462/">Kapyshistra</a> 3,138 m</li><li><a href="/mountain-map/p/GE-osm5455977206/">Patara Borbalo</a> 3,134 m</li><li><a href="/mountain-map/p/GE-osm936475873/">Mount Tsegami</a> 3,120 m</li><li><a href="/mountain-map/p/GE-osm936479917/">Mount Kozori</a> 3,114 m</li><li><a href="/mountain-map/p/GE-osm11509065015/">Shuatskhviri</a> 3,112 m</li><li><a href="/mountain-map/p/GE-osm5402119623/">Khimrik</a> 3,109 m</li><li><a href="/mountain-map/p/GE-osm391240055/">Namshih</a> 3,109 m</li><li><a href="/mountain-map/p/GE-osm3427088764/">Bakh</a> 3,106 m</li><li><a href="/mountain-map/p/GE-osm936403659/">Mount Sakhsa</a> 3,106 m</li><li><a href="/mountain-map/p/GE-osm4833093311/">Khubiara</a> 3,104 m</li><li><a href="/mountain-map/p/GE-osm9349302670/">Sasamtlis-Tsveri</a> 3,101 m</li><li><a href="/mountain-map/p/GE-osm4191374020/">Sheusuri</a> 3,100 m</li><li><a href="/mountain-map/p/GE-osm6792487638/">Zetavi</a> 3,099 m</li><li><a href="/mountain-map/p/GE-osm2984166844/">Kyzyldag</a> 3,099 m</li><li><a href="/mountain-map/p/GE-osm5457708904/">Mariamtsminda</a> 3,094 m</li><li><a href="/mountain-map/p/GE-osm9334659277/">Ermani</a> 3,094 m</li><li><a href="/mountain-map/p/GE-osm13034056103/">Pik Sochi</a> 3,093 m</li><li><a href="/mountain-map/p/GE-osm5454499445/">Makratela</a> 3,092 m</li><li><a href="/mountain-map/p/GE-osm5442042585/">Gvelis Mta</a> 3,089 m</li><li><a href="/mountain-map/p/GE-osm6792504007/">Chicho</a> 3,076 m</li><li><a href="/mountain-map/p/GE-osm12054580799/">Mount Rama</a> 3,065 m</li><li><a href="/mountain-map/p/GE-osm11861737996/">Emlikli</a> 3,054 m</li><li><a href="/mountain-map/p/GE-osm9036357306/">Cheltistavistsveri</a> 3,053 m</li><li><a href="/mountain-map/p/GE-osm7148693684/">Shavimta</a> 3,047 m</li><li><a href="/mountain-map/p/GE-osm3429516350/">Tkvishish-Dudi</a> 3,047 m</li><li><a href="/mountain-map/p/GE-osm5597371954/">Asakidistavistsveri</a> 3,046 m</li><li><a href="/mountain-map/p/GE-osm5631331312/">Tekali</a> 3,043 m</li><li><a href="/mountain-map/p/GE-osm3429523737/">Otepura-Dubi</a> 3,042 m</li><li><a href="/mountain-map/p/GE-osm3425532048/">Rakvali</a> 3,042 m</li><li><a href="/mountain-map/p/GE-osm5571973829/">Didi Andarazani</a> 3,038 m</li><li><a href="/mountain-map/p/GE-osm427961739/">Bakhfandag</a> 3,037 m</li><li><a href="/mountain-map/p/GE-osm3438318298/">Chkhunderi</a> 3,036 m</li><li><a href="/mountain-map/p/GE-osm427976401/">Sokoris-Tsveri</a> 3,030 m</li><li><a href="/mountain-map/p/GE-osm1020630671/">Avadhara</a> 3,021 m</li><li><a href="/mountain-map/p/GE-osm652378583/">Tsashkibuli</a> 3,016 m</li><li><a href="/mountain-map/p/GE-osm5617754076/">Kaukom</a> 3,006 m</li><li><a href="/mountain-map/p/GE-osm2540303758/">Alashtrahu</a> 3,002 m</li><li><a href="/mountain-map/p/GE-osm1625246202/">Tekhurishdudi</a> 3,002 m</li></ul></article>
+  </body>
+</html>

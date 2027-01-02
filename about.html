@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="canonical" href="https://tomb655.github.io/mountain-map/about.html" />
+    <title>About Mountain Map: data, safety and privacy</title>
+    <meta name="description" content="What Mountain Map is, where its peaks, routes and forecasts come from, how to stay safe using it, and how to report a mistake." />
+    <link rel="alternate" hreflang="en" href="about.html" />
+    <link rel="alternate" hreflang="de" href="about.de.html" />
+    <link rel="alternate" hreflang="fr" href="about.fr.html" />
+    <link rel="alternate" hreflang="it" href="about.it.html" />
+    <meta name="theme-color" content="#1d4ed8" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 22'%3E%3Cpath d='M12 1.5 L22.5 20.5 H1.5 Z' fill='%2316a34a' stroke='%23111827' stroke-width='1.4'/%3E%3C/svg%3E" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="About Mountain Map" />
+    <meta property="og:description" content="Where the peaks, routes and forecasts come from, and how to use them safely." />
+    <meta property="og:image" content="og-image.png" />
+    <script>
+      try { const t = localStorage.getItem("mountain-map-theme-v1"); document.documentElement.dataset.theme = t === "dark" || t === "light" ? t : matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"; } catch {}
+    </script>
+    <link rel="stylesheet" href="page.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <a class="brand" href="./"><span aria-hidden="true">⛰ </span>Mountain Map</a>
+        <a class="open" href="./">Open the map</a>
+      </div>
+    </header>
+    <main class="wrap">
+      <nav class="langs" aria-label="Language"><a href="about.html" hreflang="en" lang="en" aria-current="page">English</a> · <a href="about.de.html" hreflang="de" lang="de">Deutsch</a> · <a href="about.fr.html" hreflang="fr" lang="fr">Français</a> · <a href="about.it.html" hreflang="it" lang="it">Italiano</a></nav>
+      <h1>About Mountain Map</h1>
+      <p class="lead">A free map of the high peaks of Europe and beyond: how hard each one is, the usual way up, the gear it needs, when to go and the forecast at the summit.</p>
+
+      <div class="safety" role="note">
+        <h2>Use it to plan, not to navigate</h2>
+        <p>Routes marked <strong>“Estimated”</strong> were worked out automatically from map data. Any route can change: a path that no longer exists, a glacier that has retreated, a bridge that has washed away.</p>
+        <ul>
+          <li>Check a current guidebook, a proper map and the local mountain forecast before you go.</li>
+          <li>Ask hut wardens or local guides about conditions. Snow, ice and rockfall change from week to week.</li>
+          <li>Carry a map and compass, or a device with offline maps and a spare battery. Don't rely on this site on the hill.</li>
+          <li>If a route is beyond your experience, hire a certified mountain guide.</li>
+        </ul>
+        <p>The summit forecast is a computer model for the summit's height, not an official mountain forecast.</p>
+      </div>
+
+      <h2>How to use it</h2>
+      <ul>
+        <li>Pick a country on the world map, or search for a peak by name.</li>
+        <li>Use <strong>Filters</strong> to find peaks for your day: difficulty, height, time, climb, distance, month, the gear you'll carry, and a good summit forecast today, tomorrow or at the weekend.</li>
+        <li>Open a peak for its route, gear, hazards and forecast. <strong>Print route card</strong> gives you a one-page summary, and <strong>Download GPX</strong> puts the summit (and the route, where there is one) on a GPS watch or map app.</li>
+        <li>Tick peaks you've climbed, and see your totals in <strong>Your climbs</strong>. Add peaks to a <strong>trip</strong> to see them together and share them as one link.</li>
+        <li>The buttons and labels can be shown in German, French or Italian (choose under the list of countries). Those translations are automatic; peak names and routes stay in English.</li>
+        <li>Countries and map areas you've opened keep working with no signal, and <strong>Save for offline</strong> on a trip fetches the map around its routes in advance. On a phone, add the site to your home screen.</li>
+      </ul>
+
+      <h2>Keyboard shortcuts</h2>
+      <ul>
+        <li><kbd>/</kbd> search, <kbd>L</kbd> the list of peaks, <kbd>F</kbd> filters, <kbd>P</kbd> back to the open peak, <kbd>D</kbd> dark mode on or off, <kbd>M</kbd> measure a distance.</li>
+        <li><kbd>←</kbd> and <kbd>→</kbd> step through the peaks while one is open; <kbd>Esc</kbd> closes it.</li>
+        <li>On the map, the arrow keys pan, <kbd>+</kbd> and <kbd>−</kbd> zoom, and <kbd>Enter</kbd> goes to the peak nearest the centre in the list.</li>
+        <li>Right-click the map (or press and hold on a phone) to see the height at that spot.</li>
+      </ul>
+
+      <h2>Where the information comes from</h2>
+      <dl>
+        <dt>Peaks</dt>
+        <dd><a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors (ODbL). UK and Irish hills come from the <a href="https://www.hills-database.co.uk">Database of British and Irish Hills</a> (CC BY 4.0). Each country's rule for which peaks are included is shown in its list.</dd>
+        <dt>Prominence and estimates</dt>
+        <dd><a href="https://registry.opendata.aws/copernicus-dem/">Copernicus DEM</a> elevation data (© DLR, Airbus; EU/ESA). Estimated routes are the shortest mapped path from a road, car park or lift, out and back.</dd>
+        <dt>Grades</dt>
+        <dd>Route grades listed on <a href="https://www.camptocamp.org">Camptocamp</a> (CC BY-SA) help set difficulty where they exist.</dd>
+        <dt>Routes and gear</dt>
+        <dd>Written from the sources above. Fields we weren't sure about are left empty rather than guessed.</dd>
+        <dt>Map</dt>
+        <dd><a href="https://opentopomap.org">OpenTopoMap</a> (CC BY-SA), with borders from <a href="https://www.naturalearthdata.com">Natural Earth</a>. Satellite view: <a href="https://s2maps.eu">Sentinel-2 cloudless</a> by EOX (contains modified Copernicus Sentinel data, CC BY-NC-SA 4.0).</dd>
+        <dt>Forecast</dt>
+        <dd><a href="https://open-meteo.com">Open-Meteo</a> (CC BY 4.0).</dd>
+      </dl>
+
+      <h2>Found a mistake?</h2>
+      <p>Open the peak and choose <strong>Report a problem</strong>. It opens a short form on GitHub with the peak already filled in (you'll need a free GitHub account). You can also <a href="https://github.com/tomb655/mountain-map/issues/new/choose">open a report directly</a>.</p>
+
+      <h2>Privacy</h2>
+      <p>No accounts, no cookies, no ads and no tracking. Your filters, climbed peaks and trip are saved only in your own browser; export your climbed list from Filters to back it up. To show a forecast, the browser asks Open-Meteo for the weather at that summit's coordinates; the weather filter asks for rough positions (about 20 km squares) of the peaks in the country you're viewing. Map tiles come from OpenTopoMap, and satellite tiles from EOX.</p>
+
+      <h2>The code</h2>
+      <p>Mountain Map is open source: <a href="https://github.com/tomb655/mountain-map">github.com/tomb655/mountain-map</a>.</p>
+    </main>
+    <footer>
+      <div class="wrap"><a href="./">Back to the map</a></div>
+    </footer>
+  </body>
+</html>

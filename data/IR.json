@@ -1,0 +1,4920 @@
+[
+  {
+    "id": "IR-osm25944923",
+    "name": "Damavand",
+    "heightM": 5609,
+    "heightFt": 18402,
+    "prominenceM": 4667,
+    "lat": 35.954365,
+    "lon": 52.1103419,
+    "region": "Alborz (Damavand)",
+    "difficulty": "challenging",
+    "difficultyReason": "Non-technical trek (T3) on the south route, but to 5,609 m; sulphur fumes near the summit.",
+    "summary": "Damavand is a dormant volcano and the highest peak in Iran, and the highest volcano in Asia.",
+    "normalRoute": {
+      "start": "Polour, then by vehicle to Goosfand Sara (3,000 m)",
+      "parking": "Goosfand Sara",
+      "distanceKm": 13,
+      "ascentM": 2590,
+      "typicalHours": "2-3 days",
+      "description": "The south route climbs from Goosfand Sara to the Bargah-e Sevom hut (4,200 m), then up a long ridge of scree and snow past the frozen waterfall to the sulphurous summit crater."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high peaks from November to May"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Summer, June to September. Winter ascents are serious.",
+    "hazards": [
+      "Altitude sickness",
+      "Sulphur fumes at the summit",
+      "Cold winds"
+    ],
+    "nearestTown": "Polour",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mount_Damavand",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/25944923",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Routes on Camptocamp (3)",
+        "url": "https://www.camptocamp.org/waypoints/38494",
+        "kind": "guidebook"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [35.90161, 52.10959, 3023],
+        [35.90252, 52.10924, 3046],
+        [35.90338, 52.10928, 3064],
+        [35.90381, 52.10958, 3064],
+        [35.9039, 52.1101, 3059],
+        [35.90506, 52.11097, 3089],
+        [35.90608, 52.11265, 3128],
+        [35.90704, 52.11294, 3176],
+        [35.90739, 52.11338, 3179],
+        [35.90794, 52.11352, 3195],
+        [35.90823, 52.11411, 3202],
+        [35.90879, 52.11439, 3227],
+        [35.90918, 52.1152, 3249],
+        [35.9091, 52.11552, 3250],
+        [35.90927, 52.11578, 3264],
+        [35.90933, 52.11659, 3290],
+        [35.90968, 52.11682, 3313],
+        [35.90987, 52.11742, 3337],
+        [35.9112, 52.11726, 3396],
+        [35.91245, 52.11774, 3462],
+        [35.91355, 52.11728, 3500],
+        [35.91596, 52.11743, 3598],
+        [35.91709, 52.11731, 3627],
+        [35.91766, 52.11706, 3644],
+        [35.91948, 52.11703, 3711],
+        [35.9202, 52.1172, 3741],
+        [35.9204, 52.11744, 3755],
+        [35.92129, 52.1176, 3797],
+        [35.92266, 52.11767, 3849],
+        [35.92314, 52.11785, 3871],
+        [35.92418, 52.11767, 3913],
+        [35.92591, 52.11814, 4011],
+        [35.92769, 52.11758, 4117],
+        [35.92816, 52.11706, 4151],
+        [35.92935, 52.11657, 4213],
+        [35.92981, 52.1162, 4235],
+        [35.93069, 52.11593, 4270],
+        [35.93133, 52.1152, 4284],
+        [35.93215, 52.11531, 4335],
+        [35.93286, 52.11494, 4360],
+        [35.93357, 52.11496, 4406],
+        [35.93393, 52.11476, 4424],
+        [35.93412, 52.11489, 4436],
+        [35.93474, 52.11465, 4459],
+        [35.9353, 52.11489, 4489],
+        [35.93574, 52.11482, 4505],
+        [35.93708, 52.11538, 4587],
+        [35.93738, 52.11518, 4590],
+        [35.93842, 52.11553, 4644],
+        [35.93847, 52.11541, 4646],
+        [35.94024, 52.11539, 4739],
+        [35.94056, 52.11571, 4760],
+        [35.94154, 52.11547, 4828],
+        [35.94203, 52.11503, 4863],
+        [35.94295, 52.11492, 4921],
+        [35.94328, 52.11457, 4942],
+        [35.94427, 52.11446, 5005],
+        [35.94504, 52.11408, 5052],
+        [35.94697, 52.11355, 5186],
+        [35.94851, 52.11244, 5303],
+        [35.94983, 52.11242, 5380],
+        [35.95028, 52.1128, 5407],
+        [35.95113, 52.11268, 5454],
+        [35.95123, 52.11231, 5461],
+        [35.95149, 52.11215, 5473],
+        [35.95203, 52.11212, 5497],
+        [35.95309, 52.11148, 5545],
+        [35.95333, 52.11163, 5551],
+        [35.95395, 52.11057, 5587],
+        [35.95412, 52.11069, 5586],
+        [35.95437, 52.11034, 5609]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from STGIS89, near آب اسک, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/981012-Damavand-South-IMG_9861-2.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/981012-Damavand-South-IMG_9861-2.jpg/500px-981012-Damavand-South-IMG_9861-2.jpg",
+      "author": "Safa.daneshvar",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:981012-Damavand-South-IMG_9861-2.jpg"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "IR-osm692947979",
+    "name": "Alam-Kouh",
+    "heightM": 4826,
+    "heightFt": 15833,
+    "prominenceM": 1849,
+    "lat": 36.3752238,
+    "lon": 50.9610108,
+    "region": "Alborz (Alam-Kuh and Takht-e Soleyman)",
+    "difficulty": "technical",
+    "difficultyReason": "Walkers take the south ridge (T4); the famous north face is a major alpine rock climb.",
+    "summary": "Alam-Kuh is the second-highest peak in Iran, in the Takht-e Soleyman massif of the central Alborz.",
+    "normalRoute": {
+      "start": "Rudbarak, via the Sarchal hut",
+      "parking": "Vandarbon (above Rudbarak)",
+      "distanceKm": 37,
+      "ascentM": 2900,
+      "typicalHours": "2-3 days",
+      "description": "From Vandarbon walk up to the Sarchal hut (3,900 m), then climb the south-west ridge over scree to the summit. The 800 m granite north face is one of Asia's classic big walls."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high peaks from November to May"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Summer.",
+    "hazards": [
+      "Glaciers on the north side",
+      "Loose scree",
+      "Altitude"
+    ],
+    "nearestTown": "Rudbarak",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alam-Kuh",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/692947979",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Routes on Camptocamp (1)",
+        "url": "https://www.camptocamp.org/waypoints/107093",
+        "kind": "guidebook"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [36.42665, 51.03791, 2214],
+        [36.42516, 51.03739, 2237],
+        [36.42473, 51.03694, 2246],
+        [36.42378, 51.03708, 2255],
+        [36.42356, 51.03662, 2274],
+        [36.42305, 51.03626, 2289],
+        [36.42256, 51.03658, 2287],
+        [36.42167, 51.03679, 2297],
+        [36.41982, 51.03698, 2328],
+        [36.41971, 51.0374, 2324],
+        [36.41942, 51.0376, 2330],
+        [36.41901, 51.03741, 2343],
+        [36.41894, 51.03702, 2353],
+        [36.41881, 51.03703, 2357],
+        [36.41838, 51.03731, 2362],
+        [36.41815, 51.03773, 2360],
+        [36.41734, 51.03805, 2378],
+        [36.41695, 51.03854, 2383],
+        [36.41663, 51.03922, 2394],
+        [36.41628, 51.04101, 2402],
+        [36.4154, 51.04311, 2423],
+        [36.41552, 51.04347, 2430],
+        [36.41528, 51.04453, 2446],
+        [36.41404, 51.04587, 2463],
+        [36.4137, 51.04579, 2460],
+        [36.41344, 51.04617, 2468],
+        [36.41272, 51.0465, 2483],
+        [36.41276, 51.04676, 2486],
+        [36.41309, 51.04699, 2490],
+        [36.41247, 51.04702, 2491],
+        [36.41218, 51.04742, 2504],
+        [36.41188, 51.04749, 2508],
+        [36.4111, 51.04712, 2509],
+        [36.41022, 51.04759, 2530],
+        [36.40873, 51.04738, 2541],
+        [36.40644, 51.04569, 2574],
+        [36.4061, 51.04503, 2580],
+        [36.40595, 51.04425, 2598],
+        [36.40541, 51.04364, 2608],
+        [36.4045, 51.04317, 2623],
+        [36.40311, 51.04348, 2628],
+        [36.40219, 51.04327, 2637],
+        [36.40129, 51.04338, 2646],
+        [36.40046, 51.0432, 2657],
+        [36.39941, 51.04263, 2667],
+        [36.39873, 51.04265, 2674],
+        [36.39797, 51.04225, 2684],
+        [36.39725, 51.04216, 2688],
+        [36.39618, 51.04161, 2700],
+        [36.3955, 51.04069, 2714],
+        [36.39497, 51.03952, 2733],
+        [36.39426, 51.03973, 2732],
+        [36.39372, 51.03871, 2750],
+        [36.39335, 51.03751, 2760],
+        [36.39189, 51.03602, 2784],
+        [36.39109, 51.03421, 2802],
+        [36.38932, 51.03314, 2813],
+        [36.38906, 51.03261, 2817],
+        [36.38844, 51.03223, 2825],
+        [36.3882, 51.03185, 2830],
+        [36.38737, 51.03149, 2841],
+        [36.38726, 51.03183, 2847],
+        [36.38743, 51.03216, 2848],
+        [36.3873, 51.03219, 2851],
+        [36.3867, 51.03155, 2855],
+        [36.38658, 51.03175, 2860],
+        [36.38675, 51.03216, 2863],
+        [36.38632, 51.03219, 2873],
+        [36.38606, 51.03163, 2869],
+        [36.38548, 51.03124, 2871],
+        [36.38411, 51.03115, 2898],
+        [36.38361, 51.03076, 2901],
+        [36.38337, 51.0303, 2899],
+        [36.38246, 51.03009, 2921],
+        [36.38188, 51.02943, 2927],
+        [36.37914, 51.02806, 2964],
+        [36.37858, 51.02754, 2968],
+        [36.37934, 51.02916, 2994],
+        [36.37569, 51.02695, 3053],
+        [36.3734, 51.02418, 3070],
+        [36.37247, 51.0234, 3073],
+        [36.37217, 51.02236, 3058],
+        [36.37171, 51.02161, 3057],
+        [36.37131, 51.02161, 3061],
+        [36.37076, 51.02096, 3062],
+        [36.37076, 51.02073, 3063],
+        [36.37153, 51.0206, 3064],
+        [36.3716, 51.02037, 3069],
+        [36.37006, 51.01944, 3083],
+        [36.3714, 51.01901, 3101],
+        [36.37295, 51.01881, 3117],
+        [36.3725, 51.01807, 3140],
+        [36.37185, 51.01756, 3149],
+        [36.37122, 51.01651, 3183],
+        [36.37043, 51.01652, 3168],
+        [36.36975, 51.01626, 3173],
+        [36.3692, 51.01541, 3191],
+        [36.36858, 51.01504, 3196],
+        [36.36686, 51.01506, 3207],
+        [36.36603, 51.01545, 3210],
+        [36.36569, 51.01582, 3211],
+        [36.36481, 51.01487, 3228],
+        [36.36423, 51.01394, 3231],
+        [36.36389, 51.01274, 3236],
+        [36.36279, 51.01184, 3235],
+        [36.3624, 51.01127, 3248],
+        [36.36157, 51.01069, 3258],
+        [36.36087, 51.01062, 3253],
+        [36.35938, 51.00986, 3263],
+        [36.35891, 51.0092, 3273],
+        [36.35854, 51.00899, 3271],
+        [36.35699, 51.00848, 3265],
+        [36.35684, 51.00789, 3279],
+        [36.35667, 51.00793, 3275],
+        [36.35663, 51.00767, 3282],
+        [36.35646, 51.00774, 3278],
+        [36.35642, 51.00745, 3287],
+        [36.35629, 51.00758, 3281],
+        [36.35502, 51.00495, 3376],
+        [36.3551, 51.00437, 3403],
+        [36.35493, 51.0036, 3424],
+        [36.35511, 51.00206, 3475],
+        [36.35498, 51.00104, 3501],
+        [36.35475, 51.0005, 3510],
+        [36.35486, 51.00047, 3518],
+        [36.35416, 50.9996, 3520],
+        [36.35406, 50.9989, 3550],
+        [36.35385, 50.99833, 3558],
+        [36.35357, 50.99809, 3553],
+        [36.35306, 50.99651, 3598],
+        [36.35262, 50.99578, 3608],
+        [36.35186, 50.99538, 3594],
+        [36.35149, 50.99485, 3603],
+        [36.35146, 50.9947, 3608],
+        [36.35169, 50.99469, 3614],
+        [36.35158, 50.99421, 3625],
+        [36.35187, 50.99426, 3631],
+        [36.35191, 50.99408, 3637],
+        [36.35181, 50.99358, 3647],
+        [36.35148, 50.99301, 3650],
+        [36.35162, 50.9919, 3679],
+        [36.3513, 50.99094, 3697],
+        [36.35164, 50.98968, 3727],
+        [36.35193, 50.98967, 3734],
+        [36.35233, 50.98882, 3751],
+        [36.35229, 50.98761, 3759],
+        [36.35273, 50.98632, 3776],
+        [36.35295, 50.98487, 3783],
+        [36.35344, 50.98364, 3807],
+        [36.35399, 50.98293, 3831],
+        [36.35466, 50.9816, 3865],
+        [36.35505, 50.97999, 3904],
+        [36.35557, 50.97907, 3935],
+        [36.35552, 50.97796, 3961],
+        [36.35566, 50.97756, 3971],
+        [36.35621, 50.97688, 3993],
+        [36.35652, 50.97673, 4011],
+        [36.35676, 50.97617, 4024],
+        [36.35699, 50.9762, 4035],
+        [36.35737, 50.97519, 4053],
+        [36.35808, 50.9741, 4077],
+        [36.35897, 50.97313, 4113],
+        [36.35942, 50.97205, 4143],
+        [36.35962, 50.97094, 4166],
+        [36.36, 50.97014, 4186],
+        [36.36036, 50.96985, 4198],
+        [36.36033, 50.96901, 4204],
+        [36.36133, 50.96603, 4253],
+        [36.36229, 50.96465, 4307],
+        [36.3628, 50.96473, 4345],
+        [36.36308, 50.96449, 4364],
+        [36.36314, 50.96463, 4369],
+        [36.3633, 50.9641, 4375],
+        [36.36381, 50.96413, 4410],
+        [36.36397, 50.96356, 4407],
+        [36.36406, 50.96343, 4406],
+        [36.36412, 50.96357, 4413],
+        [36.36456, 50.96267, 4400],
+        [36.36516, 50.96223, 4398],
+        [36.36584, 50.96224, 4400],
+        [36.3687, 50.96389, 4444],
+        [36.36893, 50.96384, 4441],
+        [36.37013, 50.96446, 4501],
+        [36.37159, 50.96439, 4567],
+        [36.37233, 50.96396, 4600],
+        [36.37266, 50.96336, 4605],
+        [36.37349, 50.96349, 4674],
+        [36.37391, 50.96324, 4699],
+        [36.37458, 50.96325, 4738],
+        [36.37499, 50.96357, 4685],
+        [36.37573, 50.96243, 4645],
+        [36.37588, 50.96157, 4658],
+        [36.37522, 50.96101, 4826]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from جاده ونداربن, near دلیر, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/AlamKooh.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/AlamKooh.jpg/500px-AlamKooh.jpg",
+      "author": "The original uploader was Siamax at English Wikipedia.",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:AlamKooh.jpg"
+    },
+    "gearNeeded": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "IR-osm3278082076",
+    "name": "Sabalan",
+    "heightM": 4811,
+    "heightFt": 15784,
+    "prominenceM": 3283,
+    "lat": 38.2671583,
+    "lon": 47.8369321,
+    "region": "Sabalan and the north-west",
+    "difficulty": "challenging",
+    "difficultyReason": "Trek (T3) on scree to the crater lake summit of an extinct volcano.",
+    "summary": "Sabalan is an extinct volcano in north-west Iran, with a frozen crater lake at its summit.",
+    "normalRoute": {
+      "start": "Shabil or Alvares, via the Sabalan hut (4,000 m)",
+      "parking": "Shabil hot springs",
+      "distanceKm": 7.5,
+      "ascentM": 1150,
+      "typicalHours": "2 days",
+      "description": "From the road end above Shabil walk to the mountaineering hut at about 4,000 m, then climb scree slopes to the summit and its crater lake."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high peaks from November to May"
+      ]
+    },
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Summer.",
+    "hazards": [
+      "Altitude",
+      "Cold winds",
+      "Snow into July"
+    ],
+    "nearestTown": "Meshgin Shahr",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sabalan",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/3278082076",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Routes on Camptocamp (1)",
+        "url": "https://www.camptocamp.org/waypoints/106741",
+        "kind": "guidebook"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [38.28292, 47.86086, 3666],
+        [38.28287, 47.86096, 3666],
+        [38.28233, 47.86058, 3685],
+        [38.28161, 47.86083, 3689],
+        [38.28101, 47.86031, 3698],
+        [38.28058, 47.86032, 3708],
+        [38.28004, 47.85995, 3725],
+        [38.27844, 47.86038, 3802],
+        [38.27789, 47.86013, 3835],
+        [38.27752, 47.86039, 3853],
+        [38.27672, 47.86016, 3899],
+        [38.27611, 47.85959, 3946],
+        [38.27596, 47.85926, 3968],
+        [38.27607, 47.859, 3975],
+        [38.27575, 47.85846, 4014],
+        [38.27544, 47.85822, 4041],
+        [38.27515, 47.85825, 4051],
+        [38.27456, 47.85776, 4096],
+        [38.27459, 47.8567, 4127],
+        [38.27388, 47.85593, 4167],
+        [38.27372, 47.85524, 4183],
+        [38.27334, 47.85501, 4200],
+        [38.27316, 47.85466, 4211],
+        [38.27272, 47.8548, 4231],
+        [38.27272, 47.8544, 4235],
+        [38.27243, 47.85412, 4250],
+        [38.27188, 47.85405, 4278],
+        [38.27123, 47.85272, 4319],
+        [38.27121, 47.85228, 4318],
+        [38.27092, 47.85171, 4333],
+        [38.27, 47.851, 4383],
+        [38.2694, 47.85012, 4423],
+        [38.26945, 47.84984, 4421],
+        [38.26904, 47.84952, 4448],
+        [38.26892, 47.84892, 4456],
+        [38.26846, 47.84839, 4483],
+        [38.26808, 47.84761, 4511],
+        [38.26744, 47.8471, 4536],
+        [38.26722, 47.84661, 4552],
+        [38.26694, 47.84515, 4614],
+        [38.26637, 47.84441, 4646],
+        [38.26625, 47.84392, 4671],
+        [38.26645, 47.84348, 4700],
+        [38.26628, 47.84268, 4729],
+        [38.26672, 47.84179, 4735],
+        [38.26669, 47.84019, 4747],
+        [38.26696, 47.8393, 4758],
+        [38.26692, 47.83882, 4764],
+        [38.26703, 47.83852, 4768],
+        [38.26782, 47.83793, 4773],
+        [38.2678, 47.83759, 4775],
+        [38.26716, 47.83693, 4811]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from مسیر پناهگاه شرقی سبلان, near قوتورسوی, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Sab_dalj1.JPG",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Sab_dalj1.JPG/500px-Sab_dalj1.JPG",
+      "author": "No machine-readable author provided. CrniBombarder!!! assumed (based on copyright claims).",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Sab_dalj1.JPG"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "IR-osm6673877715",
+    "name": "Takht-e Soleiman",
+    "heightM": 4665,
+    "heightFt": 15305,
+    "prominenceM": 318,
+    "lat": 36.3906498,
+    "lon": 50.9592302,
+    "region": "Alborz (Alam-Kuh and Takht-e Soleyman)",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "Takht-e Soleiman is a 4,665 m peak in the Alborz (Alam-Kuh and Takht-e Soleyman), with about 318 m of prominence.",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+    },
+    "gear": {
+      "summer": [
+        "Mountaineering boots that take crampons, crampons and an ice axe",
+        "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a certified mountain guide)",
+        "Helmet",
+        "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
+        "Glacier glasses and high-factor sun cream",
+        "Map, altimeter or GPS, head torch; hut reservation"
+      ],
+      "winter": [
+        "Ski-mountaineering or winter alpinism only: full avalanche kit (transceiver, shovel, probe) and training",
+        "Check the avalanche bulletin; most huts are closed or have only a winter room outside summer"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Pathless, possibly loose or exposed ground",
+      "Afternoon thunderstorms in summer: start early",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "درجان",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Takht-e%20Soleiman%20mountain",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/6673877715",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/41343",
+        "kind": "guidebook"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "gearNeeded": [
+      "helmet",
+      "crampons",
+      "rope"
+    ]
+  },
+  {
+    "id": "IR-osm5800665182",
+    "name": "Hezar",
+    "heightM": 4501,
+    "heightFt": 14767,
+    "prominenceM": 2741,
+    "lat": 29.51172,
+    "lon": 57.271083,
+    "region": "Kerman and the south-east",
+    "difficulty": "challenging",
+    "difficultyReason": "The paths on this route have no SAC grade in OpenStreetMap, so the difficulty is uncertain: treat it as demanding.",
+    "summary": "Hezar is a 4,501 m peak in the Kerman and the south-east, with about 2,741 m of prominence. The nearest village to the start of its shortest mapped route is اردیگان.",
+    "normalRoute": {
+      "start": "The road end near اردیگان",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 8.1,
+      "ascentM": 1060,
+      "typicalHours": "3.5-4.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,040 m over 4 km from the road end near اردیگان to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high peaks from November to May"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "اردیگان",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hazaran",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/5800665182",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [29.5029, 57.243, 3458],
+        [29.50307, 57.2431, 3464],
+        [29.50328, 57.24282, 3476],
+        [29.50571, 57.24415, 3537],
+        [29.50658, 57.24442, 3561],
+        [29.5075, 57.24517, 3581],
+        [29.50802, 57.24601, 3590],
+        [29.50831, 57.24748, 3613],
+        [29.50824, 57.2485, 3634],
+        [29.50839, 57.24962, 3670],
+        [29.50818, 57.25046, 3688],
+        [29.50837, 57.25173, 3742],
+        [29.50837, 57.25331, 3793],
+        [29.50811, 57.2545, 3807],
+        [29.50832, 57.2549, 3829],
+        [29.50846, 57.25594, 3867],
+        [29.50847, 57.25717, 3907],
+        [29.50834, 57.25758, 3919],
+        [29.50845, 57.25819, 3953],
+        [29.50834, 57.25905, 3987],
+        [29.5084, 57.26082, 4055],
+        [29.50881, 57.26352, 4176],
+        [29.50839, 57.26511, 4228],
+        [29.5087, 57.26724, 4305],
+        [29.50865, 57.26834, 4331],
+        [29.50869, 57.26854, 4338],
+        [29.50921, 57.26899, 4375],
+        [29.50956, 57.26991, 4391],
+        [29.51049, 57.27126, 4432],
+        [29.51054, 57.27254, 4446],
+        [29.51096, 57.27333, 4450],
+        [29.51096, 57.27388, 4442],
+        [29.51127, 57.27314, 4452],
+        [29.51117, 57.27246, 4463],
+        [29.51161, 57.27181, 4459],
+        [29.51172, 57.27108, 4501]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near اردیگان, out and back",
+    "gearNeeded": []
+  },
+  {
+    "id": "IR-osm6567079306",
+    "name": "Ghobi",
+    "heightM": 4417,
+    "heightFt": 14491,
+    "prominenceM": 322,
+    "lat": 36.4480887,
+    "lon": 50.9419224,
+    "region": "Alborz (Alam-Kuh and Takht-e Soleyman)",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "Ghobi is a 4,417 m peak in the Alborz (Alam-Kuh and Takht-e Soleyman), with about 322 m of prominence.",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+    },
+    "gear": {
+      "summer": [
+        "Mountaineering boots that take crampons, crampons and an ice axe",
+        "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a certified mountain guide)",
+        "Helmet",
+        "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
+        "Glacier glasses and high-factor sun cream",
+        "Map, altimeter or GPS, head torch; hut reservation"
+      ],
+      "winter": [
+        "Ski-mountaineering or winter alpinism only: full avalanche kit (transceiver, shovel, probe) and training",
+        "Check the avalanche bulletin; most huts are closed or have only a winter room outside summer"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Pathless, possibly loose or exposed ground",
+      "Afternoon thunderstorms in summer: start early",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "درجان",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Ghobi%20mountain",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/6567079306",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "gearNeeded": [
+      "helmet",
+      "crampons",
+      "rope"
+    ]
+  },
+  {
+    "id": "IR-osm860876538",
+    "name": "Dena",
+    "heightM": 4413,
+    "heightFt": 14478,
+    "prominenceM": 2604,
+    "lat": 30.9511762,
+    "lon": 51.4359184,
+    "region": "Zagros",
+    "difficulty": "challenging",
+    "difficultyReason": "The paths on this route have no SAC grade in OpenStreetMap, so the difficulty is uncertain: treat it as demanding.",
+    "summary": "Dena is a 4,413 m peak in the Zagros, with about 2,604 m of prominence. The nearest village to the start of its shortest mapped route is خفر.",
+    "normalRoute": {
+      "start": "The road end near خفر",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 14,
+      "ascentM": 1950,
+      "typicalHours": "6-8",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,950 m over 7 km from the road end near خفر to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high peaks from November to May"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "خفر",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dena",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/860876538",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/953207",
+        "kind": "guidebook"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [30.99604, 51.45276, 2464],
+        [30.9958, 51.45318, 2469],
+        [30.99534, 51.45324, 2485],
+        [30.99496, 51.45307, 2502],
+        [30.99511, 51.45277, 2501],
+        [30.99498, 51.45207, 2517],
+        [30.99514, 51.45154, 2513],
+        [30.99472, 51.45072, 2535],
+        [30.99476, 51.45043, 2533],
+        [30.99432, 51.44975, 2561],
+        [30.99434, 51.44932, 2562],
+        [30.99366, 51.44851, 2597],
+        [30.99346, 51.44778, 2610],
+        [30.99356, 51.44748, 2609],
+        [30.9933, 51.44742, 2617],
+        [30.9931, 51.44702, 2624],
+        [30.99311, 51.44679, 2627],
+        [30.99376, 51.44599, 2625],
+        [30.99336, 51.44551, 2634],
+        [30.99265, 51.44518, 2641],
+        [30.99218, 51.44521, 2647],
+        [30.99128, 51.44418, 2642],
+        [30.99082, 51.44383, 2641],
+        [30.99048, 51.4439, 2652],
+        [30.99031, 51.44351, 2649],
+        [30.98903, 51.44258, 2671],
+        [30.98853, 51.44275, 2681],
+        [30.98826, 51.44306, 2695],
+        [30.98798, 51.44304, 2708],
+        [30.98781, 51.44342, 2716],
+        [30.98738, 51.44355, 2741],
+        [30.98728, 51.44381, 2745],
+        [30.98706, 51.44387, 2758],
+        [30.98693, 51.44372, 2764],
+        [30.98662, 51.44398, 2785],
+        [30.98653, 51.44439, 2793],
+        [30.98616, 51.44451, 2809],
+        [30.98517, 51.44426, 2857],
+        [30.98482, 51.44458, 2864],
+        [30.9847, 51.44442, 2874],
+        [30.98446, 51.44459, 2880],
+        [30.98401, 51.44457, 2899],
+        [30.98374, 51.44413, 2926],
+        [30.98338, 51.44389, 2947],
+        [30.98241, 51.44428, 2968],
+        [30.98225, 51.44403, 2983],
+        [30.98182, 51.44394, 2999],
+        [30.98146, 51.44343, 3001],
+        [30.98064, 51.44301, 3008],
+        [30.98061, 51.44275, 3001],
+        [30.97938, 51.44132, 3047],
+        [30.97913, 51.44045, 3076],
+        [30.97723, 51.43939, 3157],
+        [30.97651, 51.43931, 3190],
+        [30.97576, 51.43874, 3229],
+        [30.97528, 51.43869, 3241],
+        [30.97488, 51.43805, 3278],
+        [30.9748, 51.43813, 3278],
+        [30.97414, 51.43772, 3315],
+        [30.97288, 51.43681, 3396],
+        [30.97233, 51.43603, 3448],
+        [30.97223, 51.4354, 3478],
+        [30.97199, 51.43542, 3485],
+        [30.97146, 51.43509, 3518],
+        [30.97062, 51.43519, 3544],
+        [30.9699, 51.43475, 3593],
+        [30.96859, 51.43496, 3646],
+        [30.96812, 51.43462, 3671],
+        [30.967, 51.43422, 3713],
+        [30.96599, 51.43336, 3765],
+        [30.96517, 51.43326, 3791],
+        [30.96484, 51.43291, 3811],
+        [30.96391, 51.43269, 3849],
+        [30.96295, 51.43204, 3912],
+        [30.96232, 51.43189, 3926],
+        [30.96089, 51.43188, 3958],
+        [30.96054, 51.43167, 3981],
+        [30.95955, 51.43184, 4003],
+        [30.9585, 51.43241, 4022],
+        [30.95707, 51.43269, 4075],
+        [30.95646, 51.43308, 4105],
+        [30.95619, 51.43366, 4130],
+        [30.95509, 51.43404, 4183],
+        [30.95477, 51.43473, 4220],
+        [30.95371, 51.43518, 4263],
+        [30.95291, 51.43504, 4285],
+        [30.95237, 51.43536, 4329],
+        [30.9519, 51.43597, 4372],
+        [30.95107, 51.43611, 4386],
+        [30.95118, 51.43592, 4413]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near خفر, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Dena_Mountain-Iran-Mar2012.JPG",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Dena_Mountain-Iran-Mar2012.JPG/500px-Dena_Mountain-Iran-Mar2012.JPG",
+      "author": "Eh kia",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Dena_Mountain-Iran-Mar2012.JPG"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "IR-osm4100767773",
+    "name": "Lalezar",
+    "heightM": 4374,
+    "heightFt": 14350,
+    "prominenceM": 1400,
+    "lat": 29.4030607,
+    "lon": 56.8147142,
+    "region": "Kerman and the south-east",
+    "difficulty": "challenging",
+    "difficultyReason": "The paths on this route have no SAC grade in OpenStreetMap, so the difficulty is uncertain: treat it as demanding.",
+    "summary": "Lalezar is a 4,374 m peak in the Kerman and the south-east, with about 1,400 m of prominence. The nearest village to the start of its shortest mapped route is لاله زار.",
+    "normalRoute": {
+      "start": "جاده سد لاله زار, near لاله زار",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 23,
+      "ascentM": 1420,
+      "typicalHours": "7-9",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,350 m over 11.7 km from جاده سد لاله زار, near لاله زار to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high peaks from November to May"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "لاله زار",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Lalezar%20mountain",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/4100767773",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [29.48708, 56.81013, 3024],
+        [29.48669, 56.80925, 3029],
+        [29.48599, 56.8083, 3034],
+        [29.48409, 56.80719, 3056],
+        [29.48377, 56.80685, 3057],
+        [29.48323, 56.80662, 3056],
+        [29.48247, 56.80684, 3059],
+        [29.48155, 56.80639, 3051],
+        [29.48037, 56.80638, 3044],
+        [29.47989, 56.80617, 3040],
+        [29.47809, 56.80666, 3052],
+        [29.47704, 56.80723, 3061],
+        [29.47645, 56.80781, 3068],
+        [29.47586, 56.80787, 3068],
+        [29.47409, 56.80758, 3073],
+        [29.47228, 56.80834, 3087],
+        [29.4693, 56.80911, 3109],
+        [29.46836, 56.80922, 3116],
+        [29.46793, 56.80894, 3127],
+        [29.46449, 56.80962, 3150],
+        [29.46245, 56.80977, 3158],
+        [29.45895, 56.80903, 3198],
+        [29.45848, 56.80865, 3205],
+        [29.45793, 56.80859, 3184],
+        [29.45768, 56.80806, 3195],
+        [29.45768, 56.80723, 3196],
+        [29.45733, 56.80645, 3199],
+        [29.45587, 56.80518, 3208],
+        [29.45537, 56.80492, 3213],
+        [29.45389, 56.8031, 3242],
+        [29.45345, 56.80305, 3235],
+        [29.45259, 56.80252, 3239],
+        [29.45213, 56.80203, 3241],
+        [29.45115, 56.80138, 3248],
+        [29.45016, 56.80022, 3261],
+        [29.44978, 56.80014, 3262],
+        [29.44905, 56.79941, 3268],
+        [29.44748, 56.79835, 3284],
+        [29.44719, 56.79842, 3285],
+        [29.44683, 56.79917, 3298],
+        [29.44719, 56.8004, 3319],
+        [29.44687, 56.8009, 3326],
+        [29.44577, 56.80108, 3335],
+        [29.4437, 56.80077, 3363],
+        [29.44306, 56.80103, 3362],
+        [29.44228, 56.80232, 3385],
+        [29.44181, 56.80251, 3385],
+        [29.44109, 56.80223, 3393],
+        [29.4402, 56.8014, 3418],
+        [29.43968, 56.8011, 3417],
+        [29.43798, 56.80081, 3438],
+        [29.43699, 56.80088, 3441],
+        [29.43591, 56.80117, 3442],
+        [29.43456, 56.80084, 3465],
+        [29.43403, 56.80096, 3465],
+        [29.43323, 56.80087, 3475],
+        [29.43209, 56.80161, 3489],
+        [29.43143, 56.80264, 3506],
+        [29.43099, 56.80527, 3557],
+        [29.43009, 56.80626, 3562],
+        [29.42955, 56.8066, 3572],
+        [29.42928, 56.80703, 3575],
+        [29.42903, 56.80837, 3595],
+        [29.42874, 56.80892, 3603],
+        [29.42814, 56.80938, 3621],
+        [29.4277, 56.80929, 3628],
+        [29.42702, 56.80876, 3656],
+        [29.42607, 56.80839, 3669],
+        [29.42442, 56.80822, 3691],
+        [29.42365, 56.80929, 3715],
+        [29.42363, 56.81037, 3743],
+        [29.423, 56.81104, 3739],
+        [29.42241, 56.81141, 3758],
+        [29.42025, 56.8119, 3807],
+        [29.41994, 56.81203, 3809],
+        [29.41924, 56.81278, 3832],
+        [29.41709, 56.81343, 3869],
+        [29.41615, 56.81468, 3883],
+        [29.41487, 56.81491, 3906],
+        [29.41274, 56.81646, 3946],
+        [29.41222, 56.81653, 3962],
+        [29.41178, 56.81683, 3973],
+        [29.41069, 56.81678, 4010],
+        [29.4091, 56.81755, 4071],
+        [29.40896, 56.81777, 4075],
+        [29.40808, 56.81793, 4116],
+        [29.40749, 56.81769, 4148],
+        [29.40691, 56.818, 4172],
+        [29.40604, 56.81716, 4219],
+        [29.40534, 56.81683, 4254],
+        [29.40414, 56.81576, 4315],
+        [29.40353, 56.81459, 4343],
+        [29.40306, 56.81471, 4374]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from جاده سد لاله زار, near لاله زار, out and back",
+    "gearNeeded": []
+  },
+  {
+    "id": "IR-osm6744512101",
+    "name": "Kuh Shah",
+    "heightM": 4371,
+    "heightFt": 14341,
+    "prominenceM": 559,
+    "lat": 29.3899801,
+    "lon": 56.7468108,
+    "region": "Kerman and the south-east",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "Kuh Shah is a 4,371 m peak in the Kerman and the south-east, with about 559 m of prominence.",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+    },
+    "gear": {
+      "summer": [
+        "Mountaineering boots that take crampons, crampons and an ice axe",
+        "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a certified mountain guide)",
+        "Helmet",
+        "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
+        "Glacier glasses and high-factor sun cream",
+        "Map, altimeter or GPS, head torch; hut reservation"
+      ],
+      "winter": [
+        "Ski-mountaineering or winter alpinism only: full avalanche kit (transceiver, shovel, probe) and training",
+        "Check the avalanche bulletin; most huts are closed or have only a winter room outside summer"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Pathless, possibly loose or exposed ground",
+      "Afternoon thunderstorms in summer: start early",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "تلخه چار",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Kuh%20Shah%20mountain",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/6744512101",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "gearNeeded": [
+      "helmet",
+      "crampons",
+      "rope"
+    ]
+  },
+  {
+    "id": "IR-osm3337995119",
+    "name": "Kholeno",
+    "heightM": 4369,
+    "heightFt": 14334,
+    "prominenceM": 980,
+    "lat": 36.064701,
+    "lon": 51.5517691,
+    "region": "Alborz (Damavand)",
+    "difficulty": "moderate",
+    "difficultyReason": "The easiest route listed on Camptocamp, \"depuis Laloon\", is graded T2 on the SAC hiking scale: a mountain path.",
+    "summary": "Kholeno is a 4,369 m peak in the Alborz (Damavand), with about 980 m of prominence. The nearest village to the start of its shortest mapped route is لالان.",
+    "normalRoute": {
+      "start": "The road end near لالان",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 17,
+      "ascentM": 1970,
+      "typicalHours": "7-9",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,810 m over 8.7 km from the road end near لالان to the summit. Return the same way. Camptocamp lists 2 routes on this summit; the easiest is \"depuis Laloon\" (T2, 1,800 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high peaks from November to May"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "لالان",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kholeno",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/3337995119",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Routes on Camptocamp (2)",
+        "url": "https://www.camptocamp.org/waypoints/655555",
+        "kind": "guidebook"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [36.00678, 51.58228, 2562],
+        [36.00798, 51.5825, 2576],
+        [36.00871, 51.58244, 2590],
+        [36.01054, 51.58304, 2610],
+        [36.01174, 51.58322, 2650],
+        [36.01296, 51.58369, 2694],
+        [36.01324, 51.58409, 2680],
+        [36.01363, 51.5843, 2680],
+        [36.01449, 51.58436, 2703],
+        [36.01551, 51.58369, 2685],
+        [36.01623, 51.58362, 2681],
+        [36.01659, 51.58319, 2695],
+        [36.01791, 51.58244, 2729],
+        [36.01833, 51.58259, 2748],
+        [36.01848, 51.58283, 2753],
+        [36.01849, 51.58333, 2756],
+        [36.01875, 51.58402, 2767],
+        [36.01964, 51.58361, 2795],
+        [36.01966, 51.58339, 2799],
+        [36.02023, 51.58326, 2808],
+        [36.0206, 51.58372, 2818],
+        [36.02081, 51.58371, 2827],
+        [36.02175, 51.58266, 2857],
+        [36.02227, 51.58104, 2863],
+        [36.02248, 51.57979, 2875],
+        [36.02296, 51.57904, 2896],
+        [36.02297, 51.57834, 2895],
+        [36.02367, 51.57701, 2915],
+        [36.02352, 51.57676, 2917],
+        [36.02365, 51.5767, 2923],
+        [36.02361, 51.57628, 2933],
+        [36.02404, 51.57541, 2936],
+        [36.02551, 51.57501, 2964],
+        [36.02597, 51.5746, 2963],
+        [36.02725, 51.57403, 2986],
+        [36.02784, 51.57331, 2997],
+        [36.0288, 51.5728, 3019],
+        [36.03007, 51.57241, 3060],
+        [36.03048, 51.57246, 3072],
+        [36.03029, 51.57182, 3069],
+        [36.03185, 51.57002, 3105],
+        [36.03262, 51.56957, 3131],
+        [36.03249, 51.56907, 3113],
+        [36.03326, 51.56909, 3149],
+        [36.03502, 51.56795, 3195],
+        [36.03501, 51.56763, 3188],
+        [36.03518, 51.56751, 3191],
+        [36.03671, 51.56683, 3214],
+        [36.03731, 51.56675, 3231],
+        [36.03823, 51.56702, 3263],
+        [36.03944, 51.56768, 3315],
+        [36.04046, 51.56719, 3356],
+        [36.04165, 51.56599, 3417],
+        [36.04198, 51.56591, 3430],
+        [36.04205, 51.56561, 3440],
+        [36.04356, 51.56532, 3516],
+        [36.04444, 51.5648, 3572],
+        [36.04616, 51.56422, 3677],
+        [36.04673, 51.56427, 3709],
+        [36.04695, 51.56446, 3718],
+        [36.04725, 51.56527, 3740],
+        [36.04787, 51.56424, 3779],
+        [36.04817, 51.56495, 3801],
+        [36.04912, 51.56324, 3872],
+        [36.04957, 51.56351, 3901],
+        [36.05001, 51.56456, 3926],
+        [36.05223, 51.5619, 3931],
+        [36.05291, 51.56168, 3940],
+        [36.05344, 51.56183, 3937],
+        [36.05505, 51.56176, 3920],
+        [36.05711, 51.55931, 3953],
+        [36.05839, 51.5591, 3996],
+        [36.05907, 51.55868, 4035],
+        [36.0605, 51.55732, 4123],
+        [36.06084, 51.55737, 4119],
+        [36.06096, 51.557, 4125],
+        [36.0619, 51.55651, 4131],
+        [36.0623, 51.5559, 4157],
+        [36.06257, 51.55575, 4174],
+        [36.06272, 51.55532, 4192],
+        [36.06347, 51.55467, 4251],
+        [36.06355, 51.55436, 4266],
+        [36.06394, 51.55413, 4274],
+        [36.06425, 51.55327, 4306],
+        [36.06428, 51.55227, 4342],
+        [36.0647, 51.55177, 4369]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near لالان, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Kholeno-11998255Master.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Kholeno-11998255Master.jpg/500px-Kholeno-11998255Master.jpg",
+      "author": "Safa.daneshvar",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kholeno-11998255Master.jpg"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "IR-osm3094920558",
+    "name": "Azad Kooh",
+    "heightM": 4366,
+    "heightFt": 14324,
+    "prominenceM": 761,
+    "lat": 36.1692576,
+    "lon": 51.502834,
+    "region": "Alborz (Damavand)",
+    "difficulty": "moderate",
+    "difficultyReason": "Mapped paths graded T2 (mountain hiking) lead to the summit.",
+    "summary": "Azad Kooh is a 4,366 m peak in the Alborz (Damavand), with about 761 m of prominence. The nearest village to the start of its shortest mapped route is کلاک بالا.",
+    "normalRoute": {
+      "start": "The road end near کلاک بالا",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 14,
+      "ascentM": 1810,
+      "typicalHours": "6-7.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,720 m over 7.1 km from the road end near کلاک بالا to the summit. Return the same way. Camptocamp lists 1 route on this summit; the easiest is \"par les vallées de Kelak Bala et Nessen Noor\" (T4, 1,740 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high peaks from November to May"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "کلاک بالا",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Azad_Kooh",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/3094920558",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Routes on Camptocamp (1)",
+        "url": "https://www.camptocamp.org/waypoints/278487",
+        "kind": "guidebook"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [36.19274, 51.55095, 2648],
+        [36.1917, 51.54984, 2648],
+        [36.19142, 51.54855, 2672],
+        [36.19097, 51.54795, 2687],
+        [36.18893, 51.54662, 2689],
+        [36.1883, 51.54486, 2712],
+        [36.18726, 51.54464, 2713],
+        [36.18681, 51.54374, 2743],
+        [36.18498, 51.54417, 2747],
+        [36.18113, 51.54357, 2797],
+        [36.1793, 51.54314, 2833],
+        [36.17885, 51.54245, 2851],
+        [36.17815, 51.5419, 2866],
+        [36.17743, 51.54207, 2873],
+        [36.17659, 51.54181, 2899],
+        [36.17587, 51.53945, 2944],
+        [36.17358, 51.53812, 3002],
+        [36.17192, 51.53649, 3060],
+        [36.17039, 51.53168, 3189],
+        [36.16942, 51.52979, 3243],
+        [36.16762, 51.52859, 3301],
+        [36.16582, 51.52705, 3355],
+        [36.16457, 51.52567, 3404],
+        [36.16346, 51.52293, 3457],
+        [36.16319, 51.51932, 3532],
+        [36.16249, 51.51743, 3578],
+        [36.1618, 51.51452, 3671],
+        [36.1618, 51.5116, 3758],
+        [36.16134, 51.50907, 3816],
+        [36.1623, 51.50931, 3855],
+        [36.16245, 51.50866, 3881],
+        [36.16306, 51.50834, 3918],
+        [36.16309, 51.5081, 3928],
+        [36.16361, 51.50794, 3957],
+        [36.16355, 51.50772, 3960],
+        [36.16388, 51.50779, 3970],
+        [36.16382, 51.50749, 3979],
+        [36.16404, 51.50752, 3983],
+        [36.16401, 51.50722, 3995],
+        [36.16416, 51.50726, 3998],
+        [36.16443, 51.50661, 4038],
+        [36.16479, 51.50629, 4068],
+        [36.16486, 51.50573, 4095],
+        [36.16561, 51.50448, 4170],
+        [36.16617, 51.50437, 4196],
+        [36.1663, 51.5039, 4212],
+        [36.16675, 51.5035, 4239],
+        [36.1678, 51.50307, 4309],
+        [36.16822, 51.50312, 4326],
+        [36.16828, 51.50291, 4329],
+        [36.16862, 51.50278, 4336],
+        [36.16926, 51.50283, 4366]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near کلاک بالا, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/AzadKuh.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/AzadKuh.jpg/500px-AzadKuh.jpg",
+      "author": "Hoomanbahreini",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:AzadKuh.jpg"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "IR-osm6747011157",
+    "name": "Kale Qodveis",
+    "heightM": 4301,
+    "heightFt": 14111,
+    "prominenceM": 406,
+    "lat": 31.0525751,
+    "lon": 51.3471288,
+    "region": "Zagros",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "Kale Qodveis is a 4,301 m peak in the Zagros, with about 406 m of prominence.",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+    },
+    "gear": {
+      "summer": [
+        "Mountaineering boots that take crampons, crampons and an ice axe",
+        "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a certified mountain guide)",
+        "Helmet",
+        "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
+        "Glacier glasses and high-factor sun cream",
+        "Map, altimeter or GPS, head torch; hut reservation"
+      ],
+      "winter": [
+        "Ski-mountaineering or winter alpinism only: full avalanche kit (transceiver, shovel, probe) and training",
+        "Check the avalanche bulletin; most huts are closed or have only a winter room outside summer"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Pathless, possibly loose or exposed ground",
+      "Afternoon thunderstorms in summer: start early",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "خونگاه",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Kale%20Qodveis%20mountain",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/6747011157",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "gearNeeded": [
+      "helmet",
+      "crampons",
+      "rope"
+    ]
+  },
+  {
+    "id": "IR-osm5226427634",
+    "name": "West Do Khaharan",
+    "heightM": 4299,
+    "heightFt": 14104,
+    "prominenceM": 683,
+    "lat": 36.0337389,
+    "lon": 51.920733,
+    "region": "Alborz (Damavand)",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "West Do Khaharan is a 4,299 m peak in the Alborz (Damavand), with about 683 m of prominence.",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+    },
+    "gear": {
+      "summer": [
+        "Mountaineering boots that take crampons, crampons and an ice axe",
+        "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a certified mountain guide)",
+        "Helmet",
+        "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
+        "Glacier glasses and high-factor sun cream",
+        "Map, altimeter or GPS, head torch; hut reservation"
+      ],
+      "winter": [
+        "Ski-mountaineering or winter alpinism only: full avalanche kit (transceiver, shovel, probe) and training",
+        "Check the avalanche bulletin; most huts are closed or have only a winter room outside summer"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Pathless, possibly loose or exposed ground",
+      "Afternoon thunderstorms in summer: start early",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "هتر",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=West%20Do%20Khaharan%20mountain",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/5226427634",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "gearNeeded": [
+      "helmet",
+      "crampons",
+      "rope"
+    ]
+  },
+  {
+    "id": "IR-osm6859884622",
+    "name": "Abidar",
+    "heightM": 4286,
+    "heightFt": 14062,
+    "prominenceM": 510,
+    "lat": 36.3769569,
+    "lon": 51.0655139,
+    "region": "Alborz (Alam-Kuh and Takht-e Soleyman)",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "Abidar is a 4,286 m peak in the Alborz (Alam-Kuh and Takht-e Soleyman), with about 510 m of prominence.",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+    },
+    "gear": {
+      "summer": [
+        "Mountaineering boots that take crampons, crampons and an ice axe",
+        "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a certified mountain guide)",
+        "Helmet",
+        "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
+        "Glacier glasses and high-factor sun cream",
+        "Map, altimeter or GPS, head torch; hut reservation"
+      ],
+      "winter": [
+        "Ski-mountaineering or winter alpinism only: full avalanche kit (transceiver, shovel, probe) and training",
+        "Check the avalanche bulletin; most huts are closed or have only a winter room outside summer"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Pathless, possibly loose or exposed ground",
+      "Afternoon thunderstorms in summer: start early",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "دلیر",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Abidar%20mountain",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/6859884622",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "gearNeeded": [
+      "helmet",
+      "crampons",
+      "rope"
+    ]
+  },
+  {
+    "id": "IR-osm6818009396",
+    "name": "Pazane Pir",
+    "heightM": 4262,
+    "heightFt": 13983,
+    "prominenceM": 1054,
+    "lat": 30.7886563,
+    "lon": 51.6492356,
+    "region": "Zagros",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "Pazane Pir is a 4,262 m peak in the Zagros, with about 1,054 m of prominence.",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+    },
+    "gear": {
+      "summer": [
+        "Mountaineering boots that take crampons, crampons and an ice axe",
+        "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a certified mountain guide)",
+        "Helmet",
+        "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
+        "Glacier glasses and high-factor sun cream",
+        "Map, altimeter or GPS, head torch; hut reservation"
+      ],
+      "winter": [
+        "Ski-mountaineering or winter alpinism only: full avalanche kit (transceiver, shovel, probe) and training",
+        "Check the avalanche bulletin; most huts are closed or have only a winter room outside summer"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Pathless, possibly loose or exposed ground",
+      "Afternoon thunderstorms in summer: start early",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "نقل",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Pazane%20Pir%20mountain",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/6818009396",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "gearNeeded": [
+      "helmet",
+      "crampons",
+      "rope"
+    ]
+  },
+  {
+    "id": "IR-osm8264682754",
+    "name": "Nazer Borozg",
+    "heightM": 4258,
+    "heightFt": 13970,
+    "prominenceM": 531,
+    "lat": 36.0870267,
+    "lon": 51.9515741,
+    "region": "Alborz (Damavand)",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "Nazer Borozg is a 4,258 m peak in the Alborz (Damavand), with about 531 m of prominence.",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+    },
+    "gear": {
+      "summer": [
+        "Mountaineering boots that take crampons, crampons and an ice axe",
+        "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a certified mountain guide)",
+        "Helmet",
+        "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
+        "Glacier glasses and high-factor sun cream",
+        "Map, altimeter or GPS, head torch; hut reservation"
+      ],
+      "winter": [
+        "Ski-mountaineering or winter alpinism only: full avalanche kit (transceiver, shovel, probe) and training",
+        "Check the avalanche bulletin; most huts are closed or have only a winter room outside summer"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Pathless, possibly loose or exposed ground",
+      "Afternoon thunderstorms in summer: start early",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "هتر",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Nazer%20Borozg%20mountain",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/8264682754",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "gearNeeded": [
+      "helmet",
+      "crampons",
+      "rope"
+    ]
+  },
+  {
+    "id": "IR-osm3094919874",
+    "name": "Kaman Kuh",
+    "heightM": 4233,
+    "heightFt": 13888,
+    "prominenceM": 554,
+    "lat": 36.1297158,
+    "lon": 51.4702819,
+    "region": "Alborz (Damavand)",
+    "difficulty": "challenging",
+    "difficultyReason": "The paths on this route have no SAC grade in OpenStreetMap, so the difficulty is uncertain: treat it as demanding.",
+    "summary": "Kaman Kuh is a 4,233 m peak in the Alborz (Damavand), with about 554 m of prominence. The nearest village to the start of its shortest mapped route is کلاک بالا.",
+    "normalRoute": {
+      "start": "The road end near کلاک بالا",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 25,
+      "ascentM": 2750,
+      "typicalHours": "9.5-12.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,590 m over 12.5 km from the road end near کلاک بالا to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high peaks from November to May"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "کلاک بالا",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Kaman%20Kuh%20mountain",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/3094919874",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [36.19274, 51.55095, 2648],
+        [36.1917, 51.54984, 2648],
+        [36.19142, 51.54855, 2672],
+        [36.19097, 51.54795, 2687],
+        [36.18893, 51.54662, 2689],
+        [36.1883, 51.54486, 2712],
+        [36.18726, 51.54464, 2713],
+        [36.18681, 51.54374, 2743],
+        [36.18498, 51.54417, 2747],
+        [36.18113, 51.54357, 2797],
+        [36.1793, 51.54314, 2833],
+        [36.17885, 51.54245, 2851],
+        [36.17815, 51.5419, 2866],
+        [36.17743, 51.54207, 2873],
+        [36.17659, 51.54181, 2899],
+        [36.17587, 51.53945, 2944],
+        [36.17358, 51.53812, 3002],
+        [36.17192, 51.53649, 3060],
+        [36.17039, 51.53168, 3189],
+        [36.16942, 51.52979, 3243],
+        [36.16762, 51.52859, 3301],
+        [36.16582, 51.52705, 3355],
+        [36.16457, 51.52567, 3404],
+        [36.16346, 51.52293, 3457],
+        [36.16319, 51.51932, 3532],
+        [36.16249, 51.51743, 3578],
+        [36.1618, 51.51452, 3671],
+        [36.1618, 51.5116, 3758],
+        [36.16125, 51.50839, 3813],
+        [36.16052, 51.50721, 3762],
+        [36.15742, 51.49997, 3558],
+        [36.15612, 51.4979, 3462],
+        [36.15513, 51.49598, 3395],
+        [36.15463, 51.49466, 3361],
+        [36.1544, 51.49342, 3329],
+        [36.15477, 51.49255, 3324],
+        [36.15495, 51.49117, 3308],
+        [36.15563, 51.48891, 3277],
+        [36.15581, 51.48838, 3275],
+        [36.15633, 51.48785, 3267],
+        [36.15691, 51.48573, 3247],
+        [36.15754, 51.48433, 3227],
+        [36.15735, 51.48323, 3230],
+        [36.15696, 51.48257, 3237],
+        [36.15635, 51.48237, 3241],
+        [36.15525, 51.48151, 3257],
+        [36.15457, 51.48053, 3270],
+        [36.15417, 51.48034, 3278],
+        [36.15386, 51.48043, 3283],
+        [36.15385, 51.48026, 3282],
+        [36.15332, 51.47974, 3293],
+        [36.15274, 51.47953, 3305],
+        [36.15241, 51.47964, 3313],
+        [36.15205, 51.47937, 3317],
+        [36.15105, 51.47913, 3334],
+        [36.14815, 51.4799, 3387],
+        [36.14698, 51.48049, 3405],
+        [36.14532, 51.48054, 3437],
+        [36.14525, 51.4804, 3439],
+        [36.14421, 51.48027, 3469],
+        [36.142, 51.48037, 3524],
+        [36.14153, 51.48056, 3533],
+        [36.14159, 51.48096, 3525],
+        [36.14141, 51.48098, 3530],
+        [36.14037, 51.48052, 3564],
+        [36.13722, 51.48019, 3687],
+        [36.13697, 51.4795, 3692],
+        [36.13733, 51.4791, 3686],
+        [36.1371, 51.47907, 3693],
+        [36.1354, 51.47766, 3754],
+        [36.13488, 51.47742, 3775],
+        [36.13423, 51.47742, 3801],
+        [36.13405, 51.4771, 3814],
+        [36.13276, 51.4766, 3877],
+        [36.13182, 51.47581, 3928],
+        [36.13146, 51.47449, 3977],
+        [36.1315, 51.47402, 3981],
+        [36.13095, 51.47277, 4045],
+        [36.13097, 51.47223, 4063],
+        [36.13077, 51.47204, 4084],
+        [36.1309, 51.47069, 4104],
+        [36.13036, 51.47052, 4144],
+        [36.12997, 51.46999, 4167],
+        [36.12972, 51.47028, 4233]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near کلاک بالا, out and back",
+    "gearNeeded": []
+  },
+  {
+    "id": "IR-osm4100767770",
+    "name": "Palvar",
+    "heightM": 4223,
+    "heightFt": 13855,
+    "prominenceM": 1962,
+    "lat": 30.070065,
+    "lon": 57.4654962,
+    "region": "Kerman and the south-east",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "Palvar is a 4,223 m peak in the Kerman and the south-east, with about 1,962 m of prominence.",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+    },
+    "gear": {
+      "summer": [
+        "Mountaineering boots that take crampons, crampons and an ice axe",
+        "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a certified mountain guide)",
+        "Helmet",
+        "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
+        "Glacier glasses and high-factor sun cream",
+        "Map, altimeter or GPS, head torch; hut reservation"
+      ],
+      "winter": [
+        "Ski-mountaineering or winter alpinism only: full avalanche kit (transceiver, shovel, probe) and training",
+        "Check the avalanche bulletin; most huts are closed or have only a winter room outside summer"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Pathless, possibly loose or exposed ground",
+      "Afternoon thunderstorms in summer: start early",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "سکنج",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Palvar%20mountain",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/4100767770",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "gearNeeded": [
+      "helmet",
+      "crampons",
+      "rope"
+    ]
+  },
+  {
+    "id": "IR-osm1895577280",
+    "name": "Zard Kuh",
+    "heightM": 4213,
+    "heightFt": 13822,
+    "prominenceM": 2095,
+    "lat": 32.3645807,
+    "lon": 50.0773489,
+    "region": "Zagros",
+    "difficulty": "challenging",
+    "difficultyReason": "The paths on this route have no SAC grade in OpenStreetMap, so the difficulty is uncertain: treat it as demanding.",
+    "summary": "Zard Kuh is a 4,213 m peak in the Zagros, with about 2,095 m of prominence. The nearest village to the start of its shortest mapped route is احمدآباد.",
+    "normalRoute": {
+      "start": "The road end near احمدآباد",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 23,
+      "ascentM": 2100,
+      "typicalHours": "8-10.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,760 m over 11.4 km from the road end near احمدآباد to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high peaks from November to May"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "احمدآباد",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Zard-Kuh",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1895577280",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [32.41445, 50.12607, 2453],
+        [32.41401, 50.12681, 2444],
+        [32.41337, 50.12692, 2430],
+        [32.41252, 50.12742, 2422],
+        [32.41249, 50.12718, 2417],
+        [32.41298, 50.12649, 2418],
+        [32.41322, 50.12557, 2412],
+        [32.41377, 50.1245, 2409],
+        [32.41272, 50.12427, 2377],
+        [32.41198, 50.12464, 2372],
+        [32.41168, 50.12514, 2377],
+        [32.41014, 50.12675, 2364],
+        [32.41009, 50.12701, 2367],
+        [32.41027, 50.12748, 2373],
+        [32.40933, 50.12809, 2350],
+        [32.40898, 50.12895, 2355],
+        [32.40736, 50.12946, 2367],
+        [32.40667, 50.1295, 2372],
+        [32.40578, 50.12928, 2385],
+        [32.40153, 50.12753, 2429],
+        [32.40075, 50.12656, 2428],
+        [32.40062, 50.1261, 2429],
+        [32.40013, 50.12581, 2443],
+        [32.39997, 50.12527, 2460],
+        [32.39954, 50.12489, 2478],
+        [32.39865, 50.12479, 2475],
+        [32.39741, 50.12437, 2497],
+        [32.39714, 50.12446, 2497],
+        [32.39653, 50.124, 2519],
+        [32.39603, 50.12386, 2527],
+        [32.39547, 50.12278, 2607],
+        [32.39543, 50.12232, 2649],
+        [32.39469, 50.12165, 2727],
+        [32.39454, 50.12121, 2762],
+        [32.39377, 50.12018, 2814],
+        [32.39318, 50.11991, 2822],
+        [32.39328, 50.11915, 2841],
+        [32.39275, 50.11872, 2848],
+        [32.39342, 50.11859, 2841],
+        [32.39398, 50.11773, 2836],
+        [32.39381, 50.11733, 2808],
+        [32.39391, 50.11716, 2819],
+        [32.3936, 50.11648, 2815],
+        [32.39373, 50.1165, 2814],
+        [32.39383, 50.11611, 2836],
+        [32.39351, 50.11574, 2838],
+        [32.39362, 50.1151, 2862],
+        [32.39353, 50.11454, 2879],
+        [32.39308, 50.11366, 2890],
+        [32.39332, 50.11336, 2912],
+        [32.39319, 50.11339, 2906],
+        [32.39306, 50.11289, 2921],
+        [32.39278, 50.11255, 2934],
+        [32.3928, 50.11203, 2959],
+        [32.39257, 50.11137, 2985],
+        [32.39274, 50.11094, 3003],
+        [32.39246, 50.11064, 2996],
+        [32.39237, 50.10965, 3004],
+        [32.3925, 50.10905, 3025],
+        [32.39233, 50.10877, 3020],
+        [32.39218, 50.10778, 3036],
+        [32.39216, 50.1057, 3082],
+        [32.39194, 50.10454, 3101],
+        [32.39216, 50.10364, 3132],
+        [32.39164, 50.1022, 3157],
+        [32.39154, 50.10111, 3175],
+        [32.39194, 50.09834, 3247],
+        [32.39162, 50.09768, 3251],
+        [32.39154, 50.09671, 3271],
+        [32.391, 50.09564, 3295],
+        [32.39053, 50.09251, 3356],
+        [32.39031, 50.09186, 3379],
+        [32.38997, 50.09148, 3381],
+        [32.38967, 50.09045, 3395],
+        [32.38969, 50.0898, 3411],
+        [32.38952, 50.0894, 3411],
+        [32.38986, 50.08884, 3439],
+        [32.38982, 50.08781, 3462],
+        [32.38943, 50.08701, 3484],
+        [32.38877, 50.08633, 3494],
+        [32.3881, 50.08493, 3534],
+        [32.38664, 50.08394, 3541],
+        [32.38619, 50.08345, 3561],
+        [32.38589, 50.08268, 3582],
+        [32.38549, 50.08064, 3617],
+        [32.38469, 50.07875, 3638],
+        [32.38347, 50.07716, 3685],
+        [32.38182, 50.0759, 3708],
+        [32.38066, 50.07553, 3713],
+        [32.37969, 50.07558, 3723],
+        [32.3777, 50.07631, 3738],
+        [32.37682, 50.07598, 3773],
+        [32.37566, 50.07663, 3806],
+        [32.37413, 50.07626, 3857],
+        [32.37225, 50.07628, 3893],
+        [32.37117, 50.0756, 3931],
+        [32.37074, 50.07508, 3945],
+        [32.36982, 50.07442, 3958],
+        [32.36836, 50.07373, 3982],
+        [32.36584, 50.07192, 4072],
+        [32.36523, 50.07216, 4070],
+        [32.36434, 50.07221, 4070],
+        [32.36397, 50.07293, 4069],
+        [32.36317, 50.07382, 4100],
+        [32.36304, 50.07418, 4103],
+        [32.36319, 50.07566, 4105],
+        [32.36336, 50.07603, 4116],
+        [32.36385, 50.07628, 4116],
+        [32.36458, 50.07735, 4213]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near احمدآباد, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/View_of_Zardkuh.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/View_of_Zardkuh.jpg/500px-View_of_Zardkuh.jpg",
+      "author": "Bazofti",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:View_of_Zardkuh.jpg"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "IR-osm7703534164",
+    "name": "Sarakchal",
+    "heightM": 4194,
+    "heightFt": 13760,
+    "prominenceM": 323,
+    "lat": 36.0285231,
+    "lon": 51.5395778,
+    "region": "Alborz (Damavand)",
+    "difficulty": "challenging",
+    "difficultyReason": "The paths on this route have no SAC grade in OpenStreetMap, so the difficulty is uncertain: treat it as demanding.",
+    "summary": "Sarakchal is a 4,194 m peak in the Alborz (Damavand), with about 323 m of prominence. The nearest village to the start of its shortest mapped route is لالان.",
+    "normalRoute": {
+      "start": "پلک, near لالان",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 12,
+      "ascentM": 1950,
+      "typicalHours": "5.5-7.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,720 m over 6 km from پلک, near لالان to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high peaks from November to May"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "لالان",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Sarakchal%20mountain",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/7703534164",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [35.99415, 51.57089, 2476],
+        [35.99448, 51.57115, 2478],
+        [35.99547, 51.57294, 2558],
+        [35.99657, 51.57372, 2631],
+        [35.99736, 51.5741, 2676],
+        [35.9999, 51.57443, 2790],
+        [36.00224, 51.57358, 2862],
+        [36.00333, 51.57364, 2850],
+        [36.00384, 51.57328, 2836],
+        [36.00486, 51.57149, 2820],
+        [36.0133, 51.56694, 3280],
+        [36.01618, 51.56672, 3460],
+        [36.01729, 51.56686, 3531],
+        [36.0177, 51.56655, 3536],
+        [36.01804, 51.56594, 3544],
+        [36.01821, 51.56477, 3560],
+        [36.01891, 51.56362, 3580],
+        [36.01963, 51.56131, 3639],
+        [36.02054, 51.55983, 3716],
+        [36.02145, 51.55877, 3764],
+        [36.02164, 51.55786, 3802],
+        [36.02237, 51.55588, 3905],
+        [36.02333, 51.55426, 3937],
+        [36.02262, 51.55253, 3941],
+        [36.02258, 51.54891, 4017],
+        [36.02275, 51.54793, 4047],
+        [36.02381, 51.54684, 4050],
+        [36.02436, 51.54599, 4054],
+        [36.02527, 51.54575, 4066],
+        [36.02644, 51.54488, 4065],
+        [36.02738, 51.5431, 4076],
+        [36.02737, 51.54272, 4089],
+        [36.0276, 51.54293, 4070],
+        [36.02773, 51.54194, 4111],
+        [36.02758, 51.54167, 4119],
+        [36.02817, 51.54079, 4146],
+        [36.02844, 51.53936, 4144],
+        [36.02852, 51.53958, 4194]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from پلک, near لالان, out and back",
+    "gearNeeded": []
+  },
+  {
+    "id": "IR-osm6868469252",
+    "name": "Zarrinkuh",
+    "heightM": 4177,
+    "heightFt": 13704,
+    "prominenceM": 467,
+    "lat": 36.2788844,
+    "lon": 51.06029,
+    "region": "Alborz (Alam-Kuh and Takht-e Soleyman)",
+    "difficulty": "challenging",
+    "difficultyReason": "The paths on this route have no SAC grade in OpenStreetMap, so the difficulty is uncertain: treat it as demanding.",
+    "summary": "Zarrinkuh is a 4,177 m peak in the Alborz (Alam-Kuh and Takht-e Soleyman), with about 467 m of prominence. The nearest village to the start of its shortest mapped route is ناریان.",
+    "normalRoute": {
+      "start": "The road end near ناریان",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 20,
+      "ascentM": 1870,
+      "typicalHours": "7-9",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,810 m over 9.9 km from the road end near ناریان to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high peaks from November to May"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "ناریان",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Zarrinkuh%20mountain",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/6868469252",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [36.22243, 51.00064, 2372],
+        [36.22285, 51.00034, 2373],
+        [36.22342, 51.00025, 2378],
+        [36.22418, 51.00046, 2384],
+        [36.22499, 51.00097, 2384],
+        [36.22603, 51.00124, 2385],
+        [36.22765, 51.00156, 2397],
+        [36.22868, 51.00151, 2417],
+        [36.23153, 51.00433, 2429],
+        [36.23344, 51.00431, 2456],
+        [36.23397, 51.00474, 2453],
+        [36.23588, 51.00556, 2477],
+        [36.23651, 51.00624, 2458],
+        [36.23721, 51.00666, 2453],
+        [36.239, 51.00698, 2473],
+        [36.23975, 51.00747, 2485],
+        [36.24038, 51.0081, 2486],
+        [36.24094, 51.00903, 2479],
+        [36.24175, 51.00927, 2480],
+        [36.24247, 51.01001, 2491],
+        [36.24286, 51.01101, 2496],
+        [36.24322, 51.01306, 2496],
+        [36.24497, 51.0139, 2513],
+        [36.24565, 51.01399, 2512],
+        [36.24579, 51.01447, 2498],
+        [36.24523, 51.01489, 2501],
+        [36.24475, 51.01567, 2524],
+        [36.24485, 51.01628, 2553],
+        [36.24507, 51.01596, 2546],
+        [36.24553, 51.01618, 2572],
+        [36.24615, 51.0161, 2581],
+        [36.24866, 51.01721, 2644],
+        [36.25004, 51.01817, 2667],
+        [36.25091, 51.0182, 2675],
+        [36.25139, 51.0185, 2683],
+        [36.25248, 51.0186, 2694],
+        [36.25371, 51.0185, 2682],
+        [36.25565, 51.01927, 2712],
+        [36.2562, 51.02004, 2723],
+        [36.2562, 51.02028, 2727],
+        [36.25691, 51.02117, 2735],
+        [36.25683, 51.02159, 2744],
+        [36.2574, 51.02178, 2732],
+        [36.25743, 51.02234, 2744],
+        [36.25783, 51.02299, 2754],
+        [36.25823, 51.02324, 2745],
+        [36.25868, 51.02408, 2765],
+        [36.25906, 51.02435, 2778],
+        [36.25953, 51.02414, 2769],
+        [36.26016, 51.02488, 2798],
+        [36.26037, 51.02489, 2799],
+        [36.2606, 51.02461, 2786],
+        [36.2617, 51.02633, 2858],
+        [36.26187, 51.0263, 2856],
+        [36.26237, 51.02716, 2883],
+        [36.26243, 51.02802, 2916],
+        [36.26256, 51.02801, 2913],
+        [36.2629, 51.02848, 2927],
+        [36.26285, 51.02891, 2946],
+        [36.26343, 51.02977, 2953],
+        [36.26333, 51.03095, 3001],
+        [36.26369, 51.03236, 3037],
+        [36.2649, 51.03354, 3047],
+        [36.26511, 51.03431, 3067],
+        [36.26604, 51.03506, 3079],
+        [36.2664, 51.03555, 3098],
+        [36.26683, 51.03564, 3092],
+        [36.26712, 51.03618, 3111],
+        [36.26767, 51.0376, 3155],
+        [36.26812, 51.0398, 3217],
+        [36.26824, 51.04111, 3254],
+        [36.26846, 51.04171, 3270],
+        [36.2684, 51.04194, 3279],
+        [36.26899, 51.04309, 3317],
+        [36.26919, 51.04381, 3355],
+        [36.27055, 51.04515, 3434],
+        [36.27045, 51.04584, 3456],
+        [36.27188, 51.04699, 3528],
+        [36.27189, 51.04743, 3554],
+        [36.27222, 51.04785, 3572],
+        [36.27231, 51.04824, 3584],
+        [36.27216, 51.04886, 3618],
+        [36.27223, 51.04962, 3649],
+        [36.27175, 51.05163, 3707],
+        [36.27197, 51.05269, 3733],
+        [36.27259, 51.05329, 3747],
+        [36.27403, 51.05409, 3804],
+        [36.27529, 51.0554, 3918],
+        [36.27564, 51.05549, 3932],
+        [36.27664, 51.0565, 4011],
+        [36.27693, 51.05708, 4057],
+        [36.27708, 51.05693, 4055],
+        [36.27744, 51.057, 4065],
+        [36.27813, 51.05766, 4091],
+        [36.27837, 51.058, 4097],
+        [36.27817, 51.05855, 4113],
+        [36.27847, 51.05999, 4142],
+        [36.2788, 51.06039, 4150],
+        [36.27888, 51.06029, 4177]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near ناریان, out and back",
+    "gearNeeded": []
+  },
+  {
+    "id": "IR-osm3208151124",
+    "name": "Siyalan",
+    "heightM": 4176,
+    "heightFt": 13701,
+    "prominenceM": 1187,
+    "lat": 36.5117232,
+    "lon": 50.6986093,
+    "region": "Alborz (Alam-Kuh and Takht-e Soleyman)",
+    "difficulty": "challenging",
+    "difficultyReason": "The paths on this route have no SAC grade in OpenStreetMap, so the difficulty is uncertain: treat it as demanding.",
+    "summary": "Siyalan is a 4,176 m peak in the Alborz (Alam-Kuh and Takht-e Soleyman), with about 1,187 m of prominence. The nearest village to the start of its shortest mapped route is هنیز.",
+    "normalRoute": {
+      "start": "The road end near هنیز",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 23,
+      "ascentM": 2330,
+      "typicalHours": "8.5-11",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,930 m over 11.4 km from the road end near هنیز to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high peaks from November to May"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "هنیز",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Siyalan%20mountain",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/3208151124",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [36.46503, 50.64656, 2246],
+        [36.46638, 50.64787, 2228],
+        [36.4667, 50.64797, 2228],
+        [36.46671, 50.64838, 2215],
+        [36.46708, 50.64886, 2213],
+        [36.46752, 50.65004, 2180],
+        [36.46748, 50.65054, 2174],
+        [36.46702, 50.65139, 2184],
+        [36.46645, 50.65061, 2160],
+        [36.46624, 50.65184, 2213],
+        [36.46589, 50.65242, 2217],
+        [36.46654, 50.65335, 2277],
+        [36.46691, 50.65442, 2310],
+        [36.46748, 50.65519, 2338],
+        [36.46777, 50.65533, 2351],
+        [36.46794, 50.65623, 2360],
+        [36.46806, 50.65616, 2365],
+        [36.46819, 50.65642, 2371],
+        [36.46854, 50.6564, 2383],
+        [36.46932, 50.65687, 2419],
+        [36.46976, 50.65636, 2446],
+        [36.47039, 50.65733, 2482],
+        [36.47052, 50.65821, 2500],
+        [36.4715, 50.65892, 2556],
+        [36.47163, 50.65948, 2552],
+        [36.47194, 50.65965, 2565],
+        [36.47233, 50.66023, 2583],
+        [36.47281, 50.66143, 2593],
+        [36.4742, 50.66167, 2626],
+        [36.47534, 50.66259, 2634],
+        [36.47606, 50.66266, 2644],
+        [36.47679, 50.66303, 2657],
+        [36.47784, 50.66548, 2700],
+        [36.47813, 50.66587, 2698],
+        [36.47881, 50.66581, 2726],
+        [36.4792, 50.66599, 2736],
+        [36.47983, 50.66683, 2741],
+        [36.47966, 50.66733, 2720],
+        [36.47978, 50.66825, 2725],
+        [36.48105, 50.66954, 2756],
+        [36.48376, 50.66864, 2838],
+        [36.48495, 50.66893, 2834],
+        [36.48663, 50.66804, 2850],
+        [36.48726, 50.66787, 2843],
+        [36.48801, 50.66723, 2864],
+        [36.48918, 50.66758, 2890],
+        [36.49052, 50.66931, 2871],
+        [36.49117, 50.66896, 2860],
+        [36.49144, 50.66854, 2869],
+        [36.4933, 50.66698, 2873],
+        [36.49466, 50.66641, 2858],
+        [36.49475, 50.66619, 2867],
+        [36.49573, 50.66553, 2880],
+        [36.49652, 50.66542, 2906],
+        [36.49673, 50.66589, 2925],
+        [36.49668, 50.66823, 2977],
+        [36.49629, 50.66936, 2986],
+        [36.49622, 50.67041, 3004],
+        [36.49635, 50.67131, 3016],
+        [36.49664, 50.67157, 3018],
+        [36.49807, 50.6717, 3043],
+        [36.49856, 50.67193, 3035],
+        [36.49869, 50.67172, 3047],
+        [36.49962, 50.67162, 3033],
+        [36.50009, 50.67103, 3059],
+        [36.50082, 50.6714, 3077],
+        [36.5009, 50.67088, 3085],
+        [36.50147, 50.67045, 3116],
+        [36.50185, 50.6705, 3133],
+        [36.5024, 50.66995, 3153],
+        [36.50302, 50.6701, 3182],
+        [36.50352, 50.66987, 3202],
+        [36.50384, 50.67016, 3219],
+        [36.50485, 50.66943, 3250],
+        [36.50662, 50.66961, 3303],
+        [36.50795, 50.66945, 3367],
+        [36.50835, 50.66962, 3384],
+        [36.50957, 50.67069, 3429],
+        [36.51052, 50.67172, 3479],
+        [36.51098, 50.67314, 3508],
+        [36.51104, 50.67485, 3526],
+        [36.51118, 50.67544, 3540],
+        [36.51138, 50.67558, 3544],
+        [36.51296, 50.6744, 3612],
+        [36.51369, 50.67482, 3643],
+        [36.51415, 50.67474, 3666],
+        [36.51552, 50.67533, 3716],
+        [36.51605, 50.67597, 3727],
+        [36.51769, 50.67669, 3774],
+        [36.51802, 50.67711, 3776],
+        [36.51835, 50.67965, 3807],
+        [36.51838, 50.68025, 3819],
+        [36.51796, 50.68247, 3841],
+        [36.51804, 50.68272, 3839],
+        [36.51757, 50.68323, 3845],
+        [36.51564, 50.6885, 3831],
+        [36.51459, 50.69001, 3892],
+        [36.51333, 50.6911, 3910],
+        [36.51254, 50.69237, 3911],
+        [36.51184, 50.69503, 3970],
+        [36.51136, 50.69577, 4020],
+        [36.51065, 50.69611, 4044],
+        [36.51028, 50.69662, 4069],
+        [36.51056, 50.69784, 4132],
+        [36.51133, 50.69837, 4141],
+        [36.51168, 50.69842, 4126],
+        [36.51172, 50.69861, 4176]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near هنیز, out and back",
+    "gearNeeded": []
+  },
+  {
+    "id": "IR-osm4100767771",
+    "name": "Jupar",
+    "heightM": 4156,
+    "heightFt": 13635,
+    "prominenceM": 1606,
+    "lat": 29.9107857,
+    "lon": 57.2013751,
+    "region": "Kerman and the south-east",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "Jupar is a 4,156 m peak in the Kerman and the south-east, with about 1,606 m of prominence.",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+    },
+    "gear": {
+      "summer": [
+        "Mountaineering boots that take crampons, crampons and an ice axe",
+        "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a certified mountain guide)",
+        "Helmet",
+        "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
+        "Glacier glasses and high-factor sun cream",
+        "Map, altimeter or GPS, head torch; hut reservation"
+      ],
+      "winter": [
+        "Ski-mountaineering or winter alpinism only: full avalanche kit (transceiver, shovel, probe) and training",
+        "Check the avalanche bulletin; most huts are closed or have only a winter room outside summer"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Pathless, possibly loose or exposed ground",
+      "Afternoon thunderstorms in summer: start early",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "کهنوج",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Jupar%20mountain",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/4100767771",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "gearNeeded": [
+      "helmet",
+      "crampons",
+      "rope"
+    ]
+  },
+  {
+    "id": "IR-osm5731785136",
+    "name": "Kolum Bastak",
+    "heightM": 4149,
+    "heightFt": 13612,
+    "prominenceM": 360,
+    "lat": 36.053374,
+    "lon": 51.4653,
+    "region": "Alborz (Damavand)",
+    "difficulty": "moderate",
+    "difficultyReason": "The easiest route listed on Camptocamp, \"Arête SW depuis le col de Dizin\", is graded T2 on the SAC hiking scale: a mountain path.",
+    "summary": "Kolum Bastak is a 4,149 m peak in the Alborz (Damavand), with about 360 m of prominence. The nearest village to the start of its shortest mapped route is دیزین.",
+    "normalRoute": {
+      "start": "The road end near دیزین",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 5.7,
+      "ascentM": 770,
+      "typicalHours": "2.5-3",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 770 m over 2.9 km from the road end near دیزین to the summit. Return the same way. Camptocamp lists 1 route on this summit; the easiest is \"Arête SW depuis le col de Dizin\" (T2, 910 m of ascent). Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high peaks from November to May"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "دیزین",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Koloon_Bastak",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/5731785136",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Routes on Camptocamp (1)",
+        "url": "https://www.camptocamp.org/waypoints/647005",
+        "kind": "guidebook"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [36.04222, 51.44344, 3377],
+        [36.04282, 51.44435, 3388],
+        [36.04302, 51.44613, 3414],
+        [36.04359, 51.44755, 3426],
+        [36.04385, 51.44897, 3461],
+        [36.04387, 51.44942, 3475],
+        [36.04358, 51.45003, 3494],
+        [36.04343, 51.451, 3496],
+        [36.04341, 51.4519, 3521],
+        [36.04352, 51.4524, 3534],
+        [36.04346, 51.45342, 3567],
+        [36.04393, 51.45546, 3605],
+        [36.04466, 51.45681, 3630],
+        [36.04608, 51.45839, 3677],
+        [36.04646, 51.45924, 3692],
+        [36.04672, 51.46054, 3731],
+        [36.04723, 51.46113, 3751],
+        [36.04756, 51.46188, 3776],
+        [36.04773, 51.46284, 3816],
+        [36.0483, 51.46386, 3868],
+        [36.04912, 51.46487, 3933],
+        [36.04976, 51.46469, 3949],
+        [36.05051, 51.46473, 3979],
+        [36.05066, 51.4645, 3979],
+        [36.0514, 51.46439, 4000],
+        [36.05144, 51.46475, 4021],
+        [36.05236, 51.46497, 4069],
+        [36.0527, 51.46528, 4100],
+        [36.05301, 51.46512, 4097],
+        [36.05337, 51.4653, 4149]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near دیزین, out and back",
+    "gearNeeded": []
+  },
+  {
+    "id": "IR-osm6665992020",
+    "name": "Shah Alborz",
+    "heightM": 4139,
+    "heightFt": 13579,
+    "prominenceM": 967,
+    "lat": 36.3144281,
+    "lon": 50.752911,
+    "region": "Alborz (Alam-Kuh and Takht-e Soleyman)",
+    "difficulty": "challenging",
+    "difficultyReason": "The paths on this route have no SAC grade in OpenStreetMap, so the difficulty is uncertain: treat it as demanding.",
+    "summary": "Shah Alborz is a 4,139 m peak in the Alborz (Alam-Kuh and Takht-e Soleyman), with about 967 m of prominence. The nearest village to the start of its shortest mapped route is حسنجون.",
+    "normalRoute": {
+      "start": "The road end near حسنجون",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 36,
+      "ascentM": 2660,
+      "typicalHours": "11.5-15",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 2,150 m over 17.8 km from the road end near حسنجون to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high peaks from November to May"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "حسنجون",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shah_Alborz",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/6665992020",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/285101",
+        "kind": "guidebook"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [36.20728, 50.7552, 1991],
+        [36.20865, 50.75561, 1978],
+        [36.20878, 50.75526, 1989],
+        [36.2094, 50.75517, 1978],
+        [36.21011, 50.75467, 1980],
+        [36.21025, 50.75474, 1976],
+        [36.21052, 50.7544, 1979],
+        [36.21108, 50.75427, 1977],
+        [36.21141, 50.75386, 1983],
+        [36.21155, 50.75401, 1980],
+        [36.21198, 50.75377, 1984],
+        [36.21308, 50.75364, 1981],
+        [36.2135, 50.75332, 1988],
+        [36.21379, 50.75344, 1983],
+        [36.21417, 50.75332, 1982],
+        [36.2147, 50.75305, 1984],
+        [36.21501, 50.75256, 1998],
+        [36.21533, 50.75294, 1992],
+        [36.21556, 50.75297, 1992],
+        [36.21598, 50.75247, 2004],
+        [36.21632, 50.75239, 2007],
+        [36.21659, 50.75182, 2030],
+        [36.21702, 50.75168, 2040],
+        [36.21729, 50.75134, 2062],
+        [36.21745, 50.75156, 2063],
+        [36.21772, 50.75158, 2077],
+        [36.21821, 50.75219, 2062],
+        [36.21936, 50.75188, 2055],
+        [36.22036, 50.75117, 2053],
+        [36.22057, 50.75062, 2066],
+        [36.22091, 50.75055, 2064],
+        [36.2215, 50.75006, 2080],
+        [36.22218, 50.75026, 2079],
+        [36.22271, 50.74973, 2089],
+        [36.22284, 50.74933, 2092],
+        [36.22387, 50.74927, 2093],
+        [36.22493, 50.74871, 2099],
+        [36.22543, 50.74827, 2105],
+        [36.22555, 50.74794, 2113],
+        [36.22677, 50.74772, 2091],
+        [36.22703, 50.74746, 2088],
+        [36.22733, 50.7466, 2106],
+        [36.22765, 50.74656, 2091],
+        [36.22798, 50.74625, 2083],
+        [36.22806, 50.74573, 2088],
+        [36.22825, 50.74545, 2084],
+        [36.22822, 50.74504, 2090],
+        [36.22845, 50.74493, 2079],
+        [36.2284, 50.74392, 2096],
+        [36.22809, 50.74279, 2118],
+        [36.22838, 50.74207, 2113],
+        [36.229, 50.74142, 2100],
+        [36.22886, 50.74122, 2101],
+        [36.2293, 50.74091, 2097],
+        [36.22964, 50.74105, 2090],
+        [36.22992, 50.74092, 2087],
+        [36.23009, 50.74043, 2088],
+        [36.23071, 50.73978, 2090],
+        [36.23081, 50.73849, 2107],
+        [36.23167, 50.73818, 2100],
+        [36.23173, 50.73786, 2102],
+        [36.23236, 50.7379, 2097],
+        [36.23272, 50.73743, 2103],
+        [36.23425, 50.73755, 2107],
+        [36.23444, 50.73774, 2108],
+        [36.23494, 50.73761, 2110],
+        [36.23518, 50.73852, 2132],
+        [36.23567, 50.7388, 2151],
+        [36.23572, 50.73949, 2142],
+        [36.23593, 50.7395, 2150],
+        [36.23612, 50.73986, 2147],
+        [36.23646, 50.73964, 2157],
+        [36.23693, 50.73961, 2153],
+        [36.23682, 50.73951, 2157],
+        [36.23704, 50.73937, 2157],
+        [36.23746, 50.73933, 2167],
+        [36.2379, 50.73945, 2175],
+        [36.23833, 50.7401, 2164],
+        [36.23863, 50.74019, 2165],
+        [36.2398, 50.74001, 2183],
+        [36.24007, 50.73983, 2197],
+        [36.24023, 50.74023, 2178],
+        [36.24063, 50.7406, 2172],
+        [36.24119, 50.74056, 2183],
+        [36.24125, 50.74077, 2177],
+        [36.2416, 50.74074, 2184],
+        [36.24198, 50.74097, 2181],
+        [36.24238, 50.74083, 2192],
+        [36.24284, 50.74095, 2192],
+        [36.24293, 50.74111, 2187],
+        [36.24339, 50.74121, 2203],
+        [36.24329, 50.74156, 2191],
+        [36.24399, 50.74187, 2195],
+        [36.24479, 50.74186, 2199],
+        [36.24571, 50.74104, 2220],
+        [36.24661, 50.74076, 2231],
+        [36.24699, 50.74114, 2226],
+        [36.24699, 50.74137, 2220],
+        [36.24795, 50.74165, 2234],
+        [36.24854, 50.74164, 2263],
+        [36.24856, 50.7422, 2246],
+        [36.24873, 50.74246, 2247],
+        [36.24882, 50.7424, 2252],
+        [36.24865, 50.74269, 2239],
+        [36.24877, 50.74262, 2244],
+        [36.2487, 50.74296, 2235],
+        [36.2489, 50.74341, 2235],
+        [36.24909, 50.74343, 2239],
+        [36.24902, 50.74352, 2236],
+        [36.25132, 50.74381, 2257],
+        [36.25116, 50.74395, 2256],
+        [36.25154, 50.74375, 2259],
+        [36.25147, 50.74416, 2261],
+        [36.25212, 50.74393, 2267],
+        [36.2533, 50.74411, 2291],
+        [36.25341, 50.74428, 2299],
+        [36.25326, 50.74443, 2302],
+        [36.25359, 50.74473, 2313],
+        [36.25437, 50.74465, 2335],
+        [36.25482, 50.74439, 2345],
+        [36.25554, 50.74454, 2385],
+        [36.2558, 50.74426, 2385],
+        [36.25598, 50.74443, 2397],
+        [36.25664, 50.74426, 2419],
+        [36.25696, 50.74448, 2440],
+        [36.25767, 50.74412, 2457],
+        [36.25816, 50.74417, 2473],
+        [36.25878, 50.74396, 2490],
+        [36.25917, 50.7436, 2496],
+        [36.26039, 50.74359, 2530],
+        [36.26055, 50.74369, 2539],
+        [36.26057, 50.74398, 2544],
+        [36.26106, 50.74435, 2571],
+        [36.26117, 50.74527, 2573],
+        [36.26143, 50.74585, 2565],
+        [36.26231, 50.74613, 2579],
+        [36.26204, 50.74711, 2571],
+        [36.26212, 50.74726, 2579],
+        [36.26168, 50.74759, 2563],
+        [36.262, 50.74803, 2586],
+        [36.26146, 50.74875, 2578],
+        [36.26112, 50.74894, 2575],
+        [36.26106, 50.74941, 2592],
+        [36.26086, 50.74968, 2590],
+        [36.2609, 50.75036, 2599],
+        [36.26067, 50.75065, 2585],
+        [36.26112, 50.75071, 2597],
+        [36.26188, 50.75123, 2577],
+        [36.26219, 50.75103, 2591],
+        [36.26233, 50.75157, 2571],
+        [36.26254, 50.75147, 2583],
+        [36.26257, 50.75164, 2579],
+        [36.26281, 50.75169, 2588],
+        [36.26298, 50.75197, 2592],
+        [36.26276, 50.75246, 2574],
+        [36.26288, 50.75365, 2587],
+        [36.2638, 50.75359, 2600],
+        [36.26483, 50.7531, 2627],
+        [36.26484, 50.75324, 2626],
+        [36.26464, 50.75327, 2621],
+        [36.26444, 50.75362, 2609],
+        [36.26439, 50.75446, 2614],
+        [36.26458, 50.75477, 2628],
+        [36.26454, 50.75516, 2628],
+        [36.26557, 50.75611, 2668],
+        [36.26563, 50.75675, 2650],
+        [36.26622, 50.75669, 2659],
+        [36.26711, 50.75716, 2664],
+        [36.26641, 50.75718, 2651],
+        [36.2675, 50.75775, 2685],
+        [36.26757, 50.75802, 2689],
+        [36.26782, 50.75813, 2700],
+        [36.26775, 50.75839, 2697],
+        [36.26789, 50.75876, 2701],
+        [36.26853, 50.75872, 2729],
+        [36.26882, 50.7585, 2742],
+        [36.26992, 50.75895, 2780],
+        [36.27006, 50.75874, 2789],
+        [36.27098, 50.75862, 2818],
+        [36.27098, 50.75847, 2820],
+        [36.27199, 50.75857, 2844],
+        [36.27318, 50.75963, 2847],
+        [36.27481, 50.7615, 2870],
+        [36.27556, 50.7615, 2877],
+        [36.27634, 50.7622, 2892],
+        [36.27657, 50.7626, 2897],
+        [36.27704, 50.76262, 2910],
+        [36.27727, 50.76285, 2921],
+        [36.27756, 50.76268, 2931],
+        [36.27806, 50.76284, 2955],
+        [36.27852, 50.76261, 2972],
+        [36.28, 50.76247, 3018],
+        [36.28109, 50.76282, 3055],
+        [36.28139, 50.7631, 3068],
+        [36.28243, 50.76354, 3114],
+        [36.28471, 50.76321, 3188],
+        [36.28524, 50.76278, 3205],
+        [36.28609, 50.76292, 3237],
+        [36.28645, 50.76322, 3248],
+        [36.28712, 50.76337, 3270],
+        [36.28753, 50.76278, 3289],
+        [36.28808, 50.76268, 3305],
+        [36.28831, 50.76244, 3313],
+        [36.28894, 50.76252, 3325],
+        [36.28947, 50.76221, 3338],
+        [36.28988, 50.7615, 3360],
+        [36.29044, 50.761, 3381],
+        [36.29166, 50.75887, 3443],
+        [36.29198, 50.75863, 3458],
+        [36.29202, 50.75825, 3470],
+        [36.29216, 50.75829, 3472],
+        [36.29319, 50.75722, 3520],
+        [36.2944, 50.75651, 3549],
+        [36.29468, 50.75606, 3549],
+        [36.29541, 50.75649, 3553],
+        [36.29688, 50.75695, 3587],
+        [36.29738, 50.75739, 3603],
+        [36.29805, 50.75836, 3640],
+        [36.29916, 50.7587, 3670],
+        [36.29998, 50.75926, 3697],
+        [36.30195, 50.75971, 3726],
+        [36.30286, 50.76021, 3735],
+        [36.3039, 50.76111, 3778],
+        [36.3057, 50.76115, 3814],
+        [36.30608, 50.76059, 3834],
+        [36.30746, 50.75927, 3879],
+        [36.30811, 50.75818, 3909],
+        [36.30907, 50.75717, 3950],
+        [36.30915, 50.75691, 3957],
+        [36.30952, 50.75682, 3968],
+        [36.30997, 50.75635, 3987],
+        [36.31059, 50.75549, 4021],
+        [36.31063, 50.75509, 4024],
+        [36.31095, 50.75491, 4032],
+        [36.31142, 50.75417, 4048],
+        [36.31188, 50.75374, 4066],
+        [36.31228, 50.75394, 4078],
+        [36.31249, 50.75359, 4079],
+        [36.31347, 50.75309, 4089],
+        [36.31443, 50.75291, 4139]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near حسنجون, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Shah_Alborz.JPG",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Shah_Alborz.JPG/500px-Shah_Alborz.JPG",
+      "author": "Arzang in Persian wikipedia, transferred here by M_samadi",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Shah_Alborz.JPG"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "IR-osm8442326624",
+    "name": "Seshakh",
+    "heightM": 4124,
+    "heightFt": 13530,
+    "prominenceM": 321,
+    "lat": 29.9316698,
+    "lon": 57.1589139,
+    "region": "Kerman and the south-east",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "Seshakh is a 4,124 m peak in the Kerman and the south-east, with about 321 m of prominence.",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+    },
+    "gear": {
+      "summer": [
+        "Mountaineering boots that take crampons, crampons and an ice axe",
+        "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a certified mountain guide)",
+        "Helmet",
+        "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
+        "Glacier glasses and high-factor sun cream",
+        "Map, altimeter or GPS, head torch; hut reservation"
+      ],
+      "winter": [
+        "Ski-mountaineering or winter alpinism only: full avalanche kit (transceiver, shovel, probe) and training",
+        "Check the avalanche bulletin; most huts are closed or have only a winter room outside summer"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Pathless, possibly loose or exposed ground",
+      "Afternoon thunderstorms in summer: start early",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "قناتغستان",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Seshakh%20mountain",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/8442326624",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "gearNeeded": [
+      "helmet",
+      "crampons",
+      "rope"
+    ]
+  },
+  {
+    "id": "IR-osm6873347427",
+    "name": "Haft Tanan",
+    "heightM": 4099,
+    "heightFt": 13448,
+    "prominenceM": 658,
+    "lat": 32.5036752,
+    "lon": 49.95705,
+    "region": "Zagros",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "Haft Tanan is a 4,099 m peak in the Zagros, with about 658 m of prominence.",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+    },
+    "gear": {
+      "summer": [
+        "Mountaineering boots that take crampons, crampons and an ice axe",
+        "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a certified mountain guide)",
+        "Helmet",
+        "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
+        "Glacier glasses and high-factor sun cream",
+        "Map, altimeter or GPS, head torch; hut reservation"
+      ],
+      "winter": [
+        "Ski-mountaineering or winter alpinism only: full avalanche kit (transceiver, shovel, probe) and training",
+        "Check the avalanche bulletin; most huts are closed or have only a winter room outside summer"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Pathless, possibly loose or exposed ground",
+      "Afternoon thunderstorms in summer: start early",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "شیخ علیخان",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Haft%20Tanan%20mountain",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/6873347427",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "gearNeeded": [
+      "helmet",
+      "crampons",
+      "rope"
+    ]
+  },
+  {
+    "id": "IR-osm5137591760",
+    "name": "Oshtoran Kuh",
+    "heightM": 4081,
+    "heightFt": 13389,
+    "prominenceM": 1928,
+    "lat": 33.3402396,
+    "lon": 49.3044445,
+    "region": "Zagros",
+    "difficulty": "challenging",
+    "difficultyReason": "The paths on this route have no SAC grade in OpenStreetMap, so the difficulty is uncertain: treat it as demanding.",
+    "summary": "Oshtoran Kuh is a 4,081 m peak in the Zagros, with about 1,928 m of prominence. The nearest village to the start of its shortest mapped route is بیدستانه.",
+    "normalRoute": {
+      "start": "The road end near بیدستانه",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 18,
+      "ascentM": 2220,
+      "typicalHours": "7.5-9.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 2,120 m over 9.1 km from the road end near بیدستانه to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high peaks from November to May"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "بیدستانه",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Oshtorankuh",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/5137591760",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [33.39884, 49.27348, 1960],
+        [33.3981, 49.27349, 1963],
+        [33.39689, 49.27314, 1996],
+        [33.39563, 49.27207, 2027],
+        [33.39497, 49.27219, 2012],
+        [33.39491, 49.27276, 2003],
+        [33.3946, 49.27319, 2021],
+        [33.39414, 49.27328, 2030],
+        [33.39283, 49.2742, 2051],
+        [33.39213, 49.27399, 2062],
+        [33.3909, 49.27444, 2064],
+        [33.38954, 49.27546, 2089],
+        [33.38915, 49.27612, 2106],
+        [33.3884, 49.27684, 2119],
+        [33.38755, 49.27712, 2128],
+        [33.38744, 49.27739, 2135],
+        [33.3865, 49.27803, 2160],
+        [33.38635, 49.27833, 2167],
+        [33.38524, 49.27852, 2183],
+        [33.38402, 49.27933, 2208],
+        [33.38329, 49.28003, 2230],
+        [33.3828, 49.28082, 2248],
+        [33.38238, 49.28202, 2264],
+        [33.38157, 49.28338, 2290],
+        [33.38092, 49.28386, 2298],
+        [33.37992, 49.28538, 2330],
+        [33.37931, 49.28546, 2335],
+        [33.37841, 49.28522, 2361],
+        [33.37786, 49.2862, 2382],
+        [33.3775, 49.28656, 2396],
+        [33.377, 49.28665, 2402],
+        [33.37632, 49.28719, 2423],
+        [33.37594, 49.28788, 2447],
+        [33.37564, 49.28799, 2451],
+        [33.37534, 49.28845, 2466],
+        [33.37495, 49.2883, 2479],
+        [33.37407, 49.28938, 2531],
+        [33.37411, 49.28958, 2531],
+        [33.37304, 49.29004, 2572],
+        [33.37198, 49.29127, 2619],
+        [33.37153, 49.2914, 2629],
+        [33.37088, 49.2913, 2641],
+        [33.36771, 49.29295, 2720],
+        [33.36631, 49.29454, 2804],
+        [33.36376, 49.29883, 2958],
+        [33.3632, 49.29947, 2988],
+        [33.3616, 49.2997, 3052],
+        [33.36085, 49.30007, 3089],
+        [33.36029, 49.30186, 3114],
+        [33.35956, 49.30157, 3159],
+        [33.35914, 49.3011, 3187],
+        [33.35688, 49.29951, 3335],
+        [33.35596, 49.29915, 3393],
+        [33.35499, 49.29783, 3488],
+        [33.35385, 49.29765, 3534],
+        [33.35239, 49.29835, 3577],
+        [33.35211, 49.29814, 3589],
+        [33.35105, 49.29801, 3606],
+        [33.35023, 49.2977, 3621],
+        [33.34967, 49.29791, 3624],
+        [33.34989, 49.29832, 3619],
+        [33.34985, 49.29905, 3617],
+        [33.35006, 49.3001, 3604],
+        [33.34999, 49.30116, 3603],
+        [33.35024, 49.30208, 3601],
+        [33.35008, 49.30389, 3635],
+        [33.3498, 49.30444, 3662],
+        [33.34978, 49.30481, 3672],
+        [33.34958, 49.3049, 3688],
+        [33.34941, 49.30557, 3711],
+        [33.34902, 49.30605, 3746],
+        [33.34853, 49.30577, 3767],
+        [33.3482, 49.30609, 3795],
+        [33.34738, 49.30584, 3823],
+        [33.34692, 49.30607, 3832],
+        [33.34653, 49.30598, 3836],
+        [33.34622, 49.30615, 3836],
+        [33.34576, 49.30607, 3855],
+        [33.34483, 49.30629, 3876],
+        [33.34383, 49.30566, 3915],
+        [33.34349, 49.30581, 3927],
+        [33.34242, 49.30497, 3957],
+        [33.34152, 49.30505, 3999],
+        [33.34054, 49.3044, 4044],
+        [33.34024, 49.30444, 4081]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near بیدستانه, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Green_plain_and_Oshtoran_Kooh.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Green_plain_and_Oshtoran_Kooh.jpg/500px-Green_plain_and_Oshtoran_Kooh.jpg",
+      "author": "Mahdi Kalhor",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Green_plain_and_Oshtoran_Kooh.jpg"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "IR-osm4302529075",
+    "name": "Sarmeshk",
+    "heightM": 4081,
+    "heightFt": 13389,
+    "prominenceM": 733,
+    "lat": 29.375535,
+    "lon": 57.1889318,
+    "region": "Kerman and the south-east",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "Sarmeshk is a 4,081 m peak in the Kerman and the south-east, with about 733 m of prominence.",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+    },
+    "gear": {
+      "summer": [
+        "Mountaineering boots that take crampons, crampons and an ice axe",
+        "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a certified mountain guide)",
+        "Helmet",
+        "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
+        "Glacier glasses and high-factor sun cream",
+        "Map, altimeter or GPS, head torch; hut reservation"
+      ],
+      "winter": [
+        "Ski-mountaineering or winter alpinism only: full avalanche kit (transceiver, shovel, probe) and training",
+        "Check the avalanche bulletin; most huts are closed or have only a winter room outside summer"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Pathless, possibly loose or exposed ground",
+      "Afternoon thunderstorms in summer: start early",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "بندر هنزا",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Sarmeshk%20mountain",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/4302529075",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "gearNeeded": [
+      "helmet",
+      "crampons",
+      "rope"
+    ]
+  },
+  {
+    "id": "IR-osm4919135530",
+    "name": "Naz",
+    "heightM": 4072,
+    "heightFt": 13360,
+    "prominenceM": 991,
+    "lat": 36.108389,
+    "lon": 51.0407586,
+    "region": "Alborz (Alam-Kuh and Takht-e Soleyman)",
+    "difficulty": "challenging",
+    "difficultyReason": "The paths on this route have no SAC grade in OpenStreetMap, so the difficulty is uncertain: treat it as demanding.",
+    "summary": "Naz is a 4,072 m peak in the Alborz (Alam-Kuh and Takht-e Soleyman), with about 991 m of prominence. The nearest village to the start of its shortest mapped route is کلوان.",
+    "normalRoute": {
+      "start": "The road end near کلوان",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 18,
+      "ascentM": 1690,
+      "typicalHours": "6.5-8",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,620 m over 8.8 km from the road end near کلوان to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high peaks from November to May"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "کلوان",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kuh-e_Naz",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/4919135530",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [36.07228, 51.109, 2450],
+        [36.07237, 51.10911, 2450],
+        [36.07258, 51.1088, 2471],
+        [36.07263, 51.10839, 2490],
+        [36.07238, 51.10753, 2504],
+        [36.0723, 51.10663, 2526],
+        [36.07244, 51.1064, 2541],
+        [36.07195, 51.10506, 2562],
+        [36.07214, 51.105, 2568],
+        [36.07235, 51.10405, 2602],
+        [36.07262, 51.10376, 2617],
+        [36.07245, 51.10322, 2622],
+        [36.07262, 51.102, 2652],
+        [36.07254, 51.10171, 2658],
+        [36.07297, 51.10071, 2686],
+        [36.0729, 51.1, 2690],
+        [36.07312, 51.09958, 2693],
+        [36.07399, 51.09906, 2706],
+        [36.07464, 51.09891, 2703],
+        [36.07533, 51.09699, 2726],
+        [36.07604, 51.09598, 2740],
+        [36.07646, 51.09443, 2752],
+        [36.07633, 51.09353, 2779],
+        [36.07659, 51.09226, 2801],
+        [36.07651, 51.0906, 2841],
+        [36.0768, 51.08991, 2868],
+        [36.07654, 51.08926, 2888],
+        [36.07689, 51.08842, 2929],
+        [36.07714, 51.08816, 2946],
+        [36.07726, 51.08757, 2966],
+        [36.07755, 51.08718, 2983],
+        [36.07806, 51.08692, 2997],
+        [36.0778, 51.08659, 3014],
+        [36.07783, 51.08615, 3036],
+        [36.07803, 51.08564, 3059],
+        [36.07829, 51.0856, 3053],
+        [36.07846, 51.08485, 3081],
+        [36.07922, 51.08358, 3109],
+        [36.07925, 51.08309, 3110],
+        [36.08037, 51.08246, 3135],
+        [36.08058, 51.08174, 3134],
+        [36.08089, 51.08131, 3127],
+        [36.08157, 51.08122, 3130],
+        [36.0823, 51.08138, 3146],
+        [36.083, 51.08062, 3152],
+        [36.08371, 51.08019, 3147],
+        [36.08464, 51.0803, 3145],
+        [36.08518, 51.08061, 3159],
+        [36.08713, 51.08034, 3187],
+        [36.0876, 51.07994, 3192],
+        [36.08802, 51.07996, 3198],
+        [36.08858, 51.07961, 3209],
+        [36.08901, 51.07901, 3212],
+        [36.08955, 51.07868, 3217],
+        [36.08998, 51.07726, 3238],
+        [36.0909, 51.07602, 3260],
+        [36.09148, 51.07396, 3319],
+        [36.09203, 51.07334, 3336],
+        [36.09242, 51.07149, 3402],
+        [36.09274, 51.07141, 3404],
+        [36.09294, 51.07103, 3421],
+        [36.09301, 51.07045, 3445],
+        [36.09357, 51.06921, 3469],
+        [36.09364, 51.06844, 3492],
+        [36.09446, 51.06591, 3561],
+        [36.09576, 51.06427, 3589],
+        [36.09585, 51.0637, 3600],
+        [36.09671, 51.06226, 3649],
+        [36.097, 51.06186, 3666],
+        [36.0975, 51.06168, 3682],
+        [36.09802, 51.06088, 3705],
+        [36.09833, 51.06079, 3708],
+        [36.09928, 51.05964, 3733],
+        [36.10011, 51.05855, 3756],
+        [36.10087, 51.05701, 3791],
+        [36.10393, 51.05494, 3865],
+        [36.10488, 51.05309, 3910],
+        [36.10571, 51.05122, 3943],
+        [36.10578, 51.0504, 3939],
+        [36.10624, 51.04957, 3963],
+        [36.10637, 51.04867, 3954],
+        [36.1071, 51.04761, 3956],
+        [36.10736, 51.04689, 3945],
+        [36.10745, 51.04511, 3985],
+        [36.1078, 51.04428, 4005],
+        [36.10773, 51.04388, 4013],
+        [36.10802, 51.04305, 4024],
+        [36.108, 51.04228, 4037],
+        [36.10839, 51.04076, 4072]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near کلوان, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/%D9%82%D9%84%D9%87_%D9%86%D8%A7%D8%B2.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/%D9%82%D9%84%D9%87_%D9%86%D8%A7%D8%B2.jpg/500px-%D9%82%D9%84%D9%87_%D9%86%D8%A7%D8%B2.jpg",
+      "author": "Golzadeh",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%D9%82%D9%84%D9%87_%D9%86%D8%A7%D8%B2.jpg"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "IR-osm4702016346",
+    "name": "West Doberar",
+    "heightM": 4072,
+    "heightFt": 13360,
+    "prominenceM": 1381,
+    "lat": 35.7659722,
+    "lon": 52.2301667,
+    "region": "Alborz (Damavand)",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "West Doberar is a 4,072 m peak in the Alborz (Damavand), with about 1,381 m of prominence.",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+    },
+    "gear": {
+      "summer": [
+        "Mountaineering boots that take crampons, crampons and an ice axe",
+        "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a certified mountain guide)",
+        "Helmet",
+        "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
+        "Glacier glasses and high-factor sun cream",
+        "Map, altimeter or GPS, head torch; hut reservation"
+      ],
+      "winter": [
+        "Ski-mountaineering or winter alpinism only: full avalanche kit (transceiver, shovel, probe) and training",
+        "Check the avalanche bulletin; most huts are closed or have only a winter room outside summer"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Pathless, possibly loose or exposed ground",
+      "Afternoon thunderstorms in summer: start early",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "لاسم",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=West%20Doberar%20mountain",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/4702016346",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "gearNeeded": [
+      "helmet",
+      "crampons",
+      "rope"
+    ]
+  },
+  {
+    "id": "IR-osm8047442414",
+    "name": "Qalikuh",
+    "heightM": 4070,
+    "heightFt": 13353,
+    "prominenceM": 1431,
+    "lat": 33.0586142,
+    "lon": 49.48661,
+    "region": "Zagros",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "Qalikuh is a 4,070 m peak in the Zagros, with about 1,431 m of prominence.",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+    },
+    "gear": {
+      "summer": [
+        "Mountaineering boots that take crampons, crampons and an ice axe",
+        "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a certified mountain guide)",
+        "Helmet",
+        "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
+        "Glacier glasses and high-factor sun cream",
+        "Map, altimeter or GPS, head torch; hut reservation"
+      ],
+      "winter": [
+        "Ski-mountaineering or winter alpinism only: full avalanche kit (transceiver, shovel, probe) and training",
+        "Check the avalanche bulletin; most huts are closed or have only a winter room outside summer"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Pathless, possibly loose or exposed ground",
+      "Afternoon thunderstorms in summer: start early",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "گله بردر",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Qalikuh%20mountain",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/8047442414",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "gearNeeded": [
+      "helmet",
+      "crampons",
+      "rope"
+    ]
+  },
+  {
+    "id": "IR-osm4425460409",
+    "name": "Shir Kuh",
+    "heightM": 4054,
+    "heightFt": 13301,
+    "prominenceM": 2271,
+    "lat": 31.6056074,
+    "lon": 54.0677243,
+    "region": "Kerman and the south-east",
+    "difficulty": "challenging",
+    "difficultyReason": "The paths on this route have no SAC grade in OpenStreetMap, so the difficulty is uncertain: treat it as demanding.",
+    "summary": "Shir Kuh is a 4,054 m peak in the Kerman and the south-east, with about 2,271 m of prominence. The nearest village to the start of its shortest mapped route is شیخ علیشاه.",
+    "normalRoute": {
+      "start": "The road end near شیخ علیشاه",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 9.4,
+      "ascentM": 1650,
+      "typicalHours": "4.5-6",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,470 m over 4.7 km from the road end near شیخ علیشاه to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high peaks from November to May"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "شیخ علیشاه",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shir_Kuh",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/4425460409",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Camptocamp",
+        "url": "https://www.camptocamp.org/waypoints/815696",
+        "kind": "guidebook"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [31.61424, 54.10407, 2585],
+        [31.61416, 54.10274, 2610],
+        [31.61313, 54.10021, 2670],
+        [31.61282, 54.09993, 2673],
+        [31.61187, 54.09791, 2723],
+        [31.61186, 54.09749, 2739],
+        [31.61163, 54.09723, 2749],
+        [31.61168, 54.0966, 2777],
+        [31.6112, 54.09533, 2809],
+        [31.61133, 54.09381, 2808],
+        [31.61183, 54.09294, 2838],
+        [31.61189, 54.09254, 2852],
+        [31.61169, 54.09174, 2876],
+        [31.61175, 54.09137, 2887],
+        [31.61246, 54.0904, 2924],
+        [31.61263, 54.08891, 2974],
+        [31.61287, 54.08833, 2995],
+        [31.61321, 54.08798, 3011],
+        [31.61313, 54.08743, 3041],
+        [31.61338, 54.08695, 3061],
+        [31.61329, 54.08674, 3076],
+        [31.61372, 54.08599, 3107],
+        [31.6134, 54.08481, 3177],
+        [31.61356, 54.08331, 3242],
+        [31.61347, 54.0824, 3301],
+        [31.6127, 54.08164, 3325],
+        [31.61198, 54.08133, 3315],
+        [31.6114, 54.08084, 3324],
+        [31.61176, 54.08054, 3358],
+        [31.61242, 54.08037, 3418],
+        [31.61158, 54.07915, 3472],
+        [31.61108, 54.07794, 3606],
+        [31.61187, 54.07799, 3605],
+        [31.61259, 54.07877, 3554],
+        [31.61332, 54.07833, 3615],
+        [31.61342, 54.07804, 3633],
+        [31.61323, 54.0777, 3648],
+        [31.61293, 54.07776, 3634],
+        [31.61208, 54.07751, 3650],
+        [31.61204, 54.07722, 3675],
+        [31.61029, 54.07681, 3710],
+        [31.60998, 54.07597, 3789],
+        [31.60919, 54.0748, 3889],
+        [31.6091, 54.07367, 3941],
+        [31.607, 54.06959, 4015],
+        [31.60603, 54.06845, 4032],
+        [31.60561, 54.06772, 4054]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near شیخ علیشاه, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Shokoh.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Shokoh.jpg/500px-Shokoh.jpg",
+      "author": "Micol.sky",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Shokoh.jpg"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "IR-osm5226427632",
+    "name": "Kahoon",
+    "heightM": 4049,
+    "heightFt": 13284,
+    "prominenceM": 366,
+    "lat": 36.0609674,
+    "lon": 51.9825084,
+    "region": "Alborz (Damavand)",
+    "difficulty": "easy",
+    "difficultyReason": "Mapped paths graded T1 (hiking) lead to the summit.",
+    "summary": "Kahoon is a 4,049 m peak in the Alborz (Damavand), with about 366 m of prominence. The nearest village to the start of its shortest mapped route is نمار.",
+    "normalRoute": {
+      "start": "جاده نمار و آبشار دریوک, near نمار",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 26,
+      "ascentM": 2040,
+      "typicalHours": "8.5-11.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,870 m over 13.2 km from جاده نمار و آبشار دریوک, near نمار to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high peaks from November to May"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "نمار",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Kahoon%20mountain",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/5226427632",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [36.09488, 52.07379, 2176],
+        [36.09423, 52.07295, 2173],
+        [36.09391, 52.07209, 2180],
+        [36.09381, 52.07125, 2184],
+        [36.09175, 52.0679, 2206],
+        [36.09102, 52.06578, 2220],
+        [36.08933, 52.06502, 2236],
+        [36.08878, 52.06463, 2243],
+        [36.08829, 52.06402, 2249],
+        [36.08699, 52.06395, 2254],
+        [36.08654, 52.06363, 2259],
+        [36.08631, 52.06381, 2259],
+        [36.08613, 52.06342, 2264],
+        [36.08586, 52.06324, 2267],
+        [36.08489, 52.06112, 2295],
+        [36.08366, 52.06043, 2301],
+        [36.08295, 52.06042, 2320],
+        [36.0826, 52.06006, 2329],
+        [36.08203, 52.06011, 2349],
+        [36.08148, 52.05944, 2351],
+        [36.08129, 52.05897, 2347],
+        [36.08022, 52.05841, 2361],
+        [36.07958, 52.0572, 2355],
+        [36.07906, 52.05731, 2355],
+        [36.07855, 52.05619, 2356],
+        [36.07831, 52.05629, 2357],
+        [36.07814, 52.0558, 2359],
+        [36.07834, 52.05467, 2358],
+        [36.078, 52.05407, 2360],
+        [36.07536, 52.05338, 2364],
+        [36.07388, 52.05392, 2369],
+        [36.07308, 52.05345, 2372],
+        [36.07259, 52.05343, 2381],
+        [36.07232, 52.05363, 2383],
+        [36.07221, 52.05332, 2393],
+        [36.07196, 52.05379, 2389],
+        [36.07132, 52.05422, 2412],
+        [36.07135, 52.05392, 2416],
+        [36.07046, 52.05387, 2444],
+        [36.07013, 52.05367, 2450],
+        [36.0699, 52.05313, 2459],
+        [36.06964, 52.05293, 2462],
+        [36.06952, 52.05241, 2471],
+        [36.06885, 52.05241, 2478],
+        [36.06698, 52.05184, 2515],
+        [36.06688, 52.05133, 2533],
+        [36.06699, 52.05056, 2556],
+        [36.06653, 52.05037, 2549],
+        [36.06595, 52.04885, 2561],
+        [36.06462, 52.0474, 2598],
+        [36.06396, 52.04725, 2590],
+        [36.06352, 52.04623, 2634],
+        [36.063, 52.04602, 2609],
+        [36.06278, 52.04569, 2613],
+        [36.06274, 52.04471, 2638],
+        [36.06196, 52.04257, 2691],
+        [36.06176, 52.04097, 2721],
+        [36.06133, 52.04023, 2736],
+        [36.06137, 52.03926, 2767],
+        [36.06123, 52.03878, 2780],
+        [36.06063, 52.03756, 2784],
+        [36.06041, 52.03626, 2795],
+        [36.05999, 52.03547, 2799],
+        [36.05977, 52.03463, 2808],
+        [36.05948, 52.03422, 2812],
+        [36.05975, 52.03403, 2829],
+        [36.05959, 52.03365, 2835],
+        [36.05987, 52.03341, 2857],
+        [36.05981, 52.03304, 2868],
+        [36.05952, 52.03278, 2861],
+        [36.05951, 52.03219, 2862],
+        [36.05982, 52.03158, 2869],
+        [36.0611, 52.02997, 2899],
+        [36.06157, 52.02745, 2908],
+        [36.06162, 52.02651, 2924],
+        [36.06127, 52.02545, 2929],
+        [36.06109, 52.02346, 2945],
+        [36.06063, 52.02265, 2938],
+        [36.0601, 52.02062, 2948],
+        [36.05934, 52.01887, 2974],
+        [36.05913, 52.017, 2998],
+        [36.05841, 52.01487, 3025],
+        [36.05788, 52.01464, 3009],
+        [36.05768, 52.01423, 3022],
+        [36.05778, 52.01396, 3029],
+        [36.05734, 52.01353, 3049],
+        [36.05589, 52.01249, 3099],
+        [36.05548, 52.01243, 3107],
+        [36.0549, 52.01139, 3142],
+        [36.05458, 52.01012, 3159],
+        [36.05533, 52.0086, 3175],
+        [36.05533, 52.0082, 3184],
+        [36.05457, 52.00688, 3224],
+        [36.05457, 52.00547, 3247],
+        [36.05374, 52.00373, 3290],
+        [36.05374, 52.00331, 3307],
+        [36.05325, 52.00229, 3330],
+        [36.05285, 52.00181, 3330],
+        [36.05254, 52.00074, 3360],
+        [36.05219, 52.00072, 3358],
+        [36.05209, 52.00012, 3366],
+        [36.05187, 52.00004, 3370],
+        [36.05183, 51.9998, 3408],
+        [36.05163, 51.99979, 3407],
+        [36.05154, 51.99938, 3417],
+        [36.05121, 51.99929, 3419],
+        [36.05108, 51.99831, 3464],
+        [36.05085, 51.99781, 3484],
+        [36.05068, 51.99775, 3485],
+        [36.05069, 51.99732, 3504],
+        [36.05037, 51.99707, 3511],
+        [36.05045, 51.99698, 3515],
+        [36.05032, 51.99684, 3520],
+        [36.05044, 51.99677, 3524],
+        [36.05002, 51.99644, 3535],
+        [36.05001, 51.99614, 3545],
+        [36.04982, 51.99604, 3546],
+        [36.04981, 51.99585, 3552],
+        [36.04962, 51.99582, 3550],
+        [36.0495, 51.99516, 3570],
+        [36.0492, 51.99503, 3575],
+        [36.04936, 51.99368, 3612],
+        [36.04958, 51.99308, 3622],
+        [36.04954, 51.99243, 3630],
+        [36.04972, 51.99205, 3638],
+        [36.05026, 51.992, 3658],
+        [36.05082, 51.99127, 3680],
+        [36.05142, 51.99122, 3707],
+        [36.05152, 51.99137, 3714],
+        [36.05226, 51.99103, 3744],
+        [36.05237, 51.99117, 3753],
+        [36.05268, 51.99112, 3766],
+        [36.05449, 51.99019, 3838],
+        [36.05807, 51.98597, 3977],
+        [36.05845, 51.98597, 3985],
+        [36.05859, 51.98568, 3993],
+        [36.05873, 51.98571, 3996],
+        [36.05896, 51.98542, 4005],
+        [36.05931, 51.98552, 4005],
+        [36.06044, 51.98396, 4041],
+        [36.0607, 51.98373, 4040],
+        [36.06081, 51.98387, 4037],
+        [36.06097, 51.98251, 4049]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from جاده نمار و آبشار دریوک, near نمار, out and back",
+    "gearNeeded": []
+  },
+  {
+    "id": "IR-osm6248701371",
+    "name": "Shahankuh",
+    "heightM": 4019,
+    "heightFt": 13186,
+    "prominenceM": 1409,
+    "lat": 32.8034131,
+    "lon": 49.9818495,
+    "region": "Zagros",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "Shahankuh is a 4,019 m peak in the Zagros, with about 1,409 m of prominence.",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+    },
+    "gear": {
+      "summer": [
+        "Mountaineering boots that take crampons, crampons and an ice axe",
+        "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a certified mountain guide)",
+        "Helmet",
+        "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
+        "Glacier glasses and high-factor sun cream",
+        "Map, altimeter or GPS, head torch; hut reservation"
+      ],
+      "winter": [
+        "Ski-mountaineering or winter alpinism only: full avalanche kit (transceiver, shovel, probe) and training",
+        "Check the avalanche bulletin; most huts are closed or have only a winter room outside summer"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Pathless, possibly loose or exposed ground",
+      "Afternoon thunderstorms in summer: start early",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "زمستانه",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Shahankuh%20mountain",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/6248701371",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "gearNeeded": [
+      "helmet",
+      "crampons",
+      "rope"
+    ]
+  },
+  {
+    "id": "IR-osm6221932261",
+    "name": "Varevasht",
+    "heightM": 4017,
+    "heightFt": 13179,
+    "prominenceM": 873,
+    "lat": 36.2873989,
+    "lon": 51.3545399,
+    "region": "Alborz (Damavand)",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "Varevasht is a 4,017 m peak in the Alborz (Damavand), with about 873 m of prominence.",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+    },
+    "gear": {
+      "summer": [
+        "Mountaineering boots that take crampons, crampons and an ice axe",
+        "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a certified mountain guide)",
+        "Helmet",
+        "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
+        "Glacier glasses and high-factor sun cream",
+        "Map, altimeter or GPS, head torch; hut reservation"
+      ],
+      "winter": [
+        "Ski-mountaineering or winter alpinism only: full avalanche kit (transceiver, shovel, probe) and training",
+        "Check the avalanche bulletin; most huts are closed or have only a winter room outside summer"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Pathless, possibly loose or exposed ground",
+      "Afternoon thunderstorms in summer: start early",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "هریجان",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Varevasht",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/6221932261",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "gearNeeded": [
+      "helmet",
+      "crampons",
+      "rope"
+    ]
+  },
+  {
+    "id": "IR-osm6864033510",
+    "name": "Parchenan",
+    "heightM": 4016,
+    "heightFt": 13176,
+    "prominenceM": 1172,
+    "lat": 35.9618356,
+    "lon": 52.5934875,
+    "region": "Alborz (Damavand)",
+    "difficulty": "challenging",
+    "difficultyReason": "The paths on this route have no SAC grade in OpenStreetMap, so the difficulty is uncertain: treat it as demanding.",
+    "summary": "Parchenan is a 4,016 m peak in the Alborz (Damavand), with about 1,172 m of prominence. The nearest village to the start of its shortest mapped route is چرات.",
+    "normalRoute": {
+      "start": "The road end near چرات",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 19,
+      "ascentM": 1890,
+      "typicalHours": "7-9",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,850 m over 9.4 km from the road end near چرات to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high peaks from November to May"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "چرات",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Parchenan%20mountain",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/6864033510",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [35.97541, 52.67475, 2167],
+        [35.97516, 52.67406, 2170],
+        [35.97465, 52.67337, 2175],
+        [35.97436, 52.67205, 2187],
+        [35.97343, 52.67, 2207],
+        [35.97325, 52.66838, 2214],
+        [35.9734, 52.6678, 2220],
+        [35.97305, 52.66733, 2216],
+        [35.97279, 52.66723, 2214],
+        [35.97264, 52.66666, 2216],
+        [35.97279, 52.6664, 2219],
+        [35.97266, 52.66614, 2220],
+        [35.9724, 52.66616, 2219],
+        [35.97169, 52.66499, 2229],
+        [35.97149, 52.66406, 2239],
+        [35.97015, 52.66235, 2265],
+        [35.96971, 52.66201, 2272],
+        [35.96929, 52.66128, 2284],
+        [35.96804, 52.66044, 2337],
+        [35.9679, 52.66019, 2364],
+        [35.96759, 52.66039, 2350],
+        [35.96714, 52.65984, 2417],
+        [35.96662, 52.65978, 2410],
+        [35.96638, 52.65899, 2452],
+        [35.96563, 52.65823, 2444],
+        [35.96562, 52.65718, 2477],
+        [35.96518, 52.65639, 2475],
+        [35.96486, 52.65527, 2483],
+        [35.96473, 52.65525, 2474],
+        [35.96484, 52.65378, 2511],
+        [35.96462, 52.65279, 2525],
+        [35.96388, 52.65143, 2562],
+        [35.96345, 52.65093, 2573],
+        [35.96304, 52.64912, 2631],
+        [35.96271, 52.64833, 2641],
+        [35.96281, 52.64672, 2678],
+        [35.96245, 52.64558, 2693],
+        [35.96244, 52.64451, 2714],
+        [35.96257, 52.64415, 2729],
+        [35.96228, 52.64289, 2735],
+        [35.96247, 52.64224, 2748],
+        [35.96215, 52.64006, 2761],
+        [35.9623, 52.63921, 2781],
+        [35.96216, 52.63853, 2785],
+        [35.96178, 52.63801, 2787],
+        [35.96164, 52.63722, 2798],
+        [35.96183, 52.63625, 2818],
+        [35.96155, 52.63529, 2829],
+        [35.96149, 52.63421, 2846],
+        [35.96172, 52.63182, 2896],
+        [35.96142, 52.63139, 2898],
+        [35.96146, 52.63074, 2920],
+        [35.9613, 52.6304, 2924],
+        [35.96032, 52.62892, 2955],
+        [35.96012, 52.62792, 2974],
+        [35.95962, 52.62705, 2975],
+        [35.95946, 52.62617, 2996],
+        [35.96009, 52.62462, 3033],
+        [35.96006, 52.62395, 3042],
+        [35.96033, 52.62314, 3055],
+        [35.96023, 52.6225, 3060],
+        [35.96062, 52.62187, 3078],
+        [35.96016, 52.62082, 3077],
+        [35.96051, 52.61913, 3096],
+        [35.96048, 52.61719, 3122],
+        [35.96072, 52.61525, 3152],
+        [35.96099, 52.61475, 3161],
+        [35.96098, 52.61413, 3176],
+        [35.96134, 52.61323, 3196],
+        [35.96143, 52.61251, 3212],
+        [35.96137, 52.61054, 3251],
+        [35.96153, 52.60969, 3273],
+        [35.96133, 52.60918, 3282],
+        [35.9617, 52.60888, 3300],
+        [35.96208, 52.60787, 3337],
+        [35.9624, 52.60767, 3356],
+        [35.96251, 52.60737, 3372],
+        [35.96242, 52.60709, 3380],
+        [35.96264, 52.60645, 3419],
+        [35.9628, 52.60637, 3429],
+        [35.96308, 52.60534, 3498],
+        [35.963, 52.60449, 3544],
+        [35.96264, 52.60363, 3558],
+        [35.96288, 52.6034, 3584],
+        [35.96305, 52.60289, 3613],
+        [35.96304, 52.60224, 3638],
+        [35.96348, 52.60236, 3653],
+        [35.96542, 52.6001, 3775],
+        [35.9664, 52.59961, 3806],
+        [35.9668, 52.59886, 3806],
+        [35.96671, 52.59826, 3805],
+        [35.96592, 52.59746, 3811],
+        [35.96572, 52.59745, 3813],
+        [35.96551, 52.59687, 3813],
+        [35.96502, 52.59651, 3818],
+        [35.96476, 52.59597, 3823],
+        [35.96433, 52.59625, 3836],
+        [35.96392, 52.59558, 3860],
+        [35.96401, 52.59484, 3862],
+        [35.96337, 52.59435, 3906],
+        [35.96322, 52.59363, 3926],
+        [35.96288, 52.59341, 3950],
+        [35.96281, 52.59316, 3954],
+        [35.96238, 52.59311, 3973],
+        [35.96184, 52.59349, 4016]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near چرات, out and back",
+    "gearNeeded": []
+  },
+  {
+    "id": "IR-osm6567079307",
+    "name": "Kormakooh",
+    "heightM": 4009,
+    "heightFt": 13153,
+    "prominenceM": 366,
+    "lat": 36.4566687,
+    "lon": 51.0041093,
+    "region": "Alborz (Alam-Kuh and Takht-e Soleyman)",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "Kormakooh is a 4,009 m peak in the Alborz (Alam-Kuh and Takht-e Soleyman), with about 366 m of prominence.",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+    },
+    "gear": {
+      "summer": [
+        "Mountaineering boots that take crampons, crampons and an ice axe",
+        "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a certified mountain guide)",
+        "Helmet",
+        "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
+        "Glacier glasses and high-factor sun cream",
+        "Map, altimeter or GPS, head torch; hut reservation"
+      ],
+      "winter": [
+        "Ski-mountaineering or winter alpinism only: full avalanche kit (transceiver, shovel, probe) and training",
+        "Check the avalanche bulletin; most huts are closed or have only a winter room outside summer"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Pathless, possibly loose or exposed ground",
+      "Afternoon thunderstorms in summer: start early",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "مازیچال",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Kormakooh%20mountain",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/6567079307",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "gearNeeded": [
+      "helmet",
+      "crampons",
+      "rope"
+    ]
+  },
+  {
+    "id": "IR-osm7319610184",
+    "name": "Barf Khaneh",
+    "heightM": 4005,
+    "heightFt": 13140,
+    "prominenceM": 786,
+    "lat": 31.5484927,
+    "lon": 54.1474092,
+    "region": "Kerman and the south-east",
+    "difficulty": "challenging",
+    "difficultyReason": "The paths on this route have no SAC grade in OpenStreetMap, so the difficulty is uncertain: treat it as demanding.",
+    "summary": "Barf Khaneh is a 4,005 m peak in the Kerman and the south-east, with about 786 m of prominence. The nearest village to the start of its shortest mapped route is طرزجان.",
+    "normalRoute": {
+      "start": "The road end near طرزجان",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 11,
+      "ascentM": 1620,
+      "typicalHours": "5-6.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,600 m over 5.3 km from the road end near طرزجان to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Map app with offline maps",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Snow covers the high peaks from November to May"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "طرزجان",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Barf%20Khaneh%20mountain",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/7319610184",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [31.58048, 54.16459, 2406],
+        [31.57986, 54.16412, 2422],
+        [31.57961, 54.16372, 2433],
+        [31.57788, 54.16304, 2442],
+        [31.57776, 54.16236, 2467],
+        [31.57717, 54.16204, 2473],
+        [31.57585, 54.16086, 2496],
+        [31.57517, 54.15962, 2533],
+        [31.57478, 54.15926, 2530],
+        [31.57458, 54.15843, 2550],
+        [31.57391, 54.15771, 2550],
+        [31.57359, 54.15699, 2566],
+        [31.57302, 54.15635, 2573],
+        [31.57264, 54.1562, 2573],
+        [31.57263, 54.15591, 2584],
+        [31.57197, 54.15505, 2606],
+        [31.5716, 54.15488, 2605],
+        [31.57137, 54.15415, 2623],
+        [31.57084, 54.15399, 2621],
+        [31.56982, 54.15287, 2656],
+        [31.5692, 54.15266, 2670],
+        [31.56828, 54.15265, 2691],
+        [31.56808, 54.1517, 2717],
+        [31.56768, 54.15112, 2731],
+        [31.56727, 54.15101, 2745],
+        [31.5668, 54.15049, 2761],
+        [31.5659, 54.14995, 2796],
+        [31.56502, 54.14914, 2839],
+        [31.56432, 54.14897, 2860],
+        [31.5614, 54.14701, 3020],
+        [31.56087, 54.14689, 3059],
+        [31.56083, 54.14591, 3094],
+        [31.55988, 54.14521, 3188],
+        [31.55951, 54.14524, 3221],
+        [31.55848, 54.14479, 3285],
+        [31.55741, 54.14421, 3350],
+        [31.55668, 54.14352, 3402],
+        [31.5563, 54.14347, 3427],
+        [31.55606, 54.14274, 3463],
+        [31.55576, 54.14236, 3500],
+        [31.55593, 54.14143, 3540],
+        [31.55536, 54.14151, 3581],
+        [31.55531, 54.14124, 3603],
+        [31.55511, 54.14129, 3624],
+        [31.55472, 54.14093, 3676],
+        [31.55445, 54.14096, 3692],
+        [31.55446, 54.14084, 3689],
+        [31.55422, 54.14084, 3693],
+        [31.55426, 54.1407, 3687],
+        [31.55346, 54.14085, 3694],
+        [31.55369, 54.14115, 3724],
+        [31.5534, 54.14129, 3735],
+        [31.55267, 54.14244, 3805],
+        [31.55221, 54.14285, 3836],
+        [31.55207, 54.14339, 3835],
+        [31.55065, 54.14456, 3863],
+        [31.54995, 54.1448, 3884],
+        [31.54961, 54.14471, 3896],
+        [31.54949, 54.145, 3892],
+        [31.54957, 54.14545, 3887],
+        [31.54945, 54.14534, 3888],
+        [31.54904, 54.1458, 3895],
+        [31.54873, 54.14656, 3918],
+        [31.54827, 54.1471, 3924],
+        [31.54849, 54.14714, 3921],
+        [31.54849, 54.14741, 4005]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near طرزجان, out and back",
+    "gearNeeded": []
+  }
+]

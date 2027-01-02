@@ -1,0 +1,672 @@
+[
+  {
+    "id": "TZ-osm318580515",
+    "name": "Kibo",
+    "heightM": 5895,
+    "heightFt": 19341,
+    "prominenceM": null,
+    "lat": -3.0646232,
+    "lon": 37.3585786,
+    "region": "Kilimanjaro",
+    "difficulty": "challenging",
+    "difficultyReason": "Non-technical trek (T3) to 5,895 m, but the altitude is serious; a licensed guide and park permit are compulsory.",
+    "summary": "Kibo is the highest of Kilimanjaro's three volcanic cones; its summit, Uhuru Peak, is the highest point in Africa.",
+    "normalRoute": {
+      "start": "Machame, Marangu or Londorossi gates (Kilimanjaro National Park)",
+      "parking": "Park gate (transfer from Moshi)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-8 days round trip",
+      "description": "Several routes (Marangu, Machame, Lemosho, Rongai) climb through rainforest, heath and alpine desert to high camps at Barafu or Kibo hut. Summit night climbs to Stella Point or Gilman's Point on the crater rim, then along the rim to Uhuru Peak. Longer routes give better acclimatisation and summit success."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Park map; guides are compulsory",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Rainy seasons (March-May, November) make the trails muddy and the summit icy"
+      ]
+    },
+    "bestMonths": [
+      "Jan",
+      "Feb",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "The dry seasons (January-February and June-October) are best; the long rains fall from March to May.",
+    "hazards": [
+      "Altitude sickness: the main cause of failed summits and of deaths",
+      "Cold on summit night",
+      "Compulsory guide and park fees"
+    ],
+    "nearestTown": "Moshi",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Kibo%20mountain",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/318580515",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Tanzania Meteorological Authority)",
+        "url": "https://www.meteo.go.tz/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Glacier_at_summit_of_Mt_Kilimanjaro_001.JPG",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Glacier_at_summit_of_Mt_Kilimanjaro_001.JPG/500px-Glacier_at_summit_of_Mt_Kilimanjaro_001.JPG",
+      "author": "Yosemite.",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Glacier_at_summit_of_Mt_Kilimanjaro_001.JPG"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "TZ-osm318579794",
+    "name": "Mawenzi",
+    "heightM": 5149,
+    "heightFt": 16893,
+    "prominenceM": 851,
+    "lat": -3.0933462,
+    "lon": 37.456359,
+    "region": "Kilimanjaro",
+    "difficulty": "technical",
+    "difficultyReason": "Loose, rotten rock climbing; Kilimanjaro National Park only allows it with special permission.",
+    "summary": "Mawenzi is Kilimanjaro's jagged second summit, a deeply eroded volcanic cone east of Kibo.",
+    "normalRoute": {
+      "start": "Mawenzi Tarn hut (Rongai route)",
+      "parking": "Rongai gate",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "Technical climb from Mawenzi Tarn",
+      "description": "The Rongai route passes Mawenzi Tarn hut below the peak. The summit (Hans Meyer Peak) needs technical climbing on very poor rock and a special permit."
+    },
+    "gear": {
+      "summer": [
+        "Mountaineering boots that take crampons, crampons and an ice axe",
+        "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a certified mountain guide)",
+        "Helmet",
+        "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
+        "Glacier glasses and high-factor sun cream",
+        "Map, altimeter or GPS, head torch; hut reservation"
+      ],
+      "winter": [
+        "Ski-mountaineering or winter alpinism only: full avalanche kit (transceiver, shovel, probe) and training",
+        "Check the avalanche bulletin; most huts are closed or have only a winter room outside summer"
+      ]
+    },
+    "bestMonths": [
+      "Jan",
+      "Feb",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "Dry seasons.",
+    "hazards": [
+      "Very loose rock",
+      "Special permit needed"
+    ],
+    "nearestTown": "Moshi",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mawenzi",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/318579794",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Tanzania Meteorological Authority)",
+        "url": "https://www.meteo.go.tz/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Mawenzi-from-Kibohut_800600.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Mawenzi-from-Kibohut_800600.jpg/500px-Mawenzi-from-Kibohut_800600.jpg",
+      "author": "ProfessorX",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Mawenzi-from-Kibohut_800600.jpg"
+    },
+    "gearNeeded": [
+      "helmet",
+      "crampons",
+      "rope"
+    ]
+  },
+  {
+    "id": "TZ-osm568971584",
+    "name": "Mount Meru",
+    "heightM": 4562.1,
+    "heightFt": 14968,
+    "prominenceM": 3189,
+    "lat": -3.2434311,
+    "lon": 36.7497884,
+    "region": "Meru (Arusha National Park)",
+    "difficulty": "challenging",
+    "difficultyReason": "Steep trek (T3) on a narrow crater-rim ridge to 4,562 m; an armed ranger escort is compulsory in Arusha National Park.",
+    "summary": "Mount Meru is Tanzania's second-highest mountain, a steep volcano above Arusha, often climbed to acclimatise for Kilimanjaro.",
+    "normalRoute": {
+      "start": "Momella Gate (Arusha National Park)",
+      "parking": "Momella Gate",
+      "distanceKm": 21,
+      "ascentM": 2170,
+      "typicalHours": "3-4 days round trip",
+      "description": "From Momella Gate climb via Miriakamba and Saddle huts, then make a night ascent along the narrow crater rim to Socialist Peak."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Park map; guides are compulsory",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Rainy seasons (March-May, November) make the trails muddy and the summit icy"
+      ]
+    },
+    "bestMonths": [
+      "Jan",
+      "Feb",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "seasonNotes": "Dry seasons, as for Kilimanjaro.",
+    "hazards": [
+      "Exposed crater-rim ridge",
+      "Altitude",
+      "Wildlife in the lower forest (ranger escort required)"
+    ],
+    "nearestTown": "Arusha",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Mount%20Meru%20mountain",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/568971584",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Tanzania Meteorological Authority)",
+        "url": "https://www.meteo.go.tz/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Routes on Camptocamp (2)",
+        "url": "https://www.camptocamp.org/waypoints/162882",
+        "kind": "guidebook"
+      }
+    ],
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [-3.22897, 36.79936, 2519],
+        [-3.22848, 36.79971, 2514],
+        [-3.22761, 36.79959, 2519],
+        [-3.22732, 36.79974, 2515],
+        [-3.22674, 36.7997, 2515],
+        [-3.22622, 36.7992, 2535],
+        [-3.22509, 36.79917, 2553],
+        [-3.22478, 36.79895, 2562],
+        [-3.22521, 36.79847, 2583],
+        [-3.22496, 36.79787, 2607],
+        [-3.2253, 36.79769, 2620],
+        [-3.22538, 36.79718, 2646],
+        [-3.2253, 36.79664, 2666],
+        [-3.22508, 36.79637, 2672],
+        [-3.22532, 36.79596, 2689],
+        [-3.22541, 36.79525, 2705],
+        [-3.22525, 36.7949, 2713],
+        [-3.22648, 36.79285, 2789],
+        [-3.2262, 36.79246, 2802],
+        [-3.22684, 36.79255, 2791],
+        [-3.22675, 36.79239, 2796],
+        [-3.22685, 36.79238, 2794],
+        [-3.22618, 36.7917, 2828],
+        [-3.22636, 36.7914, 2833],
+        [-3.22609, 36.79122, 2845],
+        [-3.22611, 36.79107, 2853],
+        [-3.22529, 36.79078, 2869],
+        [-3.22549, 36.79038, 2892],
+        [-3.22554, 36.78969, 2919],
+        [-3.22572, 36.78948, 2922],
+        [-3.22547, 36.78888, 2950],
+        [-3.22499, 36.78835, 2979],
+        [-3.22468, 36.78698, 3051],
+        [-3.22454, 36.78526, 3121],
+        [-3.22376, 36.78462, 3150],
+        [-3.22343, 36.78358, 3186],
+        [-3.22295, 36.78356, 3190],
+        [-3.22187, 36.78211, 3242],
+        [-3.22092, 36.78206, 3253],
+        [-3.22037, 36.7807, 3311],
+        [-3.22032, 36.77939, 3362],
+        [-3.22053, 36.77799, 3421],
+        [-3.21941, 36.77711, 3452],
+        [-3.22038, 36.77518, 3511],
+        [-3.21909, 36.77363, 3567],
+        [-3.21845, 36.77336, 3569],
+        [-3.21795, 36.77331, 3570],
+        [-3.21816, 36.77294, 3575],
+        [-3.21771, 36.77188, 3588],
+        [-3.21783, 36.77144, 3591],
+        [-3.21766, 36.77078, 3595],
+        [-3.21826, 36.76988, 3605],
+        [-3.21813, 36.7697, 3606],
+        [-3.21797, 36.76843, 3620],
+        [-3.21778, 36.76824, 3620],
+        [-3.21774, 36.76793, 3623],
+        [-3.21808, 36.76743, 3626],
+        [-3.21873, 36.76738, 3644],
+        [-3.21861, 36.76722, 3643],
+        [-3.21872, 36.76723, 3646],
+        [-3.21869, 36.76688, 3647],
+        [-3.21897, 36.767, 3658],
+        [-3.21896, 36.76689, 3657],
+        [-3.21918, 36.7669, 3667],
+        [-3.21907, 36.7668, 3662],
+        [-3.21935, 36.76677, 3674],
+        [-3.21912, 36.76669, 3664],
+        [-3.21914, 36.76646, 3665],
+        [-3.21924, 36.76633, 3670],
+        [-3.21934, 36.76654, 3674],
+        [-3.21976, 36.76597, 3697],
+        [-3.21983, 36.76605, 3700],
+        [-3.2202, 36.76568, 3721],
+        [-3.22016, 36.76578, 3719],
+        [-3.22037, 36.76575, 3729],
+        [-3.22034, 36.76543, 3729],
+        [-3.22079, 36.76556, 3753],
+        [-3.22113, 36.76508, 3766],
+        [-3.22136, 36.7652, 3781],
+        [-3.22155, 36.76504, 3789],
+        [-3.22178, 36.7651, 3803],
+        [-3.2222, 36.76476, 3821],
+        [-3.22286, 36.76464, 3848],
+        [-3.22314, 36.76476, 3855],
+        [-3.22337, 36.76458, 3858],
+        [-3.22328, 36.76422, 3843],
+        [-3.22362, 36.76389, 3840],
+        [-3.22345, 36.76262, 3797],
+        [-3.22382, 36.76239, 3808],
+        [-3.22375, 36.76189, 3804],
+        [-3.22399, 36.76123, 3808],
+        [-3.22371, 36.76028, 3824],
+        [-3.22416, 36.7596, 3847],
+        [-3.22433, 36.75877, 3861],
+        [-3.22488, 36.75771, 3901],
+        [-3.22459, 36.75734, 3889],
+        [-3.22448, 36.75674, 3876],
+        [-3.22483, 36.75655, 3891],
+        [-3.22519, 36.75657, 3912],
+        [-3.2256, 36.75623, 3924],
+        [-3.22591, 36.75512, 3951],
+        [-3.22628, 36.75472, 3973],
+        [-3.2263, 36.75435, 3970],
+        [-3.22664, 36.7536, 3976],
+        [-3.22763, 36.7528, 4017],
+        [-3.2279, 36.75214, 4021],
+        [-3.2285, 36.75132, 4026],
+        [-3.22965, 36.7504, 4066],
+        [-3.23096, 36.74975, 4123],
+        [-3.23186, 36.74963, 4162],
+        [-3.23206, 36.74924, 4158],
+        [-3.23313, 36.74871, 4191],
+        [-3.23369, 36.74869, 4217],
+        [-3.23401, 36.74851, 4223],
+        [-3.23476, 36.74862, 4260],
+        [-3.23505, 36.7488, 4273],
+        [-3.23559, 36.74877, 4290],
+        [-3.23603, 36.74847, 4290],
+        [-3.23752, 36.74801, 4318],
+        [-3.23784, 36.74812, 4329],
+        [-3.23854, 36.74801, 4350],
+        [-3.23886, 36.74806, 4358],
+        [-3.23895, 36.7482, 4360],
+        [-3.239, 36.7481, 4361],
+        [-3.24144, 36.7482, 4401],
+        [-3.24281, 36.74874, 4467],
+        [-3.24288, 36.74893, 4477],
+        [-3.24304, 36.74895, 4479],
+        [-3.24301, 36.74914, 4487],
+        [-3.24319, 36.74924, 4493],
+        [-3.24343, 36.74979, 4562]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM"
+    ],
+    "estimateBasis": "Shortest mapped route from Mountain Trail, near Mwakeny, Ngarenanyuki, out and back",
+    "gearNeeded": []
+  },
+  {
+    "id": "TZ-osm3946309478",
+    "name": "Loolmalasin",
+    "heightM": 3648,
+    "heightFt": 11969,
+    "prominenceM": null,
+    "lat": -3.0510149,
+    "lon": 35.8220722,
+    "region": "Tanzanian highlands",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "Loolmalasin is a 3,648 m peak in the Tanzanian highlands.",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+    },
+    "gear": {
+      "summer": [
+        "Mountaineering boots that take crampons, crampons and an ice axe",
+        "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a certified mountain guide)",
+        "Helmet",
+        "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
+        "Glacier glasses and high-factor sun cream",
+        "Map, altimeter or GPS, head torch; hut reservation"
+      ],
+      "winter": [
+        "Ski-mountaineering or winter alpinism only: full avalanche kit (transceiver, shovel, probe) and training",
+        "Check the avalanche bulletin; most huts are closed or have only a winter room outside summer"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Pathless, possibly loose or exposed ground",
+      "Afternoon thunderstorms in summer: start early",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "Bulati",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Loolmalasin%20mountain",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/3946309478",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Tanzania Meteorological Authority)",
+        "url": "https://www.meteo.go.tz/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "gearNeeded": [
+      "helmet",
+      "crampons",
+      "rope"
+    ]
+  },
+  {
+    "id": "TZ-osm1093952434",
+    "name": "Mt Hanang",
+    "heightM": 3420,
+    "heightFt": 11220,
+    "prominenceM": 2050,
+    "lat": -4.4337658,
+    "lon": 35.4016732,
+    "region": "Tanzanian highlands",
+    "difficulty": "challenging",
+    "difficultyReason": "The paths on this route have no SAC grade in OpenStreetMap, so the difficulty is uncertain: treat it as demanding.",
+    "summary": "Mt Hanang is a 3,420 m peak in the Tanzanian highlands, with about 2,050 m of prominence. The nearest village to the start of its shortest mapped route is Barjomot.",
+    "normalRoute": {
+      "start": "The road end near Barjomot",
+      "parking": "No named car park is mapped at the start: check local signs",
+      "distanceKm": 8.8,
+      "ascentM": 1400,
+      "typicalHours": "4-5.5",
+      "description": "Outline estimated from map data, not a described route. The shortest mapped route climbs about 1,400 m over 4.4 km from the road end near Barjomot to the summit. Return the same way. Check a guidebook or local advice for the usual route and its current conditions before you go."
+    },
+    "gear": {
+      "summer": [
+        "Sturdy mountain boots with a good grip",
+        "Waterproof jacket, warm layer, hat and gloves (it can snow at any time of year above 2,500 m)",
+        "Park map; guides are compulsory",
+        "Food, plenty of water, sun cream and sunglasses",
+        "Helmet on rocky and cable-protected routes"
+      ],
+      "winter": [
+        "Winter: ski touring or snowshoeing only, with avalanche transceiver, shovel and probe and the training to use them",
+        "Rainy seasons (March-May, November) make the trails muddy and the summit icy"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high paths into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Afternoon thunderstorms in summer: start early",
+      "Steep ground, and old snow patches into early summer",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "Barjomot",
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mount_Hanang",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1093952434",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Tanzania Meteorological Authority)",
+        "url": "https://www.meteo.go.tz/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "route": {
+      "line": [
+        [-4.40005, 35.41202, 2021],
+        [-4.40115, 35.41194, 2039],
+        [-4.40253, 35.41054, 2078],
+        [-4.40508, 35.40948, 2172],
+        [-4.40634, 35.40875, 2220],
+        [-4.40726, 35.40866, 2244],
+        [-4.40809, 35.4084, 2264],
+        [-4.40853, 35.40866, 2269],
+        [-4.40945, 35.40836, 2288],
+        [-4.40953, 35.40815, 2293],
+        [-4.4099, 35.40799, 2303],
+        [-4.41088, 35.4071, 2345],
+        [-4.41144, 35.40693, 2362],
+        [-4.41172, 35.40667, 2375],
+        [-4.41215, 35.4058, 2413],
+        [-4.41257, 35.40549, 2430],
+        [-4.41299, 35.40544, 2441],
+        [-4.41359, 35.40476, 2477],
+        [-4.41358, 35.40425, 2491],
+        [-4.41387, 35.40399, 2507],
+        [-4.41499, 35.40367, 2554],
+        [-4.41624, 35.40278, 2617],
+        [-4.41742, 35.40259, 2668],
+        [-4.41774, 35.40273, 2683],
+        [-4.41866, 35.40246, 2731],
+        [-4.41922, 35.40189, 2755],
+        [-4.41978, 35.40172, 2775],
+        [-4.42059, 35.40114, 2820],
+        [-4.42118, 35.40089, 2852],
+        [-4.42224, 35.40077, 2907],
+        [-4.42291, 35.4005, 2946],
+        [-4.42319, 35.40021, 2960],
+        [-4.42502, 35.4002, 3058],
+        [-4.42586, 35.40075, 3111],
+        [-4.42615, 35.40111, 3136],
+        [-4.42713, 35.4013, 3172],
+        [-4.42833, 35.40124, 3228],
+        [-4.42956, 35.40094, 3293],
+        [-4.4309, 35.4011, 3344],
+        [-4.43168, 35.40135, 3354],
+        [-4.43337, 35.40145, 3358],
+        [-4.43377, 35.40167, 3420]
+      ]
+    },
+    "estimated": [
+      "distanceKm",
+      "ascentM",
+      "typicalHours"
+    ],
+    "estimateBasis": "Shortest mapped route from the road end near Barjomot, out and back",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Mount_Hanang.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Mount_Hanang.jpg/500px-Mount_Hanang.jpg",
+      "author": "Emesik",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Mount_Hanang.jpg"
+    },
+    "gearNeeded": []
+  },
+  {
+    "id": "TZ-osm1843883856",
+    "name": "Mount Lemakarot",
+    "heightM": 3133,
+    "heightFt": 10279,
+    "prominenceM": 654,
+    "lat": -3.1674231,
+    "lon": 35.3723705,
+    "region": "Tanzanian highlands",
+    "difficulty": null,
+    "difficultyReason": "",
+    "summary": "Mount Lemakarot is a 3,133 m peak in the Tanzanian highlands, with about 654 m of prominence.",
+    "normalRoute": {
+      "start": "",
+      "parking": "",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "",
+      "description": "No known route: no mapped path comes within 1.5 km of the summit, and no graded route was found on Camptocamp. It is probably pathless, remote, or a climbing or glacier objective. Check a local guidebook or hut warden before attempting it."
+    },
+    "gear": {
+      "summer": [
+        "Mountaineering boots that take crampons, crampons and an ice axe",
+        "Harness, rope and crevasse-rescue kit, and a party that knows how to use them (or a certified mountain guide)",
+        "Helmet",
+        "Warm layers, insulated jacket, waterproof shell, warm gloves and spare gloves",
+        "Glacier glasses and high-factor sun cream",
+        "Map, altimeter or GPS, head torch; hut reservation"
+      ],
+      "winter": [
+        "Ski-mountaineering or winter alpinism only: full avalanche kit (transceiver, shovel, probe) and training",
+        "Check the avalanche bulletin; most huts are closed or have only a winter room outside summer"
+      ]
+    },
+    "bestMonths": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "seasonNotes": "Snow can lie on high ground into July and return from October; check current conditions locally.",
+    "hazards": [
+      "Pathless, possibly loose or exposed ground",
+      "Afternoon thunderstorms in summer: start early",
+      "Glaciers and crevasses on some approaches above about 3,000 m"
+    ],
+    "nearestTown": "Ormekeke",
+    "links": [
+      {
+        "label": "Search Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Mount%20Lemakarot%20mountain",
+        "kind": "wiki"
+      },
+      {
+        "label": "OpenStreetMap peak",
+        "url": "https://www.openstreetmap.org/node/1843883856",
+        "kind": "other"
+      },
+      {
+        "label": "Mountain forecast (Tanzania Meteorological Authority)",
+        "url": "https://www.meteo.go.tz/",
+        "kind": "forecast"
+      },
+      {
+        "label": "Mountain forecast (Yr point forecast)",
+        "url": "https://www.yr.no/",
+        "kind": "forecast"
+      }
+    ],
+    "contentSource": "generated",
+    "lastUpdated": "2027-01-01",
+    "gearNeeded": [
+      "helmet",
+      "crampons",
+      "rope"
+    ]
+  }
+]

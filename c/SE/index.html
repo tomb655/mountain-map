@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="alternate" hreflang="en" href="https://tomb655.github.io/mountain-map/c/SE/" />
+    <link rel="alternate" hreflang="de" href="https://tomb655.github.io/mountain-map/de/c/SE/" />
+    <link rel="alternate" hreflang="fr" href="https://tomb655.github.io/mountain-map/fr/c/SE/" />
+    <link rel="alternate" hreflang="it" href="https://tomb655.github.io/mountain-map/it/c/SE/" />
+    <link rel="alternate" hreflang="x-default" href="https://tomb655.github.io/mountain-map/c/SE/" />
+    <title>Mountains of Sweden: 103 peaks – Mountain Map</title>
+    <meta name="description" content="103 peaks in Sweden over 1,500 m, from Kebnekaise nordtoppen (2,097 m), Sarektjåhkkå (2,089 m), Kaskasatjåkka (2,076 m). Difficulty, normal routes, gear and…" />
+    <link rel="canonical" href="https://tomb655.github.io/mountain-map/c/SE/" />
+    <meta property="og:site_name" content="Mountain Map" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Mountains of Sweden: 103 peaks – Mountain Map" />
+    <meta property="og:description" content="103 peaks in Sweden over 1,500 m, from Kebnekaise nordtoppen (2,097 m), Sarektjåhkkå (2,089 m), Kaskasatjåkka (2,076 m). Difficulty, normal routes, gear and…" />
+    <meta property="og:url" content="https://tomb655.github.io/mountain-map/c/SE/" />
+    <meta property="og:image" content="https://tomb655.github.io/mountain-map/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Mountain Map: peaks coloured by difficulty on a topographic map" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","name":"Mountains of Sweden: 103 peaks – Mountain Map","description":"103 peaks in Sweden over 1,500 m, from Kebnekaise nordtoppen (2,097 m), Sarektjåhkkå (2,089 m), Kaskasatjåkka (2,076 m). Difficulty, normal routes, gear and…","url":"https://tomb655.github.io/mountain-map/c/SE/","inLanguage":"en","about":{"@type":"Country","name":"Sweden"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Mountain Map","item":"https://tomb655.github.io/mountain-map/"},{"@type":"ListItem","position":2,"name":"Sweden","item":"https://tomb655.github.io/mountain-map/c/SE/"}]}]}</script>
+    <script>document.documentElement.classList.add("js")</script>
+    <style>.js .static-page{display:none}.static-page{position:relative;z-index:3000;max-width:40rem;margin:72px auto 24px;padding:16px 20px;background:var(--panel,#fff);color:var(--ink,#1c2733);border:1px solid var(--line,#e2e7eb);border-radius:14px;line-height:1.55}.static-page a{color:var(--link,#1d4ed8)}.static-page ul{columns:2}</style>
+    <link rel="manifest" href="/mountain-map/manifest.webmanifest" />
+    <!-- The world map waits for the outlines: start them with the scripts, and warm up the tile server. -->
+    <link rel="preload" href="/mountain-map/geo/countries.web.geojson" as="fetch" crossorigin />
+    <link rel="preconnect" href="https://a.tile.opentopomap.org" crossorigin />
+    <link rel="preconnect" href="https://b.tile.opentopomap.org" crossorigin />
+    <link rel="preconnect" href="https://c.tile.opentopomap.org" crossorigin />
+    <link rel="apple-touch-icon" href="/mountain-map/apple-touch-icon.png" />
+    <meta name="theme-color" content="#1c2733" />
+    <link rel="preload" href="/mountain-map/fonts/atkinson-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <script>
+      // Light or dark before anything draws: the saved choice, else the device setting.
+      try {
+        const t = localStorage.getItem("mountain-map-theme-v1");
+        document.documentElement.dataset.theme = t === "dark" || t === "light" ? t : matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      } catch { document.documentElement.dataset.theme = "light"; }
+      // Larger text, and the map's dimming in dark mode (on unless turned off).
+      try {
+        if (localStorage.getItem("mountain-map-text-v1") === "large") document.documentElement.dataset.text = "large";
+        if (localStorage.getItem("mountain-map-dim-v1") === "off") document.documentElement.dataset.dim = "off";
+      } catch {}
+    </script>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 22'%3E%3Cpath d='M12 1.5 L22.5 20.5 H1.5 Z' fill='%2316a34a' stroke='%23111827' stroke-width='1.4'/%3E%3C/svg%3E" />
+    <script type="module" crossorigin src="/mountain-map/assets/index-4YZusShs.js"></script>
+    <link rel="stylesheet" crossorigin href="/mountain-map/assets/index-kXULlmmy.css">
+  </head>
+  <body>
+    <a class="skip" href="#map">Skip to map</a>
+
+    <div id="side">
+      <header id="toolbar">
+        <div class="side-top">
+          <p class="brand"><span class="logo" aria-hidden="true"></span>Mountain Map</p>
+          <div class="side-actions">
+            <button id="back" type="button"><span aria-hidden="true">← </span>Back to world</button>
+            <button id="settings-btn" type="button" aria-expanded="false" aria-controls="settings" title="Settings and safety"><span class="gear" aria-hidden="true"></span><span class="sr-only">Settings</span></button>
+          </div>
+          <div id="settings" class="settings" role="region" aria-labelledby="settings-title" hidden>
+            <h2 id="settings-title">Settings</h2>
+            <div class="set-row">
+              <label for="set-dark">Dark mode</label>
+              <input type="checkbox" id="set-dark" class="switch" />
+            </div>
+            <div class="set-row">
+              <label for="set-dim">Dim the map in dark mode</label>
+              <input type="checkbox" id="set-dim" class="switch" />
+            </div>
+            <div class="set-row">
+              <label for="set-text">Larger text</label>
+              <input type="checkbox" id="set-text" class="switch" />
+            </div>
+            <div class="set-row">
+              <span id="set-units-l">Units</span>
+              <div class="seg" role="group" aria-labelledby="set-units-l">
+                <button type="button" data-set-units="metric">m / km</button>
+                <button type="button" data-set-units="imperial">ft / mi</button>
+              </div>
+            </div>
+            <div class="set-row lang-row"><label for="lang">Language</label><select id="lang"></select></div>
+            <p class="hint" id="lang-note" hidden>Translated automatically. Peak names and route descriptions are in English.</p>
+            <div class="set-row">
+              <label for="set-hide-climbed">Hide peaks I've climbed</label>
+              <input type="checkbox" id="set-hide-climbed" class="switch" />
+            </div>
+            <div class="set-row">
+              <label for="set-home">Open on start</label>
+              <select id="set-home"><option value="">The world map</option></select>
+            </div>
+            <details class="safety">
+              <summary>Safety</summary>
+              <p>Mountain Map is for planning, not navigation. Routes, times and difficulties can be wrong or out of date, and conditions change. Check a current guidebook, map and mountain forecast before you go, and turn back if in doubt.</p>
+              <p>Peaks marked ≈ Estimated have their route worked out automatically from map data.</p>
+            </details>
+            <details class="safety backup">
+              <summary>Backup</summary>
+              <p>Your climbs, notes, trip and settings are only kept in this browser. Save them to a file to keep them safe, or to move them to another device.</p>
+              <p class="hint" id="backup-last"></p>
+              <div class="backup-btns">
+                <button type="button" id="backup-save">Download backup</button>
+                <button type="button" id="backup-restore">Restore from a backup…</button>
+              </div>
+              <input type="file" id="backup-file" accept=".json,application/json" hidden />
+              <p class="hint" id="backup-msg" role="status"></p>
+            </details>
+            <details class="safety reset">
+              <summary>Reset</summary>
+              <p>Clears everything this site keeps in this browser: your climbed list, trip, filters, recent searches and settings. Download a backup first (above) if you want to keep them.</p>
+              <button type="button" id="set-reset" class="danger">Reset everything</button>
+            </details>
+            <p class="set-links"><a href="/mountain-map/about.html">About Mountain Map: the data, safety and privacy</a></p>
+          </div>
+        </div>
+        <div class="search-wrap">
+          <input id="search" type="search" placeholder="Search mountains…" autocomplete="off" aria-label="Search mountains and countries" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results" />
+          <ul id="search-results" role="listbox" aria-label="Matching mountains" hidden></ul>
+        </div>
+        <div class="tabs" role="group" aria-label="Show in the sidebar">
+          <button id="list-btn" class="tab" type="button" aria-expanded="false" aria-controls="list">List</button>
+          <button id="filters-btn" class="tab" type="button" aria-expanded="false" aria-controls="filters">Filters<span id="filters-count" class="count" hidden></span></button>
+          <button id="peak-tab" class="tab" type="button" aria-controls="panel" hidden></button>
+          <button id="trip-btn" class="tab" type="button" aria-expanded="false" aria-controls="trip" hidden>Trip <span id="trip-count" class="count"></span></button>
+          <button id="climbs-tab" class="tab" type="button" aria-controls="climbs" hidden>Your climbs</button>
+        </div>
+        <div id="legend" role="group" aria-label="Difficulty key"></div>
+      </header>
+
+      <div class="side-body">
+        <nav id="countries" aria-labelledby="countries-title">
+          <div class="countries-head">
+            <h2 id="countries-title">Countries with mountain data <span id="countries-n"></span></h2>
+            <button id="countries-toggle" type="button" aria-expanded="true" aria-controls="countries-body">Hide</button>
+          </div>
+          <div id="countries-body">
+            <aside id="tip" class="tip" aria-labelledby="tip-title" hidden>
+              <h3 id="tip-title">New here?</h3>
+              <ul>
+                <li>Pick a country below, or search for a peak by name (<kbd>/</kbd>).</li>
+                <li>The buttons over the map narrow the peaks by difficulty, time, climb and more.</li>
+                <li>Open a peak for its route, gear and forecast. The gear button by Back to world has dark mode, units and safety notes.</li>
+              </ul>
+              <button type="button" id="tip-close">Got it</button>
+            </aside>
+            <button id="near-me" type="button"><span aria-hidden="true">◎ </span>Peaks near me</button>
+            <input id="countries-q" type="search" placeholder="Find a country" autocomplete="off" aria-label="Find a country in the list" />
+            <div id="countries-list"></div>
+            <div class="countries-foot">
+              <p class="hint">Grey countries on the map have no mountain data yet. More are being added.</p>
+              <p class="hint" id="climbs-link" hidden><button type="button" class="linklike" data-open-climbs>Your climbs</button></p>
+              <p class="hint"><a href="/mountain-map/about.html">About Mountain Map: the data, safety and privacy</a></p>
+            </div>
+          </div>
+        </nav>
+
+        <section id="list" hidden aria-label="Peak list">
+          <button id="list-grip" class="grip" type="button" aria-label="Make list taller" aria-expanded="false"></button>
+          <div class="list-head">
+            <input id="list-q" type="search" placeholder="Filter by name or region" autocomplete="off" aria-label="Filter the list by name or region" />
+            <button id="list-close" type="button" aria-label="Close list">×</button>
+          </div>
+          <div class="list-tools">
+            <p id="list-count" aria-live="polite"></p>
+            <label>Sort by <select id="list-sort"></select></label>
+            <label><input type="checkbox" id="list-inview" /> On the map only</label>
+            <label id="list-range-row" hidden>Range <select id="list-range"></select></label>
+          </div>
+          <p id="list-keys" class="sr-only">One Tab stop: use the up and down arrow keys, Home and End to move through the peaks, and Enter to open one.</p>
+          <ul id="list-items" aria-label="Peaks" aria-describedby="list-keys"></ul>
+        </section>
+
+        <form id="filters" hidden aria-label="Filter mountains">
+          <div class="filters-head">
+            <h2>Filters</h2>
+            <button id="filters-close" type="button" aria-label="Close filters">✕</button>
+          </div>
+          <div class="filters-body">
+            <fieldset>
+              <legend>Difficulty (summer)</legend>
+              <div id="f-difficulty" class="opts chips"></div>
+            </fieldset>
+            <fieldset>
+              <legend>Your day</legend>
+              <div class="fgrid">
+                <span class="fl" id="f-height-l">Height</span>
+                <div class="pair" role="group" aria-labelledby="f-height-l">
+                  <select id="f-min" aria-label="Lowest height"></select><span aria-hidden="true">to</span><select id="f-max" aria-label="Highest height"></select>
+                </div>
+                <label for="f-hours">Time</label><select id="f-hours" aria-describedby="f-hours-note"></select>
+                <label for="f-climb">Climb</label><select id="f-climb" aria-describedby="f-hours-note"></select>
+                <label for="f-dist">Distance</label><select id="f-dist" aria-describedby="f-hours-note"></select>
+                <label for="f-month">Good in</label><select id="f-month"></select>
+                <label for="f-wx">Weather</label><select id="f-wx" aria-describedby="f-wx-note"></select>
+              </div>
+              <p class="hint" id="f-hours-note"></p>
+              <p class="hint" id="f-wx-note" aria-live="polite"></p>
+            </fieldset>
+            <fieldset>
+              <legend>Gear you'll take</legend>
+              <p class="hint">Walking gear is assumed. Switch off anything you won't carry to hide the peaks that need it.</p>
+              <div id="f-gear" class="opts switches"></div>
+            </fieldset>
+            <fieldset>
+              <legend>Route information</legend>
+              <div class="opts switches">
+                <label><input type="checkbox" id="f-written" checked /> Written route</label>
+                <label><input type="checkbox" id="f-estimated" checked /> Estimated from map data <span class="swatch est"></span></label>
+                <label><input type="checkbox" id="f-checked" aria-describedby="f-checked-note" /> Only routes checked by the site owner</label>
+              </div>
+              <p class="hint" id="f-checked-note" aria-live="polite"></p>
+            </fieldset>
+            <fieldset>
+              <legend>Climbed</legend>
+              <div class="opts" id="f-climbed">
+                <label><input type="radio" name="climbed" value="all" /> All peaks</label>
+                <label><input type="radio" name="climbed" value="todo" /> Not climbed yet<span class="n" data-n-climbed="todo"></span></label>
+                <label><input type="radio" name="climbed" value="climbed" /> Climbed<span class="n" data-n-climbed="climbed"></span></label>
+              </div>
+              <p class="hint">Your climbed list stays in this browser. Export it to back it up or move it to another device.</p>
+              <div class="climbed-tools">
+                <button type="button" id="climbed-csv">Export CSV</button>
+                <button type="button" id="climbed-json">Export JSON</button>
+                <button type="button" id="climbed-import">Import…</button>
+                <button type="button" data-open-climbs>Your climbs</button>
+                <input type="file" id="climbed-file" aria-label="Climbed list file to import" accept=".csv,.json,text/csv,application/json" hidden />
+              </div>
+              <p class="hint" id="climbed-msg" aria-live="polite"></p>
+            </fieldset>
+          </div>
+          <div class="filters-foot">
+            <span id="filters-summary"></span>
+            <button id="filters-reset" type="button">Reset</button>
+            <button id="filters-done" type="button">Show peaks</button>
+          </div>
+        </form>
+
+        <aside id="panel" aria-hidden="true" inert aria-labelledby="panel-title">
+          <button id="panel-grip" class="grip" type="button" aria-label="Make details taller" aria-expanded="false"></button>
+          <div class="panel-bar">
+            <div id="panel-nav"></div>
+            <button id="panel-close" type="button" aria-label="Close details" title="Close (Esc)">×</button>
+          </div>
+          <div id="panel-body"></div>
+        </aside>
+
+        <aside id="trip" hidden aria-labelledby="trip-title">
+          <div class="trip-head">
+            <h2 id="trip-title">Your trip</h2>
+            <button id="trip-close" type="button" aria-label="Close trip">×</button>
+          </div>
+          <div id="trip-body"></div>
+        </aside>
+
+        <aside id="climbs" hidden aria-labelledby="climbs-title">
+          <div class="trip-head">
+            <h2 id="climbs-title">Your climbs</h2>
+            <button id="climbs-close" type="button" aria-label="Close your climbs">×</button>
+          </div>
+          <div id="climbs-body"></div>
+        </aside>
+      </div>
+    </div>
+
+    <div id="quick" role="group" aria-label="Quick filters" hidden></div>
+
+    <main id="map" tabindex="0" aria-label="Map"></main>
+
+    <div id="announcer" class="sr-only" aria-live="polite"></div>
+    <div id="status">Click a highlighted country to explore its mountains.</div>
+
+
+    <article class="static-page"><h1>Mountains of Sweden</h1><p>103 peaks in Sweden over 1,500 m, from Kebnekaise nordtoppen (2,097 m), Sarektjåhkkå (2,089 m), Kaskasatjåkka (2,076 m). Difficulty, normal routes, gear and…</p><p><a href="/mountain-map/#/SE">Open Sweden on the map</a> · <a href="/mountain-map/about.html">About and safety</a></p><ul><li><a href="/mountain-map/p/SE-osm510337358/">Kebnekaise nordtoppen</a> 2,097 m</li><li><a href="/mountain-map/p/SE-osm2143279229/">Sarektjåhkkå</a> 2,089 m</li><li><a href="/mountain-map/p/SE-osm26863346/">Kaskasatjåkka</a> 2,076 m</li><li><a href="/mountain-map/p/SE-osm26862466/">Áhkká</a> 2,011 m</li><li><a href="/mountain-map/p/SE-osm26864191/">Bårddetjåhkkå</a> 2,005 m</li><li><a href="/mountain-map/p/SE-osm26864592/">Šielmmáčohkka</a> 2,004 m</li><li><a href="/mountain-map/p/SE-osm13577903002/">Bálgattjåhkkå</a> 2,002 m</li><li><a href="/mountain-map/p/SE-osm26863350/">Kåtotjåkka</a> 1,991 m</li><li><a href="/mountain-map/p/SE-osm3462921824/">Spijkka</a> 1,976 m</li><li><a href="/mountain-map/p/SE-osm26862478/">Áhkátjåhkkå</a> 1,974 m</li><li><a href="/mountain-map/p/SE-osm11291996868/">Vuojnestjåhkkå</a> 1,968 m</li><li><a href="/mountain-map/p/SE-osm4624359046/">Borgtoppen</a> 1,961 m</li><li><a href="/mountain-map/p/SE-osm11077645486/">Kanalberget</a> 1,946 m</li><li><a href="/mountain-map/p/SE-osm1698342586/">Påssustjåkka</a> 1,935 m</li><li><a href="/mountain-map/p/SE-osm26864435/">Räitatjåkka</a> 1,934 m</li><li><a href="/mountain-map/p/SE-osm11347396097/">Såltatjåhkka</a> 1,928 m</li><li><a href="/mountain-map/p/SE-osm26864859/">Niják</a> 1,922 m</li><li><a href="/mountain-map/p/SE-osm3413492497/">Ähpártjåhkkå</a> 1,914 m</li><li><a href="/mountain-map/p/SE-osm26862496/">Ruopsoktjåhkkå</a> 1,914 m</li><li><a href="/mountain-map/p/SE-osm3462921822/">Sarvatjåhkkå</a> 1,909 m</li><li><a href="/mountain-map/p/SE-osm26862665/">Tjäktjahjälmen</a> 1,906 m</li><li><a href="/mountain-map/p/SE-osm510337436/">Darfálčohkka</a> 1,904 m</li><li><a href="/mountain-map/p/SE-osm13577876101/">Skårvatjåhkkå</a> 1,881 m</li><li><a href="/mountain-map/p/SE-osm4624360504/">Várdastjåhkkå</a> 1,879 m</li><li><a href="/mountain-map/p/SE-osm2593664166/">Sälka</a> 1,865 m</li><li><a href="/mountain-map/p/SE-osm11178644851/">Suottasjtjåhkkå</a> 1,861 m</li><li><a href="/mountain-map/p/SE-osm3445509974/">Kantberget</a> 1,857 m</li><li><a href="/mountain-map/p/SE-osm4086268144/">Vaktposten</a> 1,852 m</li><li><a href="/mountain-map/p/SE-osm26863507/">Lánjektjåhkkå</a> 1,840 m</li><li><a href="/mountain-map/p/SE-osm26863272/">Jiegŋáffo</a> 1,836 m</li><li><a href="/mountain-map/p/SE-osm4428210786/">Njuikkostak</a> 1,835 m</li><li><a href="/mountain-map/p/SE-osm11077645485/">Sadelberget</a> 1,834 m</li><li><a href="/mountain-map/p/SE-osm11396891377/">Soabbetjåhkkå</a> 1,832 m</li><li><a href="/mountain-map/p/SE-osm26864902/">Tarrekaise</a> 1,828 m</li><li><a href="/mountain-map/p/SE-osm11077645483/">Skájdetjåhkkå</a> 1,827 m</li><li><a href="/mountain-map/p/SE-osm11077645487/">Axel Hambergs topp</a> 1,826 m</li><li><a href="/mountain-map/p/SE-osm3462921825/">Svarta spetsen</a> 1,820 m</li><li><a href="/mountain-map/p/SE-osm3445509973/">Gavelberget</a> 1,819 m</li><li><a href="/mountain-map/p/SE-osm11077645482/">Niejdariehppe</a> 1,813 m</li><li><a href="/mountain-map/p/SE-osm26863301/">Kallaktjåkkå</a> 1,810 m</li><li><a href="/mountain-map/p/SE-osm11396890846/">Mellantoppen</a> 1,808 m</li><li><a href="/mountain-map/p/SE-osm26864499/">Ruohtes</a> 1,804 m</li><li><a href="/mountain-map/p/SE-osm26863367/">Gielasčohkka</a> 1,803 m</li><li><a href="/mountain-map/p/SE-osm26863131/">Helagsfjället</a> 1,796 m</li><li><a href="/mountain-map/p/SE-osm26864778/">Staika</a> 1,794 m</li><li><a href="/mountain-map/p/SE-osm4428241427/">Påssustjåkka</a> 1,792 m</li><li><a href="/mountain-map/p/SE-osm3413492494/">Bierikbákte</a> 1,789 m</li><li><a href="/mountain-map/p/SE-osm26864895/">Norra Sytertoppen</a> 1,768 m</li><li><a href="/mountain-map/p/SE-osm26864670/">Skanátjåhkkå</a> 1,767 m</li><li><a href="/mountain-map/p/SE-osm3413486391/">Alep Basstaskájdásj</a> 1,766 m</li><li><a href="/mountain-map/p/SE-osm3413486392/">Basstatjåhkkå</a> 1,764 m</li><li><a href="/mountain-map/p/SE-osm26864841/">Storsylen</a> 1,762 m</li><li><a href="/mountain-map/p/SE-osm26862452/">Adnjetjårro</a> 1,755 m</li><li><a href="/mountain-map/p/SE-osm26863302/">Gálmme</a> 1,745 m</li><li><a href="/mountain-map/p/SE-osm6484228089/">Nissončorru</a> 1,738 m</li><li><a href="/mountain-map/p/SE-osm5859257908/">Pallentjåkka</a> 1,737 m</li><li><a href="/mountain-map/p/SE-osm3462921819/">Mihkátjåhkkå</a> 1,735 m</li><li><a href="/mountain-map/p/SE-osm26864923/">Tjåmuhas</a> 1,730 m</li><li><a href="/mountain-map/p/SE-osm2667287093/">Templet</a> 1,727 m</li><li><a href="/mountain-map/p/SE-osm3445509971/">Boajsátjåhkkå</a> 1,726 m</li><li><a href="/mountain-map/p/SE-osm11258359103/">Sjielmátjåhkkkå</a> 1,724 m</li><li><a href="/mountain-map/p/SE-osm26863343/">Kårsatjåkka</a> 1,720 m</li><li><a href="/mountain-map/p/SE-osm11077645408/">Härrabakte</a> 1,711 m</li><li><a href="/mountain-map/p/SE-osm883376498/">Vierranvárri</a> 1,706 m</li><li><a href="/mountain-map/p/SE-osm2667287066/">Norra Helagsstöten</a> 1,704 m</li><li><a href="/mountain-map/p/SE-osm510337226/">Siŋŋičohkka</a> 1,704 m</li><li><a href="/mountain-map/p/SE-osm1210479706/">Miesákčohkka</a> 1,701 m</li><li><a href="/mountain-map/p/SE-osm26864738/">Södra Sytertoppen</a> 1,685 m</li><li><a href="/mountain-map/p/SE-osm11258359088/">Gasskatjåhkkå</a> 1,684 m</li><li><a href="/mountain-map/p/SE-osm1353507297/">Predikstolen</a> 1,682 m</li><li><a href="/mountain-map/p/SE-osm26865106/">Unna Visttasčohkka</a> 1,682 m</li><li><a href="/mountain-map/p/SE-osm26864573/">Gisuris</a> 1,664 m</li><li><a href="/mountain-map/p/SE-osm510337416/">Tolpagorni</a> 1,662 m</li><li><a href="/mountain-map/p/SE-osm10564962552/">Mohtseretjåhke</a> 1,647 m</li><li><a href="/mountain-map/p/SE-osm26863360/">Kierkevare</a> 1,639 m</li><li><a href="/mountain-map/p/SE-osm26863103/">Stora Härjångsstöten</a> 1,626 m</li><li><a href="/mountain-map/p/SE-osm26862482/">Šalmmečohkat</a> 1,610 m</li><li><a href="/mountain-map/p/SE-osm4092138393/">Siŋŋibákti</a> 1,604 m</li><li><a href="/mountain-map/p/SE-osm11077645513/">Alkavare</a> 1,603 m</li><li><a href="/mountain-map/p/SE-osm1698328043/">Miesákčohkka</a> 1,601 m</li><li><a href="/mountain-map/p/SE-osm26862860/">Norra Fierrás</a> 1,600 m</li><li><a href="/mountain-map/p/SE-osm26864674/">Rusengälta</a> 1,594 m</li><li><a href="/mountain-map/p/SE-osm10568084331/">Skraahpettjåhke</a> 1,592 m</li><li><a href="/mountain-map/p/SE-osm26863658/">Marsfjället</a> 1,590 m</li><li><a href="/mountain-map/p/SE-osm11398956282/">Låddebákte</a> 1,589 m</li><li><a href="/mountain-map/p/SE-osm2802097192/">Morhetjåhke</a> 1,586 m</li><li><a href="/mountain-map/p/SE-osm342300978/">Nállu</a> 1,585 m</li><li><a href="/mountain-map/p/SE-osm26864675/">Skárttačohkka</a> 1,584 m</li><li><a href="/mountain-map/p/SE-osm26862468/">Álátjåhkkå</a> 1,579 m</li><li><a href="/mountain-map/p/SE-osm26864416/">Rautåive</a> 1,578 m</li><li><a href="/mountain-map/p/SE-osm3462921817/">Bielatjåhkkå</a> 1,573 m</li><li><a href="/mountain-map/p/SE-osm14480841149/">Junkátjåhkkå</a> 1,568 m</li><li><a href="/mountain-map/p/SE-osm26865038/">Västra Bunnerstöten</a> 1,555 m</li><li><a href="/mountain-map/p/SE-osm26864929/">Tjuonatjåkka</a> 1,554 m</li><li><a href="/mountain-map/p/SE-osm510337266/">Giron</a> 1,551 m</li><li><a href="/mountain-map/p/SE-osm26864858/">Stuor-Jiertá</a> 1,543 m</li><li><a href="/mountain-map/p/SE-osm12074834780/">Gruvfjället</a> 1,532 m</li><li><a href="/mountain-map/p/SE-osm26862473/">Alip Vealevárri</a> 1,528 m</li><li><a href="/mountain-map/p/SE-osm12074834781/">Nörder-Storådörrfjället</a> 1,526 m</li><li><a href="/mountain-map/p/SE-osm2667287101/">Sylskalsstöten</a> 1,519 m</li><li><a href="/mountain-map/p/SE-osm1698342576/">Gárddečohkka</a> 1,510 m</li><li><a href="/mountain-map/p/SE-osm8670849003/">Staajnehke</a> 1,504 m</li><li><a href="/mountain-map/p/SE-osm26864158/">Östra Bunnerstöten</a> 1,502 m</li></ul></article>
+  </body>
+</html>
