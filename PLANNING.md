@@ -205,3 +205,11 @@ Chosen from the mockups (Clean slate, sidebar, version A · Tabs).
 - Light and dark modes: follows the device, with a switch in the dock (saved in this browser). Dark dims the map tiles a little.
 - Font: Atkinson Hyperlegible, served from the site (public/fonts, SIL Open Font License).
 - Phones keep their own layout (sheets and full-screen filters); they get the new colours and dark mode but no new desktop-only parts. No phone theme switch yet: phones follow the device setting.
+
+## Tenth batch: phones catch up, shortcuts, accessibility pass
+
+- Phones: quick filter row in the top bar (menus open as a card along the bottom); List | Filters | Peak tabs along the top of the list and peak sheets (the one picked last shows); a light/dark button under the satellite switch.
+- Keyboard shortcuts: / search, L list, F filters, P open peak, D dark mode (not while typing; inside the list, letters still jump to peaks by name). Listed on the About pages in all four languages.
+- Desktop remembers whether you left off on the Filters tab.
+- Tablets (721–1100 px): map credits fold behind a "Map credits" button so they don't run under the country card.
+- Accessibility pass on the redesign: text contrast passes in both modes (lowest 4.8:1); edges of text boxes, menus and switches raised to 3:1; quick-filter and More menus close when you Tab out, with Home/End in the menus; the dark mode button keeps one name with a pressed state; switches respect reduced motion.

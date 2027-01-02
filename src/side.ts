@@ -23,6 +23,46 @@ const climbsTab = tabs.climbs!;
 
 const inCountry = () => document.body.classList.contains("in-country");
 // The list and filters belong to a country: in the world view they stay out of the way even if open.
+const isPhone = () => window.matchMedia("(max-width: 720px)").matches;
+
+// Phones: the list and peak sheets carry their own List | Filters | Peak tabs along the top.
+const sheetTabs: HTMLElement[] = [els.list, els.peak].map((sheet) => {
+  const bar = document.createElement("div");
+  bar.className = "sheet-tabs";
+  bar.setAttribute("role", "group");
+  bar.setAttribute("aria-label", "Show");
+  bar.innerHTML =
+    `<button type="button" data-go="list">List</button>` +
+    `<button type="button" data-go="filters">Filters</button>` +
+    `<button type="button" data-go="peak" hidden></button>`;
+  sheet.querySelector(".grip")!.after(bar);
+  bar.addEventListener("click", (e) => {
+    const p = (e.target as HTMLElement).closest<HTMLButtonElement>("button[data-go]")?.dataset.go as Pane | undefined;
+    if (!p) return;
+    if (isOpen(p)) front(p);
+    else tabs[p]!.click();
+  });
+  return bar;
+});
+
+// Desktop: come back to the Filters tab if that is where you left off.
+const TAB_KEY = "mountain-map-side-v1";
+let saved = "";
+try {
+  saved = localStorage.getItem(TAB_KEY) ?? "";
+} catch {
+  /* private mode */
+}
+function remember(p: Pane) {
+  if (p === saved) return;
+  saved = p;
+  try {
+    localStorage.setItem(TAB_KEY, p);
+  } catch {
+    /* private mode */
+  }
+}
+
 const isOpen = (p: Pane) =>
   p === "peak" ? els.peak.classList.contains("open") : !els[p].hidden && (inCountry() || (p !== "list" && p !== "filters"));
 /** Most recently opened first. */
@@ -45,6 +85,17 @@ function sync() {
   peakTab.textContent = title;
   peakTab.title = title;
   climbsTab.hidden = !isOpen("climbs");
+  for (const bar of sheetTabs) {
+    for (const b of bar.querySelectorAll<HTMLButtonElement>("button")) {
+      const p = b.dataset.go as Pane;
+      b.setAttribute("aria-current", String(p === top));
+      if (p === "peak") {
+        b.hidden = !isOpen("peak");
+        b.textContent = title;
+      }
+    }
+  }
+  if (inCountry() && (top === "list" || top === "filters") && !isPhone()) remember(top);
 }
 
 /** Bring an open pane to the front. */
@@ -93,6 +144,44 @@ export function syncSide(front?: "peak") {
   if (front && isOpen(front)) order = [front, ...order.filter((x) => x !== front)];
   sync();
 }
+
+let wasInCountry = inCountry();
+function onBody() {
+  const now = inCountry();
+  if (now && !wasInCountry && saved === "filters" && !isPhone() && !isOpen("filters")) tabs.filters!.click();
+  wasInCountry = now;
+}
+new MutationObserver(onBody).observe(document.body, { attributes: true, attributeFilter: ["class"] });
+queueMicrotask(() => {
+  wasInCountry = false;
+  onBody();
+});
+
+// Keyboard shortcuts (not while typing): L list, F filters, P the open peak, D light/dark, / search.
+document.addEventListener("keydown", (e) => {
+  if (e.altKey || e.ctrlKey || e.metaKey || e.defaultPrevented) return;
+  const t = e.target as HTMLElement;
+  if (t instanceof Element && t.closest("input, select, textarea, [contenteditable]")) return;
+  const k = e.key.toLowerCase();
+  const focusIn = (sel: string) => requestAnimationFrame(() => document.querySelector<HTMLElement>(sel)?.focus());
+  if (k === "l" && inCountry()) {
+    if (isOpen("list")) front("list");
+    else tabs.list!.click();
+    focusIn('#list-items button[tabindex="0"], #list-q');
+  } else if (k === "f" && inCountry()) {
+    if (isOpen("filters")) front("filters");
+    else tabs.filters!.click();
+    focusIn("#filters input, #filters select");
+  } else if (k === "p" && isOpen("peak")) {
+    front("peak");
+    focusIn("#panel-title");
+  } else if (k === "d") {
+    document.getElementById("theme-toggle")?.click();
+  } else if (e.key === "/") {
+    focusIn("#search");
+  } else return;
+  e.preventDefault();
+});
 
 const mo = new MutationObserver(sync);
 for (const el of Object.values(els)) mo.observe(el, { attributes: true, attributeFilter: ["hidden", "class"] });

@@ -129,7 +129,15 @@ box.addEventListener("keydown", (e) => {
   } else if (i >= 0 && (e.key === "ArrowDown" || e.key === "ArrowUp")) {
     e.preventDefault();
     items[(i + (e.key === "ArrowDown" ? 1 : items.length - 1)) % items.length].focus();
+  } else if (i >= 0 && (e.key === "Home" || e.key === "End")) {
+    e.preventDefault();
+    items[e.key === "Home" ? 0 : items.length - 1].focus();
   }
+});
+// Tabbing out of a menu closes it.
+box.addEventListener("focusout", (e) => {
+  const to = e.relatedTarget as Node | null;
+  if (openKey && to && !box.contains(to)) open(null);
 });
 
 document.addEventListener("click", (e) => {
@@ -150,3 +158,15 @@ const mo = new MutationObserver(() => {
 mo.observe(document.body, { attributes: true, attributeFilter: ["class"] });
 box.hidden = !document.body.classList.contains("in-country");
 render();
+
+// Phones: the row sits inside the top bar, under the search box, and scrolls sideways; the menus open
+// as a card along the bottom of the screen. Desktop: over the top of the map.
+const phone = window.matchMedia("(max-width: 720px)");
+const home = box.parentElement!;
+const homeNext = box.nextSibling;
+function place() {
+  if (phone.matches) document.getElementById("legend")!.before(box);
+  else home.insertBefore(box, homeNext);
+}
+phone.addEventListener("change", place);
+place();
