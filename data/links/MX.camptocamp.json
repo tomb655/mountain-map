@@ -1,0 +1,158 @@
+{
+ "_meta": {
+  "source": "Camptocamp.org (CC BY-SA)",
+  "generated": "2027-01-01"
+ },
+ "MX-osm2441934796": {
+  "waypoint": 42995,
+  "url": "https://www.camptocamp.org/waypoints/42995",
+  "matchedBy": "position",
+  "offsetM": 172,
+  "routes": [
+   {
+    "id": 1033477,
+    "title": "vertiente sur",
+    "titlePrefix": "Pico de Orizaba / Citlaltepetl",
+    "lang": "es",
+    "activities": [
+     "hiking",
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "F+",
+    "viaFerrata": null,
+    "gainM": 1540,
+    "days": [
+     "2"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 57242,
+    "title": "Face N",
+    "titlePrefix": "Pico de Orizaba / Citlaltepetl",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "F+",
+    "viaFerrata": null,
+    "gainM": 1362,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 52927,
+    "title": "Par Glaciar Jamapa",
+    "titlePrefix": "Pico de Orizaba / Citlaltepetl",
+    "lang": "fr",
+    "activities": [
+     "skitouring"
+    ],
+    "hiking": null,
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": 1450,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "MX-osm58989127": {
+  "waypoint": 605103,
+  "url": "https://www.camptocamp.org/waypoints/605103",
+  "matchedBy": "name",
+  "offsetM": 513,
+  "routes": [
+   {
+    "id": 605107,
+    "title": "Tlamacas- las Cruces",
+    "titlePrefix": "Popocatepetl",
+    "lang": "fr",
+    "activities": [
+     "hiking"
+    ],
+    "hiking": "T3",
+    "alpine": null,
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "MX-osm4087970498": {
+  "waypoint": 43371,
+  "url": "https://www.camptocamp.org/waypoints/43371",
+  "matchedBy": "name",
+  "offsetM": 15,
+  "routes": [
+   {
+    "id": 310383,
+    "title": "Arête S (voie normale)",
+    "titlePrefix": "Iztaccíhuatl",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 1450,
+    "days": [
+     "2"
+    ],
+    "quality": "medium"
+   },
+   {
+    "id": 57355,
+    "title": "Épaulement W",
+    "titlePrefix": "Iztaccíhuatl",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": 1400,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "MX-osm8895922655": {
+  "waypoint": 43283,
+  "url": "https://www.camptocamp.org/waypoints/43283",
+  "matchedBy": "position",
+  "offsetM": 76,
+  "routes": [
+   {
+    "id": 57288,
+    "title": "Integral de las crestas",
+    "titlePrefix": "Nevado de Toluca (Xinantécatl)",
+    "lang": "es",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "PD",
+    "viaFerrata": null,
+    "gainM": 700,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   }
+  ]
+ }
+}

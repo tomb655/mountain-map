@@ -2428,5 +2428,192 @@
     "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
     "borderToleranceKm": 5,
     "peakCount": 303
+  },
+  {
+    "iso": "NZ",
+    "name": "New Zealand",
+    "minHeightFt": null,
+    "minHeightM": 2500,
+    "minProminenceM": 150,
+    "source": "overpass",
+    "sourceOptions": {
+      "prominence": "dem",
+      "demResolution": 90,
+      "nameTags": [
+        "name:en",
+        "name"
+      ],
+      "regions": [
+        {
+          "name": "Aoraki / Mount Cook and the central Southern Alps",
+          "minLat": -44,
+          "maxLat": -43.2,
+          "minLon": 169.7,
+          "maxLon": 171.2
+        },
+        {
+          "name": "Mount Aspiring and the southern Alps",
+          "maxLat": -44
+        },
+        {
+          "name": "Arthur's Pass and the northern Southern Alps",
+          "minLat": -43.2,
+          "maxLat": -41
+        },
+        {
+          "name": "North Island volcanoes",
+          "minLat": -41
+        },
+        {
+          "name": "Southern Alps"
+        }
+      ],
+      "excludeNodes": [
+        2267875635
+      ]
+    },
+    "notes": "Named OpenStreetMap peaks of at least 2,500 m with at least 150 m prominence (the Southern Alps and the North Island volcanoes), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
+    "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
+    "borderToleranceKm": 5,
+    "peakCount": 103
+  },
+  {
+    "iso": "CO",
+    "name": "Colombia",
+    "minHeightFt": null,
+    "minHeightM": 4000,
+    "minProminenceM": 300,
+    "source": "overpass",
+    "sourceOptions": {
+      "prominence": "dem",
+      "demResolution": 90,
+      "nameTags": [
+        "name",
+        "name:es",
+        "name:en"
+      ],
+      "regions": [
+        {
+          "name": "Sierra Nevada de Santa Marta",
+          "minLat": 10.3
+        },
+        {
+          "name": "Sierra Nevada del Cocuy",
+          "minLat": 5.9,
+          "maxLat": 7.2,
+          "minLon": -72.8,
+          "maxLon": -71.9
+        },
+        {
+          "name": "Los Nevados (Central Cordillera)",
+          "minLat": 4,
+          "maxLat": 5.4,
+          "minLon": -75.8,
+          "maxLon": -75
+        },
+        {
+          "name": "Nevado del Huila and the southern Andes",
+          "maxLat": 4
+        },
+        {
+          "name": "Colombian Andes"
+        }
+      ],
+      "wikiFallback": "es"
+    },
+    "notes": "Named OpenStreetMap peaks of at least 4,000 m with at least 300 m prominence (Sierra Nevada de Santa Marta, Cocuy, Los Nevados, Huila), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
+    "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
+    "borderToleranceKm": 5,
+    "peakCount": 65
+  },
+  {
+    "iso": "UG",
+    "name": "Uganda",
+    "minHeightFt": null,
+    "minHeightM": 3000,
+    "minProminenceM": 100,
+    "source": "overpass",
+    "sourceOptions": {
+      "prominence": "dem",
+      "demResolution": 90,
+      "nameTags": [
+        "name:en",
+        "name"
+      ],
+      "regions": [
+        {
+          "name": "Rwenzori Mountains",
+          "maxLon": 30.4,
+          "minLat": 0
+        },
+        {
+          "name": "Mount Elgon",
+          "minLon": 34
+        },
+        {
+          "name": "Virunga volcanoes",
+          "maxLat": -1
+        },
+        {
+          "name": "Ugandan highlands"
+        }
+      ],
+      "excludeNodes": [
+        1521062884
+      ]
+    },
+    "notes": "Named OpenStreetMap peaks of at least 3,000 m with at least 100 m prominence (the Rwenzori, Mount Elgon and the Virunga volcanoes), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
+    "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
+    "borderToleranceKm": 5,
+    "peakCount": 24
+  },
+  {
+    "iso": "MX",
+    "name": "Mexico",
+    "minHeightFt": null,
+    "minHeightM": 4000,
+    "minProminenceM": 300,
+    "source": "overpass",
+    "sourceOptions": {
+      "prominence": "dem",
+      "demResolution": 90,
+      "nameTags": [
+        "name",
+        "name:es",
+        "name:en"
+      ],
+      "regions": [
+        {
+          "name": "Pico de Orizaba and Cofre de Perote",
+          "minLon": -97.6
+        },
+        {
+          "name": "Popocatépetl and Iztaccíhuatl",
+          "minLon": -98.9,
+          "maxLon": -98.4,
+          "minLat": 18.8,
+          "maxLat": 19.5
+        },
+        {
+          "name": "Tacaná",
+          "maxLat": 16
+        },
+        {
+          "name": "Colima volcanoes",
+          "maxLon": -102.5
+        },
+        {
+          "name": "Central Mexican volcanoes"
+        }
+      ],
+      "wikiFallback": "es",
+      "excludeNodes": [
+        4087970498
+      ]
+    },
+    "notes": "Named OpenStreetMap peaks of at least 4,000 m with at least 300 m prominence (the Trans-Mexican Volcanic Belt and Tacaná), computed from the Copernicus 90 m DEM with OSM summit heights burned in (approximate). Regions are simple boxes and are approximate near boundaries.",
+    "attribution": "© OpenStreetMap contributors (ODbL); prominence from Copernicus DEM GLO-90 (© DLR/Airbus, provided under COPERNICUS by the EU and ESA)",
+    "borderToleranceKm": 5,
+    "peakCount": 13
   }
 ]

@@ -1,0 +1,30 @@
+{
+  "_comment": "OSM peaks have no curated hill page, so the source page is the OSM node. MetService publishes mountain forecasts, the NZ Avalanche Advisory covers the alpine areas, and DOC runs the huts and parks.",
+  "sourcePage": {
+    "label": "OpenStreetMap peak",
+    "urlTemplate": "https://www.openstreetmap.org/node/{osmNodeId}"
+  },
+  "weatherAreas": {
+    "metservice": {
+      "label": "MetService mountain weather forecast",
+      "url": "https://www.metservice.com/mountains-and-parks"
+    },
+    "avalanche": {
+      "label": "NZ Avalanche Advisory",
+      "url": "https://www.avalanche.net.nz/"
+    },
+    "doc": {
+      "label": "Department of Conservation (huts and tracks)",
+      "url": "https://www.doc.govt.nz/"
+    },
+    "yr": {
+      "label": "Yr point forecast",
+      "url": "https://www.yr.no/"
+    }
+  },
+  "weatherDefault": [
+    "metservice",
+    "avalanche",
+    "doc"
+  ]
+}

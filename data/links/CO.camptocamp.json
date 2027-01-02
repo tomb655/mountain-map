@@ -1,0 +1,153 @@
+{
+ "_meta": {
+  "source": "Camptocamp.org (CC BY-SA)",
+  "generated": "2027-01-01"
+ },
+ "CO-osm671480146": {
+  "waypoint": 39176,
+  "url": "https://www.camptocamp.org/waypoints/39176",
+  "matchedBy": "name",
+  "offsetM": 69,
+  "routes": [
+   {
+    "id": 53986,
+    "title": "Voie normale",
+    "titlePrefix": "Pic Cristóbal Colón",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "F",
+    "viaFerrata": null,
+    "gainM": 800,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "CO-osm685235348": {
+  "waypoint": 184050,
+  "url": "https://www.camptocamp.org/waypoints/184050",
+  "matchedBy": "name",
+  "offsetM": 12,
+  "routes": [
+   {
+    "id": 1581019,
+    "title": "Tierra de Condores",
+    "titlePrefix": "Ritacuba Blanco",
+    "lang": "fr",
+    "activities": [
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "ED",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [],
+    "quality": "draft"
+   },
+   {
+    "id": 202903,
+    "title": "voie normale",
+    "titlePrefix": "Ritacuba Blanco",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD-",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "2"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "CO-osm761746868": {
+  "waypoint": 925219,
+  "url": "https://www.camptocamp.org/waypoints/925219",
+  "matchedBy": "name",
+  "offsetM": 680,
+  "routes": []
+ },
+ "CO-osm5904785115": {
+  "waypoint": 203773,
+  "url": "https://www.camptocamp.org/waypoints/203773",
+  "matchedBy": "name",
+  "offsetM": 173,
+  "routes": [
+   {
+    "id": 1064194,
+    "title": "« No Te Rindas » par le glacier Pijao",
+    "titlePrefix": "Nevado del Tolima",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed",
+     "mountain_climbing"
+    ],
+    "hiking": null,
+    "alpine": "D+",
+    "viaFerrata": null,
+    "gainM": 1550,
+    "days": [
+     "1"
+    ],
+    "quality": "fine"
+   },
+   {
+    "id": 203774,
+    "title": "Depuis la Laguna El Encanto",
+    "titlePrefix": "Nevado del Tolima",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD-",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "CO-osm752077962": {
+  "waypoint": 202889,
+  "url": "https://www.camptocamp.org/waypoints/202889",
+  "matchedBy": "name",
+  "offsetM": 104,
+  "routes": [
+   {
+    "id": 202890,
+    "title": "Face SW (normale)",
+    "titlePrefix": "Concavo",
+    "lang": "fr",
+    "activities": [
+     "snow_ice_mixed"
+    ],
+    "hiking": null,
+    "alpine": "PD-",
+    "viaFerrata": null,
+    "gainM": null,
+    "days": [
+     "1"
+    ],
+    "quality": "medium"
+   }
+  ]
+ },
+ "CO-osm566695305": {
+  "waypoint": 925215,
+  "url": "https://www.camptocamp.org/waypoints/925215",
+  "matchedBy": "name",
+  "offsetM": 52,
+  "routes": []
+ }
+}

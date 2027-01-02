@@ -1,0 +1,135 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-02",
+    "sections": "Famous peaks: standard routes from general guidebook knowledge"
+  },
+  "CO-osm671480146": {
+    "difficulty": "technical",
+    "difficultyReason": "Remote, steep glaciated climb; access is restricted and the summit is sacred to the Kogi, Arhuaco and Wiwa peoples.",
+    "summary": "Pico Cristóbal Colón, in the Sierra Nevada de Santa Marta, is Colombia's highest mountain, about 40 km from the Caribbean.",
+    "normalRoute": {
+      "start": "Restricted: access requires permission from the Indigenous authorities",
+      "parking": "-",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "Not normally climbable",
+      "description": "The Sierra Nevada de Santa Marta is closed to climbers to protect Indigenous sacred sites. Ascents have been very rare for decades."
+    },
+    "gearPreset": "highalpine",
+    "hazards": [
+      "Closed area",
+      "Very remote"
+    ],
+    "nearestTown": "Valledupar",
+    "bestMonths": [
+      "Dec",
+      "Jan",
+      "Feb"
+    ],
+    "seasonNotes": "December to February is driest."
+  },
+  "CO-osm685235348": {
+    "difficulty": "technical",
+    "difficultyReason": "Glaciated peak (PD) in El Cocuy National Park; the park limits access and may require a guide.",
+    "summary": "Ritacuba Blanco is the highest peak of the Sierra Nevada del Cocuy, in Colombia's Eastern Cordillera.",
+    "normalRoute": {
+      "start": "Cabañas Kanwara or El Cocuy park entrance",
+      "parking": "Park road end",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2-3 days",
+      "description": "From the north side climb moraine and slabs to the glacier, then snow slopes to the summit. Check current park rules first: summit access has been restricted since 2016."
+    },
+    "gearPreset": "highalpine",
+    "hazards": [
+      "Park restrictions",
+      "Crevasses",
+      "Altitude"
+    ],
+    "nearestTown": "Güicán",
+    "bestMonths": [
+      "Dec",
+      "Jan",
+      "Feb"
+    ],
+    "seasonNotes": "December to February is the dry season."
+  },
+  "CO-osm566695305": {
+    "difficulty": "technical",
+    "difficultyReason": "Easy glacier walk (F) to the highest point of a shrinking ice cap; the most accessible snow peak in Colombia. Guide required in the park.",
+    "summary": "Nevado de Santa Isabel is a glaciated peak in Los Nevados National Natural Park, between Manizales and Pereira.",
+    "normalRoute": {
+      "start": "Potosí, above the Laguna del Otún road",
+      "parking": "Potosí trailhead",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "1 long day",
+      "description": "From the road walk up to the glacier edge at about 4,700 m, then cross the gentle ice to the summit area."
+    },
+    "gearPreset": "highalpine",
+    "hazards": [
+      "Crevasses (small)",
+      "Altitude",
+      "Fog"
+    ],
+    "nearestTown": "Manizales",
+    "bestMonths": [
+      "Dec",
+      "Jan",
+      "Feb"
+    ],
+    "seasonNotes": "December to February is driest."
+  },
+  "CO-osm5904785115": {
+    "difficulty": "technical",
+    "difficultyReason": "Steep glaciated volcano (PD+) with a long approach through cloud forest.",
+    "summary": "Nevado del Tolima is a symmetrical glaciated volcano in Los Nevados National Natural Park.",
+    "normalRoute": {
+      "start": "El Silencio, Ibagué side, or the Cañón del Combeima",
+      "parking": "Juntas (Combeima canyon)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "3-4 days",
+      "description": "Walk up through the forest to El Rancho hot springs and a high camp, then climb moraine and the glacier to the summit crater."
+    },
+    "gearPreset": "highalpine",
+    "hazards": [
+      "Crevasses",
+      "Altitude",
+      "Volcanic hazards"
+    ],
+    "nearestTown": "Ibagué",
+    "bestMonths": [
+      "Dec",
+      "Jan",
+      "Feb"
+    ],
+    "seasonNotes": "December to February is driest."
+  },
+  "CO-osm1366302165": {
+    "difficulty": "technical",
+    "difficultyReason": "Active volcano; the summit area is usually closed. Check the Colombian Geological Survey's alert level.",
+    "summary": "Nevado del Ruiz is an active glaciated volcano in Los Nevados park, infamous for the 1985 Armero disaster.",
+    "normalRoute": {
+      "start": "Closed while the volcano is at elevated alert",
+      "parking": "-",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "Usually closed",
+      "description": "The summit has been closed for most of the last decade because of volcanic activity. Only lower viewpoints are open when the alert level allows."
+    },
+    "gearPreset": "highalpine",
+    "hazards": [
+      "Volcanic activity",
+      "Toxic gases"
+    ],
+    "nearestTown": "Manizales",
+    "bestMonths": [
+      "Dec",
+      "Jan",
+      "Feb"
+    ],
+    "seasonNotes": "December to February is driest, if the volcano's alert level allows any access."
+  }
+}

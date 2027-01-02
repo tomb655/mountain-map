@@ -1,0 +1,141 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-02",
+    "sections": "Famous peaks: standard routes from general guidebook knowledge"
+  },
+  "NZ-osm2625064349": {
+    "difficulty": "technical",
+    "difficultyReason": "Serious glacier and ice climb (Grade 3+ NZ alpine) via the Linda Glacier and Summit Rocks; big crevasses, serac and avalanche danger.",
+    "summary": "Aoraki / Mount Cook is New Zealand's highest mountain, in Aoraki/Mount Cook National Park.",
+    "normalRoute": {
+      "start": "Plateau Hut (by ski plane or helicopter, or on foot over the Tasman Glacier)",
+      "parking": "Mount Cook Village (White Horse Hill)",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2-4 days",
+      "description": "From Plateau Hut cross the Grand Plateau and climb the Linda Glacier to the Summit Rocks, then the ice cap to the summit ridge. Most parties go with a guide."
+    },
+    "gearPreset": "highalpine",
+    "hazards": [
+      "Serac fall and avalanches on the Linda Glacier",
+      "Crevasses",
+      "Rapid weather changes and strong nor'westers"
+    ],
+    "nearestTown": "Mount Cook Village",
+    "bestMonths": [
+      "Dec",
+      "Jan",
+      "Feb",
+      "Mar"
+    ],
+    "seasonNotes": "The southern summer, December to March; settled spells are short, so wait for a weather window."
+  },
+  "NZ-osm2625064353": {
+    "difficulty": "technical",
+    "difficultyReason": "Steep ice and exposed snow ridges (Grade 4 NZ alpine); one of the hardest major peaks in New Zealand.",
+    "summary": "Mount Tasman is New Zealand's second-highest mountain, a graceful ice peak next to Aoraki.",
+    "normalRoute": {
+      "start": "Plateau Hut",
+      "parking": "Mount Cook Village",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2-4 days",
+      "description": "From Plateau Hut climb to Silberhorn and follow the narrow, corniced ridge to the summit, or climb the Syme Ridge."
+    },
+    "gearPreset": "highalpine",
+    "hazards": [
+      "Cornices and steep ice",
+      "Avalanches",
+      "Weather changes"
+    ],
+    "nearestTown": "Fox Glacier",
+    "bestMonths": [
+      "Dec",
+      "Jan",
+      "Feb",
+      "Mar"
+    ],
+    "seasonNotes": "The southern summer, December to March; settled spells are short, so wait for a weather window."
+  },
+  "NZ-osm2123268119": {
+    "difficulty": "technical",
+    "difficultyReason": "Glacier approach and a steep snow and rock ridge (NW Ridge, Grade 2+/3 NZ alpine).",
+    "summary": "Mount Aspiring / Tititea is a striking horn-shaped peak in Mount Aspiring National Park.",
+    "normalRoute": {
+      "start": "Raspberry Flat, Matukituki Valley, via Colin Todd Hut",
+      "parking": "Raspberry Flat car park",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "3-5 days",
+      "description": "Walk up the Matukituki valley and climb to the Bonar Glacier and Colin Todd Hut, then climb the North West Ridge to the summit."
+    },
+    "gearPreset": "highalpine",
+    "hazards": [
+      "Crevasses on the Bonar Glacier",
+      "Exposed rock ridge",
+      "River crossings"
+    ],
+    "nearestTown": "Wanaka",
+    "bestMonths": [
+      "Dec",
+      "Jan",
+      "Feb",
+      "Mar"
+    ],
+    "seasonNotes": "The southern summer, December to March; settled spells are short, so wait for a weather window."
+  },
+  "NZ-osm7180040516": {
+    "difficulty": "challenging",
+    "difficultyReason": "Long volcanic climb on scree and snow; ice axe and crampons from autumn to spring. Check the volcanic alert level.",
+    "summary": "Mount Ruapehu is the North Island's highest peak, an active volcano with a crater lake in Tongariro National Park.",
+    "normalRoute": {
+      "start": "Whakapapa ski area (Iwikau Village)",
+      "parking": "Top of the Bruce Road",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "6-8",
+      "description": "Climb from Whakapapa up the ski area and the Whakapapanui Valley to the crater rim and Dome, then along the rim to Tahurangi, the summit."
+    },
+    "gearPreset": "alpinehike",
+    "hazards": [
+      "Volcanic hazards: check GeoNet",
+      "Ice and snow most of the year",
+      "Fog"
+    ],
+    "nearestTown": "National Park Village",
+    "bestMonths": [
+      "Dec",
+      "Jan",
+      "Feb",
+      "Mar"
+    ],
+    "seasonNotes": "Snow-free from about January to March; at other times it is a winter climb."
+  },
+  "NZ-osm526617446": {
+    "difficulty": "challenging",
+    "difficultyReason": "Long, steep climb on scree and rock to the summit crater; ice axe and crampons outside high summer. Many accidents happen in bad weather.",
+    "summary": "Taranaki Maunga is the near-perfect volcanic cone of the western North Island. It is sacred to local Māori: please do not stand on the very summit.",
+    "normalRoute": {
+      "start": "North Egmont Visitor Centre",
+      "parking": "North Egmont car park",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "8-10",
+      "description": "Climb from North Egmont past Tahurangi Lodge, up the Puffer and the scree slopes to The Lizard ridge, then into the crater and up to the summit area."
+    },
+    "gearPreset": "alpinehike",
+    "hazards": [
+      "Fast weather changes",
+      "Loose scree and icy rock",
+      "Falls in the crater"
+    ],
+    "nearestTown": "New Plymouth",
+    "bestMonths": [
+      "Jan",
+      "Feb",
+      "Mar"
+    ],
+    "seasonNotes": "Usually snow-free from January to March."
+  }
+}

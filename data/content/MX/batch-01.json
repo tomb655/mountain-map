@@ -1,0 +1,144 @@
+{
+  "_meta": {
+    "contentSource": "ai-drafted",
+    "lastUpdated": "2027-01-02",
+    "sections": "Famous peaks: standard routes from general guidebook knowledge"
+  },
+  "MX-osm2441934796": {
+    "difficulty": "technical",
+    "difficultyReason": "Glacier climb (PD) on the Jamapa Glacier to 5,636 m; usually done from the Piedra Grande hut with a very early start.",
+    "summary": "Pico de Orizaba (Citlaltépetl) is Mexico's highest mountain and the highest volcano in North America.",
+    "normalRoute": {
+      "start": "Piedra Grande hut (4,260 m), by 4WD from Tlachichuca",
+      "parking": "Piedra Grande hut",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "2-3 days",
+      "description": "From Piedra Grande climb the aqueduct and the Labyrinth rock band to the Jamapa Glacier, then the steady 30-40° ice slope to the crater rim."
+    },
+    "gearPreset": "highalpine",
+    "hazards": [
+      "Hard ice: falls on the glacier",
+      "Altitude",
+      "Rockfall in the Labyrinth"
+    ],
+    "nearestTown": "Tlachichuca",
+    "bestMonths": [
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb",
+      "Mar"
+    ],
+    "seasonNotes": "The dry season, November to March."
+  },
+  "MX-osm58991090": {
+    "difficulty": "serious",
+    "difficultyReason": "Long, high climb on rock and scree along a ridge with some snow; no glacier on the normal route now, but crampons are often needed.",
+    "summary": "Iztaccíhuatl, the 'sleeping woman', is Mexico's third-highest peak, next to Popocatépetl.",
+    "normalRoute": {
+      "start": "La Joya (3,950 m), above Paso de Cortés",
+      "parking": "La Joya car park",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "1-2 days",
+      "description": "From La Joya climb the long ridge past the Rodillas ('knees') and the Pecho ('breast') summit, with an optional night at the Grupo de los Cien hut."
+    },
+    "gearPreset": "alpinehike",
+    "hazards": [
+      "Altitude",
+      "Loose rock and ice patches",
+      "Lightning in the wet season"
+    ],
+    "nearestTown": "Amecameca",
+    "bestMonths": [
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb",
+      "Mar"
+    ],
+    "seasonNotes": "The dry season, November to March."
+  },
+  "MX-osm58989127": {
+    "difficulty": "technical",
+    "difficultyReason": "Active volcano; climbing has been forbidden since 1994. Only distant viewpoints such as Paso de Cortés are open.",
+    "summary": "Popocatépetl is Mexico's second-highest mountain and one of its most active volcanoes.",
+    "normalRoute": {
+      "start": "Closed",
+      "parking": "-",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "Closed",
+      "description": "There is an exclusion zone around the crater. Climb Iztaccíhuatl opposite for the view instead."
+    },
+    "gearPreset": "highalpine",
+    "hazards": [
+      "Volcanic eruptions and ash"
+    ],
+    "nearestTown": "Amecameca",
+    "bestMonths": [
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb",
+      "Mar"
+    ],
+    "seasonNotes": "The dry season, November to March, is the best time to see it from Paso de Cortés or Iztaccíhuatl."
+  },
+  "MX-osm11462153993": {
+    "difficulty": "challenging",
+    "difficultyReason": "High walk to 4,680 m around and up the crater rim; loose and steep in places near the top.",
+    "summary": "Nevado de Toluca (Xinantécatl) is an extinct volcano with two crater lakes near Toluca.",
+    "normalRoute": {
+      "start": "Parque de los Venados (crater car park)",
+      "parking": "Crater road end",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "4-6",
+      "description": "From the park climb into the crater by the lakes, then follow the rim up to Pico del Fraile, the summit."
+    },
+    "gearPreset": "alpinehike",
+    "hazards": [
+      "Altitude",
+      "Loose rock on the rim",
+      "Storms in the wet season"
+    ],
+    "nearestTown": "Toluca",
+    "bestMonths": [
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb",
+      "Mar"
+    ],
+    "seasonNotes": "The dry season, November to March."
+  },
+  "MX-osm268380929": {
+    "difficulty": "challenging",
+    "difficultyReason": "Long trail climb to 4,461 m; non-technical, the classic acclimatisation peak.",
+    "summary": "La Malinche (Matlalcuéyatl) is an isolated volcano in Tlaxcala, used to acclimatise for Orizaba.",
+    "normalRoute": {
+      "start": "Centro Vacacional IMSS La Malinche",
+      "parking": "IMSS centre car park",
+      "distanceKm": null,
+      "ascentM": null,
+      "typicalHours": "5-7",
+      "description": "Follow the trail from the IMSS centre through pine forest and up grassy, then rocky slopes to the summit."
+    },
+    "gearPreset": "alpinehike",
+    "hazards": [
+      "Altitude",
+      "Storms"
+    ],
+    "nearestTown": "Huamantla",
+    "bestMonths": [
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb",
+      "Mar"
+    ],
+    "seasonNotes": "The dry season, November to March."
+  }
+}
